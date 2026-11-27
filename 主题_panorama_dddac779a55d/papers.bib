@@ -56,6 +56,7 @@
   url = {https://doi.org/10.1109/icassp55912.2026.11462947},
   howpublished = {IEEE International Conference on Acoustics Speech and Signal Processing},
   annotation = {中文辅助译名：基于张量形成器的并发步态模式和生理信号的多模态抑郁检测},
+  abstract = {Depression detection remains challenging as current systems often rely on active sensing modalities that require explicit participant engagement, thereby limiting ecological validity and introducing social desirability bias. To address this limitation, we propose Tensorformer-MG, a novel multimodal framework that integrates passive gait monitoring with physiological signals for unobtrusive depression assessment. We further introduce MPDD-Gait, a comprehensive dataset that combines 8-channel Inertial Measurement Unit (IMU) gait data, Electroencephalogram (EEG), Electromyography (EMG), and visual pose sequences from 110 participants, annotated with both depression severity labels and personality traits. Our Tensorformer-MG architecture employs hierarchical tensor-based fusion with specialized attention mechanisms to model neurophysiologically motivated relationships between modalities, specifically EEG–EMG neural-muscular coupling and IMU–Visual movement kinematics. To address inter-subject variability, the model incorporates personality-aware fusion via individual difference embeddings. Extensive experiments demonstrate superior performance across different levels of classification granularity, achieving up to a 7.09% F1 improvement over the strongest baseline in 3-class depression detection and a 2.75% gain in 2-class classification. Ablation studies further confirm that personality integration yields additional improvements of up to 6.01% F1, with the strongest enhancements },
 }
 
 @misc{panorama_dddac779a55d_964b69d46433,
@@ -125,6 +126,28 @@
   abstract = {Continual learners that keep a task-specific adapter in every block of a pre-trained vision transformer accumulate storage linearly with the number of tasks; keeping task-specific adapters in only a few blocks curbs this growth but raises the question of where to place them. We investigate this question from two perspectives. Algorithmically, training all contiguous four-block placements yields an inverted U: final accuracy peaks at intermediate depth and varies by up to 3.5 percentage points (pp), while inexpensive criteria based on weight spectra or activation statistics favor the deepest blocks. From neuroscience, the hierarchical organization and intermediate-stage plasticity of the visual cortex motivate us to ask whether a measurement taken outside the learner can guide layer specialization without placement search. LS-B observes the first tasks through a frozen fMRI encoding model of twelve human visual areas and commits task-specific capacity once to the blocks whose readouts vary most across tasks relative to their stable structure. Across three ViT-B/16 backbones, LS-B yields stable, backbone-specific allocations. On the two backbones with placement search, AugReg and iBOT, the selected blocks overlap the intermediate-depth region identified by search. Under matched storage and observation budgets, the selected blocks outperform the shallowest and deepest four-block configurations. On Split ImageNet-R, LS-B uses 60% of full-BiLoRA adapter storage while remaining wit},
 }
 
+@misc{panorama_dddac779a55d_a5baa0df5964dc04,
+  title = {Multimodal Influences in a Hugging Robot: Contact-Auditory Coupling and Personality Aware Analysis},
+  author = {田静川 and Xinran Huang and Zirui Qiu and Zihan Li and Songyang Wang and Ruifeng Zheng and Shengfan Liu and Kexin Yan and Changzeng Fu},
+  year = {2026},
+  doi = {10.1109/lra.2026.3756282},
+  url = {https://doi.org/10.1109/lra.2026.3756282},
+  howpublished = {IEEE Robotics and Automation Letters},
+  annotation = {中文辅助译名：拥抱机器人中的多模态影响：接触-听觉耦合与个性感知分析},
+  abstract = {Hugging robots offer significant potential for affective human-robot interaction, but existing designs rarely move beyond single-modality touch control. The joint effects of physical contact, physiological sounds, and user personality on user responses thus remain poorly understood. We developed a multimodal hugging robot and conducted a study with 36 participants to examine the coupled effects of contact actions (static vs. patting) and physiological sound frequencies (low, medium, high). Physiologically, patting significantly reduced the muscle co-contraction index (CCI), promoting muscular relaxation. Medium-frequency sounds approximating resting heart rate significantly induced soothing$\alpha$waves (compared to low frequencies) and minimized arousal, while low/high frequencies elevated arousal; action and frequency interactively shaped pleasure. Beyond these main effects, Extraversion significantly influenced users' muscle co-contraction and perceived dominance, highlighting the role of individual personality differences in multimodal HRI. These findings underscore that effective socially assistive robot design requires holistic integration of multimodal physiological rhythms and individual personality differences.},
+}
+
+@misc{panorama_dddac779a55d_b03c03783a061729,
+  title = {Replay-Enhanced Accelerator for Energy-Efficient Continual Learning in Epileptic Seizure Prediction},
+  author = {Shiqi Zhao and Hanwen Lv and Zihan Chen and Changzeng Fu and Xin Song and Jie Yang and Mohamad Sawan},
+  year = {2026},
+  doi = {10.1109/tcasai.2026.3757112},
+  url = {https://doi.org/10.1109/tcasai.2026.3757112},
+  howpublished = {IEEE transactions on circuits and systems for artificial intelligence.},
+  annotation = {中文辅助译名：用于癫痫发作预测的能效持续学习的重放增强加速器},
+  abstract = {With the rapid aging of the global population, long-term intelligent health monitoring for neurological disorders such as epilepsy has become an important research direction in smart healthcare. Recent advances in wearable devices and electroencephalography (EEG) acquisition technologies have enabled real-time prediction of neurological diseases. However, streaming physiological data in real-world environments are highly non-stationary and dynamically distributed, leading to severe concept drift. In addition, pathological events are typically sparse, making conventional offline-trained models difficult to maintain stable long-term performance. Furthermore, online training, parameter updating, and sample replay required by continual learning impose significant challenges on the power, bandwidth, and storage resources of edge devices. To address these challenges, this work proposes a continual learning accelerator architecture for epileptic seizure prediction, enabling energy-efficient collaborative on-chip online training and inference. A replay-enhanced continual learning mechanism with a dual-path weight update architecture is first proposed to dynamically replay high-value pathological event samples, mitigating catastrophic forgetting and inference drift, as measured by accuracy and sensitivity improvements over a no-replay baseline. In addition, a training-compatible adaptive dataflow architecture with dynamic remapping strategies is introduced, reducing DRAM accesses by u},
+}
+
 @misc{panorama_dddac779a55d_a46629408103,
   title = {Personality-guided Public-Private Domain Disentangled Hypergraph-Former Network for Multimodal Depression Detection. Proceedings of the AAAI Conference on Artificial Intelligence},
   author = {傅昌锃},
@@ -153,6 +176,17 @@
   howpublished = {CoRR},
   annotation = {中文辅助译名：重新思考尖峰语言模型中时间编码和非线性计算之间的权衡},
   abstract = {Spiking language models face a tradeoff between representing continuous semantic features over short temporal windows and retaining costly nonlinear attention operations. We introduce Spora, which jointly designs spike encodings and attention operators. Binary temporal weights let $T$ spikes represent compositional values with up to $T$ bits of capacity, compared with $O(\log_2 T)$ bits for spike-count readout. Unipolar Binary Spiking (UBS) uses thresholds and spike-triggered residual decay to produce non-negative integer codes; Bipolar Binary Spiking (BBS) separates sign and magnitude and learns a scale for signed activations. These representations support accumulation-and-shift dot products and integer-exponent mappings in attention. With four time steps, Spora achieves 76.6 average GLUE score and 44.1 CoLA MCC, improving over SpikeLM by 1.2 and 6.2 points, respectively. Extending BBS to six steps raises these scores to 78.2 and 47.4. Conditional-decay analysis, matched-budget activation-quantization comparisons, event-workload statistics, and fixed-point evaluation further characterize the connection between encoding fidelity and computational cost.},
+}
+
+@misc{panorama_dddac779a55d_192d283e6555f903,
+  title = {EDA: Observe, Verify, and Assess for Evidence-Grounded Multimodal Depression Analysis},
+  author = {Changzeng Fu and Ming Shang and Xinyi Zhang and Jiadong Wang and Runhao Zeng and Shiqi Zhao},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.22648},
+  url = {https://arxiv.org/abs/2611.22648},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：EDA：观察、验证与评估基于证据的多模态抑郁分析},
+  abstract = {Existing multimodal depression assessment methods often summarize long recordings into global behavioral descriptions. This leaves the source and decision relevance of individual observations difficult to inspect. We propose EDA, an evidence-grounded framework organized around Observe, Verify, and Assess. In Observe, literature-informed acoustic and visual cues are localized into source-linked Evidence Records with temporal intervals and behavioral measurements. In Verify, frozen multimodal agents examine whether the cited media support each observation. The simplified Support admission policy retains positively verified records and their review grounds. In Assess, statistical descriptors and temporal events support reference-based behavioral comparison, while PHQ-9-guided text analysis provides complementary symptom evidence. Cross-modal disagreement triggers review of the original text before final selection. Experiments on D-Vlog and LMVD evaluate human-referenced cue agreement and downstream assessment utility separately. AI cue annotations achieve 91.02% accuracy against human consensus labels on shared source segments. With a frozen 7B backbone, EDA Support improves F1 over direct prediction by 7.61 and 9.88 percentage points on D-Vlog Leave-Query-Out and LMVD, respectively. These findings support explicit, source-linked behavioral evidence for inspectable multimodal depression assessment.},
 }
 
 @misc{panorama_dddac779a55d_0f50f5de7d0d0da1,

@@ -407,10 +407,10 @@
     "source_url": "https://openalex.org/W7155063060",
     "openalex_id": "https://openalex.org/W7155063060",
     "openalex_author_id": "https://openalex.org/A5085633547",
-    "cited_by_count": 0,
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "cited_by_count": 1,
+    "abstract_en": "Depression detection remains challenging as current systems often rely on active sensing modalities that require explicit participant engagement, thereby limiting ecological validity and introducing social desirability bias. To address this limitation, we propose Tensorformer-MG, a novel multimodal framework that integrates passive gait monitoring with physiological signals for unobtrusive depression assessment. We further introduce MPDD-Gait, a comprehensive dataset that combines 8-channel Inertial Measurement Unit (IMU) gait data, Electroencephalogram (EEG), Electromyography (EMG), and visual pose sequences from 110 participants, annotated with both depression severity labels and personality traits. Our Tensorformer-MG architecture employs hierarchical tensor-based fusion with specialized attention mechanisms to model neurophysiologically motivated relationships between modalities, specifically EEG–EMG neural-muscular coupling and IMU–Visual movement kinematics. To address inter-subject variability, the model incorporates personality-aware fusion via individual difference embeddings. Extensive experiments demonstrate superior performance across different levels of classification granularity, achieving up to a 7.09% F1 improvement over the strongest baseline in 3-class depression detection and a 2.75% gain in 2-class classification. Ablation studies further confirm that personality integration yields additional improvements of up to 6.01% F1, with the strongest enhancements observed in EEG-based interpretation.",
+    "abstract_zh": "抑郁症检测仍然具有挑战性，因为现有系统通常依赖需要参与者主动配合的主动感知方式，从而限制了生态有效性并引入社会期望偏差。为了解决这一局限性，我们提出了Tensorformer-MG，这是一种新型多模态框架，将被动步态监测与生理信号结合，用于无侵入的抑郁症评估。我们进一步引入了MPDD-Gait，这是一个综合数据集，结合了来自110名参与者的8通道惯性测量单元（IMU）步态数据、脑电图（EEG）、肌电图（EMG）以及视觉姿态序列，并标注了抑郁症严重程度标签和人格特征。我们的Tensorformer-MG架构采用...",
+    "abstract_source": "openalex_verified",
     "topics": [
       "情感计算与情绪理解",
       "多模态与大语言模型",
@@ -713,7 +713,7 @@
     "source_url": "https://dblp.org/rec/conf/aaai/LiaoKTHFXLLS26.html",
     "openalex_id": "https://openalex.org/W7138399229",
     "openalex_author_id": "https://openalex.org/A5085633547",
-    "cited_by_count": 3,
+    "cited_by_count": 4,
     "abstract_en": "Existing video-based automatic depression assessment (ADA) approaches frequently achieve video-level depression assessment by aggregating features or predictions of individual frames or equal-length segments within the given video. While their performances have been largely enhanced by recent advanced deep learning models, they typically fail to explicitly consider the varied importance of depression-related behavioural cues across different video segments, i.e., segments within one video may contain behaviours reflecting varying depression status. Underestimating segment-level variations can obscure the detection of facial behaviour cues associated with depression, thereby undermining the accuracy and interpretability of video-based depression detection systems. In this paper, we propose a novel video-based ADA approach that specifically identifies and differentiates video segments that exhibit depression-related facial behaviours across varying temporal durations, providing clear insights into how each segment contributes to the video-level depression prediction. To achieve this, a novel weakly supervised strategy is proposed to compare segment-level behaviours with video-level depression label, enabling the model to assign depression-relevant scores to multiple temporal scale video segments and attend selectively to those most indicative of depressive states. Extensive experiments on the AVEC 2013 and AVEC 2014 face video depression datasets demonstrate the effectiveness of our methods. Our code is provided in the Supplementary Material.",
     "abstract_zh": "现有的基于视频的自动抑郁症评估（ADA）方法经常通过聚合给定视频中各个帧或等长片段的特征或预测来实现视频级抑郁症评估。虽然最近先进的深度学习模型大大提高了他们的表现，但他们通常无法明确考虑不同视频片段中与抑郁相关的行为线索的不同重要性，即一个视频中的片段可能包含反映不同抑郁状态的行为。低估分段水平的变化可能会掩盖与抑郁症相关的面部行为线索的检测，从而破坏基于视频的抑郁症的准确性和可解释性。",
     "abstract_source": "openalex_verified",
@@ -973,6 +973,144 @@
     "primary_category": "脑电基础模型与通用解码"
   },
   {
+    "title": "Multimodal Influences in a Hugging Robot: Contact-Auditory Coupling and Personality Aware Analysis",
+    "title_en": "Multimodal Influences in a Hugging Robot: Contact-Auditory Coupling and Personality Aware Analysis",
+    "title_zh": "拥抱机器人中的多模态影响：接触-听觉耦合与个性感知分析",
+    "year": 2026,
+    "venue": "IEEE Robotics and Automation Letters",
+    "authors": [
+      "田静川",
+      "Xinran Huang",
+      "Zirui Qiu",
+      "Zihan Li",
+      "Songyang Wang",
+      "Ruifeng Zheng",
+      "Shengfan Liu",
+      "Kexin Yan",
+      "Changzeng Fu"
+    ],
+    "doi": "10.1109/lra.2026.3756282",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1109/lra.2026.3756282",
+    "pdf_url": "",
+    "source_url": "https://openalex.org/W7237034593",
+    "abstract_en": "Hugging robots offer significant potential for affective human-robot interaction, but existing designs rarely move beyond single-modality touch control. The joint effects of physical contact, physiological sounds, and user personality on user responses thus remain poorly understood. We developed a multimodal hugging robot and conducted a study with 36 participants to examine the coupled effects of contact actions (static vs. patting) and physiological sound frequencies (low, medium, high). Physiologically, patting significantly reduced the muscle co-contraction index (CCI), promoting muscular relaxation. Medium-frequency sounds approximating resting heart rate significantly induced soothing$\\alpha$waves (compared to low frequencies) and minimized arousal, while low/high frequencies elevated arousal; action and frequency interactively shaped pleasure. Beyond these main effects, Extraversion significantly influenced users' muscle co-contraction and perceived dominance, highlighting the role of individual personality differences in multimodal HRI. These findings underscore that effective socially assistive robot design requires holistic integration of multimodal physiological rhythms and individual personality differences.",
+    "abstract_zh": "拥抱机器人在情感人机交互方面具有显著潜力，但现有设计很少超越单一模态的触觉控制。因此，身体接触、生理声音和用户个性对用户反应的联合影响仍然知之甚少。我们开发了一款多模态拥抱机器人，并对36名参与者进行了研究，以检查接触动作（静止与拍打）和生理声音频率（低、中、高）的耦合效应。在生理上，拍打显著降低了肌肉共收缩指数（CCI），促进了肌肉放松。接近静息心率的中频声音显著诱发了舒缓的α波（与低频相比）并最小化了…",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "多模态与大语言模型"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5085633547，2026-11-27更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "panorama_dddac779a55d_a5baa0df5964dc04",
+    "global_record_id": "a5baa0df5964dc04",
+    "scholar_id": "panorama_dddac779a55d",
+    "scholar_name": "傅昌锃",
+    "scholar_ids": [
+      "panorama_dddac779a55d"
+    ],
+    "scholar_names": [
+      "傅昌锃"
+    ],
+    "source_record_ids": [
+      "panorama_dddac779a55d_a5baa0df5964dc04"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "panorama_dddac779a55d": {
+        "category_id": "eeg_affect",
+        "label": "情感脑电与多模态生理信号",
+        "scholar_name": "傅昌锃",
+        "secondary_tags": [
+          "多模态与大语言模型"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "傅昌锃：情感脑电与多模态生理信号"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "eeg_affect",
+    "primary_category": "情感脑电与多模态生理信号",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
+  },
+  {
+    "title": "Replay-Enhanced Accelerator for Energy-Efficient Continual Learning in Epileptic Seizure Prediction",
+    "title_en": "Replay-Enhanced Accelerator for Energy-Efficient Continual Learning in Epileptic Seizure Prediction",
+    "title_zh": "用于癫痫发作预测的能效持续学习的重放增强加速器",
+    "year": 2026,
+    "venue": "IEEE transactions on circuits and systems for artificial intelligence.",
+    "authors": [
+      "Shiqi Zhao",
+      "Hanwen Lv",
+      "Zihan Chen",
+      "Changzeng Fu",
+      "Xin Song",
+      "Jie Yang",
+      "Mohamad Sawan"
+    ],
+    "doi": "10.1109/tcasai.2026.3757112",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1109/tcasai.2026.3757112",
+    "pdf_url": "",
+    "source_url": "https://openalex.org/W7239890527",
+    "abstract_en": "With the rapid aging of the global population, long-term intelligent health monitoring for neurological disorders such as epilepsy has become an important research direction in smart healthcare. Recent advances in wearable devices and electroencephalography (EEG) acquisition technologies have enabled real-time prediction of neurological diseases. However, streaming physiological data in real-world environments are highly non-stationary and dynamically distributed, leading to severe concept drift. In addition, pathological events are typically sparse, making conventional offline-trained models difficult to maintain stable long-term performance. Furthermore, online training, parameter updating, and sample replay required by continual learning impose significant challenges on the power, bandwidth, and storage resources of edge devices. To address these challenges, this work proposes a continual learning accelerator architecture for epileptic seizure prediction, enabling energy-efficient collaborative on-chip online training and inference. A replay-enhanced continual learning mechanism with a dual-path weight update architecture is first proposed to dynamically replay high-value pathological event samples, mitigating catastrophic forgetting and inference drift, as measured by accuracy and sensitivity improvements over a no-replay baseline. In addition, a training-compatible adaptive dataflow architecture with dynamic remapping strategies is introduced, reducing DRAM accesses by up to 80% compared with a naive layer-by-layer DRAM access baseline. Furthermore, a region-adaptive overwriting mechanism is proposed to decrease on-chip storage requirements by 52.7% compared with an ideal large-on-chip-storage baseline. The proposed accelerator is implemented on a Xilinx Zynq xc7z020 FPGA with a peak operating frequency of 100 MHz. Experimental results on the CHB-MIT dataset show that the accelerator consumes 154 mW at 20 MHz and 0.95 V VCCINT, and achieves up to 97.5% accuracy and 98.7% sensitivity on the most responsive patient subset. Under identical experimental settings, the proposed continual learning strategy improves accuracy and sensitivity by up to 15% and 17% compared with a baseline CNN accelerator without continual learning.",
+    "abstract_zh": "随着全球人口的快速老龄化，对癫痫等神经系统疾病进行长期智能健康监测已成为智能医疗中的一个重要研究方向。可穿戴设备和脑电图（EEG）采集技术的最新进展，使神经疾病的实时预测成为可能。然而，真实环境中的流式生理数据高度非平稳且动态分布，导致严重的概念漂移。此外，病理事件通常稀疏，使得传统的离线训练模型难以维持长期稳定的性能。此外，持续学习所需的在线训练、参数更新和样本重放...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "医学影像与脑疾病诊断"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5085633547，2026-11-27更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "panorama_dddac779a55d_b03c03783a061729",
+    "global_record_id": "b03c03783a061729",
+    "scholar_id": "panorama_dddac779a55d",
+    "scholar_name": "傅昌锃",
+    "scholar_ids": [
+      "panorama_dddac779a55d"
+    ],
+    "scholar_names": [
+      "傅昌锃"
+    ],
+    "source_record_ids": [
+      "panorama_dddac779a55d_b03c03783a061729"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [
+      "https://physionet.org/content/chbmit/1.0.0/"
+    ],
+    "model_urls": [],
+    "scholar_categories": {
+      "panorama_dddac779a55d": {
+        "category_id": "eeg_benchmark",
+        "label": "脑电基准、数据与评测",
+        "scholar_name": "傅昌锃",
+        "secondary_tags": [
+          "医学影像与脑疾病诊断"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "傅昌锃：脑电基准、数据与评测"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "eeg_benchmark",
+    "primary_category": "脑电基准、数据与评测",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
+  },
+  {
     "title": "Personality-guided Public-Private Domain Disentangled Hypergraph-Former Network for Multimodal Depression Detection. Proceedings of the AAAI Conference on Artificial Intelligence",
     "title_en": "Personality-guided Public-Private Domain Disentangled Hypergraph-Former Network for Multimodal Depression Detection. Proceedings of the AAAI Conference on Artificial Intelligence",
     "title_zh": "用于多模态抑郁症检测的个性引导的公私领域解缠结超图形成网络。 AAAI 人工智能会议论文集",
@@ -1124,7 +1262,7 @@
     "primary_categories_by_scholar": [
       "傅昌锃：脑电基准、数据与评测"
     ],
-    "resource_status": "已关联公开代码/数据/模型资源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "eeg_benchmark",
     "primary_category": "脑电基准、数据与评测"
   },
@@ -1190,6 +1328,72 @@
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "category_id": "eeg_benchmark",
     "primary_category": "脑电基准、数据与评测"
+  },
+  {
+    "title": "EDA: Observe, Verify, and Assess for Evidence-Grounded Multimodal Depression Analysis",
+    "title_en": "EDA: Observe, Verify, and Assess for Evidence-Grounded Multimodal Depression Analysis",
+    "title_zh": "EDA：观察、验证与评估基于证据的多模态抑郁分析",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": [
+      "Changzeng Fu",
+      "Ming Shang",
+      "Xinyi Zhang",
+      "Jiadong Wang",
+      "Runhao Zeng",
+      "Shiqi Zhao"
+    ],
+    "doi": "10.48550/arxiv.2611.22648",
+    "dblp_key": "",
+    "paper_url": "https://arxiv.org/abs/2611.22648",
+    "pdf_url": "https://arxiv.org/pdf/2611.22648",
+    "source_url": "https://openalex.org/W7236498031",
+    "abstract_en": "Existing multimodal depression assessment methods often summarize long recordings into global behavioral descriptions. This leaves the source and decision relevance of individual observations difficult to inspect. We propose EDA, an evidence-grounded framework organized around Observe, Verify, and Assess. In Observe, literature-informed acoustic and visual cues are localized into source-linked Evidence Records with temporal intervals and behavioral measurements. In Verify, frozen multimodal agents examine whether the cited media support each observation. The simplified Support admission policy retains positively verified records and their review grounds. In Assess, statistical descriptors and temporal events support reference-based behavioral comparison, while PHQ-9-guided text analysis provides complementary symptom evidence. Cross-modal disagreement triggers review of the original text before final selection. Experiments on D-Vlog and LMVD evaluate human-referenced cue agreement and downstream assessment utility separately. AI cue annotations achieve 91.02% accuracy against human consensus labels on shared source segments. With a frozen 7B backbone, EDA Support improves F1 over direct prediction by 7.61 and 9.88 percentage points on D-Vlog Leave-Query-Out and LMVD, respectively. These findings support explicit, source-linked behavioral evidence for inspectable multimodal depression assessment.",
+    "abstract_zh": "现有的多模态抑郁评估方法通常将长时间的记录总结为整体行为描述。这使得单个观察的来源及其决策相关性难以检查。我们提出了 EDA，一种以证据为基础的框架，围绕观察（Observe）、验证（Verify）和评估（Assess）组织。在观察阶段，根据文献的声学和视觉线索被定位为与源相关的证据记录，包含时间间隔和行为测量。在验证阶段，冻结的多模态代理检查所引用的媒体是否支持每个观察。简化的支持承认策略保留已正向验证的记录及其复审依据。在评估阶段，统计描述符和时间事件支持基于参考的行为…",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "多模态与大语言模型"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5085633547，2026-11-27更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "panorama_dddac779a55d_192d283e6555f903",
+    "global_record_id": "192d283e6555f903",
+    "scholar_id": "panorama_dddac779a55d",
+    "scholar_name": "傅昌锃",
+    "scholar_ids": [
+      "panorama_dddac779a55d"
+    ],
+    "scholar_names": [
+      "傅昌锃"
+    ],
+    "source_record_ids": [
+      "panorama_dddac779a55d_192d283e6555f903"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "panorama_dddac779a55d": {
+        "category_id": "eeg_benchmark",
+        "label": "脑电基准、数据与评测",
+        "scholar_name": "傅昌锃",
+        "secondary_tags": [
+          "多模态与大语言模型"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "傅昌锃：脑电基准、数据与评测"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "eeg_benchmark",
+    "primary_category": "脑电基准、数据与评测",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
   },
   {
     "title": "HAQ-ViT: A hardware-aware post-training quantization for efficient vision transformer inference",
@@ -1440,7 +1644,7 @@
     "source_url": "https://openalex.org/W7225867084",
     "openalex_id": "https://openalex.org/W7225867084",
     "openalex_author_id": "https://openalex.org/A5085633547",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "abstract_en": "Depression is a widespread mental health issue that increasingly affects adolescents globally. Accurate and timely assessment of depression severity is crucial for effective intervention strategies. Although automated depression detection technologies have been widely studied, existing works primarily rely on models derived from single-event datasets. These models fail to account for the variability in individual responses across different contexts and overlook the diverse manifestations of depression among individuals. Furthermore, existing approaches mainly focus on predicting depression scores using scales such as the Beck Depression Inventory (BDI) or the Patient Health Questionnaire-9 (PHQ-9), while often overlooking subjective wellbeing as a complementary dimension of mental health. Additionally, physiological-signal-based studies have predominantly focused on electroencephalogram (EEG) analysis, often disregarding electromyogram (EMG) signals and their interactions with EEG data. To address these limitations, we introduce M3DEP, a multievent, multimodal, and multitask framework for wellbeing-aware mental health assessment based on physiological signals. We develop a dataset comprising 110 participants, capturing four ecological tasks---self-introduction, two text-reading tasks, and walking---together with depression severity, subjective wellbeing, and individual-difference annotations. M3DEP incorporates Big Five trait classification as individual-difference supervision and jointly models frontal EEG and upper-limb EMG as complementary sources of physiological information at the behavioral level. Under a strict subject-independent split, M3DEP achieves an accuracy of 88.89% in PHQ-9-based depression severity classification and 92.54% in GWB-based wellbeing classification. These results indicate the effectiveness of jointly modeling multiple ecological events, complementary physiological modalities, and individual-difference supervision for the concurrent assessment of depression severity and subjective wellbeing. The dataset and accompanying implementation will be made publicly available.",
     "abstract_zh": "抑郁症是一种普遍存在的心理健康问题，对全球青少年的影响越来越大。准确及时地评估抑郁症的严重程度对于有效的干预策略至关重要。尽管自动抑郁症检测技术已得到广泛研究，但现有工作主要依赖于从单事件数据集导出的模型。这些模型无法解释不同背景下个体反应的差异，也忽略了个体抑郁症的不同表现。此外，现有方法主要侧重于使用贝克抑郁量表 (BDI) 或患者健康问卷 9 (PHQ-9) 等量表来预测抑郁评分，而往往忽视主观健康状况……",
     "abstract_source": "openalex_verified",
@@ -1517,7 +1721,7 @@
     "source_url": "https://openalex.org/W7225295032",
     "openalex_id": "https://openalex.org/W7225295032",
     "openalex_author_id": "https://openalex.org/A5077713342",
-    "cited_by_count": 3,
+    "cited_by_count": 5,
     "abstract_en": "Despite growing interest in automated depression detection, existing benchmarks largely rely on conversational modalities, overlooking gait-based psychomotor cues and individual heterogeneity. The MPDD-AVG 2026 Challenge addresses these limitations by combining audio-visual interviews, wearable IMU-based gait sequences, personality and demographic annotations across Young and Elderly cohorts, each comprising 110 participants. We present the official baseline which independently encodes audio, visual, and gait sequences and fuses them with participant-level contextual representations. The benchmark includes three settings, i.e., Audio-Visual with Personality (A-V+P), Audio-Visual-Gait with Personality (A-V-G+P), and Gait with Personality (G+P), for binary/ternary classification, and PHQ-9 regression under a shared evaluation protocol. Results show that gait provides complementary information in several binary-classification settings and that modality effectiveness varies across age groups.",
     "abstract_zh": "尽管人们对自动抑郁症检测越来越感兴趣，但现有的基准在很大程度上依赖于对话方式，忽视了基于步态的精神运动线索和个体异质性。 MPDD-AVG 2026 挑战赛通过结合视听采访、基于可穿戴 IMU 的步态序列、年轻人和老年人群体的个性和人口统计注释来解决这些限制，每个群体由 110 名参与者组成。我们提出了官方基线，该基线独立编码音频、视觉和步态序列，并将它们与参与者级别的上下文表示融合。该基准包括三种设置，即视听个性化（A-V+P）、视听步态个性化（A-V-G+P）和步态个性化（G+...",
     "abstract_source": "openalex_verified",
@@ -1706,7 +1910,7 @@
     "source_url": "https://dblp.org/rec/conf/mm/FuFZKDSSSYZZWSL25.html",
     "openalex_id": "https://openalex.org/W4415537430",
     "openalex_author_id": "https://openalex.org/A5085633547",
-    "cited_by_count": 23,
+    "cited_by_count": 24,
     "abstract_en": "Depression is a widespread mental health issue affecting diverse age groups, with notable prevalence among college students and the elderly. However, existing datasets and detection methods primarily focus on young adults, neglecting the broader age spectrum and individual differences that influence depression manifestation. Current approaches often establish a direct mapping between multimodal data and depression indicators, failing to capture the complexity and diversity of depression across individuals. This challenge includes two tracks based on age-specific subsets: Track 1 uses the MPDD-Elderly dataset for detecting depression in older adults, and Track 2 uses the MPDD-Young dataset for detecting depression in younger participants. The Multimodal Personality-aware Depression Detection (MPDD) Challenge aims to address this gap by incorporating multimodal data alongside individual difference factors. We provide a baseline model that fuses audio and video modalities with individual difference information to detect depression manifestations in diverse populations. This challenge aims to promote the development of more personalized and accurate de pression detection methods, advancing mental health research and fostering inclusive detection systems. More details are available on the official challenge website: https://hacilab.github.io/MPDDChallenge.github.io.",
     "abstract_zh": "抑郁症是影响不同年龄段人群的普遍心理健康问题，其中大学生和老年人的患病率显着。然而，现有的数据集和检测方法主要关注年轻人，忽略了影响抑郁症表现的更广泛的年龄范围和个体差异。目前的方法通常在多模式数据和抑郁指标之间建立直接映射，未能捕捉个体抑郁的复杂性和多样性。该挑战包括基于特定年龄子集的两个轨道：轨道 1 使用 MPDD-Elderly 数据集来检测老年人的抑郁症，轨道 2 使用 MPDD-Young 数据集来检测年轻参与者的抑郁症。那个...",
     "abstract_source": "openalex_verified",
@@ -3015,7 +3219,7 @@
     "source_url": "https://dblp.org/rec/journals/taffco/ZhaoZLSLLWF25.html",
     "openalex_id": "https://openalex.org/W4408610575",
     "openalex_author_id": "https://openalex.org/A5085633547",
-    "cited_by_count": 10,
+    "cited_by_count": 11,
     "abstract_en": "Elderly individuals often suffer from underlying medical conditions, resulting in a significant decline in quality of life and a heightened susceptibility to depression. Presently, AI screening tools based on behavioral indicators offer an objective and effective approach to diagnosing depression. However, current AI depression screening tools are primarily tailored to adolescents and adults, exhibiting shortcomings in their applicability and accuracy for elderly individuals with underlying medical conditions. To address the above issues, first, this paper constructs a depression dataset for elderly people with underlying diseases by using semi-structured interviews. Second, based on cognitive science insights, it is recognized that personality factors significantly influence behavioral expressions and also determine the attitudes of elderly individuals toward current life circumstances/health issues. Therefore, besides annotating depression severity, the Big Five-10 personality scale was utilized to annotate participant personalities. Finally, a late fusion-based multi-task learning framework was proposed, and the effects of introducing gait information and personality annotation on the performance of depression assessment were investigated. The experimental findings affirm the importance of integrating gait information and personality assessment in improving depression detection effectiveness. This study provides valuable foundational resources, as well as beneficial references and insights, for the research on depression in the elderly.",
     "abstract_zh": "老年人经常患有基础疾病，导致生活质量显着下降，并且更容易患抑郁症。目前，基于行为指标的人工智能筛查工具为抑郁症的诊断提供了客观有效的方法。然而，目前的人工智能抑郁症筛查工具主要针对青少年和成年人，对于有基础疾病的老年人来说，其适用性和准确性存在缺陷。针对上述问题，本文首先采用半结构化访谈的方式构建了患有基础疾病的老年人的抑郁数据集。其次，基于认知科学的见解，人们认识到人格...",
     "abstract_source": "openalex_verified",
@@ -3227,7 +3431,7 @@
     "source_url": "https://dblp.org/rec/conf/aaai/WuZLFL0ZZS25.html",
     "openalex_id": "https://openalex.org/W4409346332",
     "openalex_author_id": "https://openalex.org/A5085633547",
-    "cited_by_count": 21,
+    "cited_by_count": 24,
     "abstract_en": "Depression can be reflected by long-term human spatio-temporal facial behaviours. While human face videos recorded in real-world usually have long and variable lengths, existing video-based depression assessment approaches frequently re-sample/down-sample such videos to short and equal-length videos, or split each video into several equal-length segments, where segment-level spatio-temporal facial behaviours are suppressed as a vector-style representations for RNN-based long-term (video-level) modelling. Both strategies lead to crucial information loss and distortion. In this paper, we propose a novel graph-style data structure called Matrixial Graph and an effective Matrixial Graph Neural Network (MGNN) for face video-based depression assessment, which can directly and end-to-end model long-term depression-specific spatio-temporal facial cues from variable-length videos without resampling/splitting videos or suppressing video segments to vectors. Importantly, the nodes in our matrixial graph are capable of including matrices of different shapes, and thus nodes of a matrix graph can directly represent all frame-level 2D facial feature maps (or images themselves) of an entire video regardless of its length. Then, our MGNN is the first GNN that can jointly process matrixial graphs containing varying numbers of nodes, which further learns matrix-style edge features, thereby facilitating to explicit model video-level multi-scale spatio-temporal facial behaviours among matrixial graph nodes for depression assessment. Experiments show that the explicit spatio-temporal modeling on 2D facial feature maps, facilitated by our matrixial graph/MGNN, provided significant benefits, leading our approach to achieve new state-of-the-art performances on AVEC2013 and AVEC2014 datasets with large advantages.",
     "abstract_zh": "抑郁症可以通过人类长期的时空面部行为来反映。虽然现实世界中记录的人脸视频通常具有较长且可变的长度，但现有的基于视频的抑郁症评估方法经常将此类视频重新采样/下采样为短且等长的视频，或将每个视频分割成几个等长的片段，其中片段级时空面部行为被抑制为基于 RNN 的长期（视频级）建模的矢量式表示。这两种策略都会导致重要的信息丢失和扭曲。在本文中，我们提出了一种称为矩阵图的新型图式数据结构和一种用于基于面部视频的抑郁症评估的有效矩阵图神经网络（MGNN）...",
     "abstract_source": "openalex_verified",
@@ -3761,7 +3965,7 @@
     "source_url": "https://dblp.org/rec/conf/icassp/FuSSQZLSYLSZ25.html",
     "openalex_id": "https://openalex.org/W4408354678",
     "openalex_author_id": "https://openalex.org/A5085633547",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "abstract_en": "The prevalence of depression is escalating, especially among youth, which has become a critical mental health concern. Current assessment methods, relying heavily on questionnaires, clinical observations, and AI-driven analyses, are limited by their focus on single-event data, failing to encapsulate the nuanced expressions of depressive symptoms. Moreover, a significant oversight in existing research is the underutilization of electromyogram (EMG) alongside electroencephalogram (EEG) data, which could provide a more holistic view of unconscious body behaviors. Additionally, given the high variability of depression among individuals, traditional analysis models are in urgent need of refinement to accommodate the personality of different individuals. To address these limitations, we propose M3ADD, a novel benchmark for Automatic Depression Detection that employs a Multimodal, Multitask, and Multievent framework. We collected EEG and EMG data from 97 participants across varied events (interview, reading tasks, walking), coupled with standardized questionnaires assessing depression, wellbeing, and personality, enriching our multitask learning approach. Our benchmark recognition algorithm leverages multitask learning, channel and interactive attention mechanisms to synthesize event-specific and modal-specific features, enhancing adaptability to individual differences and improving data utilization efficiency. M3ADD surpasses existing models by achieving 87% accuracy in detecting depression and 95% accuracy in assessing wellbeing, providing a promising avenue for early identification.",
     "abstract_zh": "抑郁症的患病率正在上升，尤其是在青少年中，这已成为一个重要的心理健康问题。目前的评估方法严重依赖问卷、临床观察和人工智能驱动的分析，由于关注单一事件数据而受到限制，无法概括抑郁症状的细微差别。此外，现有研究中的一个重大疏忽是肌电图（EMG）和脑电图（EEG）数据的利用不足，而脑电图（EEG）数据可以提供对无意识身体行为的更全面的了解。此外，鉴于个体之间抑郁症的高度变异性，传统的分析模型急需完善以适应不同个体的个性。",
     "abstract_source": "openalex_verified",

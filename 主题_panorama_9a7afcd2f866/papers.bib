@@ -102,6 +102,7 @@
   url = {https://doi.org/10.1016/J.INFFUS.2026.104301},
   howpublished = {Inf. Fusion},
   annotation = {中文辅助译名：使用疾病信息扩散先验进行诊断忠实的 fMRI-dMRI 合成},
+  abstract = {Magnetic resonance imaging (MRI), especially functional MRI (fMRI) and diffusion MRI (dMRI), is essential for studying neurodegenerative diseases. However, missing modalities pose a major barrier to their clinical use. Although GAN- and diffusion model-based approaches have shown some promise in modality completion, they remain limited in fMRI-dMRI synthesis due to (1) significant BOLD vs. diffusion-weighted signal differences between fMRI and dMRI in time/gradient axis, and (2) inadequate integration of disease-related neuroanatomical patterns during generation. To address these challenges, we propose PDS, introducing two key innovations: (1) a pattern-aware dual-modal 3D diffusion framework for cross-modality learning, and (2) a tissue refinement network integrated with a efficient microstructure refinement to maintain structural fidelity and fine details. Evaluated on OASIS-3, ADNI, and in-house datasets, our method achieves state-of-the-art results, with PSNR/SSIM scores of 29.83 dB/90.84\% for fMRI synthesis (+1.54 dB/+4.12\% over baselines) and 30.00 dB/77.55\% for dMRI synthesis (+1.02 dB/+2.2\%). In clinical validation, the synthesized data show strong diagnostic performance, achieving 67.92\%/66.02\%/64.15\% accuracy (NC vs. MCI vs. AD) in hybrid real-synthetic experiments. Code is available in \hrefhttps://github.com/SXR3015/PDSPDS GitHub Repository},
 }
 
 @misc{panorama_9a7afcd2f866_e64aa8eeea21,
@@ -186,7 +187,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2606.07635},
   url = {https://doi.org/10.48550/ARXIV.2606.07635},
-  howpublished = {CoRR},
+  howpublished = {Inf. Fusion},
   annotation = {中文辅助译名：NeuroAlign：用于 MCI 分析的动态和结构神经影像的分层多模态融合},
   abstract = {Multimodal neuroimaging fusion of functional MRI (fMRI) and diffusion tensor imaging (DTI) provides complementary information for cognitive impairment analysis, but remains challenged by heterogeneous feature spaces and misaligned representations. We propose \textitNeuroAlign, a hierarchical framework for structured multimodal fusion. It introduces (1) \textitDual-Modal Hierarchical Alignment (DMHA), which models multi-scale dynamic connectivity and aligns dynamic-static and functional-structural embeddings; and (2) \textitDual-Domain Hierarchical Interaction (DDHI), which enables fine-grained modulation and global interaction between connectivity- and region-level features. To support feature-level inspection, we design \textitSynergistic Activation Mapping (SAM), a gradient-free, marker-oriented attribution method for DFC, SFC, ALFF, and FA. Evaluated on GUTCM, ADNI, and OASIS under five-fold validation, NeuroAlign achieves competitive MCI/SCD detection and preliminary cross-dataset transferability. Attribution analyses reveal modality-specific and partially consistent brain patterns, providing model-derived evidence for multimodal representation analysis.},
 }
@@ -392,7 +393,7 @@
   year = {2025},
   doi = {10.48550/arxiv.2501.08139},
   url = {https://arxiv.org/abs/2501.08139},
-  howpublished = {CoRR},
+  howpublished = {ICASSP},
   annotation = {中文辅助译名：EEG-ReMinD：通过自监督状态重建预训练的黎曼动力学增强神经退行性脑电解码},
   abstract = {The development of EEG decoding algorithms confronts challenges such as data sparsity, subject variability, and the need for precise annotations, all of which are vital for advancing brain-computer interfaces and enhancing the diagnosis of diseases. To address these issues, we propose a novel two-stage approach named Self-Supervised State Reconstruction-Primed Riemannian Dynamics (EEG-ReMinD), which mitigates reliance on supervised learning and integrates inherent geometric features. This approach efficiently handles EEG data corruptions and reduces the dependency on labels. EEG-ReMinD utilizes self-supervised and geometric learning techniques, along with an attention mechanism, to analyze the temporal dynamics of EEG features within the framework of Riemannian geometry, referred to as Riemannian dynamics. Comparative analyses on both intact and corrupted datasets from two different neurodegenerative disorders underscore the enhanced performance of EEG-ReMinD.},
 }
@@ -447,7 +448,7 @@
   year = {2025},
   doi = {10.48550/arxiv.2502.10994},
   url = {https://arxiv.org/abs/2502.10994},
-  howpublished = {CoRR},
+  howpublished = {ICASSP},
   annotation = {中文辅助译名：SSVEP-BiMA：利用原生与对称—反对称成分的双焦点掩蔽注意力实现鲁棒SSVEP解码},
   abstract = {Brain-computer interface (BCI) based on steady- state visual evoked potentials (SSVEP) is a popular paradigm for its simplicity and high information transfer rate (ITR). Accurate and fast SSVEP decoding is crucial for reliable BCI performance. However, conventional decoding methods demand longer time windows, and deep learning models typically require subject-specific fine-tuning, leaving challenges in achieving optimal performance in cross-subject settings. This paper proposed a biofocal masking attention-based method (SSVEP-BiMA) that synergistically leverages the native and symmetric-antisymmetric components for decoding SSVEP. By utilizing multiple signal representations, the network is able to integrate features from a wider range of sample perspectives, leading to more generalized and comprehensive feature learning, which enhances both prediction accuracy and robustness. We performed experiments on two public datasets, and the results demonstrate that our proposed method surpasses baseline approaches in both accuracy and ITR. We believe that this work will contribute to the development of more efficient SSVEP-based BCI systems.},
 }
@@ -685,7 +686,7 @@
   year = {2024},
   doi = {10.48550/arxiv.2410.14971},
   url = {https://arxiv.org/abs/2410.14971},
-  howpublished = {CoRR},
+  howpublished = {ACL (Findings)},
   annotation = {中文辅助译名：BrainECHO：通过向量量化频谱重建进行语义脑信号解码以增强Whisper文本生成},
   abstract = {Current EEG/MEG-to-text decoding systems suffer from three key limitations: (1) reliance on teacher-forcing methods, which compromises robustness during inference, (2) sensitivity to session-specific noise, hindering generalization across subjects, and (3) misalignment between brain signals and linguistic representations due to pre-trained language model overdominance.To overcome these challenges, we propose BrainECHO (Brain signal decoding via vEctor-quantized speCtrogram reconstruction for WHisper-enhanced text generatiOn), a multi-stage framework that employs decoupled representation learning to achieve state-ofthe-art performance on both EEG and MEG datasets.Specifically, BrainECHO consists of three stages: (1) Discrete autoencoding, which transforms continuous Mel spectrograms into a finite set of high-quality discrete representations for subsequent stages.(2) Frozen alignment, where brain signal embeddings are mapped to corresponding Mel spectrogram embeddings in a frozen latent space, effectively filtering session-specific noise through vectorquantized reconstruction, yielding a 3.65% improvement in BLEU-4 score.(3) Constrained decoding fine-tuning, which leverages the pretrained Whisper model for audio-to-text translation, balancing signal adaptation with knowledge preservation, and achieving 74%-89% decoding BLEU scores without excessive reliance on teacher forcing.BrainECHO demonstrates robustness across sentence, session, and subject-independent conditions, passing},
 }

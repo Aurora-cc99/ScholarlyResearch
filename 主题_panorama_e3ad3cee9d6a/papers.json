@@ -457,7 +457,7 @@
     "source_url": "https://openalex.org/W7129598290",
     "openalex_id": "https://openalex.org/W7129598290",
     "openalex_author_id": "https://openalex.org/A5101640516",
-    "cited_by_count": 15,
+    "cited_by_count": 16,
     "abstract_en": "Large language models (LLMs) have demonstrated remarkable capabilities in complex reasoning tasks, yet they often suffer from hallucinations and lack reliable factual grounding. Meanwhile, knowledge graphs (KGs) provide structured factual knowledge, but lack the flexible reasoning abilities of LLMs. In this paper, we present Reason-Align-Respond (RAR), a novel framework that systematically integrates LLM reasoning with knowledge graphs for knowledge graph question answering (KGQA). Our approach consists of three key components: a Reasoner that generates human-like natural language reasoning chains, an Aligner that maps these chains to valid KG paths, and a Responser that synthesizes the final answer. We formulate this process as a latent variable mixture model and optimize it using the Expectation-Maximization algorithm, which iteratively refines the reasoning chains and knowledge paths. Extensive experiments on multiple benchmarks demonstrate the effectiveness of RAR, achieving state-of-the-art performance with Hit scores of 93.3% and 91.0% on WebQSP and CWQ respectively. Human evaluation confirms that RAR generates high-quality, interpretable reasoning chains well-aligned with KG paths while maintaining computational efficiency during inference.",
     "abstract_zh": "大型语言模型（LLM）在复杂的推理任务中表现出了卓越的能力，但它们经常出现幻觉并且缺乏可靠的事实基础。同时，知识图谱（KG）提供结构化的事实知识，但缺乏大语言模型灵活的推理能力。在本文中，我们提出了 Reason-Align-Respond (RAR)，这是一种新颖的框架，系统地将 LLM 推理与知识图谱集成以实现知识图问答 (KGQA)。我们的方法由三个关键组件组成：一个生成类人自然语言推理链的 Reasoner、一个将这些链映射到有效 KG 路径的 Aligner，以及一个综合最终答案的 Responser。我们将此过程表述为潜在价值...",
     "abstract_source": "openalex_verified",
@@ -685,7 +685,7 @@
     "source_url": "https://openalex.org/W4406890243",
     "openalex_id": "https://openalex.org/W4406890243",
     "openalex_author_id": "https://openalex.org/A5035534911",
-    "cited_by_count": 9,
+    "cited_by_count": 11,
     "abstract_en": "Recent advances in multimodal depression recognition for clinical interviews (MDRC) have demonstrated the potential of AI systems by integrating textual, acoustic, and facial cues. However, existing methods pay limited attention to interpretability, thereby constraining reproducibility and clinician review. To address this, we introduce Explain-MDRC, an explainable MDRC framework that mirrors clinical workflows by generating structured symptom summaries from text and integrating them with nonverbal cues for recognition. Specifically, we construct Explain-DAIC, a dataset based on DAIC-WOZ and enriched with PHQ-8-aligned summary annotations, providing a foundation for developing models with built-in interpretability. We further propose PhqCML, a model that combines PHQ-8-aligned symptom summarization with PHQ-aware contrastive learning and summary-informed multimodal fusion. Automated metrics and expert evaluations show that Explain-MDRC improves recognition performance and provides more interpretable, clinician-readable intermediate evidence, suggesting a promising direction for transparent AI-assisted depression recognition research.",
     "abstract_zh": "临床访谈多模式抑郁症识别 (MDRC) 的最新进展证明了人工智能系统通过整合文本、声音和面部线索的潜力。然而，现有方法对可解释性的关注有限，从而限制了可重复性和临床医生的审查。为了解决这个问题，我们引入了Explain-MDRC，这是一个可解释的MDRC框架，它通过从文本生成结构化症状摘要并将其与非语言线索集成以进行识别来反映临床工作流程。具体来说，我们构建了Explain-DAIC，这是一个基于 DAIC-WOZ 的数据集，并富含 PHQ-8 对齐的摘要注释，为开发具有内置可解释性的模型提供了基础。我们进一步提出 PhqCML...",
     "abstract_source": "openalex_verified",
@@ -1102,7 +1102,7 @@
     "primary_categories_by_scholar": [
       "夏睿：脑电基准、数据与评测"
     ],
-    "resource_status": "已关联公开代码/数据/模型资源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "eeg_benchmark",
     "primary_category": "脑电基准、数据与评测"
   },
@@ -1125,7 +1125,7 @@
     "openalex_id": "https://openalex.org/W4412888509",
     "openalex_author_id": "https://openalex.org/A5101640516",
     "cited_by_count": 12,
-    "abstract_en": "As large language models continue to scale up, knowledge editing techniques that modify models' internal knowledge without full retraining have gained significant attention.MEMIT, a prominent batch editing algorithm, stands out for its capability to perform mass knowledge modifications.However, we uncover that MEMIT's editing efficacy significantly deteriorates when processing batches containing multiple edits sharing the same subject.Our analysis reveals this stems from MEMIT's key value modeling framework: identical keys (derived from the shared subject) are forced to represent different values (corresponding to different knowledge), resulting in update conflicts during editing.Addressing this issue, we propose MEMIT-Merge, an enhanced approach that merges value computation processes for facts sharing the same subject, effectively resolving the performance degradation in samesubject batch editing scenarios.Experimental results demonstrate that when MEMIT's edit success rate drops to around 50% at larger batch sizes, MEMIT-Merge maintains a success rate exceeding 90%, showcasing remarkable robustness to subject entity collisions.The code is available at https://github.com/NUSTM/ MEMIT-Merge.",
+    "abstract_en": "As large language models (LLMs) continue to scale up, knowledge editing techniques that modify models’ internal knowledge without full retraining have gained significant attention. MEMIT, a prominent batch editing algorithm, stands out for its capability to perform mass knowledge modifications. However, we uncovers a critical limitation that MEMIT’s editing efficacy significantly deteriorates when processing batches containing multiple edits sharing the same subject. Our analysis reveals the root cause lies in MEMIT’s key-value modeling framework: when multiple facts with the same subject in a batch are modeled through MEMIT’s key-value mechanism, identical keys (derived from the shared subject) are forced to represent different values (corresponding to distinct knowledge), resulting in update conflicts during editing. Addressing this issue, we propose MEMIT-Merge, an enhanced approach that merges value computation processes for facts sharing the same subject, effectively resolving the performance degradation in same-subject batch editing scenarios. Experimental results demonstrate that at a batch size of 5, while the original MEMIT’s success rate drops to 46%, MEMIT-Merge maintains a 98% editing success rate, showcasing remarkable robustness to subject entity collisions.",
     "abstract_zh": "随着大型语言模型规模的不断扩大，无需完全重新训练即可修改模型内部知识的知识编辑技术受到了极大的关注。MEMIT是一种著名的批量编辑算法，因其执行大规模知识修改的能力而脱颖而出。然而，我们发现，当处理包含共享同一主题的多个编辑的批次时，MEMIT的编辑效率显着恶化。我们的分析表明，这源于MEMIT的键值建模框架：相同的键（源自共享主题）被迫表示不同的值（对应于不同的知识），导致编辑过程中出现更新冲突。为了解决这个问题，我们提出了 MEMIT-Merge，一个增强的应用程序...",
     "abstract_source": "openalex_verified",
     "topics": [
