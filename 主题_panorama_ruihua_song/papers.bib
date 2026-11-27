@@ -30,6 +30,28 @@
   abstract = {Generating unified audio that naturally integrates speech and sounds from free-form text prompts remains challenging. For example, the prompt ``A fast drum roll ends with a cymbal crash, after which a man shouts: `Come on!'.'' describes several events that should appear in order and form a coherent recording rather than independent tracks that lack coherent temporal and semantic interactions. Current methods broadly follow two paradigms: pipeline methods couple separate text-to-sound and text-to-speech models, while unified models rely on a single generator that still requires structured, multi-field prompt inputs. Both paradigms require upstream prompt decomposition or rewriting, limiting free-form flexibility and risking cascading errors. To enable direct generation from free-form prompts within a single model, we introduce PlanAudio, an end-to-end framework that maps unconstrained free-form text to unified audio without intermediate prompt preprocessing. To address the challenges of direct free-form generation, PlanAudio integrates latent planning into a single autoregressive framework, predicting continuous audio layout before acoustic token synthesis. We construct a large-scale training corpus and introduce Free-Form Unified Audio Generation Benchmark (FUAG) for evaluation, both spanning speech, sound, and joint speech-and-sound generation. Experiments show that a single PlanAudio outperforms existing pipeline and unified baselines on speech-and-sound generation, while r},
 }
 
+@misc{xun_chen_ustc_6a825c8881eddfbe,
+  title = {Personalized Federated Learning With Mixture of Experts for EEG-Based Seizure Prediction},
+  author = {Yunfeng Zhao and Chang Li and Yuanguo Wang and Rencheng Song and Xiang Liu and Ruobing Qian and Xun Chen},
+  year = {2026},
+  doi = {10.1109/jiot.2026.3732497},
+  url = {https://doi.org/10.1109/jiot.2026.3732497},
+  howpublished = {IEEE Internet of Things Journal},
+  annotation = {中文辅助译名：混合专家的个性化联合学习，用于基于脑电图的癫痫发作预测},
+  abstract = {Federated learning (FL) has advanced in predicting epileptic seizures using electroencephalogram (EEG) data. However, the inherent variability among patients poses challenges for existing prediction methods, which struggle to maintain robust performance in heterogeneous client environments. To address this issue, we propose a novel framework called personalized federated learning with mixture of experts for EEG-based seizure prediction (PFL-MoE-ESP). Under the personalized federated learning paradigm, model parameters are decoupled into globally shared components (the gating network and shared expert) and locally private components (the routed experts). We split the parameters and adopt a personalized server aggregation strategy. This approach supports collaborative learning of general knowledge from multiple patients’ data and enhances model personalization for individual patients. We introduce a dynamic gating mixture of experts (DG-MoE) model as the core network of PFL-MoE-ESP. Unlike traditional mixture of experts (MoE) with a static gating mechanism, our model incorporates a dynamic gating mechanism driven by multi-head self-attention and a heterogeneous pool of expert networks. Through this adaptive and fine-grained routing mechanism, our model effectively captures the distinct spatiotemporal dynamics unique to each patient, thereby not only enhancing the model’s robustness to individual adaptability but also boosting prediction accuracy. Extensive evaluations on two pu},
+}
+
+@misc{xun_chen_ustc_53365517ec293644,
+  title = {An open-set learning framework for EEG-based sleep stage classification},
+  author = {Qiunan Feng and Chang Li and Hu Peng and Heyuan Qiao and Rencheng Song and Xun Chen},
+  year = {2026},
+  doi = {10.1088/1741-2552/aea59e},
+  url = {https://doi.org/10.1088/1741-2552/aea59e},
+  howpublished = {Journal of Neural Engineering},
+  annotation = {中文辅助译名：基于脑电图的睡眠阶段分类的开放式学习框架},
+  abstract = {Objective. Existing sleep stage classification methods generally rely on a closed set assumption. They assume all sleep categories are predefined, which overlooks unknown sleep patterns encountered in real world electroencephalogram (EEG) analysis. This study overcomes this constraint by identifying both known and unknown sleep stages. Approach. We developed a two stage open set learning framework for EEG sleep staging. First, an adaptive Gaussian method models each known category to compute Gaussian scores, utilizing class specific quantile adaptive thresholds to separate known from unknown samples. Second, we integrate a trainable decision boundary OpenMax (TDBOM) module. TDBOM optimizes decision boundaries during training to suppress samples with large boundary deviations, while calibrating normal samples to yield reliable probability estimates. Main results. Evaluated on three public EEG datasets, our framework accurately classifies known sleep stages and reliably detects unknown categories, significantly boosting open-set recognition performance. Significance. This work provides a practical and robust solution for EEG-based sleep stage classification under open-set conditions, facilitating more reliable sleep analysis and supporting potential applications in real-world clinical monitoring and sleep disorder assessment.},
+}
+
 @misc{panorama_ruihua_song_76f29ff208fd07c2,
   title = {A Mixture-of-Experts Framework Based on Depth Images for Text to Video Storyboard Task},
   author = {Xu Gu and Feiyue Ni and Ruihua Song},
@@ -38,6 +60,28 @@
   url = {https://doi.org/10.1007/978-981-95-5740-0_33},
   howpublished = {Lecture notes in computer science},
   annotation = {中文辅助译名：基于深度图像的文本转视频故事板任务的专家混合框架},
+}
+
+@misc{panorama_ruihua_song_74e58832781824e7,
+  title = {Dynamic uncertainty evaluation of axial displacement of optical scanning coordinate measuring machine based on neural network},
+  author = {Yinye Ding and Wenhao Chen and Zeyu Yang and Rencheng Song and Jin Zhang and Weishi Li and Haojie Xia},
+  year = {2026},
+  doi = {10.1088/1361-6501/ae9977},
+  url = {https://doi.org/10.1088/1361-6501/ae9977},
+  howpublished = {Measurement Science and Technology},
+  annotation = {中文辅助译名：基于神经网络的光学扫描坐标测量机轴向位移动态不确定性评估},
+  abstract = {The inner-surface geometry of high-aspect-ratio microholes critically influences the cooling performance of turbine blades in aero-engines. Optical scanning coordinate measuring machines are widely used to inspect such microholes owing to their non-contact operation and high measurement efficiency. During scanning, the axial displacement along the hole axis functions as a key intermediate quantity for three-dimensional reconstruction. However, this displacement is influenced by servo tracking errors, microvibrations, and thermal drift, resulting in pronounced time-dependent behavior and dynamic uncertainty that conventional static uncertainty evaluation frameworks, such as the Guide to the Expression of Uncertainty in Measurement, fail to capture adequately. To overcome this limitation, this paper proposes an image-sequence-based method for the dynamic uncertainty evaluation of axial displacement. Convolutional neural networks are used to obtain image features, while reference-frame-conditioned relative features and a gated recurrent unit are employed to model the temporal evolution of displacement. A heteroscedastic Gaussian regression framework is introduced to jointly estimate the displacement mean and its dynamic uncertainty, with Monte Carlo dropout applied to quantify predictive uncertainty. The proposed method operates without requiring additional hardware modifications and provides a reliable axial displacement prior for microhole point cloud registration and subseque},
+}
+
+@misc{panorama_ruihua_song_15400f5b572c8730,
+  title = {Video-based cardiopulmonary coupling measurement: A feasibility study},
+  author = {Yiqun Gao and Juan Cheng and Chang Li and Rencheng Song},
+  year = {2026},
+  doi = {10.1016/j.ish.2025.12.001},
+  url = {https://doi.org/10.1016/j.ish.2025.12.001},
+  howpublished = {Intelligent Sports and Health},
+  annotation = {中文辅助译名：基于视频的心肺耦合测量：可行性研究},
+  abstract = {Cardiopulmonary coupling (CPC) analysis quantifies the synchronization between heart rate variability and respiratory signals to reveal cardiopulmonary interactions, playing an important role in clinical diagnosis and health management. However, traditional CPC methods rely on contact-based sensors, which have the disadvantages of low comfort, limited applicability, and infection risks. To address these limitations, this study proposes a video-based remote CPC measurement method. The approach first identifies and segments facial and thoracoabdominal regions of interest and then fuses multiregional signals to enhance the quality of noncontact cardiopulmonary signals. A continuous wavelet transform (CWT)-based CPC analysis is subsequently employed to improve the time-frequency resolution of the nonstationary physiological signals. Experiments were conducted on a self-collected and publicly available long-term video dataset known as LTHRV. The results show that the video-based CWT-CPC method is highly consistent with contact-based measurements. In both the normal breathing scenario and the apnoea scenario, most Pearson’s correlation coefficients for CPC frequency-domain metrics exceeded 0.6, demonstrating their robustness under varying respiratory conditions. This study confirms the feasibility of video-based CPC measurement and effectively expands the application scope of noncontact physiological monitoring.},
 }
 
 @misc{panorama_ruihua_song_ee566eab6dcfbc98,
@@ -49,6 +93,17 @@
   howpublished = {IEEE Trans. Multim.},
   annotation = {中文辅助译名：具有增强时频表示的基于视频的瞬时心率测量},
   abstract = {Remote photoplethysmography (rPPG) for heart rate (HR) measurement based on facial videos has recently attracted increasing attention. However, most existing methods focus on average heart rate (AHR) over a period rather than instantaneous heart rate (IHR), which better reflects physical and mental states. To address this issue, we propose a novel rPPG-based method for measuring IHR values from facial videos. Our method employs the wavelet synchrosqueezed transform (WSST) to generate time-frequency representations (TFRs) of chrominance (CHROM) signals from multiple facial regions of interest (ROIs), synchronously reflecting the IHR during a video segment. Furthermore, the TransUNet is introduced to refine these TFR images, enhancing the ridge line information related to IHRs. Comprehensive comparisons and ablation studies on four public datasets (UBFC-rPPG, PURE, UBFC-Phys, and MMPD) reveal that our WSST-UNet method achieves superior performance over several typical rPPG methods, achieving mean absolute errors (MAE) of 2.34 beats per minute (bpm), 1.29 bpm, 5.03 bpm, and 6.58 bpm, respectively. The proposed method offers a promising solution for practical application in video-based IHR measurements.},
+}
+
+@misc{panorama_ruihua_song_f52718a913150b45,
+  title = {Uncertainty-Guided Evidential Deep Learning Schemes in Full-Wave Inverse Scattering Problems},
+  author = {Tingyu Li and Rencheng Song and Xiuzhu Ye},
+  year = {2026},
+  doi = {10.1109/iccem68495.2026.11629025},
+  url = {https://doi.org/10.1109/iccem68495.2026.11629025},
+  howpublished = {IEEE International Conference on Computational Electromagnetics},
+  annotation = {中文辅助译名：全波反散射问题中不确定性引导的证据式深度学习方案},
+  abstract = {This article proposes Uncertainty-Guided Evidential Deep Learning (UGEDLS) for robust electromagnetic inverse scattering reconstruction and uncertainty estimation. We address the limitation of the standard evidential deep learning scheme (EDLS), where models tend to excessively inflate uncertainty for samples with high nonlinearity to minimize loss rather than improving prediction accuracy. UGEDLS mitigates this by penalizing unreasonable uncertainty inflation, forcing the model to focus on accurate mean reconstruction. Extensive experiments on numerical and experimental data demonstrate that UGEDLS outperforms EDLS for highly nonlinear samples in reconstruction accuracy and generalization ability, offering interpretable uncertainty estimates that effectively highlight prediction errors, particularly at scatterer boundaries.},
 }
 
 @misc{panorama_ruihua_song_f1e4d39d2f66d671,
@@ -106,6 +161,39 @@
   abstract = {Emotion recognition from facial videos enables non-contact inference of human emotional states. Although facial expressions are widely used cues, they cannot fully reflect intrinsic affective states. Remote photoplethysmography (rPPG) provides complementary physiological information, but it is highly susceptible to noise and inter-subject variability, limiting generalization to unseen individuals. Existing multimodal methods combine facial and rPPG features, yet their fusion strategies often disrupt pretrained facial representations and lack explicit mechanisms to suppress subject-specific variations. To address these issues, we propose a subject-invariant cross-modal prompt-tuning framework for video-based emotion recognition. Specifically, rPPG waveforms are transformed into noise-robust time-frequency representations (TFRs), from which modality-complementary prompts are generated to modulate facial tokens within a frozen Vision Transformer (ViT). This design enables effective cross-modal interaction while preserving the generalizable facial representations learned by the pretrained backbone. In addition, we introduce a decoupled shared-specific adapter (DSSA) into each ViT layer to explicitly separate subject-shared and subject-specific components, thereby improving cross-subject generalization. Experiments on the MAHNOB-HCI and DEAP benchmarks demonstrate that the proposed method consistently outperforms strong baselines in both recognition accuracy and generalization abi},
 }
 
+@misc{panorama_ruihua_song_2a7aa9896eb70881,
+  title = {Physics-Driven Electromagnetic Inverse Scattering With Limited-Aperture Measurements},
+  author = {Kuiwen Xu and Yuxin Zhang and Rencheng Song and Shasha Hou and Min Tan and Haogang Wang and Yulong Zhou and Zhi Quan and Wenjun Li},
+  year = {2026},
+  doi = {10.1109/tmtt.2026.3697734},
+  url = {https://doi.org/10.1109/tmtt.2026.3697734},
+  howpublished = {IEEE Transactions on Microwave Theory and Techniques},
+  annotation = {中文辅助译名：物理驱动的有限孔径测量电磁反散射},
+  abstract = {Electromagnetic inverse scattering problems (ISPs) in engineering applications are typically constructed based on limited-aperture measurement data, which further exacerbates the inherent nonlinearity and ill-posedness. To alleviate these issues, this article proposes a novel inverse scattering network architecture, the limited aperture network (LA-Net), which can be flexibly applied to arbitrary apertures (90°–360°) without retraining. The proposed LA-Net integrates two core operators, the wavelet coefficient learning operator (WCLO) and the induced current reconstruction operator (ICRO). Specifically, WCLO is defined as a wavelet-compressed module that compresses the input deterministic current components dimension from 2N$\times 2$N to N$\times $N. This operator significantly reduced computational burden. ICRO is an unrolling-network module to predict the final accurate induced current from a preliminary restored induced current by WCLO. Finally, a physics-informed loss function is used to constrain the model. The dataset contains scatterers illuminated by varying numbers of antennas, while the network could independently process data from a single incidence. This architecture enables the proposed LA-Net to handle arbitrarily limited apertures without requiring additional training. Under the joint constraints of WCLO and ICRO with multiphysics loss functions, the unrolling network is capable of reconstructing high-quality images of scatterers even with a small random numbe},
+}
+
+@misc{panorama_ruihua_song_b19e255ec087f036,
+  title = {A Hybrid Convolutional, Mamba and Spiking Neural Network Architecture Search for Seizure Prediction},
+  author = {Bo Yu and Chang Li and Rencheng Song and Xiang Liu and Ruobing Qian and Xun Chen},
+  year = {2026},
+  doi = {10.34133/cbsystems.0689},
+  url = {https://doi.org/10.34133/cbsystems.0689},
+  howpublished = {Cyborg and Bionic Systems},
+  annotation = {中文辅助译名：用于癫痫预测的混合卷积、Mamba 和脉冲神经网络架构搜索},
+  abstract = {In recent years, deep learning technology has played an increasingly important role in seizure prediction based on electroencephalogram signals. However, the performance of deep learning algorithms is often highly dependent on the design of their neural network architectures; the process of manually designing neural network architectures is usually very time-consuming and resource-intensive. In addition, different types of networks have distinct advantages, and how to automatically hybridize these networks to design an effective network for seizure prediction remains a substantial challenge. To address this issue, this paper proposes a hybrid convolutional, Mamba, and spiking neural network architecture search framework (CMS-NAS) based on a multiobjective evolutionary algorithm for seizure prediction, which can automatically design a lightweight network capable of comprehensively extracting electroencephalogram features. By simulating the natural selection mechanism, CMS-NAS iteratively evolves candidate networks through populations and uses a multiobjective scoring function to simultaneously optimize the model's prediction accuracy and model size. Extensive experiments are conducted on 2 public datasets and a private dataset, and the experimental results show that the network model searched by the CMS-NAS algorithm achieves competitive performance in seizure prediction.},
+}
+
+@misc{panorama_ruihua_song_d650cddcef9b277d,
+  title = {A post-training quantization framework for EEG-based sleep stage classification},
+  author = {Yu Wang and Chang Li and Rencheng Song and Yuanguo Wang and Feng Wan and Xun Chen},
+  year = {2026},
+  doi = {10.1088/1741-2552/aec592},
+  url = {https://doi.org/10.1088/1741-2552/aec592},
+  howpublished = {Journal of Neural Engineering},
+  annotation = {中文辅助译名：用于基于 EEG 的睡眠阶段分类的训练后量化框架},
+  abstract = {OBJECTIVE: Sleep classification models play a crucial role in assessing sleep quality. Although the classification performance of these models has continuously improved in recent years, significant accuracy degradation is commonly observed when quantizing and deploying them on edge devices with limited memory and computational resources. APPROACH: To address this challenge, we propose a posttraining quantization framework for EEG-based sleep stage classification. Specifically, we first identify convolutional and linear layers within the model, then compute layerwise sensitivities based on each layer's input. We dynamically adjust the threshold for each layer based on its sensitivity, using this threshold to detect abnormal weights causing excessive quantization error in that layer. To ensure quantization accuracy, we preserve these abnormal weights at their original precision while compressing the remaining weights to 4 bits. After quantizing each layer, we employ dynamic low-rank compensation to correct quantization errors and further enhance accuracy, addressing information loss during quantization. MAIN RESULTS: Experiments on the Sleep-EDF-20, Sleep-EDF-78 and SHHS datasets demonstrate that our method achieves near-lossless compression: the accuracy of the vast majority of sleep classification models drops by less than 1%, while reducing model size by nearly 8 times. SIGNIFICANCE: This work provides the first general framework for post-training quantization of sleep class},
+}
+
 @misc{panorama_ruihua_song_c20474dc7a89a5bf,
   title = {Can Computation from Earlier Problems Help LLMs Solve New Ones?},
   author = {Jipei He and Wenhui Tan and Xiaoyi Yu and Enver Sangineto and Fiorenzo Parascandolo and Rita Cucchiara and Ruihua Song},
@@ -114,7 +202,7 @@
   url = {https://arxiv.org/abs/2609.39394},
   howpublished = {arXiv (Cornell University)},
   annotation = {中文辅助译名：早期问题的计算可以帮助大语言模型解决新问题吗？},
-  abstract = {Large language models often solve independent problems in the same conversation. Can computation from earlier problems help them solve new ones? To answer this question, we first conduct preliminary experiments showing that retained history can raise or lower later-turn accuracy, even within the same domain. To understand these effects, we use controlled replay to isolate internal state changes specific to each problem-history pairing. Across different histories, these changes preserve similar relationships among current problems. To improve reasoning under retained history, we introduce STAIR (Stale-Token Attention for Inter-query Reuse). STAIR captures keys and values from earlier response generation in a fixed bank. It learns to redirect current queries when they read this bank during prompt processing. The base model remains frozen; only 12,288 parameters are trained. Across three Qwen models and four benchmarks, STAIR improves average later-turn accuracy by up to 11.67 percentage points over the unmodified model with history.},
+  abstract = {Large language models often solve independent problems in the same conversation. Can computation from earlier problems help them solve new ones? Preliminary experiments show that retained history can raise or lower later-turn accuracy, even within the same domain. To trace this effect, we hold each problem fixed and vary its preceding history. The resulting changes in the model's internal states contain a recurring, problem-dependent component. To improve reasoning with retained history, we introduce STAIR (Stale-Token Attention for Inter-query Reuse). It captures attention keys and values from earlier response generation in a read-only bank. STAIR learns to reflect current query vectors to redirect attention over this bank during prompt processing. The backbone and stored entries remain fixed; only 12,288 parameters are trained. Across three Qwen models and four reasoning benchmarks, STAIR improves average later-turn accuracy by up to 11.67 percentage points over the unmodified model with history. The math-trained Qwen3.5-9B controller also improves code generation on HumanEval+ without further training.},
 }
 
 @misc{panorama_ruihua_song_4a2c486e98a3bb46,
@@ -147,7 +235,7 @@
   url = {https://doi.org/10.18653/v1/2026.acl-long.647},
   howpublished = {Proceedings of the conference - Association for Computational Linguistics. Meeting},
   annotation = {中文辅助译名：DPWriter：创意写作的多样化规划分支强化学习},
-  abstract = {Qian Cao, Yahui Liu, Wei Bi, Yi Zhao, Ruihua Song, Xiting Wang, Ruiming Tang, Guorui Zhou, Han Li. Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2026.},
+  abstract = {Reinforcement learning (RL)-based enhancement of large language models (LLMs) often leads to reduced output diversity, undermining their utility in open-ended tasks like creative writing. Current methods lack explicit mechanisms for guiding diverse exploration and instead prioritize optimization efficiency and performance over diversity. This paper proposes an RL framework structured around a semi-structured long Chain-of-Thought (CoT), in which the generation process is decomposed into explicitly planned intermediate steps. We introduce a Diverse Planning Branching method that strategically introduces divergence at the planning phase based on diversity variation, alongside a group-aware diversity reward to encourage distinct trajectories. Experimental results on creative writing benchmarks demonstrate that our approach significantly improves output diversity without compromising generation quality, consistently outperforming existing baselines.},
 }
 
 @misc{panorama_ruihua_song_916cb5cf5d080690,
@@ -190,6 +278,17 @@
   url = {https://doi.org/10.1007/978-3-032-37624-4_30},
   howpublished = {Lecture notes in computer science},
   annotation = {中文辅助译名：Meric：通过表示空间锚定进行多模式音乐生成和检索的统一框架},
+}
+
+@misc{panorama_ruihua_song_6aa8bdddb403d1cc,
+  title = {MoHA: Model-Conditioned Harness Adaptation for Long-Video Agents},
+  author = {J. Chao and Wenhui Tan and Hang Su and Qiuyu Tian and Tanxiao Li and Bingzi Zhang and Zequn Liu and Ruihua Song and Yingce Xia},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.27646},
+  url = {https://arxiv.org/abs/2611.27646},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：MoHA：面向长视频智能体的模型条件化安全带适应},
+  abstract = {Long-video understanding increasingly relies on agentic systems that actively acquire evidence rather than process fixed video representations. Their execution harnesses must coordinate language-level planning with video-level observation and evidence acquisition, yet are typically fixed across model stacks. We therefore introduce MoHA, a framework for model-conditioned harness adaptation that adapts a common initial execution harness to the specific planner and observer models it hosts. MoHA treats the harness itself as a model-conditioned optimization object: under the same task distribution and initialization, different planner-observer stacks can benefit from different executable harnesses. Starting from a common initial harness, MoHA analyzes failed calibration traces to diagnose model-harness mismatches and adapts both planner-side reasoning support, such as overview, memory, and verification, and observer-side capability assignments, including OCR and ASR specialists. After structural adaptation, MoHA separately calibrates observer execution configurations for the hosted model stack. Across three frozen planner stacks, MoHA improves Video-MME Full accuracy by 6.2-27.1 percentage points and Video-Holmes accuracy by 3.1-20.1 points over the fixed initial harness. Cross-model transfer further shows that the adapted harnesses generalize only partially to other models, highlighting the harness as a model-conditioned optimization layer for long-video understanding. Code is a},
 }
 
 @misc{panorama_ruihua_song_d7d71916dfed37a9,
@@ -258,6 +357,16 @@
   abstract = {Recent progress in multi-modal large language models (MLLMs) has significantly advanced video understanding. However, their performance on long-form videos remains limited by computational constraints and suboptimal frame selection. We present Think-ClipSample (TCS), a training-free framework that enhances long video understanding through two key components: (i) Multi-Query Reasoning, which generates multiple queries to capture complementary aspects of the question and video; and (ii) Clip-level Slow-Fast Sampling, which adaptively balances dense local details and sparse global context. Extensive experiments on MLVU, LongVideoBench, and VideoMME demonstrate that TCS consistently improves performance across different MLLMs, boosting up to 6.9% accuracy, and is capable of achieving comparable accuracy with 50% fewer inference time cost, highlighting both efficiency and efficacy of TCS on long video understanding.},
 }
 
+@misc{panorama_ruihua_song_402bdb18e6cdc057,
+  title = {TruKT-Seg: A Trustworthy Knowledge Transfer Framework for Semi-Supervised Industrial Defect Segmentation under Low-Annotation Regimes},
+  author = {Pan Jiang and Rencheng Song and Liwei Zhang and Hongsen Xiong and Huangan Xu and Liang Huang and Haojie Xia and Jin Zhang},
+  year = {2026},
+  doi = {10.2139/ssrn.6875178},
+  url = {https://doi.org/10.2139/ssrn.6875178},
+  howpublished = {SSRN Electronic Journal},
+  annotation = {中文辅助译名：TruKT-Seg：用于低标注条件下半监督工业缺陷分割的可信知识迁移框架},
+}
+
 @misc{panorama_ruihua_song_1b03528017ae6dea,
   title = {Think Silently, Think Fast: Dynamic Latent Compression of LLM Reasoning Chains},
   author = {Wenhui Tan and Jiaze Li and Jianzhong Ju and Zhenbo Luo and Ruihua Song and Jian Luan},
@@ -312,6 +421,38 @@
   annotation = {中文辅助译名：基于视频的心率估计，具有频谱图信号质量排名和融合},
 }
 
+@misc{panorama_ruihua_song_4ad4b1044eb1bb94,
+  title = {A traceable uncertainty propagation framework for multi-frame super-resolution reconstruction based on subpixel displacement sequences},
+  author = {Wenhao Chen and Yinye Ding and Qiang Wu and Minghui Duan and Jin Zhang and Rencheng Song and Haojie Xia},
+  year = {2025},
+  doi = {10.1016/j.optlastec.2025.114293},
+  url = {https://doi.org/10.1016/j.optlastec.2025.114293},
+  howpublished = {Optics & Laser Technology},
+  annotation = {中文辅助译名：基于亚像素位移序列的多帧超分辨率重建可追踪不确定性传播框架},
+}
+
+@misc{panorama_ruihua_song_9379d855ad28931f,
+  title = {Uncertainty Quantification and Calibration in Full-Wave Inverse Scattering Problems With Evidential Neural Networks},
+  author = {Tingyu Li and Rencheng Song and Xiuzhu Ye},
+  year = {2025},
+  doi = {10.1109/tmtt.2025.3555256},
+  url = {https://doi.org/10.1109/tmtt.2025.3555256},
+  howpublished = {IEEE Transactions on Microwave Theory and Techniques},
+  annotation = {中文辅助译名：基于证据神经网络的全波逆散射问题中的不确定性量化与校准},
+  abstract = {Recently, deep learning-based solvers for inverse scattering problems (ISPs) have been continuously developed. The ill-posedness and nonlinear nature of ISPs make deep learning-based ISP solvers sensitive to input data and prone to generalization issues, thus necessitating uncertainty quantification (UQ) and calibration. Conventional methods for UQ and calibration of deep learning-based ISP solvers primarily include deep ensemble and dropout-based methods based on Bayesian neural networks (BNNs). However, these methods require extra steps to generate multiple predictions for estimating model uncertainty. In addition, these BNN-based methods are sensitive to prior selection and may yield unsatisfactory calibration performance. This article proposes an evidential deep learning scheme (EDLS) to solve ISPs and obtain pixelwise and better-calibrated uncertainty estimates with lower computational cost. To evaluate the performance of uncertainty calibration, we use calibration curves to assess the consistency between expected and observed confidence levels. Comparative experiments with deep ensemble and Monte Carlo dropout (MC-Dropout) demonstrate that EDLS exhibits advantages in reconstruction accuracy and uncertainty calibration quality, providing uncertainty estimates that are most consistent with prediction errors. EDLS offers a real time, calibrated, and scalable approach for obtaining ISP reconstruction results and reliable uncertainty estimates.},
+}
+
+@misc{panorama_ruihua_song_b9e0a784e8c4f3a3,
+  title = {Motion-Robust Remote Photoplethysmography With Time–Frequency Wiener Filtering},
+  author = {Jincheng Bian and Juan Cheng and Chang Li and Hailin Shi and Xuezhi Yang and Rencheng Song},
+  year = {2025},
+  doi = {10.1109/jsen.2025.3626364},
+  url = {https://doi.org/10.1109/jsen.2025.3626364},
+  howpublished = {IEEE Sensors Journal},
+  annotation = {中文辅助译名：具有时间-频率维纳滤波的抗运动远程光电容积描记},
+  abstract = {Remote photoplethysmography (rPPG) has attracted widespread attention due to its convenience in non-contact physio-logical monitoring. However, motion artifacts pose significant challenges to its accuracy and reliability in real-world applications. This paper proposes a time-frequency Wiener filtering method that uses motion trajectories as noise references. By leveraging the strong correlation between the original video-based blood volume pulse (BVP) signals and motion artifacts in the time-frequency domain, the proposed method effectively suppresses motion interference in rPPG measurements. Specifically, the facial region is divided into multiple regions of interest (ROIs), and the raw pulse signals along with motion trajectories are extracted from each ROI. These signals are then transformed into a high-resolution time-frequency representation using the wavelet synchrosqueezed transform (WSST). Exploiting the temporal, spectral, and spatial characteristics of rPPG signals, the Wiener filter performs instantaneous denoising to remove motion noise in real-time while preserving the quality of the BVP signal. Finally, the quasi-periodicity of the heart rate is utilized to identify pulsatile information in the time-frequency spectrum. To validate the effectiveness of the proposed method, experiments were conducted on the public ECG-Fitness dataset and a newly collected BSIPL-motion dataset. The results demonstrate that the proposed method outperforms existing approaches, effect},
+}
+
 @misc{panorama_ruihua_song_9c939fcf0dbbe67c,
   title = {Understanding the Roles of Visual Modality in Multimodal Dialogue: An Empirical Study},
   author = {Qian Cao and Ruihua Song and Xu Chen},
@@ -320,6 +461,17 @@
   url = {https://doi.org/10.1007/978-981-96-2071-5_20},
   howpublished = {Lecture notes in computer science},
   annotation = {中文辅助译名：了解视觉模态在多模态对话中的作用：实证研究},
+}
+
+@misc{panorama_ruihua_song_2dd1c098993eb273,
+  title = {Physics-Inspired Quantitative Computational Imaging Utilizing Sensors with Constrained Apertures},
+  author = {Yuxin Zhang and Kuiwen Xu and Rencheng Song},
+  year = {2025},
+  doi = {10.23919/piers-fall62445.2025.11394523},
+  url = {https://doi.org/10.23919/piers-fall62445.2025.11394523},
+  howpublished = {Photonics & Electromagnetics Research Symposium - Fall (PIERS-Fall)},
+  annotation = {中文辅助译名：利用受限光阑传感器的物理启发定量计算成像},
+  abstract = {Electromagnetic inverse scattering problems (ISPs) under limited-aperture conditions pose significant challenges due to data incompleteness and increased nonlinearity. This paper proposes Limited Aperture Network (LA-NET), a novel network for electromagnetic ISPs with limited-aperture data (90°-360°). Without retraining, LA-NET predicts permittivity, scattered field, and induced current using wavelet-compressed inputs and a physics-informed unrolling mechanism. By reducing input dimensionality and incorporating physical priors, it lowers computational cost and improves reconstruction quality. Numerical and experimental results show that LA-NET outperforms existing methods in adaptability and robustness across varying apertures.},
 }
 
 @misc{panorama_ruihua_song_2d564047d0ecc218,
@@ -342,6 +494,17 @@
   howpublished = {arXiv (Cornell University)},
   annotation = {中文辅助译名：使用视频中的部分级可靠数据生成稳健的运动},
   abstract = {Extracting human motion from large-scale web videos offers a scalable solution to the data scarcity issue in character animation. However, some human parts in many video frames cannot be seen due to off-screen captures or occlusions. It brings a dilemma: discarding the data missing any part limits scale and diversity, while retaining it compromises data quality and model performance. To address this problem, we propose leveraging credible part-level data extracted from videos to enhance motion generation via a robust part-aware masked autoregression model. First, we decompose a human body into five parts and detect the parts clearly seen in a video frame as "credible". Second, the credible parts are encoded into latent tokens by our proposed part-aware variational autoencoder. Third, we propose a robust part-level masked generation model to predict masked credible parts, while ignoring those noisy parts. In addition, we contribute K700-M, a challenging new benchmark comprising approximately 200k real-world motion sequences, for evaluation. Experimental results indicate that our method successfully outperforms baselines on both clean and noisy datasets in terms of motion quality, semantic consistency and diversity. Project page: https://boyuaner.github.io/ropar-main/},
+}
+
+@misc{panorama_ruihua_song_2c30ffb290091211,
+  title = {Noise-resilient heart rate detection in automotive environments using orthogonal projection},
+  author = {Chong Ren and Xuezhi Yang and Rencheng Song and Xuenan Liu and Xilong Yang},
+  year = {2025},
+  doi = {10.1117/12.3070611},
+  url = {https://doi.org/10.1117/12.3070611},
+  howpublished = {International Conference on Image, Signal Processing and Pattern Recognition (ISPP)},
+  annotation = {中文辅助译名：使用正交投影在汽车环境中实现抗噪心率检测},
+  abstract = {This paper addresses the challenges of heart rate (HR) measurement using remote photoplethysmography (rPPG) in automotive driving environments, where rapid lighting changes, head movements, and vehicle vibrations introduce significant noise interference. We propose a novel pulse extraction method based on coordinate delay transformation, which applies time-delay processing to each region of interest (ROI) signal, generating a multi-channel ROI signal set. Signal decomposition is then utilized to separate pulse and noise components, and an orthogonal projection is employed to remove noise interference from the rPPG signal. The proposed method is validated on a self-collected dataset and compared with three state-of-the-art near-infrared rPPG algorithms. Experimental results demonstrate that the proposed approach excels in HR detection in driving environments, effectively handling noise disturbances and providing long-term, stable HR measurements.},
 }
 
 @misc{panorama_ruihua_song_5c2c5485a4b42da3,
@@ -388,15 +551,36 @@
   abstract = {This paper addresses a promising yet underexplored task, Image-to-Sounding-Video (I2SV) generation, which animates a static image and generates synchronized sound simultaneously. Despite advances in video and audio generation models, challenges remain to develop a unified model for generating naturally sounding videos. In this work, we propose a novel approach that leverages two separate pretrained diffusion models and makes vision and audio influence each other during generation based on the Diffusion Transformer (DiT) architecture. First, the individual video and audio pretrained generation models are decomposed into input, output, and expert sub-modules. We propose using a unified joint DiT block to integrate the expert sub-modules to effectively model the interaction between the two modalities, resulting in high-quality I2SV generation. Then, we introduce a joint classifier-free guidance technique to boost the performance during joint generation. Finally, we conduct extensive experiments on three popular benchmark datasets, and in both objective and subjective evaluation our method surpass all the baseline methods in almost all metrics. Case studies show our generated sounding videos are high quality and synchronized between video and audio.},
 }
 
+@misc{panorama_ruihua_song_00adeee89a0e7d55,
+  title = {Physics-Informed Evidential Network: A General Framework for Uncertainty Evaluation in Nonlinear Dynamic Measurement Systems},
+  author = {Wenhao Chen and Yinye Ding and Rencheng Song and Chengliang Pan and Huining Zhao and Hongli Li and Haojie Xia},
+  year = {2025},
+  doi = {10.1109/tim.2025.3643072},
+  url = {https://doi.org/10.1109/tim.2025.3643072},
+  howpublished = {IEEE Transactions on Instrumentation and Measurement},
+  annotation = {中文辅助译名：物理启发的证据网络：非线性动态测量系统中不确定性评估的一般框架},
+  abstract = {The application of dynamic systems in modern industrial measurement is becoming increasingly prevalent, making the credibility analysis of their measurement results critically important. However, current uncertainty evaluation methods face significant challenges when dealing with nonlinear systems. To address this challenge, we propose a Physics-informed Evidential Network (PIENet) framework. This approach integrates governing differential equations with measurement data to impose physical constraints and guide the modeling of unknown system components, thereby enhancing predictive accuracy and robustness. It further introduces deep evidential regression and combines the uncertainty-aware loss function with physical constraints to enhance the model calibration capability and enable efficient quantification of prediction uncertainty. We further validate our proposed method on experimental datasets of nonlinear dynamic systems, and the results demonstrate that the method effectively models system dynamics and provides reliable uncertainty predictions, even in the presence of missing variables in the system equations. This approach makes a significant contribution to the use of deep learning for evaluating uncertainty in dynamic systems, which is crucial for enhancing the reliability of measurements.},
+}
+
 @misc{panorama_ruihua_song_0a616877c6b7e1e5,
   title = {Think-Then-React: Towards Unconstrained Human Action-to-Reaction Generation},
   author = {Tan, Wenhui and Boyuan Li and Jin, Chuhao and Wenbing Huang and Wang, Xiting and Ruihua Song},
   year = {2025},
   doi = {10.48550/arxiv.2503.16451},
   url = {http://arxiv.org/abs/2503.16451},
-  howpublished = {arXiv (Cornell University)},
+  howpublished = {International Conference on Learning Representations},
   annotation = {中文辅助译名：先思考后反应：实现不受约束的人类行动到反应的生成},
   abstract = {Modeling human-like action-to-reaction generation has significant real-world applications, like human-robot interaction and games. Despite recent advancements in single-person motion generation, it is still challenging to well handle action-to-reaction generation, due to the difficulty of directly predicting reaction from action sequence without prompts, and the absence of a unified representation that effectively encodes multi-person motion. To address these challenges, we introduce Think-Then-React (TTR), a large language-model-based framework designed to generate human-like reactions. First, with our fine-grained multimodal training strategy, TTR is capable to unify two processes during inference: a thinking process that explicitly infers action intentions and reasons corresponding reaction description, which serve as semantic prompts, and a reacting process that predicts reactions based on input action and the inferred semantic prompts. Second, to effectively represent multi-person motion in language models, we propose a unified motion tokenizer by decoupling egocentric pose and absolute space features, which effectively represents action and reaction motion with same encoding. Extensive experiments demonstrate that TTR outperforms existing baselines, achieving significant improvements in evaluation metrics, such as reducing FID from 3.988 to 1.942.},
+}
+
+@misc{panorama_ruihua_song_dae3a2660686be4f,
+  title = {Measurement uncertainty evaluation with small samples: A review and prospect},
+  author = {Haojie Xia and Yinye Ding and Wenhao Chen and Jin Zhang and Hongli Li and Huining Zhao and Rencheng Song},
+  year = {2025},
+  doi = {10.1016/j.measurement.2025.119031},
+  url = {https://doi.org/10.1016/j.measurement.2025.119031},
+  howpublished = {Measurement},
+  annotation = {中文辅助译名：小样本的测量不确定性评价：综述与展望},
 }
 
 @misc{panorama_ruihua_song_285f2ab19f7616eb,
@@ -450,6 +634,17 @@
   abstract = {The task of Visual Text-to-Speech (VisualTTS), also known as video dubbing, aims to generate speech synchronized with the lip movements in an input video, in additional to being consistent with the content of input text and cloning the timbre of a reference speech. Existing VisualTTS models typically adopt lightweight architectures and design specialized modules to achieve the above goals respectively, yet the speech quality is not satisfied due to the model capacity and the limited data in VisualTTS. Recently, speech large language models (SpeechLLM) show the robust ability to generate high-quality speech. But few work has been done to well leverage temporal cues from video input in generating lip-synchronized speech. To generate both high-quality and lip-synchronized speech in VisualTTS tasks, we propose a novel Visual Speech Language Model called VSpeechLM based upon a SpeechLLM. To capture the synchronization relationship between text and video, we propose a text-video aligner. It first learns fine-grained alignment between phonemes and lip movements, and then outputs an expanded phoneme sequence containing lip-synchronization cues. Next, our proposed SpeechLLM based decoders take the expanded phoneme sequence as input and learns to generate lip-synchronized speech. Extensive experiments demonstrate that our VSpeechLM significantly outperforms previous VisualTTS methods in terms of overall quality, speaker similarity, and synchronization metrics.},
 }
 
+@misc{panorama_ruihua_song_9fcab1fcef576c38,
+  title = {Meta-Learning-Assisted Untrained Neural Network for Electromagnetic Inverse Scattering Problems},
+  author = {Qian Huang and Chang Li and Xiuzhu Ye and Kuiwen Xu and Rencheng Song},
+  year = {2025},
+  doi = {10.1109/tap.2025.3539938},
+  url = {https://doi.org/10.1109/tap.2025.3539938},
+  howpublished = {IEEE Transactions on Antennas and Propagation},
+  annotation = {中文辅助译名：元学习辅助的未训练神经网络用于电磁逆散射问题},
+  abstract = {Untrained neural network (UNN) has shown promising potential for solving inverse scattering problems (ISPs) with high flexibility and no need of training data. However, iterative optimization of UNN model parameters is time-consuming, and its reconstruction quality also strongly depends on the loss constraints that guide the optimization. In this article, a meta-learning strategy is introduced to obtain proper model parameter initialization, which can accelerate the convergence of an untrained deep unrolling network of subspace optimization, called SOM-Net. The untrained SOM-Net (uSOM-Net) equipped with the meta-learned initialization is referred to as Meta-uSOM. In addition, an edge-preserving total variation (EPTV) loss is introduced to enhance the reconstruction of Meta-uSOM by protecting edges from oversmoothness in conventional TV loss. The superiority of the proposed method is validated on both synthetic and experimental data, which demonstrate a significant improvement in the convergence and reconstruction quality of existing UNNs.},
+}
+
 @misc{panorama_ruihua_song_ba4fc5c43260f7f5,
   title = {Transferring Foundation Models for Generalizable Robotic Manipulation},
   author = {Jiange Yang and Wenhui Tan and Chuhao Jin and Keling Yao and Bei Liu and Jianlong Fu and Ruihua Song and Gangshan Wu and Limin Wang},
@@ -491,6 +686,7 @@
   url = {https://doi.org/10.21437/interspeech.2025-776},
   howpublished = {Interspeech (USB)},
   annotation = {中文辅助译名：GALAXY：用于多模态学习的大规模开放域数据集},
+  abstract = {Humans naturally use multimodal information, with vision, speech, and text working together to understand the world and solve problems. For artificial intelligence to achieve human-level capability, it must process multimodal information in a similar manner. However, there is a lack of large-scale open-domain datasets that support all three modalities—vision, speech, and text—with high-quality speech transcriptions. To address this gap, we introduce GALAXY, a large-scale, open-domain dataset designed for multimodal learning, containing 8,270 hours of videos, speech, and transcriptions across 16 diverse domains. We describe the data creation pipeline and provide detailed statistics and analyses of the dataset. Using multimodal speech recognition as a case study, we validate GALAXY’s effectiveness and evaluate baseline models’ performance across different data volumes and domains. The results highlight GALAXY’s potential as a valuable resource for advancing multimodal understanding.},
 }
 
 @misc{panorama_ruihua_song_0417aab21a210607,

@@ -40,6 +40,17 @@
   abstract = {In the field of Disorders of Consciousness (DoC), traditional diagnostic methods often struggle with high misdiagnosis rates and lack the sensitivity needed to discern subtle emotional responses, necessitating more accurate and comprehensive assessment tools. Current emotion recognition techniques, primarily using single-modality data such as electroencephalography (EEG) or facial expressions, fail to capture the complex interplay of emotional states in patients with DoC, leading to incomplete assessments. To address these challenges, this study proposes a novel multimodal fusion framework that integrates heterogeneous EEG and micro-expression data through an innovative spatio-temporal attention mechanism. This approach significantly enhances the detection and classification of emotional states by leveraging differential entropy features from EEG and temporal features from micro-expressions, fused using deep learning techniques. The proposed method not only achieves mainstream models in terms of accuracy but also demonstrates potential for broad application in medical diagnostics, providing a basis for more personalized patient care and opening avenues for future research in clinical practice settings. We found that two patients had significantly better indicators than the others, indicating better brain activity levels and outcomes in these two patients, which is also consistent with the clinical results one month after the experiment. By effectively merging data from multip},
 }
 
+@misc{panorama_jiahui_pan_c1afc23fb1dcbce3,
+  title = {Semantically Guided Cross-Subject EEG Emotion Recognition with Pretrained Language Model},
+  author = {Zhuliang Yu and Hao Chen and Quanlin Chen and Chunjin Ye and Zhikai Lin and Wei Gao and Jiahui Pan},
+  year = {2026},
+  doi = {10.1145/3767308.3835156},
+  url = {https://doi.org/10.1145/3767308.3835156},
+  howpublished = {ACM International Conference on Multimedia (ACM MM)},
+  annotation = {中文辅助译名：基于语义引导的跨受试者 EEG 情绪识别与预训练语言模型},
+  abstract = {EEG emotion recognition typically follows the standard signal-to-label paradigm. It maps EEG signals to discrete labels via feature engineering and machine learning, yet neglects the rich semantic information inherent in the task. This purely data-driven approach easily overfits to subject-specific physiological patterns, severely degrading its generalization on new subjects. Here, we propose a Semantically Guided Domain Adaptation (SGDA) method for cross-subject EEG emotion recognition. Specifically, SGDA projects non-stationary EEG features into an emotional semantic space, leveraging the discriminative power of structured linguistic embeddings to enhance class separability. To construct this unified space, a pretrained language model is utilized to extract linguistic embeddings from emotion text labels, which serve as invariant semantic prototypes to guide cross-domain feature alignment. Moreover, to facilitate robust inference, an adaptive distribution-aware feature fusion strategy dynamically aggregates multi-source knowledge based on the distances between target samples and source centroids. Extensive experiments on five benchmarks demonstrate that SGDA achieves state-of-the-art performance in cross-subject scenarios. The source code is publicly available at https://github.com/EDH777/SGDA.},
+}
+
 @misc{panorama_jiahui_pan_ca905e7e599ce915,
   title = {Watch Where You Move: Region-Aware Dynamic Aggregation and Excitation for Gait Recognition},
   author = {Binyuan Huang and Yongdong Luo and Xianda Guo and Xiawu Zheng and Zheng Zhu and Jiahui Pan and Chengju Zhou},
@@ -116,6 +127,17 @@
   abstract = {Accurate assessment of patients with disorders of consciousness (DoC) remains a major clinical challenge due to the limitations of behavior-based evaluations and task-dependent neurophysiological paradigms. Whole-night polysomnography (PSG), a passive and noninvasive monitoring tool, offers unique potential for revealing residual brain function during sleep. In this study, we propose a temporal-dynamic feature extraction and aggregation framework for PSG analysis to enable machine learning-based diagnosis and prognosis in DoC patients. Whole-night EEG/EOG signals were segmented into non-overlapping 30-second epochs, from which time-domain, spectral, and nonlinear complexity features were extracted. To obtain a unified and compact representation of variable-length feature sequences, two aggregation strategies were applied: stage- wise averaging based on sleep staging and clustering-based grouping via unsupervised learning. A two-stage feature selection pipeline further reduced dimensionality while preserving discriminative power and interpretability. Classifiers trained on the aggregated features achieved strong performance in distinguishing minimally conscious state (MCS) from vegetative state (VS), with AUC values exceeding 0.84, and demonstrated robust predictive ability for long-term recovery outcomes (AUC=0.79). These findings highlight the diagnostic and prognostic value of whole-night PSG and support the development of fully automated, task-free assessment tools for DoC},
 }
 
+@misc{panorama_lina_qiu_4230cfbfefa6f8b0,
+  title = {Multi-Source Domain Generalized Person Re-Identification with Dualstyle Augmentation and Dynamic Memory Classifier},
+  author = {Lewei He and Kaiyong Zhang and Biranchi Panda and Lina Qiu and Quanyu Dai and Jiahui Pan},
+  year = {2026},
+  doi = {10.1109/icassp55912.2026.11461549},
+  url = {https://doi.org/10.1109/icassp55912.2026.11461549},
+  howpublished = {IEEE International Conference on Acoustics Speech and Signal Processing},
+  annotation = {中文辅助译名：使用双重增强和动态记忆分类器的多源域广义行人重识别},
+  abstract = {Person re-identification (ReID) is a critical task in computer vision, aiming at identifying the same individuals across various, non-overlapping camera views. Traditional ReID approaches, predominantly based on supervised methods, face significant performance decreases when applied across different domains due to different camera views. To address this challenge, we propose DualStyle, a novel approach that integrates two style enhancement techniques to preserve the integrity of images while boosting the model’s generalization capabilities. Furthermore, we propose a dynamic memory classifier, which combines a temporal-adaptive memory update (TAMU) module and a class-specific loss, to refine the non-parametric classifier with better adaptation to inter-domain variations. Extensive experiments validate that our method significantly elevates the model’s ability to generalize across unseen domains, achieving state-of-the-art performance on several major ReID datasets with the mAP increased by 0.9% to 4.3% and the Rank-1 increased by 1.0% to 7.8%.},
+}
+
 @misc{panorama_jiahui_pan_16ace4ff0969ebe4,
   title = {Think Faster Than Words: Efficient LLM Chain-of-Thought Reasoning via Dynamic Shortcut Decoding},
   author = {Fan Liu and Yanhao Wang and Min Zhang and Zhikang Chen and Zeyuan Li and Lewei He and Jiahui Pan},
@@ -176,6 +198,7 @@
   url = {https://doi.org/10.1109/icassp55912.2026.11462781},
   howpublished = {IEEE International Conference on Acoustics Speech and Signal Processing},
   annotation = {中文辅助译名：用于跨主体脑电情感识别的多维特征融合和多级域适应网络},
+  abstract = {Electroencephalogram (EEG)-based emotion recognition has emerged as a crucial technique in affective computing, providing an objective measure of emotions. However, inter-subject variability in EEG data distribution causes substantial domain shifts, severely limiting model generalization across subjects. To address this challenge, we propose M2Net, a novel network that integrates multi-dimensional feature fusion and multi-level domain adaptation for cross-subject EEG emotion recognition. M2Net employs a multi-branch parallel architecture to extract spatial, temporal, and frequency features, which are then adaptively fused via a cross-attention mechanism to form robust, domain-invariant representations. Furthermore, a hierarchical adversarial alignment module is introduced to simultaneously adapt both global marginal and class-aware conditional distributions. For precise conditional alignment, we design a dual-standard pseudo-labeling strategy combining confidence and feature-center proximity to generate reliable supervisory signals. Experiments on SEED and SEED-IV show that M2Net achieves state-of-the-art accuracies of 95.56%±3.81% and 87.38%±7.62%. Source code is available at: https://github.com/xiechuwen1/M-2Net.},
 }
 
 @misc{panorama_jiahui_pan_01c53729fe9c,
@@ -200,6 +223,17 @@
   abstract = {Motor imagery (MI) is a widely used cognitive paradigm in brain-computer interface (BCI) systems, where accurate and efficient MI decoding is essential for real-time human-machine interaction. However, the non-stationary nature and pronounced inter-subject variability of electroencephalography (EEG) signals pose significant challenges to reliable decoding. To address these issues, we propose a multi-scale attention-based reconstruction fusion network (MSARFNet) for MI-EEG decoding. The proposed framework employs parallel multi-scale convolutional branches to extract discriminative spatio-temporal features at different temporal resolutions. An attention-based reconstruction fusion module is then introduced to selectively diminish non-dominant information while promoting effective interaction among multi-scale features. Furthermore, local-global temporal encoding strategy is designed to enhance transient MI-related responses through local temporal context aggregation and subsequently capture long-range temporal dependencies via global temporal modeling. Subject-dependent experiments conducted on the BCI Competition IV 2a and 2b datasets demonstrate that MSARFNet achieves average classification accuracies of 84.64% and 87.96%, respectively, outperforming several state-of-the-art methods. These results indicate that MSARFNet provides an effective and robust solution for EEG-based MI decoding.},
 }
 
+@misc{panorama_jiahui_pan_cfa77836a1bfd80c,
+  title = {Incentivizing Multimodal Reasoning in Large Models for Direct Robot Manipulation},
+  author = {Weiliang Tang and Dong Jing and Jiahui Pan and Zhiwu Lu and Yun‐Hui Liu and Li Erran Li and Mingyu Ding and Chi‐Wing Fu},
+  year = {2026},
+  doi = {10.1109/iros61738.2026.11776607},
+  url = {https://doi.org/10.1109/iros61738.2026.11776607},
+  howpublished = {IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+  annotation = {中文辅助译名：在大型模型中激励多模态推理以实现直接机器人操作},
+  abstract = {Recent Large Multimodal Models (LMMs) have demonstrated remarkable reasoning capabilities, especially in solving complex mathematical problems and realizing accurate spatial perception. Our key insight is that these emerging abilities can naturally extend to robotic manipulation by enabling LMMs to directly infer the next goal (e.g. target gripper poses) in language via reasoning, rather than relying on a separate action head. However, this paradigm meets two main challenges: i) How to make LMMs understand the spatial action space, and ii) How to fully exploit the reasoning capacity of LMMs in solving these tasks. To tackle the former challenge, we propose a novel task formulation, which inputs the current states of object parts and the gripper, and reformulates rotation by a new axis representation instead of traditional Euler angles. This representation is more compatible with spatial reasoning and easier to interpret within a unified language space. For the latter challenge, we design a pipeline to utilize cutting-edge LMMs to generate a small but high-quality reasoning dataset of multi-round dialogues that successfully solve manipulation tasks for supervised fine-tuning. Then, we perform reinforcement learning by trial-and-error interactions in simulation to further enhance the model’s reasoning abilities for robotic manipulation. Our resulting reasoning model built upon a 7B backbone, named ReasonManip, demonstrates three notable advantages driven by its system-2 level r},
+}
+
 @misc{panorama_jiahui_pan_e9cd0107018ed249,
   title = {Dynamic knowledge graphs for bidirectional causal reasoning in traditional Chinese medicine diagnosis},
   author = {Hao Fu and Wei Yao and Delin Zhang and Zhibin Du and Jiahui Pan},
@@ -210,6 +244,28 @@
   annotation = {中文辅助译名：中医诊断中双向因果推理的动态知识图},
 }
 
+@misc{panorama_jiahui_pan_81947269ab9f662f,
+  title = {Geometric Constraints as General Interfaces for Robot Manipulation},
+  author = {Weiliang Tang and Jiahui Pan and Yunhui Liu and Masayoshi Tomizuka and Li Erran Li and Chi‐Wing Fu and Mingyu Ding},
+  year = {2026},
+  doi = {10.1109/iros61738.2026.11776412},
+  url = {https://doi.org/10.1109/iros61738.2026.11776412},
+  howpublished = {IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+  annotation = {中文辅助译名：作为机器人操作通用接口的几何约束},
+  abstract = {We present GeoManip, a framework to enable generalist robots to leverage essential geometric constraints derived from object-part relations for robot manipulation. For example, cutting a carrot typically requires the knife’s blade to be perpendicular to the carrot’s medial axis. By capturing geometric constraints through symbolic language representations and translating them into low-level actions, GeoManip bridges the gap between natural language and robotic execution, boosting the generalizability across diverse, even unseen tasks, objects, and scenarios. Beyond vision-language-action models that require extensive training, GeoManip operates training-free by leveraging large foundational models: a constraint generator to predict stage-specific geometric constraints and a geometry parser to locate the involved object parts. A solver then optimizes trajectories for the inferred constraints from the task descriptions and scenes. Further, GeoManip learns in-context and provides five appealing human-robot interaction features: on-the-fly policy adaptation, learning from human demonstrations, and learning from failure cases. Extensive evaluations on both simulations and real-world scenarios demonstrate GeoManip’s state-of-the-art performance, with superior out-of-distribution generalization while avoiding costly model training.},
+}
+
+@misc{panorama_jiahui_pan_f72178532c7caf29,
+  title = {coDrawAgents: A Multi-Agent Dialogue Framework for Compositional Image Generation},
+  author = {Chunhan Li and Qifeng Wu and Jiahui Pan and Ka-Hei Hui and Jingyu Hu and Yuming Jiang and Bin Sheng and Xihui Liu and Wenjuan Gong and Zhengzhe Liu},
+  year = {2026},
+  doi = {10.48550/arxiv.2603.12829},
+  url = {http://arxiv.org/abs/2603.12829},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：coDrawAgents：一种用于组合图像生成的多智能体对话框架},
+  abstract = {Text-to-image generation has advanced rapidly, but existing models still struggle with faithfully composing multiple objects and preserving their attributes in complex scenes. We propose coDrawAgents, an interactive multi-agent dialogue framework with four specialized agents: Interpreter, Planner, Checker, and Painter that collaborate to improve compositional generation. The Interpreter adaptively decides between a direct text-to-image pathway and a layout-aware multi-agent process. In the layout-aware mode, it parses the prompt into attribute-rich object descriptors, ranks them by semantic salience, and groups objects with the same semantic priority level for joint generation. Guided by the Interpreter, the Planner adopts a divide-and-conquer strategy, incrementally proposing layouts for objects with the same semantic priority level while grounding decisions in the evolving visual context of the canvas. The Checker introduces an explicit error-correction mechanism by validating spatial consistency and attribute alignment, and refining layouts before they are rendered. Finally, the Painter synthesizes the image step by step, incorporating newly planned objects into the canvas to provide richer context for subsequent iterations. Together, these agents address three key challenges: reducing layout complexity, grounding planning in visual context, and enabling explicit error correction. Extensive experiments on benchmarks GenEval and DPG-Bench demonstrate that coDrawAgents subst},
+}
+
 @misc{panorama_jiahui_pan_dc20d5d68a0f6213,
   title = {HEAT: Hierarchical Emotion Adaptation with Progressive Thresholding for EEG Emotion and Consciousness Detection},
   author = {Zhepei Hong and Rongtao Chen and Liting Li and Jiajun Chen and Wei Gao and Jiahui Pan},
@@ -218,6 +274,17 @@
   url = {https://doi.org/10.1016/J.BSPC.2026.110299},
   howpublished = {Biomed. Signal Process. Control.},
   annotation = {中文辅助译名：HEAT：采用渐进阈值进行 EEG 情绪和意识检测的分层情绪适应},
+}
+
+@misc{panorama_jiahui_pan_e485e486658c182d,
+  title = {MP-CPAL: Multi-Phase and Cross-Modal Prototype Adversarial Learning for Blended-Target Domain Adaptation},
+  author = {Zhihui Lai and Yihan Yang and Yuwu Lu and Xuelong Li and Jiahui Pan and Bob Zhang},
+  year = {2026},
+  doi = {10.1109/TMM.2026.3697670},
+  url = {https://doi.org/10.1109/TMM.2026.3697670},
+  howpublished = {IEEE Trans. Multim.},
+  annotation = {中文辅助译名：MP-CPAL：面向混合目标域适应的多阶段跨模态原型对抗学习},
+  abstract = {Existing blended-target domain adaptation (BTDA) methods often focus on reducing the distributional discrepancies between the source domain and blended target domains by minimizing statistical distances in the latent space. Moreover, some approaches leverage adversarial learning to implicitly reduce the distribution discrepancies between the source domain and blended target domains. However, these methods force the model to align features across classes, which may lead to unclear class boundaries and reduce the model's ability to effectively differentiate different categories. To mitigate these limitations, we aim to leverage the rich semantic representation potential of vision language models (VLMs) such as the contrastive language-image pretraining (CLIP) to address challenges arising from unclear category boundaries. In this work, we propose a Multi-Phase and Cross-Modal Prototype Adversarial Learning (MP-CPAL) method for the BTDA scenario. Specifically, MP-CPAL extracts representative features for both visual and textual data through prototypes and uses cross-modal prototypes learning to better adapt to downstream BTDA tasks. Furthermore, we leverage pseudo-labels generated by a multi-branch collaborative learning module consisting of a prototype-based feature augmentation module and a prompt tuning CLIP network to direct the model's training process. Extensive experimental results demonstrate that the MP-CPAL method significantly surpasses existing state-of the-art metho},
 }
 
 @misc{panorama_jiahui_pan_20c72f63a20f2070,
@@ -239,7 +306,7 @@
   url = {https://doi.org/10.18653/V1/2026.ACL-LONG.2207},
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：NaturalGAIA：长期 GUI 任务的可验证基准和分层框架},
-  abstract = {Zihan Zheng, Tianle Cui, Taoran Wang, Fengtao Wang, Jiahui Pan, Lewei He, Qianglong Chen. Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2026.},
+  abstract = {Despite significant advances in LLM-driven GUI agents, the field remains constrained by the challenge of reconciling high-fidelity realism with verifiable evaluation accuracy. To address this, we introduce NaturalGAIA, a verifiable evaluation dataset grounded in real-world human GUI interaction intents. By decoupling logical causal pathways from linguistic narratives, it rigorously simulates natural human intent, characterized by cognitive non-linearity and contextual dependencies. Furthermore, we propose LightManus-Jarvis, a hierarchical collaborative framework where LightManus manages dynamic topological planning and context evolution, while Jarvis ensures execution precision via hybrid visual-structural perception. Experiments demonstrate that our approach achieves a Weighted Pathway Success Rate of 45.6%, significantly outperforming the state-of-the-art baseline (21.1%), while reducing token consumption by 75% and execution time by 76%. These results validate the efficacy of the macro-planning and micro-execution paradigm in handling complex naturalized tasks. Our code is publicly available at: https://anonymous.4open.science/r/NatureGAIA-721F/.},
 }
 
 @misc{panorama_jiahui_pan_1441343ca00f181a,
@@ -310,8 +377,11 @@
   title = {SleepConFormer: A Single-Channel EEG Framework for Sleep Staging and Consciousness Assessment in Patients with Disorders of Consciousness},
   author = {Jiahui Pan},
   year = {2026},
-  howpublished = {论文/预印本页面},
+  doi = {10.1109/tbme.2026.3708665},
+  url = {https://doi.org/10.1109/tbme.2026.3708665},
+  howpublished = {IEEE Transactions on Biomedical Engineering},
   annotation = {中文辅助译名：SleepConFormer：用于意识障碍患者睡眠分期和意识评估的单通道脑电图框架.. IEEE Trans Biomed Eng},
+  abstract = {OBJECTIVE: Clinical assessment of disorders of consciousness (DOC) remains challenging because motor impairments and fluctuating vigilance may obscure residual awareness. Sleep electroencephalography (EEG) provides a non-participatory window into residual brain function; however, pathological recordings are scarce and heterogeneous, fine-grained stage annotation is unreliable, andexisting methods rely on multi-channel acquisition with limited cross-subject generalization. This study aims to develop a single-channel EEG framework for sleep staging and sleep-informed consciousness assessment in DOC patients. METHODS: SleepConFormer integrates a multi-task EEG representation learning (MTERL) backbone pretrained on public sleep datasets, a Stage Confusion Estimation Transformer (SCE-Transformer) for confusion-aware temporal modeling under pathological conditions, and a logit space aggregation strategy for robust Wake-Sleep and Wake-NREM-REM inference. Stage predictions and stage conditioned EEG embeddings are aggregated into subject level features for minimally conscious state (MCS) and unresponsive wakefulness syndrome (UWS) discrimination under subject-independent evaluation. RESULTS: On three public sleep datasets from non-DOC participants, Sleep ConFormer achieves 84.5-87.7% five-class accuracy with strong cross-dataset generalization (average MF1 78.73%). In a clinical DOC cohort (n = 24), coarse Wake-Sleep staging reaches 80.78% accuracy. Sleep-derived features distinguish },
 }
 
 @misc{panorama_jiahui_pan_31f1e5786821,
@@ -363,7 +433,7 @@
   year = {2025},
   doi = {10.48550/arxiv.2502.10707},
   url = {http://arxiv.org/abs/2502.10707},
-  howpublished = {arXiv (Cornell University)},
+  howpublished = {International Conference on Learning Representations},
   annotation = {中文辅助译名：读懂你的心：通过预训练心电图语言模型学习心电图单词和句子},
   abstract = {Electrocardiogram (ECG) is essential for the clinical diagnosis of arrhythmias and other heart diseases, but deep learning methods based on ECG often face limitations due to the need for high-quality annotations. Although previous ECG self-supervised learning (eSSL) methods have made significant progress in representation learning from unannotated ECG data, they typically treat ECG signals as ordinary time-series data, segmenting the signals using fixed-size and fixed-step time windows, which often ignore the form and rhythm characteristics and latent semantic relationships in ECG signals. In this work, we introduce a novel perspective on ECG signals, treating heartbeats as words and rhythms as sentences. Based on this perspective, we first designed the QRS-Tokenizer, which generates semantically meaningful ECG sentences from the raw ECG signals. Building on these, we then propose HeartLang, a novel self-supervised learning framework for ECG language processing, learning general representations at form and rhythm levels. Additionally, we construct the largest heartbeat-based ECG vocabulary to date, which will further advance the development of ECG language processing. We evaluated HeartLang across six public ECG datasets, where it demonstrated robust competitiveness against other eSSL methods. Our data and code are publicly available at https://github.com/PKUDigitalHealth/HeartLang.},
 }
@@ -475,6 +545,16 @@
   abstract = {The relationship between adherence to various healthy dietary patterns and life expectancy among US adults remained unclear. This study analyzed a representative sample of individuals aged 18 and older, selected from the National Health and Nutrition Examination Surveys. Six common dietary patterns, including the Alternate Mediterranean Diet (AMED), Healthy Eating Index 2015 (HEI-2015), Alternate Healthy Eating Index (AHEI), Dietary Approaches to Stop Hypertension (DASH), Dietary Inflammatory Index (DII), and Healthful Plant-based Diet Index (HPDI), were assessed. Life table method was used to evaluate the association between adherence to six dietary patterns and life expectancy, with groups stratified by sex, race and ethnicity. For the highest adherence to each dietary pattern, the estimated life expectancy at age 50 was 33.22 years (95% CI: 32.65, 33.82) for the AMED, 32.12 years (31.66, 32.61) for HEI-2015, 33.63 years (32.61, 34.69) for DII, 31.82 years (31.24, 32.4) for HPDI, 31.91 years (31.38, 32.43) for AHEI, and 32.66 years (32.11, 33.19) for DASH. Compared to the lowest adherence, the highest adherence increased life expectancy by 4.02 years (3.03, 5) for AMED, 2.57 years (1.62, 3.58) for HEI-2015, 4.27 years (2.72, 5.87) for DII, 1.18 years (0.26, 2.07) for HPDI, 1.92 years (1.04, 2.77) for AHEI, and 3.1 years (2.07, 4.04) for DASH. These gains varied significantly by sex, race or ethnicity. Adhering to each of the six healthy dietary patterns contributes to incre},
 }
 
+@misc{panorama_haiyun_huang_f42d3697648d58f2,
+  title = {Semi-supervised Prototype Comparison Method for EEG Emotion Recognition and Its Applications on Patients with Disorder of Consciousness},
+  author = {Jingcong Li and X.Y. Chen and Jiahui Pan and Yujiang Yao and Haiyun Huang and Fei Wang},
+  year = {2025},
+  doi = {10.1007/978-3-031-94898-5_40},
+  url = {https://doi.org/10.1007/978-3-031-94898-5_40},
+  howpublished = {Lecture notes in networks and systems},
+  annotation = {中文辅助译名：脑电情绪识别半监督原型比较方法及其在意识障碍患者中的应用},
+}
+
 @misc{panorama_jiahui_pan_5e195c037037a2fc,
   title = {High-Precision Mapping and Real-Time Localization for Agricultural Machinery Sheds and Farm Access Roads Environments},
   author = {Yu Yang and Zijian Li and Buwang Dai and Jiahui Pan and Lizhang Xu},
@@ -506,6 +586,17 @@
   howpublished = {ICME},
   annotation = {中文辅助译名：手指生物识别技术在手指语义分割和手指形状认证方面的研究},
   abstract = {In hand-based biometrics, fingerprint, finger vein, finger knuckle print, palm print, palm vein, dorsal hand vein, and hand shape are the traits that are getting much attention. However, finger shape (FS), a forgettable trait, has not been studied specifically for identification purposes. In this work, we explore this content as a complement to the hand-based biometrics. Firstly, we annotate the FS on a publicly available finger vein dataset as the ground truth for finger semantic segmentation. Then we explore the finger semantic segmentation task on the annotated data and propose a lightweight network, namely FinSeg-Net (finger segmentation network). Finally, we conduct the FS authentication experiment based on four matching methods; experimental results show that the FS traits can achieve identity authentication. This work is the first study for FS biometrics specifically, and built the first FS dataset, which will be accessed via: https://github.com/SCUT-BIP-Lab/FinSeg.},
+}
+
+@misc{panorama_haiyun_huang_376a051e289b1650,
+  title = {Semi-supervised learning with dynamic threshold for sleep staging and its application on DoC patients},
+  author = {Jingcong Li and Yezesheng Yang and Hao Chen and Jiahui Pan and Haiyun Huang},
+  year = {2025},
+  doi = {10.1117/12.3064976},
+  url = {https://doi.org/10.1117/12.3064976},
+  howpublished = {International Conference on Signal Processing and Neural Network Applications (SPNNA)},
+  annotation = {中文辅助译名：睡眠分期动态阈值半监督学习及其在 DoC 患者中的应用},
+  abstract = {Sleep staging is crucial for evaluating sleep quality and diagnosing sleep-related health issues. Current sleep staging methods primarily rely on supervised learning. However, due to inherent individual differences among subjects, the performance of these established models may encounter challenges when applied to the new subject. To address this issue, a Semi-Supervised Dynamic Threshold sleep staging method (SSDT) is proposed, which modulates its learning strategy in accordance with the progression of class learning. This mutual feedback between the learning state and the learning strategy ultimately enhances the performance of the target model. The effectiveness of SSDT was validated on the Sleep- EDF dataset. Specifically, the accuracy for the Fpz-Cz channel reached 87.49%, and the Macro-average F1 score (MF1) score was 77.02%. For the Pz-Oz channel, the accuracy was 84.55%, and the MF1 score achieved 72.50%. Further analysis shows that adaptively adjusting the number of samples in the minority class can significantly boost performance, leading to an 8.86% increase in accuracy for the minority class N1 in the Fpz-Cz channel. Additionally, we explored its application in patients with disorders of consciousness (DoC). Our findings indicate that SSDT can enhance sleep staging performance in DoC patients, with a 26.76% average improvement in sleep staging accuracy. The research presents a novel and effective semi-supervised learning approach to sleep staging.},
 }
 
 @misc{panorama_jiahui_pan_2656e9fc08ba,
@@ -703,6 +794,16 @@
   abstract = {Enhancing information transmission in complex networks is a fundamental problem in network science, particularly in addressing congestion and improving overall efficiency. Traditional shortest path routing strategies tend to overload high-degree nodes, while efficient routing strategies mitigate this issue by minimizing cumulative node degrees along paths. However, such approaches may overly penalize central nodes, leading to suboptimal resource utilization. In this study, we propose a refined efficient routing strategy based on a novel cost function employing a double-logarithmic transformation of node degrees. This design encourages a more balanced use of network resources by appropriately adjusting the cost contribution of both high- and low-degree nodes. The proposed framework integrates topological insights with cost-function optimization, providing both theoretical insights and practical implications for enhanced network design and traffic management. The methodology is validated through extensive simulations, offering theoretical and practical insights into improved network design and traffic distribution.},
 }
 
+@misc{panorama_jiahui_pan_aaa12ee2a135948a,
+  title = {CTMASleep: A Multi-task Learning Framework for Single-Channel Sleep Staging},
+  author = {Jiahao Yang and Shaocong Yao and Qian Qiu and Jiahui Zhang and Chuansheng Lin and Jiahui Pan},
+  year = {2025},
+  doi = {10.1007/978-981-96-9911-7_16},
+  url = {https://doi.org/10.1007/978-981-96-9911-7_16},
+  howpublished = {Communications in computer and information science},
+  annotation = {中文辅助译名：CTMASleep：用于单通道睡眠分期的多任务学习框架},
+}
+
 @misc{panorama_jiahui_pan_7613ec52760d5902,
   title = {DC-FFNet: Dual Channel Feature Fusion Network for Real-Time Asynchronous Signal Analysis},
   author = {Yuyu Sun and Zixuan You and Duoyu Sun and Yuanqing Huang and Qian Wu and Jiahui Pan},
@@ -815,8 +916,11 @@
   title = {SpindleX: A Multi-Scale Event Detection Window and CBAM Attention-Based Model for Sleep Spindle Detection},
   author = {Jiahui Pan},
   year = {2025},
-  howpublished = {论文/预印本页面},
+  doi = {10.1109/embc58623.2025.11253186},
+  url = {https://doi.org/10.1109/embc58623.2025.11253186},
+  howpublished = {Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)},
   annotation = {中文辅助译名：SpindleX：用于睡眠纺锤体检测的多尺度事件检测窗口和基于 CBAM 注意的模型.. Annu Int Conf IEEE Eng Med Biol Soc},
+  abstract = {Sleep spindles, characteristic waveforms in stage 2 of non-rapid eye movement (NREM) sleep on EEG, are linked to a multitude of diseases. Although numerous sleep spindle detection methods exist, several challenges persist: 1)How to effectively utilize spindle properties, such as their duration and prominence in EEG signals? 2)How to capture spindles without threshold settings? 3)How to make spindle detection resemble object detection without converting signals into images? To address these challenges, we introduce SpindleX, a novel end-to-end sleep spindle detection algorithm. It comprises four key modules: a local feature extraction module for capturing fine-grained characteristics; a sequence feature extraction module for analyzing temporal patterns; an attention module to highlight important features across channel and spatial dimensions; and a localization and classification module to precisely pinpoint and categorize spindles. Convolutional neural networks and bidirectional long short-term memory networks are used to extract common spindle characteristics. The attention module then captures more details from the signal's channel and spatial aspects. To precisely locate spindles, multi-scale event detection windows are employed to fit the varying spindle durations, aiming to capture all spindles in the EEG sequence. Experiments on the widely-used sleep dataset MASS show that our method is significantly efficient.Clinical relevance- This study proposes a reliable automated},
 }
 
 @misc{panorama_jiahui_pan_ddc3886f30b3e7e6,
@@ -839,6 +943,17 @@
   howpublished = {EMNLP (Findings)},
   annotation = {中文辅助译名：VisualEDU：通过教育问题解决视频生成评估编码和视觉理解的基准},
   abstract = {Generating logically coherent video from text (T2V) for reasoning-intensive tasks like mathematical problem-solving presents a significant challenge for Vision-Language Models (VLMs).Therefore, we introduce VisualEDU, a benchmark based on Manim package to rigorously evaluate VLM capabilities in producing coherent, step-by-step video solutions for educational purposes, with a framework that integrates meta-prompt learning, visual and code feedback, and a modular drawing toolkit to enhance output quality.Novel metrics for temporal consistency, logical correctness, and visual clarity are proposed, and extensive experiments across nine VLMs reveal that while advanced proprietary models show promise, all struggle significantly with increasing task complexity (e.g., the performances of Claude-3.7-Sonnetand GPT-4o are below 56% on difficult tasks ), highlighting limitations in code generation, visual feedback correction and precise tool invocation.VisualEDU offers a robust platform for systematic T2V assessment in reasoningintensive domains and guides future VLM improvements in this area.All data related to VisualEDU is publicly available at https:// github.com/UchihaIchigo/VisualEDU.},
+}
+
+@misc{panorama_jiahui_pan_20172d3722fe56e8,
+  title = {WonderVerse: Extendable 3D Scene Generation with Video Generative Models},
+  author = {Hao Feng and Zuo, Zhi and Jiahui Pan and Ka-Hei Hui and Qi Dou and Jingyu Hu and Zhengzhe Liu},
+  year = {2025},
+  doi = {10.48550/arxiv.2503.09160},
+  url = {http://arxiv.org/abs/2503.09160},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：WonderVerse：可扩展的 3D 场景生成与视频生成模型},
+  abstract = {We introduce \textitWonderVerse, a simple but effective framework for generating extendable 3D scenes. Unlike existing methods that rely on iterative depth estimation and image inpainting, often leading to geometric distortions and inconsistencies, WonderVerse leverages the powerful world-level priors embedded within video generative foundation models to create highly immersive and geometrically coherent 3D environments. Furthermore, we propose a new technique for controllable 3D scene extension to substantially increase the scale of the generated environments. Besides, we introduce a novel abnormal sequence detection module that utilizes camera trajectory to address geometric inconsistency in the generated videos. Finally, WonderVerse is compatible with various 3D reconstruction methods, allowing both efficient and high-quality generation. Extensive experiments on 3D scene generation demonstrate that our WonderVerse, with an elegant and simple pipeline, delivers extendable and highly-realistic 3D scenes, markedly outperforming existing works that rely on more complex architectures.},
 }
 
 @misc{panorama_jiahui_pan_47b6d6b2918f4c06,
