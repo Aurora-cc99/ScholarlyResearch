@@ -19,13 +19,24 @@
   abstract = {Object hallucination remains a major challenge for large vision-language models. While off-policy preference optimization proves to be an effective solution, on-policy reinforcement learning provides a more promising direction as it directly targets a model's current failure modes. However, we find that without fine-grained reward formulation and allocation, on-policy optimization often falls into an easy shortcut: reducing hallucinations merely by saying less---making fewer valid claims. To comprehensively resolve this, we propose a fine-grained alignment framework that couples dense reward signals at the data level with precise credit assignment at the algorithmic level. Specifically, we first construct the Dense Object Presence and Absence (DOPA) dataset to address sparse annotations that prevent valid object claims from being verified and rewarded. DOPA exhaustively annotates the deterministic presence and absence of every concept across an expanded vocabulary, significantly increasing the density of reliable reward signals during on-policy rollouts. Second, we propose Subsentence-level Credit Assignment for on-Policy Optimization (SCAPO) to prevent response-level shared advantages from allowing local hallucinations to compromise all other valid outputs within the same response. By assigning credit to each subsentence independently based on its object claims, SCAPO can precisely reinforce faithful generations and penalize hallucinations. Furthermore, we leverage the resul},
 }
 
+@misc{shiguang_shan_0e112ee17aa4d5ec,
+  title = {Beyond Output Suppression: Mitigating Privacy Risks in LVLMs via Visual Intrinsic Privacy Erasure},
+  author = {Xiangkui Cao and Jie Zhang and Meina Kan and Shiguang Shan and Xilin Chen},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.28135},
+  url = {https://arxiv.org/abs/2611.28135},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：超越输出抑制：通过视觉内在隐私擦除减少LVLM中的隐私风险},
+  abstract = {Large vision-language models can extract personally identifiable information from images, making privacy protection essential for their deployment in perception-oriented tasks. Existing targeted fine-tuning and model-editing methods usually suppress sensitive answers by aligning the model toward safe responses. In this paper, we show that such protection can be illusory: although the fine-tuned model refuses to disclose private information under normal decoding, privacy leakage still occurs in sentence completion scenarios. This indicates that existing algorithms only change the model's output distribution, but the model still retains the ability to perceive private information. Private information therefore still remains inside the model. To address this problem, we propose Visual Intrinsic Privacy Erasure (VIPE), which targets privacy-related visual representations to weaken the model's ability to perceive sensitive information. VIPE constructs paired privacy-sensitive and privacy-masked images, uses their internal feature residuals to identify privacy-related visual components, and suppresses these components before they are perceived by the model. To preserve benign visual representations, the erasure objective projects feature differences onto a relaxed benign subspace and adaptively controls the erasure strength. VIPE compels the model to ignore the extraction of sensitive information in the visual representation space, thereby blocking the source of privacy leakage mor},
+}
+
 @misc{shiguang_shan_b86195d06104c422,
   title = {Contrastive Spectral Rectification: Test-Time Defense towards Zero-shot Adversarial Robustness of CLIP},
   author = {Zhuo Wang and Sen Nie and Jie Zhang and Shiguang Shan and Xilin Chen},
   year = {2026},
   doi = {10.48550/ARXIV.2601.19210},
   url = {https://doi.org/10.48550/ARXIV.2601.19210},
-  howpublished = {CoRR},
+  howpublished = {International Conference on Machine Learning},
   annotation = {中文辅助译名：对比谱校正：CLIP 零样本对抗鲁棒性的测试时防御},
   abstract = {Vision-language models (VLMs) such as CLIP have demonstrated remarkable zero-shot generalization, yet remain highly vulnerable to adversarial examples (AEs). While test-time defenses are promising, existing methods fail to provide sufficient robustness against strong attacks and are often hampered by high inference latency and task-specific applicability. To address these limitations, we start by investigating the intrinsic properties of AEs, which reveals that AEs exhibit severe feature inconsistency under progressive frequency attenuation. We further attribute this to the model's inherent spectral bias. Leveraging this insight, we propose an efficient test-time defense named Contrastive Spectral Rectification (CSR). CSR optimizes a rectification perturbation to realign the input with the natural manifold under a spectral-guided contrastive objective, which is applied input-adaptively. Extensive experiments across 16 classification benchmarks demonstrate that CSR outperforms the SOTA by an average of 18.1% against strong APGD with modest inference overhead. Furthermore, CSR exhibits broad applicability across diverse visual tasks. Code is available at https://github.com/Summu77/CSR.},
 }
@@ -38,6 +49,7 @@
   url = {https://doi.org/10.1007/S11263-026-02756-9},
   howpublished = {Int. J. Comput. Vis.},
   annotation = {中文辅助译名：多模态幻觉评估和检测综述},
+  abstract = {Multi-modal Large Language Models (MLLMs) have emerged as a powerful paradigm for integrating visual and textual information, supporting a wide range of multi-modal tasks. However, these models often suffer from hallucination, producing content that appears plausible but contradicts the input content or established world knowledge. This survey offers an in-depth review of hallucination evaluation benchmarks and detection methods across Image-to-Text (I2T) and Text-to-image (T2I) generation tasks. Specifically, we first propose a taxonomy of hallucination based on faithfulness and factuality, incorporating the common types of hallucinations observed in practice. Then we provide an overview of existing hallucination evaluation benchmarks for both T2I and I2T tasks, highlighting their construction process, evaluation objectives, and employed metrics. Furthermore, we summarize recent advances in hallucination detection methods, which aims to identify hallucinated content at the instance level and serve as a practical complement of benchmark-based evaluation. Finally, we highlight key limitations in current benchmarks and detection methods, and outline potential directions for future research.},
 }
 
 @misc{shiguang_shan_1ebbf1d2fe0f62f6,
@@ -61,6 +73,17 @@
   abstract = {Test-time adversarial defense improves the robustness of vision-language foundation models such as CLIP without retraining. However, adversarial activation shifts are typically treated as distortions to suppress, rather than signals to exploit. We turn these shifts into defense signals by repurposing the trigger-to-target mechanism of backdoors. The key is to implant a defender-controlled backdoor as a probe that is weakly activated by clean inputs but strongly activated by adversarial shifts. Based on this insight, we propose \emphBackdoor as Probe (BaP), a test-time adversarial defense for CLIP. BaP constructs the probe through a closed-form model edit to a selected MLP layer. It projects the average adversarial activation shift and a defender-specified semantic direction onto the layer's low-energy input and output activation subspaces to obtain the trigger and target directions, respectively. At inference time, adversarial inputs produce measurable responses along the target direction for detection. BaP then selectively rectifies detected inputs by optimizing a small perturbation that steers their representations away from adversarial shifts and toward the clean subspace. Experiments across 16 benchmarks show that BaP improves average robust accuracy from 1.0\% to 52.3\% while retaining clean accuracy, achieving performance comparable to state-of-the-art methods with up to a \(5.7\times\) inference speedup. BaP further shows the generalization to adversarial attacks on },
 }
 
+@misc{shiguang_shan_03e09a9fe56c60a1,
+  title = {Flow-Guided Spatio-Temporal Inconsistency Unraveling for Face Forgery Video Detection},
+  author = {Zonghui Guo and Ximeng Li and Yingjie Liu and Jie Zhang and Haiyong Zheng and Shiguang Shan},
+  year = {2026},
+  doi = {10.1109/tdsc.2026.3754615},
+  url = {https://doi.org/10.1109/tdsc.2026.3754615},
+  howpublished = {IEEE Transactions on Dependable and Secure Computing},
+  annotation = {中文辅助译名：基于流引导的时空不一致性解析用于面部伪造视频检测},
+  abstract = {Face Forgery Detection (FFD) struggles with cross-dataset generalization due to forgery distribution shifts between training and unseen manipulation algorithms. Existing FFD methods mitigate this generalization gap primarily through data augmentation, spatial representation, and spatio-temporal modeling. To exploit inherent spatio-temporal disruptions of facial manipulations, we seek to leverage optical flow variations as an explicit guiding signal, unifying these three perspectives into a comprehensive FFD pipeline. Accordingly, we propose Flow-Guided Face Forgery Detection (FG-FFD) framework, comprising three synergistic modules to progressively unravel spatio-temporal inconsistencies. Specifically, Variation-Guided Augmentation leverages adjacent-frame flow variation intensities to selectively augment specific facial component regions. Subsequently, Region-Guided Anomaly Identification utilizes flow-predicted patch- wise probabilities to direct spatial attention toward suspected anomalies. Finally, Hierarchy-Guided Inconsistency Aggregation facilitates multi-level and multi-scale temporal interactions to unravel spatio-temporal cues. Extensive experiments demonstrate that FG-FFD achieves state-of-the-art generalization across diverse cross-dataset and cross-manipulation scenarios. Code is available athttps://github.com/zhenglab/FG-FFD.},
+}
+
 @misc{shiguang_shan_a2cb10a6dff2d483,
   title = {Component-Based Out-of-Distribution Detection},
   author = {Wenrui Liu and Ruibing Hou and Hong Chang and Xilin Chen and Shiguang Shan},
@@ -80,7 +103,7 @@
   url = {https://doi.org/10.1109/tnnls.2026.3741880},
   howpublished = {IEEE Transactions on Neural Networks and Learning Systems},
   annotation = {中文辅助译名：纠正分布外检测中的分布内信心不足},
-  abstract = {provide a more discriminative OOD scoring function compared to existing methods.},
+  abstract = {Memorization is a common phenomenon in overparameterized neural networks while training samples with high optimization difficulty are pervasive in real-world scenarios. In this study, we identify a critical yet unexplored failure pattern in out-of-distribution (OOD) detection, termed in-distribution (ID) underconfidence, which is induced by memorization on hard training samples with inconsistent optimization dynamics. Unlike the well-studied OOD overconfidence, this issue reduces confidence in ID regions, hindering the distinction between ID and OOD samples. To mitigate this issue, we propose a two-stage test-time rectification framework, compensatory underconfidence rectification (CURe). The first stage detects underconfident regions in feature space caused by memorization. The second stage applies test-time rectification with CURe to restore ID confidence. We then extend this framework to CURe+, a training-time smoothness regularization to further improve the rectification effect. Extensive experimental results show that CURe and CURe+ provide a more discriminative OOD scoring function compared to existing methods.},
 }
 
 @misc{shiguang_shan_d9cb8244dc7528df,
@@ -112,6 +135,7 @@
   url = {https://doi.org/10.1007/S11263-026-02783-6},
   howpublished = {Int. J. Comput. Vis.},
   annotation = {中文辅助译名：匿名化提示学习保护面部隐私的文本到图像生成},
+  abstract = {Text-to-image diffusion models, such as Stable Diffusion, generate highly realistic images from text descriptions. However, the generation of certain content at such high quality raises concerns. A prominent issue is the accurate depiction of identifiable facial images, which could lead to malicious deepfake generation and privacy violations. In this paper, we propose Anonymization Prompt Learning (APL) to address this problem. Specifically, we train a learnable prompt prefix for text-to-image diffusion models, which forces the model to generate anonymized facial identities, even when prompted to produce images of specific individuals. Extensive quantitative and qualitative experiments demonstrate the successful anonymization performance of APL, which anonymizes any specific individuals without compromising the quality of non-identity-specific image generation. Furthermore, we reveal the plug-and-play property of the learned prompt prefix, enabling its effective application across different pretrained text-to-image models for transferrable privacy and security protection against the risks of deepfakes.},
 }
 
 @misc{shiguang_shan_7659c361f3389873,
@@ -144,6 +168,7 @@
   url = {https://doi.org/10.1007/978-3-032-37211-6_12},
   howpublished = {ECCV (63)},
   annotation = {中文辅助译名：神经门：通过神经元级梯度门控降低 LVLM 中的隐私风险},
+  abstract = {Large Vision-Language Models (LVLMs) have shown remarkable potential across a wide array of vision-language tasks, leading to their adoption in critical domains such as finance and healthcare. However, their growing deployment also introduces significant security and privacy risks. Malicious actors could potentially exploit these models to extract sensitive information, highlighting a critical vulnerability. Recent studies show that LVLMs often fail to consistently refuse instructions designed to compromise user privacy. While existing work on privacy protection has made meaningful progress in preventing the leakage of sensitive data, they are constrained by limitations in both generalization and non-destructiveness. They often struggle to robustly handle unseen privacy-related queries and may inadvertently degrade a model's performance on standard tasks. To address these challenges, we introduce Neural Gate, a novel method for mitigating privacy risks through neuron-level model editing. Our method improves a model's privacy safeguards by increasing its rate of refusal for privacy-related questions, crucially extending this protective behavior to novel sensitive queries not encountered during the editing process. Neural Gate operates by learning a feature vector to identify neurons associated with privacy-related concepts within the model's representation of a subject. This localization then precisely guides the update of model parameters. Through comprehensive experiments on},
 }
 
 @misc{shiguang_shan_9557835b229bfc63,
@@ -185,7 +210,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2609.33646},
   url = {https://doi.org/10.48550/ARXIV.2609.33646},
-  howpublished = {CoRR},
+  howpublished = {Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)},
   annotation = {中文辅助译名：探索行动：通过主动视觉探测提升浏览器使用代理},
   abstract = {Browser-use agents require seamless alignment between structured web metadata and visual information, while preserving relevant context across long interactions.Existing interfaces often rely on either screenshot-level action prediction or static Set-of-Marks overlays, leaving the model to resolve dense DOM-pixel alignment before every operation.We introduce Probe to Act (P2A), an active probing framework for the browser-agent loop that moves this alignment into decision time.P2A addresses an asymmetric bridge between symbolic DOM hypotheses and screenshot layout by rendering on-demand symbolic DOM structure back into pixels.Before committing a state-changing browser operation, the agent can issue lightweight probes to translate DOM handles into pixel evidence, map screen regions back to DOM candidates, register visual-only targets, and commit verified notes.These interleaved processes naturally produce evidence-based memory: only probed, acted-on, or explicitly committed observations are kept across steps, preserving only decision-critical evidence in long-horizon contexts.P2A can be used as a prompting strategy for proprietary models under the standard DOM+SoM interface, and can be distilled into open-weight models through cold-start synthesis and self-bootstrapped SFT.Across three browser-use benchmarks, P2A shows clear gains on task success rate for both proprietary and fine-tuned models; on VisualWe-bArena, for example, it improves Gemini-3-Pro from 54.1% to 61.2% and Qw},
 }
@@ -208,6 +233,7 @@
   url = {https://doi.org/10.48550/ARXIV.2604.10541},
   howpublished = {CoRR},
   annotation = {中文辅助译名：通过跨异构数据集的结构化语义映射双向学习面部动作单元和表情},
+  abstract = {Facial action unit (AU) detection and facial expression (FE) recognition can be jointly viewed as affective facial behavior tasks, representing fine-grained muscular activations and coarse-grained holistic affective states, respectively. Despite their inherent semantic correlation, existing studies predominantly focus on knowledge transfer from AUs to FEs, while bidirectional learning remains insufficiently explored. In practice, this challenge is further compounded by heterogeneous data conditions, where AU and FE datasets differ in annotation paradigms (frame-level vs.\ clip-level), label granularity, and data availability and diversity, hindering effective joint learning. To address these issues, we propose a Structured Semantic Mapping (SSM) framework for bidirectional AU--FE learning under different data domains and heterogeneous supervision. SSM consists of three key components: (1) a shared visual backbone that learns unified facial representations from dynamic AU and FE videos; (2) semantic mediation via a Textual Semantic Prototype (TSP) module, which constructs structured semantic prototypes from fixed textual descriptions with learnable context prompts for supervision and cross-task alignment in a shared semantic space; and (3) a Dynamic Prior Mapping (DPM) module that incorporates FACS-derived prior knowledge and learns data-adaptive bidirectional association matrices in the textual semantic space for explicit knowledge transfer. Extensive experiments on popular A},
 }
 
 @misc{shiguang_shan_a845c2cda9474a5b,
@@ -264,6 +290,17 @@
   abstract = {Backdoor attacks targeting text-to-image diffusion models have advanced rapidly. However, current backdoor samples often exhibit two key abnormalities compared to benign samples: 1) Semantic Consistency, where backdoor prompts tend to generate images with similar semantic content even with significant textual variations to the prompts; 2) Attention Consistency, where the trigger induces consistent structural responses in the crossattention maps. These consistencies leave detectable traces for defenders, making backdoors easier to identify. In this paper, toward stealthy backdoor samples, we propose Trigger without Trace (TwT) by explicitly mitigating these consistencies. Specifically, our approach leverages syntactic structures as backdoor triggers to amplify the sensitivity to textual variations, effectively breaking down the semantic consistency. Besides, a regularization method based on Kernel Maximum Mean Discrepancy (KMMD) is proposed to align the distribution of cross-attention responses between backdoor and benign samples, thereby disrupting attention consistency. Extensive experiments demonstrate that our method achieves a 97.5% attack success rate while exhibiting stronger resistance to defenses. It achieves an average of over 98% backdoor samples bypassing three state-of-the-art detection mechanisms, revealing the vulnerabilities of current backdoor defense methods. The code is available at https://github.com/Robin-WZQ/TwT.},
 }
 
+@misc{shiguang_shan_f97dfc2692df284f,
+  title = {Verify then Steer: Progress Hallucination-Aware Recovery for Continuous Vision-and-Language Navigation},
+  author = {Jiewen Hou and Guanxiang Qi and Meina Kan and Shiguang Shan and Xilin Chen},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.32400},
+  url = {https://arxiv.org/abs/2611.32400},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：先验证再引导：用于连续视觉语言导航的进展幻觉感知恢复},
+  abstract = {Vision-and-Language Navigation (VLN) requires an agent to follow language instructions to reach a target in an unseen 3D environment. However, existing methods still struggle to recover from route deviations at test time. We investigate this limitation through the lens of instruction progress, and trace it to a phenomenon we term progress hallucination: agents misinterpret off-route observations as evidence of task progress, causing their internal instruction progress to advance beyond the actual task stage and hindering recovery based on earlier sub-instructions. To address this failure mode, we propose PHAR (Progress Hallucination-Aware Recovery), a test-time recovery framework following a verify-then-steer paradigm. The verifier examines residual-stream representations of the Vision-Language Model (VLM) to identify mismatch of cross-modal evidence along the trajectories, and uses split conformal calibration to control false alarms. When an alarm is raised, the steering module uses a contextual bandit to adaptively select the rewind extent of instruction progress for online recovery. Through extensive experiments on R2R-CE and RxR-CE, our framework enhances the reliability of multiple state-of-the-art vision-language navigation methods at test time.},
+}
+
 @misc{shiguang_shan_e2d623f4b22fe153,
   title = {Seeing Like Humans: Task-Driven Token Reduction for Efficient ViT in Robotic Navigation},
   author = {Meina Kan and Hao Liang and Xilin Chen and Shiguang Shan},
@@ -305,6 +342,7 @@
   url = {https://doi.org/10.48550/ARXIV.2610.13330},
   howpublished = {CoRR},
   annotation = {中文辅助译名：用于工具集成化学推理的掩蔽扩散语言智能体},
+  abstract = {Designing tool-integrated reasoning agent systems for complex chemical tasks remains a fundamental challenge. Although recent chemical agents have demonstrated promising performance through the integration of external tools, they are still built on the autoregressive paradigm, which is inherently constrained by causal attention and left-to-right generation. As a result, they often struggle with bidirectional molecular understanding, global coordinated tool planning and multi-source evidence integration. To address this challenge, we introduce ChemDiffAgent, the first masked diffusion language agent for tool-integrated chemical reasoning. It reformulates chemical reasoning as iterative denoising over interleaved reasoning and tool-use trajectories, enabling tool-use decisions to be jointly determined under full-trajectory context and thereby better aligning the agent's decision boundary with its knowledge boundary. We further analyze how this paradigm benefits agentic reasoning through harder infilling subproblems during training and flexible arbitrary-order decoding during inference. Then we develop a two-stage post-training framework, comprising agentic supervised fine-tuning and variance-reduced preference optimization, to enhance tool-use and reasoning capabilities. We also construct a comprehensive benchmark covering six chemistry tasks across both single-turn and multi-turn tool-use scenarios. Under matched budgets and evaluation, ChemDiffAgent consistently outperforms a},
 }
 
 @misc{shiguang_shan_86689a2831d0d144,
@@ -343,9 +381,11 @@
   title = {Uniform Discrete Diffusion with Metric Path for Video Generation},
   author = {Wenxuan Wang and Yufeng Cui and Ting Pan and Fan Zhang and Haoge Deng and Xinlong Wang and Chunhua Shen and Zhaoxiang Zhang and Zhuoyan Luo and Yang Liu and Shiguang Shan},
   year = {2026},
-  url = {https://dblp.org/rec/conf/iclr/DengPZLLCWSSZW26},
+  doi = {10.48550/ARXIV.2510.24717},
+  url = {https://doi.org/10.48550/ARXIV.2510.24717},
   howpublished = {ICLR},
   annotation = {中文辅助译名：用于视频生成的具有公制路径的均匀离散扩散},
+  abstract = {Continuous-space video generation has advanced rapidly, while discrete approaches lag behind due to error accumulation and long-context inconsistency. In this work, we revisit discrete generative modeling and present Uniform discRete diffuSion with metric pAth (URSA), a simple yet powerful framework that bridges the gap with continuous approaches for the scalable video generation. At its core, URSA formulates the video generation task as an iterative global refinement of discrete spatiotemporal tokens. It integrates two key designs: a Linearized Metric Path and a Resolution-dependent Timestep Shifting mechanism. These designs enable URSA to scale efficiently to high-resolution image synthesis and long-duration video generation, while requiring significantly fewer inference steps. Additionally, we introduce an asynchronous temporal fine-tuning strategy that unifies versatile tasks within a single model, including interpolation and image-to-video generation. Extensive experiments on challenging video and image generation benchmarks demonstrate that URSA consistently outperforms existing discrete methods and achieves performance comparable to state-of-the-art continuous diffusion methods. Code and models are available at https://github.com/baaivision/URSA},
 }
 
 @misc{shiguang_shan_7f240cd5dcfc1289,
@@ -363,9 +403,11 @@
   title = {Pose-Robust Calibration Strategy for Point-of-Gaze Estimation on Mobile Phones},
   author = {Yujie Zhao and Jiabei Zeng and Shiguang Shan},
   year = {2026},
-  url = {https://dblp.org/rec/conf/bmvc/ZhaoZS25},
+  doi = {10.48550/ARXIV.2508.10268},
+  url = {https://doi.org/10.48550/ARXIV.2508.10268},
   howpublished = {BMVC},
   annotation = {中文辅助译名：用于手机注视点估计的姿势鲁棒校准策略},
+  abstract = {Although appearance-based point-of-gaze (PoG) estimation has improved, the estimators still struggle to generalize across individuals due to personal differences. Therefore, person-specific calibration is required for accurate PoG estimation. However, calibrated PoG estimators are often sensitive to head pose variations. To address this, we investigate the key factors influencing calibrated estimators and explore pose-robust calibration strategies. Specifically, we first construct a benchmark, MobilePoG, which includes facial images from 32 individuals focusing on designated points under either fixed or continuously changing head poses. Using this benchmark, we systematically analyze how the diversity of calibration points and head poses influences estimation accuracy. Our experiments show that introducing a wider range of head poses during calibration improves the estimator's ability to handle pose variation. Building on this insight, we propose a dynamic calibration strategy in which users fixate on calibration points while moving their phones. This strategy naturally introduces head pose variation during a user-friendly and efficient calibration process, ultimately producing a better calibrated PoG estimator that is less sensitive to head pose variations than those using conventional calibration strategies. Codes and datasets are available at our project page.},
 }
 
 @misc{shiguang_shan_bf9123832a4d9894,
@@ -448,7 +490,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2601.13133},
   url = {https://doi.org/10.48550/ARXIV.2601.13133},
-  howpublished = {CoRR},
+  howpublished = {IEEE Trans. Multim.},
   annotation = {中文辅助译名：CLIP 引导的适应性自我监督学习，用于以人为中心的视觉任务},
   abstract = {Human-centric visual analysis plays a pivotal role in diverse applications, including surveillance, healthcare, and human-computer interaction. With the emergence of large-scale unlabeled human image datasets, there is an increasing need for a general unsupervised pre-training model capable of supporting diverse human-centric downstream tasks. To achieve this goal, we propose CLASP (CLIP-guided Adaptable Self-suPervised learning), a novel framework designed for unsupervised pre-training in human-centric visual tasks. CLASP leverages the powerful vision-language model CLIP to generate both low-level (e.g. body parts) and high-level (e.g. attributes) semantic pseudo-labels. These multi-level semantic cues are then integrated into the learned visual representations, enriching their expressiveness and generalizability. Recognizing that different downstream tasks demand varying levels of semantic granularity, CLASP incorporates a Prompt-Controlled Mixture-of-Experts (MoE) module. MoE dynamically adapts feature extraction based on task-specific prompts, mitigating potential feature conflicts and enhancing transferability. Furthermore, CLASP employs a multi-task pre-training strategy, where part- and attribute-level pseudo-labels derived from CLIP guide the representation learning process. Extensive experiments across multiple benchmarks demonstrate that CLASP consistently outperforms existing unsupervised pre-training methods, advancing the field of human-centric visual analysis.},
 }
@@ -470,8 +512,9 @@
   year = {2026},
   doi = {10.48550/ARXIV.2609.34720},
   url = {https://doi.org/10.48550/ARXIV.2609.34720},
-  howpublished = {CoRR},
+  howpublished = {SSRN Electronic Journal},
   annotation = {中文辅助译名：DBCF：用于广义 Deepfake 检测的基础模型的双分支互补融合},
+  abstract = {As image generation and editing technologies have progressed substantially, facial forgeries pose significant challenges to privacy and public safety. Due to limited ability to capture forgery cues, existing small-scale forgery detection models often struggle to generalize across various domains and unseen manipulations. To address this limitation, researchers have turned to large-scale foundation models, which can provide richer representations and better generalization. Nevertheless, relying on a single foundation model alone remains insufficient for effective forgery detection. While models like CLIP offer robust global semantic cues, they lack the capacity to capture detailed local facial features. In contrast, DINO excels at capturing local structural features of faces, but provides weaker global semantic context. To fully utilize the synergies among multiple foundation models, we propose a hierarchical multi-granular framework that integrates complementary pretrained representations. Specifically, a Global Context Branch (GCB) based on CLIP captures holistic semantic cues, while a Fine-grained Cue Branch (FCB) built on DINOv3 captures localized structural irregularities. In addition, we design a feature fusion module that enables parameter-efficient adaptation of the frozen foundation backbones by adaptively extracting and integrating complementary features from the two models. By jointly leveraging global context and fine-grained cues, our method learns more comprehens},
 }
 
 @misc{shiguang_shan_a832f3a8a3a7b10b,
@@ -514,6 +557,7 @@
   url = {https://doi.org/10.48550/ARXIV.2604.19105},
   howpublished = {CoRR},
   annotation = {中文辅助译名：EgoMotion：以自我为中心的视觉语言运动生成的分层推理和扩散},
+  abstract = {Faithfully modeling human behavior in dynamic environments is a foundational challenge for embodied intelligence. While conditional motion synthesis has achieved significant advances, egocentric motion generation remains largely underexplored due to the inherent complexity of first-person perception. In this work, we investigate Egocentric Vision-Language (Ego-VL) motion generation. This task requires synthesizing 3D human motion conditioned jointly on first-person visual observations and natural language instructions. We identify a critical \textitreasoning-generation entanglement challenge: the simultaneous optimization of semantic reasoning and kinematic modeling introduces gradient conflicts. These conflicts systematically degrade the fidelity of multimodal grounding and motion quality. To address this challenge, we propose a hierarchical generative framework \textbfEgoMotion. Inspired by the biological decoupling of cognitive reasoning and motor control, EgoMotion operates in two stages. In the Cognitive Reasoning stage, A vision-language model (VLM) projects multimodal inputs into a structured space of discrete motion primitives. This forces the VLM to acquire goal-consistent representations, effectively bridging the semantic gap between high-level perceptual understanding and low-level action execution. In the Motion Generation stage, these learned representations serve as expressive conditioning signals for a diffusion-based motion generator. By performing iterati},
 }
 
 @misc{shiguang_shan_b5140582b7063a53,
@@ -564,9 +608,11 @@
   title = {GLip: A Global-Local Integrated Progressive Framework for Robust Visual Speech Recognition},
   author = {Shuang Yang and Tianyue Wang and Xilin Chen and Shiguang Shan},
   year = {2026},
-  url = {https://dblp.org/rec/conf/bmvc/WangYSC25},
+  doi = {10.48550/ARXIV.2509.16031},
+  url = {https://doi.org/10.48550/ARXIV.2509.16031},
   howpublished = {BMVC},
   annotation = {中文辅助译名：GLip：用于鲁棒视觉语音识别的全球本地集成渐进框架},
+  abstract = {Visual speech recognition (VSR), also known as lip reading, is the task of recognizing speech from silent video. Despite significant advancements in VSR over recent decades, most existing methods pay limited attention to real-world visual challenges such as illumination variations, occlusions, blurring, and pose changes. To address these challenges, we propose GLip, a Global-Local Integrated Progressive framework designed for robust VSR. GLip is built upon two key insights: (i) learning an initial coarse alignment between visual features across varying conditions and corresponding speech content facilitates the subsequent learning of precise visual-to-speech mappings in challenging environments; (ii) under adverse conditions, certain local regions (e.g., non-occluded areas) often exhibit more discriminative cues for lip reading than global features. To this end, GLip introduces a dual-path feature extraction architecture that integrates both global and local features within a two-stage progressive learning framework. In the first stage, the model learns to align both global and local visual features with corresponding acoustic speech units using easily accessible audio-visual data, establishing a coarse yet semantically robust foundation. In the second stage, we introduce a Contextual Enhancement Module (CEM) to dynamically integrate local features with relevant global context across both spatial and temporal dimensions, refining the coarse representations into precise visual},
 }
 
 @misc{jiang_dongmei_37ba2aadb99bde23,
@@ -599,6 +645,7 @@
   url = {https://doi.org/10.48550/ARXIV.2610.13194},
   howpublished = {CoRR},
   annotation = {中文辅助译名：JANUS：通过共同进化的世界模型加强长期自主研究},
+  abstract = {Long-horizon autonomous research has shown promise in accelerating scientific progress through sustained cycles of hypothesis generation, implementation, and validation. However, this Generate-Execute-Feedback paradigm relies on reactive trial-and-error, where costly and time-consuming executions introduce severe feedback delays, throttling evolutionary progress under explosively expanding search space. To address this challenge, we propose JANUS, a framework that unifies future outcomes forecasting and past experience reflection through a Predict-Verify-Evolve loop driven by a co-evolving world model. Within an evolving graph, the research agent proposes candidates while world model scores them by forecasting value improvement, information gain, and exploration utility, then accordingly selects, refines, or prunes branches prior to execution. After receiving ground-truth feedback, JANUS distills experience into evolving skills: hierarchical skills for research agent, exploration-strategy skills for world model, and their coordination protocols. This mechanism enables continual co-evolution: the research agent sharpens candidate generation while the world model refines its predictive judgment over extended horizons. Extensive evaluations on MLS-Bench-Lite and real research tasks demonstrate that JANUS significantly outperforms state-of-the-art baselines, achieving both higher evolving efficiency and ceiling.},
 }
 
 @misc{shiguang_shan_674060aca2778b81,
@@ -612,6 +659,16 @@
   abstract = {The dense, temporal nature of video presents a profound challenge for automated analysis. Despite the use of powerful Vision-Language Models, prevailing methods for video understanding are limited by the inherent disconnect between reasoning and perception: they rely on static, pre-processed information and cannot actively seek raw evidence from video as their understanding evolves. To address this, we introduce LensWalk, a flexible agentic framework that empowers a Large Language Model reasoner to control its own visual observation actively. LensWalk establishes a tight reason-plan-observe loop where the agent dynamically specifies, at each step, the temporal scope and sampling density of the video it observes. Using a suite of versatile, Vision-Language Model based tools parameterized by these specifications, the agent can perform broad scans for cues, focus on specific segments for fact extraction, and stitch evidence from multiple moments for holistic verification. This design allows for progressive, on-demand evidence gathering that directly serves the agent's evolving chain of thought. Without requiring any model fine-tuning, LensWalk delivers substantial, plug-and-play performance gains on multiple model recipes, boosting their accuracy by over 5\% on challenging long-video benchmarks like LVBench and Video-MME. Our analysis reveals that enabling an agent to control how it sees is key to unlocking more accurate, robust, and interpretable video reasoning.},
 }
 
+@misc{shiguang_shan_60635f34cd5807db,
+  title = {MAST: Motif-Augmented Diffusion with Search Tree for Spectroscopic Molecular Structure Elucidation},
+  author = {Chenghao Jia and Hong Chang and Mengdi Liu and Shiguang Shan and Xilin Chen},
+  year = {2026},
+  doi = {10.48550/ARXIV.2610.12067},
+  url = {https://doi.org/10.48550/ARXIV.2610.12067},
+  howpublished = {CoRR},
+  annotation = {中文辅助译名：MAST：用于光谱分子结构解析的带搜索树的动机增强扩散},
+}
+
 @misc{shiguang_shan_e92cffd73d96907b,
   title = {MindFlow: Mind Supernet Powered Thinking Flows for Research Idea Innovation},
   author = {Hong Chang and Zhangyang Gao and Chenglin Wu and Mengdi Liu and Xiaoxue Cheng and Yiheng Li and Keliang Li and Fanqi Kong and Cheng Yang and Wenyue Chen and Wenjue Chen and Yujian Yuan and Shiguang Shan},
@@ -620,6 +677,7 @@
   url = {https://doi.org/10.48550/ARXIV.2610.11966},
   howpublished = {CoRR},
   annotation = {中文辅助译名：MindFlow：思维超网驱动的研究理念创新思维流程},
+  abstract = {Research idea innovation is a fundamental engine of scientific progress, yet it remains difficult to generate and evaluate in a scalable and controllable way. This challenge lies in its inherently open-ended and multi-objective nature, where ideas should balance novelty, plausibility and feasibility. While recent LLM-based approaches have made progress through carefully designed prompts or agent pipelines, they are constrained by predefined, static ideation workflows. To address this limitation, we propose MindFlow, a framework that explicitly formulates ideation as a graph-structured Flow in Mind, which is composed of modular thinking operators and modeled by a probabilistic mind supernet. Given a research topic, a controller dynamically samples thinking flows to generate candidate ideas. This open-ended problem is optimized using a tournament-based relative ranking, enabling the controller to progressively favor higher-quality thinking flows. We further introduce an evaluation protocol that jointly assesses problem finding and problem solving, going beyond title- or abstractonly judgments. Across diverse topics, MindFlow shows its superiority as an explicit, controllable and optimizable research idea innovator.},
 }
 
 @misc{shiguang_shan_215d12289a2d33a8,
@@ -630,6 +688,7 @@
   url = {https://doi.org/10.1016/J.PATCOG.2026.113624},
   howpublished = {Pattern Recognit.},
   annotation = {中文辅助译名：MM-MoralBench：大型视觉语言模型的多模态道德评估基准},
+  abstract = {The rapid integration of Large Vision-Language Models (LVLMs) into critical domains necessitates comprehensive moral evaluation to ensure their alignment with human values. While extensive research has addressed moral evaluation in LLMs, text-centric assessments cannot adequately capture the complex contextual nuances and ambiguities introduced by visual modalities. To bridge this gap, we introduce MM-MoralBench, a multimodal moral evaluation benchmark grounded in Moral Foundations Theory. We construct unique multimodal scenarios by combining synthesized visual contexts with character dialogues to simulate real-world dilemmas where visual and linguistic information interact dynamically. Our benchmark assesses models across six moral foundations through moral judgment, classification, and response tasks. Extensive evaluations of over 20 LVLMs reveal that models exhibit pronounced moral alignment bias, diverging significantly from human consensus. Furthermore, our analysis indicates that general scaling or structural improvements yield diminishing returns in moral alignment, and thinking paradigm may trigger overthinking-induced failures in moral contexts, highlighting the necessity for targeted moral alignment strategies. Our benchmark is publicly available.},
 }
 
 @misc{shiguang_shan_73ebceb891a8c114,
@@ -706,6 +765,7 @@
   url = {https://doi.org/10.48550/ARXIV.2609.19719},
   howpublished = {CoRR},
   annotation = {中文辅助译名：SeetaPsych v1.0：用于基于行为的心理测量的开源计算机视觉工具包},
+  abstract = {Automated visual analysis opens new avenues for behavior--based psychological measurement. Nevertheless, existing technological modules are typically scattered across task specific systems with heterogeneous interfaces and disparate deployment requirements. In this work, we present SeetaPsych v1.0, an open source, unified and extensible computer vision toolkit designed to extract psychologically relevant signals from facial images and/or face based videos. The current release encompasses four major core modules aiming at behavior--based physiological perception: unified face based emotion analysis (simultaneous facial expression recognition, facial action unit detection, and valence--arousal estimation), camera based heart rate estimation, screen point--of--gaze estimation, and scene gaze following. A suite of auxiliary preprocessing modules for human centric visual analysis is also included, comprising face detection, facial landmark detection, and head detection. These functionalities are encapsulated within a modular Pipeline/Runner architecture that automatically resolves attribute dependencies, constructs computation graphs, and support intermediate result sharing among modules. SeetaPsych provides standardized Python APIs to facilitate reproducible, large scale analyses, alongside an interactive WebUI for rapid, code--free method evaluation. Overall, SeetaPsych offers an integrated and accessible visual measurement platform for research in psychology, behavioral science},
 }
 
 @misc{shiguang_shan_6a8194ca2ffb191e,
@@ -778,6 +838,7 @@
   url = {https://doi.org/10.48550/ARXIV.2609.19340},
   howpublished = {CoRR},
   annotation = {中文辅助译名：ViLoMan：学习人形机器人的视觉本体感觉全身局部操作技能},
+  abstract = {Humanoid loco-manipulation requires adaptive whole-body coordination to seamlessly integrate locomotion and physical interaction. Despite recent advances, learning autonomous loco-manipulation remains challenging due to the scarcity of diverse, physically executable robot-object interaction data and the difficulty of learning unified whole-body control directly from onboard observations. We present ViLoMan, a scalable framework for autonomous humanoid loco-manipulation. ViLoMan first transforms partial kinematic demonstrations of human-object interactions into complete, physically executable robot trajectories. It then leverages these trajectories within a teacher-student distillation framework to learn a unified policy that maps egocentric depth observations and proprioceptive measurements directly to joint-level whole-body actions. During deployment, the policy requires neither reference motions nor intermediate commands. We evaluate ViLoMan on door-closing tasks across diverse door configurations and robot initial conditions in both simulation and the real world. Experimental results demonstrate that a single policy enables a Unitree G1 humanoid to complete the full task using only onboard depth sensing and proprioception, while generalizing robustly across task variations and transferring effectively from simulation to reality. Project page: viloman-anonymous.pages.dev.},
 }
 
 @misc{shiguang_shan_aaca0bd9dd89773d,
@@ -818,7 +879,7 @@
   year = {2025},
   doi = {10.36227/techrxiv.176618816.64264497/v1},
   url = {https://doi.org/10.36227/techrxiv.176618816.64264497/v1},
-  howpublished = {学术期刊/预印本},
+  howpublished = {TechRxiv},
   annotation = {中文辅助译名：大型多模式模型的后门攻击和防御：调查},
   abstract = {Recent advances in Large Multimodal Models (LMMs) have achieved remarkable success across diverse downstream tasks. However, recent studies show that these models are highly vulnerable to backdoor attacks. Attackers may implant activatable triggers into the models to induce attacker-specified outputs. Compared with unimodal models, the multimodal nature of LMMs introduces new attack and defense challenges. To provide a landscape of such threats, we conduct a systematic survey of backdoor attacks and defenses in LMMs. Our study covers four major types of LMMs: Vision-Language Pretrained Models (VLPs), Text-Conditioned Diffusion Models (TDMs), Large Vision Language Models (LVLMs), and VLM-based Embodied AI. From the attack perspective, we organize existing studies based on their technical characteristics, which mainly include data poisoning, loss manipulation, and model editing. From the defense perspective, we categorize defense methods along the model development lifecycle, comprising the data preprocessing phase, training phase, and post-hoc phase. Finally, we highlight key trends and open challenges in current research. We hope this survey can serve as a foundation for promoting backdoor studies and developing more reliable LMMs in real-world deployments. A curated list of related resources is available at https://github.com/Robin-WZQ/Awesome-Backdoor-on-LMMs.},
 }
@@ -925,6 +986,7 @@
   url = {https://doi.org/10.48550/ARXIV.2503.06236},
   howpublished = {CoRR},
   annotation = {中文辅助译名：通过持续学习动态发展的分段任何模型用于医学图像分割},
+  abstract = {Medical image segmentation is essential for clinical diagnosis, surgical planning, and treatment monitoring. Traditional approaches typically strive to tackle all medical image segmentation scenarios via one-time learning. However, in practical applications, the diversity of scenarios and tasks in medical image segmentation continues to expand, necessitating models that can dynamically evolve to meet the demands of various segmentation tasks. Here, we introduce EvoSAM, a dynamically evolving medical image segmentation model that continuously accumulates new knowledge from an ever-expanding array of scenarios and tasks, enhancing its segmentation capabilities. Extensive evaluations on surgical image blood vessel segmentation and multi-site prostate MRI segmentation demonstrate that EvoSAM not only improves segmentation accuracy but also mitigates catastrophic forgetting. Further experiments conducted by surgical clinicians on blood vessel segmentation confirm that EvoSAM enhances segmentation efficiency based on user prompts, highlighting its potential as a promising tool for clinical applications.},
 }
 
 @misc{shiguang_shan_740021652391bb18,
@@ -979,6 +1041,7 @@
   url = {https://doi.org/10.1007/978-3-031-72970-6_19},
   howpublished = {ECCV (47)},
   annotation = {中文辅助译名：通过提示对任何内容进行标记},
+  abstract = {We present a unified, promptable model capable of simultaneously segmenting, recognizing, and captioning anything. Unlike SAM, we aim to build a versatile region representation in the wild via visual prompting. To achieve this, we train a generalizable model with massive segmentation masks, \eg, SA-1B masks, and semantic priors from a pre-trained CLIP model with 5 billion parameters. Specifically, we construct a promptable image decoder by adding a semantic token to each mask token. The semantic token is responsible for learning the semantic priors in a predefined concept space. Through joint optimization of segmentation on mask tokens and concept prediction on semantic tokens, our model exhibits strong regional recognition and localization capabilities. For example, an additional 38M-parameter causal text decoder trained from scratch sets a new record with a CIDEr score of 164.7 on the Visual Genome region captioning task. We believe this model can be a versatile region-level image tokenizer, capable of encoding general-purpose region context for a broad range of visual perception tasks. Code and models are available at \footnotesize \urlhttps://github.com/baaivision/tokenize-anything.},
 }
 
 @misc{shiguang_shan_993343396192bfd3,
@@ -1021,6 +1084,7 @@
   url = {https://doi.org/10.48550/ARXIV.2512.19022},
   howpublished = {CoRR},
   annotation = {中文辅助译名：引导视觉语言预训练模型进行增量人脸呈现攻击检测},
+  abstract = {Face Presentation Attack Detection (PAD) demands incremental learning (IL) to combat evolving spoofing tactics and domains. Privacy regulations, however, forbid retaining past data, necessitating rehearsal-free IL (RF-IL). Vision-Language Pre-trained (VLP) models, with their prompt-tunable cross-modal representations, enable efficient adaptation to new spoofing styles and domains. Capitalizing on this strength, we propose \textbfSVLP-IL, a VLP-based RF-IL framework that balances stability and plasticity via \textitMulti-Aspect Prompting (MAP) and \textitSelective Elastic Weight Consolidation (SEWC). MAP isolates domain dependencies, enhances distribution-shift sensitivity, and mitigates forgetting by jointly exploiting universal and domain-specific cues. SEWC selectively preserves critical weights from previous tasks, retaining essential knowledge while allowing flexibility for new adaptations. Comprehensive experiments across multiple PAD benchmarks show that SVLP-IL significantly reduces catastrophic forgetting and enhances performance on unseen domains. SVLP-IL offers a privacy-compliant, practical solution for robust lifelong PAD deployment in RF-IL settings.},
 }
 
 @misc{shiguang_shan_edb8828bcfad0060,
@@ -1062,7 +1126,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2503.08977},
   url = {https://aip.seu.edu.cn/wmzheng/main.htm},
-  howpublished = {CoRR},
+  howpublished = {IEEE Trans. Image Process.},
   annotation = {中文辅助译名：用于跨域面部动作单元检测的解耦双重对比学习},
   abstract = {Despite the impressive performance of current vision-based facial action unit (AU) detection approaches, they are heavily susceptible to the variations across different domains and the cross-domain AU detection methods are under-explored. In response to this challenge, we propose a decoupled doubly contrastive adaptation (D$^2$CA) approach to learn a purified AU representation that is semantically aligned for the source and target domains. Specifically, we decompose latent representations into AU-relevant and AU-irrelevant components, with the objective of exclusively facilitating adaptation within the AU-relevant subspace. To achieve the feature decoupling, D$^2$CA is trained to disentangle AU and domain factors by assessing the quality of synthesized faces in cross-domain scenarios when either AU or domain attributes are modified. To further strengthen feature decoupling, particularly in scenarios with limited AU data diversity, D$^2$CA employs a doubly contrastive learning mechanism comprising image and feature-level contrastive learning to ensure the quality of synthesized faces and mitigate feature ambiguities. This new framework leads to an automatically learned, dedicated separation of AU-relevant and domain-relevant factors, and it enables intuitive, scale-specific control of the cross-domain facial image synthesis. Extensive experiments demonstrate the efficacy of D$^2$CA in successfully decoupling AU and domain factors, yielding visually pleasing cross-domain synthe},
 }
@@ -1139,6 +1203,7 @@
   url = {https://doi.org/10.48550/ARXIV.2512.14341},
   howpublished = {CoRR},
   annotation = {中文辅助译名：针对恶意图像编辑的可转移防御},
+  abstract = {Recent approaches employing imperceptible perturbations in input images have demonstrated promising potential to counter malicious manipulations in diffusion-based image editing systems. However, existing methods suffer from limited transferability in cross-model evaluations. To address this, we propose Transferable Defense Against Malicious Image Edits (TDAE), a novel bimodal framework that enhances image immunity against malicious edits through coordinated image-text optimization. Specifically, at the visual defense level, we introduce FlatGrad Defense Mechanism (FDM), which incorporates gradient regularization into the adversarial objective. By explicitly steering the perturbations toward flat minima, FDM amplifies immune robustness against unseen editing models. For textual enhancement protection, we propose an adversarial optimization paradigm named Dynamic Prompt Defense (DPD), which periodically refines text embeddings to align the editing outcomes of immunized images with those of the original images, then updates the images under optimized embeddings. Through iterative adversarial updates to diverse embeddings, DPD enforces the generation of immunized images that seek a broader set of immunity-enhancing features, thereby achieving cross-model transferability. Extensive experimental results demonstrate that our TDAE achieves state-of-the-art performance in mitigating malicious edits under both intra- and cross-model evaluations.},
 }
 
 @misc{shiguang_shan_585a4f4f84e89fa5,
@@ -1159,6 +1224,7 @@
   url = {https://doi.org/10.48550/ARXIV.2503.17724},
   howpublished = {CoRR},
   annotation = {中文辅助译名：针对文本到图像扩散模型的隐形后门攻击},
+  abstract = {Backdoor attacks targeting text-to-image diffusion models have advanced rapidly. However, current backdoor samples often exhibit two key abnormalities compared to benign samples: 1) Semantic Consistency, where backdoor prompts tend to generate images with similar semantic content even with significant textual variations to the prompts; 2) Attention Consistency, where the trigger induces consistent structural responses in the cross-attention maps. These consistencies leave detectable traces for defenders, making backdoors easier to identify. In this paper, toward stealthy backdoor samples, we propose Trigger without Trace (TwT) by explicitly mitigating these consistencies. Specifically, our approach leverages syntactic structures as backdoor triggers to amplify the sensitivity to textual variations, effectively breaking down the semantic consistency. Besides, a regularization method based on Kernel Maximum Mean Discrepancy (KMMD) is proposed to align the distribution of cross-attention responses between backdoor and benign samples, thereby disrupting attention consistency. Extensive experiments demonstrate that our method achieves a 97.5% attack success rate while exhibiting stronger resistance to defenses. It achieves an average of over 98% backdoor samples bypassing three state-of-the-art detection mechanisms, revealing the vulnerabilities of current backdoor defense methods. The code is available at https://github.com/Robin-WZQ/TwT.},
 }
 
 @misc{shiguang_shan_c52dad85c2137b6b,
@@ -1266,6 +1332,7 @@
   url = {https://doi.org/10.48550/ARXIV.2502.04684},
   howpublished = {CoRR},
   annotation = {中文辅助译名：G2PDiffusion：使用扩散模型进行基因型到表型的预测},
+  abstract = {Understanding how genes influence phenotype across species is a fundamental challenge in genetic engineering, which will facilitate advances in various fields such as crop breeding, conservation biology, and personalized medicine. However, current phenotype prediction models are limited to individual species and expensive phenotype labeling process, making the genotype-to-phenotype prediction a highly domain-dependent and data-scarce problem. To this end, we suggest taking images as morphological proxies, facilitating cross-species generalization through large-scale multimodal pretraining. We propose the first genotype-to-phenotype diffusion model (G2PDiffusion) that generates morphological images from DNA considering two critical evolutionary signals, i.e., multiple sequence alignments (MSA) and environmental contexts. The model contains three novel components: 1) a MSA retrieval engine that identifies conserved and co-evolutionary patterns; 2) an environment-aware MSA conditional encoder that effectively models complex genotype-environment interactions; and 3) an adaptive phenomic alignment module to improve genotype-phenotype consistency. Extensive experiments show that integrating evolutionary signals with environmental context enriches the model's understanding of phenotype variability across species, thereby offering a valuable and promising exploration into advanced AI-assisted genomic analysis.},
 }
 
 @misc{shiguang_shan_d3921035f4dcc6c6,
@@ -1298,6 +1365,7 @@
   url = {https://doi.org/10.48550/ARXIV.2505.19084},
   howpublished = {CoRR},
   annotation = {中文辅助译名：Jodi：通过联合建模统一视觉生成和理解},
+  abstract = {Visual generation and understanding are two deeply interconnected aspects of human intelligence, yet they have been traditionally treated as separate tasks in machine learning. In this paper, we propose Jodi, a diffusion framework that unifies visual generation and understanding by jointly modeling the image domain and multiple label domains. Specifically, Jodi is built upon a linear diffusion transformer along with a role switch mechanism, which enables it to perform three particular types of tasks: (1) joint generation, where the model simultaneously generates images and multiple labels; (2) controllable generation, where images are generated conditioned on any combination of labels; and (3) image perception, where multiple labels can be predicted at once from a given image. Furthermore, we present the Joint-1.6M dataset, which contains 200,000 high-quality images collected from public sources, automatic labels for 7 visual domains, and LLM-generated captions. Extensive experiments demonstrate that Jodi excels in both generation and understanding tasks and exhibits strong extensibility to a wider range of visual domains. Code is available at https://github.com/VIPL-GENUN/Jodi.},
 }
 
 @misc{shiguang_shan_77e77209317c0445,
@@ -1308,6 +1376,7 @@
   url = {https://doi.org/10.48550/ARXIV.2512.06885},
   howpublished = {CoRR},
   annotation = {中文辅助译名：JoPano：通过联合建模生成统一全景},
+  abstract = {Panorama generation has recently attracted growing interest in the research community, with two core tasks, text-to-panorama and view-to-panorama generation. However, existing methods still face two major challenges: their U-Net-based architectures constrain the visual quality of the generated panoramas, and they usually treat the two core tasks independently, which leads to modeling redundancy and inefficiency. To overcome these challenges, we propose a joint-face panorama (JoPano) generation approach that unifies the two core tasks within a DiT-based model. To transfer the rich generative capabilities of existing DiT backbones learned from natural images to the panorama domain, we propose a Joint-Face Adapter built on the cubemap representation of panoramas, which enables a pretrained DiT to jointly model and generate different views of a panorama. We further apply Poisson Blending to reduce seam inconsistencies that often appear at the boundaries between cube faces. Correspondingly, we introduce Seam-SSIM and Seam-Sobel metrics to quantitatively evaluate the seam consistency. Moreover, we propose a condition switching mechanism that unifies text-to-panorama and view-to-panorama tasks within a single model. Comprehensive experiments show that JoPano can generate high-quality panoramas for both text-to-panorama and view-to-panorama generation tasks, achieving state-of-the-art performance on FID, CLIP-FID, IS, and CLIP-Score metrics.},
 }
 
 @misc{shiguang_shan_1d5ad08bb535fb6c,
@@ -1427,6 +1496,7 @@
   url = {https://doi.org/10.1007/978-3-031-73013-9_7},
   howpublished = {ECCV (85)},
   annotation = {中文辅助译名：T2IShield：防御文本到图像扩散模型的后门},
+  abstract = {While text-to-image diffusion models demonstrate impressive generation capabilities, they also exhibit vulnerability to backdoor attacks, which involve the manipulation of model outputs through malicious triggers. In this paper, for the first time, we propose a comprehensive defense method named T2IShield to detect, localize, and mitigate such attacks. Specifically, we find the "Assimilation Phenomenon" on the cross-attention maps caused by the backdoor trigger. Based on this key insight, we propose two effective backdoor detection methods: Frobenius Norm Threshold Truncation and Covariance Discriminant Analysis. Besides, we introduce a binary-search approach to localize the trigger within a backdoor sample and assess the efficacy of existing concept editing methods in mitigating backdoor attacks. Empirical evaluations on two advanced backdoor attack scenarios show the effectiveness of our proposed defense method. For backdoor sample detection, T2IShield achieves a detection F1 score of 88.9$\%$ with low computational cost. Furthermore, T2IShield achieves a localization F1 score of 86.4$\%$ and invalidates 99$\%$ poisoned samples. Codes are released at https://github.com/Robin-WZQ/T2IShield.},
 }
 
 @misc{shiguang_shan_6478c76fa4e54e5e,
@@ -1437,6 +1507,7 @@
   url = {https://doi.org/10.48550/ARXIV.2512.23953},
   howpublished = {CoRR},
   annotation = {中文辅助译名：T2VAtack：对文本到视频扩散模型的对抗性攻击},
+  abstract = {The rapid evolution of Text-to-Video (T2V) diffusion models has driven remarkable advancements in generating high-quality, temporally coherent videos from natural language descriptions. Despite these achievements, their vulnerability to adversarial attacks remains largely unexplored. In this paper, we introduce T2VAttack, a comprehensive study of adversarial attacks on T2V diffusion models from both semantic and temporal perspectives. Considering the inherently dynamic nature of video data, we propose two distinct attack objectives: a semantic objective to evaluate video-text alignment and a temporal objective to assess the temporal dynamics. To achieve an effective and efficient attack process, we propose two adversarial attack methods: (i) T2VAttack-S, which identifies semantically or temporally critical words in prompts and replaces them with synonyms via greedy search, and (ii) T2VAttack-I, which iteratively inserts optimized words with minimal perturbation to the prompt. By combining these objectives and strategies, we conduct a comprehensive evaluation on the adversarial robustness of several state-of-the-art T2V models, including ModelScope, CogVideoX, Open-Sora, and HunyuanVideo. Our experiments reveal that even minor prompt modifications, such as the substitution or insertion of a single word, can cause substantial degradation in semantic fidelity and temporal dynamics, highlighting critical vulnerabilities in current T2V diffusion models.},
 }
 
 @misc{shiguang_shan_8805b60994c0a2c9,
@@ -1477,7 +1548,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2511.13420},
   url = {https://doi.org/10.48550/ARXIV.2511.13420},
-  howpublished = {CoRR},
+  howpublished = {ACM International Conference on Multimedia (ACM MM)},
   annotation = {中文辅助译名：VOPE：重新审视自愿想象任务中视觉语言模型的幻觉},
   abstract = {Most research on hallucinations in Large Vision-Language Models (LVLMs) focuses on factual description tasks that prohibit any output absent from the image. However, little attention has been paid to hallucinations in voluntary imagination tasks, such as story writing, despite this human-like cognitive ability being essential for real-world generative applications. To address this limitation, we introduce Voluntary-imagined Object Presence Evaluation (VOPE. Our benchmark is available at https://github.com/qqwsad5/VOPE.)-a recheck-based evaluation benchmark for assessing LVLMs' grounding behavior in voluntary imagination tasks. Specifically, VOPE poses recheck-based questions to evaluate how an LVLM interprets the presence of the imagined objects in its own response. Rather than penalizing the imagined content itself, VOPE identifies hallucinations based on the correctness of the model's presence judgments for the generated objects. Built on this idea, we construct a dataset covering captioning, reasoning, and writing tasks with different levels of voluntary imagination. We apply VOPE to several mainstream LVLMs and hallucination mitigation methods, revealing two key findings: (1) most LVLMs hallucinate heavily during voluntary imagination, and their performance in presence evaluation is notably poor on imagined objects; (2) existing hallucination mitigation methods show limited effect in voluntary imagination tasks, making this an important direction for future research.},
 }

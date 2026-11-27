@@ -386,7 +386,7 @@
     "source_url": "https://openalex.org/W7212020719",
     "openalex_id": "https://openalex.org/W7212020719",
     "openalex_author_id": "https://openalex.org/A5026466982",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "abstract_en": "Decoding neural activity into natural speech is a frontier in cognitive neuroscience and brain-computer interfaces. Existing methods overlook two critical issues when decoding continuous long-sequence speech: the pronounced inter-subject variability and substantial temporal fluctuations within individual EEG signals, as well as the inherent transverse sparsity present in acoustic features. To address these issues, this paper proposes DA2Mel, a dual-dynamic adaptive network that enhances the perception of non-stationary neural signals. The Dynamic Subject-Specific Memory integrator (DSSM) forms an adaptive closed loop using identity-aware memory and momentum updating. It adapts to EEG distribution shifts from inter- and intra-subject variations, aligns with dynamic physiological states, and ensures long-term robustness. The Dual-Pathway Spatial-Channel Processor (DP-SCP) extracts critical channel information, fuses multi-scale spatial features, and bridges global trends and local details. In addition, the Stacked Fine-Grained Module (SFGM) employs a content-aware adaptive mechanism, fusing local convolutions with partial Top- \\(k\\) sparse attention. By dynamically reconstructing representation weights based on the instantaneous sparsity of acoustic features, SFGM distills pivotal characteristics and optimizes semantics under noise. Experimental results on the SparrKULee dataset demonstrate that DA2Mel outperforms state-of-the-art methods in both the Held-out Stories and Held-out Subjects settings, validating the superiority of our framework for continuous speech decoding.",
     "abstract_zh": "将神经活动解码为自然语音是认知神经科学和脑机接口的前沿。现有方法在解码连续长序列语音时忽略了两个关键问题：个体脑电图信号内明显的受试者间变异性和显着的时间波动，以及声学特征中固有的横向稀疏性。为了解决这些问题，本文提出了 DA2Mel，一种增强非平稳神经信号感知的双动态自适应网络。动态特定主题记忆积分器 (DSSM) 使用身份感知记忆和动量更新形成自适应闭环。它适应受试者间和受试者内变化的脑电图分布变化...",
     "abstract_source": "openalex_verified",
@@ -457,7 +457,7 @@
     "source_url": "https://openalex.org/W7163061540",
     "openalex_id": "https://openalex.org/W7163061540",
     "openalex_author_id": "https://openalex.org/A5026466982",
-    "cited_by_count": 6,
+    "cited_by_count": 8,
     "abstract_en": "Although artificial neural network (ANN) based speech enhancement (SE) methods demonstrate excellent performance, the high computational complexity and high energy consumption hinder their deployment in practical front-end processing tasks. Currently, the spiking neural networks (SNNs) have shown potential in reducing power consumption. However, the discrete binary activation and complex spatio-temporal dynamics of SNNs often result in information loss. The current challenge therefore focuses on how to maintain performance and reduce computational complexity. To address this issue, this work propose a Dual-Branch Hybrid Neural (DBHN) Network. 1) In terms of network architecture: A dual-branch network integrating ANN and SNN was designed, where the SNN branch reduces power consumption while the ANN branch addresses information loss; The BandSplit and Time-Frequency (TF) -Mamba modules were developed to simultaneously compress energy consumption and enhance model performance; Spiking Feature Extraction Group (SFEG) and Information Transformation Block (ITB) components were implemented with residual connections to mitigate information loss while further refining feature representations. 2) To facilitate inter-branch information fusion: An Interaction module was designed to promote information exchange at various stages of the dual-branch network; A TF-Cross Attention-Fusion module was designed to perform time-frequency domain fusion of dual-branch information while data-adaptively guiding the SNN branch to retain more critical information. Results show that the proposed model maintains superior performance across three public datasets while achieving an average 7.5 fold reduction in computational complexity compared to baseline models.",
     "abstract_zh": "尽管基于人工神经网络（ANN）的语音增强（SE）方法表现出优异的性能，但高计算复杂度和高能耗阻碍了它们在实际前端处理任务中的部署。目前，脉冲神经网络（SNN）已显示出降低功耗的潜力。然而，SNN 的离散二元激活和复杂的时空动态通常会导致信息丢失。因此，当前的挑战集中在如何保持性能并降低计算复杂度。为了解决这个问题，这项工作提出了一种双分支混合神经网络（DBHN）。 1）网络架构方面：设计了一种融合ANN和SNN的双分支网络，...",
     "abstract_source": "openalex_verified",
@@ -544,10 +544,12 @@
     "scholar_id": "panorama_zhao_lv",
     "scholar_name": "吕钊",
     "scholar_ids": [
-      "panorama_zhao_lv"
+      "panorama_zhao_lv",
+      "jianhua_tao"
     ],
     "scholar_names": [
-      "吕钊"
+      "吕钊",
+      "陶建华"
     ],
     "source_record_ids": [
       "panorama_zhao_lv_2f0c216f800e225d"
@@ -566,10 +568,21 @@
         ],
         "confidence": "medium",
         "note": ""
+      },
+      "jianhua_tao": {
+        "category_id": "eeg_benchmark",
+        "label": "脑电基准、数据与评测",
+        "scholar_name": "陶建华",
+        "secondary_tags": [
+          "智能芯片与计算系统"
+        ],
+        "confidence": "medium",
+        "note": ""
       }
     },
     "primary_categories_by_scholar": [
-      "吕钊：脑电基准、数据与评测"
+      "吕钊：脑电基准、数据与评测",
+      "陶建华：脑电基准、数据与评测"
     ],
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "category_id": "eeg_benchmark",
@@ -598,9 +611,9 @@
     "openalex_id": "https://openalex.org/W7155044693",
     "openalex_author_id": "https://openalex.org/A5026466982",
     "cited_by_count": 1,
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Alzheimer’s disease (AD) and frontotemporal dementia (FTD) are frequently misdiagnosed due to overlapping early symptoms. Electroencephalography (EEG) provides a non-invasive, cost-effective modality for diagnosis, yet existing methods often lack global perspective in feature extraction and fusion, while neglecting the complex spatial topology of brain networks. Here, we propose GCAF-Net, a geometry-informed cross-attention fusion graph neural network. Its backbone integrates functional connectivity and spectral features with electrode spatial coordinates and enables the spatial topology to be dynamically updated throughout training. It leverages the Bidirectional Cross-Attention Block (BCAB) and Conditional Local Feature Encoding (CLFE) modules to capture and enhance spatial–functional interactions, thereby generating more discriminative representations. Our method outperforms existing deep learning approaches, achieving 97% accuracy on the ds004504 dataset and 98.69% accuracy on the BrainLat dataset. These results demonstrate that GCAF-Net provides a promising, generalizable framework for EEG-based dementia classification.",
+    "abstract_zh": "阿尔茨海默病（AD）和额颞叶痴呆（FTD）由于早期症状重叠，常被误诊。脑电图（EEG）提供了一种非侵入性、成本效益高的诊断方法，但现有方法在特征提取和融合方面常缺乏全局视角，同时忽略了大脑网络的复杂空间拓扑。在此，我们提出了GCAF-Net，一种几何信息驱动的交叉注意力融合图神经网络。其主干将功能连接性和谱特征与电极空间坐标整合，并使空间拓扑在整个训练过程中动态更新。它利用双向交叉注意力模块（BCAB）和条件局部特征编码（CLFE）方法…",
+    "abstract_source": "openalex_verified",
     "topics": [
       "医学影像与脑疾病诊断"
     ],
@@ -623,7 +636,9 @@
     ],
     "resource_ids": [],
     "code_urls": [],
-    "data_urls": [],
+    "data_urls": [
+      "https://openneuro.org/"
+    ],
     "model_urls": [],
     "scholar_categories": {
       "panorama_zhao_lv": {
@@ -861,7 +876,7 @@
     "source_url": "https://openalex.org/W7221063529",
     "openalex_id": "https://openalex.org/W7221063529",
     "openalex_author_id": "https://openalex.org/A5026466982",
-    "cited_by_count": 1,
+    "cited_by_count": 3,
     "abstract_en": "Ancient Chinese characters hold profound cultural and scholarly value, yet their images often suffer from erosion, abrasion, fractures, and noise due to aging, resulting in blurred strokes and missing edges. While deep learningbased image restoration has advanced significantly, the complex structures and unique configurations of ancient characters present distinct challenges. Specifically, the deep entanglement between noise and fine strokes makes it challenging to strike a balance between denoising and preserving subtle stroke details. Precisely separating these components remains a critical challenge, as conventional methods struggle to disentangle them effectively. To address these issues, we propose LWTformer, a novel architecture integrating learnable 2D Discrete Wavelet Transform (2D-DWT) for ancient character image restoration. Our key contribution lies in a learnable wavelet downsampling module (WaveDown), which precisely separates ancient character images into low-frequency approximate components that preserve overall character structures and highfrequency detail components that capture distinctive stroke features. Additionally, we introduce Spatial-Enhanced Attention (SEA) and Wavelet-Aware Convolutional Gated Attention (WACGA) to better capture fine strokes and damaged edges. Experiments on Oracle Bone Inscriptions and Warring States Bamboo Slips datasets show that LWTformer outperforms state-of-the-art methods both qualitatively and quantitatively, providing a technical approach more aligned with the glyph structures for ancient Chinese character image restoration. Our code is publicly available at https://github.com/INWLY/LWTformer.",
     "abstract_zh": "古代汉字具有深厚的文化和学术价值，但由于年代久远，其图像常常受到侵蚀、磨损、断裂、杂色等影响，导致笔画模糊、边缘缺失。虽然基于深度学习的图像修复取得了显着进展，但古代字符的复杂结构和独特配置提出了明显的挑战。具体来说，噪声和精细笔划之间的深度纠缠使得在去噪和保留微妙笔划细节之间取得平衡具有挑战性。精确分离这些成分仍然是一个严峻的挑战，因为传统方法很难有效地解开它们。为了解决这些问题，我们提出了 LWTformer，一种新颖的架构集成...",
     "abstract_source": "openalex_verified",
@@ -908,7 +923,7 @@
     "primary_categories_by_scholar": [
       "吕钊：脑电基准、数据与评测"
     ],
-    "resource_status": "已关联公开代码/数据/模型资源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "eeg_benchmark",
     "primary_category": "脑电基准、数据与评测"
   },
@@ -1084,10 +1099,12 @@
     "openalex_id": "https://openalex.org/W7166846921",
     "openalex_author_id": "https://openalex.org/A5026466982",
     "cited_by_count": 0,
-    "abstract_en": "Cunhang Fan, Jun Zhang, Xue Zhang, Shuai Zhang, Zhao Lv, Jianhua Tao, Zhengqi Wen. Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2026.",
+    "abstract_en": "Large Language Models (LLMs) often generate factually incorrect content, known as “hallucinations”, which undermine the reliability and safety of their outputs. Existing hallucination detection methods either depend on external knowledge sources, incurring high computational costs and limiting real-time applicability, or extract the model’s internal states, leading to poor generalization. To address these issues, this paper proposes ReFL, a hallucination detection framework. ReFL leverages corrective in-context learning to dynamically guide LLMs to recognize their own prediction errors and adjust internal representations, critically without updating model weights. Specifically, by introducing a corrective in-context learning strategy, where triplets of input text, model prediction, and ground-truth label are embedded into the prompt to make the model explicitly aware of its own errors. The model reflects on prior outputs to adjust its internal states and generate semantically structured representations better aligned with factuality. This feedback mechanism encourages the model to shape a more coherent semantic space and enhances the LLM’s internal sensitivity to hallucinations. Experimental results on two benchmark datasets demonstrate that ReFL consistently outperforms existing methods, achieving state-of-the-art performance.",
     "abstract_zh": "范存航，张军，张学，张帅，吕赵，陶建华，文正奇。计算语言学协会第 64 届年会论文集（第一卷：长论文）。 2026 年。",
     "abstract_source": "openalex_verified",
-    "topics": [],
+    "topics": [
+      "多模态与大语言模型"
+    ],
     "verification": "DBLP官方SPARQL作者身份核验记录（PID: 46/2916-1）",
     "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql",
@@ -1239,7 +1256,7 @@
     "source_url": "https://openalex.org/W7140312662",
     "openalex_id": "https://openalex.org/W7140312662",
     "openalex_author_id": "https://openalex.org/A5026466982",
-    "cited_by_count": 11,
+    "cited_by_count": 12,
     "abstract_en": "Speech enhancement (SE) as a front-end task, especially in edge device deployment, requires low complexity and power consumption. However, deploying most artificial neural network (ANN)-based SE models while ensuring performance is challenging, particularly with the rapid development of large models in recent years. Spiking neural networks (SNNs) have shown potential in reducing power consumption. However, SNN-based SE models face two main challenges: on one hand, directly converting an ANN model to a SNN model introduces redundant modules, leading to difficulties in model training and information mismatch; on the other hand, the discrete binary activation and complex spatio-temporal dynamics of SNNs often result in information loss. To address these challenges, this paper proposes the SNN Speech Enhancement Network (SSE-Net). Unlike conventional approaches that convert ANNs to SNNs, all modules in SSE-Net are specifically designed for spike signal characteristics. Furthermore, the method innovatively develops a spiking feature extraction group that simultaneously converts information into spike signals while extracting original speech features, thereby effectively reducing information loss while significantly lowering both power consumption and computational complexity. The proposed method further designs information transformation blocks to convert spike signals back into continuous signals, fine-tuning and supplementing the speech information. Experimental results demonstrate that our proposed model achieves state of the art (SOTA) performance compared to the best SNN-SE models, with a 62% reduction in power proxy and 11% reduction in power cost, it also demonstrates strong competitiveness when compared with ANN-based SE models.",
     "abstract_zh": "语音增强（SE）作为前端任务，尤其是在边缘设备部署中，需要低复杂度和功耗。然而，在确保性能的同时部署大多数基于人工神经网络（ANN）的 SE 模型具有挑战性，特别是近年来大型模型的快速发展。脉冲神经网络（SNN）已显示出降低功耗的潜力。然而，基于SNN的SE模型面临两个主要挑战：一方面，直接将ANN模型转换为SNN模型引入了冗余模块，导致模型训练困难和信息不匹配；另一方面，SNN 的离散二元激活和复杂的时空动态通常会导致信息丢失。要添加...",
     "abstract_source": "openalex_verified",
@@ -1946,7 +1963,7 @@
     "source_url": "https://openalex.org/W4414359832",
     "openalex_id": "https://openalex.org/W4414359832",
     "openalex_author_id": "https://openalex.org/A5026466982",
-    "cited_by_count": 17,
+    "cited_by_count": 19,
     "abstract_en": "Abnormal brain functional network is an effective biomarker for brain disease diagnosis. Most existing methods focus on mining discriminative information from whole-brain connectivity patterns. However, multi-level collaboration is the foundation of efficient brain function, in addition to the whole-brain network, there are multiple sub-networks that can quickly integrate and process specific cognitive functions, forming the modular community structure of the brain. To address this gap, we propose a novel method, community-aware graph Transformer (CAGT), that integrates the community information of sub-networks and the topological information of brain graph into the Transformer architecture for better brain disorder identification. CAGT enhances information exchange within and between functional communities through dual-scale feature fusion, capturing interactive information across various scales. Additionally, it incorporates prior knowledge to design brain region position encoding and guide the self-attention, thereby enhancing the spatial awareness of the Transformer and aligning it with the brain's natural information transfer process. Experimental results indicate that our proposed method significantly improves performance on both large and small datasets, and can reliably capture the interactions between sub-networks, demonstrating its generalization and interpretability.",
     "abstract_zh": "脑功能网络异常是诊断脑部疾病的有效生物标志物。大多数现有方法侧重于从全脑连接模式中挖掘判别性信息。然而，多层次协作是大脑高效运作的基础，除了全脑网络外，还有多个子网络可以快速整合和处理特定的认知功能，形成大脑的模块化群落结构。为了解决这一差距，我们提出了一种新的方法，即社区感知图Transformer（CAGT），它将子网络的社区信息和脑图的拓扑信息集成到Transformer架构中，以更好地识别脑部疾病。 CAGT增强...",
     "abstract_source": "openalex_verified",
@@ -2239,7 +2256,7 @@
     "openalex_author_id": "https://openalex.org/A5112613657",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 15,
+    "cited_by_count": 16,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -2452,7 +2469,7 @@
     "primary_categories_by_scholar": [
       "吕钊：脑电基准、数据与评测"
     ],
-    "resource_status": "已关联公开代码/数据/模型资源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "eeg_benchmark",
     "primary_category": "脑电基准、数据与评测"
   },
@@ -2461,7 +2478,7 @@
     "title_en": "DMF2Mel: A Dynamic Multiscale Fusion Network for EEG-Driven Mel Spectrogram Reconstruction",
     "title_zh": "DMF2Mel：用于脑电图驱动的 Mel 频谱图重建的动态多尺度融合网络",
     "year": 2025,
-    "venue": "arXiv preprint",
+    "venue": "ACM International Conference on Multimedia (ACM MM)",
     "authors": [
       "Cunhang Fan",
       "Sheng Zhang",
@@ -2493,7 +2510,7 @@
     "openalex_author_id": "https://openalex.org/A5026466982",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 11,
+    "cited_by_count": 12,
     "publication_types": "",
     "candidate_source": true,
     "source_kind": "中国985/211高校情感计算与脑电方向全景名单（2026-11-15）",
@@ -2512,7 +2529,7 @@
     "scholar_id": "panorama_zhao_lv",
     "scholar_name": "吕钊",
     "work_title_group": "e87845a60164",
-    "resource_status": "已关联公开代码/数据/模型资源",
+    "resource_status": "已关联公开资源入口",
     "scholar_ids": [
       "panorama_zhao_lv"
     ],
@@ -2712,7 +2729,7 @@
     "title_en": "M3ANet: Multi-scale and Multi-Modal Alignment Network for Brain-Assisted Target Speaker Extraction",
     "title_zh": "M3ANet：用于脑辅助目标说话人提取的多尺度和多模态对齐网络",
     "year": 2025,
-    "venue": "arXiv preprint",
+    "venue": "International Joint Conference on Artificial Intelligence",
     "authors": [
       "Cunhang Fan",
       "Ying Chen",
@@ -2766,7 +2783,7 @@
     "scholar_id": "panorama_zhao_lv",
     "scholar_name": "吕钊",
     "work_title_group": "f2092d9d3a30",
-    "resource_status": "已关联公开代码/数据/模型资源",
+    "resource_status": "已关联公开资源入口",
     "scholar_ids": [
       "panorama_zhao_lv"
     ],
@@ -2821,9 +2838,9 @@
     "openalex_id": "https://openalex.org/W4415433318",
     "openalex_author_id": "https://openalex.org/A5026466982",
     "cited_by_count": 3,
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "In a cocktail party scenario, humans can selectively attend to different speakers. EEG-based auditory attention detection (AAD) aims to identify the attended speaker from brain signals. Existing AAD methods enhance features through temporal-frequency fusion, but frequency features incur heavy computational cost with limited contribution. Furthermore, many methods utilize attention mechanisms to capture temporal dynamics, which may not fully capture the complex interplay of spatial and temporal information. To address these issues, we propose a spectro-spatial features enhanced deep spatiotemporal network (SSF-DST). SSF-DST efficiently extracts spectro-spatial features from frequency domain to enhance spatial patterns of EEG, and constructs deep spatiotemporal features to capture long-term dependencies and spatial patterns. Experimental results demonstrate that SSF-DST outperforms the state-of-the-art model in classification accuracy while reducing the trainable parameters by 50%.",
+    "abstract_zh": "在鸡尾酒会场景中，人类可以选择性地注意不同的发言者。基于脑电图（EEG）的听觉注意检测（AAD）旨在从脑信号中识别所关注的发言者。现有的AAD方法通过时频融合来增强特征，但频率特征带来较高的计算成本，而贡献有限。此外，许多方法利用注意力机制来捕捉时间动态，但可能无法充分捕捉空间和时间信息的复杂交互。为了解决这些问题，我们提出了一种频谱-空间特征增强深度时空网络（SSF-DST）。SSF-DST高效地从频域提取频谱-空间特征，以增强EEG的空间模式，并构建...",
+    "abstract_source": "openalex_verified",
     "topics": [],
     "verification": "OpenAlex作者ID与机构/合作网络交叉核验记录（https://openalex.org/A5026466982）",
     "status": "已索引出版/会议记录",
@@ -5012,7 +5029,7 @@
     "title_en": "How do the resting EEG preprocessing states affect the outcomes of postprocessing?",
     "title_zh": "静息脑电图预处理状态如何影响后处理的结果？",
     "year": 2023,
-    "venue": "arXiv preprint",
+    "venue": "NeuroImage",
     "authors": [
       "Shiang Hu",
       "Jie Ruan",

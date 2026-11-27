@@ -75,7 +75,7 @@
     "title_en": "When Model Merging Breaks Routing: Training-Free Calibration for MoE",
     "title_zh": "当模型合并中断路由时：MoE 的免培训校准",
     "year": 2026,
-    "venue": "CoRR",
+    "venue": "International Conference on Machine Learning",
     "authors": [
       "Canbin Huang",
       "Tianyuan Shi",
@@ -91,13 +91,13 @@
     "source_url": "https://dblp.org/rec/journals/corr/abs-2606-03391.html",
     "openalex_id": "https://openalex.org/W7163409235",
     "openalex_author_id": "https://openalex.org/A5040062188",
-    "cited_by_count": 1,
+    "cited_by_count": 2,
     "abstract_en": "Model merging has emerged as a cost-effective approach for consolidating the capabilities of multiple LLMs without retraining. However, existing merging techniques, largely based on linear parameter arithmetic or optimization, struggle when applied to Mixture-of-Experts (MoE) architectures. We identify a critical failure mode in MoE merging, termed routing breakdown, in which the merged router fails to dispatch tokens to suitable experts. Routing breakdown stems from the sensitivity of the non-linear softmax and discrete Top-k routing mechanisms to parameter perturbations from merging, a sensitivity further amplified by load-balancing constraints imposed during MoE pretraining. Because fine-tuned experts exhibit distinct specializations, even modest misrouting can cause severe performance degradation. To address this issue, we propose Hessian-Aware Router Calibration (HARC), a training-free framework that leverages second-order curvature information to realign the merged router. This approach admits a closed-form solution that can be efficiently solved using a matrix-free conjugate gradient method. Experiments on mathematical reasoning and code generation tasks show that HARC effectively mitigates routing breakdown across diverse MoE merging baselines and leads to substantial performance improvements. Our code is available at https://github.com/huangcb01/HARC.",
     "abstract_zh": "模型合并已成为一种经济有效的方法，可以在无需重新培训的情况下整合多个大语言模型的能力。然而，现有的合并技术（主要基于线性参数算术或优化）在应用于专家混合 (MoE) 架构时会遇到困难。我们确定了 MoE 合并中的一个关键故障模式，称为路由故障，其中合并的路由器无法将令牌分派给合适的专家。路由故障源于非线性 softmax 和离散 Top-k 路由机制对合并引起的参数扰动的敏感性，这种敏感性通过 MoE 预训练期间施加的负载平衡约束进一步放大。由于经过微调的专家表现出独特的专业知识，因此...",
     "abstract_source": "openalex_verified",
     "topics": [],
     "verification": "DBLP官方SPARQL作者身份核验记录（PID: 90/5936）",
-    "status": "预印本记录",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "record_id": "panorama_xiaojun_quan_4284d5e3bfca02b5",
@@ -134,7 +134,7 @@
     "primary_categories_by_scholar": [
       "权小军：脑电基础模型与通用解码"
     ],
-    "resource_status": "已关联公开代码/数据/模型资源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "eeg_foundation",
     "primary_category": "脑电基础模型与通用解码"
   },
@@ -143,7 +143,7 @@
     "title_en": "Unleashing Implicit Rewards: Prefix-Value Learning for Distribution-Level Optimization",
     "title_zh": "释放隐性奖励：用于分布级优化的前缀值学习",
     "year": 2026,
-    "venue": "CoRR",
+    "venue": "International Conference on Machine Learning",
     "authors": [
       "Shiping Gao",
       "Hongzhan Chen",
@@ -166,7 +166,7 @@
       "强化学习与决策优化"
     ],
     "verification": "DBLP官方SPARQL作者身份核验记录（PID: 90/5936）",
-    "status": "预印本记录",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "record_id": "panorama_xiaojun_quan_c08b285237377548",
@@ -205,7 +205,7 @@
     "primary_categories_by_scholar": [
       "权小军：脑电基础模型与通用解码"
     ],
-    "resource_status": "已关联公开代码/数据/模型资源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "eeg_foundation",
     "primary_category": "脑电基础模型与通用解码"
   },
@@ -230,7 +230,7 @@
     "source_url": "https://dblp.org/rec/journals/corr/abs-2603-00963.html",
     "openalex_id": "https://openalex.org/W7133340446",
     "openalex_author_id": "https://openalex.org/A5040062188",
-    "cited_by_count": 1,
+    "cited_by_count": 2,
     "abstract_en": "While reinforcement learning (RL) has been central to the recent success of large language models (LLMs), RL optimization is notoriously unstable, especially when compared to supervised fine-tuning (SFT). In this work, we investigate the stability gap between SFT and RL from a gradient-based perspective, and show that the convexity of the SFT loss with respect to model logits plays a key role in enabling stable training. Our theoretical analysis demonstrates that this property induces favorable gradient directionality during optimization. In contrast, Proximal Policy Optimization (PPO), a widely adopted policy gradient algorithm utilizing a clipped surrogate objective, lacks this stabilizing property. Motivated by this observation, we propose Logits Convex Optimization (LCO), a simple yet effective policy optimization framework that aligns the learned policy with an optimal target derived from the original RL objective, thereby emulating the stabilizing effects of logits-level convexity. Extensive experiments across multiple model families show that our LCO framework consistently improves training stability and outperforms conventional RL methods on a broad range of benchmarks.",
     "abstract_zh": "虽然强化学习 (RL) 一直是大型语言模型 (LLM) 最近成功的核心，但 RL 优化却非常不稳定，尤其是与监督微调 (SFT) 相比。在这项工作中，我们从基于梯度的角度研究了 SFT 和 RL 之间的稳定性差距，并表明 SFT 损失相对于模型 logits 的凸性在实现稳定训练方面起着关键作用。我们的理论分析表明，这种特性在优化过程中会产生有利的梯度方向性。相比之下，近端策略优化（PPO）是一种广泛采用的策略梯度算法，利用修剪的代理目标，缺乏这种稳定特性。受这一观察的启发，我们建议...",
     "abstract_source": "openalex_verified",
@@ -508,7 +508,7 @@
     "source_url": "https://dblp.org/rec/conf/acl/LiuWGQ26.html",
     "openalex_id": "https://openalex.org/W4414429882",
     "openalex_author_id": "https://openalex.org/A5040062188",
-    "cited_by_count": 17,
+    "cited_by_count": 18,
     "abstract_en": "Proactive dialogue has emerged as a critical and challenging research problem in advancing large language models (LLMs). Existing works predominantly focus on domain-specific or task-oriented scenarios, which leads to fragmented evaluations and limits the comprehensive exploration of models' proactive dialogue abilities. In this work, we propose ProactiveEval, a unified framework for evaluating proactive dialogue capabilities of LLMs. This framework decomposes proactive dialogue into target planning and dialogue guidance, establishing evaluation metrics across various domains. Moreover, it also enables the automatic generation of diverse and challenging evaluation data. Based on the proposed framework, we develop 328 evaluation environments spanning 6 distinct domains. Through experiments with 22 different types of LLMs, we show that DeepSeek-R1 and Claude-3.7-Sonnet exhibit exceptional performance on target planning and dialogue guidance tasks, respectively. Finally, we investigate how reasoning capabilities influence proactive behaviors and discuss their implications for future model development. Our code and data are available at the https://github.com/liutj9/ProactiveEval.",
     "abstract_zh": "主动对话已成为推进大语言模型（LLM）的一个关键且具有挑战性的研究问题。现有的工作主要关注特定领域或面向任务的场景，这导致评估碎片化，限制了模型主动对话能力的全面探索。在这项工作中，我们提出了 ProactiveEval，一个用于评估大语言模型主动对话能力的统一框架。该框架将主动对话分解为目标规划和对话指导，建立跨领域的评估指标。此外，它还能够自动生成多样化且具有挑战性的评估数据。基于所提出的框架，我们开发了 328 个评估环境......",
     "abstract_source": "openalex_verified",
@@ -551,7 +551,7 @@
     "primary_categories_by_scholar": [
       "权小军：脑电基准、数据与评测"
     ],
-    "resource_status": "已关联公开代码/数据/模型资源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "eeg_benchmark",
     "primary_category": "脑电基准、数据与评测"
   },
@@ -579,7 +579,7 @@
     "source_url": "https://dblp.org/rec/conf/aaai/ShiWHQLYZHK26.html",
     "openalex_id": "https://openalex.org/W7138113670",
     "openalex_author_id": "https://openalex.org/A5040062188",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "abstract_en": "While fusing the capacities and advantages of various large language models offers a pathway to construct more powerful and versatile models, a fundamental challenge is to properly select advantageous model during training. Existing fusion methods primarily focus on the training mode that uses cross entropy on ground truth in a teacher-forcing setup to measure a model's advantage, which may provide limited insight towards model advantage. In this paper, we introduce a novel approach that enhances the fusion process by incorporating both the training and inference modes. Our method evaluates model advantage not only through cross entropy during training but also by considering inference outputs, providing a more comprehensive assessment. To combine the two modes effectively, we introduce ProFuser to progressively transition from inference mode to training mode. To validate ProFuser's effectiveness, we fused three models, including Vicuna-7B-v1.5, Llama-2-7B-Chat, and MPT-7B-8K-Chat, and demonstrated the improved performance in knowledge, reasoning, and safety compared to baseline methods.",
     "abstract_zh": "虽然融合各种大型语言模型的能力和优势提供了构建更强大、更通用的模型的途径，但一个根本的挑战是在训练过程中正确选择有利的模型。现有的融合方法主要集中于在教师强制设置中使用地面实况的交叉熵来衡量模型优势的训练模式，这可能对模型优势提供有限的洞察。在本文中，我们介绍了一种通过结合训练和推理模式来增强融合过程的新颖方法。我们的方法不仅通过训练期间的交叉熵来评估模型优势，还通过考虑推理输出，提供更全面的评估。为了...",
     "abstract_source": "openalex_verified",
@@ -645,7 +645,7 @@
     "source_url": "https://dblp.org/rec/conf/iclr/YangSLCWYQH26.html",
     "openalex_id": "https://openalex.org/W4415334799",
     "openalex_author_id": "https://openalex.org/A5040062188",
-    "cited_by_count": 36,
+    "cited_by_count": 41,
     "abstract_en": "Progress in long-context reasoning for large language models (LLMs) has lagged behind other recent advances. This gap arises not only from the intrinsic difficulty of processing long texts, but also from the scarcity of reliable human annotations and programmatically verifiable reward signals. In this paper, we propose SPELL, a multi-role self-play reinforcement learning framework that enables scalable, label-free optimization for long-context reasoning. SPELL integrates three cyclical roles-questioner, responder, and verifier-within a single model to enable continual self-improvement. The questioner generates questions from raw documents paired with reference answers; the responder learns to solve these questions based on the documents; and the verifier evaluates semantic equivalence between the responder's output and the questioner's reference answer, producing reward signals to guide continual training. To stabilize training, we introduce an automated curriculum that gradually increases document length and a reward function that adapts question difficulty to the model's evolving capabilities. Extensive experiments on six long-context benchmarks show that SPELL consistently improves performance across diverse LLMs and outperforms equally sized models fine-tuned on large-scale annotated data. Notably, SPELL achieves an average 7.6-point gain in pass@8 on the strong reasoning model Qwen3-30B-A3B-Thinking, raising its performance ceiling and showing promise for scaling to even more capable models. Our code is available at https://github.com/Tongyi-Zhiwen/Qwen-Doc.",
     "abstract_zh": "大型语言模型（LLM）的长上下文推理的进展落后于其他最新进展。这种差距不仅源于处理长文本的内在困难，还源于可靠的人类注释和可编程验证的奖励信号的稀缺。在本文中，我们提出了 SPELL，这是一种多角色自我对弈强化学习框架，可以实现长上下文推理的可扩展、无标签优化。 SPELL 将三个循环角色（提问者、响应者和验证者）集成在一个模型中，以实现持续的自我改进。提问者根据原始文档和参考答案生成问题；应答者根据文档学习解决这些问题；一个...",
     "abstract_source": "openalex_verified",
@@ -692,7 +692,7 @@
     "primary_categories_by_scholar": [
       "权小军：脑电基准、数据与评测"
     ],
-    "resource_status": "已关联公开代码/数据/模型资源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "eeg_benchmark",
     "primary_category": "脑电基准、数据与评测"
   },
@@ -716,7 +716,7 @@
     "source_url": "https://dblp.org/rec/conf/nips/HuangSZCQ25.html",
     "openalex_id": "https://openalex.org/W4416247041",
     "openalex_author_id": "https://openalex.org/A5040062188",
-    "cited_by_count": 10,
+    "cited_by_count": 11,
     "abstract_en": "Large language model (LLM) routers improve the efficiency of multi-model systems by directing each query to the most appropriate model while leveraging the diverse strengths of heterogeneous LLMs.Most existing approaches frame routing as a classification problem based solely on the input query.While this reduces overhead by avoiding inference across all models, it overlooks valuable information that could be gleaned from potential outputs and fails to capture implicit intent or contextual nuances that often emerge only during response generation.These limitations can result in suboptimal routing decisions, particularly for complex or ambiguous queries that require deeper semantic understanding.To address this challenge, we propose Lookahead, a routing framework that \"foresees\" potential model outputs by predicting their latent representations and uses these predictions to guide model selection, thus enabling more informed routing without full inference.Within this framework, we implement two approaches based on causal and masked language models.Empirical evaluations across seven public benchmarks-spanning instruction following, mathematical reasoning, and code generation-show that Lookahead consistently outperforms existing routing baselines, achieving an average performance gain of 7.7% over the state-of-the-art.Our code is available at https://github.com/huangcb01/lookahead-routing.",
     "abstract_zh": "大型语言模型 (LLM) 路由器将每个查询定向到最合适的模型，同时利用异构 LLM 的不同优势，从而提高多模型系统的效率。大多数现有方法将路由视为仅基于输入查询的分类问题。虽然这通过避免跨所有模型进行推理来减少开销，但它忽略了可以从潜在输出中收集的有价值的信息，并且无法捕获通常仅在响应生成期间出现的隐式意图或上下文细微差别。这些限制可能会导致次优的路由决策，特别是对于需要更深入语义理解的复杂或模糊查询。为了应对这一挑战，我们提出 Lookahead...",
     "abstract_source": "openalex_verified",
@@ -763,7 +763,7 @@
     "primary_categories_by_scholar": [
       "权小军：脑电基准、数据与评测"
     ],
-    "resource_status": "已关联公开代码/数据/模型资源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "eeg_benchmark",
     "primary_category": "脑电基准、数据与评测"
   },
@@ -930,7 +930,7 @@
     "source_url": "https://dblp.org/rec/conf/iclr/GaoWGQW25.html",
     "openalex_id": "https://openalex.org/W4415187335",
     "openalex_author_id": "https://openalex.org/A5040062188",
-    "cited_by_count": 7,
+    "cited_by_count": 10,
     "abstract_en": "Alignment techniques enable Large Language Models (LLMs) to generate outputs that align with human preferences and play a crucial role in their effectiveness. However, their impact often diminishes when applied to Small Language Models (SLMs), likely due to the limited capacity of these models. Instead of directly applying existing alignment techniques to SLMs, we propose to utilize a well-aligned teacher LLM to guide the alignment process for these models, thereby facilitating the transfer of the teacher's knowledge of human preferences to the student model. To achieve this, we first explore a straightforward approach, Dual-Constrained Knowledge Distillation (DCKD), that employs knowledge distillation with two KL-divergence constraints from the aligned teacher to the unaligned student. To further enhance the student's ability to distinguish between preferred and dispreferred responses, we then propose Advantage-Guided Distillation for Preference Alignment (ADPA), which leverages an advantage function from the aligned teacher to deliver more nuanced, distribution-level reward signals for the student's alignment. Our experimental results show that these two approaches appreciably improve the alignment of SLMs and narrow the performance gap with larger counterparts. Among them, ADPA demonstrates superior performance and achieves even greater effectiveness when integrated with DCKD. Our code is available at https://github.com/SLIT-AI/ADPA.",
     "abstract_zh": "对齐技术使大型语言模型 (LLM) 能够生成符合人类偏好的输出，并在其有效性中发挥至关重要的作用。然而，当应用于小语言模型 (SLM) 时，它们的影响往往会减弱，这可能是由于这些模型的容量有限。我们不直接将现有的对齐技术应用于 SLM，而是建议利用对齐良好的教师 LLM 来指导这些模型的对齐过程，从而促进教师将人类偏好的知识转移到学生模型。为了实现这一目标，我们首先探索一种简单的方法，即双约束知识蒸馏（DCKD），该方法采用具有两个 KL 散度约束的知识蒸馏......",
     "abstract_source": "openalex_verified",
@@ -977,7 +977,7 @@
     "primary_categories_by_scholar": [
       "权小军：脑电基础模型与通用解码"
     ],
-    "resource_status": "已关联公开代码/数据/模型资源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "eeg_foundation",
     "primary_category": "脑电基础模型与通用解码"
   },
@@ -1001,7 +1001,7 @@
     "source_url": "https://dblp.org/rec/conf/iclr/YangWZSQ25.html",
     "openalex_id": "https://openalex.org/W4405089562",
     "openalex_author_id": "https://openalex.org/A5040062188",
-    "cited_by_count": 14,
+    "cited_by_count": 23,
     "abstract_en": "While fusing heterogeneous open-source LLMs with varying architectures and sizes can potentially integrate the strengths of different models, existing fusion methods face significant challenges, such as vocabulary alignment and merging distribution matrices. These procedures are not only complex but also prone to introducing noise and errors. In this paper, we propose an implicit fusion method, Weighted-Reward Preference Optimization (WRPO), which leverages preference optimization between the source LLMs and the target LLM to transfer their capabilities effectively. WRPO eliminates the need for vocabulary alignment and matrix fusion and can be efficiently scaled to accommodate various LLMs. To address distributional deviations between the source and target LLMs, WRPO introduces a progressive adaptation strategy that gradually shifts reliance on preferred examples from the target LLM to the source LLMs. Extensive experiments on the MT-Bench, AlpacaEval-2, and Arena-Hard benchmarks demonstrate that WRPO consistently outperforms existing knowledge fusion methods and various fine-tuning baselines. When applied to LLaMA3-8B-Instruct as the target model, WRPO achieves a length-controlled win rate of 55.9% against GPT-4-Preview-1106 on AlpacaEval-2 and a win rate of 46.2% against GPT-4-0314 on Arena-Hard. Our code is available at https://github.com/SLIT-AI/WRPO.",
     "abstract_zh": "虽然融合具有不同架构和规模的异构开源大语言模型可以潜在地整合不同模型的优势，但现有的融合方法面临着重大挑战，例如词汇对齐和合并分布矩阵。这些过程不仅复杂而且容易引入噪声和错误。在本文中，我们提出了一种隐式融合方法，即加权奖励偏好优化（WRPO），该方法利用源LLM和目标LLM之间的偏好优化来有效地转移它们的能力。 WRPO 消除了词汇对齐和矩阵融合的需要，并且可以有效地扩展以适应各种大语言模型。为了解决s之间的分布偏差...",
     "abstract_source": "openalex_verified",
@@ -1050,7 +1050,7 @@
     "primary_categories_by_scholar": [
       "权小军：脑电基准、数据与评测"
     ],
-    "resource_status": "已关联公开代码/数据/模型资源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "eeg_benchmark",
     "primary_category": "脑电基准、数据与评测"
   },
@@ -1140,7 +1140,7 @@
     "source_url": "https://dblp.org/rec/conf/acl/ZhongW0Q025.html",
     "openalex_id": "https://openalex.org/W4412888794",
     "openalex_author_id": "https://openalex.org/A5040062188",
-    "cited_by_count": 77,
+    "cited_by_count": 84,
     "abstract_en": "With the rapid growth in the size and complexity of large language models (LLMs), the costs associated with their training and inference have escalated significantly.Research indicates that certain layers in LLMs harbor substantial redundancy, and pruning these layers has minimal impact on the overall performance.While various layer pruning methods have been developed based on this insight, they generally overlook the finer-grained redundancies within the layers themselves.In this paper, we delve deeper into the architecture of LLMs and demonstrate that finer-grained pruning can be achieved by targeting redundancies in multi-head attention (MHA) and multi-layer perceptron (MLP) blocks.We propose a novel, training-free structured pruning approach called BlockPruner.Unlike existing layer pruning methods, BlockPruner segments each Transformer layer into MHA and MLP blocks.It then assesses the importance of these blocks using perplexity measures and applies a heuristic search for iterative pruning.We applied BlockPruner to LLMs of various sizes and architectures and validated its performance across a wide range of downstream tasks.Experimental results show that Block-Pruner achieves more granular and effective pruning compared to state-of-the-art baselines.",
     "abstract_zh": "随着大型语言模型（LLM）的规模和复杂性的快速增长，与其训练和推理相关的成本显着上升。研究表明，LLM中的某些层存在大量冗余，修剪这些层对整体性能的影响很小。虽然基于这种见解开发了各种层修剪方法，但它们通常忽略了层本身内更细粒度的冗余。在本文中，我们深入研究了LLM的架构，并证明了更细粒度的剪枝可以通过针对多头注意力（MHA）和多层感知器（MLP）块中的冗余来实现。我们提出了一种新颖的、免训练的结构化剪枝应用程序...",
     "abstract_source": "openalex_verified",
@@ -1208,7 +1208,7 @@
     "source_url": "https://dblp.org/rec/conf/acl/LiuQPW0L25.html",
     "openalex_id": "https://openalex.org/W4412945429",
     "openalex_author_id": "https://openalex.org/A5040062188",
-    "cited_by_count": 21,
+    "cited_by_count": 22,
     "abstract_en": "We focus on the problem of fusing two or more heterogeneous large language models (LLMs) to leverage their complementary strengths.One of the challenges of model fusion is high computational load, specifically in fine-tuning or aligning vocabularies.To address this, we propose Cool-Fusion, a simple yet effective approach that fuses the knowledge of source LLMs, which does not require training.Unlike ensemble methods, Cool-Fusion is applicable to any set of source LLMs that have different vocabularies.To overcome the vocabulary discrepancies among LLMs, we ensemble LLMs on text level, allowing them to rerank the generated texts by each other with different granularities.Extensive experiments have been conducted across a variety of benchmark datasets.On GSM8K, Cool-Fusion increases accuracy from three strong source LLMs by a significant margin of 17.4%.",
     "abstract_zh": "我们专注于融合两个或多个异构大语言模型（LLM）以利用其互补优势的问题。模型融合的挑战之一是高计算负载，特别是在微调或对齐词汇表方面。为了解决这个问题，我们提出了 Cool-Fusion，一种简单而有效的方法，它融合了源 LLM 的知识，不需要训练。与集成方法不同，Cool-Fusion 适用于任何具有不同词汇表的源 LLM 集合。为了解决大语言模型之间的词汇差异，我们在文本级别上集成了大语言模型，允许他们以不同的粒度对彼此生成的文本进行重新排序。已经在各种基准上进行了广泛的实验......",
     "abstract_source": "openalex_verified",
@@ -1272,7 +1272,7 @@
     "source_url": "https://dblp.org/rec/journals/corr/abs-2503-04222.html",
     "openalex_id": "https://openalex.org/W4416112832",
     "openalex_author_id": "https://openalex.org/A5040062188",
-    "cited_by_count": 9,
+    "cited_by_count": 10,
     "abstract_en": "We introduce FuseChat-3.0, a suite of large language models (LLMs) developed by integrating the strengths of heterogeneous source LLMs into more compact target LLMs. Our source models include the powerful Gemma-2-27B-it, Mistral-Large-Instruct-2407, Qwen-2.5-72B-Instruct, and Llama-3.1-70B-Instruct. For target models, we focus on three widely-used smaller variants-Llama-3.1-8B-Instruct, Gemma-2-9B-it, and Qwen-2.5-7B-Instruct-along with two ultra-compact options, Llama-3.2-3B-Instruct and Llama-3.2-1B-Instruct. To leverage the diverse capabilities of these source models, we develop a specialized data construction protocol tailored to various tasks and domains. The FuseChat-3.0 training pipeline consists of two key stages: (1) supervised fine-tuning (SFT) to align the target and source model distributions, and (2) Direct Preference Optimization (DPO) to apply preferences from multiple source LLMs to fine-tune the target model. The resulting FuseChat-3.0 models exhibit significant performance gains across tasks such as instruction following, general knowledge, mathematics, and coding. As illustrated in Figure 1, using Llama-3.1-8B-Instruct as the target model, our fusion approach achieves an average improvement of 6.8 points across 14 benchmarks. Moreover, it demonstrates remarkable gains of 37.1 points and 30.1 points on the instruction-following benchmarks AlpacaEval-2 and Arena-Hard, respectively. Our code, models, and datasets are available at https://github.com/SLIT-AI/FuseChat-3.0.",
     "abstract_zh": "我们推出了 FuseChat-3.0，这是一套大型语言模型 (LLM)，通过将异构源 LLM 的优势集成到更紧凑的目标 LLM 中而开发。我们的源模型包括功能强大的 Gemma-2-27B-it、Mistral-Large-Instruct-2407、Qwen-2.5-72B-Instruct 和 Llama-3.1-70B-Instruct。对于目标模型，我们重点关注三种广泛使用的较小变体 - Llama-3.1-8B-Instruct、Gemma-2-9B-it 和 Qwen-2.5-7B-Instruct - 以及两个超紧凑选项 Llama-3.2-3B-Instruct 和 Llama-3.2-1B-Instruct。为了利用这些源模型的不同功能，我们开发了针对各种任务和领域的专门数据构建协议。 FuseChat-3.0 训练流程由两个关键阶段组成：(1) 监督金融...",
     "abstract_source": "openalex_verified",
@@ -1319,7 +1319,7 @@
     "primary_categories_by_scholar": [
       "权小军：脑电基准、数据与评测"
     ],
-    "resource_status": "已关联公开代码/数据/模型资源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "eeg_benchmark",
     "primary_category": "脑电基准、数据与评测"
   },
@@ -1344,7 +1344,7 @@
     "source_url": "https://dblp.org/rec/conf/emnlp/WanZYCQ25.html",
     "openalex_id": "https://openalex.org/W4416036114",
     "openalex_author_id": "https://openalex.org/A5040062188",
-    "cited_by_count": 63,
+    "cited_by_count": 72,
     "abstract_en": "While training large language models (LLMs) from scratch can indeed lead to models with distinct capabilities and strengths, it incurs substantial costs and may lead to redundancy in competencies.Knowledge fusion aims to integrate existing LLMs of diverse architectures and capabilities into a more potent LLM through lightweight continual training, thereby reducing the need for costly LLM development.In this work, we propose a new framework for the knowledge fusion of chat LLMs through two main stages, resulting in FUSECHAT.Firstly, we conduct pairwise knowledge fusion on source chat LLMs of varying structures and scales to create multiple target LLMs with identical structure and size via lightweight fine-tuning.During this process, a statistics-based token alignment approach is introduced as the cornerstone for fusing LLMs with different structures.Secondly, we merge these target LLMs within the parameter space, where we propose a novel method for determining the merging coefficients based on the magnitude of parameter updates before and after fine-tuning.We implement and validate FUSECHAT using six prominent chat LLMs with diverse architectures and scales.Experimental results on two instruction-following benchmarks, AlpacaEval 2.0 and MT-Bench, demonstrate the superiority of FUSECHAT-7B over baselines of various sizes.",
     "abstract_zh": "虽然从头开始训练大型语言模型（LLM）确实可以产生具有独特能力和优势的模型，但它会产生大量成本，并可能导致能力冗余。知识融合旨在通过轻量级持续训练将现有的不同架构和能力的LLM集成为更有效的LLM，从而减少昂贵的LLM开发需求。在这项工作中，我们提出了一个新的聊天LLM知识融合框架，通过两个主要阶段，产生了FUSECHAT。首先，我们进行对不同结构和规模的源聊天LLM进行成对知识融合，通过轻量级微调创建多个具有相同结构和规模的目标LLM。在此过程中，统计数据...",
     "abstract_source": "openalex_verified",
@@ -1479,7 +1479,7 @@
     "source_url": "https://dblp.org/rec/journals/corr/abs-2502-03821.html",
     "openalex_id": "https://openalex.org/W4407244938",
     "openalex_author_id": "https://openalex.org/A5040062188",
-    "cited_by_count": 16,
+    "cited_by_count": 17,
     "abstract_en": "The current research on Role-Playing Conversational Agents (RPCAs) with Large Language Models (LLMs) primarily focuses on imitating specific speaking styles and utilizing character backgrounds, neglecting the depiction of deeper personality traits.~In this study, we introduce personality-infused role-playing for LLM agents, which encourages agents to accurately portray their designated personality traits during dialogues. We then propose PsyPlay, a dialogue generation framework that facilitates the expression of rich personalities among multiple LLM agents. Specifically, PsyPlay enables agents to assume roles with distinct personality traits and engage in discussions centered around specific topics, consistently exhibiting their designated personality traits throughout the interactions. Validation on generated dialogue data demonstrates that PsyPlay can accurately portray the intended personality traits, achieving an overall success rate of 80.31% on GPT-3.5. Notably, we observe that LLMs aligned with positive values are more successful in portraying positive personality roles compared to negative ones. Moreover, we construct a dialogue corpus for personality-infused role-playing, called PsyPlay-Bench. The corpus, which consists of 4745 instances of correctly portrayed dialogues using PsyPlay, aims to further facilitate research in personalized role-playing and dialogue personality detection.",
     "abstract_zh": "目前对大型语言模型（LLM）的角色扮演会话智能体（RPCA）的研究主要集中在模仿特定的说话风格和利用人物背景，忽略了更深层次的人格特征的刻画。~在本研究中，我们为LLM智能体引入了个性注入的角色扮演，鼓励智能体在对话中准确地描绘他们指定的性格特征。然后，我们提出了 PsyPlay，一个对话生成框架，有助于多个 LLM 智能体之间表达丰富的个性。具体来说，PsyPlay 使特工能够扮演具有独特个性特征的角色，并参与围绕特定主题的讨论，始终如一地展示他们指定的……",
     "abstract_source": "openalex_verified",
@@ -1595,7 +1595,7 @@
     "title_en": "ThinkSwitcher: When to Think Hard, When to Think Fast",
     "title_zh": "ThinkSwitcher：何时努力思考，何时快速思考",
     "year": 2025,
-    "venue": "CoRR",
+    "venue": "EMNLP (Findings)",
     "authors": [
       "Guosheng Liang",
       "Longguang Zhong",
@@ -1609,13 +1609,13 @@
     "source_url": "https://dblp.org/rec/journals/corr/abs-2505-14183.html",
     "openalex_id": "https://openalex.org/W4416035135",
     "openalex_author_id": "https://openalex.org/A5040062188",
-    "cited_by_count": 46,
+    "cited_by_count": 49,
     "abstract_en": "Large reasoning models (LRMs) excel at solving complex tasks by leveraging long chainof-thought (CoT) reasoning.However, this often leads to overthinking on simple tasks, resulting in unnecessary computational overhead.We observe that LRMs inherently possess the capability for efficient short CoT reasoning, which can be reliably elicited through prompt design.To leverage this capability, we propose ThinkSwitcher, a framework that enables a single LRM to dynamically switch between short and long CoT modes based on task complexity.ThinkSwitcher introduces a lightweight switching module trained with supervision signals derived from the relative performance of each reasoning mode across tasks.Experiments on multiple reasoning benchmarks show that ThinkSwitcher reduces computational cost by 20-30% while maintaining high accuracy on complex tasks.This demonstrates the effectiveness of ThinkSwitcher as a scalable and efficient solution for unified LRM deployment.",
     "abstract_zh": "大型推理模型（LRM）擅长利用长思维链（CoT）推理来解决复杂任务。然而，这通常会导致对简单任务的过度思考，从而导致不必要的计算开销。我们观察到LRM天生具有高效的短CoT推理能力，可以通过提示设计可靠地引出这种能力。为了利用这种能力，我们提出了ThinkSwitcher，这是一个框架，使单个LRM能够根据任务在短CoT模式和长CoT模式之间动态切换ThinkSwitcher 引入了一种轻量级切换模块，该模块使用从跨任务的每种推理模式的相对性能得出的监督信号进行训练。多个推理基准的实验表明...",
     "abstract_source": "openalex_verified",
     "topics": [],
     "verification": "DBLP官方SPARQL作者身份核验记录（PID: 90/5936）",
-    "status": "预印本记录",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "record_id": "panorama_xiaojun_quan_697cb5aeddfe8105",
@@ -1674,7 +1674,7 @@
     "source_url": "https://dblp.org/rec/conf/icml/Chen0G0QTY25.html",
     "openalex_id": "https://openalex.org/W4416611562",
     "openalex_author_id": "https://openalex.org/A5040062188",
-    "cited_by_count": 28,
+    "cited_by_count": 32,
     "abstract_en": "Process reward models (PRMs) provide more nuanced supervision compared to outcome reward models (ORMs) for optimizing policy models, positioning them as a promising approach to enhancing the capabilities of LLMs in complex reasoning tasks. Recent efforts have advanced PRMs from step-level to token-level granularity by integrating reward modeling into the training of generative models, with reward scores derived from token generation probabilities. However, the conflict between generative language modeling and reward modeling may introduce instability and lead to inaccurate credit assignments. To address this challenge, we revisit token-level reward assignment by decoupling reward modeling from language generation and derive a token-level reward model through the optimization of a discriminative policy, termed the Q-function Reward Model (Q-RM). We theoretically demonstrate that Q-RM explicitly learns token-level Q-functions from preference data without relying on fine-grained annotations. In our experiments, Q-RM consistently outperforms all baseline methods across various benchmarks. For example, when integrated into PPO/REINFORCE algorithms, Q-RM enhances the average Pass@1 score by 5.85/4.70 points on mathematical reasoning tasks compared to the ORM baseline, and by 4.56/5.73 points compared to the token-level PRM counterpart. Moreover, reinforcement learning with Q-RM significantly enhances training efficiency, achieving convergence 12 times faster than ORM on GSM8K and 11 times faster than step-level PRM on MATH. Code and data are available at https://github.com/homzer/Q-RM.",
     "abstract_zh": "与结果奖励模型（ORM）相比，过程奖励模型（PRM）在优化策略模型方面提供了更细致的监督，将其定位为增强大语言模型在复杂推理任务中能力的有前途的方法。最近的努力通过将奖励模型集成到生成模型的训练中，将 PRM 从步骤级粒度提升到令牌级粒度，奖励分数来自令牌生成概率。然而，生成语言模型和奖励模型之间的冲突可能会带来不稳定并导致不准确的学分分配。为了应对这一挑战，我们通过将奖励建模与语言生成解耦来重新审视Token级奖励分配，并得出Token级奖励...",
     "abstract_source": "openalex_verified",
@@ -1721,7 +1721,7 @@
     "primary_categories_by_scholar": [
       "权小军：脑电基准、数据与评测"
     ],
-    "resource_status": "已关联公开代码/数据/模型资源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "eeg_benchmark",
     "primary_category": "脑电基准、数据与评测"
   },

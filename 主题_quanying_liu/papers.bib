@@ -6,6 +6,7 @@
   url = {https://doi.org/10.1007/978-3-032-38239-9_42},
   howpublished = {MICCAI (17)},
   annotation = {中文辅助译名：Omni-Sleep：通过 CNS-ANS 动力学分层对比学习的睡眠基础模型},
+  abstract = {Sleep physiology arises from the coordinated dynamics of the central nervous system (CNS) and autonomic nervous system (ANS), as reflected by multimodal polysomnography signals including EEG, EOG, EMG, ECG, and respiration. However, existing sleep foundation models often fuse heterogeneous biosignals in a topology-agnostic manner, overlooking their physiological organization. We introduce Omni-Sleep, a sleep foundation model that uses the CNS/ANS partition as a physiological prior for topology-constrained representation learning. Omni-Sleep learns structured representations through three objectives: intra-system consistency, which captures shared subsystem-level factors within neural and cardio-respiratory signals; inter-system synchronization, which aligns subsystem trajectories to model brain--body dynamics; and latent-space masked temporal modeling, which captures long-horizon sleep dynamics. Pre-trained on over 100,000 hours of multi-center multimodal PSG data, Omni-Sleep is evaluated on sleep staging and multi-disease classification. Across datasets and modality-ablation settings, Omni-Sleep outperforms strong foundation-model baselines, showing improved label efficiency, cross-dataset generalization, and robustness to missing modalities. These results highlight the value of physiological hierarchy for generalizable sleep representation learning. Code is available at https://github.com/AutoBrain-sleep/OmniSleep.},
 }
 
 @misc{quanying_liu_0dfd52ec35cad341,
@@ -25,7 +26,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2601.22722},
   url = {https://doi.org/10.48550/ARXIV.2601.22722},
-  howpublished = {CoRR},
+  howpublished = {International Conference on Machine Learning},
   annotation = {中文辅助译名：表示的局部内在维度预测人工智能模型和人脑的对齐和泛化},
   abstract = {Recent work has found that neural networks with stronger generalization tend to exhibit higher representational alignment with one another across architectures and training paradigms. In this work, we show that models with stronger generalization also align more strongly with human neural activity. Moreover, generalization performance, model--model alignment, and model--brain alignment are all significantly correlated with each other. We further show that these relationships can be explained by a single geometric property of learned representations: the local intrinsic dimension of embeddings. Lower local dimension is consistently associated with stronger model--model alignment, stronger model--brain alignment, and better generalization, whereas global dimension measures fail to capture these effects. Finally, we find that increasing model capacity and training data scale systematically reduces local intrinsic dimension, providing a geometric account of the benefits of scaling. Together, our results identify local intrinsic dimension as a unifying descriptor of representational convergence in artificial and biological systems.},
 }
@@ -47,7 +48,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2601.22756},
   url = {https://doi.org/10.48550/ARXIV.2601.22756},
-  howpublished = {CoRR},
+  howpublished = {International Conference on Machine Learning},
   annotation = {中文辅助译名：从嵌入维度和分布收敛理解泛化},
   abstract = {Deep neural networks often generalize well despite heavy over-parameterization, challenging classical parameter-based analyses. We study generalization from a representation-centric perspective and analyze how the geometry of learned embeddings controls predictive performance for a fixed trained model. We show that population risk can be bounded by two factors: (i) the intrinsic dimension of the embedding distribution, which determines the convergence rate of empirical embedding distribution to the population distribution in Wasserstein distance, and (ii) the sensitivity of the downstream mapping from embeddings to predictions, characterized by Lipschitz constants. Together, these yield an embedding-dependent error bound that does not rely on parameter counts or hypothesis class complexity. At the final embedding layer, architectural sensitivity vanishes and the bound is dominated by embedding dimension, explaining its strong empirical correlation with generalization performance. Experiments across architectures and datasets validate the theory and demonstrate the utility of embedding-based diagnostics.},
 }
@@ -72,6 +73,17 @@
   howpublished = {Tsinghua Science & Technology},
   annotation = {中文辅助译名：低维表示支持大脑和人工智能的高效学习},
   abstract = {Both the human brain and artificial neural networks organize information in low-dimensional representational spaces, yet how this geometry supports learning remains unclear. Recent theoretical results suggest that low-dimensional representations enable faster convergence of empirical to population distributions under the Wasserstein distance, meaning that fewer samples are required to accurately capture the underlying data structure, thereby improving learning efficiency and generalization. We test this hypothesis in artificial and biological systems. Across small supervised networks and large pretrained foundation models, lower intrinsic dimension is associated with smaller training–test distribution divergence and better generalization. In the human brain, this effect is region-specific: In higher-order cortical areas such as the angular gyrus, individuals with lower intrinsic dimension and more stable representational distributions across sessions showed stronger learning outcomes. Together, these findings reveal a shared geometric principle across brains and artificial intelligence (AI): Low-dimensional representational organization accelerates distributional convergence and supports efficient generalization.},
+}
+
+@misc{quanying_liu_6fb7a4bc76dc01d8,
+  title = {Distributed cortical dynamics organize behavior across timescales},
+  author = {Pengfei Wei and Yaning Han and Quanying Liu and Siyuan Liu and Heping Cheng},
+  year = {2026},
+  doi = {10.21203/rs.3.rs-11376554/v1},
+  url = {https://doi.org/10.21203/rs.3.rs-11376554/v1},
+  howpublished = {Research Square},
+  annotation = {中文辅助译名：分布式皮层动态在不同时间尺度上组织行为},
+  abstract = {The environment changes across a broad range of timescales, requiring animals to generate behavior that is organized over similarly diverse temporal scales. However, how the brain represents and coordinates behavior across these complex timescales remains unclear. Here we established a minimal sensory-decision-motor system in freely moving mice. We used miniature two-photon calcium imaging to record neural activity from primary somatosensory cortex (S1), dorsomedial prefrontal cortex (dmPFC), and primary motor cortex (M1), and combined this with deep-learning-based methods to quantify behavior at multiple timescales. We found that distributed neural dynamics spanning S1, dmPFC, and M1 were conserved across repeated behavioral episodes. The computational organization of these distributed neural dynamics was reflected in their dimensionality, as validated by all-optical interrogation. Low-dimensional dynamics encoded longer-timescale behavior, whereas high-dimensional dynamics encoded shorter-timescale behavior. Differences across cortical areas arose from distinct projection weights onto these dimensions. At longer behavioral timescales, coding differences between cortical areas became stronger in projection weights. Distributed neural dynamics were broadly present across behavioral episodes and evolved in an episode-specific manner, with reproducible temporal patterns within the same episode type and distinct patterns across different episode types. These findings show that b},
 }
 
 @misc{quanying_liu_27178d81f5ad89de,
@@ -170,6 +182,7 @@
   url = {https://doi.org/10.1016/j.clinph.2026.2112412},
   howpublished = {Clinical Neurophysiology},
   annotation = {中文辅助译名：神经表征随着年龄的增长而扩展，但在轻度认知障碍和阿尔茨海默病中会崩溃},
+  abstract = {Objective: EEG signals fluctuate continuously even within a fixed cognitive state, but an important question is whether the brain still reuses similar activity patterns to represent information over time. Methods: To address this, we model EEG as distributions of windowed activity patterns and quantify their temporal stability using Wasserstein distance, while intrinsic dimensionality captures representational complexity. Results: Across multi-task, lifespan, and clinical EEG datasets, we find that neural representations show constrained, condition-specific stability rather than unconstrained drift. Higher intrinsic dimensionality is consistently associated with lower stability, suggesting that richer representational spaces are less reproducible over time. Both measures exhibit reproducible spatial organization, with posterior regions showing higher dimensionality and lower stability than frontal regions. Healthy aging is characterized by increased dimensionality and reduced stability, whereas mild cognitive impairment and Alzheimer's disease show a joint collapse of both. Conclusions: These findings provide a distribution-level framework for understanding neural stability across cognition, aging, and disease. Significance: This framework offers a principled approach to quantifying neural representational stability, with potential utility as a sensitive biomarker for tracking cognitive aging and neurodegeneration in clinical settings.},
 }
 
 @misc{quanying_liu_6e30682ae06193ab,
@@ -178,7 +191,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2606.00780},
   url = {https://doi.org/10.48550/ARXIV.2606.00780},
-  howpublished = {CoRR},
+  howpublished = {International Conference on Machine Learning},
   annotation = {中文辅助译名：使用基于 Transformer 的世界模型进行离线元强化学习的行为不变任务表示学习},
   abstract = {Offline meta-reinforcement learning leverages static datasets to enable agents to generalize to unseen environments by combining offline efficiency with meta-learning adaptability, yet it faces key challenges from context and policy distribution shifts. These issues hinder agents from adapting to online environments, and are further exacerbated under sparse-reward settings. As a result, agents often become trapped in an inherent pattern dilemma, failing to achieve robust generalization. In this work, we propose a novel framework that integrates information-theoretic task representation learning with a Transformer-based stochastic world model. Our approach extracts task-defining latent variables that are invariant to behavior policy, thereby effectively mitigating the context distribution shift. To further handle policy shift and model exploitation, we apply a conservative value penalty to imagination-based rollouts, preventing the policy from exploiting model inaccuracies while maintaining robust adaptation. Extensive evaluations demonstrate that our method outperforms state-of-the-art approaches, with superior stability and generalization under out-of-distribution and sparse-reward settings.},
 }
@@ -365,6 +378,7 @@
   url = {https://doi.org/10.1007/978-3-032-37261-1_25},
   howpublished = {ECCV (55)},
   annotation = {中文辅助译名：FlexiBrain：原生 fMRI 的分辨率无关体素级编码},
+  abstract = {The success of large-scale deep learning models in neuroscience is fundamentally constrained by severe data heterogeneity. Native fMRI data aggregated from diverse sources exhibit substantial variation in both spatial and temporal resolutions. Consequently, most existing frameworks rely on lengthy, rigid preprocessing pipelines that enforce uniformity across datasets. This practice introduces two critical limitations: (1) potential degradation of subject-specific anatomical information; (2) significant computational overhead, often requiring hours of processing per subject. Here, we propose FlexiBrain, a resolution-agnostic voxel-level encoding framework for native fMRI based on Mamba-JEPA. FlexiBrain defines patch sizes in real-world physical units and employs a dynamic patch resizing, thereby bypassing destructive spatial standardization while enabling direct ingestion of data in native space. We instantiate the framework using an efficient Mamba-JEPA backbone to model high-dimensional 4D fMRI signals. Across five diverse downstream neuroscience tasks, FlexiBrain consistently outperforms recent state-of-the-art methods, achieving gains of up to 12 percentage points without external data augmentation. Importantly, FlexiBrain functions as a seamless plug-in module, substantially reducing preprocessing costs and accelerating the development of robust voxel-level fMRI foundation models. Code is available at https://github.com/OneMore1/FlexiBrain.},
 }
 
 @misc{quanying_liu_b023da5b78739c09,
@@ -387,6 +401,16 @@
   howpublished = {CoRR},
   annotation = {中文辅助译名：fMRI 基础模型的规模化研究},
   abstract = {Scaling laws have guided large-model development in computer vision and natural language processing, but the relationships among data, model size, and compute remain unclear for functional magnetic resonance imaging (fMRI) foundation models. Here, we conduct a controlled empirical study using pretraining data from more than 200 source datasets and over 10,000 GPU-hours of experiments. Holding the pretraining framework and downstream protocol fixed, we vary pretraining data size, model size, and training duration. Downstream performance generally improves with compute, yet models using similar compute can perform substantially differently. Additional pretraining data bring larger gains at larger model sizes, suggesting that data and model size should be scaled together. At matched compute, increasing pretraining data benefits more tasks than increasing model size, although the pattern varies across tasks. We then use in-distribution (ID) downstream performance to select the combination of pretraining data size, model size, and training duration at two fixed compute budgets. The resulting models are locked before out-of-distribution (OOD) evaluation. They achieve the highest average performance across the evaluated OOD tasks among the compared fMRI foundation models while using less pretraining compute. Overall, our results show that compute alone does not characterize fMRI scaling: performance depends on how pretraining data, model size, and training duration are combined.},
+}
+
+@misc{quanying_liu_e74a5b2f0439a81d,
+  title = {GeoNIRS: Geometry-Aware Pretraining for Heterogeneous fNIRS Representation Learning},
+  author = {Shengyuan Zhu and Quanying Liu and Hanyao Li and Zongsheng Li and Zimo Zhang and Shengming Wang},
+  year = {2026},
+  doi = {10.48550/ARXIV.2610.17845},
+  url = {https://doi.org/10.48550/ARXIV.2610.17845},
+  howpublished = {CoRR},
+  annotation = {中文辅助译名：GeoNIRS：用于异构fNIRS表示学习的几何感知预训练},
 }
 
 @misc{quanying_liu_ed2fff312343f72f,
@@ -417,7 +441,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2601.23090},
   url = {https://doi.org/10.48550/ARXIV.2601.23090},
-  howpublished = {CoRR},
+  howpublished = {International Conference on Machine Learning},
   annotation = {中文辅助译名：Omni-fMRI：通用的无图集 fMRI 基础模型},
   abstract = {Self-supervised fMRI foundation models have shown promising transfer performance, yet most rely on predefined region-level parcellations that discard fine-grained voxel information and introduce atlas-dependent biases. We propose Omni-fMRI, an atlas-free foundation model that operates directly on voxel-level signals. To enable scalable pretraining on 49,497 fMRI sessions across nine datasets, Omni-fMRI introduces a dynamic patching mechanism that substantially reduces computational cost while preserving informative spatial structure. To support reproducibility and fair comparison, we establish a comprehensive benchmark suite spanning 11 datasets and a diverse set of resting-state and task-based fMRI tasks. Experimental results demonstrate that Omni-fMRI consistently outperforms existing foundation models, providing a scalable and reproducible framework for atlas-free brain representation learning. Code and logs are available.},
 }
@@ -442,6 +466,16 @@
   howpublished = {arXiv (Cornell University)},
   annotation = {中文辅助译名：OpTI-Mouse：优化小鼠大脑中的定向时间干扰刺激},
   abstract = {Temporal Interference (TI) stimulation enables deep brain targeting, yet precise optimization tools for mouse models remain limited. We developed a computational optimization tool integrating mouse head modeling with the optimization algorithm to optimize stimulation strategies for predefined target regions. By balancing target intensity and spatial focality, the optimized strategy significantly outperformed empirical baselines. For the CA3-CA1 target, it achieved a 7-fold intensity increase (10.29 vs. 2.89 V/m) under iso-focality conditions. Conversely, for the Dentate Gyrus, it improved spatial confinement ($r_0.5$ reduced from 3.99 to 3.54 mm) while maintaining comparable intensity. Cross-model validation on a standardized Sim4Life phantom further confirmed the framework's robustness. This approach offers a powerful tool for enhancing the precision and reproducibility of preclinical TI stimulation studies.},
+}
+
+@misc{quanying_liu_57a1c9c3464f9e61,
+  title = {ResearchFlow-Eval: Tracing the Execution Gap in End-to-End Multi-Claim Autoresearch},
+  author = {Quanying Liu and Peng Jiang and Xiaoxuan Jia and Dongyang Li},
+  year = {2026},
+  doi = {10.48550/ARXIV.2610.18088},
+  url = {https://doi.org/10.48550/ARXIV.2610.18088},
+  howpublished = {CoRR},
+  annotation = {中文辅助译名：ResearchFlow-Eval：追踪端到端多声明自动研究中的执行差距},
 }
 
 @misc{quanying_liu_82dbabb309055bee,
@@ -507,7 +541,7 @@
   url = {https://doi.org/10.18653/V1/2025.ACL-LONG.1400},
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：大语言模型更信任人类，这是一个问题！揭示并减轻检索增强生成中的权威偏差},
-  abstract = {Yuxuan Li, Xinwei Guo, Jiashi Gao, Guanhua Chen, Xiangyu Zhao, Jiaxin Zhang, Quanying Liu, Haiyan Wu, Xin Yao, Xuetao Wei. Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2025.},
+  abstract = {Retrieval-Augmented Generation (RAG) has been proven to be an effective approach to address the hallucination problem in large language models (LLMs). In current RAG systems, LLMs typically need to synthesize knowledge provided by two main external sources (user prompts and an external database) to generate a final answer. When the knowledge provided by the user conflicts with that retrieved from the database, a critical question arises: Does the LLM favor one knowledge source over the other when generating the answer? In this paper, we are the first to unveil a new phenomenon, Authority Bias, where the LLMs tend to favor the knowledge provided by the user even when it deviates from the facts; this new phenomenon is rigorously evidenced via our novel and comprehensive characterization of Authority Bias in six widely used LLMs and across diverse task scenarios. We propose a novel dataset specifically designed for detecting Authority Bias, called the Authority Bias Detection Dataset (ABDD), and introduce new, detailed metrics to measure Authority Bias. To mitigate Authority bias, we finally propose the Conflict Detection Enhanced Query (CDEQ) framework. We identify the sentences and atomic information that generate conflicts, perform a credibility assessment on the conflicting paragraphs, and ultimately enhance the query to detect perturbed text, thereby reducing Authority bias. Comparative experiments with widely used mitigation methods demonstrate that CDEQ exhibits both effe},
 }
 
 @misc{quanying_liu_29e52a2af94f1088,
@@ -679,7 +713,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2510.10308},
   url = {https://doi.org/10.48550/ARXIV.2510.10308},
-  howpublished = {arXiv preprint},
+  howpublished = {National Science Review},
   annotation = {中文辅助译名：人工智能作为替代大脑：连接神经动力学模型和数据},
   abstract = {Recent breakthroughs in artificial intelligence (AI) are reshaping the way we construct computational counterparts of the brain, giving rise to a new class of ``surrogate brains''. In contrast to conventional hypothesis-driven biophysical models, the AI-based surrogate brain encompasses a broad spectrum of data-driven approaches to solve the inverse problem, with the primary objective of accurately predicting future whole-brain dynamics with historical data. Here, we introduce a unified framework of constructing an AI-based surrogate brain that integrates forward modeling, inverse problem solving, and model evaluation. Leveraging the expressive power of AI models and large-scale brain data, surrogate brains open a new window for decoding neural systems and forecasting complex dynamics with high dimensionality, nonlinearity, and adaptability. We highlight that the learned surrogate brain serves as a simulation platform for dynamical systems analysis, virtual perturbation, and model-guided neurostimulation. We envision that the AI-based surrogate brain will provide a functional bridge between theoretical neuroscience and translational neuroengineering.},
 }
@@ -702,7 +736,7 @@
   url = {https://doi.org/10.1038/s41467-025-60666-9},
   howpublished = {Nature Communications},
   annotation = {中文辅助译名：人体逃生回路的颅内解剖},
-  abstract = {The authors use human SEEG recordings during a virtual escape task to identify roles for cognitive and reactive fear circuits in threat evaluation and escape decisions, respectively. They further uncover Theta-band flow from the amygdala to the vmPFC during rapid attacks.},
+  abstract = {Predators attack across diverse spatiotemporal scales, prompting prey to respond through simple motor reactions (e.g., fleeing) or more complex cognitive processes (e.g., strategic planning). Recent studies suggest that escape relies on two distinct circuits: the reactive and cognitive fear circuits. However, their specific roles in different stages of escaping remain unclear. In this study, we recorded SEEG from epilepsy patients while they performed a modified flight initiation distance task. We identified cognitive fear regions, including the vmPFC and hippocampus, that encoded threat levels during the information processing stage. In the actual escaping stage, especially under rapid attack, the reactive fear circuit, including the midcingulate cortex and amygdala, was prominently activated. Notably, under rapid attack, we observed significant theta-band information flow from the amygdala to the vmPFC, suggesting dynamic communication between the reactive and cognitive fear circuits. These findings illuminate the distinct and complementary roles of the reactive and cognitive fear circuits in facilitating successful human escape.},
 }
 
 @misc{quanying_liu_cc8b17223f9932af,
@@ -1041,7 +1075,7 @@
   year = {2024},
   doi = {10.48550/ARXIV.2406.12359},
   url = {https://doi.org/10.48550/ARXIV.2406.12359},
-  howpublished = {CoRR},
+  howpublished = {Communications in computer and information science},
   annotation = {中文辅助译名：数据采样的内存序列长度影响元强化学习智能体的适应},
   abstract = {Fast adaptation to new tasks is extremely important for embodied agents in the real world. Meta-reinforcement learning (meta-RL) has emerged as an effective method to enable fast adaptation in unknown environments. Compared to on-policy meta-RL algorithms, off-policy algorithms rely heavily on efficient data sampling strategies to extract and represent the historical trajectories. However, little is known about how different data sampling methods impact the ability of meta-RL agents to represent unknown environments. Here, we investigate the impact of data sampling strategies on the exploration and adaptability of meta-RL agents. Specifically, we conducted experiments with two types of off-policy meta-RL algorithms based on Thompson sampling and Bayes-optimality theories in continuous control tasks within the MuJoCo environment and sparse reward navigation tasks. Our analysis revealed the long-memory and short-memory sequence sampling strategies affect the representation and adaptive capabilities of meta-RL agents. We found that the algorithm based on Bayes-optimality theory exhibited more robust and better adaptability than the algorithm based on Thompson sampling, highlighting the importance of appropriate data sampling strategies for the agent's representation of an unknown environment, especially in the case of sparse rewards.},
 }
@@ -1063,7 +1097,7 @@
   year = {2024},
   doi = {10.48550/ARXIV.2406.09989},
   url = {https://doi.org/10.48550/ARXIV.2406.09989},
-  howpublished = {CoRR},
+  howpublished = {Communications in computer and information science},
   annotation = {中文辅助译名：通过对癫痫脑网络中枢进行最佳电刺激来抑制癫痫发作},
   abstract = {The electrical stimulation to the seizure onset zone (SOZ) serves as an efficient approach to seizure suppression. Recently, seizure dynamics have gained widespread attendance in its network propagation mechanisms. Compared with the direct stimulation to SOZ, other brain network-level approaches that can effectively suppress epileptic seizures remain under-explored. In this study, we introduce a platform equipped with a system identification module and a control strategy module, to validate the effectiveness of the hub of the epileptic brain network in suppressing seizure. The identified surrogate dynamics show high predictive performance in reconstructing neural dynamics which enables the model predictive framework to achieve accurate neural stimulation. The electrical stimulation on the hub of the epileptic brain network shows remarkable performance as the direct stimulation of SOZ in suppressing seizure dynamics. Underpinned by network control theory, our platform offers a general tool for the validation of neural stimulation.},
 }
@@ -1107,7 +1141,7 @@
   year = {2024},
   doi = {10.48550/ARXIV.2407.00033},
   url = {https://doi.org/10.48550/ARXIV.2407.00033},
-  howpublished = {CoRR},
+  howpublished = {Communications in computer and information science},
   annotation = {中文辅助译名：在基于掩码自动编码器的功能磁共振成像重建中通过迁移学习揭示认知任务},
   abstract = {Data reconstruction is a widely used pre-training task to learn the generalized features for many downstream tasks. Although reconstruction tasks have been applied to neural signal completion and denoising, neural signal reconstruction is less studied. Here, we employ the masked autoencoder (MAE) model to reconstruct functional magnetic resonance imaging (fMRI) data, and utilize a transfer learning framework to obtain the cognitive taskonomy, a matrix to quantify the similarity between cognitive tasks. Our experimental results demonstrate that the MAE model effectively captures the temporal dynamics patterns and interactions within the brain regions, enabling robust cross-subject fMRI signal reconstruction. The cognitive taskonomy derived from the transfer learning framework reveals the relationships among cognitive tasks, highlighting subtask correlations within motor tasks and similarities between emotion, social, and gambling tasks. Our study suggests that the fMRI reconstruction with MAE model can uncover the latent representation and the obtained taskonomy offers guidance for selecting source tasks in neural decoding tasks for improving the decoding performance on target tasks.},
 }
@@ -1161,7 +1195,7 @@
   year = {2024},
   doi = {10.48550/ARXIV.2407.14949},
   url = {https://doi.org/10.48550/ARXIV.2407.14949},
-  howpublished = {CoRR},
+  howpublished = {Communications in computer and information science},
   annotation = {中文辅助译名：CoCoG-2：用于理解人类概念表示的可控视觉刺激生成},
   abstract = {Humans interpret complex visual stimuli using abstract concepts that facilitate decision-making tasks such as food selection and risk avoidance. Similarity judgment tasks are effective for exploring these concepts. However, methods for controllable image generation in concept space are underdeveloped. In this study, we present a novel framework called CoCoG-2, which integrates generated visual stimuli into similarity judgment tasks. CoCoG-2 utilizes a training-free guidance algorithm to enhance generation flexibility. CoCoG-2 framework is versatile for creating experimental stimuli based on human concepts, supporting various strategies for guiding visual stimuli generation, and demonstrating how these stimuli can validate various experimental hypotheses. CoCoG-2 will advance our understanding of the causal relationship between concept representations and behaviors by generating visual stimuli. The code is available at \urlhttps://github.com/ncclab-sustech/CoCoG-2.},
 }

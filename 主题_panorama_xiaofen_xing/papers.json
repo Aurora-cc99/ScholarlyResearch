@@ -28,7 +28,7 @@
     "source_url": "https://dblp.org/rec/conf/iclr/SuZLLLPLXSLCYYX26.html",
     "openalex_id": "https://openalex.org/W4414819780",
     "openalex_author_id": "https://openalex.org/A5036301580",
-    "cited_by_count": 21,
+    "cited_by_count": 29,
     "abstract_en": "Multimodal large language models (MLLMs) have advanced rapidly in recent years. However, existing approaches for vision tasks often rely on indirect representations, such as generating coordinates as text for detection, which limits performance and prevents dense prediction tasks like segmentation. To overcome these challenges, we introduce Patch-as-Decodable Token (PaDT), a unified paradigm that enables MLLMs to directly generate both textual and diverse visual outputs. Central to PaDT are Visual Reference Tokens (VRTs), derived from visual patch embeddings of query images and interleaved seamlessly with LLM's output textual tokens. A lightweight decoder then transforms LLM's outputs into detection, segmentation, and grounding predictions. Unlike prior methods, PaDT processes VRTs independently at each forward pass and dynamically expands the embedding table, thus improving localization and differentiation among similar objects. We further tailor a training strategy for PaDT by randomly selecting VRTs for supervised fine-tuning and introducing a robust per-token cross-entropy loss. Our empirical studies across four visual perception and understanding tasks suggest PaDT consistently achieving state-of-the-art performance, even compared with significantly larger MLLM models. The code is available at https://github.com/Gorilla-Lab-SCUT/PaDT.",
     "abstract_zh": "多模态大语言模型（MLLM）近年来发展迅速。然而，现有的视觉任务方法通常依赖于间接表示，例如生成坐标作为检测文本，这限制了性能并阻止了分割等密集预测任务。为了克服这些挑战，我们引入了补丁可解码令牌（PaDT），这是一种统一的范例，使 MLLM 能够直接生成文本和多样化的视觉输出。 PaDT 的核心是视觉参考标记 (VRT)，源自查询图像的视觉补丁嵌入，并与 LLM 的输出文本标记无缝交错。然后，轻量级解码器将 LLM 的输出转换为检测、分割和基础预测......",
     "abstract_source": "openalex_verified",
@@ -77,7 +77,7 @@
     "primary_categories_by_scholar": [
       "邢晓芬：脑电基础模型与通用解码"
     ],
-    "resource_status": "已关联公开代码/数据/模型资源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "eeg_foundation",
     "primary_category": "脑电基础模型与通用解码"
   },
@@ -416,10 +416,12 @@
     "scholar_id": "panorama_xiaofen_xing",
     "scholar_name": "邢晓芬",
     "scholar_ids": [
-      "panorama_xiaofen_xing"
+      "panorama_xiaofen_xing",
+      "panorama_haibin_yan"
     ],
     "scholar_names": [
-      "邢晓芬"
+      "邢晓芬",
+      "颜海彬"
     ],
     "source_record_ids": [
       "panorama_xiaofen_xing_a2d0ce03678b9cf3"
@@ -438,10 +440,21 @@
         ],
         "confidence": "low",
         "note": ""
+      },
+      "panorama_haibin_yan": {
+        "category_id": "eeg_foundation",
+        "label": "脑电基础模型与通用解码",
+        "scholar_name": "颜海彬",
+        "secondary_tags": [
+          "脑机接口与神经解码"
+        ],
+        "confidence": "medium",
+        "note": ""
       }
     },
     "primary_categories_by_scholar": [
-      "邢晓芬：脑电基础模型与通用解码"
+      "邢晓芬：脑电基础模型与通用解码",
+      "颜海彬：脑电基础模型与通用解码"
     ],
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "category_id": "eeg_foundation",
@@ -529,7 +542,7 @@
       "Xiangmin Xu"
     ],
     "doi": "10.48550/arxiv.2610.15285",
-    "dblp_key": "",
+    "dblp_key": "journals/corr/abs-2610-15285",
     "paper_url": "https://arxiv.org/abs/2610.15285",
     "pdf_url": "https://arxiv.org/pdf/2610.15285",
     "source_url": "https://openalex.org/W7221777303",
@@ -715,9 +728,68 @@
     "primary_categories_by_scholar": [
       "邢晓芬：脑电基准、数据与评测"
     ],
-    "resource_status": "已关联公开代码/数据/模型资源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "eeg_benchmark",
     "primary_category": "脑电基准、数据与评测"
+  },
+  {
+    "title": "Learning Interaction Dynamics via Motion-Region Guidance for Robotic Video World Models",
+    "title_en": "Learning Interaction Dynamics via Motion-Region Guidance for Robotic Video World Models",
+    "title_zh": "通过运动区域引导学习交互动态，用于机器人视频世界模型",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": [
+      "Yongkang He",
+      "Xiaofen Xing",
+      "Xiangmin Xu"
+    ],
+    "doi": "10.48550/arxiv.2611.27344",
+    "dblp_key": "",
+    "paper_url": "https://arxiv.org/abs/2611.27344",
+    "pdf_url": "https://arxiv.org/pdf/2611.27344",
+    "source_url": "https://openalex.org/W7238761325",
+    "abstract_en": "Action-conditioned video world models imagine future observations under candidate robot actions, providing a promising visual tool for robot policy evaluation and interaction simulation. However, existing video world models often optimize global reconstruction errors instead of emphasizing interaction-relevant regions. As a result, they may preserve overall scene appearance but overlook local interaction details, leading to physically implausible outcomes such as hallucinated contact effects and inconsistent robot-object interactions. We introduce MoReWorld, a unified motion-region-guided framework that uses a shared motion region, the part of the environment that moves in response to the robot's actions, to focus dynamics learning and video generation on interaction-relevant regions. The same motion region guides local motion prediction, region-aware supervision, and motion-gated future-feature conditioning. At inference time, the motion region is predicted as a motion probability map from visual history and robot actions, without requiring future observations or ground-truth motion labels. On WorldSimProbe, MoReWorld achieves the highest overall simulator-faithfulness score, with the strongest performance on local consistency, global consistency, and interaction dynamics. These results indicate that motion-region guidance helps the model preserve scene-level consistency while more faithfully predicting action-conditioned interaction dynamics.",
+    "abstract_zh": "基于动作的条件视频世界模型在候选机器人动作下预测未来观察，为机器人策略评估和交互仿真提供了有前景的视觉工具。然而，现有的视频世界模型往往优化全局重建误差，而不是强调与交互相关的区域。因此，它们可能保留整体场景外观，但忽略局部交互细节，导致物理上不可信的结果，例如虚构的接触效果和不一致的机器人-物体交互。我们提出了 MoReWorld，一个统一的运动区域引导框架，利用共享运动区域，即对机器人动作有响应而移动的环境部分，来聚焦动态学习和视频...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5036301580，2026-11-27更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "panorama_xiaofen_xing_87b60758d3927083",
+    "global_record_id": "87b60758d3927083",
+    "scholar_id": "panorama_xiaofen_xing",
+    "scholar_name": "邢晓芬",
+    "scholar_ids": [
+      "panorama_xiaofen_xing"
+    ],
+    "scholar_names": [
+      "邢晓芬"
+    ],
+    "source_record_ids": [
+      "panorama_xiaofen_xing_87b60758d3927083"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "panorama_xiaofen_xing": {
+        "category_id": "eeg_benchmark",
+        "label": "脑电基准、数据与评测",
+        "scholar_name": "邢晓芬",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "邢晓芬：脑电基准、数据与评测"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "eeg_benchmark",
+    "primary_category": "脑电基准、数据与评测",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
   },
   {
     "title": "Heterogeneous Masked Attention-Guided Path Convolution for Functional Brain Network Analysis",
@@ -1641,9 +1713,9 @@
     "openalex_id": "https://openalex.org/W7166879559",
     "openalex_author_id": "https://openalex.org/A5036301580",
     "cited_by_count": 0,
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Existing frameworks remain trapped in a passive and mechanical approach in constructing knowledge structure, which only allows them to uncover superficial associations between chunks while lacking proactive exploration of deeper semantic relationships among them. To address the aforementioned issues, we propose **Momoka-RAG** (MCTS-Organized Mapping of Knowledge Associations for Long-Document Retrieval Augmented Generation). It employs the **Momoka-Map** to utilize Monte Carlo Tree Search (MCTS) to proactively uncover connections among chunks and construct optimal semantic information paths with the objective of completing semantic relationships. On this basis, the **Momoka-Trail Retriever** further expands and filters the chunk candidate pool to retrieve the chunks most relevant to the query. Experiments on datasets including Dragonball, SQUAD, NFCORPUS, SCI-DOCS, HotpotQA, and TriviaQA demonstrate that for long-document retrieval tasks, our framework achieves higher precision while maintaining competitive recall compared to other RAG frameworks.",
+    "abstract_zh": "现有的框架在构建知识结构时仍然陷入被动和机械的方法，这只允许它们发现信息块之间的表面关联，而缺乏主动探索它们之间更深层语义关系的能力。为了解决上述问题，我们提出了 **Momoka-RAG**（用于长文档检索增强生成的知识关联蒙特卡洛树搜索组织映射）。它采用 **Momoka-Map** 利用蒙特卡洛树搜索（MCTS）主动发现信息块之间的联系，并构建以完成语义关系为目标的最优语义信息路径。在此基础上，**Momoka-Trail Retriever** 进一步扩展和筛选信息块候选内容...",
+    "abstract_source": "openalex_verified",
     "topics": [],
     "verification": "DBLP官方SPARQL作者身份核验记录（PID: 41/9939）",
     "status": "已索引出版/会议记录",
@@ -2169,7 +2241,7 @@
     "primary_categories_by_scholar": [
       "邢晓芬：脑电基础模型与通用解码"
     ],
-    "resource_status": "已关联公开代码/数据/模型资源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "eeg_foundation",
     "primary_category": "脑电基础模型与通用解码"
   },
@@ -2390,7 +2462,7 @@
     "title_en": "From Flat to Round: Redefining Brain Decoding with Surface-Based fMRI and Cortex Structure",
     "title_zh": "从扁平到圆形：利用基于表面的功能磁共振成像和皮层结构重新定义大脑解码",
     "year": 2025,
-    "venue": "CoRR",
+    "venue": "ICCVW",
     "authors": [
       "Sijin Yu",
       "Zijiao Chen",
@@ -2409,7 +2481,7 @@
     "source_url": "https://dblp.org/rec/journals/corr/abs-2507-16389.html",
     "openalex_id": "https://openalex.org/W7131158673",
     "openalex_author_id": "https://openalex.org/A5036301580",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "abstract_en": "Reconstructing visual stimuli from human brain activity (e.g., fMRI) bridges neuroscience and computer vision by decoding neural representations. However, existing methods often overlook critical brain structure-function relationships, flattening spatial information and neglecting individual anatomical variations. To address these issues, we propose (1) a novel sphere tokenizer that explicitly models fMRI signals as spatially coherent 2D spherical data on the cortical surface; (2) integration of structural MRI (sMRI) data, enabling personalized encoding of individual anatomical variations; and (3) a positive-sample mixup strategy for efficiently leveraging multiple fMRI scans associated with the same visual stimulus. Collectively, these innovations enhance reconstruction accuracy, biological interpretability, and generalizability across individuals. Experiments demonstrate superior reconstruction performance compared to SOTA methods, highlighting the effectiveness and interpretability of our biologically informed approach.",
     "abstract_zh": "从人脑活动重建视觉刺激（例如功能磁共振成像）通过解码神经表征来连接神经科学和计算机视觉。然而，现有的方法经常忽视关键的大脑结构与功能关系，扁平化空间信息并忽略个体解剖变化。为了解决这些问题，我们提出（1）一种新颖的球体标记器，它将 fMRI 信号明确地建模为皮质表面上空间相干的 2D 球形数据； (2) 整合结构 MRI (sMRI) 数据，实现个体解剖变异的个性化编码； (3) 正样本混合策略，用于有效利用与相同视觉刺激相关的多次功能磁共振成像扫描。总的来说，这些旅馆...",
     "abstract_source": "openalex_verified",
@@ -2417,7 +2489,7 @@
       "医学影像与脑疾病诊断"
     ],
     "verification": "DBLP官方SPARQL作者身份核验记录（PID: 41/9939）",
-    "status": "预印本记录",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "record_id": "panorama_xiaofen_xing_fa45074ba1662292",
@@ -2772,7 +2844,7 @@
     "source_url": "https://openalex.org/W4416659294",
     "openalex_id": "https://openalex.org/W4416659294",
     "openalex_author_id": "https://openalex.org/A5036301580",
-    "cited_by_count": 1,
+    "cited_by_count": 2,
     "abstract_en": "Abstract Objective. To develop a comprehensive physiological dataset for assessing internal and external stress and to propose robust automated stress recognition methods based on photoplethysmographic (PPG) signals. Approach. We established the Internal and External Stress Dataset (IESD), comprising PPG signals from 107 participants subjected to four distinct stress-inducing paradigms. Exploratory analyses revealed significant differences in heart rate variability (HRV) across these paradigms, underscoring the necessity for advanced methods capable of differentiating various stress types. To address this, we introduced a transfer learning-based inter-paradigm stress recognition model utilizing a domain adversarial neural network combined with maximum mean discrepancy for robust feature extraction. Main results. Analysis identified significant differences between internal and external stress, as well as among different external paradigms. Our proposed model demonstrated superior accuracy in recognizing homologous stress compared to heterologous stress within the same target domain, achieving accuracies of 73.86% (TSST to ST) and 60.41% (TSST to VWT). Moreover, the deep feature extraction significantly improved recognition performance and robustness across both intra- and inter-paradigm contexts. Significance. This study provides a valuable dataset and advanced methodology to enhance automated stress detection capabilities, effectively differentiating internal and external stress. The application of deep learning significantly improves recognition accuracy, offering promising prospects for future research and practical applications in stress monitoring.",
     "abstract_zh": "抽象目标。开发用于评估内部和外部压力的综合生理数据集，并提出基于光电体积描记（PPG）信号的强大的自动压力识别方法。方法。我们建立了内部和外部压力数据集 (IESD)，其中包含来自 107 名参与者的 PPG 信号，这些参与者受到四种不同的压力诱发范例的影响。探索性分析揭示了这些范例中心率变异性 (HRV) 的显着差异，强调了能够区分各种压力类型的先进方法的必要性。为了解决这个问题，我们引入了一种基于迁移学习的跨范式压力识别模型，利用域对抗神经网络结合...",
     "abstract_source": "openalex_verified",
@@ -3033,7 +3105,7 @@
     "title_en": "Long-Context Speech Synthesis with Context-Aware Memory",
     "title_zh": "具有上下文感知记忆的长上下文语音合成",
     "year": 2025,
-    "venue": "CoRR",
+    "venue": "INTERSPEECH",
     "authors": [
       "Zhipeng Li",
       "Xiaofen Xing",
@@ -3055,7 +3127,7 @@
     "abstract_source": "openalex_verified",
     "topics": [],
     "verification": "DBLP官方SPARQL作者身份核验记录（PID: 41/9939）",
-    "status": "预印本记录",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "record_id": "panorama_xiaofen_xing_be3ddd8c3ab0343e",
@@ -3426,7 +3498,7 @@
     "primary_categories_by_scholar": [
       "邢晓芬：脑电基础模型与通用解码"
     ],
-    "resource_status": "已关联公开代码/数据/模型资源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "eeg_foundation",
     "primary_category": "脑电基础模型与通用解码"
   },
@@ -3452,7 +3524,7 @@
     "source_url": "https://dblp.org/rec/journals/nn/XueLWWXX25.html",
     "openalex_id": "https://openalex.org/W4408286582",
     "openalex_author_id": "https://openalex.org/A5036301580",
-    "cited_by_count": 18,
+    "cited_by_count": 19,
     "abstract_en": "Human-object interaction (HOI) detection aims to locate human-object pairs and identify their interaction categories in images. Most existing methods primarily focus on supervised learning, which relies on extensive manual HOI annotations. In this paper, we propose a novel framework, termed Knowledge Integration to HOI (KI2HOI), that effectively integrates the knowledge of visual-language model to improve zero-shot HOI detection. Specifically, the verb feature learning module is designed based on visual semantics, by employing the verb extraction decoder to convert corresponding verb queries into interaction-specific category representations. We develop an effective additive self-attention mechanism to generate more comprehensive visual representations. Moreover, the innovative interaction representation decoder effectively extracts informative regions by integrating spatial and visual feature information through a cross-attention mechanism. To deal with zero-shot learning in low-data, we leverage a priori knowledge from the CLIP text encoder to initialize the linear classifier for enhanced interaction understanding. Extensive experiments conducted on the mainstream HICO-DET and V-COCO datasets demonstrate that our model outperforms the previous methods in various zero-shot and full-supervised settings.",
     "abstract_zh": "人机交互（HOI）检测旨在定位人机对并识别图像中的交互类别。大多数现有方法主要侧重于监督学习，这依赖于大量的手动 HOI 注释。在本文中，我们提出了一种新颖的框架，称为 HOI 知识集成（KI2HOI），该框架有效地集成视觉语言模型的知识以改进零样本 HOI 检测。具体来说，动词特征学习模块是基于视觉语义设计的，通过使用动词提取解码器将相应的动词查询转换为特定于交互的类别表示。我们开发了一种有效的附加自注意力机制，以生成更全面的视觉表现...",
     "abstract_source": "openalex_verified",
@@ -3662,12 +3734,14 @@
     "openalex_id": "https://openalex.org/W4415432927",
     "openalex_author_id": "https://openalex.org/A5036301580",
     "cited_by_count": 3,
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Recent advances in large language models (LLMs) have demonstrated strong reasoning abilities through chain-of-thought (CoT) prompting, yet their application in speech emotion recognition (SER) remains underexplored. Moreover, current SER models lack explainability based on emotion-related acoustic features. We propose AECoTD, a method that transfers reasoning abilities from a large LLM to a domain-specific SER LLM by leveraging fine-grained emotional acoustic features and text transcripts. It uses LoRA to distill the reasoning chain and an emotion-focused loss to preserve correct emotional attention, thereby enhancing the model’s explainability. Ablation experiments highlight the impact of fine-grained acoustic information, emotional CoT reasoning, and emotion-focused loss. Without using pre-trained representations, our method achieves state-of-the-art performance both in-domain and out-of-domain, demonstrating strong generalization ability.",
+    "abstract_zh": "近年来，大型语言模型（LLM）的进展通过链式思维（CoT）提示展示了强大的推理能力，但它们在语音情感识别（SER）中的应用仍未充分探索。此外，当前的SER模型缺乏基于情感相关声学特征的可解释性。我们提出了AECoTD，这是一种通过利用细粒度情感声学特征和文本转录，将大型LLM的推理能力迁移到特定领域的SER LLM的方法。它使用LoRA来蒸馏推理链，并采用以情感为重点的损失来保持正确的情感关注，从而增强模型的可解释性。消融实验强调了细粒度声学信息、情感CoT重...",
+    "abstract_source": "openalex_verified",
     "topics": [
       "情感计算与情绪理解",
-      "情感理解"
+      "情感理解",
+      "情感大模型",
+      "多模态与大语言模型"
     ],
     "verification": "DBLP官方SPARQL作者身份核验记录（PID: 41/9939）",
     "status": "已索引出版/会议记录",
@@ -3785,7 +3859,7 @@
     "title_en": "Enhancing User-Oriented Proactivity in Open-Domain Dialogues with Critic Guidance",
     "title_zh": "在评论家的指导下增强开放领域对话中以用户为导向的主动性",
     "year": 2025,
-    "venue": "CoRR",
+    "venue": "IJCAI",
     "authors": [
       "Yufeng Wang",
       "Jinwu Hu",
@@ -3808,7 +3882,7 @@
     "source_url": "https://dblp.org/rec/journals/corr/abs-2505-12334.html",
     "openalex_id": "https://openalex.org/W4414360502",
     "openalex_author_id": "https://openalex.org/A5036301580",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "abstract_en": "Open-domain dialogue systems aim to generate natural and engaging conversations, providing significant practical value in real applications such as social robotics and personal assistants. The advent of large language models (LLMs) has greatly advanced this field by improving context understanding and conversational fluency. However, existing LLM-based dialogue systems often fall short in proactively understanding the user's chatting preferences and guiding conversations toward user-centered topics. This lack of user-oriented proactivity can lead users to feel unappreciated, reducing their satisfaction and willingness to continue the conversation in human-computer interactions. To address this issue, we propose a User-oriented Proactive Chatbot (UPC) to enhance the user-oriented proactivity. Specifically, we first construct a critic to evaluate this proactivity inspired by the LLM-as-a-judge strategy. Given the scarcity of high-quality training data, we then employ the critic to guide dialogues between the chatbot and user agents, generating a corpus with enhanced user-oriented proactivity. To ensure the diversity of the user backgrounds, we introduce the ISCO-800, a diverse user background dataset for constructing user agents. Moreover, considering the communication difficulty varies among users, we propose an iterative curriculum learning method that trains the chatbot from easy-to-communicate users to more challenging ones, thereby gradually enhancing its performance. Experiments demonstrate that our proposed training method is applicable to different LLMs, improving user-oriented proactivity and attractiveness in open-domain dialogues. Code and appendix are available at github.com/wang678/LLM-UPC.",
     "abstract_zh": "开放域对话系统旨在生成自然且引人入胜的对话，在社交机器人和个人助理等实际应用中提供重要的实用价值。大型语言模型 (LLM) 的出现通过提高上下文理解和对话流畅性极大地推进了这一领域。然而，现有的基于LLM的对话系统往往无法主动了解用户的聊天偏好并引导对话转向以用户为中心的主题。缺乏以用户为导向的主动性可能会导致用户感到不受重视，从而降低他们的满意度和在人机交互中继续对话的意愿。为了解决这个问题，我们提出了一个面向用户的主动Cha...",
     "abstract_source": "openalex_verified",
@@ -3816,7 +3890,7 @@
       "多模态与大语言模型"
     ],
     "verification": "DBLP官方SPARQL作者身份核验记录（PID: 41/9939）",
-    "status": "预印本记录",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "record_id": "panorama_xiaofen_xing_81ed5e430ef30b2d",
@@ -3963,14 +4037,15 @@
     "source_url": "https://dblp.org/rec/conf/interspeech/MaiXCFX25.html",
     "openalex_id": "https://openalex.org/W4415432986",
     "openalex_author_id": "https://openalex.org/A5036301580",
-    "cited_by_count": 12,
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "cited_by_count": 13,
+    "abstract_en": "Recently, the rapid advancements in Speech Large Language Models (SpeechLLMs) have greatly accelerated progress in the Speech Emotion Recognition (SER) field. However, SpeechLLMs rely on powerful semantic encoders and acoustically irrelevant pre-training data, granting limited attention to acoustic information, which is closely related to the emotion in speech. In this paper, we leverage acoustic properties correlated with emotions to automatically generate acoustic descriptions. These descriptions are combined with the semantic representations as inputs to the LLM, enhancing emotion recognition capabilities. Accordingly, we propose AA-SLLM, an acoustically augmented SpeechLLM adopting instruction fine-tuning via Low-Rank Adaptation (LoRA). Experimental results indicate that AA-SLLM effectively alleviates the class imbalance problem while improving overall performance. Furthermore, AA-SLLM achieves state-of-the-art results on IEMOCAP, MELD, and LSSED datasets.",
+    "abstract_zh": "最近，语音大语言模型（SpeechLLMs）的快速发展极大地加速了语音情感识别（SER）领域的进展。然而，SpeechLLMs依赖于强大的语义编码器和与声学无关的预训练数据，因此对与语音情感密切相关的声学信息关注有限。在本文中，我们利用与情感相关的声学特性自动生成声学描述。这些描述与语义表示相结合，作为LLM的输入，从而增强情感识别能力。因此，我们提出了AA-SLLM，一种通过低秩适应（LoRA）进行指令微调的声学增强语音大语言模型。",
+    "abstract_source": "openalex_verified",
     "topics": [
       "情感计算与情绪理解",
       "多模态与大语言模型",
-      "情感理解"
+      "情感理解",
+      "情感大模型"
     ],
     "verification": "DBLP官方SPARQL作者身份核验记录（PID: 41/9939）",
     "status": "已索引出版/会议记录",
@@ -3991,7 +4066,10 @@
     ],
     "resource_ids": [],
     "code_urls": [],
-    "data_urls": [],
+    "data_urls": [
+      "https://sail.usc.edu/iemocap/",
+      "https://affective-meld.github.io/"
+    ],
     "model_urls": [],
     "scholar_categories": {
       "panorama_xiaofen_xing": {
@@ -4018,7 +4096,7 @@
     "title_en": "BridgeCode: A Dual Speech Representation Paradigm for Autoregressive Zero-Shot Text-to-Speech Synthesis",
     "title_zh": "BridgeCode：用于自回归零样本文本到语音合成的双语音表示范式",
     "year": 2025,
-    "venue": "CoRR",
+    "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
     "authors": [
       "Jingyuan Xing",
       "Mingru Yang",
@@ -4041,7 +4119,7 @@
       "多模态与大语言模型"
     ],
     "verification": "DBLP官方SPARQL作者身份核验记录（PID: 41/9939）",
-    "status": "预印本记录",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "record_id": "panorama_xiaofen_xing_c14a62b9a3d0733b",
@@ -4186,7 +4264,7 @@
     "source_url": "https://dblp.org/rec/journals/tii/WangLXZXGCGPS25.html",
     "openalex_id": "https://openalex.org/W4408970551",
     "openalex_author_id": "https://openalex.org/A5036301580",
-    "cited_by_count": 13,
+    "cited_by_count": 15,
     "abstract_en": "Metal surface defect recognition (MSDR) based on deep learning encounters the challenge of few-shot expert-labeled data. In this study, we proposed a CLIP-vision guided self supervised learning (CVGSSL) framework for representation learning of unlabeled data, completing MSDR using few-shot labeled data. This framework initially generates rich and diverse representation information through multiple CLIP-Vs to ensure effective SSL pretraining, followed by the design of an MLP-adapter to distill knowledge and adapt these representations to recognition tasks. In addition, we constructed a self-constrained loss to address the inherent problem of intraclass and interclass distance ambiguity that causes the representation to fall into an equivocal decision margin. Following label-free pretraining of CVGSSL, the downstream model adapts to one-shot to four-shot defect recognition tasks through fine-tuning. Experimental results demonstrate that CVGSSL outperforms state-of-the-art SSL methods across three public metal surface defect datasets, with the efficacy of the approach validated through extensive ablation experiments.",
     "abstract_zh": "基于深度学习的金属表面缺陷识别（MSDR）遇到了少量专家标记数据的挑战。在本研究中，我们提出了一种 CLIP-vision 引导的自监督学习（CVGSSL）框架，用于未标记数据的表示学习，使用少样本标记数据完成 MSDR。该框架最初通过多个 CLIP-V 生成丰富多样的表示信息，以确保有效的 SSL 预训练，然后设计 MLP 适配器来提取知识并使这些表示适应识别任务。此外，我们构建了一个自我约束损失来解决类内和类间距离模糊的固有问题，该问题导致表示陷入模棱两可的状态......",
     "abstract_source": "openalex_verified",
@@ -4591,11 +4669,13 @@
     "openalex_id": "https://openalex.org/W4415433184",
     "openalex_author_id": "https://openalex.org/A5036301580",
     "cited_by_count": 1,
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Zero-shot text-to-speech (TTS) supports diverse speech synthesis without speaker-specific data but struggles to accurately transfer emotions from reference to target text. Traditional approaches treat emotion as part of a global style, leading to inconsistent emotional expressiveness. To address this, we propose EATS-Speech, an Emotion-Adaptive Transformation Synthesis framework. EATS-Speech employs Emotion Priority Synthesis through a parallel pipeline that decomposes speech into non-emotion style, emotion, and content. It prioritizes emotion generation to enhance expressiveness. Furthermore, it introduces Emotion-Adaptive Transformation Synthesis, where an LLM-based converter learns text-emotion mapping patterns from the reference speech and transfers them to the target text. Experiments on the LibriTTS dataset demonstrate the improvements in emotional expressiveness and accurate emotion adaptation.",
+    "abstract_zh": "零样本文本到语音（TTS）支持在没有特定说话人数据的情况下进行多样化语音合成，但在将情感从参考语音准确传递到目标文本方面存在困难。传统方法将情感视为整体风格的一部分，导致情感表达不一致。为了解决这一问题，我们提出了EATS-Speech，一种情感自适应转换合成框架。EATS-Speech通过并行管线采用情感优先合成，将语音分解为非情感风格、情感和内容。它优先生成情感以增强表达性。此外，它引入了情感自适应转换合成，其中基于大语言模型（LLM）的转换器从参考语音中学习文本-情感映射模式...",
+    "abstract_source": "openalex_verified",
     "topics": [
-      "情感计算与情绪理解"
+      "情感计算与情绪理解",
+      "情感大模型",
+      "多模态与大语言模型"
     ],
     "verification": "DBLP官方SPARQL作者身份核验记录（PID: 41/9939）",
     "status": "已索引出版/会议记录",
@@ -4642,7 +4722,7 @@
     "title_en": "HD-PPT: Hierarchical Decoding of Content- and Prompt-Preference Tokens for Instruction-based TTS",
     "title_zh": "HD-PPT：基于指令的 TTS 的内容和提示偏好标记的分层解码",
     "year": 2025,
-    "venue": "CoRR",
+    "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
     "authors": [
       "Sihang Nie",
       "Xiaofen Xing",
@@ -4665,7 +4745,7 @@
       "多模态与大语言模型"
     ],
     "verification": "DBLP官方SPARQL作者身份核验记录（PID: 41/9939）",
-    "status": "预印本记录",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "record_id": "panorama_xiaofen_xing_f1c512b572ded140",
@@ -4709,7 +4789,7 @@
     "title_en": "HedgeAgents: A Balanced-aware Multi-agent Financial Trading System",
     "title_zh": "HedgeAgents：平衡感知的多智能体金融交易系统",
     "year": 2025,
-    "venue": "CoRR",
+    "venue": "WWW (Companion Volume)",
     "authors": [
       "Xiangyu Li",
       "Yawen Zeng",
@@ -4732,7 +4812,7 @@
       "强化学习与决策优化"
     ],
     "verification": "DBLP官方SPARQL作者身份核验记录（PID: 41/9939）",
-    "status": "预印本记录",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "record_id": "panorama_xiaofen_xing_ceed3a27375b8b1c",
@@ -5104,11 +5184,12 @@
     "openalex_id": "https://openalex.org/W4415433912",
     "openalex_author_id": "https://openalex.org/A5036301580",
     "cited_by_count": 3,
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "The differences in emotional expression present significant challenges for the development of effective emotion recognition systems. Although large language models (LLMs) have demonstrated strong performance, their generalization in emotion recognition tasks is often limited by variations in individual emotional expression, which remain inadequately addressed even by parameter-efficient fine-tuning techniques such as LoRA. To address these challenges, we proposes a multitask memory parameter-efficient fine-tuning method (MMLoRA) that enhances multimodal SER by incorporating gender as an auxiliary task. The method leverages shared LoRA experts to facilitate information exchange between tasks and employs a mixture of LoRA experts to process task-specific information. Additionally, a memory mechanism propagates task-specific information across layers. Experimental results demonstrate that the proposed MMLoRA significantly improves emotion recognition performance compared to vanilla LoRA.",
+    "abstract_zh": "情感表达的差异给有效情感识别系统的发展带来了重大挑战。虽然大型语言模型（LLM）已经展示出强大的性能，但它们在情感识别任务中的泛化能力往往受到个体情感表达差异的限制，即便是参数高效的微调技术如LoRA也未能充分解决这一问题。为应对这些挑战，我们提出了一种多任务记忆参数高效微调方法（MMLoRA），通过将性别作为辅助任务来增强多模态语音情感识别（SER）。该方法利用共享的LoRA专家促进任务间的信息交换，并采用LoRA专家混合来处理...",
+    "abstract_source": "openalex_verified",
     "topics": [
-      "多模态与大语言模型"
+      "多模态与大语言模型",
+      "情感理解"
     ],
     "verification": "DBLP官方SPARQL作者身份核验记录（PID: 41/9939）",
     "status": "已索引出版/会议记录",
@@ -5155,7 +5236,7 @@
     "title_en": "MNV-17: A High-Quality Performative Mandarin Dataset for Nonverbal Vocalization Recognition in Speech",
     "title_zh": "MNV-17：用于语音非语言发声识别的高质量表演性普通话数据集",
     "year": 2025,
-    "venue": "CoRR",
+    "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
     "authors": [
       "Jialong Mai",
       "Jinxin Ji",
@@ -5172,7 +5253,7 @@
     "source_url": "https://dblp.org/rec/journals/corr/abs-2509-18196.html",
     "openalex_id": "https://openalex.org/W4414787221",
     "openalex_author_id": "https://openalex.org/A5036301580",
-    "cited_by_count": 17,
+    "cited_by_count": 19,
     "abstract_en": "Mainstream Automatic Speech Recognition (ASR) systems excel at transcribing lexical content, but largely fail to recognize nonverbal vocalizations (NVs) embedded in speech, such as sighs, laughs, and coughs. This capability is important for a comprehensive understanding of human communication, as NVs convey crucial emotional and intentional cues. Progress in NV-aware ASR has been hindered by the lack of high-quality, well-annotated datasets. To address this gap, we introduce MNV-17, a 7.55-hour performative Mandarin speech dataset. Unlike most existing corpora that rely on model-based detection, MNV-17’s performative nature ensures high-fidelity, clearly articulated NV instances. To the best of our knowledge, MNV-17 provides the most extensive set of nonverbal vocalization categories, comprising 17 distinct and well-balanced classes of common NVs. We benchmarked MNV-17 on four mainstream ASR architectures, evaluating their joint performance on semantic transcription and NV classification. The dataset and pretrained model checkpoints are publicly available‡to facilitate future research in expressive ASR.",
     "abstract_zh": "主流自动语音识别 (ASR) 系统擅长转录词汇内容，但在很大程度上无法识别语音中嵌入的非语言发声 (NV)，例如叹息、笑声和咳嗽。这种能力对于全面理解人类交流非常重要，因为 NV 传达重要的情感和意图线索。由于缺乏高质量、注释良好的数据集，NV 感知 ASR 的进展受到阻碍。为了解决这一差距，我们引入了 MNV-17，这是一个 7.55 小时的表演性普通话语音数据集。与大多数依赖基于模型的检测的现有语料库不同，MNV-17 的执行性质确保了高保真、清晰表达的 NV 实例。据我们所知，MNV-17 提供了最广泛的...",
     "abstract_source": "openalex_verified",
@@ -5180,7 +5261,7 @@
       "情感计算与情绪理解"
     ],
     "verification": "DBLP官方SPARQL作者身份核验记录（PID: 41/9939）",
-    "status": "预印本记录",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "record_id": "panorama_xiaofen_xing_85b95116875a2fc3",
@@ -5239,7 +5320,7 @@
     "source_url": "https://dblp.org/rec/conf/acl/XieCXLX25.html",
     "openalex_id": "https://openalex.org/W4412887014",
     "openalex_author_id": "https://openalex.org/A5036301580",
-    "cited_by_count": 85,
+    "cited_by_count": 87,
     "abstract_en": "Currently, large language models (LLMs) have made significant progress in the field of psychological counseling.However, existing mental health LLMs overlook a critical issue where they do not consider the fact that different psychological counselors exhibit different personal styles, including linguistic styles and therapeutic types, etc.As a result, these LLMs fail to satisfy the individual needs of clients who seek different counseling styles.To help bridge this gap, we propose PsyDT, a novel framework using LLMs to construct the Digital Twin of Psychological counselor with personalized counseling style.Compared to the timeconsuming and costly approach of collecting a large number of real-world counseling cases to create a specific counselor's digital twin, our framework offers a faster and more costeffective solution.To construct PsyDT, we utilize dynamic one-shot learning by using GPT-4 to capture counselor's unique counseling style, mainly focusing on linguistic style and therapy technique.Subsequently, using existing singleturn long-text dialogues with client personality, GPT-4 is guided to synthesize multi-turn dialogues of specific counselor.Finally, we finetune the LLMs on the synthesized dataset, Psy-DTCorpus, to achieve the digital twin of psychological counselor with personalized counseling style.Experimental results indicate that our proposed PsyDT framework can synthesize multi-turn dialogues that closely resemble realworld counseling cases and demonstrate better performance compared to other baselines, thereby show that our framework can effectively construct the digital twin of psychological counselor with a specific counseling style. 1",
     "abstract_zh": "目前，大语言模型（LLM）在心理咨询领域取得了长足的进步。然而，现有的心理健康LLM忽略了一个关键问题，即他们没有考虑到不同的心理咨询师表现出不同的个人风格，包括语言风格和治疗类型等。因此，这些LLM无法满足寻求不同咨询风格的客户的个性化需求。为了帮助弥合这一差距，我们提出了PsyDT，一种利用LLM构建个性化咨询的心理咨询师数字孪生的新颖框架。与收集大量现实世界的咨询案例来创建特定方案的耗时且昂贵的方法相比...",
     "abstract_source": "openalex_verified",
@@ -5508,7 +5589,7 @@
     "primary_categories_by_scholar": [
       "邢晓芬：脑电基准、数据与评测"
     ],
-    "resource_status": "已关联公开代码/数据/模型资源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "eeg_benchmark",
     "primary_category": "脑电基准、数据与评测"
   },
@@ -5533,9 +5614,9 @@
     "openalex_id": "https://openalex.org/W4415433157",
     "openalex_author_id": "https://openalex.org/A5036301580",
     "cited_by_count": 3,
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Zero-shot text-to-speech (TTS) models can clone an unseen speaker by reference speech. Given multiple reference speeches, Retrieval Augmented Generation (RAG) shows potential in enhancing synthesis quality. The existing method faces two key limitations: semantically-biased retrieval tends to introduce style mismatch, and the deterministic mapping between text and speech fails to fully capture the unique style of the speaker. To solve these, we propose a Speaker-Aware Retrieval Augmented TTS Synthesis (SA-RAS) model. It consists of a two-stage TTS model, Split-TTS and a zero-shot CLAP. The former embeds style and timbre separately to obtain a style space for retrieval. The latter optimizes the correlation between text and style by incorporating speaker information into the retrieval model. Experiments prove that SA-RAS boosts the style expressiveness of synthesized speech.",
+    "abstract_zh": "零样本文本到语音（TTS）模型可以通过参考语音克隆未见过的说话人。给定多个参考语音时，检索增强生成（RAG）在提高合成质量方面显示出潜力。现有的方法存在两个主要限制：语义偏向的检索容易引入风格不匹配，以及文本与语音之间的确定性映射无法充分捕捉说话人的独特风格。为了解决这些问题，我们提出了一种说话人感知的检索增强TTS合成（SA-RAS）模型。它由一个两阶段TTS模型、Split-TTS和零样本CLAP组成。前者分别嵌入风格和音色以获得用于检索的风格空间。后者通过整合...",
+    "abstract_source": "openalex_verified",
     "topics": [],
     "verification": "DBLP官方SPARQL作者身份核验记录（PID: 41/9939）",
     "status": "已索引出版/会议记录",
@@ -6076,7 +6157,7 @@
     "source_url": "https://dblp.org/rec/conf/acl/TaoXCHX25.html",
     "openalex_id": "https://openalex.org/W4412888941",
     "openalex_author_id": "https://openalex.org/A5036301580",
-    "cited_by_count": 29,
+    "cited_by_count": 31,
     "abstract_en": "When confronting long document information retrieval for Query-Focused Summarization(QFS), Traditional Retrieval-Augmented Generation(RAG) frameworks struggle to retrieve all relevant chunks, and the chunking and retrieve strategies of existing frameworks may disrupt the connections between chunks and the integrity of the information.To address these issues, we propose TreeRAG, which employs Tree-Chunking for chunking and embedding in a tree-like structure , coupled with \"rootto-leaves\" and \"leaf-to-roots\" retrieve strategy named Bidirectional Traversal Retrieval.This approach effectively preserves the hierarchical structure among chunks and significantly enhances the ability to retrieve while minimizing noise inference.Our experimental results on the Finance, Law, and Medical subsets of the Dragonball dataset demonstrate that TreeRAG achieves significant enhancements in both recall quality and precision compared to traditional and popular existing methods and achieves better performance to corresponding question-answering tasks, marking a new breakthrough in long document knowledge retrieval.",
     "abstract_zh": "当面对以查询为中心的摘要（QFS）的长文档信息检索时，传统的检索增强生成（RAG）框架很难检索所有相关的块，并且现有框架的分块和检索策略可能会破坏块之间的连接和信息的完整性。为了解决这些问题，我们提出了TreeRAG，它采用Tree-Chunking在树状结构中进行分块和嵌入，并结合“rootto-leaves”和“从叶到根”的检索策略称为双向遍历检索。这种方法有效地保留了块之间的层次结构，并显着增强了检索能力，同时最大限度地减少了噪声推断。我们的实验结果...",
     "abstract_source": "openalex_verified",
@@ -6449,7 +6530,7 @@
     "title_en": "Shared Attention-based Autoencoder with Hierarchical Fusion-based Graph Convolution Network for sEEG SOZ Identification",
     "title_zh": "共享基于注意力的自动编码器与基于分层融合的图卷积网络，用于 sEEG SOZ 识别",
     "year": 2024,
-    "venue": "CoRR",
+    "venue": "IEEE Journal of Biomedical and Health Informatics",
     "authors": [
       "Huachao Yan",
       "Kailing Guo",
@@ -6475,7 +6556,7 @@
       "医学影像与脑疾病诊断"
     ],
     "verification": "DBLP官方SPARQL作者身份核验记录（PID: 41/9939）",
-    "status": "预印本记录",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "record_id": "panorama_xiaofen_xing_d7553c9a467b6680",
@@ -6483,10 +6564,12 @@
     "scholar_id": "panorama_xiaofen_xing",
     "scholar_name": "邢晓芬",
     "scholar_ids": [
-      "panorama_xiaofen_xing"
+      "panorama_xiaofen_xing",
+      "panorama_haibin_yan"
     ],
     "scholar_names": [
-      "邢晓芬"
+      "邢晓芬",
+      "颜海彬"
     ],
     "source_record_ids": [
       "panorama_xiaofen_xing_d7553c9a467b6680"
@@ -6506,10 +6589,22 @@
         ],
         "confidence": "medium",
         "note": ""
+      },
+      "panorama_haibin_yan": {
+        "category_id": "eeg_benchmark",
+        "label": "脑电基准、数据与评测",
+        "scholar_name": "颜海彬",
+        "secondary_tags": [
+          "脑机接口与神经解码",
+          "医学影像与脑疾病诊断"
+        ],
+        "confidence": "medium",
+        "note": ""
       }
     },
     "primary_categories_by_scholar": [
-      "邢晓芬：脑电基准、数据与评测"
+      "邢晓芬：脑电基准、数据与评测",
+      "颜海彬：脑电基准、数据与评测"
     ],
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "category_id": "eeg_benchmark",

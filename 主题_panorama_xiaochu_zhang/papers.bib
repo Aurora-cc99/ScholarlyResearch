@@ -6,6 +6,7 @@
   url = {https://doi.org/10.1007/978-3-032-37654-1_5},
   howpublished = {ECML/PKDD (1)},
   annotation = {中文辅助译名：通过行为和语言模式对信息操作用户进行无监督异常检测},
+  abstract = {Information Operations on social media networks have been identified as a significant threat to democracy and modern society, but they are challenging and expensive to detect by humans. Existing supervised IO detection methods fail to capture the dynamic nature of evolving IO user behavior, while existing unsupervised approaches rely on oversimplified assumptions of coordination among IO users that may not exist in practice. To overcome the limitations of existing methods, we formulate IO user detection as an anomaly detection problem and propose a novel unsupervised IO user detection approach called Temporal-bEhavior-laNguage Signals for information Operation Recognition (TENSOR), which leverages multimodal data, including temporal online user behavior, such as message posting activities, and the textual content of the messages. The motivation is that IO users are typically a very small fraction of all online users and have unique temporal behavioral and language patterns. Specifically, we train a Temporal Point Process (TPP) to capture abnormal temporal behavioral patterns of IO users because they are known to behave in a coordinated manner for IO campaigns. We further introduce a novel evidence function that converts LLM responses, which are generated from user post timelines, into quantitative scores to adjust the TPP outputs for better IO user detection. Experimental results show that TENSOR outperforms the baselines on five real-world IO datasets. Code is available at h},
 }
 
 @misc{panorama_xiaochu_zhang_6c19d7df1c14e297,
@@ -46,7 +47,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2608.28018},
   url = {https://doi.org/10.48550/ARXIV.2608.28018},
-  howpublished = {CoRR},
+  howpublished = {Conference on Empirical Methods in Natural Language Processing (EMNLP)},
   annotation = {中文辅助译名：孪生世界：基于等方差的基于证据的推理的弃权},
   abstract = {Knowledge-intensive reasoning requires Large Language Models (LLMs) to ground answers in provided evidence. When evidence is insufficient, it is desirable that models abstain rather than confidently generating unsupported answers. Existing abstention methods rely on uncertainty estimation or evidence sufficiency checks, but neither tests whether the reasoning process for generation, driven by the interaction of provided evidence and the model's internal memory parameters, is actually grounded in the evidence. A key contributing factor is that entity mentions in context activate memorised associations, causing models to generate plausible responses ungrounded in evidence. We propose Twin Worlds (TW), a framework for improving reliability in knowledge-intensive reasoning through equivariance-based abstention: unlike invariance, which requires outputs to remain unchanged, equivariance requires outputs to transform correspondingly under entity substitutions. A model grounded in the evidence should produce answers that shift consistently when entities are substituted while their relations are preserved. TW constructs multiple worlds via typed substitutions of the original input that preserve relational structure while reducing parametric priors, and uses equivariance violations as an abstention signal. Across four benchmarks and three model backbones, TW identifies when answers are not reliably grounded in the provided evidence and outperforms uncertainty- and sufficiency-based ba},
 }
@@ -109,7 +110,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2602.01726},
   url = {https://doi.org/10.48550/ARXIV.2602.01726},
-  howpublished = {CoRR},
+  howpublished = {WWW},
   annotation = {中文辅助译名：通过基于 LLM 的域感知用户建模对不可见域进行跨域假新闻检测},
   abstract = {Cross-domain fake news detection (CD-FND) transfers knowledge from a source domain to a target domain and is crucial for real-world fake news mitigation. This task becomes particularly important yet more challenging when the target domain is previously unseen (e.g., the COVID-19 outbreak or the Russia-Ukraine war). However, existing CD-FND methods overlook such scenarios and consequently suffer from the following two key limitations: (1) insufficient modeling of high-level semantics in news and user engagements; and (2) scarcity of labeled data in unseen domains. Targeting these limitations, we find that large language models (LLMs) offer strong potential for CD-FND on unseen domains, yet their effective use remains non-trivial. Nevertheless, two key challenges arise: (1) how to capture high-level semantics from both news content and user engagements using LLMs; and (2) how to make LLM-generated features more reliable and transferable for CD-FND on unseen domains. To tackle these challenges, we propose DAUD, a novel LLM-Based Domain-Aware framework for fake news detection on Unseen Domains. DAUD employs LLMs to extract high-level semantics from news content. It models users' single- and cross-domain engagements to generate domain-aware behavioral representations. In addition, DAUD captures the relations between original data-driven features and LLM-derived features of news, users, and user engagements. This allows it to extract more reliable domain-shared representations that},
 }
@@ -120,7 +121,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2601.08108},
   url = {https://doi.org/10.48550/ARXIV.2601.08108},
-  howpublished = {CoRR},
+  howpublished = {EACL (Findings)},
   annotation = {中文辅助译名：通过思维草图的自适应因果提示消除大型语言模型的偏差},
   abstract = {Despite notable advancements in prompting methods for Large Language Models (LLMs), such as Chain-of-Thought (CoT), existing strategies still suffer from excessive token usage and limited generalisability across diverse reasoning tasks. To address these limitations, we propose an Adaptive Causal Prompting with Sketch-of-Thought (ACPS) framework, which leverages structural causal models to infer the causal effect of a query on its answer and adaptively select an appropriate intervention (i.e., standard front-door and conditional front-door adjustments). This design enables generalisable causal reasoning across heterogeneous tasks without task-specific retraining. By replacing verbose CoT with concise Sketch-of-Thought, ACPS enables efficient reasoning that significantly reduces token usage and inference cost. Extensive experiments on multiple reasoning benchmarks and LLMs demonstrate that ACPS consistently outperforms existing prompting baselines in terms of accuracy, robustness, and computational efficiency.},
 }
@@ -240,7 +241,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2604.13522},
   url = {https://doi.org/10.48550/ARXIV.2604.13522},
-  howpublished = {CoRR},
+  howpublished = {Proc. ACM Softw. Eng.},
   annotation = {中文辅助译名：TORAI：微服务服务调用图盲点的多源根本原因分析},
   abstract = {Existing multi-source root cause analysis (RCA) methods for microservice systems assume all services have traces to construct a service call graph. However, this assumption is not practical as microservice systems evolve rapidly and may contain blackbox services without traces, such as compiled software or unsupported services. We refer to these services as blind spots. In the presence of blind spots, the performance of existing multi-source RCA methods may be affected, as they only diagnose visible services on the call graph. To overcome this limitation, we propose TORAI, a novel unsupervised approach that effectively pinpoints fine-grained root causes without relying on the service call graph. Instead, TORAI first measures anomaly severity using available multi-source telemetry data. It then performs clustering to group services based on their severity symptoms and conducts causal analysis to rank services within each severity cluster. Finally, TORAI aggregates the cluster rankings and uses hypothesis testing to identify fine-grained root causes. TORAI provides an unsupervised approach that leverages available multi-source telemetry data for RCA without requiring a constructed service call graph or further intrusive actions, thus addressing the limitations of existing methods. Our experiments on three benchmark systems demonstrate that TORAI outperforms state-of-the-art baselines remarkably in the presence of blind spots. Performance on real-world failures further shows tha},
 }
@@ -348,7 +349,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2508.11943},
   url = {https://doi.org/10.48550/ARXIV.2508.11943},
-  howpublished = {CoRR},
+  howpublished = {ECAI},
   annotation = {中文辅助译名：基于反事实和事实推理的学习标记时间点过程解释},
   abstract = {Neural network-based Marked Temporal Point Process (MTPP) models have been widely adopted to model event sequences in high-stakes applications, raising concerns about the trustworthiness of outputs from these models. This study focuses on Explanation for MTPP, aiming to identify the minimal and rational explanation, that is, the minimum subset of events in history, based on which the prediction accuracy of MTPP matches that based on full history to a great extent and better than that based on the complement of the subset. This study finds that directly defining Explanation for MTPP as counterfactual explanation or factual explanation can result in irrational explanations. To address this issue, we define Explanation for MTPP as a combination of counterfactual explanation and factual explanation. This study proposes Counterfactual and Factual Explainer for MTPP (CFF) to solve Explanation for MTPP with a series of deliberately designed techniques. Experiments demonstrate the correctness and superiority of CFF over baselines regarding explanation quality and processing efficiency.},
 }
@@ -472,6 +473,7 @@
   url = {https://doi.org/10.1016/j.brs.2024.12.901},
   howpublished = {Brain stimulation},
   annotation = {中文辅助译名：人类额纹状体网络的经颅时间干扰刺激破坏奖励学习},
+  abstract = {Reward learning is critical for adaptive behaviors, mediated by interaction between the orbitofrontal (OFC) and nucleus accumbens (NAc) circuit. However, the causal and interactive mechanisms within this circuit remain underexplored. To address this question, we targeted either the OFC or NAc with 20 Hz transcranial temporal interference stimulation (tTIS), a recently developed non-invasive deep brain stimulation technique, combined with a reward-guided learning task undergoing the functional magnetic resonance imaging scanning in a randomized and sham-controlled study. We observed that tTIS applied on either the OFC or NAc disrupted reward-but no punishment-guided behavior compared to the sham stimulation, driven by reduced weight to positive feedback in the setting of an actor-critic architecture. Next, we provided evidence that NAc regulated OFC during rewarding learning. tTIS on NAc modulated activity both in the NAc and OFC and functional connection between these areas. Conversely, tTIS on OFC only affected activity in OFC but not in NAc. These results provide causal evidence that disrupted OFC-NAc circuit can negatively impact reward-guided behavior and support the hypothesis that reward-relevant signals are first managed by the NAc, the output of which regulates gradual learning mechanisms in the OFC.},
 }
 
 @misc{panorama_xiaochu_zhang_486dcd541c52f102,
@@ -542,7 +544,7 @@
   url = {https://doi.org/10.1101/2025.06.17.659820},
   howpublished = {bioRxiv (Cold Spring Harbor Laboratory)},
   annotation = {中文辅助译名：特定人群的脑图揭示了中西方神经发育轨迹的差异},
-  abstract = {. However, current lifespan brain charts are primarily derived from European and North American cohorts, with Asian populations severely underrepresented. Here, we present the first population-specific brain charts for China, developed through the Chinese Lifespan Brain Mapping Consortium (Phase I) using neuroimaging data from 43,037 participants (aged 0-100 years) across 384 sites nationwide. We establish the lifespan normative trajectories for 296 structural brain phenotypes, encompassing global, subcortical, and cortical measures. Cross-population comparisons with Western brain charts (based on data from 56,339 participants aged 0-100 years) reveal distinct neurodevelopmental patterns in the Chinese population, including prolonged cortical and subcortical maturation, accelerated cerebellar growth, and earlier development of sensorimotor regions relative to paralimbic regions. Crucially, these Chinese-specific charts outperform Western-derived models in predicting healthy brain phenotypes and detecting pathological deviations in Chinese clinical cohorts. These findings highlight the urgent need for diverse, population-representative brain charts to advance equitable precision neuroscience and improve clinical validity across populations.},
+  abstract = {Human brain charts provide unprecedented opportunities for decoding neurodevelopmental milestones and establishing clinical benchmarks for precision brain medicine 1-7. However, current lifespan brain charts are primarily derived from European and North American cohorts, with Asian populations severely underrepresented. Here, we present the first population-specific brain charts for China, developed through the Chinese Lifespan Brain Mapping Consortium (Phase I) using neuroimaging data from 43,037 participants (aged 0-100 years) across 384 sites nationwide. We establish the lifespan normative trajectories for 296 structural brain phenotypes, encompassing global, subcortical, and cortical measures. Cross-population comparisons with Western brain charts (based on data from 56,339 participants aged 0-100 years) reveal distinct neurodevelopmental patterns in the Chinese population, including prolonged cortical and subcortical maturation, accelerated cerebellar growth, and earlier development of sensorimotor regions relative to paralimbic regions. Crucially, these Chinese-specific charts outperform Western-derived models in predicting healthy brain phenotypes and detecting pathological deviations in Chinese clinical cohorts. These findings highlight the urgent need for diverse, population-representative brain charts to advance equitable precision neuroscience and improve clinical validity across populations.},
 }
 
 @misc{panorama_xiaochu_zhang_d623eb3836cf75c5,
@@ -572,7 +574,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2508.16910},
   url = {https://doi.org/10.48550/ARXIV.2508.16910},
-  howpublished = {CoRR},
+  howpublished = {CIKM},
   annotation = {中文辅助译名：通过条件前门调整对大型语言模型中的知识密集型任务进行无偏推理},
   abstract = {Large Language Models (LLMs) have shown impressive capabilities in natural language processing but still struggle to perform well on knowledge-intensive tasks that require deep reasoning and the integration of external knowledge. Although methods such as Retrieval-Augmented Generation (RAG) and Chain-of-Thought (CoT) have been proposed to enhance LLMs with external knowledge, they still suffer from internal bias in LLMs, which often leads to incorrect answers. In this paper, we propose a novel causal prompting framework, Conditional Front-Door Prompting (CFD-Prompting), which enables the unbiased estimation of the causal effect between the query and the answer, conditional on external knowledge, while mitigating internal bias. By constructing counterfactual external knowledge, our framework simulates how the query behaves under varying contexts, addressing the challenge that the query is fixed and is not amenable to direct causal intervention. Compared to the standard front-door adjustment, the conditional variant operates under weaker assumptions, enhancing both robustness and generalisability of the reasoning process. Extensive experiments across multiple LLMs and benchmark datasets demonstrate that CFD-Prompting significantly outperforms existing baselines in both accuracy and robustness.},
 }
@@ -583,7 +585,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2506.05924},
   url = {https://doi.org/10.48550/ARXIV.2506.05924},
-  howpublished = {CoRR},
+  howpublished = {IJCAI},
   annotation = {中文辅助译名：通过学习有效的细粒度批评，产生扎根的回应来反击错误信息},
   abstract = {Fake news and misinformation poses a significant threat to society, making efficient mitigation essential. However, manual fact-checking is costly and lacks scalability. Large Language Models (LLMs) offer promise in automating counter-response generation to mitigate misinformation, but a critical challenge lies in their tendency to hallucinate non-factual information. Existing models mainly rely on LLM self-feedback to reduce hallucination, but this approach is computationally expensive. In this paper, we propose MisMitiFact, Misinformation Mitigation grounded in Facts, an efficient framework for generating fact-grounded counter-responses at scale. MisMitiFact generates simple critique feedback to refine LLM outputs, ensuring responses are grounded in evidence. We develop lightweight, fine-grained critique models trained on data sourced from readily available fact-checking sites to identify and correct errors in key elements such as numerals, entities, and topics in LLM generations. Experiments show that MisMitiFact generates counter-responses of comparable quality to LLMs' self-feedback while using significantly smaller critique models. Importantly, it achieves ~5x increase in feedback generation throughput, making it highly suitable for cost-effective, large-scale misinformation mitigation. Code and LLM prompt templates are at https://github.com/xxfwin/MisMitiFact.},
 }
@@ -594,7 +596,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2506.06987},
   url = {https://doi.org/10.48550/ARXIV.2506.06987},
-  howpublished = {CoRR},
+  howpublished = {ACL (1)},
   annotation = {中文辅助译名：文化偏见很重要：用于理解多模态隐喻的跨文化基准数据集和情感丰富模型},
   abstract = {Metaphors are pervasive in communication, making them crucial for natural language processing (NLP). Previous research on automatic metaphor processing predominantly relies on training data consisting of English samples, which often reflect Western European or North American biases. This cultural skew can lead to an overestimation of model performance and contributions to NLP progress. However, the impact of cultural bias on metaphor processing, particularly in multimodal contexts, remains largely unexplored. To address this gap, we introduce MultiMM, a Multicultural Multimodal Metaphor dataset designed for cross-cultural studies of metaphor in Chinese and English. MultiMM consists of 8,461 text-image advertisement pairs, each accompanied by fine-grained annotations, providing a deeper understanding of multimodal metaphors beyond a single cultural domain. Additionally, we propose Sentiment-Enriched Metaphor Detection (SEMD), a baseline model that integrates sentiment embeddings to enhance metaphor comprehension across cultural backgrounds. Experimental results validate the effectiveness of SEMD on metaphor detection and sentiment analysis tasks. We hope this work increases awareness of cultural bias in NLP research and contributes to the development of fairer and more inclusive language models. Our dataset and code are available at https://github.com/DUTIR-YSQ/MultiMM.},
 }
@@ -638,7 +640,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2502.14403},
   url = {https://doi.org/10.48550/ARXIV.2502.14403},
-  howpublished = {CoRR},
+  howpublished = {WWW},
   annotation = {中文辅助译名：用于跨域假新闻检测的宏观和微观分层迁移学习框架},
   abstract = {Cross-domain fake news detection aims to mitigate domain shift and improve detection performance by transferring knowledge across domains. Existing approaches transfer knowledge based on news content and user engagements from a source domain to a target domain. However, these approaches face two main limitations, hindering effective knowledge transfer and optimal fake news detection performance. Firstly, from a micro perspective, they neglect the negative impact of veracity-irrelevant features in news content when transferring domain-shared features across domains. Secondly, from a macro perspective, existing approaches ignore the relationship between user engagement and news content, which reveals shared behaviors of common users across domains and can facilitate more effective knowledge transfer. To address these limitations, we propose a novel macro- and micro- hierarchical transfer learning framework (MMHT) for cross-domain fake news detection. Firstly, we propose a micro-hierarchical disentangling module to disentangle veracity-relevant and veracity-irrelevant features from news content in the source domain for improving fake news detection performance in the target domain. Secondly, we propose a macro-hierarchical transfer learning module to generate engagement features based on common users' shared behaviors in different domains for improving effectiveness of knowledge transfer. Extensive experiments on real-world datasets demonstrate that our framework significantly o},
 }
@@ -744,7 +746,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2508.16021},
   url = {https://doi.org/10.48550/ARXIV.2508.16021},
-  howpublished = {CoRR},
+  howpublished = {CIKM},
   annotation = {中文辅助译名：X-Troll：国家资助的信息运营代理的可解释检测},
   abstract = {State-sponsored trolls, malicious actors who deploy sophisticated linguistic manipulation in coordinated information campaigns, posing threats to online discourse integrity. While Large Language Models (LLMs) achieve strong performance on general natural language processing (NLP) tasks, they struggle with subtle propaganda detection and operate as ``black boxes'', providing no interpretable insights into manipulation strategies. This paper introduces X-Troll, a novel framework that bridges this gap by integrating explainable adapter-based LLMs with expert-derived linguistic knowledge to detect state-sponsored trolls and provide human-readable explanations for its decisions. X-Troll incorporates appraisal theory and propaganda analysis through specialized LoRA adapters, using dynamic gating to capture campaign-specific discourse patterns in coordinated information operations. Experiments on real-world data demonstrate that our linguistically-informed approach shows strong performance compared with both general LLM baselines and existing troll detection models in accuracy while providing enhanced transparency through expert-grounded explanations that reveal the specific linguistic strategies used by state-sponsored actors. X-Troll source code is available at: https://github.com/ltian678/xtroll_source/.},
 }

@@ -263,7 +263,7 @@
     "title_en": "Cross-Source Reasoning-based Correction for Author Name Disambiguation",
     "title_zh": "基于跨源推理的作者姓名消歧更正",
     "year": 2026,
-    "venue": "CoRR",
+    "venue": "KDD (2)",
     "authors": [
       "Fanjin Zhang",
       "Yunhe Pang",
@@ -972,9 +972,9 @@
     "openalex_id": "https://openalex.org/W7166860223",
     "openalex_author_id": "https://openalex.org/A5123477110",
     "cited_by_count": 0,
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "This paper focuses on the task of answering complex visual questions that involve cross-dimensional (like 2D to 3D) spatial reasoning. This task (called SpatialQA) can enhance the machine’s spatial cognitive abilities in \"plane representation - space reconstruction - semantic inference,\" having great application value. Existing methods often only recognize 1-D visual objects and relations, but they lack the ability to represent in a cross-dimensional space and fail to grasp structured geometric knowledge such as face-face topology and texture details. That would cause problems such as texture misalignment and topological confusion, leading to error accumulation and incorrect answers. To address this problem, we propose a new method with good cross-dimensional reasoning capabilities. In detail, we first analyze the input image, capturing its relations in the 2D plane. To derive the topological relations in the 3D space, we employ a dual-channel augmentation technique to retrieve topological isomorphic examples and geometric rules, supplementing the missing but crucial reasoning clues. We then design a multi-perspective verifier to find the inconsistencies of the macroscopic outlines, eliminating incorrect options. Based on visual clues, we develop a question-guided detector to analyze the texture details and relations of each surface finely, capturing inconsistencies in a micro level. That can correct the reasoning bias to derive the right answer. Moreover, we create a large-scale dataset with 22,483 samples to conduct evaluations. The results show the effectiveness of our method.",
+    "abstract_zh": "本文关注解决涉及跨维度（如从二维到三维）空间推理的复杂视觉问答任务。该任务（称为 SpatialQA）可以增强机器在“平面表示－空间重建－语义推理”方面的空间认知能力，具有很大应用价值。现有的方法通常只识别一维的视觉对象和关系，但缺乏在跨维度空间中表示的能力，并且无法掌握结构化几何知识，例如面与面的拓扑关系和纹理细节。这会导致纹理错位和拓扑混乱等问题，从而造成误差积累和错误答案。为了解决这个问题，我们提出了一种新的方法...",
+    "abstract_source": "openalex_verified",
     "topics": [],
     "verification": "DBLP官方SPARQL作者身份核验记录（PID: 130/8341）",
     "status": "已索引出版/会议记录",
@@ -1323,7 +1323,7 @@
     "source_url": "https://dblp.org/rec/journals/corr/abs-2608-14685.html",
     "openalex_id": "https://openalex.org/W7203676601",
     "openalex_author_id": "https://openalex.org/A5123477110",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "abstract_en": "Knowledge distillation (KD) is widely used to transfer the capabilities of large language models (LLMs) to smaller students, but existing objectives often struggle to balance faithful imitation and robust generation. In particular, existing methods mainly combine FKL and RKL, overlooking that RKL itself provides a mechanism for adjusting the student's imitation strength. Motivated by this, we revisit on-policy Reverse Kullback-Leibler (RKL) distillation and decompose its objective into a teacher-fitting term and a student-entropy term, without introducing an explicit FKL branch. We show theoretically that the token-level optimal student distribution corresponds to a tempered variant of the teacher distribution, where the adaptive weight controls the trade-off between mode-seeking and uncertainty preservation. Guided by this insight, we propose \\textbf{Adaptive Entropy Distillation (AED)}, which uses the teacher's entropy to dynamically calibrate token-level imitation strength. Experiments on instruction-following and mathematical reasoning benchmarks demonstrate that AED achieves superior overall performance and generally improves teacher--student distributional and entropy alignment.",
     "abstract_zh": "知识蒸馏（KD）被广泛用于将大型语言模型（LLM）的能力转移给较小的学生，但现有的目标往往难以平衡忠实的模仿和稳健的生成。特别是，现有方法主要将FKL和RKL结合起来，忽略了RKL本身提供了一种调整学生模仿强度的机制。受此启发，我们重新审视了策略逆向 Kullback-Leibler (RKL) 蒸馏，并将其目标分解为教师拟合项和学生熵项，而不引入显式的 FKL 分支。我们从理论上证明，令牌级最优学生分布对应于教师分布的缓和变体，其中自适应权重...",
     "abstract_source": "openalex_verified",
@@ -2242,14 +2242,14 @@
     "doi": "",
     "dblp_key": "conf/icml/ZhangZRQZ25",
     "paper_url": "https://proceedings.mlr.press/v267/zhang25dc.html",
-    "pdf_url": "",
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhang25dc/zhang25dc.pdf",
     "source_url": "https://dblp.org/rec/conf/icml/ZhangZRQZ25.html",
     "openalex_id": "",
     "openalex_author_id": "",
-    "cited_by_count": 0,
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "cited_by_count": 3,
+    "abstract_en": "The isomorphism problem is a key challenge in both graph and hypergraph domains, crucial for applications like protein design, chemical pathways, and community detection. Hypergraph isomorphism, which models high-order relationships in real-world scenarios, remains underexplored compared to the graph isomorphism. Current algorithms for hypergraphs, like the 1-dimensional generalized Weisfeiler-Lehman test (1-GWL), lag behind advancements in graph isomorphism tests, limiting most hypergraph neural networks to 1-GWL’s expressive power. To address this, we propose the high-dimensional GWL (k-GWL), generalizing k-WL from graphs to hypergraphs. We prove that k-GWL reduces to k-WL for simple graphs, and thus develop a unified isomorphism method for both graphs and hypergraphs. We also successfully establish a clear and complete understanding of the GWL hierarchy of expressivity, showing that (k+1)-GWL is more expressive than k-GWL with illustrative examples. Based on k-GWL, we develop a hypergraph neural network model named k-HNN with improved expressive power of k-GWL, which achieves superior performance on real-world datasets, including a 6% accuracy improvement on the Steam-Player dataset over the runner-up. Our code is available at https://github.com/talence-zcq/KGWL.",
+    "abstract_zh": "同构问题是图和超图领域的关键挑战，对于蛋白质设计、化学路径和社区检测等应用至关重要。与图同构相比，超图同构用于模拟现实场景中的高阶关系，但研究仍然不足。当前用于超图的算法，如一维广义 Weisfeiler-Lehman 测试（1-GWL），落后于图同构测试的进展，这限制了大多数超图神经网络的表达能力仅为 1-GWL。为了解决这一问题，我们提出了高维 GWL（k-GWL），将图的 k-WL 推广到超图。我们证明 k-GWL 对于简单图可以简化为 k-WL，从而开发出统一的同构方法 f...",
+    "abstract_source": "openalex_verified",
     "topics": [],
     "verification": "DBLP官方SPARQL作者身份核验记录（PID: 130/8341）",
     "status": "已索引出版/会议记录",
@@ -2268,8 +2268,12 @@
     "source_record_ids": [
       "panorama_yanghui_rao_bf207cbfbc8106af"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_256fadd02e74"
+    ],
+    "code_urls": [
+      "https://github.com/talence-zcq/KGWL"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -2285,7 +2289,7 @@
     "primary_categories_by_scholar": [
       "饶洋辉：脑电基础模型与通用解码"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "eeg_foundation",
     "primary_category": "脑电基础模型与通用解码"
   },

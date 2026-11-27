@@ -1,6 +1,6 @@
 # Robin Tibor Schirrmeister（Robin Tibor Schirrmeister）论文与开源资源
 
-检索更新截至 2026-11-18，按全历史生涯已核实身份范围收集。
+检索更新截至 2026-11-27，按全历史生涯已核实身份范围收集。
 
 - **身份/单位**：弗赖堡大学计算机科学系（University of Freiburg）
 - **英文姓名**：Robin Tibor Schirrmeister · **ORCID**：[0000-0002-5518-7445](https://orcid.org/0000-0002-5518-7445) · **DBLP**：[198/1371](https://dblp.org/pid/198/1371.html)

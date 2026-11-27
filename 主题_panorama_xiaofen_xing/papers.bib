@@ -104,6 +104,17 @@
   abstract = {Existing Retrieval-Augmented Generation (RAG) systems struggle with multi-hop reasoning due to a fundamental inability to balance relevance and novelty. Traditional dense retrievers are constrained by surface-level matching, falling into a homogenized "Similarity Trap". Conversely, emerging Graph RAGs attempt to explore novel documents via heuristic entity extraction, but they introduce prohibitive Large Language Model (LLM) overhead and easily drift into off-topic "Novelty Traps". To fundamentally resolve this contradiction, we propose Geometric Gain Graph (G$^3$RAG), the novel zero-token graph construction paradigm for RAG. G$^3$RAG completely discards the expensive heuristic extraction by LLMs, aiming instead to directly quantify the information gain between nodes through the native document feature space. To this end, we designed a concise edge weight criterion, $\cosθ\cdot \sinθ$, which naturally maps the trade-off between relevance and novelty into a geometric measurement of directional consistency and orthogonality in the vector space, thereby driving the token-free topological construction of the graph. Furthermore, we introduce a topological penalty to suppress the excessive connectivity of high-frequency hubs, forcing the transient diffusion process toward long-tail peripheral nodes that carry critical indirect evidence. Extensive experiments demonstrate that, while entirely eliminating LLM token costs during graph construction, G$^3$RAG significantly outperforms st},
 }
 
+@misc{panorama_xiaofen_xing_87b60758d3927083,
+  title = {Learning Interaction Dynamics via Motion-Region Guidance for Robotic Video World Models},
+  author = {Yongkang He and Xiaofen Xing and Xiangmin Xu},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.27344},
+  url = {https://arxiv.org/abs/2611.27344},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：通过运动区域引导学习交互动态，用于机器人视频世界模型},
+  abstract = {Action-conditioned video world models imagine future observations under candidate robot actions, providing a promising visual tool for robot policy evaluation and interaction simulation. However, existing video world models often optimize global reconstruction errors instead of emphasizing interaction-relevant regions. As a result, they may preserve overall scene appearance but overlook local interaction details, leading to physically implausible outcomes such as hallucinated contact effects and inconsistent robot-object interactions. We introduce MoReWorld, a unified motion-region-guided framework that uses a shared motion region, the part of the environment that moves in response to the robot's actions, to focus dynamics learning and video generation on interaction-relevant regions. The same motion region guides local motion prediction, region-aware supervision, and motion-gated future-feature conditioning. At inference time, the motion region is predicted as a motion probability map from visual history and robot actions, without requiring future observations or ground-truth motion labels. On WorldSimProbe, MoReWorld achieves the highest overall simulator-faithfulness score, with the strongest performance on local consistency, global consistency, and interaction dynamics. These results indicate that motion-region guidance helps the model preserve scene-level consistency while more faithfully predicting action-conditioned interaction dynamics.},
+}
+
 @misc{panorama_xiaofen_xing_7c4d50d6a73b827d,
   title = {Heterogeneous Masked Attention-Guided Path Convolution for Functional Brain Network Analysis},
   author = {Jiakun Xu and Xin Zhang and Tong Xiong and Shengxian Chen and Xiaofen Xing and Jindou Hao and Xiangmin Xu},
@@ -250,6 +261,7 @@
   url = {https://doi.org/10.18653/V1/2026.FINDINGS-ACL.183},
   howpublished = {ACL (Findings)},
   annotation = {中文辅助译名：Momoka-RAG：用于长文档检索增强生成的 MCTS 组织的知识关联映射},
+  abstract = {Existing frameworks remain trapped in a passive and mechanical approach in constructing knowledge structure, which only allows them to uncover superficial associations between chunks while lacking proactive exploration of deeper semantic relationships among them. To address the aforementioned issues, we propose **Momoka-RAG** (MCTS-Organized Mapping of Knowledge Associations for Long-Document Retrieval Augmented Generation). It employs the **Momoka-Map** to utilize Monte Carlo Tree Search (MCTS) to proactively uncover connections among chunks and construct optimal semantic information paths with the objective of completing semantic relationships. On this basis, the **Momoka-Trail Retriever** further expands and filters the chunk candidate pool to retrieve the chunks most relevant to the query. Experiments on datasets including Dragonball, SQUAD, NFCORPUS, SCI-DOCS, HotpotQA, and TriviaQA demonstrate that for long-document retrieval tasks, our framework achieves higher precision while maintaining competitive recall compared to other RAG frameworks.},
 }
 
 @misc{panorama_xiaofen_xing_763022cbf4483d37,
@@ -364,7 +376,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2507.16389},
   url = {https://doi.org/10.48550/ARXIV.2507.16389},
-  howpublished = {CoRR},
+  howpublished = {ICCVW},
   annotation = {中文辅助译名：从扁平到圆形：利用基于表面的功能磁共振成像和皮层结构重新定义大脑解码},
   abstract = {Reconstructing visual stimuli from human brain activity (e.g., fMRI) bridges neuroscience and computer vision by decoding neural representations. However, existing methods often overlook critical brain structure-function relationships, flattening spatial information and neglecting individual anatomical variations. To address these issues, we propose (1) a novel sphere tokenizer that explicitly models fMRI signals as spatially coherent 2D spherical data on the cortical surface; (2) integration of structural MRI (sMRI) data, enabling personalized encoding of individual anatomical variations; and (3) a positive-sample mixup strategy for efficiently leveraging multiple fMRI scans associated with the same visual stimulus. Collectively, these innovations enhance reconstruction accuracy, biological interpretability, and generalizability across individuals. Experiments demonstrate superior reconstruction performance compared to SOTA methods, highlighting the effectiveness and interpretability of our biologically informed approach.},
 }
@@ -453,7 +465,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2508.14713},
   url = {https://doi.org/10.48550/ARXIV.2508.14713},
-  howpublished = {CoRR},
+  howpublished = {INTERSPEECH},
   annotation = {中文辅助译名：具有上下文感知记忆的长上下文语音合成},
   abstract = {In long-text speech synthesis, current approaches typically convert text to speech at the sentence-level and concatenate the results to form pseudo-paragraph-level speech. These methods overlook the contextual coherence of paragraphs, leading to reduced naturalness and inconsistencies in style and timbre across the long-form speech. To address these issues, we propose a Context-Aware Memory (CAM)-based long-context Text-to-Speech (TTS) model. The CAM block integrates and retrieves both long-term memory and local context details, enabling dynamic memory updates and transfers within long paragraphs to guide sentence-level speech synthesis. Furthermore, the prefix mask enhances the in-context learning ability by enabling bidirectional attention on prefix tokens while maintaining unidirectional generation. Experimental results demonstrate that the proposed method outperforms baseline and state-of-the-art long-context methods in terms of prosody expressiveness, coherence and context inference cost across paragraph-level speech.},
 }
@@ -549,6 +561,7 @@
   url = {https://doi.org/10.21437/INTERSPEECH.2025-1979},
   howpublished = {INTERSPEECH},
   annotation = {中文辅助译名：用于语音情感识别的细粒度声学线索的思想链蒸馏},
+  abstract = {Recent advances in large language models (LLMs) have demonstrated strong reasoning abilities through chain-of-thought (CoT) prompting, yet their application in speech emotion recognition (SER) remains underexplored. Moreover, current SER models lack explainability based on emotion-related acoustic features. We propose AECoTD, a method that transfers reasoning abilities from a large LLM to a domain-specific SER LLM by leveraging fine-grained emotional acoustic features and text transcripts. It uses LoRA to distill the reasoning chain and an emotion-focused loss to preserve correct emotional attention, thereby enhancing the model’s explainability. Ablation experiments highlight the impact of fine-grained acoustic information, emotional CoT reasoning, and emotion-focused loss. Without using pre-trained representations, our method achieves state-of-the-art performance both in-domain and out-of-domain, demonstrating strong generalization ability.},
 }
 
 @misc{panorama_xiaofen_xing_873626c41e6b5c1a,
@@ -568,7 +581,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2505.12334},
   url = {https://doi.org/10.48550/ARXIV.2505.12334},
-  howpublished = {CoRR},
+  howpublished = {IJCAI},
   annotation = {中文辅助译名：在评论家的指导下增强开放领域对话中以用户为导向的主动性},
   abstract = {Open-domain dialogue systems aim to generate natural and engaging conversations, providing significant practical value in real applications such as social robotics and personal assistants. The advent of large language models (LLMs) has greatly advanced this field by improving context understanding and conversational fluency. However, existing LLM-based dialogue systems often fall short in proactively understanding the user's chatting preferences and guiding conversations toward user-centered topics. This lack of user-oriented proactivity can lead users to feel unappreciated, reducing their satisfaction and willingness to continue the conversation in human-computer interactions. To address this issue, we propose a User-oriented Proactive Chatbot (UPC) to enhance the user-oriented proactivity. Specifically, we first construct a critic to evaluate this proactivity inspired by the LLM-as-a-judge strategy. Given the scarcity of high-quality training data, we then employ the critic to guide dialogues between the chatbot and user agents, generating a corpus with enhanced user-oriented proactivity. To ensure the diversity of the user backgrounds, we introduce the ISCO-800, a diverse user background dataset for constructing user agents. Moreover, considering the communication difficulty varies among users, we propose an iterative curriculum learning method that trains the chatbot from easy-to-communicate users to more challenging ones, thereby gradually enhancing its performance. Expe},
 }
@@ -589,6 +602,7 @@
   url = {https://doi.org/10.21437/INTERSPEECH.2025-1915},
   howpublished = {INTERSPEECH},
   annotation = {中文辅助译名：AA-SLLM：用于语音情感识别的声学增强语音大型语言模型},
+  abstract = {Recently, the rapid advancements in Speech Large Language Models (SpeechLLMs) have greatly accelerated progress in the Speech Emotion Recognition (SER) field. However, SpeechLLMs rely on powerful semantic encoders and acoustically irrelevant pre-training data, granting limited attention to acoustic information, which is closely related to the emotion in speech. In this paper, we leverage acoustic properties correlated with emotions to automatically generate acoustic descriptions. These descriptions are combined with the semantic representations as inputs to the LLM, enhancing emotion recognition capabilities. Accordingly, we propose AA-SLLM, an acoustically augmented SpeechLLM adopting instruction fine-tuning via Low-Rank Adaptation (LoRA). Experimental results indicate that AA-SLLM effectively alleviates the class imbalance problem while improving overall performance. Furthermore, AA-SLLM achieves state-of-the-art results on IEMOCAP, MELD, and LSSED datasets.},
 }
 
 @misc{panorama_xiaofen_xing_c14a62b9a3d0733b,
@@ -597,7 +611,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2510.11646},
   url = {https://doi.org/10.48550/ARXIV.2510.11646},
-  howpublished = {CoRR},
+  howpublished = {IEEE International Conference on Acoustics Speech and Signal Processing},
   annotation = {中文辅助译名：BridgeCode：用于自回归零样本文本到语音合成的双语音表示范式},
   abstract = {Autoregressive (AR) frameworks have recently achieved remarkable progress in zero-shot text-to-speech (TTS) by leveraging discrete speech tokens and large language model techniques. Despite their success, existing AR-based zero-shot TTS systems face two critical limitations: (i) an inherent speed–quality trade-off, as sequential token generation either reduces frame rates at the cost of expressiveness or enriches tokens at the cost of efficiency, and (ii) a text-oriented supervision mismatch, as cross-entropy loss penalizes token errors uniformly without considering the fine-grained acoustic similarity among adjacent tokens. To address these challenges, we propose BridgeTTS, a novel AR-TTS framework built upon the dual speech representation paradigm BridgeCode. BridgeTTS reduces AR iterations by predicting sparse tokens while reconstructing rich continuous features for high-quality synthesis. Joint optimization of token-level and feature-level objectives further enhances naturalness and intelligibility. Experiments demonstrate that BridgeTTS achieves competitive quality and speaker similarity while significantly accelerating synthesis. Speech demos are available at https://test1562.github.io/demo/.},
 }
@@ -683,6 +697,7 @@
   url = {https://doi.org/10.21437/INTERSPEECH.2025-1638},
   howpublished = {INTERSPEECH},
   annotation = {中文辅助译名：EATS-Speech：零样本文本转语音的情感自适应转换和优先级合成},
+  abstract = {Zero-shot text-to-speech (TTS) supports diverse speech synthesis without speaker-specific data but struggles to accurately transfer emotions from reference to target text. Traditional approaches treat emotion as part of a global style, leading to inconsistent emotional expressiveness. To address this, we propose EATS-Speech, an Emotion-Adaptive Transformation Synthesis framework. EATS-Speech employs Emotion Priority Synthesis through a parallel pipeline that decomposes speech into non-emotion style, emotion, and content. It prioritizes emotion generation to enhance expressiveness. Furthermore, it introduces Emotion-Adaptive Transformation Synthesis, where an LLM-based converter learns text-emotion mapping patterns from the reference speech and transfers them to the target text. Experiments on the LibriTTS dataset demonstrate the improvements in emotional expressiveness and accurate emotion adaptation.},
 }
 
 @misc{panorama_xiaofen_xing_f1c512b572ded140,
@@ -691,7 +706,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2509.19001},
   url = {https://doi.org/10.48550/ARXIV.2509.19001},
-  howpublished = {CoRR},
+  howpublished = {IEEE International Conference on Acoustics Speech and Signal Processing},
   annotation = {中文辅助译名：HD-PPT：基于指令的 TTS 的内容和提示偏好标记的分层解码},
   abstract = {Large Language Model (LLM)-based Text-to-Speech (TTS) models have already reached a high degree of naturalness. However, the precision control of TTS inference is still challenging. Although instruction-based Text-to-Speech (Instruct-TTS) models are proposed, these models still lack fine-grained control due to the modality gap between single-level text instructions and multilevel speech tokens. To address this limitation, we propose HD-PPT, a framework that transforms speech synthesis into a structured, hierarchical task. To enable fine-grained control, we introduce a novel speech codec to extract distinct prompt-preference and content-preference tokens from the complex speech tokens, supervised by automatic speech recognition (ASR) and cross-lingual audio-text pre-training (CLAP) objectives. To bridge the modality gap of these tokens, we propose a hierarchical decoding strategy, where the LLM generates tokens in a structured order: first semantic, then fine-grained style, and finally complete acoustic representation. Extensive experiments demonstrate that this hierarchical paradigm significantly improves instruction adherence and achieves state-of-the-art naturalness, validating our approach for precise and controllable speech synthesis. Audio samples are available at https://xxh333.github.io/.},
 }
@@ -702,7 +717,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2502.13165},
   url = {https://doi.org/10.48550/ARXIV.2502.13165},
-  howpublished = {CoRR},
+  howpublished = {WWW (Companion Volume)},
   annotation = {中文辅助译名：HedgeAgents：平衡感知的多智能体金融交易系统},
   abstract = {As automated trading gains traction in the financial market, algorithmic investment strategies are increasingly prominent. While Large Language Models (LLMs) and Agent-based models exhibit promising potential in real-time market analysis and trading decisions, they still experience a significant -20% loss when confronted with rapid declines or frequent fluctuations, impeding their practical application. Hence, there is an imperative to explore a more robust and resilient framework. This paper introduces an innovative multi-agent system, HedgeAgents, aimed at bolstering system robustness via ``hedging'' strategies. In this well-balanced system, an array of hedging agents has been tailored, where HedgeAgents consist of a central fund manager and multiple hedging experts specializing in various financial asset classes. These agents leverage LLMs' cognitive capabilities to make decisions and coordinate through three types of conferences. Benefiting from the powerful understanding of LLMs, our HedgeAgents attained a 70% annualized return and a 400% total return over a period of 3 years. Moreover, we have observed with delight that HedgeAgents can even formulate investment experience comparable to those of human experts (https://hedgeagents.github.io/).},
 }
@@ -745,6 +760,7 @@
   url = {https://doi.org/10.21437/INTERSPEECH.2025-560},
   howpublished = {INTERSPEECH},
   annotation = {中文辅助译名：MMLoRA：多模式 SER 的多任务内存参数高效微调},
+  abstract = {The differences in emotional expression present significant challenges for the development of effective emotion recognition systems. Although large language models (LLMs) have demonstrated strong performance, their generalization in emotion recognition tasks is often limited by variations in individual emotional expression, which remain inadequately addressed even by parameter-efficient fine-tuning techniques such as LoRA. To address these challenges, we proposes a multitask memory parameter-efficient fine-tuning method (MMLoRA) that enhances multimodal SER by incorporating gender as an auxiliary task. The method leverages shared LoRA experts to facilitate information exchange between tasks and employs a mixture of LoRA experts to process task-specific information. Additionally, a memory mechanism propagates task-specific information across layers. Experimental results demonstrate that the proposed MMLoRA significantly improves emotion recognition performance compared to vanilla LoRA.},
 }
 
 @misc{panorama_xiaofen_xing_85b95116875a2fc3,
@@ -753,7 +769,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2509.18196},
   url = {https://doi.org/10.48550/ARXIV.2509.18196},
-  howpublished = {CoRR},
+  howpublished = {IEEE International Conference on Acoustics Speech and Signal Processing},
   annotation = {中文辅助译名：MNV-17：用于语音非语言发声识别的高质量表演性普通话数据集},
   abstract = {Mainstream Automatic Speech Recognition (ASR) systems excel at transcribing lexical content, but largely fail to recognize nonverbal vocalizations (NVs) embedded in speech, such as sighs, laughs, and coughs. This capability is important for a comprehensive understanding of human communication, as NVs convey crucial emotional and intentional cues. Progress in NV-aware ASR has been hindered by the lack of high-quality, well-annotated datasets. To address this gap, we introduce MNV-17, a 7.55-hour performative Mandarin speech dataset. Unlike most existing corpora that rely on model-based detection, MNV-17’s performative nature ensures high-fidelity, clearly articulated NV instances. To the best of our knowledge, MNV-17 provides the most extensive set of nonverbal vocalization categories, comprising 17 distinct and well-balanced classes of common NVs. We benchmarked MNV-17 on four mainstream ASR architectures, evaluating their joint performance on semantic transcription and NV classification. The dataset and pretrained model checkpoints are publicly available‡to facilitate future research in expressive ASR.},
 }
@@ -809,6 +825,7 @@
   url = {https://doi.org/10.21437/INTERSPEECH.2025-1684},
   howpublished = {INTERSPEECH},
   annotation = {中文辅助译名：SA-RAS：说话者感知风格检索增强生成，用于富有表现力的零样本文本到语音合成},
+  abstract = {Zero-shot text-to-speech (TTS) models can clone an unseen speaker by reference speech. Given multiple reference speeches, Retrieval Augmented Generation (RAG) shows potential in enhancing synthesis quality. The existing method faces two key limitations: semantically-biased retrieval tends to introduce style mismatch, and the deterministic mapping between text and speech fails to fully capture the unique style of the speaker. To solve these, we propose a Speaker-Aware Retrieval Augmented TTS Synthesis (SA-RAS) model. It consists of a two-stage TTS model, Split-TTS and a zero-shot CLAP. The former embeds style and timbre separately to obtain a style space for retrieval. The latter optimizes the correlation between text and style by incorporating speaker information into the retrieval model. Experiments prove that SA-RAS boosts the style expressiveness of synthesized speech.},
 }
 
 @misc{panorama_xiaofen_xing_cbc023e55abbf0ba,
@@ -929,7 +946,7 @@
   year = {2024},
   doi = {10.48550/ARXIV.2412.12651},
   url = {https://doi.org/10.48550/ARXIV.2412.12651},
-  howpublished = {CoRR},
+  howpublished = {IEEE Journal of Biomedical and Health Informatics},
   annotation = {中文辅助译名：共享基于注意力的自动编码器与基于分层融合的图卷积网络，用于 sEEG SOZ 识别},
   abstract = {Diagnosing seizure onset zone (SOZ) is a challenge in neurosurgery, where stereoelectroen cephalography (sEEG) serves as a critical technique. In sEEG SOZ identification, the existing studies focus solely on the intra-patient representation of epileptic information, overlooking the general features of epilepsy across patients and feature interdependencies between feature elements in each contact site. In order to address the afore-mentioned challenges, we propose the shared attention based autoencoder (sATAE). sATAE is trained by sEEG data across all patients, with attention blocks introduced to enhance the representation of interdependencies between feature elements. Considering the spatial diversity of sEEG across patients, we introduce graph-based method for identification SOZ of each patient. However, the current graph-based methods for sEEG SOZ identification rely exclusively on static graphs to model epileptic networks. Inspired by the finding of neuroscience that epileptic network is intricately characterized by the interplay of sophis ticated equilibrium between fluctuating and stable states, we design the hierarchical fusion-based graph convolution network (HFGCN) to identify the SOZ. HFGCN integrates the dynamic and static characteristics of epileptic networks through hierarchical weighting across different hierarchies, facilitating a more comprehensive learning of epileptic features and enriching node information for sEEG SOZ identification. Combining sATAE and HFG},
 }

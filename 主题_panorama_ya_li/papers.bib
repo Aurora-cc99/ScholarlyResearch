@@ -4,7 +4,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2608.04366},
   url = {https://doi.org/10.48550/ARXIV.2608.04366},
-  howpublished = {CoRR},
+  howpublished = {WWW},
   annotation = {中文辅助译名：对抗代理系统中的知识损坏：拜占庭容忍的安全协作 RAG 框架},
   abstract = {While retrieval-augmented generation systems partially address the hallucination issues in large language models, it also introduces new vulnerabilities to knowledge corruption attacks. Adversaries exploit these vulnerabilities by poisoning documents provided by RAG system to manipulate LLM outputs. To counter this threat, we propose SecureCollaRAG, a Byzantine-tolerant collaborative RAG framework leveraging Multi-source Knowledge Validation Mechanism. Our approach enables agent system to securely verify document provenance through dynamic GNN-based credibility scoring, effectively preventing stealthy knowledge corruption attacks while preserving essential domain knowledge integrity. Through extensive evaluations and formal analysis, we demonstrate that SecureCollaRAG maintains robustness against attackers under non-IID data distributions.},
 }
@@ -15,7 +15,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2602.07783},
   url = {https://doi.org/10.48550/ARXIV.2602.07783},
-  howpublished = {CoRR},
+  howpublished = {Proc. ACM Softw. Eng.},
   annotation = {中文辅助译名：还是手动的？通过基于 DSL 的 LLM 编码标准编译进行自动 Linter 配置},
   abstract = {Coding standards are essential for maintaining consistent and high-quality code across teams and projects. Linters help developers enforce these standards by detecting code violations. However, manual linter configuration is complex and expertise-intensive, and the diversity and evolution of programming languages, coding standards, and linters lead to repetitive and maintenance-intensive configuration work. To reduce manual effort, we propose LintCFG, a domain-specific language (DSL)-driven, LLM-based compilation approach to automate linter configuration generation for coding standards, independent of programming languages, coding standards, and linters. Inspired by compiler design, we first design a DSL to express coding rules in a tool-agnostic, structured, readable, and precise manner. Then, we build linter configurations into DSL configuration instructions. For a given natural language coding standard, the compilation process parses it into DSL coding standards, matches them with the DSL configuration instructions to set configuration names, option names and values, verifies consistency between the standards and configurations, and finally generates linter-specific configurations. Experiments with Checkstyle for Java coding standard show that our approach achieves over 90% precision and recall in DSL representation, with accuracy, precision, recall, and F1-scores close to 70% (with some exceeding 70%) in fine-grained linter configuration generation. Notably, our approach },
 }
@@ -28,6 +28,7 @@
   url = {https://doi.org/10.1007/978-981-95-7144-4_13},
   howpublished = {BESC (3)},
   annotation = {中文辅助译名：化工技术领域大型语言模型系统},
+  abstract = {The development of chemical engineering technology is a multi-stage process that encompasses laboratory research, scaling up, and industrial deployment. This process demands interdisciplinary col laboration and typically incurs significant time and economic costs. To tackle these challenges, we have developed a system based on ChemELLM in this work. This system enables users to interact freely with the chem ical engineering model, establishing a new paradigm for AI-driven in novation and accelerating technological advancements in the chemical sector.If you would like to experience our system, please visit our official website at: https://chemindustry.iflytek.com/chat.},
 }
 
 @misc{panorama_ya_li_53ad226ed350,
@@ -36,6 +37,17 @@
   year = {2026},
   howpublished = {2026 International Conference on Advanced Mechatronic Systems (ICAMechS)},
   annotation = {中文辅助译名：基于脑电图的下肢康复机器人脑机接口控制：重点综述},
+}
+
+@misc{panorama_ya_li_23a4ee0b8b8a96e6,
+  title = {Exploiting Ethereum Rollback Semantics: Profit-Driven Attack Synthesis and Off-Chain Misinterpretation Testing},
+  author = {Yixuan Liu and Xinlei Li and Yi Li},
+  year = {2026},
+  doi = {10.1145/3832246},
+  url = {https://doi.org/10.1145/3832246},
+  howpublished = {Proceedings of the ACM on software engineering.},
+  annotation = {中文辅助译名：利用以太坊回滚语义：以利润为驱动的攻击合成与链下误解测试},
+  abstract = {The Ethereum Virtual Machine (EVM) enforces atomic execution through rollback, reverting all state changes when execution fails. While necessary for correctness, rollback semantics introduce a distinct attack surface affecting both on-chain execution and off-chain infrastructures. On-chain, attackers can use conditional failure to filter executions, committing only profitable outcomes while rolling back unprofitable attempts. Off-chain, systems such as explorers, token trackers, and RPC providers may misinterpret aborted executions as successful, leading to inconsistent records or unintended transfers. Existing tools largely treat rollback as an execution endpoint, providing limited support for profit-driven attack synthesis or off-chain misinterpretation testing. To address this gap, we formalize two rollback attack models and develop RollGain, a unified framework for rollback-aware analysis. For on-chain attacks, RollGain models contract structure and value flows, validates candidate executions symbolically, and replays on a forked chain to rank profitability. For off-chain testing, RollGain conducts call tree analysis on 3.08 billion Ethereum transactions to characterize rollback patterns and exercises rollback-inducing execution vectors against external services. On our evaluation datasets, RollGain achieves 95.3% recall with zero false positives, and uncovers 20 rollback misinterpretation vulnerabilities across 18 off-chain systems, of which 18 have been confirmed, 16 fi},
 }
 
 @misc{panorama_ya_li_b06f46053d44,
@@ -77,6 +89,16 @@
   howpublished = {CoRR},
   annotation = {中文辅助译名：通过基于离线模型的强化学习学习为激励广告分配激励},
   abstract = {Complete your ad view and grab a 5-cent bonus! In incentivized advertising, a platform promises users a bonus before observing downstream ad revenue, encouraging them to click and complete ads. It must balance the incentive promised in advance against the revenue realized afterward: insufficient incentives forfeit monetization opportunities, whereas excessive incentives reduce net profit. Because current incentives may also shape user expectations and future engagement, incentive allocation is a sequential decision problem with delayed revenue, cost sensitivity, and carryover effects. Existing work has not studied decision-making algorithms for this setting. Auto-bidding assumes available ad opportunities, while targeted promotion optimizes incentives outside the ad monetization pipeline. We formulate the problem as an MDP and develop an offline model-based RL framework for cost-controllable sequential incentive allocation. It learns a world model of user feedback and ad revenue, then performs conservative policy optimization. An independent counterfactual scorer evaluates each learned policy on held-out logs, enabling pre-launch selection without costly online exposure. Experiments on large-scale industrial data and online A/B tests show that the scorer provides a stable offline signal. The deployment path from causal inference to offline RL and then Offline-MBRL further validates the framework: MB-IQL improves per-user net profit by 7.96\% over TD3+BC, whereas reverting to },
+}
+
+@misc{panorama_ya_li_400714f28783cb8c,
+  title = {Understanding Python Linters through a Comprehensive and Systematic Empirical Study},
+  author = {Yi Li and Zhenchang Xing and Zhiming Liu and Dapeng Yan and Tian Zhang and Qingyun Yang and Zejun Zhang},
+  year = {2026},
+  doi = {10.48550/ARXIV.2610.35485},
+  url = {https://doi.org/10.48550/ARXIV.2610.35485},
+  howpublished = {CoRR},
+  annotation = {中文辅助译名：通过全面系统的实证研究理解 Python 代码检查器},
 }
 
 @misc{panorama_ya_li_1d34c9383623,
@@ -151,6 +173,17 @@
   abstract = {The rapid advancement of speech generation technology has led to the widespread proliferation of deepfake speech across social media platforms. While deepfake audio countermeasures (CMs) achieve promising results on public datasets, their performance degrades significantly in cross-domain scenarios. To advance CMs for real-world deepfake detection, we first propose the Fake Speech Wild (FSW) dataset, which includes 254 hours of real and deepfake audio from four different media platforms, focusing on social media. As CMs, we establish a benchmark using public datasets and advanced self-supervised learning (SSL)-based CMs to evaluate current CMs in real-world scenarios. We also assess the effectiveness of data augmentation strategies in enhancing CM robustness for detecting deepfake speech on social media. Finally, by augmenting public datasets and incorporating the FSW training set, we significantly advanced real-world deepfake audio detection performance, achieving an average equal error rate (EER) of 3.54% across all evaluation sets. The FSW dataset is publicly available1.},
 }
 
+@misc{panorama_ya_li_47e72524ba30e433,
+  title = {KG-RLVR: Reinforcing LLM Reasoning with Knowledge Graph-Derived Process Rewards},
+  author = {Aoran Gan and Guoxuan Zhang and Ya Li and Qiangbing Wang and Quan Liu and Qi Liu and Guoping Hu},
+  year = {2026},
+  doi = {10.18653/2026.emnlp-main.890},
+  url = {https://doi.org/10.18653/2026.emnlp-main.890},
+  howpublished = {Conference on Empirical Methods in Natural Language Processing (EMNLP)},
+  annotation = {中文辅助译名：KG-RLVR：用知识图谱衍生的过程奖励增强大型语言模型推理},
+  abstract = {As large language models (LLMs) are increasingly adapted from general-purpose systems into domain-specific problem solvers, a central challenge is how to provide reliable process-level guidance for knowledge-intensive reasoning. High-quality reasoning supervision, such as annotated reasoning trajectories or externally generated rationales, is costly to obtain, difficult to verify, and hard to scale across domains. In this paper, we propose KG-RLVR, a lightweight framework that reframes KG-enhanced LLM post-training as verifiable reward construction from traceable structured evidence. KG-RLVR retrieves evidence from external knowledge graphs, consolidates noisy graph neighborhoods into representative evidence units, and converts these units into locally computable process rewards. The reward encourages the model to cover directly relevant evidence while selectively integrating less direct but potentially useful auxiliary evidence, thereby guiding reasoning traces without requiring externally authored process demonstrations. Experiments on knowledge-intensive medical and multi-domain QA benchmarks show that KG-RLVR consistently improves over vanilla RL, demonstrating that KG-derived process rewards provide practical and scalable supervision for reasoning-oriented LLM post-training.},
+}
+
 @misc{panorama_ya_li_80233ce6778a,
   title = {LES-Talker: Fine-Grained Emotion Editing for Talking Head Generation in Linear Emotion Space},
   author = {Ya Li},
@@ -190,6 +223,16 @@
   howpublished = {ACM Trans. Softw. Eng. Methodol.},
   annotation = {中文辅助译名：PLocator：通过补丁代码本地化在二进制文件中进行细粒度补丁存在测试},
   abstract = {1-day vulnerabilities in binaries have become a major threat to software security. Patch presence test is one of the effective ways to detect the vulnerability. However, existing patch presence test works do not perform well in practical scenarios due to the interference from the various compilers and optimizations, patch-similar code blocks, and irrelevant functions in stripped binaries. In this article, we propose a novel approach named PLocator , which leverages constants from both the patch code and its context, extracted from the control-flow graph, to form the anchors and accurately locate the real patch code in the target function, offering a practical solution for real-world vulnerability detection scenarios. To evaluate the effectiveness of PLocator , we collected 73 CVEs and constructed two datasets with and without the irrelevant functions, comprising 1,090 and 27,250 functions, respectively. Moreover, we set three different experiments, i.e., Same, XO (cross-optimizations), and XC (cross-compilers), to evaluate the performance of existing patch presence test approaches and PLocator . The results demonstrate that PLocator outperforms the second state-of-the-art approach on accuracy by 44.3% (without irrelevant functions) and 74.9% (with irrelevant functions), indicating that PLocator is more practical for the patch presence task.},
+}
+
+@misc{panorama_ya_li_9b6f3fdc2a626112,
+  title = {Shielding MCP Tool: A Secure Execution Framework Using TEE and Automated Trimming},
+  author = {Ruidong Han and Chengyan Ma and Yi Li and Yuqing Niu and David Lo},
+  year = {2026},
+  doi = {10.1007/978-981-92-3012-9_17},
+  url = {https://doi.org/10.1007/978-981-92-3012-9_17},
+  howpublished = {Lecture notes in computer science},
+  annotation = {中文辅助译名：Shielding MCP 工具：使用 TEE 和自动修剪的安全执行框架},
 }
 
 @misc{panorama_ya_li_e2be0b2e4b04f5e0,
@@ -477,7 +520,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2510.18438},
   url = {https://doi.org/10.48550/ARXIV.2510.18438},
-  howpublished = {CoRR},
+  howpublished = {ASE},
   annotation = {中文辅助译名：DeepTx：通过多模态特征和 LLM 推理进行实时交易风险分析},
   abstract = {Phishing attacks in Web3 ecosystems are increasingly sophisticated, exploiting deceptive contract logic, malicious frontend scripts, and token approval patterns. We present DeepTx, a real-time transaction analysis system that detects such threats before user confirmation. DeepTx simulates pending transactions, extracts behavior, context, and UI features, and uses multiple large language models (LLMs) to reason about transaction intent. A consensus mechanism with self-reflection ensures robust and explainable decisions. Evaluated on our phishing dataset, DeepTx achieves high precision and recall (demo video: https://youtu.be/4OfK9KCEXUM).},
 }
@@ -523,6 +566,7 @@
   url = {https://doi.org/10.1145/3746027.3762030},
   howpublished = {ACM International Conference on Multimedia (ACM MM)},
   annotation = {中文辅助译名：EMO-Avatar：用于人类动画中多模式情感支持的大语言模型智能体精心策划的框架},
+  abstract = {Emotional Support Chatbots could unlock potential by providing scalable, low-cost, and personal emotional support, overcoming critical accessibility barriers inherent in traditional counseling. However, current text-based Chatbots fall short in conveying the multimodal empathy crucial in counseling. Humans naturally prefer face-to-face communication with peers to share feelings, encompassing spoken tone, micro-expressions, and body language to convey empathy. To bridge this gap, we propose EMO-Avatar, an LLM-agent-orchestrated framework that integrates emotional reasoning capabilities and multimodal expression in counseling. Our approach introduces two innovations: (1) a Multimodal Emotional Support Agent. EMO-Avatar can follow adaptive instruction across TTS, pose, micro-expressions, and body actions, leading to the generation of highly expressive human animations. (2) a Comforting-Exploration-Action support strategy; EMO-Avatar systematically integrates Hill's three-stage counseling theory into its emotional reasoning capability. Guided by the LLM's reasoning, this strategy informs response generation and displays stage-specific preferences for speech, body language, and expressions. EMO-Avatar can provide deeper emotional support and therapeutic human-like interactions. Experimental validation on the AvaMERG Challenge demonstrates EMO-Avatar's superior performance, achieving top-2 ranking among 20 participants across response appropriateness, multimodal consistency, natura},
 }
 
 @misc{panorama_ya_li_28310c6f3dd9,
@@ -583,7 +627,7 @@
   year = {2025},
   doi = {10.1109/icassp55912.2026.11462249},
   url = {https://doi.org/10.1109/icassp55912.2026.11462249},
-  howpublished = {arXiv preprint},
+  howpublished = {IEEE International Conference on Acoustics Speech and Signal Processing},
   annotation = {中文辅助译名：RRPO：基于 LLM 的情感 TTS 的稳健奖励政策优化},
   abstract = {Differentiable reinforcement learning (RL) frameworks like DiffRO offer a powerful approach for controllable text-to-speech (TTS), but are vulnerable to reward hacking, particularly for nuanced tasks like emotion control. The policy model can exploit a vanilla Reward Model (RM) by generating acoustic artifacts to achieve spurious rewards, but at the cost of degrading perceptual quality. To address this, we propose Robust Reward Policy Optimization (RRPO), a novel framework that employs a hybrid regularization scheme. This scheme develops a robust RM whose reward signal is more reliably aligned with human perception, compelling the policy to abandon detrimental shortcuts and instead learn the complex features of genuine emotions. Our ablation study confirms the enhanced robustness of our RM, as evidenced by its strong cross-lingual generalization. The subjective evaluation demonstrates that this robust RM effectively mitigates reward hacking, leading to significant improvements in both emotional expressiveness and naturalness over all baselines. Demo page: https://lrwinr.github.io/RRPO-CosyVoice.},
 }
@@ -1050,7 +1094,7 @@
   year = {2024},
   doi = {10.48550/arxiv.2410.01495},
   url = {http://arxiv.org/abs/2410.01495},
-  howpublished = {arXiv (Cornell University)},
+  howpublished = {ICML},
   annotation = {中文辅助译名：OV-MER：迈向开放词汇多模态情感识别},
   abstract = {Multimodal Emotion Recognition (MER) is a critical research area that seeks to decode human emotions from diverse data modalities. However, existing machine learning methods predominantly rely on predefined emotion taxonomies, which fail to capture the inherent complexity, subtlety, and multi-appraisal nature of human emotional experiences, as demonstrated by studies in psychology and cognitive science. To overcome this limitation, we advocate for introducing the concept of open vocabulary into MER. This paradigm shift aims to enable models to predict emotions beyond a fixed label space, accommodating a flexible set of categories to better reflect the nuanced spectrum of human emotions. To achieve this, we propose a novel paradigm: Open-Vocabulary MER (OV-MER), which enables emotion prediction without being confined to predefined spaces. However, constructing a dataset that encompasses the full range of emotions for OV-MER is practically infeasible; hence, we present a comprehensive solution including a newly curated database, novel evaluation metrics, and a preliminary benchmark. By advancing MER from basic emotions to more nuanced and diverse emotional states, we hope this work can inspire the next generation of MER, enhancing its generalizability and applicability in real-world scenarios. Code and dataset are available at: https://github.com/zeroQiaoba/AffectGPT.},
 }
