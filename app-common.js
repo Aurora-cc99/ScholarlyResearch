@@ -518,7 +518,7 @@
     if (/^(download|data|datasets?|index|home|register|view|files|main|application|apply_form)(\.[a-z0-9]+)?$/i.test(leaf) && parts.length >= 2) {
       leaf = parts[parts.length - 2];
     }
-    try { leaf = decodeURIComponent(leaf); } catch (e) {}
+    try { leaf = decodeURIComponent(leaf); } catch (e) { }
     leaf = leaf.replace(/[_-]+/g, ' ').replace(/\.(html?|jsp|php|json|csv|zip|tar|gz|mat|edf|set|txt)$/i, '').trim();
     if (leaf && !/^(download|data|datasets?|index|home|register|view)$/i.test(leaf)) {
       return (host ? host + ' / ' : '') + leaf;
@@ -908,7 +908,7 @@
     return '文档浏览.html?doc=' + encodeURIComponent(docPath);
   }
 
-  const CACHE_VER = '20261118v6';
+  const CACHE_VER = '20261127v1';
   function withCacheVer(src) {
     const s = String(src || '');
     if (!s || (typeof location !== 'undefined' && location.protocol === 'file:')) return s;
@@ -938,7 +938,7 @@
       s.onload = () => {
         doneCount++;
         if (typeof onProgress === 'function') {
-          try { onProgress(doneCount, total); } catch (e) {}
+          try { onProgress(doneCount, total); } catch (e) { }
         }
         resolve();
       };
