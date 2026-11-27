@@ -1,5 +1,409 @@
 [
   {
+    "title": "Mind the Gap: Data Rewriting for Stable off-Policy Supervised Fine-Tuning",
+    "title_en": "Mind the Gap: Data Rewriting for Stable off-Policy Supervised Fine-Tuning",
+    "title_zh": "注意空隙：稳定离策略监督微调的数据重写",
+    "year": 2026,
+    "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+    "authors": [
+      "Shiwan Zhao",
+      "Xuyang Zhao",
+      "Jiaming Zhou",
+      "Aobo Kong",
+      "Qicheng Li",
+      "Yong Qin"
+    ],
+    "doi": "10.1109/icassp55912.2026.11464510",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1109/icassp55912.2026.11464510",
+    "pdf_url": "https://arxiv.org/pdf/2509.15157",
+    "source_url": "https://openalex.org/W4414691822",
+    "abstract_en": "Supervised fine-tuning (SFT) of large language models can be viewed as an off-policy learning problem, where expert demonstrations come from a fixed behavior policy while training aims to optimize a target policy. Importance sampling is the standard tool for correcting this distribution mismatch, but large policy gaps lead to high variance and training instability. Existing approaches mitigate this issue using KL penalties or clipping, which passively constrain updates rather than actively reducing the gap. We propose a simple yet effective data rewriting framework that proactively shrinks the policy gap by keeping correct solutions as on-policy data and rewriting incorrect ones with guided resolving, falling back to expert demonstrations only when needed. This aligns the training distribution with the target policy before optimization, reducing importance sampling variance and stabilizing off-policy fine-tuning. Experiments on five mathematical reasoning benchmarks demonstrate consistent and significant gains over both vanilla SFT and the state-of-the-art Dynamic Fine-Tuning (DFT) approach. Data and code are available at https://github.com/NKU-HLT/Off-Policy-SFT.",
+    "abstract_zh": "对大型语言模型的监督微调（SFT）可以被视为一种离策略学习问题，其中专家示范来自固定的行为策略，而训练的目标是优化目标策略。重要性采样是纠正这种分布不匹配的标准工具，但较大的策略差距会导致高方差和训练不稳定。现有的方法通过使用KL惩罚或裁剪来缓解这一问题，这些方法是被动地约束更新，而不是主动地缩小差距。我们提出了一个简单而有效的数据重写框架，通过将正确的解决方案保留为策略内数据，并通过引导性解决重写错误的解决方案，在必要时回退到专家示范，从而主动缩小策略差距...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 5,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5088716214，2026-11-27更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "panorama_29a2f2e190be_5987894656bd2a19",
+    "global_record_id": "5987894656bd2a19",
+    "scholar_id": "panorama_29a2f2e190be",
+    "scholar_name": "秦勇",
+    "scholar_ids": [
+      "panorama_29a2f2e190be"
+    ],
+    "scholar_names": [
+      "秦勇"
+    ],
+    "source_record_ids": [
+      "panorama_29a2f2e190be_5987894656bd2a19"
+    ],
+    "resource_ids": [
+      "res_gh_f9774870bc18"
+    ],
+    "code_urls": [
+      "https://github.com/NKU-HLT/Off-Policy-SFT"
+    ],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "panorama_29a2f2e190be": {
+        "category_id": "emotion_benchmark",
+        "label": "情感数据集、基准与评测",
+        "scholar_name": "秦勇",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "秦勇：情感数据集、基准与评测"
+    ],
+    "resource_status": "已关联公开资源入口",
+    "category_id": "emotion_benchmark",
+    "primary_category": "情感数据集、基准与评测",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
+  },
+  {
+    "title": "GLAD: Global-Local Aware Dynamic Mixture-of-Experts for Multi-Talker ASR",
+    "title_en": "GLAD: Global-Local Aware Dynamic Mixture-of-Experts for Multi-Talker ASR",
+    "title_zh": "GLAD：面向多说话人语音识别的全球-本地感知动态专家混合模型",
+    "year": 2026,
+    "venue": "Interspeech (USB)",
+    "authors": [
+      "Yujie Guo",
+      "Jiaming Zhou",
+      "Yuhang Jia",
+      "Shiwan Zhao",
+      "Yong Qin"
+    ],
+    "doi": "10.21437/interspeech.2026-1022",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.21437/interspeech.2026-1022",
+    "pdf_url": "https://www.isca-archive.org/interspeech_2026/guo26_interspeech.pdf",
+    "source_url": "https://openalex.org/W4417080429",
+    "abstract_en": "End-to-end multi-talker automatic speech recognition (MTASR) faces significant challenges in accurately transcribing overlapping speech. A critical bottleneck is that speaker-specific acoustic characteristics, which are essential for distinguishing overlapping speech, are often diluted in deep network layers. To address this, we propose the Global-Local Aware Dynamic Mixture-of-Experts (GLAD) architecture. GLAD introduces a novel routing mechanism that dynamically fuses speaker-aware global context with fine-grained local acoustic details to adaptively guide expert selection. Experiments on the LibriSpeechMix and CH109 datasets demonstrate that GLAD significantly outperforms existing Serialized Output Training (SOT)-based MTASR approaches, exhibiting exceptional robustness in challenging, high-overlap scenarios. To the best of our knowledge, this is the first work to apply a global-local fusion MoE strategy to MTASR.",
+    "abstract_zh": "端到端多话者自动语音识别（MTASR）在准确转录重叠语音方面面临重大挑战。一个关键瓶颈是，在深度网络层中，对区分重叠语音至关重要的说话者特定声学特性常被稀释。为解决这一问题，我们提出了全局-局部感知动态专家混合（GLAD）架构。GLAD引入了一种新型路由机制，将说话者感知的全局语境与细粒度的局部声学细节动态融合，以自适应地引导专家的选择。在LibriSpeechMix和CH109数据集上的实验表明，GLAD显著优于现有基于序列化输出训练（SOT）的MTASR方法，......",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 1,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5088716214，2026-11-27更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "panorama_29a2f2e190be_75b5c7f302c383c2",
+    "global_record_id": "75b5c7f302c383c2",
+    "scholar_id": "panorama_29a2f2e190be",
+    "scholar_name": "秦勇",
+    "scholar_ids": [
+      "panorama_29a2f2e190be"
+    ],
+    "scholar_names": [
+      "秦勇"
+    ],
+    "source_record_ids": [
+      "panorama_29a2f2e190be_75b5c7f302c383c2"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "panorama_29a2f2e190be": {
+        "category_id": "emotion_benchmark",
+        "label": "情感数据集、基准与评测",
+        "scholar_name": "秦勇",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "秦勇：情感数据集、基准与评测"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "emotion_benchmark",
+    "primary_category": "情感数据集、基准与评测",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
+  },
+  {
+    "title": "LAMAR-Bench: Evaluating Long-Form and Multi-Audio Understanding and Reasoning",
+    "title_en": "LAMAR-Bench: Evaluating Long-Form and Multi-Audio Understanding and Reasoning",
+    "title_zh": "LAMAR-Bench：评估长篇及多音频理解与推理",
+    "year": 2026,
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "authors": [
+      "Hui Wang",
+      "Yunfei Chu",
+      "Xize Cheng",
+      "Yu Xi",
+      "Meng Gao",
+      "Qi Chen",
+      "Yifan Yang",
+      "Wenxiang Guo",
+      "Yong Qin",
+      "Jin Xu"
+    ],
+    "doi": "10.5281/zenodo.22857937",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.5281/zenodo.22857937",
+    "pdf_url": "https://doi.org/10.5281/zenodo.22857937",
+    "source_url": "https://openalex.org/W7213753621",
+    "abstract_en": "Audio-language models increasingly process long recordings and multiple audio inputs, requiring fine-grained acoustic understanding, cross-audio reasoning, and decisions under goals and constraints. Existing benchmarks cover these requirements unevenly, while answer accuracy can obscure failures in evidence localization and decision reliability. We introduce LAMAR-Bench, a diagnostic benchmark with 1,597 questions across three capability families: fine-grained understanding, cross-audio relation reasoning, and decisions under goals and constraints. A shared-fact pipeline derives tasks with traceable supervision from podcast recordings. Across the dataset, input counts range from 1 to 19 audio clips per question, with total input duration reaching 59.9 minutes. The evaluation combines task-level metrics, textual reference baselines, and paired diagnostics of answer format, presentation order, and requested goals. Experiments with 14 audio-language and omni-modal systems reveal persistent limitations: the highest paralinguistic-analysis and acoustic-localization accuracies are only 51.09% and 54.38%, respectively, while audio difference analysis remains challenging. A matched answer-format diagnostic reveals substantial gaps between answer recognition and direct evidence localization. Among four hosted systems evaluated on paired goals, the best both-goal accuracy is 63.64%, indicating that correct selections do not consistently extend across different requirements for the same candidates. These findings highlight the need for more precise evidence grounding and reliable goal-conditioned audio reasoning.",
+    "abstract_zh": "音频语言模型越来越多地处理长录音和多个音频输入，这需要细粒度的声学理解、跨音频推理以及在目标和约束下的决策。现有基准在覆盖这些需求方面不均衡，同时答案准确性可能掩盖证据定位和决策可靠性的失败。我们提出了 LAMAR-Bench，这是一个诊断性基准，包含 1,597 个问题，涉及三类能力：细粒度理解、跨音频关系推理以及在目标和约束下的决策。一个共享事实的流程从播客录音中派生出可追溯监督的任务。在整个数据集中，每个问题的输入数量从 1 到 19 个音频片段不等，总输入时长为...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 1,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5088716214，2026-11-27更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "panorama_29a2f2e190be_725d62e4e2e273f8",
+    "global_record_id": "725d62e4e2e273f8",
+    "scholar_id": "panorama_29a2f2e190be",
+    "scholar_name": "秦勇",
+    "scholar_ids": [
+      "panorama_29a2f2e190be"
+    ],
+    "scholar_names": [
+      "秦勇"
+    ],
+    "source_record_ids": [
+      "panorama_29a2f2e190be_725d62e4e2e273f8"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "panorama_29a2f2e190be": {
+        "category_id": "emotion_benchmark",
+        "label": "情感数据集、基准与评测",
+        "scholar_name": "秦勇",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "秦勇：情感数据集、基准与评测"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "emotion_benchmark",
+    "primary_category": "情感数据集、基准与评测",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
+  },
+  {
+    "title": "MECap-R1: Emotion-Aware Policy with Reinforcement Learning for Multimodal Emotion Captioning",
+    "title_en": "MECap-R1: Emotion-Aware Policy with Reinforcement Learning for Multimodal Emotion Captioning",
+    "title_zh": "MECap-R1：用于多模态情感描述的带情感感知的强化学习策略",
+    "year": 2026,
+    "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+    "authors": [
+      "Haoqin Sun",
+      "Chenyang Lyu",
+      "Xiangyu Kong",
+      "Shiwan Zhao",
+      "Jiaming Zhou",
+      "Hui Wang",
+      "Aobo Kong",
+      "Jinghua Zhao",
+      "Longyue Wang",
+      "Weihua Luo",
+      "Kaifu Zhang",
+      "Yong Qin"
+    ],
+    "doi": "10.1109/icassp55912.2026.11462160",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1109/icassp55912.2026.11462160",
+    "pdf_url": "https://arxiv.org/pdf/2509.18729",
+    "source_url": "https://openalex.org/W4416258405",
+    "abstract_en": "Speech Emotion Captioning (SEC) has emerged as a notable research direction. The inherent complexity of emotional content in human speech makes it challenging for traditional discrete classification methods to provide an adequate representation. Consequently, utilizing natural language to describe speech emotions presents a novel avenue for more effectively capturing and expressing affect. In this paper, we propose MECap-R1, a pioneering emotion-aware policy with reinforcement learning for multimodal emotion captioning. By employing Group Relative Policy Optimization with emotion-aware reward (Emo-GRPO), the framework precisely captures the emotion and semantic features, thereby addressing the shortcomings of rigid rules in handling the dynamic and flexible nature of captions. Experimental results on the EmotionTalk dataset demonstrate that MECap-R1 performs well in generating emotion descriptions and achieves substantial gains in both accuracy and diversity.",
+    "abstract_zh": "语音情感标注（SEC）已成为一个重要的研究方向。人类语音中情感内容的固有复杂性使得传统的离散分类方法难以提供充分的表示。因此，利用自然语言来描述语音情感为更有效地捕捉和表达情感提供了一条新途径。在本文中，我们提出了MECap-R1，一种用于多模态情感标注的开创性情感感知策略，并结合强化学习。通过采用带情感感知奖励的组相对策略优化（Emo-GRPO），该框架能够精确捕捉情感和语义特征，从而解决了刚性规则在处理动态情感表达时的不足...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 1,
+    "topics": [
+      "多模态与大语言模型",
+      "强化学习与决策优化"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5102006082，2026-11-27更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "panorama_29a2f2e190be_96bc12331e9f632f",
+    "global_record_id": "96bc12331e9f632f",
+    "scholar_id": "panorama_29a2f2e190be",
+    "scholar_name": "秦勇",
+    "scholar_ids": [
+      "panorama_29a2f2e190be"
+    ],
+    "scholar_names": [
+      "秦勇"
+    ],
+    "source_record_ids": [
+      "panorama_29a2f2e190be_96bc12331e9f632f"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "panorama_29a2f2e190be": {
+        "category_id": "emotion_benchmark",
+        "label": "情感数据集、基准与评测",
+        "scholar_name": "秦勇",
+        "secondary_tags": [
+          "多模态与大语言模型",
+          "强化学习与决策优化"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "秦勇：情感数据集、基准与评测"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "emotion_benchmark",
+    "primary_category": "情感数据集、基准与评测",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
+  },
+  {
+    "title": "UG-Bench: A Comprehensive Benchmark for Evaluating Large Audio-Language Models",
+    "title_en": "UG-Bench: A Comprehensive Benchmark for Evaluating Large Audio-Language Models",
+    "title_zh": "UG-Bench：用于评估大型音频-语言模型的综合基准",
+    "year": 2026,
+    "venue": "Interspeech (USB)",
+    "authors": [
+      "Jiaming Zhou",
+      "Haoqin Sun",
+      "Hui Wang",
+      "Jinghua Zhao",
+      "Yuhang Jia",
+      "Shiyao Wang",
+      "Enzhi Wang",
+      "Shiwan Zhao",
+      "Yong Qin"
+    ],
+    "doi": "10.21437/interspeech.2026-1517",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.21437/interspeech.2026-1517",
+    "pdf_url": "https://www.isca-archive.org/interspeech_2026/zhou26c_interspeech.pdf",
+    "source_url": "https://openalex.org/W7225174303",
+    "abstract_en": "Evaluating Large Audio-Language Models (LALMs) is challenging due to the diverse speech and audio tasks. Existing benchmarks often lack a unified framework, focusing either on understanding or generation. We introduce UG-Bench, a comprehensive benchmark systematically assessing LALMs across four competencies: speech perception, audio perception, speech generation, and spoken language understanding. Its decoupled design enables standardized comparisons and supports new tasks. Evaluating 11 LALMs and 5 specialized speech generation models, we find significant gaps in instruction following and generation quality, underscoring the need for better semantic understanding. UG-Bench offers a unified, scalable evaluation framework to advance LALM research.",
+    "abstract_zh": "评估大型音频-语言模型（LALMs）具有挑战性，因为语音和音频任务多种多样。现有的基准测试往往缺乏统一的框架，要么侧重于理解，要么侧重于生成。我们引入了UG-Bench，这是一个全面的基准测试，系统地评估LALMs在四个能力方面的表现：语音感知、音频感知、语音生成和口语理解。其解耦设计使标准化比较成为可能，并支持新任务。对11个LALMs和5个专用语音生成模型的评估显示，在遵循指令和生成质量方面存在显著差距，强调了提升语义理解能力的必要性。UG-Bench提供了一个统一、可扩展的评估框架，以推动LALM研究的发展。",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5088716214，2026-11-27更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "panorama_29a2f2e190be_2e9eaac13e2bd70f",
+    "global_record_id": "2e9eaac13e2bd70f",
+    "scholar_id": "panorama_29a2f2e190be",
+    "scholar_name": "秦勇",
+    "scholar_ids": [
+      "panorama_29a2f2e190be"
+    ],
+    "scholar_names": [
+      "秦勇"
+    ],
+    "source_record_ids": [
+      "panorama_29a2f2e190be_2e9eaac13e2bd70f"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "panorama_29a2f2e190be": {
+        "category_id": "emotion_benchmark",
+        "label": "情感数据集、基准与评测",
+        "scholar_name": "秦勇",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "秦勇：情感数据集、基准与评测"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "emotion_benchmark",
+    "primary_category": "情感数据集、基准与评测",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
+  },
+  {
+    "title": "An exploration of deep learning for decision making: Methods, applications, and challenges",
+    "title_en": "An exploration of deep learning for decision making: Methods, applications, and challenges",
+    "title_zh": "深度学习在决策中的探索：方法、应用与挑战",
+    "year": 2025,
+    "venue": "Expert Systems with Applications",
+    "authors": [
+      "Xinxin Wang",
+      "Bingbing Zhang",
+      "Zeshui Xu",
+      "Yong Qin",
+      "C. L. Philip Chen"
+    ],
+    "doi": "10.1016/j.eswa.2025.128406",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1016/j.eswa.2025.128406",
+    "pdf_url": "",
+    "source_url": "https://openalex.org/W4410921443",
+    "abstract_en": "",
+    "abstract_zh": "",
+    "abstract_source": "",
+    "cited_by_count": 9,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5100643265，2026-11-27更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "junlong_chen_bca1944782f125af",
+    "global_record_id": "bca1944782f125af",
+    "scholar_id": "junlong_chen",
+    "scholar_name": "陈俊龙",
+    "scholar_ids": [
+      "junlong_chen",
+      "panorama_29a2f2e190be"
+    ],
+    "scholar_names": [
+      "陈俊龙",
+      "秦勇"
+    ],
+    "source_record_ids": [
+      "junlong_chen_bca1944782f125af"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "junlong_chen": {
+        "category_id": "eeg_foundation",
+        "label": "脑电基础模型与通用解码",
+        "scholar_name": "陈俊龙",
+        "secondary_tags": [],
+        "confidence": "low",
+        "note": ""
+      },
+      "panorama_29a2f2e190be": {
+        "category_id": "emotion_understanding",
+        "label": "情感理解与多模态推理",
+        "scholar_name": "秦勇",
+        "secondary_tags": [],
+        "confidence": "low",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "陈俊龙：脑电基础模型与通用解码",
+      "秦勇：情感理解与多模态推理"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "eeg_foundation",
+    "primary_category": "脑电基础模型与通用解码",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
+  },
+  {
     "title": "Improving Zero-Shot Chinese-English Code-Switching ASR with kNN-CTC and Gated Monolingual Datastores",
     "title_en": "Improving Zero-Shot Chinese-English Code-Switching ASR with kNN-CTC and Gated Monolingual Datastores",
     "title_zh": "使用 kNN-CTC 和门控单语数据存储改进零样本中英语码转换 ASR",
@@ -21,7 +425,7 @@
     "source_url": "https://openalex.org/W4408352239",
     "openalex_id": "https://openalex.org/W4408352239",
     "openalex_author_id": "https://openalex.org/A5088716214",
-    "cited_by_count": 8,
+    "cited_by_count": 9,
     "abstract_en": "The kNN-CTC model has proven to be effective for monolingual automatic speech recognition (ASR). However, its direct application to multilingual scenarios like code-switching, presents challenges. Although there is potential for performance improvement, a kNN-CTC model utilizing a single bilingual datastore can inadvertently introduce undesirable noise from the alternative language. To address this, we propose a novel kNN-CTC-based code-switching ASR (CS-ASR) framework that employs dual monolingual datastores and a gated datastore selection mechanism to reduce noise interference. Our method selects the appropriate datastore for decoding each frame, ensuring the injection of language-specific information into the ASR process. We apply this framework to cutting-edge CTC-based models, developing an advanced CS-ASR system. Extensive experiments demonstrate the remarkable effectiveness of our gated datastore mechanism in enhancing the performance of zero-shot Chinese-English CS-ASR.",
     "abstract_zh": "kNN-CTC 模型已被证明对于单语自动语音识别 (ASR) 是有效的。然而，将其直接应用于语码转换等多语言场景却带来了挑战。尽管存在性能改进的潜力，但利用单个双语数据存储的 kNN-CTC 模型可能会无意中引入来自替代语言的不良噪声。为了解决这个问题，我们提出了一种新颖的基于 kNN-CTC 的语码转换 ASR (CS-ASR) 框架，该框架采用双单语数据存储和门控数据存储选择机制来减少噪声干扰。我们的方法选择适当的数据存储来解码每个帧，确保将特定于语言的信息注入到 ASR 过程中。我们应用这个功能...",
     "abstract_source": "openalex_verified",
@@ -63,6 +467,76 @@
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "category_id": "emotion_understanding",
     "primary_category": "情感理解与多模态推理"
+  },
+  {
+    "title": "Enhancing Multimodal Emotion Recognition through Multi-Granularity Cross-Modal Alignment",
+    "title_en": "Enhancing Multimodal Emotion Recognition through Multi-Granularity Cross-Modal Alignment",
+    "title_zh": "通过多粒度跨模态对齐增强多模态情感识别",
+    "year": 2025,
+    "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+    "authors": [
+      "Xuechen Wang",
+      "Shiwan Zhao",
+      "Haoqin Sun",
+      "Hui Wang",
+      "Jiaming Zhou",
+      "Yong Qin"
+    ],
+    "doi": "10.1109/icassp49660.2025.10889156",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1109/icassp49660.2025.10889156",
+    "pdf_url": "https://arxiv.org/pdf/2412.20821",
+    "source_url": "https://openalex.org/W4408352120",
+    "abstract_en": "Multimodal emotion recognition (MER), leveraging speech and text, has emerged as a pivotal domain within human-computer interaction, demanding sophisticated methods for effective multimodal integration. The challenge of aligning features across these modalities is significant, with most existing approaches adopting a singular alignment strategy. Such a narrow focus not only limits model performance but also fails to address the complexity and ambiguity inherent in emotional expressions. In response, this paper introduces a Multi-Granularity Cross-Modal Alignment (MGCMA) framework, distinguished by its comprehensive approach encompassing distribution-based, instance-based, and token-based alignment modules. This framework enables a multi-level perception of emotional information across modalities. Our experiments on IEMOCAP demonstrate that our proposed method outperforms current state-of-the-art techniques.",
+    "abstract_zh": "多模态情感识别（MER），利用语音和文本，已成为人机交互中的一个关键领域，需要复杂的方法来实现有效的多模态整合。在这些模态之间对齐特征的挑战是显著的，目前大多数现有方法采用单一的对齐策略。这种狭隘的关注不仅限制了模型的性能，也未能解决情感表达中固有的复杂性和模糊性。为此，本文提出了一个多粒度跨模态对齐（MGCMA）框架，其特点是采用综合方法，包括基于分布的、基于实例的和基于标记的对齐模块。该框架实现了多层次的...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 25,
+    "topics": [
+      "情感理解",
+      "多模态与大语言模型"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5102006082，2026-11-27更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "panorama_29a2f2e190be_e5d934c0da2f11a0",
+    "global_record_id": "e5d934c0da2f11a0",
+    "scholar_id": "panorama_29a2f2e190be",
+    "scholar_name": "秦勇",
+    "scholar_ids": [
+      "panorama_29a2f2e190be"
+    ],
+    "scholar_names": [
+      "秦勇"
+    ],
+    "source_record_ids": [
+      "panorama_29a2f2e190be_e5d934c0da2f11a0"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [
+      "https://sail.usc.edu/iemocap/"
+    ],
+    "model_urls": [],
+    "scholar_categories": {
+      "panorama_29a2f2e190be": {
+        "category_id": "emotion_benchmark",
+        "label": "情感数据集、基准与评测",
+        "scholar_name": "秦勇",
+        "secondary_tags": [
+          "情感理解",
+          "多模态与大语言模型"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "秦勇：情感数据集、基准与评测"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "emotion_benchmark",
+    "primary_category": "情感数据集、基准与评测",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
   },
   {
     "title": "Emotion-Preserving Prosody Anonymization Network for Voice Privacy Protection",
@@ -131,6 +605,81 @@
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "category_id": "emotion_understanding",
     "primary_category": "情感理解与多模态推理"
+  },
+  {
+    "title": "Enhancing Emotion Recognition in Incomplete Data: A Novel Cross-Modal Alignment, Reconstruction, and Refinement Framework",
+    "title_en": "Enhancing Emotion Recognition in Incomplete Data: A Novel Cross-Modal Alignment, Reconstruction, and Refinement Framework",
+    "title_zh": "在不完整数据中增强情感识别：一种新颖的跨模态对齐、重建与精炼框架",
+    "year": 2025,
+    "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+    "authors": [
+      "Haoqin Sun",
+      "Shiwan Zhao",
+      "Shaokai Li",
+      "Xiangyu Kong",
+      "Xuechen Wang",
+      "Jiaming Zhou",
+      "Aobo Kong",
+      "Yong Chen",
+      "Wenjia Zeng",
+      "Yong Qin"
+    ],
+    "doi": "10.1109/icassp49660.2025.10889485",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1109/icassp49660.2025.10889485",
+    "pdf_url": "https://arxiv.org/pdf/2407.09029",
+    "source_url": "https://openalex.org/W4408355820",
+    "abstract_en": "Multimodal emotion recognition systems rely heavily on the full availability of modalities, suffering significant performance declines when modal data is incomplete. To tackle this issue, we present the Cross-Modal Alignment, Reconstruction, and Refinement (CM-ARR) framework, an innovative approach that sequentially engages in cross-modal alignment, reconstruction, and refinement phases to handle missing modalities and enhance emotion recognition. This framework utilizes unsupervised distribution-based contrastive learning to align heterogeneous modal distributions, reducing discrepancies and modeling semantic uncertainty effectively. The reconstruction phase applies normalizing flow models to transform these aligned distributions and recover missing modalities. The refinement phase employs supervised point-based contrastive learning to disrupt semantic correlations and accentuate emotional traits, thereby enriching the affective content of the reconstructed representations. Extensive experiments confirm the superior performance of CM-ARR. Notably, averaged across six scenarios of missing modalities, CM-ARR achieves absolute improvements of 2.11%/2.12% (WAR/UAR), and 1.71%/1.96% (WAR/UAR), respectively, on IEMOCAP and MSP-IMPROV datasets.",
+    "abstract_zh": "多模态情感识别系统高度依赖全部模态的可用性，当模态数据不完整时，性能会显著下降。为了解决这一问题，我们提出了跨模态对齐、重建与优化（CM-ARR）框架，这是一种创新方法，它依次进行跨模态对齐、重建和优化阶段，以处理缺失的模态并增强情感识别能力。该框架利用无监督基于分布的对比学习来对齐异构模态分布，减少差异并有效建模语义不确定性。重建阶段应用归一化流模型对这些对齐分布进行转换并恢复...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 26,
+    "topics": [
+      "情感理解",
+      "多模态与大语言模型"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5102006082，2026-11-27更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "panorama_29a2f2e190be_4f0f66e7ca7613f7",
+    "global_record_id": "4f0f66e7ca7613f7",
+    "scholar_id": "panorama_29a2f2e190be",
+    "scholar_name": "秦勇",
+    "scholar_ids": [
+      "panorama_29a2f2e190be"
+    ],
+    "scholar_names": [
+      "秦勇"
+    ],
+    "source_record_ids": [
+      "panorama_29a2f2e190be_4f0f66e7ca7613f7"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [
+      "https://sail.usc.edu/iemocap/",
+      "https://ecs.utdallas.edu/research/researchlabs/msp-lab/MSP-Podcast.html"
+    ],
+    "model_urls": [],
+    "scholar_categories": {
+      "panorama_29a2f2e190be": {
+        "category_id": "emotion_benchmark",
+        "label": "情感数据集、基准与评测",
+        "scholar_name": "秦勇",
+        "secondary_tags": [
+          "情感理解",
+          "多模态与大语言模型"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "秦勇：情感数据集、基准与评测"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "emotion_benchmark",
+    "primary_category": "情感数据集、基准与评测",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
   },
   {
     "title": "A Self-Training Approach for Whisper to Enhance Long Dysarthric Speech Recognition",
@@ -216,7 +765,7 @@
     "source_url": "https://openalex.org/W4408355556",
     "openalex_id": "https://openalex.org/W4408355556",
     "openalex_author_id": "https://openalex.org/A5088716214",
-    "cited_by_count": 36,
+    "cited_by_count": 37,
     "abstract_en": "Diffusion-based text-to-audio (TTA) generation has made substantial progress, leveraging latent diffusion model (LDM) to produce high-quality, diverse and instruction-relevant audios. However, beyond generation, the task of audio editing remains equally important but has received comparatively little attention. Audio editing tasks face two primary challenges: executing precise edits and preserving the unedited sections. While workflows based on LDMs have effectively addressed these challenges in the field of image processing, similar approaches have been scarcely applied to audio editing. In this paper, we introduce AudioEditor, a training-free audio editing framework built on the pretrained diffusion-based TTA model. AudioEditor incorporates Null-text Inversion and EOT-suppression methods, enabling the model to preserve original audio features while executing accurate edits. Comprehensive objective and subjective experiments validate the effectiveness of AudioEditor in delivering high-quality audio edits. Code and demo can be found at https://github.com/NKU-HLT/AudioEditor.",
     "abstract_zh": "基于扩散的文本到音频 (TTA) 生成已取得实质性进展，利用潜在扩散模型 (LDM) 生成高质量、多样化且与指令相关的音频。然而，除了生成之外，音频编辑的任务仍然同样重要，但受到的关注相对较少。音频编辑任务面临两个主要挑战：执行精确编辑和保留未编辑的部分。虽然基于 LDM 的工作流程有效地解决了图像处理领域的这些挑战，但类似的方法很少应用于音频编辑。在本文中，我们介绍了 AudioEditor，这是一个基于预训练的基于扩散的 TTA 模型构建的免训练音频编辑框架。音频编辑器合并...",
     "abstract_source": "openalex_verified",
@@ -259,7 +808,7 @@
     "primary_categories_by_scholar": [
       "秦勇：情感理解与多模态推理"
     ],
-    "resource_status": "已关联公开代码/数据/模型资源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "emotion_understanding",
     "primary_category": "情感理解与多模态推理"
   },
@@ -291,8 +840,8 @@
     "source_url": "https://openalex.org/W4412945284",
     "openalex_id": "https://openalex.org/W4412945284",
     "openalex_author_id": "https://openalex.org/A5088716214",
-    "cited_by_count": 22,
-    "abstract_en": "Automatic speech recognition (ASR) systems have advanced significantly with models like Whisper, Conformer, and self-supervised frameworks such as Wav2vec 2.0 and HuBERT.However, developing robust ASR models for young children's speech remains challenging due to differences in pronunciation, tone, and pace compared to adult speech.In this paper, we introduce a new Mandarin speech dataset focused on children aged 3 to 5, addressing the scarcity of resources in this area.The dataset comprises 41.25 hours of speech with carefully crafted manual transcriptions, collected from 397 speakers across various provinces in China, with balanced gender representation.We provide a comprehensive analysis of speaker demographics, speech duration distribution and geographic coverage.Additionally, we evaluate ASR performance on models trained from scratch, such as Conformer, as well as fine-tuned pre-trained models like Hu-BERT and Whisper, where fine-tuning demonstrates significant performance improvements.Furthermore, we assess speaker verification (SV) on our dataset, showing that, despite the challenges posed by the unique vocal characteristics of young children, the dataset effectively supports both ASR and SV tasks.This dataset is a valuable contribution to Mandarin child speech research.The dataset is now open-source and freely available for all academic purposes on https://github.com/ flageval-baai/ChildMandarin.",
+    "cited_by_count": 23,
+    "abstract_en": "Automatic speech recognition (ASR) systems have advanced significantly with models like Whisper, Conformer, and self-supervised frameworks such as Wav2vec 2.0 and HuBERT. However, developing robust ASR models for young children’s speech remains challenging due to differences in pronunciation, tone, and pace compared to adult speech. In this paper, we introduce a new Mandarin speech dataset focused on children aged 3 to 5, addressing the scarcity of resources in this area. The dataset comprises 41.25 hours of speech with carefully crafted manual transcriptions, collected from 397 speakers across various provinces in China, with balanced gender representation. We provide a comprehensive analysis of speaker demographics, speech duration distribution and geographic coverage. Additionally, we evaluate ASR performance on models trained from scratch, such as Conformer, as well as fine-tuned pre-trained models like HuBERT and Whisper, where fine-tuning demonstrates significant performance improvements. Furthermore, we assess speaker verification (SV) on our dataset, showing that, despite the challenges posed by the unique vocal characteristics of young children, the dataset effectively supports both ASR and SV tasks. This dataset is a valuable contribution to Mandarin child speech research and holds potential for applications in educational technology and child-computer interaction. It will be open-source and freely available for all academic purposes.",
     "abstract_zh": "自动语音识别 (ASR) 系统凭借 Whisper、Conformer 等模型以及 Wav2vec 2.0 和 HuBERT 等自监督框架取得了显着进步。然而，由于与成人语音相比，在发音、语气和语速方面存在差异，为幼儿语音开发强大的 ASR 模型仍然具有挑战性。在本文中，我们介绍了一个针对 3 至 5 岁儿童的新的普通话语音数据集，解决了该领域资源稀缺的问题。该数据集包括 41.25精心制作的人工转录小时演讲，收集自中国各省份的 397 名演讲者，性别代表性均衡。我们提供演讲者人口统计、演讲时长分布等方面的全面分析。",
     "abstract_source": "openalex_verified",
     "topics": [],
@@ -333,6 +882,74 @@
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "category_id": "emotion_benchmark",
     "primary_category": "情感数据集、基准与评测"
+  },
+  {
+    "title": "CS-Dialogue: A 104-Hour Dataset of Spontaneous Mandarin-English Code-Switching Dialogues for Speech Recognition",
+    "title_en": "CS-Dialogue: A 104-Hour Dataset of Spontaneous Mandarin-English Code-Switching Dialogues for Speech Recognition",
+    "title_zh": "CS-Dialogue：104 小时的自发中英混合对话数据集用于语音识别",
+    "year": 2025,
+    "venue": "arXiv",
+    "authors": [
+      "Jiaming Zhou",
+      "Yujie Guo",
+      "Shiwan Zhao",
+      "Haoqin Sun",
+      "Hui Wang",
+      "Jie Ying He",
+      "Aobo Kong",
+      "Shiyao Wang",
+      "Xi Yang",
+      "Yequan Wang",
+      "Yonghua Lin",
+      "Yong Qin"
+    ],
+    "doi": "10.48550/arxiv.2502.18913",
+    "dblp_key": "",
+    "paper_url": "http://arxiv.org/abs/2502.18913",
+    "pdf_url": "https://arxiv.org/pdf/2502.18913",
+    "source_url": "https://openalex.org/W4416043537",
+    "abstract_en": "Code-switching (CS), the alternation between two or more languages within a single conversation, presents significant challenges for automatic speech recognition (ASR) systems. Existing Mandarin-English code-switching datasets often suffer from limitations in size, spontaneity, and the lack of full-length dialogue recordings with transcriptions, hindering the development of robust ASR models for real-world conversational scenarios. This paper introduces CS-Dialogue, a novel large-scale Mandarin-English code-switching speech dataset comprising 104 hours of spontaneous conversations from 200 speakers. Unlike previous datasets, CS-Dialogue provides full-length dialogue recordings with complete transcriptions, capturing naturalistic code-switching patterns in continuous speech. We describe the data collection and annotation processes, present detailed statistics of the dataset, and establish benchmark ASR performance using state-of-the-art models. Our experiments, using Transformer, Conformer, and Branchformer, demonstrate the challenges of code-switching ASR, and show that existing pre-trained models such as Whisper still have the space to improve. The CS-Dialogue dataset will be made freely available for all academic purposes.",
+    "abstract_zh": "代码切换（CS）是指在单一对话中两种或多种语言的交替使用，这对自动语音识别（ASR）系统提出了重大挑战。现有的中英代码切换数据集通常在规模、自发性以及缺乏完整对话录音及转录方面存在局限，这阻碍了在真实对话场景中开发稳健ASR模型。本文介绍了CS-Dialogue，这是一个新型大规模中英代码切换语音数据集，包括来自200名说话者的104小时自发对话。与以往数据集不同，CS-Dialogue提供完整对话录音及完整转录，捕捉自然的代码切换...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 14,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5088716214，2026-11-27更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "panorama_29a2f2e190be_2a640f668b3e21fc",
+    "global_record_id": "2a640f668b3e21fc",
+    "scholar_id": "panorama_29a2f2e190be",
+    "scholar_name": "秦勇",
+    "scholar_ids": [
+      "panorama_29a2f2e190be"
+    ],
+    "scholar_names": [
+      "秦勇"
+    ],
+    "source_record_ids": [
+      "panorama_29a2f2e190be_2a640f668b3e21fc"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "panorama_29a2f2e190be": {
+        "category_id": "emotion_benchmark",
+        "label": "情感数据集、基准与评测",
+        "scholar_name": "秦勇",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "秦勇：情感数据集、基准与评测"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "emotion_benchmark",
+    "primary_category": "情感数据集、基准与评测",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
   },
   {
     "title": "M2R-Whisper: Multi-stage and Multi-scale Retrieval Augmentation for Enhancing Whisper",
@@ -402,6 +1019,138 @@
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "category_id": "emotion_benchmark",
     "primary_category": "情感数据集、基准与评测"
+  },
+  {
+    "title": "MusicEval: A Generative Music Dataset with Expert Ratings for Automatic Text-to-Music Evaluation",
+    "title_en": "MusicEval: A Generative Music Dataset with Expert Ratings for Automatic Text-to-Music Evaluation",
+    "title_zh": "MusicEval：带专家评分的生成音乐数据集，用于自动文本到音乐评估",
+    "year": 2025,
+    "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+    "authors": [
+      "Cheng Liu",
+      "Hui Wang",
+      "Jinghua Zhao",
+      "Shiwan Zhao",
+      "Hui Bu",
+      "Xin Xu",
+      "Jiaming Zhou",
+      "Haoqin Sun",
+      "Yong Qin"
+    ],
+    "doi": "10.1109/icassp49660.2025.10890307",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1109/icassp49660.2025.10890307",
+    "pdf_url": "https://arxiv.org/pdf/2501.10811",
+    "source_url": "https://openalex.org/W4408353668",
+    "abstract_en": "The technology for generating music from textual descriptions has seen rapid advancements. However, evaluating text-to-music (TTM) systems remains a significant challenge, primarily due to the difficulty of balancing performance and cost with existing objective and subjective evaluation methods. In this paper, we propose an automatic assessment task for TTM models to align with human perception. To address the TTM evaluation challenges posed by the professional requirements of music evaluation and the complexity of the relationship between text and music, we collect MusicEval, the first generative music assessment dataset. This dataset contains 2,748 music clips generated by 31 advanced and widely used models in response to 384 text prompts, along with 13,740 ratings from 14 music experts. Furthermore, we design a CLAP-based assessment model built on this dataset, and our experimental results validate the feasibility of the proposed task, providing a valuable reference for future development in TTM evaluation. The dataset is available at https://www.aishelltech.com/AISHELL_7A.",
+    "abstract_zh": "从文本描述生成音乐的技术已经取得了快速发展。然而，评估文本到音乐（TTM）系统仍然是一个重大挑战，这主要是由于现有的客观和主观评估方法在性能与成本之间难以平衡。在本文中，我们提出了一种针对TTM模型的自动评估任务，以与人类感知保持一致。为了解决由音乐评估的专业要求以及文本与音乐之间关系的复杂性所带来的TTM评估挑战，我们收集了MusicEval，这是首个生成音乐评估数据集。该数据集包含2748段由31个先进且广泛使用的模型根据384个文本提示生成的音乐片段...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 58,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5102006082，2026-11-27更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "panorama_29a2f2e190be_445bd6fa6c127bc3",
+    "global_record_id": "445bd6fa6c127bc3",
+    "scholar_id": "panorama_29a2f2e190be",
+    "scholar_name": "秦勇",
+    "scholar_ids": [
+      "panorama_29a2f2e190be"
+    ],
+    "scholar_names": [
+      "秦勇"
+    ],
+    "source_record_ids": [
+      "panorama_29a2f2e190be_445bd6fa6c127bc3"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "panorama_29a2f2e190be": {
+        "category_id": "emotion_benchmark",
+        "label": "情感数据集、基准与评测",
+        "scholar_name": "秦勇",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "秦勇：情感数据集、基准与评测"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "emotion_benchmark",
+    "primary_category": "情感数据集、基准与评测",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
+  },
+  {
+    "title": "Omni-CLST: Error-aware Curriculum Learning with guided Selective chain-of-Thought for audio question answering",
+    "title_en": "Omni-CLST: Error-aware Curriculum Learning with guided Selective chain-of-Thought for audio question answering",
+    "title_zh": "Omni-CLST：面向音频问答的带引导选择性链式思维的错误感知课程学习",
+    "year": 2025,
+    "venue": "arXiv",
+    "authors": [
+      "Jinghua Zhao",
+      "Hang Su",
+      "Lichun Fan",
+      "Luo, Zhenbo",
+      "Hui Wang",
+      "Sun, Haoqin",
+      "Yong Qin"
+    ],
+    "doi": "10.48550/arxiv.2509.12275",
+    "dblp_key": "",
+    "paper_url": "http://arxiv.org/abs/2509.12275",
+    "pdf_url": "https://arxiv.org/pdf/2509.12275",
+    "source_url": "https://openalex.org/W4417079510",
+    "abstract_en": "With the rapid progress of large audio-language models (LALMs), audio question answering (AQA) has emerged as a challenging task requiring both fine-grained audio understanding and complex reasoning. While current methods mainly rely on constructing new datasets via captioning or reasoning traces, existing high-quality AQA data remains underutilized. To address this, we propose Omni-CLST, an error-aware Curriculum Learning framework with guided Selective Chain-of-Thought. The framework efficiently leverages existing high-quality dataset through two key strategies: an error-aware curriculum that organizes samples by difficulty, and a guided thought dropout mechanism that focuses reasoning on challenging cases. Experiments show that Omni-CLST achieves 73.80% on MMAU-mini and a new state of the art of 64.30% on MMAR, demonstrating robust generalization in multimodal audio-language understanding.",
+    "abstract_zh": "随着大型音频-语言模型（LALMs）的快速发展，音频问答（AQA）已经成为一项具有挑战性的任务，需要细粒度的音频理解和复杂的推理。尽管当前的方法主要依赖于通过生成描述或推理轨迹来构建新数据集，但现有的高质量AQA数据仍未被充分利用。为了解决这一问题，我们提出了Omni-CLST，一种具有引导选择性思维链的错误感知课程学习框架。该框架通过两种关键策略高效利用现有高质量数据集：一种错误感知课程，根据难度组织样本；一种引导思维丢弃机制，将推理集中在具有挑战性的案例上。实验表明，Omni-CLST...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 4,
+    "topics": [
+      "多模态与大语言模型"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5088716214，2026-11-27更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "panorama_29a2f2e190be_51a1b960766c6f69",
+    "global_record_id": "51a1b960766c6f69",
+    "scholar_id": "panorama_29a2f2e190be",
+    "scholar_name": "秦勇",
+    "scholar_ids": [
+      "panorama_29a2f2e190be"
+    ],
+    "scholar_names": [
+      "秦勇"
+    ],
+    "source_record_ids": [
+      "panorama_29a2f2e190be_51a1b960766c6f69"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "panorama_29a2f2e190be": {
+        "category_id": "emotion_benchmark",
+        "label": "情感数据集、基准与评测",
+        "scholar_name": "秦勇",
+        "secondary_tags": [
+          "多模态与大语言模型"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "秦勇：情感数据集、基准与评测"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "emotion_benchmark",
+    "primary_category": "情感数据集、基准与评测",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
   },
   {
     "title": "RA-CLAP: Relation-Augmented Emotional Speaking Style Contrastive Language-Audio Pretraining For Speech Retrieval",
@@ -503,8 +1252,8 @@
     "source_url": "https://openalex.org/W4412945335",
     "openalex_id": "https://openalex.org/W4412945335",
     "openalex_author_id": "https://openalex.org/A5088716214",
-    "cited_by_count": 39,
-    "abstract_en": "Social agents powered by large language models (LLMs) can simulate human social behaviors but fall short in handling complex social dialogues.Direct Preference Optimization (DPO) has proven effective in aligning LLM behavior with human preferences across various agent tasks.However, standard DPO focuses solely on individual turns, which limits its effectiveness in multi-turn social interactions.Several DPO-based multi-turn alignment methods with session-level data have shown potential in addressing this problem.While these methods consider multiple turns across entire sessions, they are often overly coarse-grained, introducing training noise, and lack robust theoretical support.To resolve these limitations, we propose Segment-Level Direct Preference Optimization (SDPO), which dynamically select key segments within interactions to optimize multi-turn agent behavior.SDPO minimizes training noise and is grounded in a rigorous theoretical framework.Evaluations on the SO-TOPIA benchmark demonstrate that SDPOtuned agents consistently outperform both existing DPO-based methods and proprietary LLMs like GPT-4o, underscoring SDPO's potential to advance the social intelligence of LLM-based agents.We release our code and data at this url.",
+    "cited_by_count": 42,
+    "abstract_en": "Social agents powered by large language models (LLMs) can simulate human social behaviors but fall short in handling complex social dialogues. Direct Preference Optimization (DPO) has proven effective in aligning LLM behavior with human preferences across various agent tasks. However, standard DPO focuses solely on individual turns, which limits its effectiveness in multi-turn social interactions. Several DPO-based multi-turn alignment methods with session-level data have shown potential in addressing this problem. While these methods consider multiple turns across entire sessions, they are often overly coarse-grained, introducing training noise, and lack robust theoretical support. To resolve these limitations, we propose Segment-Level Direct Preference Optimization (SDPO), which dynamically select key segments within interactions to optimize multi-turn agent behavior. SDPO minimizes training noise and is grounded in a rigorous theoretical framework. Evaluations on the SOTOPIA benchmark demonstrate that SDPO-tuned agents consistently outperform both existing DPO-based methods and proprietary LLMs like GPT-4o, underscoring SDPO’s potential to advance the social intelligence of LLM-based agents. We release our code and data at https://anonymous.4open.science/r/SDPO-CE8F .",
     "abstract_zh": "由大型语言模型 (LLM) 支持的社交智能体可以模拟人类社会行为，但在处理复杂的社交对话方面存在不足。直接偏好优化 (DPO) 已被证明可以有效地将 LLM 行为与人类在各种智能体任务中的偏好保持一致。然而，标准 DPO 仅关注个体轮次，这限制了其在多轮社交交互中的有效性。几种基于 DPO 的会话级数据多轮对齐方法已显示出解决此问题的潜力。虽然这些方法考虑了整个会话中的多次轮次，但它们往往过于过度粗粒度，引入训练噪声，并且缺乏可靠的理论支持。为了解决这些限制，我们提出了 Segment-Level Direct P...",
     "abstract_source": "openalex_verified",
     "topics": [
@@ -551,6 +1300,72 @@
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "category_id": "emotion_benchmark",
     "primary_category": "情感数据集、基准与评测"
+  },
+  {
+    "title": "TTA-Bench: A Comprehensive Benchmark for Evaluating Text-to-Audio Models",
+    "title_en": "TTA-Bench: A Comprehensive Benchmark for Evaluating Text-to-Audio Models",
+    "title_zh": "TTA-Bench：用于评估文本到音频模型的综合基准",
+    "year": 2025,
+    "venue": "AAAI Publications (The Association for the Advancement of Artificial Intelligence (AAAI))",
+    "authors": [
+      "Hui Wang",
+      "Cheng Liu",
+      "Junyang Chen",
+      "Liu, Haoze",
+      "Yuhang Jia",
+      "Shiwan Zhao",
+      "Jiaming Zhou",
+      "Haoqin Sun",
+      "Hui Bu",
+      "Yong Qin"
+    ],
+    "doi": "10.48550/arxiv.2509.02398",
+    "dblp_key": "",
+    "paper_url": "https://ojs.aaai.org/index.php/AAAI/article/view/40639",
+    "pdf_url": "https://arxiv.org/pdf/2509.02398",
+    "source_url": "https://openalex.org/W4416711600",
+    "abstract_en": "Text-to-Audio (TTA) generation has made rapid progress, but current evaluation methods remain narrow, focusing mainly on perceptual quality while overlooking robustness, generalization, and ethical concerns. We present TTA-Bench, a comprehensive benchmark for evaluating TTA models across functional performance, reliability, and social responsibility. It covers seven dimensions including accuracy, robustness, fairness, and toxicity, and includes 2,999 diverse prompts generated through automated and manual methods. We introduce a unified evaluation protocol that combines objective metrics with over 118,000 human annotations from both experts and general users. Ten state-of-the-art models are benchmarked under this framework, offering detailed insights into their strengths and limitations. TTA-Bench establishes a new standard for holistic and responsible evaluation of TTA systems. The dataset and evaluation tools are open-sourced at https://nku-hlt.github.io/tta-bench/.",
+    "abstract_zh": "文本到音频（TTA）生成取得了快速进展，但现有的评估方法仍然比较狭窄，主要关注感知质量，而忽视了鲁棒性、泛化能力和伦理问题。我们提出了 TTA-Bench，这是一个用于评估 TTA 模型在功能性能、可靠性和社会责任方面的综合基准。它涵盖了包括准确性、鲁棒性、公平性和毒性在内的七个维度，并包含通过自动和人工方法生成的 2,999 个多样化提示。我们引入了一个统一的评估协议，将客观指标与来自专家和普通用户的超过 118,000 条人工标注结合起来。在该框架下对十个最先进的模型进行了基准测试，提供了详细的...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 7,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5088716214，2026-11-27更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "panorama_29a2f2e190be_0ff9ac1c1ed4e92a",
+    "global_record_id": "0ff9ac1c1ed4e92a",
+    "scholar_id": "panorama_29a2f2e190be",
+    "scholar_name": "秦勇",
+    "scholar_ids": [
+      "panorama_29a2f2e190be"
+    ],
+    "scholar_names": [
+      "秦勇"
+    ],
+    "source_record_ids": [
+      "panorama_29a2f2e190be_0ff9ac1c1ed4e92a"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "panorama_29a2f2e190be": {
+        "category_id": "emotion_benchmark",
+        "label": "情感数据集、基准与评测",
+        "scholar_name": "秦勇",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "秦勇：情感数据集、基准与评测"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "emotion_benchmark",
+    "primary_category": "情感数据集、基准与评测",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
   },
   {
     "title": "Uncertainty-Aware Mean Opinion Score Prediction",

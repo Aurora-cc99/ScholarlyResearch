@@ -1,3 +1,68 @@
+@misc{panorama_29a2f2e190be_5987894656bd2a19,
+  title = {Mind the Gap: Data Rewriting for Stable off-Policy Supervised Fine-Tuning},
+  author = {Shiwan Zhao and Xuyang Zhao and Jiaming Zhou and Aobo Kong and Qicheng Li and Yong Qin},
+  year = {2026},
+  doi = {10.1109/icassp55912.2026.11464510},
+  url = {https://doi.org/10.1109/icassp55912.2026.11464510},
+  howpublished = {IEEE International Conference on Acoustics Speech and Signal Processing},
+  annotation = {中文辅助译名：注意空隙：稳定离策略监督微调的数据重写},
+  abstract = {Supervised fine-tuning (SFT) of large language models can be viewed as an off-policy learning problem, where expert demonstrations come from a fixed behavior policy while training aims to optimize a target policy. Importance sampling is the standard tool for correcting this distribution mismatch, but large policy gaps lead to high variance and training instability. Existing approaches mitigate this issue using KL penalties or clipping, which passively constrain updates rather than actively reducing the gap. We propose a simple yet effective data rewriting framework that proactively shrinks the policy gap by keeping correct solutions as on-policy data and rewriting incorrect ones with guided resolving, falling back to expert demonstrations only when needed. This aligns the training distribution with the target policy before optimization, reducing importance sampling variance and stabilizing off-policy fine-tuning. Experiments on five mathematical reasoning benchmarks demonstrate consistent and significant gains over both vanilla SFT and the state-of-the-art Dynamic Fine-Tuning (DFT) approach. Data and code are available at https://github.com/NKU-HLT/Off-Policy-SFT.},
+}
+
+@misc{panorama_29a2f2e190be_75b5c7f302c383c2,
+  title = {GLAD: Global-Local Aware Dynamic Mixture-of-Experts for Multi-Talker ASR},
+  author = {Yujie Guo and Jiaming Zhou and Yuhang Jia and Shiwan Zhao and Yong Qin},
+  year = {2026},
+  doi = {10.21437/interspeech.2026-1022},
+  url = {https://doi.org/10.21437/interspeech.2026-1022},
+  howpublished = {Interspeech (USB)},
+  annotation = {中文辅助译名：GLAD：面向多说话人语音识别的全球-本地感知动态专家混合模型},
+  abstract = {End-to-end multi-talker automatic speech recognition (MTASR) faces significant challenges in accurately transcribing overlapping speech. A critical bottleneck is that speaker-specific acoustic characteristics, which are essential for distinguishing overlapping speech, are often diluted in deep network layers. To address this, we propose the Global-Local Aware Dynamic Mixture-of-Experts (GLAD) architecture. GLAD introduces a novel routing mechanism that dynamically fuses speaker-aware global context with fine-grained local acoustic details to adaptively guide expert selection. Experiments on the LibriSpeechMix and CH109 datasets demonstrate that GLAD significantly outperforms existing Serialized Output Training (SOT)-based MTASR approaches, exhibiting exceptional robustness in challenging, high-overlap scenarios. To the best of our knowledge, this is the first work to apply a global-local fusion MoE strategy to MTASR.},
+}
+
+@misc{panorama_29a2f2e190be_725d62e4e2e273f8,
+  title = {LAMAR-Bench: Evaluating Long-Form and Multi-Audio Understanding and Reasoning},
+  author = {Hui Wang and Yunfei Chu and Xize Cheng and Yu Xi and Meng Gao and Qi Chen and Yifan Yang and Wenxiang Guo and Yong Qin and Jin Xu},
+  year = {2026},
+  doi = {10.5281/zenodo.22857937},
+  url = {https://doi.org/10.5281/zenodo.22857937},
+  howpublished = {Zenodo (CERN European Organization for Nuclear Research)},
+  annotation = {中文辅助译名：LAMAR-Bench：评估长篇及多音频理解与推理},
+  abstract = {Audio-language models increasingly process long recordings and multiple audio inputs, requiring fine-grained acoustic understanding, cross-audio reasoning, and decisions under goals and constraints. Existing benchmarks cover these requirements unevenly, while answer accuracy can obscure failures in evidence localization and decision reliability. We introduce LAMAR-Bench, a diagnostic benchmark with 1,597 questions across three capability families: fine-grained understanding, cross-audio relation reasoning, and decisions under goals and constraints. A shared-fact pipeline derives tasks with traceable supervision from podcast recordings. Across the dataset, input counts range from 1 to 19 audio clips per question, with total input duration reaching 59.9 minutes. The evaluation combines task-level metrics, textual reference baselines, and paired diagnostics of answer format, presentation order, and requested goals. Experiments with 14 audio-language and omni-modal systems reveal persistent limitations: the highest paralinguistic-analysis and acoustic-localization accuracies are only 51.09% and 54.38%, respectively, while audio difference analysis remains challenging. A matched answer-format diagnostic reveals substantial gaps between answer recognition and direct evidence localization. Among four hosted systems evaluated on paired goals, the best both-goal accuracy is 63.64%, indicating that correct selections do not consistently extend across different requirements for the same},
+}
+
+@misc{panorama_29a2f2e190be_96bc12331e9f632f,
+  title = {MECap-R1: Emotion-Aware Policy with Reinforcement Learning for Multimodal Emotion Captioning},
+  author = {Haoqin Sun and Chenyang Lyu and Xiangyu Kong and Shiwan Zhao and Jiaming Zhou and Hui Wang and Aobo Kong and Jinghua Zhao and Longyue Wang and Weihua Luo and Kaifu Zhang and Yong Qin},
+  year = {2026},
+  doi = {10.1109/icassp55912.2026.11462160},
+  url = {https://doi.org/10.1109/icassp55912.2026.11462160},
+  howpublished = {IEEE International Conference on Acoustics Speech and Signal Processing},
+  annotation = {中文辅助译名：MECap-R1：用于多模态情感描述的带情感感知的强化学习策略},
+  abstract = {Speech Emotion Captioning (SEC) has emerged as a notable research direction. The inherent complexity of emotional content in human speech makes it challenging for traditional discrete classification methods to provide an adequate representation. Consequently, utilizing natural language to describe speech emotions presents a novel avenue for more effectively capturing and expressing affect. In this paper, we propose MECap-R1, a pioneering emotion-aware policy with reinforcement learning for multimodal emotion captioning. By employing Group Relative Policy Optimization with emotion-aware reward (Emo-GRPO), the framework precisely captures the emotion and semantic features, thereby addressing the shortcomings of rigid rules in handling the dynamic and flexible nature of captions. Experimental results on the EmotionTalk dataset demonstrate that MECap-R1 performs well in generating emotion descriptions and achieves substantial gains in both accuracy and diversity.},
+}
+
+@misc{panorama_29a2f2e190be_2e9eaac13e2bd70f,
+  title = {UG-Bench: A Comprehensive Benchmark for Evaluating Large Audio-Language Models},
+  author = {Jiaming Zhou and Haoqin Sun and Hui Wang and Jinghua Zhao and Yuhang Jia and Shiyao Wang and Enzhi Wang and Shiwan Zhao and Yong Qin},
+  year = {2026},
+  doi = {10.21437/interspeech.2026-1517},
+  url = {https://doi.org/10.21437/interspeech.2026-1517},
+  howpublished = {Interspeech (USB)},
+  annotation = {中文辅助译名：UG-Bench：用于评估大型音频-语言模型的综合基准},
+  abstract = {Evaluating Large Audio-Language Models (LALMs) is challenging due to the diverse speech and audio tasks. Existing benchmarks often lack a unified framework, focusing either on understanding or generation. We introduce UG-Bench, a comprehensive benchmark systematically assessing LALMs across four competencies: speech perception, audio perception, speech generation, and spoken language understanding. Its decoupled design enables standardized comparisons and supports new tasks. Evaluating 11 LALMs and 5 specialized speech generation models, we find significant gaps in instruction following and generation quality, underscoring the need for better semantic understanding. UG-Bench offers a unified, scalable evaluation framework to advance LALM research.},
+}
+
+@misc{junlong_chen_bca1944782f125af,
+  title = {An exploration of deep learning for decision making: Methods, applications, and challenges},
+  author = {Xinxin Wang and Bingbing Zhang and Zeshui Xu and Yong Qin and C. L. Philip Chen},
+  year = {2025},
+  doi = {10.1016/j.eswa.2025.128406},
+  url = {https://doi.org/10.1016/j.eswa.2025.128406},
+  howpublished = {Expert Systems with Applications},
+  annotation = {中文辅助译名：深度学习在决策中的探索：方法、应用与挑战},
+}
+
 @misc{panorama_29a2f2e190be_ee3f57361fc61394,
   title = {Improving Zero-Shot Chinese-English Code-Switching ASR with kNN-CTC and Gated Monolingual Datastores},
   author = {Jiaming Zhou and Shiwan Zhao and Hui Wang and Tianhao Zhang and Haoqin Sun and Xuechen Wang and Yong Qin},
@@ -9,6 +74,17 @@
   abstract = {The kNN-CTC model has proven to be effective for monolingual automatic speech recognition (ASR). However, its direct application to multilingual scenarios like code-switching, presents challenges. Although there is potential for performance improvement, a kNN-CTC model utilizing a single bilingual datastore can inadvertently introduce undesirable noise from the alternative language. To address this, we propose a novel kNN-CTC-based code-switching ASR (CS-ASR) framework that employs dual monolingual datastores and a gated datastore selection mechanism to reduce noise interference. Our method selects the appropriate datastore for decoding each frame, ensuring the injection of language-specific information into the ASR process. We apply this framework to cutting-edge CTC-based models, developing an advanced CS-ASR system. Extensive experiments demonstrate the remarkable effectiveness of our gated datastore mechanism in enhancing the performance of zero-shot Chinese-English CS-ASR.},
 }
 
+@misc{panorama_29a2f2e190be_e5d934c0da2f11a0,
+  title = {Enhancing Multimodal Emotion Recognition through Multi-Granularity Cross-Modal Alignment},
+  author = {Xuechen Wang and Shiwan Zhao and Haoqin Sun and Hui Wang and Jiaming Zhou and Yong Qin},
+  year = {2025},
+  doi = {10.1109/icassp49660.2025.10889156},
+  url = {https://doi.org/10.1109/icassp49660.2025.10889156},
+  howpublished = {IEEE International Conference on Acoustics Speech and Signal Processing},
+  annotation = {中文辅助译名：通过多粒度跨模态对齐增强多模态情感识别},
+  abstract = {Multimodal emotion recognition (MER), leveraging speech and text, has emerged as a pivotal domain within human-computer interaction, demanding sophisticated methods for effective multimodal integration. The challenge of aligning features across these modalities is significant, with most existing approaches adopting a singular alignment strategy. Such a narrow focus not only limits model performance but also fails to address the complexity and ambiguity inherent in emotional expressions. In response, this paper introduces a Multi-Granularity Cross-Modal Alignment (MGCMA) framework, distinguished by its comprehensive approach encompassing distribution-based, instance-based, and token-based alignment modules. This framework enables a multi-level perception of emotional information across modalities. Our experiments on IEMOCAP demonstrate that our proposed method outperforms current state-of-the-art techniques.},
+}
+
 @misc{panorama_29a2f2e190be_bd0f654212552205,
   title = {Emotion-Preserving Prosody Anonymization Network for Voice Privacy Protection},
   author = {Jiabei He and Shiwan Zhao and Jiaming Zhou and Haoqin Sun and Hui Wang and Yong Qin},
@@ -18,6 +94,17 @@
   howpublished = {IEEE International Conference on Acoustics Speech and Signal Processing},
   annotation = {中文辅助译名：用于语音隐私保护的情感保留韵律匿名网络},
   abstract = {Balancing emotion preservation and privacy protection in voice anonymization presents a significant challenge, particularly due to the difficulty of effectively handling prosody, a key feature in speech. While preserving prosodic features in anonymized speech enhances emotional expression, it also increases the risk of leaking speaker information. To address this conflict, we propose a lightweight Emotion-Preserving Prosody Anonymization (EPPA) network, which extracts speaker-independent prosodic features to preserve speech emotion while converting them into another speaker’s style for anonymization. By combining EPPA with timbre cloning for anonymization while retaining speech content, we achieve a more balanced voice conversion. Evaluated using the Voice Privacy Challenge (VPC) 2024 metrics, our proposed EPPA, utilizing the closest center distance (CCD) anonymization strategy, demonstrates strong performance across emotional expression, content clarity, and privacy protection, achieving the highest ranking in both average and weighted ranks compared to the six baseline solutions.},
+}
+
+@misc{panorama_29a2f2e190be_4f0f66e7ca7613f7,
+  title = {Enhancing Emotion Recognition in Incomplete Data: A Novel Cross-Modal Alignment, Reconstruction, and Refinement Framework},
+  author = {Haoqin Sun and Shiwan Zhao and Shaokai Li and Xiangyu Kong and Xuechen Wang and Jiaming Zhou and Aobo Kong and Yong Chen and Wenjia Zeng and Yong Qin},
+  year = {2025},
+  doi = {10.1109/icassp49660.2025.10889485},
+  url = {https://doi.org/10.1109/icassp49660.2025.10889485},
+  howpublished = {IEEE International Conference on Acoustics Speech and Signal Processing},
+  annotation = {中文辅助译名：在不完整数据中增强情感识别：一种新颖的跨模态对齐、重建与精炼框架},
+  abstract = {Multimodal emotion recognition systems rely heavily on the full availability of modalities, suffering significant performance declines when modal data is incomplete. To tackle this issue, we present the Cross-Modal Alignment, Reconstruction, and Refinement (CM-ARR) framework, an innovative approach that sequentially engages in cross-modal alignment, reconstruction, and refinement phases to handle missing modalities and enhance emotion recognition. This framework utilizes unsupervised distribution-based contrastive learning to align heterogeneous modal distributions, reducing discrepancies and modeling semantic uncertainty effectively. The reconstruction phase applies normalizing flow models to transform these aligned distributions and recover missing modalities. The refinement phase employs supervised point-based contrastive learning to disrupt semantic correlations and accentuate emotional traits, thereby enriching the affective content of the reconstructed representations. Extensive experiments confirm the superior performance of CM-ARR. Notably, averaged across six scenarios of missing modalities, CM-ARR achieves absolute improvements of 2.11%/2.12% (WAR/UAR), and 1.71%/1.96% (WAR/UAR), respectively, on IEMOCAP and MSP-IMPROV datasets.},
 }
 
 @misc{panorama_29a2f2e190be_80a81f45e0e49990,
@@ -50,7 +137,18 @@
   url = {https://doi.org/10.18653/v1/2025.acl-long.614},
   howpublished = {Proceedings of the conference - Association for Computational Linguistics. Meeting},
   annotation = {中文辅助译名：ChildMandarin：针对 3-5 岁幼儿的综合普通话语音数据集},
-  abstract = {Automatic speech recognition (ASR) systems have advanced significantly with models like Whisper, Conformer, and self-supervised frameworks such as Wav2vec 2.0 and HuBERT.However, developing robust ASR models for young children's speech remains challenging due to differences in pronunciation, tone, and pace compared to adult speech.In this paper, we introduce a new Mandarin speech dataset focused on children aged 3 to 5, addressing the scarcity of resources in this area.The dataset comprises 41.25 hours of speech with carefully crafted manual transcriptions, collected from 397 speakers across various provinces in China, with balanced gender representation.We provide a comprehensive analysis of speaker demographics, speech duration distribution and geographic coverage.Additionally, we evaluate ASR performance on models trained from scratch, such as Conformer, as well as fine-tuned pre-trained models like Hu-BERT and Whisper, where fine-tuning demonstrates significant performance improvements.Furthermore, we assess speaker verification (SV) on our dataset, showing that, despite the challenges posed by the unique vocal characteristics of young children, the dataset effectively supports both ASR and SV tasks.This dataset is a valuable contribution to Mandarin child speech research.The dataset is now open-source and freely available for all academic purposes on https://github.com/ flageval-baai/ChildMandarin.},
+  abstract = {Automatic speech recognition (ASR) systems have advanced significantly with models like Whisper, Conformer, and self-supervised frameworks such as Wav2vec 2.0 and HuBERT. However, developing robust ASR models for young children’s speech remains challenging due to differences in pronunciation, tone, and pace compared to adult speech. In this paper, we introduce a new Mandarin speech dataset focused on children aged 3 to 5, addressing the scarcity of resources in this area. The dataset comprises 41.25 hours of speech with carefully crafted manual transcriptions, collected from 397 speakers across various provinces in China, with balanced gender representation. We provide a comprehensive analysis of speaker demographics, speech duration distribution and geographic coverage. Additionally, we evaluate ASR performance on models trained from scratch, such as Conformer, as well as fine-tuned pre-trained models like HuBERT and Whisper, where fine-tuning demonstrates significant performance improvements. Furthermore, we assess speaker verification (SV) on our dataset, showing that, despite the challenges posed by the unique vocal characteristics of young children, the dataset effectively supports both ASR and SV tasks. This dataset is a valuable contribution to Mandarin child speech research and holds potential for applications in educational technology and child-computer interaction. It will be open-source and freely available for all academic purposes.},
+}
+
+@misc{panorama_29a2f2e190be_2a640f668b3e21fc,
+  title = {CS-Dialogue: A 104-Hour Dataset of Spontaneous Mandarin-English Code-Switching Dialogues for Speech Recognition},
+  author = {Jiaming Zhou and Yujie Guo and Shiwan Zhao and Haoqin Sun and Hui Wang and Jie Ying He and Aobo Kong and Shiyao Wang and Xi Yang and Yequan Wang and Yonghua Lin and Yong Qin},
+  year = {2025},
+  doi = {10.48550/arxiv.2502.18913},
+  url = {http://arxiv.org/abs/2502.18913},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：CS-Dialogue：104 小时的自发中英混合对话数据集用于语音识别},
+  abstract = {Code-switching (CS), the alternation between two or more languages within a single conversation, presents significant challenges for automatic speech recognition (ASR) systems. Existing Mandarin-English code-switching datasets often suffer from limitations in size, spontaneity, and the lack of full-length dialogue recordings with transcriptions, hindering the development of robust ASR models for real-world conversational scenarios. This paper introduces CS-Dialogue, a novel large-scale Mandarin-English code-switching speech dataset comprising 104 hours of spontaneous conversations from 200 speakers. Unlike previous datasets, CS-Dialogue provides full-length dialogue recordings with complete transcriptions, capturing naturalistic code-switching patterns in continuous speech. We describe the data collection and annotation processes, present detailed statistics of the dataset, and establish benchmark ASR performance using state-of-the-art models. Our experiments, using Transformer, Conformer, and Branchformer, demonstrate the challenges of code-switching ASR, and show that existing pre-trained models such as Whisper still have the space to improve. The CS-Dialogue dataset will be made freely available for all academic purposes.},
 }
 
 @misc{panorama_29a2f2e190be_d2d17deb71ec40ee,
@@ -62,6 +160,28 @@
   howpublished = {IEEE International Conference on Acoustics Speech and Signal Processing},
   annotation = {中文辅助译名：M2R-Whisper：用于增强 Whisper 的多阶段和多尺度检索增强},
   abstract = {State-of-the-art models like OpenAI’s Whisper exhibit strong performance in multilingual automatic speech recognition (ASR), but they still face challenges in accurately recognizing diverse subdialects. In this paper, we propose M2R-Whisper, a novel multi-stage and multi-scale retrieval augmentation approach designed to enhance ASR performance in low-resource settings. Building on the principles of in-context learning (ICL) and retrieval-augmented techniques, our method employs sentence-level ICL in the pre-processing stage to harness contextual information, while integrating token-level k-Nearest Neighbors (kNN) retrieval as a post-processing step to further refine the final output distribution. By synergistically combining sentence-level and token-level retrieval strategies, M2R-Whisper effectively mitigates various types of recognition errors. Experiments conducted on Mandarin and subdialect datasets, including AISHELL-1 and KeSpeech, demonstrate substantial improvements in ASR accuracy, all achieved without any parameter updates.},
+}
+
+@misc{panorama_29a2f2e190be_445bd6fa6c127bc3,
+  title = {MusicEval: A Generative Music Dataset with Expert Ratings for Automatic Text-to-Music Evaluation},
+  author = {Cheng Liu and Hui Wang and Jinghua Zhao and Shiwan Zhao and Hui Bu and Xin Xu and Jiaming Zhou and Haoqin Sun and Yong Qin},
+  year = {2025},
+  doi = {10.1109/icassp49660.2025.10890307},
+  url = {https://doi.org/10.1109/icassp49660.2025.10890307},
+  howpublished = {IEEE International Conference on Acoustics Speech and Signal Processing},
+  annotation = {中文辅助译名：MusicEval：带专家评分的生成音乐数据集，用于自动文本到音乐评估},
+  abstract = {The technology for generating music from textual descriptions has seen rapid advancements. However, evaluating text-to-music (TTM) systems remains a significant challenge, primarily due to the difficulty of balancing performance and cost with existing objective and subjective evaluation methods. In this paper, we propose an automatic assessment task for TTM models to align with human perception. To address the TTM evaluation challenges posed by the professional requirements of music evaluation and the complexity of the relationship between text and music, we collect MusicEval, the first generative music assessment dataset. This dataset contains 2,748 music clips generated by 31 advanced and widely used models in response to 384 text prompts, along with 13,740 ratings from 14 music experts. Furthermore, we design a CLAP-based assessment model built on this dataset, and our experimental results validate the feasibility of the proposed task, providing a valuable reference for future development in TTM evaluation. The dataset is available at https://www.aishelltech.com/AISHELL_7A.},
+}
+
+@misc{panorama_29a2f2e190be_51a1b960766c6f69,
+  title = {Omni-CLST: Error-aware Curriculum Learning with guided Selective chain-of-Thought for audio question answering},
+  author = {Jinghua Zhao and Hang Su and Lichun Fan and Luo, Zhenbo and Hui Wang and Sun, Haoqin and Yong Qin},
+  year = {2025},
+  doi = {10.48550/arxiv.2509.12275},
+  url = {http://arxiv.org/abs/2509.12275},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：Omni-CLST：面向音频问答的带引导选择性链式思维的错误感知课程学习},
+  abstract = {With the rapid progress of large audio-language models (LALMs), audio question answering (AQA) has emerged as a challenging task requiring both fine-grained audio understanding and complex reasoning. While current methods mainly rely on constructing new datasets via captioning or reasoning traces, existing high-quality AQA data remains underutilized. To address this, we propose Omni-CLST, an error-aware Curriculum Learning framework with guided Selective Chain-of-Thought. The framework efficiently leverages existing high-quality dataset through two key strategies: an error-aware curriculum that organizes samples by difficulty, and a guided thought dropout mechanism that focuses reasoning on challenging cases. Experiments show that Omni-CLST achieves 73.80% on MMAU-mini and a new state of the art of 64.30% on MMAR, demonstrating robust generalization in multimodal audio-language understanding.},
 }
 
 @misc{panorama_29a2f2e190be_ae205abc8b86bc69,
@@ -83,7 +203,18 @@
   url = {https://doi.org/10.18653/v1/2025.acl-long.607},
   howpublished = {Proceedings of the conference - Association for Computational Linguistics. Meeting},
   annotation = {中文辅助译名：SDPO：社交代理的细分级别直接偏好优化},
-  abstract = {Social agents powered by large language models (LLMs) can simulate human social behaviors but fall short in handling complex social dialogues.Direct Preference Optimization (DPO) has proven effective in aligning LLM behavior with human preferences across various agent tasks.However, standard DPO focuses solely on individual turns, which limits its effectiveness in multi-turn social interactions.Several DPO-based multi-turn alignment methods with session-level data have shown potential in addressing this problem.While these methods consider multiple turns across entire sessions, they are often overly coarse-grained, introducing training noise, and lack robust theoretical support.To resolve these limitations, we propose Segment-Level Direct Preference Optimization (SDPO), which dynamically select key segments within interactions to optimize multi-turn agent behavior.SDPO minimizes training noise and is grounded in a rigorous theoretical framework.Evaluations on the SO-TOPIA benchmark demonstrate that SDPOtuned agents consistently outperform both existing DPO-based methods and proprietary LLMs like GPT-4o, underscoring SDPO's potential to advance the social intelligence of LLM-based agents.We release our code and data at this url.},
+  abstract = {Social agents powered by large language models (LLMs) can simulate human social behaviors but fall short in handling complex social dialogues. Direct Preference Optimization (DPO) has proven effective in aligning LLM behavior with human preferences across various agent tasks. However, standard DPO focuses solely on individual turns, which limits its effectiveness in multi-turn social interactions. Several DPO-based multi-turn alignment methods with session-level data have shown potential in addressing this problem. While these methods consider multiple turns across entire sessions, they are often overly coarse-grained, introducing training noise, and lack robust theoretical support. To resolve these limitations, we propose Segment-Level Direct Preference Optimization (SDPO), which dynamically select key segments within interactions to optimize multi-turn agent behavior. SDPO minimizes training noise and is grounded in a rigorous theoretical framework. Evaluations on the SOTOPIA benchmark demonstrate that SDPO-tuned agents consistently outperform both existing DPO-based methods and proprietary LLMs like GPT-4o, underscoring SDPO’s potential to advance the social intelligence of LLM-based agents. We release our code and data at https://anonymous.4open.science/r/SDPO-CE8F .},
+}
+
+@misc{panorama_29a2f2e190be_0ff9ac1c1ed4e92a,
+  title = {TTA-Bench: A Comprehensive Benchmark for Evaluating Text-to-Audio Models},
+  author = {Hui Wang and Cheng Liu and Junyang Chen and Liu, Haoze and Yuhang Jia and Shiwan Zhao and Jiaming Zhou and Haoqin Sun and Hui Bu and Yong Qin},
+  year = {2025},
+  doi = {10.48550/arxiv.2509.02398},
+  url = {https://ojs.aaai.org/index.php/AAAI/article/view/40639},
+  howpublished = {AAAI Publications (The Association for the Advancement of Artificial Intelligence (AAAI))},
+  annotation = {中文辅助译名：TTA-Bench：用于评估文本到音频模型的综合基准},
+  abstract = {Text-to-Audio (TTA) generation has made rapid progress, but current evaluation methods remain narrow, focusing mainly on perceptual quality while overlooking robustness, generalization, and ethical concerns. We present TTA-Bench, a comprehensive benchmark for evaluating TTA models across functional performance, reliability, and social responsibility. It covers seven dimensions including accuracy, robustness, fairness, and toxicity, and includes 2,999 diverse prompts generated through automated and manual methods. We introduce a unified evaluation protocol that combines objective metrics with over 118,000 human annotations from both experts and general users. Ten state-of-the-art models are benchmarked under this framework, offering detailed insights into their strengths and limitations. TTA-Bench establishes a new standard for holistic and responsible evaluation of TTA systems. The dataset and evaluation tools are open-sourced at https://nku-hlt.github.io/tta-bench/.},
 }
 
 @misc{panorama_29a2f2e190be_9af1b5b1f770027e,

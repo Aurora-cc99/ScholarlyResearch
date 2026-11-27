@@ -80,7 +80,18 @@
   url = {https://doi.org/10.21437/interspeech.2026-2414},
   howpublished = {Interspeech (USB)},
   annotation = {中文辅助译名：通过迭代实现差异化：增强零样本 TTS 评估的辨别力和可靠性},
-  abstract = {Reliable evaluation of modern zero-shot text-to-speech (TTS) models remains challenging.Subjective tests are expensive and difficult to reproduce, while objective metrics often saturate, and therefore fail to distinguish state-of-the-art systems.To address this, we propose Iterate to Differentiate (I2D), an evaluation framework that recursively synthesizes speech using each model's previously synthesized outputs as subsequent references.Stronger models tend to preserve intelligibility, speaker identity, and perceptual quality over more iterations, whereas weaker systems degrade faster as reference quality and text-audio consistency deteriorate.I2D exploits this differential degradation to amplify performance gaps and reveal robustness.By aggregating objective metrics across iterations, I2D improves metric discriminability and alignment with human judgments, increasing system-level SRCC from 0.118 to 0.464 for UTMOSv2.Experiments on 11 models across Chinese, English, and emotion datasets demonstrate that I2D enables more reliable automated evaluation for zero-shot TTS.Project page:},
+  abstract = {Reliable evaluation of modern zero-shot text-to-speech (TTS) models remains challenging. Subjective tests are expensive and difficult to reproduce, while objective metrics often saturate, and therefore fail to distinguish state-of-the-art systems. To address this, we propose Iterate to Differentiate (I2D), an evaluation framework that recursively synthesizes speech using each model’s previously synthesized outputs as subsequent references. Stronger models tend to preserve intelligibility, speaker identity, and perceptual quality over more iterations, whereas weaker systems degrade faster as reference quality and text-audio consistency deteriorate. I2D exploits this differential degradation to amplify performance gaps and reveal robustness. By aggregating objective metrics across iterations, I2D improves metric discriminability and alignment with human judgments, increasing system-level SRCC from 0.118 to 0.464 for UTMOSv2. Experiments on 11 models across Chinese, English, and emotion datasets demonstrate that I2D enables more reliable automated evaluation for zero-shot TTS. Project page: https://ssf-1103.github.io/I2D-Bench/.},
+}
+
+@misc{panorama_117e02335c9b_1519d0a48ec6d5af,
+  title = {Rethinking Post-Training for Expressive Zero-Shot Text-to-Speech},
+  author = {Jingbin Hu and Xinfa Zhu and Hao Wang and Wenjie Tian and Kangxiang Xia and Hangrui Hu and Kexin Huang and Jin Xu and Liumeng Xue and Lei Xie},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.19787},
+  url = {https://arxiv.org/abs/2611.19787},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：重新思考用于零样本文本到语音的表达性后训练},
+  abstract = {Zero-shot voice cloning typically emphasizes preserving the timbre and prosodic characteristics of a reference speaker. However, in real-world use, speech should adapt its delivery to the target text rather than remain tied to a fixed speaking style. In this work, we formulate this problem as text-adaptive prosody synthesis for zero-shot voice cloning and study how post-training can endow a cloning model with this capability. We develop a three-stage framework. First, Direct Preference Optimization (DPO) provides a cold start by aligning the model with text-appropriate expressive speech. Second, Group Sequence Policy Optimization (GSPO) jointly optimizes prosodic expressiveness, acoustic quality, intelligibility, and speaker similarity. Finally, context-conditioned On-Policy Self-Distillation (OPSD) enables self-improvement by transferring expressive behavior from strong-reference to weak-reference conditions. On Qwen3-TTS, our framework improves Emotion from 18.5 to 81.2 and Paralinguistics from 38.4 to 73.9. Extensive ablations validate the role of each stage.},
 }
 
 @misc{panorama_117e02335c9b_f00740254465b311,
@@ -350,7 +361,7 @@
   year = {2025},
   doi = {10.48550/arxiv.2503.08638},
   url = {http://arxiv.org/abs/2503.08638},
-  howpublished = {arXiv (Cornell University)},
+  howpublished = {ICLR},
   annotation = {中文辅助译名：YuE：扩展长格式音乐生成的开放基础模型},
   abstract = {We tackle the task of long-form music generation--particularly the challenging \textbflyrics-to-song problem--by introducing YuE, a family of open foundation models based on the LLaMA2 architecture. Specifically, YuE scales to trillions of tokens and generates up to five minutes of music while maintaining lyrical alignment, coherent musical structure, and engaging vocal melodies with appropriate accompaniment. It achieves this through (1) track-decoupled next-token prediction to overcome dense mixture signals, (2) structural progressive conditioning for long-context lyrical alignment, and (3) a multitask, multiphase pre-training recipe to converge and generalize. In addition, we redesign the in-context learning technique for music generation, enabling versatile style transfer (e.g., converting Japanese city pop into an English rap while preserving the original accompaniment) and bidirectional generation. Through extensive evaluation, we demonstrate that YuE matches or even surpasses some of the proprietary systems in musicality and vocal agility. In addition, fine-tuning YuE enables additional controls and enhanced support for tail languages. Furthermore, beyond generation, we show that YuE's learned representations can perform well on music understanding tasks, where the results of YuE match or exceed state-of-the-art methods on the MARBLE benchmark. Keywords: lyrics2song, song generation, long-form, foundation model, music generation},
 }

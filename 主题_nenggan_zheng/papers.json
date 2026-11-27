@@ -22,7 +22,7 @@
     "abstract_en": "Self-evolving agents convert interaction feedback into persistent artifacts, such as memories or skills, which in turn guide subsequent decisions. As these artifacts are iteratively updated throughout an experience stream, the capabilities they support may evolve. Consequently, endpoint performance alone offers an incomplete view of self-evolution. Process-level evaluation is therefore essential to identify when a target capability emerges and whether later updates strengthen, preserve, or weaken it. Motivated by this, we propose \\textsc{EvoPathBench}, a benchmark that tracks individual capabilities during artifact-level self-evolution. EvoPathBench fixes the base model, tools, freezes evolving artifacts at successive checkpoints, and evaluates the target capability on held-out episodes. This benchmark evaluates agent self-evolution using public trading data and calibrated trajectories. It tests three capabilities: generalization to unseen tasks, retention after unrelated learning, and rule adaptation to new evidence. Experimental results show that gains on similar unseen tasks often weaken under distribution shift, retention losses are concentrated in a minority of evolution paths, and no method achieves reliable rule adaptation. Moreover, while self-evolution enables agents to generate candidate artifacts with substantial held-out gains, the selected updates consistently fall short of realizing this potential. Together, these findings establish capability-level process evaluation as a foundation for analyzing self-evolution, identifying candidate evaluation and selection as key targets for improvement.",
     "abstract_zh": "自我进化代理将交互反馈转化为持久的工件，例如记忆或技能，从而指导后续决策。随着这些工件在整个体验流中迭代更新，它们支持的功能可能会不断发展。因此，端点性能本身无法提供自我进化的完整视图。因此，过程级评估对于确定目标能力何时出现以及后续更新是否加强、保留或削弱它至关重要。受此启发，我们提出了 \\textsc{EvoPathBench}，这是一个在工件级自我进化过程中跟踪个体能力的基准。 EvoPathBench 修复了基本模型、工具，在连续检查点冻结不断演变的工件，并评估...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 9,
+    "cited_by_count": 10,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（16/5702）",
     "status": "预印本（arXiv/CoRR）",
@@ -67,7 +67,7 @@
     "title_en": "Regularized Offline Policy Optimization with Posterior Hybrid Bayesian Belief",
     "title_zh": "后验混合贝叶斯信念的正则化离线策略优化",
     "year": 2026,
-    "venue": "CoRR",
+    "venue": "International Conference on Machine Learning",
     "authors": [
       "Nenggan Zheng",
       "Pengfei Wang",
@@ -86,7 +86,7 @@
       "强化学习与决策优化"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（16/5702）",
-    "status": "预印本（arXiv/CoRR）",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
     "record_id": "nenggan_zheng_24f57e326b0928c8",
     "global_record_id": "24f57e326b0928c8",
@@ -660,13 +660,16 @@
     "doi": "10.48550/ARXIV.2607.26643",
     "dblp_key": "journals/corr/abs-2607-26643",
     "paper_url": "https://doi.org/10.48550/ARXIV.2607.26643",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2607.26643",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2607-26643",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Enabling large language model (LLM) agents to accumulate and reuse experience from past interactions remains a central challenge in real-world applications. A promising solution is to treat skills as trainable states and optimize them in the same way as model parameters in neural network training. However, data-driven skill optimization is prone to overfitting to the limited trajectories collected from real environments. Overexploiting these trajectories overfits the current batch, while unconstrained exploration causes regression on previously solved cases. This tension motivates a constrained search view of skill self-evolution, governed by an exploration--exploitation trade-off. We propose SkillBoost, a three-stage framework that mitigates both risks: structured exploitation localizes observed failures to editable skill components, prior-guided exploration draws on prior knowledge in the LLM to generate diverse repair candidates, and verified acceptance commits a candidate only when it improves performance within a regression bound. Experiments across 23 model--benchmark configurations show that SkillBoost achieves state-of-the-art performance while mitigating overfitting, outperforming both human-crafted and LLM-generated skills. Notably, it matches or even surpasses the performance gains typically achieved through post-training. Furthermore, transfer experiments further show that optimized skills can be reused by other agents on similar tasks. The code is available at https://github.com/HQ-Lin/SkillBoost",
+    "abstract_zh": "使大型语言模型（LLM）智能体能够积累并重复利用过去交互中的经验，仍然是现实应用中的核心挑战。一个有前景的解决方案是将技能视为可训练状态，并像神经网络训练中的模型参数一样进行优化。然而，基于数据的技能优化容易对来自真实环境的有限轨迹进行过度拟合。过度利用这些轨迹会使当前批次超拟合，而无约束的探索则会导致对已解决案例的回归。这种张力促使了一种受限的技能自我演化搜索视角，由探索与利用权衡所支配。我们提出了SkillBoost，一个三阶段框架，用于缓解......",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "脑电基础大模型",
+      "多模态与大语言模型"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（16/5702）",
     "status": "预印本（arXiv/CoRR）",
     "source_kind": "dblp_sparql_verified",
@@ -683,8 +686,12 @@
     "source_record_ids": [
       "nenggan_zheng_a8a0d3c21fe4a854"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_b4e9a35bc16c"
+    ],
+    "code_urls": [
+      "https://github.com/HQ-Lin/SkillBoost"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -700,7 +707,7 @@
     "primary_categories_by_scholar": [
       "郑能干：通用模式识别、临床脑科学与跨领域应用"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_ml_biomed",
     "primary_category": "通用模式识别、临床脑科学与跨领域应用"
@@ -1325,7 +1332,7 @@
     "abstract_en": "Emerging demand in soft bioelectronic systems poses critical challenges in stiffness control and end-to-end connections due to the huge modulus difference in various components. Here, a bidirectional electrical interface of hydrogel and metal electrodes to bridge soft skin/tissue and data collection circuits is enabled by coordination interactions. The dual-mode chelation including internal chelation and surface chelation effectively configures the cross-linking structure of hydrogel, as well as enhances the binding interface of metal–hydrogel complex surfaces. Internally, strong chelation competes with esterification, yielding tissue-like softness of hydrogel with an ultra-low modulus of ∼339.9 Pa. Externally, the hydrogel passivates the combined metal surfaces, promoting the formation of interlocked structures between metal oxide nanoislands, achieving a high binding strength of ∼1.95 MPa without compromising electrical conductivity. The stable electrical interconnections via hybrid interfacial bonding enable high signal-to-noise ratio signal recordings from the skin, neural surfaces and brain, maintaining reliable performance, even under mechanical disturbances. This work provides an effective strategy for achieving mechanically and electrically robust hybrid bioelectronic interfaces, advancing their applications in capturing both in vitro and in vivo electrical signals.",
     "abstract_zh": "由于各种组件的巨大模量差异，软生物电子系统的新兴需求对刚度控制和端到端连接提出了严峻的挑战。在这里，通过协调相互作用实现了水凝胶和金属电极的双向电接口，以桥接软皮肤/组织和数据收集电路。内部螯合和表面螯合的双模式螯合有效地配置了水凝胶的交联结构，并增强了金属-水凝胶复合物表面的结合界面。在内部，强螯合作用与酯化竞争，产生组织般柔软的水凝胶，具有~339.9 Pa的超低模量。在外部，水凝胶钝化了...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 14,
+    "cited_by_count": 15,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5040143894）",
     "status": "已索引出版记录",
