@@ -4,7 +4,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2606.19352},
   url = {https://doi.org/10.48550/ARXIV.2606.19352},
-  howpublished = {CoRR},
+  howpublished = {ACL (1)},
   annotation = {中文辅助译名：大规模手语数据集：对资源、基准和注释标准的综合调查},
   abstract = {Sign languages are expressive visual languages used by Deaf and Hard-of-Hearing (DHH) communities.Despite substantial progress in sign-language recognition, translation, and production, advances remain constrained by fragmented datasets, inconsistent annotations, and limited linguistic coverage.Existing benchmarks often fail to reflect real-world communication needs, and systematic analyses of these limitations remain limited.In this survey, we present a comprehensive index of sign-language datasets, covering 120 resources across 35 sign languages.We analyze key challenges such as modality imbalance, annotation granularity, and signer bias, and outline considerations for future dataset design.We also introduce a 24-field Sign-Language Datasheet and release a public GitHub repository 1 to support standardized documentation and reproducible evaluation.Overall, our work provides a unified and practical foundation for developing inclusive, robust, and scalable sign-language technologies in real-world applications.},
 }
@@ -47,7 +47,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2601.05724},
   url = {https://doi.org/10.48550/ARXIV.2601.05724},
-  howpublished = {CoRR},
+  howpublished = {ICLR},
   annotation = {中文辅助译名：通过无损分层推测解码克服联合难点},
   abstract = {Verification is a key bottleneck in improving inference speed while maintaining distribution fidelity in Speculative Decoding. Recent work has shown that sequence-level verification leads to a higher number of accepted tokens compared to token-wise verification. However, existing solutions often rely on surrogate approximations or are constrained by partial information, struggling with joint intractability. In this work, we propose Hierarchical Speculative Decoding (HSD), a provably lossless verification method that significantly boosts the expected number of accepted tokens and overcomes joint intractability by balancing excess and deficient probability mass across accessible branches. Our extensive large-scale experiments demonstrate that HSD yields consistent improvements in acceptance rates across diverse model families and benchmarks. Moreover, its strong explainability and generality make it readily integrable into a wide range of speculative decoding frameworks. Notably, integrating HSD into EAGLE-3 yields over a 12% performance gain, establishing state-of-the-art decoding efficiency without compromising distribution fidelity. Code is available at https://github.com/ZhouYuxuanYX/Hierarchical-Speculative-Decoding.},
 }
@@ -107,6 +107,17 @@
   abstract = {AI-generated videos (AIGVs) have achieved unprecedented photorealism, posing severe threats to digital forensics. Existing AIGV detectors focus mainly on localized artifacts or short-term temporal inconsistencies, thus often fail to capture the underlying generative logic governing global temporal evolution, limiting AIGV detection performance. In this paper, we identify a distinctive fingerprint in AIGVs, termed anomalous temporal self-similarity (ATSS). Unlike real videos that exhibit stochastic natural dynamics, AIGVs follow deterministic anchor-driven trajectories (e.g., text or image prompts), inducing unnaturally repetitive correlations across visual and semantic domains. To exploit this, we propose the ATSS method, a multimodal detection framework that exploits this insight via a triple-similarity representation and a cross-attentive fusion mechanism. Specifically, ATSS reconstructs semantic trajectories by leveraging frame-wise descriptions to construct visual, textual, and cross-modal similarity matrices, which jointly quantify the inherent temporal anomalies. These matrices are encoded by dedicated Transformer encoders and integrated via a bidirectional cross-attentive fusion module to effectively model intra- and inter-modal dynamics. Extensive experiments on four large-scale benchmarks, including GenVideo, EvalCrafter, VideoPhy, and VidProM, demonstrate that ATSS significantly outperforms state-of-the-art methods in terms of AP, AUC, and ACC metrics, exhibiting su},
 }
 
+@misc{zebang_cheng_f6ea1890689d8bd7,
+  title = {CARES: A Clinically Anchored Residual Evidence System for Multimodal Depression Assessment in Older Adults},
+  author = {Yunfei Luo and Zebang Cheng and Fei Ma and Yaru Cao and Laizhong Cui and Qi Chuan Tian and Jianwu Dang},
+  year = {2026},
+  doi = {10.1145/3767308.3836619},
+  url = {https://doi.org/10.1145/3767308.3836619},
+  howpublished = {ACM International Conference on Multimedia (ACM MM)},
+  annotation = {中文辅助译名：CARES：用于老年人多模式抑郁评估的临床锚定残留证据系统},
+  abstract = {Automating depression screening and severity assessment in older adults is difficult because behavioral cues overlap with aging, chronic illness, medication effects, and motor decline. Although speech, facial expression, personality, and gait provide useful evidence, they are less clinically specific than interview semantics and should refine rather than determine decisions. We formulate this asymmetry as decision authority : primary evidence establishes severity, whereas auxiliary evidence only revises it. We propose CARES, a Clinically Anchored Residual Evidence System for older-adult multimodal depression assessment. CARES builds an anchor from structured interview transcripts and symptom abstractions; audio, visual, personality, and gait signals can adjust it only through uncertainty-gated, globally scaled corrections. A monotonic ternary checkpoint jointly predicts class labels and PHQ score, with binary decisions obtained by collapsing non-zero severity classes. On the MPDD-Elderly A-V+P and A-V-G+P sub-tracks, CARES achieves mean composite Scores of 82.00\pm4.67 and 82.04\pm4.64 over three random seeds, outperforming the official baseline and adapted multimodal fusion models. Reliable multimodal assessment therefore requires controlling the authority of behaviorally confounded auxiliary evidence.},
+}
+
 @misc{zheng_lian_6028e208c2ac,
   title = {Emotion-LLaMAv2 and MMEVerse: A New Framework and Benchmark for Multimodal Emotion Understanding},
   author = {Xiaojiang Peng and Jingyi Chen and Zebang Cheng and Bao Peng and Fengyi Wu and Yifei Dong and Shuyuan Tu and Qiyu Hu and Huiting Huang and Yuxiang Lin and Jun-Yan He and Kai Wang and Zheng Lian and Zhi-Qi Cheng},
@@ -116,6 +127,17 @@
   howpublished = {arXiv (Cornell University)},
   annotation = {中文辅助译名：Emotion-LLaMAv2 和 MMEVerse：多模态情感理解的新框架和基准},
   abstract = {Understanding human emotions from multimodal signals poses a significant challenge in affective computing and human-robot interaction. While multimodal large language models (MLLMs) have excelled in general vision-language tasks, their capabilities in emotional reasoning remain limited. The field currently suffers from a scarcity of large-scale datasets with high-quality, descriptive emotion annotations and lacks standardized benchmarks for evaluation. Our preliminary framework, Emotion-LLaMA, pioneered instruction-tuned multimodal learning for emotion reasoning but was restricted by explicit face detectors, implicit fusion strategies, and low-quality training data with limited scale. To address these limitations, we present Emotion-LLaMAv2 and the MMEVerse benchmark, establishing an end-to-end pipeline together with a standardized evaluation setting for emotion recognition and reasoning. Emotion-LLaMAv2 introduces three key advances. First, an end-to-end multiview encoder eliminates external face detection and captures nuanced emotional cues via richer spatial and temporal multiview tokens. Second, a Conv Attention pre-fusion module is designed to enable simultaneous local and global multimodal feature interactions external to the LLM backbone. Third, a perception-to-cognition curriculum instruction tuning scheme within the LLaMA2 backbone unifies emotion recognition and free-form emotion reasoning. To support large-scale training and reproducible evaluation, MMEVerse aggreg},
+}
+
+@misc{zheng_lian_3a9a346851fd,
+  title = {EmoTrans: A Benchmark for Understanding, Reasoning, and Predicting Emotion Transitions in Multimodal LLMs},
+  author = {He Hu and Tengjin Weng and Zebang Cheng and Yu Wang and Jiachen Luo and Björn W. Schuller and Zheng Lian and Laizhong Cui},
+  year = {2026},
+  doi = {10.48550/ARXIV.2604.23348},
+  url = {https://doi.org/10.48550/ARXIV.2604.23348},
+  howpublished = {arXiv preprint},
+  annotation = {中文辅助译名：EmoTrans：多模态大语言模型中理解、推理和预测情绪转变的基准},
+  abstract = {Recent multimodal large language models (MLLMs) have shown strong capabilities in perception, reasoning, and generation, and are increasingly used in applications such as social robots and human-computer interaction, where understanding human emotions is essential. However, existing benchmarks mainly formulate emotion understanding as a static recognition problem, leaving it largely unclear whether current MLLMs can understand emotion as a dynamic process that evolves, shifts between states, and unfolds across diverse social contexts. To bridge this gap, we present EmoTrans, a benchmark for evaluating emotion dynamics understanding in multimodal videos. EmoTrans contains 1,000 carefully collected and manually annotated video clips, covering 12 real-world scenarios, and further provides over 3,000 task-specific question-answer (QA) pairs for fine-grained evaluation. The benchmark introduces four tasks, namely Emotion Change Detection (ECD), Emotion State Identification (ESI), Emotion Transition Reasoning (ETR), and Next Emotion Prediction (NEP), forming a progressive evaluation framework from coarse-grained detection to deeper reasoning and prediction. We conduct a comprehensive evaluation of 18 state-of-the-art MLLMs on EmoTrans and obtain two main findings. First, although current MLLMs show relatively stronger performance on coarse-grained emotion change detection, they still struggle with fine-grained emotion dynamics modeling. Second, socially complex settings, especially},
 }
 
 @misc{zhi_qi_cheng_f844a8ce4d864700,
@@ -137,7 +159,39 @@
   url = {https://doi.org/10.18653/V1/2026.FINDINGS-ACL.732},
   howpublished = {ACL (Findings)},
   annotation = {中文辅助译名：GoViG：通过多模态推理生成目标条件视觉导航指令},
-  abstract = {Fengyi Wu, Yifei Dong, Yilong Dai, Guangyu Chen, Qifeng Wu, Huiting Huang, Hang Wang, Qi Dai, Alexander G Hauptmann, Zhi-Qi Cheng. Findings of the Association for Computational Linguistics: ACL 2026. 2026.},
+  abstract = {We introduce Goal-Conditioned Visual Navigation Instruction Generation (GoViG), a new task that aims to generate contextually coherent navigation instructions solely from egocentric visual observations of initial and goal states. Unlike prior work relying on structured inputs, such as semantic annotations or environmental maps, GoViG exclusively leverages raw egocentric visual data, improving adaptability to unseen and unstructured environments. Our method addresses this task by decomposing it into two interconnected subtasks: (1) navigation visualization, predicting intermediate visual states bridging the initial and goal views; and (2) instruction generation, synthesizing coherent instructions grounded in observed and anticipated visuals. Both subtasks are integrated within an autoregressive multimodal LLM trained with tailored objectives to ensure spatial accuracy and linguistic clarity. Furthermore, we introduce two multimodal reasoning strategies, one-pass and interleaved reasoning, to mimic incremental human navigation cognition. To comprehensively evaluate our method, we propose the R2R-Goal dataset, combining diverse synthetic and real-world trajectories. Empirical results demonstrate significant performance improvements over state-of-the-art methods in BLEU-4 and CIDEr scores along with robust cross-domain generalization. Our project is available at https://github.com/F1y1113/GoViG.},
+}
+
+@misc{zebang_cheng_36289c40f9540d11,
+  title = {HUG-VIS: A Multimodal Benchmark for Human-centered Understanding and Generation in Visual Intelligence},
+  author = {Minghui Li and Hongbo Xu and Hanling Wang and Yihua Shao and Nicu Sebe and Qi Tian and Dong Wang and Zhou Liu and Yuqing Gao and Zebang Cheng and Long Ma and Fei Ma and Yuyong Tan and Laizhong Cui},
+  year = {2026},
+  doi = {10.48550/ARXIV.2608.26517},
+  url = {https://doi.org/10.48550/ARXIV.2608.26517},
+  howpublished = {CoRR},
+  annotation = {中文辅助译名：HUG-VIS：以人为本的视觉智能理解和生成的多模式基准},
+  abstract = {Visual intelligence seeks to perceive, interpret, and synthesize the visual world and is central to modern computer vision. Human-centered visual intelligence is especially demanding because it studies people as expressive, socially situated subjects whose meaning is rarely conveyed by appearance alone. It couples vision with audio and language across four representative tasks: human emotion recognition, human video generation, human voice cloning, and human video matting. Yet existing resources remain task-specific, providing modalities and annotations for individual problems rather than a shared foundation coordinating understanding and generation. This limits multimodal signal use and broader research. We address this gap with HUG-VIS, a unified benchmark for Human-centered Understanding and Generation in Visual Intelligence. It contains 8,400 seated half-body videos of 30 professional actors, each performing the same 280 emotion-action-prompt assignments under a controlled Mandarin studio protocol, with synchronized video, audio, text, and alpha mattes. We evaluate diverse open- and closed-source models across the four tasks under a unified zero-shot protocol using automatic metrics, criterion-specific mean opinion scores, and multiple cross-task analyses. Results show that (i) linguistic content dominates current emotion recognition, while purely visual affect recognition is weakest; (ii) in video generation and voice cloning, automatic metrics and human judgment agree o},
+}
+
+@misc{jianhua_tao_0a595a9c5e70,
+  title = {MER 2026: From Discriminative Emotion Recognition to Generative Emotion Understanding},
+  author = {Zheng Lian and Xiaojiang Peng and Kele Xu and Ziyu Jia and Xinyi Che and Kuofei Fang and Zebang Cheng and Fei Ma and Laizhong Cui and Yazhou Zhang and Xin Liu and Liang Yang and Jia Li and Fan Zhang and Liumeng Xue and Erik Cambria and Guoying Zhao and Björn W. Schuller and Jianhua Tao},
+  year = {2026},
+  doi = {10.1145/3767308.3838604},
+  url = {https://doi.org/10.1145/3767308.3838604},
+  howpublished = {Proceedings of the 34th ACM International Conference on Multimedia},
+  annotation = {中文辅助译名：MER 2026：从判别式情绪识别到生成式情绪理解},
+  abstract = {MER2026 marks the fourth edition of the MER series of challenges. The MER series provides valuable data resources to the research community and offers tasks centered on recent research trends, establishing itself as one of the largest challenges in the field. Throughout its history, the focus of MER has shifted from discriminative emotion recognition to generative emotion understanding. Specifically, MER2023 concentrated on discriminative emotion recognition, restricting the emotion recognition scope to fixed basic labels. In MER2024 and MER2025, we transitioned to generative emotion understanding and introduced two new tasks: fine-grained emotion recognition and descriptive emotion analysis, aiming to leverage the extensive vocabulary and multimodal understanding capabilities of Multimodal Large Language Models (MLLMs) to facilitate fine-grained and explainable emotion recognition. Building on this trajectory, MER2026 continues to follow these research trends and contains four tracks: MER-Cross shifts the focus from individual to dyadic interaction scenarios; MER-FG centers on fine-grained emotion recognition; MER-Prefer aims to predict human preferences regarding different emotion descriptions; MER-PS focuses on emotion recognition based on physiological signals. More details regarding the dataset and baselines are available at https://zeroqiaoba.github.io/MER-Challenge/.},
+}
+
+@misc{ziyu_jia_8ddcbd9d21a1103e,
+  title = {MMBCI 2026: Synchronized EEG-fNIRS Imagined Handwriting Trajectory Classification},
+  author = {Jundong Gao and Jiaxin Wu and Hairong Chen and Jingying Ma and Zebang Cheng and Tianyu Liu and Xinliang Zhou and Fei Ma and Hengguan Huang and Ziyu Jia and Badong Chen},
+  year = {2026},
+  doi = {10.1145/3767308.3838607},
+  url = {https://doi.org/10.1145/3767308.3838607},
+  howpublished = {ACM International Conference on Multimedia (ACM MM)},
+  annotation = {中文辅助译名：MMBCI 2026：同步 EEG-fNIRS 想象手写轨迹分类},
 }
 
 @misc{zhi_qi_cheng_0fd21d225d932a6b,
@@ -151,6 +205,28 @@
   abstract = {The rapid evolution of video generation has narrowed the perceptual gap between authentic and synthetic videos, making generalizable AI-generated video detection increasingly challenging. Existing detectors predominantly rely on visual representations, leaving caption-derived textual semantics underexplored. Meanwhile, temporal regularity in fine-grained visual representations has received limited attention. We find that caption-derived textual representations provide complementary discriminative cues to global visual representations. Our analysis further reveals that AI-generated videos exhibit stronger temporal persistence and lower temporal variability, a pattern we term temporal over-regularity (TOR). Based on these findings, we propose MTOR with a multimodal branch and a TOR component. The multimodal branch integrates global visual and caption-derived textual representations, while the TOR component models temporal over-regularity at three levels: coarse inter-frame continuity, fine-grained token correspondence, and frame-to-video stability. Extensive evaluations on five benchmarks covering 46 generator variants demonstrate state-of-the-art overall performance against 16 representative baselines, while robustness experiments confirm strong resilience to twelve real-world video perturbations. Code and models will be released at https://github.com/hwang-cs-ime/MTOR.},
 }
 
+@misc{zheng_lian_3307550782d9,
+  title = {NeuroMM 2026: The 1st International Workshop on Multimodal Neurophysiological Intelligence for Multimedia},
+  author = {Zebang Cheng and Haibo He and Nan Lin and Zheng Lian and Zitong Yu and Chenyu Zhang and Larbi Boubchir and Philippe Fournier‐Viger and Karim Jerbi and Laizhong Cui and Fei Ma and Qi Chuan Tian},
+  year = {2026},
+  doi = {10.1145/3767308.3842142},
+  url = {https://doi.org/10.1145/3767308.3842142},
+  howpublished = {ACM International Conference on Multimedia (ACM MM)},
+  annotation = {中文辅助译名：NeuroMM 2026：第一届多媒体多模态神经生理智能国际研讨会},
+  abstract = {Multimedia intelligence primarily models observable content and behavior, yet many human-centered tasks depend on neural and bodily dynamics. Multimodal neurophysiological intelligence addresses this gap by relating EEG, fNIRS, ECG, EMG, and other biosignals to synchronized multimedia and contextual information. We synthesize 13 NeuroMM 2026 Workshop and Grand Challenge papers across four directions: neuroclinical analysis; context, behavior, and well-being; personalized generation; and brain--computer interfaces. The interictal epileptiform discharge (IED) Grand Challenge grounds this agenda in a clinical case combining physiological evidence with observable context. Across these directions, we identify three priorities: explicit modality roles, validation across time, people, devices, and recording conditions, and evaluation aligned with intended use and deployment-time data access. NeuroMM thus extends human-aware multimedia toward task-grounded integration of behavior, context, and physiology.},
+}
+
+@misc{zheng_lian_dccb986e41a0,
+  title = {NeuroMM 2026: Interictal Epileptiform Discharge Detection and Localization in Multimodal Neuro-Signals},
+  author = {Zebang Cheng and Haibo He and Peng Hu and Tong Xu and Yisu Dong and Zheng Lian and Zitong Yu and Philippe Fournier‐Viger and Laizhong Cui and Nan Lin and Fei Ma and Qi Chuan Tian},
+  year = {2026},
+  doi = {10.1145/3767308.3837694},
+  url = {https://doi.org/10.1145/3767308.3837694},
+  howpublished = {ACM International Conference on Multimedia (ACM MM)},
+  annotation = {中文辅助译名：NeuroMM 2026：多模态神经信号中的发作间期癫痫样放电检测和定位},
+  abstract = {Interictal epileptiform discharges (IEDs) support epilepsy diagnosis, but automated analysis is challenged by sparse, heterogeneous events that resemble normal variants and physiological or acquisition artifacts. NeuroMM 2026 advances multimodal neurophysiological intelligence by combining EEG-centered physiology with synchronized multimedia evidence of behavior and recording context. Its public release contains 25,426 four-second epochs from 84 subjects, while held-out evaluation spans physiological IED detection, context-enhanced detection, and five-class spatial-distribution classification. Controlled baselines show that visual context can substantially improve compatible models but is not consistently beneficial, and validation-to-hidden rank shifts expose generalization limits. The benchmark supports reproducible IED research and motivates reliability-aware fusion, artifact robustness, and deployment-efficient evaluation.},
+}
+
 @misc{zhi_qi_cheng_704802d11b9d3a79,
   title = {PSGNet: Pure Smoke Image Generation With Gradient and Style Learning},
   author = {Jian-Jun Qiao and Xiao Wu and Zhi-Qi Cheng and Wei Li and Zhaoquan Yuan},
@@ -160,6 +236,38 @@
   howpublished = {IEEE Trans. Vis. Comput. Graph.},
   annotation = {中文辅助译名：PSGNet：利用梯度和风格学习生成纯烟雾图像},
   abstract = {The realistic and controllable generation of pure smoke is critical for smoke image editing, smoke visual special effects generation, and smoke data synthesizing within security scenarios. It is a relatively underexplored topic and continues to present significant challenges. Existing methods face challenges in the generation of smoke with intricate details and the regulation of various smoke styles. In this paper, a Pure Smoke image Generation Network (PSGNet) is proposed with a gradient and style learning approach to generate realistic and controllable smoke images. To achieve flexibility in control across the spatial dimension, the smoke shape mask is used to encode spatial details, such as the location and contour of the smoke, along with other related properties. To enhance the physical realism of synthesized smoke, a novel gradient-based learning framework is proposed to generate smoke gradient features, highlighting a special focus on explicitly encoding and exploiting gradient information. This framework uses a smoke gradient learning architecture that captures the subtle structures and patterns characteristic of real smoke, enabling the generation of highly realistic smoke with rich, fine-scale detail. In addition, a spatially aware style learning strategy is proposed to provide fine-grained control over smoke attributes such as density, color, and overall look. It is able to effectively model style features across both channel and spatial dimensions, thereby enablin},
+}
+
+@misc{zhi_qi_cheng_787dcd19d76f3279,
+  title = {RAP: A Dataset for Paper-to-Poster Generation via Declarative Markup from Human-Crafted Exemplars},
+  author = {Xiu Li and Jun-Yan He and Haonan Han and Rui Yang and Jie Hu and Yukang Lin and Zhi-Qi Cheng and Guanglu Wan and Haoxian Tan and Minliang Lin},
+  year = {2026},
+  doi = {10.48550/ARXIV.2610.23230},
+  url = {https://doi.org/10.48550/ARXIV.2610.23230},
+  howpublished = {CoRR},
+  annotation = {中文辅助译名：RAP：通过人类设计示例的声明式标记生成海报的论文数据集},
+  abstract = {Making a conference poster is visual coding in miniature: an entire paper must be compressed onto a single page, which exercises summarization, visual design, and code implementation at once, using nothing beyond the paper itself. Yet benchmarks for this task in the context of visual coding remain scarce: existing resources are small and annotated only with layout boxes, so evaluation must fall back on VLM-as-judge or human checklists rather than objective render-and-compare, and the generation methods they support design layouts from scratch, leaving human-crafted posters unusable as either a retrievable design library or as verified supervision. We introduce RAP (Reconstruct A Poster), a dataset and benchmark for paper-to-poster generation as a visual coding task. RAP contains 25K+ verified paper-poster pairs from various machine learning conferences held between 2022 and 2026, annotated with a three-level content taxonomy, plus a held-out benchmark of 150 test papers each paired with its human poster. A fully automated derendering pipeline turns each poster into styled HTML/CSS of typed, refillable slots, so every sample is a paper-poster-markup triplet verifiable by rendering against the source poster. The corpus serves both inference and training: PosterRAG, a training-free multi-agent pipeline, retrieves an exemplar and refills its slots without touching layout or styling, while an SFT+RL recipe trains a dedicated model from the same triplets. An online demo is availabl},
+}
+
+@misc{zebang_cheng_34e98a02d8f43ca1,
+  title = {RPSD: Retrieval-Privileged On-Policy Self-Distillation with Optimal Transport},
+  author = {Dongyue Li and Zebang Cheng and Zhongyi Deng and Hongboxu and Yi Bin and Fei Ma},
+  year = {2026},
+  doi = {10.48550/arxiv.2610.37281},
+  url = {https://arxiv.org/abs/2610.37281},
+  howpublished = {arXiv (Cornell University)},
+  annotation = {中文辅助译名：RPSD：具有最佳传输的检索特权策略自蒸馏},
+  abstract = {Sequential recommendation predicts a user's next interaction from historical behavior. Recent LLM-based methods recast this task as generative recommendation and increasingly adopt reinforcement learning such as GRPO for post-training. However, these methods suffer from two limitations, namely credit-blind optimization, where a sequence-level reward is shared across all generated tokens, and collaborative-blind supervision, where each training signal is derived from a single user and ignores behavioral patterns shared across similar users. To address both issues, we propose Retrieval-Privileged on-policy Self-Distillation (RPSD). For credit-blind optimization, we introduce on-policy self-distillation (OPSD), in which a teacher with privileged knowledge re-evaluates the student's on-policy response, and the token-level confidence difference between the student and teacher reshapes the shared sequence-level advantage into token-specific credit. However, the privileged knowledge in vanilla OPSD is still derived from a single user, leaving collaborative-blind supervision unresolved. We therefore ground the teacher in collaborative behavioral evidence from similar users. Specifically, we use temporally aware optimal transport (OT) to compare interaction trajectories across users by jointly considering item similarity and temporal structure, and further apply diversity-aware selection to retain complementary trajectories as privileged evidence. In this way, on-policy self-distillat},
+}
+
+@misc{zebang_cheng_1761901adeb60da4,
+  title = {SAGE: Execution-Grounded Adaptive Planning for Egocentric Interactive Agents},
+  author = {Zebang Cheng and Zhiwen Wang and Defang Chen and Siyuan Mao and Peiyu Qu and Honghang Chen and Laizhong Cui and Fei Ma and Qi Chuan Tian},
+  year = {2026},
+  doi = {10.1145/3767308.3837709},
+  url = {https://doi.org/10.1145/3767308.3837709},
+  howpublished = {ACM International Conference on Multimedia (ACM MM)},
+  annotation = {中文辅助译名：SAGE：以执行为基础的交互式智能体自适应规划},
 }
 
 @misc{zhi_qi_cheng_15aa030de9ba0559,
@@ -267,7 +375,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2504.07521},
   url = {https://openaccess.thecvf.com/content/CVPR2025W/NeXD/papers/Lin_Why_We_Feel_Breaking_Boundaries_in_Emotional_CVPRW_2025_paper.pdf},
-  howpublished = {CoRR},
+  howpublished = {CVPR Workshops},
   annotation = {中文辅助译名：我们为何感受：突破多模态大语言模型情感推理边界},
   abstract = {Most existing emotion analysis emphasizes which emotion arises (e.g., happy, sad, angry) but neglects the deeper why. We propose Emotion Interpretation (EI), focusing on causal factors—whether explicit (e.g., observable objects, interpersonal interactions) or implicit (e.g., cultural context, off-screen events)—that drive emotional responses. Unlike traditional emotion recognition, EI tasks require reasoning about triggers instead of mere labeling. To facilitate EI research, we present EIBench, a large-scale benchmark encompassing 1615 basic EI samples and 50 complex EI samples featuring multifaceted emotions. Each instance demands rationale-based explanations rather than straightforward categorization. We further propose a Coarse-to-Fine Self-Ask (CFSA) annotation pipeline, which guides Vision-Language Models (VLLMs) through iterative question-answer rounds to yield high-quality labels at scale. Extensive evaluations on open-source and proprietary large language models under four experimental settings reveal consistent performance gaps—especially for more intricate scenarios—underscoring EI's potential to enrich empathetic, context-aware AI applications. Our benchmark and methods are publicly available at https://github.com/Lum1104/EIBench, offering a foundation for advanced multimodal causal analysis and nextgeneration affective computing.},
 }
@@ -304,6 +412,17 @@
   abstract = {Accurate 3D Human Pose Estimation (HPE) in video sequences demands both precision and a robust architectural framework. Building upon the recent success of transformers in computer vision, we introduce the Refined Temporal Pyramidal Compression-and-Amplification (RTPCA) transformer, an approach that tackles a critical issue in current transformer-based methods: the underutilization of intra-and inter-block relations through attention mechanisms. The cornerstone of our approach is the meticulously designed Temporal Pyramidal Compression-and-Amplification (TPCA) module, which ingeniously leverages a temporal pyramid paradigm to significantly enhance multi-scale key and value representations from intra-block attention. Recognizing that focusing solely on individual modules while overlooking their interconnections can limit performance, we introduce the Cross-Layer Refinement (XLR) module. This carefully crafted component is designed to amplify inter-block communication by linking keys and values across adjacent blocks, creating more coherent attention patterns. The seamless integration of TPCA and XLR results in a powerful synergy that facilitates a rich semantic representation through the dynamic interaction of queries, keys, and values. This synergistic approach enables the RTPCA transformer to achieve remarkable performance on leading benchmarks, such as Human3.6M, HumanEva-I, and MPI-INF-3DHP, with only a small computational overhead. We demonstrate the effectiveness of the },
 }
 
+@misc{licai_sun_9d098495a468,
+  title = {AffectGPT: A New Dataset, Model, and Benchmark for Emotion Understanding with Multimodal Large Language Models},
+  author = {Zheng Lian and Haoyu Chen and Lan Chen and Haiyang Sun and Licai Sun and Yong Ren and Zebang Cheng and Bin Liu and Rui Liu and Xiaojiang Peng and Jiangyan Yi and Jianhua Tao},
+  year = {2025},
+  doi = {10.48550/arxiv.2501.16566},
+  url = {http://arxiv.org/abs/2501.16566},
+  howpublished = {ICML},
+  annotation = {中文辅助译名：AffectGPT：使用多模态大语言模型进行情感理解的新数据集、模型和基准},
+  abstract = {The emergence of multimodal large language models (MLLMs) advances multimodal emotion recognition (MER) to the next level, from naive discriminative tasks to complex emotion understanding with advanced video understanding abilities and natural language description. However, the current community suffers from a lack of large-scale datasets with intensive, descriptive emotion annotations, as well as a multimodal-centric framework to maximize the potential of MLLMs for emotion understanding. To address this, we establish a new benchmark for MLLM-based emotion understanding with a novel dataset (MER-Caption) and a new model (AffectGPT). Utilizing our model-based crowd-sourcing data collection strategy, we construct the largest descriptive emotion dataset to date (by far), featuring over 2K fine-grained emotion categories across 115K samples. We also introduce the AffectGPT model, designed with pre-fusion operations to enhance multimodal integration. Finally, we present MER-UniBench, a unified benchmark with evaluation metrics tailored for typical MER tasks and the free-form, natural language output style of MLLMs. Extensive experimental results show AffectGPT's robust performance across various MER tasks. We have released both the code and the dataset to advance research and development in emotion understanding: https://github.com/zeroQiaoba/AffectGPT.},
+}
+
 @misc{zhi_qi_cheng_bdfa25f1dcbbe7f0,
   title = {DeformAvatar: Point-Based Human Avatar Re-targeting and Rendering},
   author = {Renyi Zhan and Zhi-Qi Cheng and Junyao Chen and Xiaojiang Peng},
@@ -324,6 +443,17 @@
   howpublished = {ICME},
   annotation = {中文辅助译名：DPDEdit：用于多模态时尚图像编辑的保留细节的扩散模型},
   abstract = {Fashion image editing is a crucial tool for designers to convey their creative ideas by visualizing design concepts interactively. However, current fashion image editing techniques often struggle to accurately identify editing regions and preserve the desired garment texture detail. To address these challenges, we present Detail-Preserved Diffusion Models (DPDEdit), a new multimodal fashion image editing architecture based on latent diffusion models. To precisely locate the editing region, we introduce Grounded-SAM to predict the editing region. To transfer the detail of the given garment texture into the target image, we propose a texture injection and refinement mechanism. This mechanism employs a decoupled cross-attention layer to integrate textual descriptions and texture images, and incorporates an auxiliary U-Net to preserve the high-frequency details of generated garment texture. Additionally, we extend the VITON-HD dataset using a multimodal large language model to generate paired samples with texture images and textual descriptions. Extensive experiments show that our DPDEdit outperforms state-of-the-art methods in terms of image fidelity and coherence with the given multimodal input.},
+}
+
+@misc{xiaojiang_peng_dcc4379810b17952,
+  title = {DREAM: Decoupled Discriminative Learning with Bigraph-aware Alignment for Semi-supervised 2D-3D Cross-modal Retrieval},
+  author = {Xiaojiang Peng and Dongjie Wang and Yijia Xiao and Changhu Wang and Fan Zhang and Zebang Cheng and Xian-Sheng Hua and Chong Chen and Xiao Luo},
+  year = {2025},
+  doi = {10.1609/AAAI.V39I12.33441},
+  url = {https://doi.org/10.1609/AAAI.V39I12.33441},
+  howpublished = {AAAI},
+  annotation = {中文辅助译名：DREAM：用于半监督 2D-3D 跨模态检索的解耦判别学习与 Bigraph-aware 对齐},
+  abstract = {With the burst of big data, 2D-3D cross-modal retrieval has received increasing attention, which aims to retrieve relevant data from one modality given the query from the other modality. In this paper, we study an underexplored yet practical problem of semi-supervised 2D-3D cross-modal retrieval, which could suffer from serious label scarcity in real-world applications. Moreover, the huge heterogeneous gap could deteriorate the process of learning from unlabeled data. In this work, we propose a novel approach named Decoupled Discriminative Learning with Bigraph-aware Alignment (DREAM) for semi-supervised 2D-3D cross-modal retrieval. The core of our DREAM is to decouple the label prediction and reliability measurement processes to reduce overconfident samples in discriminative learning. In particular, we enhance a label prediction module with label propagation from labeled samples and additionally introduce a reliability measurement module to learn the scores of predicted labels. To reduce class-related bias, we compare reliability scores with class-specific adaptive thresholds to identify samples for additional learning. In addition, negative labels are estimated for unselected samples, which guides soft semantic learning to make the best use of all the information. To further minimize the heterogeneous gap, we build a bigraph graph that connects cross-modal similar examples and then conduct learning to cluster with most edges kept for alignment. Extensive experiments on seve},
 }
 
 @misc{zhi_qi_cheng_87c8c1fe0566d5e5,
@@ -403,6 +533,17 @@
   abstract = {Label Smoothing (LS) is widely adopted to reduce overconfidence in neural network predictions and improve generalization. Despite these benefits, recent studies reveal two critical issues with LS. First, LS induces overconfidence in misclassified samples. Second, it compacts feature representations into overly tight clusters, diluting intra-class diversity, although the precise cause of this phenomenon remained elusive. In this paper, we analytically decompose the LS-induced loss, exposing two key terms: (i) a regularization term that dampens overconfidence only when the prediction is correct, and (ii) an error-amplification term that arises under misclassifications. This latter term compels the network to reinforce incorrect predictions with undue certainty, exacerbating representation collapse. To address these shortcomings, we propose Max Suppression (MaxSup), which applies uniform regularization to both correct and incorrect predictions by penalizing the top-1 logit rather than the ground-truth logit. Through extensive feature-space analyses, we show that MaxSup restores intra-class variation and sharpens inter-class boundaries. Experiments on large-scale image classification and multiple downstream tasks confirm that MaxSup is a more robust alternative to LS. Code is available at: https://github.com/ZhouYuxuanYX/Maximum-Suppression-Regularization},
 }
 
+@misc{zheng_lian_83373cb06f4d,
+  title = {MER 2025: When Affective Computing Meets Large Language Models},
+  author = {Zheng Lian and Rui Liu and Kele Xu and Bin Liu and Xuefei Liu and Yazhou Zhang and Xin Liu and Yong Li and Zebang Cheng and Haolin Zuo and Ziyang Ma and Xiaojiang Peng and Xie Chen and Ya Li and Erik Cambria and Guoying Zhao and Björn Wolfgang Schuller and Jianhua Tao},
+  year = {2025},
+  doi = {10.1145/3746027.3762007},
+  url = {https://doi.org/10.1145/3746027.3762007},
+  howpublished = {ACM International Conference on Multimedia (ACM MM)},
+  annotation = {中文辅助译名：MER 2025：当情感计算遇到大型语言模型时},
+  abstract = {MER2025 is the third year of our MER series of challenges. Previously, MER2023 (http://merchallenge.cn/mer2023) focused on multi-label learning, noise robustness, and semi-supervised learning, while MER2024 (https://zeroqiaoba.github.io/MER2024-website) introduced a new track dedicated to open-vocabulary emotion recognition. This year, MER2025 centers on the theme ''When Affective Computing Meets Large Language Models (LLMs)''. We aim to shift the paradigm from traditional categorical frameworks reliant on predefined emotion taxonomies to LLM-driven generative methods, offering innovative solutions for more accurate and reliable emotion understanding. The challenge contains four tracks: MER-SEMI focuses on fixed categorical emotion recognition enhanced by semi-supervised learning; MER-FG explores fine-grained emotions, expanding recognition from basic to nuanced emotional states; MER-DES incorporates multimodal cues (beyond emotion words) into predictions to enhance model interpretability; MER-PR reveals whether emotion prediction results can improve personality recognition performance. For the first three tracks, the baseline code is available at MERTools (https://github.com/zeroQiaoba/MERTools) and datasets can be accessed via Hugging Face (https://huggingface.co/datasets/MERChallenge/MER2025). For the last track, the dataset and baseline code are available on GitHub (https://github.com/cai-cong/MER25_personality).},
+}
+
 @misc{zhi_qi_cheng_54979be08dfeb43c,
   title = {MetaDesigner: Advancing Artistic Typography through AI-Driven, User-Centric, and Multilingual WordArt Synthesis},
   author = {Jun-Yan He and Zhi-Qi Cheng and Chenyang Li and Jingdong Sun and Qi He and Wangmeng Xiang and Hanyuan Chen and Jin-Peng Lan and Xianhui Lin and Kang Zhu and Bin Luo and Yifeng Geng and Xuansong Xie and Alexander G. Hauptmann},
@@ -443,7 +584,7 @@
   url = {https://doi.org/10.18653/V1/2025.NAACL-LONG.579},
   howpublished = {NAACL (Long Papers)},
   annotation = {中文辅助译名：ProMQA：用于多模式程序活动理解的问答数据集},
-  abstract = {Kimihiro Hasegawa, Wiradee Imrattanatrai, Zhi-Qi Cheng, Masaki Asada, Susan Holm, Yuran Wang, Ken Fukuda, Teruko Mitamura. Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers). 2025.},
+  abstract = {Multimodal systems have great potential to assist humans in procedural activities, where people follow instructions to achieve their goals. Despite diverse application scenarios, systems are typically evaluated on traditional classification tasks, e.g., action recognition or temporal action localization. In this paper, we present a novel evaluation dataset, ProMQA, to measure the advancement of systems in application-oriented scenarios. ProMQA consists of 401 multimodal procedural QA pairs on user recording of procedural activities, i.e., cooking, coupled with their corresponding instruction. For QA annotation, we take a cost-effective human-LLM collaborative approach, where the existing annotation is augmented with LLM-generated QA pairs that are later verified by humans. We then provide the benchmark results to set the baseline performance on ProMQA. Our experiment reveals a significant gap between human performance and that of current systems, including competitive proprietary multimodal models. We hope our dataset sheds light on new aspects of models’ multimodal understanding capabilities.},
 }
 
 @misc{zhi_qi_cheng_5dd6279845a5675c,
@@ -562,7 +703,7 @@
   year = {2024},
   doi = {10.48550/ARXIV.2408.09397},
   url = {https://doi.org/10.48550/ARXIV.2408.09397},
-  howpublished = {CoRR},
+  howpublished = {IEEE Transactions on Pattern Analysis and Machine Intelligence},
   annotation = {中文辅助译名：组合：协同语音整体 3D 人体动作生成和高效的可定制自适应协调},
   abstract = {In this paper, we propose a novel framework, Combo, for harmonious co-speech holistic 3D human motion generation and efficient customizable adaption. In particular, we identify that one fundamental challenge as the multiple-input-multiple-output (MIMO) nature of the generative model of interest. More concretely, on the input end, the model typically consumes both speech signals and character guidance (e.g., identity and emotion), which hinders further adaptation to varying guidance; on the output end, holistic human motions mainly consist of facial expressions and body movements, which are inherently correlated but non-trivial to coordinate in current data-driven generation process. In response to the above challenge, we propose tailored designs to both ends. For the former, we propose to pre-train on data regarding a fixed identity with neutral emotion, and defer the incorporation of customizable conditions (identity and emotion) to fine-tuning stage, which is boosted by our novel X-Adapter for parameter-efficient fine-tuning. For the latter, we propose a simple yet effective transformer design, DU-Trans, which first divides into two branches to learn individual features of face expression and body movements, and then unites those to learn a joint bi-directional distribution and directly predicts combined coefficients. Evaluated on BEAT2 and SHOW datasets, Combo is highly effective in generating high-quality motions but also efficient in transferring identity and emotion. Pr},
 }

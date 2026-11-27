@@ -26,7 +26,7 @@
   url = {https://doi.org/10.18653/V1/2026.ACL-LONG.1343},
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：启蒙 PRepair：通过编辑感知奖励优化实现精确代码修复},
-  abstract = {Changxin Ke, Rui Zhang, Jiaming Guo, Yuanbo Wen, Li Ding, Shuo Wang, Xuyuan Zhu, Xiong Peng, Di Huang, Zidong Du, Xing Hu, Qi Guo, Yunji Chen. Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2026.},
+  abstract = {Large Language Models (LLMs) achieve strong program repair performance but often suffer from over-editing, where excessive modifications overwrite correct code and hinder bug localization. We systematically quantify its impact and introduce precise repair task, which maximizes reuse of correct code while fixing only buggy parts. Building on this insight, we propose PRepair, a framework that mitigates over-editing and improves repair accuracy. PRepair has two components: Self-Breaking, which generates diverse buggy programs via controlled bug injection and min–max sampling, and Self-Repairing, which trains models with Edit-Aware Group Relative Policy Optimization (EA-GRPO) using an edit-aware reward to encourage minimal yet correct edits. Experiments show that PRepair improves repair precision by up to 31.4% under fix 1 @1 , a metric that jointly considers repair correctness and extent, and significantly increases decoding throughput when combined with speculative editing, demonstrating its potential for precise and practical code repair.},
 }
 
 @misc{chen_yunji_b2f36ee94421,
@@ -102,6 +102,7 @@
   url = {https://doi.org/10.1007/S42514-025-00272-9},
   howpublished = {CCF Trans. High Perform. Comput.},
   annotation = {中文辅助译名：LEGO-Compiler：通过转译的可组合性增强神经编译},
+  abstract = {Large language models (LLMs) have the potential to revolutionize how we design and implement compilers and code translation tools. However, existing LLMs struggle to handle long and complex programs. We introduce LEGO-Compiler, a novel neural compilation system that leverages LLMs to translate high-level languages into assembly code. Our approach centers on three key innovations: LEGO translation, which decomposes the input program into manageable blocks; breaking down the complex compilation process into smaller, simpler verifiable steps by organizing it as a verifiable LLM workflow by external tests; and a feedback mechanism for self-correction. Supported by formal proofs of translation composability, LEGO-Compiler demonstrates high accuracy on multiple datasets, including over 99% on ExeBench and 97.9% on industrial-grade AnsiBench. Additionally, LEGO-Compiler has also acheived near one order-of-magnitude improvement on compilable code size scalability. This work opens new avenues for applying LLMs to system-level tasks, complementing traditional compiler technologies.},
 }
 
 @misc{chen_yunji_aec97fc0bba5,
@@ -110,7 +111,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2605.06676},
   url = {https://doi.org/10.48550/ARXIV.2605.06676},
-  howpublished = {CoRR},
+  howpublished = {Conference on Empirical Methods in Natural Language Processing (EMNLP)},
   annotation = {中文辅助译名：LKV：面向大语言模型 KV 缓存淘汰，端到端学习各注意力头的预算与词元选择},
   abstract = {Long-context inference in Large Language Models (LLMs) is bottlenecked by the linear growth of Key-Value (KV) cache memory.Existing KV cache compression paradigms are fundamentally limited by heuristics: heuristic budgeting relies on statistical priors rather than task objectives, causing resource misallocation, while heuristic selection relies on coupled query-key interactions or static inductive biases (e.g., attention sinks).To address this limitation, we introduce LKV (Learned KV Eviction), which formulates KV compression as an end-to-end differentiable optimization problem.LKV integrates LKV-H to learn task-optimized global budgets, and LKV-T to derive intrinsic KV importance without materializing attention matrices.This design bypasses heuristic proxies, strictly aligning compression with task objectives.Extensive evaluations demonstrate that LKV achieves state-of-the-art performance on both LongBench and RULER benchmarks at high compression rates.In particular, on LongBench, LKV achieves near-lossless performance with only 15% KV cache retention, and delivers up to 3.19× decoding throughput gains with negligible (∼0.7%) overhead.Crucially, our analysis identifies learned budgeting as the dominant driver of fidelity, demonstrating that data-driven allocation is essential to overcome the limitations of hand-crafted heuristics. 1},
 }
@@ -190,6 +191,17 @@
   howpublished = {IJCAI/ECAI},
   annotation = {中文辅助译名：QiMeng-VPID：用于复杂 Verilog 生成的基于验证的端口级迭代分解。},
   abstract = {While Large Language Models (LLMs) have shown promise in translating natural-language specifications to Register-Transfer Level (RTL) designs, they often fail on complex, port-rich IPs. Existing frameworks typically separate generation from debugging, relying on static decomposition and iterative repair, which is hard to verify and yields unstable, inefficient maintenance. In this work, we propose VPID, a multi-agent framework for generating complex Verilog that achieves monotonic functional improvement. Given RTL’s inherent concurrency and the alignment between verification and port-level behavior, our key insight is to treat ports as verifiable boundaries for dynamic decomposition, enabling fine-grained analysis to pinpoint root causes and guide targeted debugging. Specifically, we implement a behavior locking mechanism that preserves the behavior of verified ports to ensure monotonicity, preventing regressions in correct functionalities. To accelerate convergence, we introduce an experience-guided refinement strategy that distills historical waveform mismatches into constraints, guiding the targeted debugging for the unverified ports. Together with precise Abstract Syntax Tree (AST)-based code extraction, these mechanisms enable an efficient incremental generation workflow. Experiments on RealBench demonstrate that VPID outperforms both one-pass general-purpose LLMs and existing agent-based frameworks in both syntax and functional correctness, presenting a robust approach },
+}
+
+@misc{chen_yunji_de8510868ae3411f,
+  title = {RTL-Interact: Training EDA-Interactive Models for Multi-Task RTL Design},
+  author = {Ziyuan Nan and Qi Guo and Pengwei Jin and Xishan Zhang and Tian Zhi and Yaoyu Zhu and Rui Zhang and Wenxuan Shi and Xing Hu and Yunji Chen and Yutong Wu and Di Huang and Chongxiao Li and Zidong Du and Xiaoyun Zhang and Muxin Song},
+  year = {2026},
+  doi = {10.48550/ARXIV.2610.41225},
+  url = {https://doi.org/10.48550/ARXIV.2610.41225},
+  howpublished = {CoRR},
+  annotation = {中文辅助译名：RTL-Interact：用于多任务RTL设计的EDA交互模型训练},
+  abstract = {Large language models offer a promising route to register-transfer-level (RTL) design, but reliable implementations require checking and revision based on electronic design automation (EDA) tools' feedback. Existing RTL-specialized models often lack learned interaction with such EDA tools or rely on separate generation and repair components. We introduce RTL-Interact, a multi-task post-training framework that trains a single RTL-specialized model to generate RTL, construct task-appropriate EDA checks, and revise implementations using tool feedback. The framework combines automatically constructed multi-task demonstrations with staged supervision from chain-of-thought to tool-integrated reasoning. We further introduce Pattern-Aware Policy Optimization (PAPO) for multi-task reinforcement learning. PAPO augments Group Relative Policy Optimization with correctness-gated rewards that favor concise successful checking while rewarding effective revision, and uses task grouping to preserve coverage across objectives. On CVDP, RTL-Interact-32B achieves 48.7% weighted Pass@1 and 68.9% Pass@5, surpassing its teacher model, DeepSeek-V3.2, while RTL-Interact-8B achieves 44.9% weighted Pass@1. Additionally, we show that PAPO can reduce average tool calls by 63.8% while improving Pass@1. Both models also outperform all RTL-specialized baselines on VerilogEval v2 and RTLLM v2, demonstrating the effectiveness of our method.},
 }
 
 @misc{chen_yunji_464aca861bae,

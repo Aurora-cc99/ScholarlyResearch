@@ -421,6 +421,17 @@
   abstract = {Multimodal Large Language Models (MLLMs) have achieved remarkable progress but incur substantial computational overhead and energy consumption during inference, limiting deployment in resource-constrained environments. Spiking Neural Networks (SNNs), with their sparse event-driven computation, offer inherent energy efficiency advantages on neuromorphic hardware, yet extending them to MLLMs faces two key challenges: heterogeneous modalities make uniform spike encoding insufficient, and high-resolution image inputs amplify timestep unfolding overhead. We propose SpikeMLLM, the first spike-based framework for MLLMs, which unifies existing ANN quantization methods in the spiking representation space and incorporates Modality-Specific Temporal Scales (MSTS) guided by Modality Evolution Discrepancy (MED) and Temporally Compressed LIF (TC-LIF) for timestep compression from T=L-1 to T=log2(L)-1. Experiments on four representative MLLMs across diverse multimodal benchmarks show that SpikeMLLM maintains near-lossless performance under aggressive timestep compression (Tv/Tt=3/4), with average gaps of only 0.72% and 1.19% relative to the FP16 baseline on InternVL2-8B and Qwen2VL-72B. We further develop a dedicated RTL accelerator tailored to the spike-driven datapath, observing 9.06x higher throughput and 25.8x better power efficiency relative to an FP16 GPU baseline under a deployment-oriented co-design setting, suggesting the promise of algorithm-hardware co-design for efficient multim},
 }
 
+@misc{huang_tiejun_ed7b36049aa01afe,
+  title = {SpikeOcc: Towards Resilient Multimodal 3D Occupancy Perception via Spiking Experts},
+  author = {Jihua Zhu and Jiajun Cao and Wenxuan Liu and Dongxu Zhang and Zhaofei Yu and Yiding Sun and Hongqiang Lin and Zijie Xu and Tiejun Huang and Kai Tang},
+  year = {2026},
+  doi = {10.48550/ARXIV.2610.15745},
+  url = {https://doi.org/10.48550/ARXIV.2610.15745},
+  howpublished = {CoRR},
+  annotation = {中文辅助译名：SpikeOcc：通过尖峰专家实现弹性多模态3D占用感知},
+  abstract = {Multimodal 3D occupancy prediction underpins safe autonomous driving through comprehensive scene understanding. However, existing methods have largely pursued higher accuracy through sophisticated fusion, leaving resilience to missing sensors underexplored. In this paper, we investigate spiking neural networks (SNNs) as a means of building more resilient multimodal perception. Still, the discrete nature of spiking neurons makes optimization challenging. To overcome this difficulty, SpikeOcc is introduced with two complementary components, a Spiking Mixture-of-Experts (SMoE) and Sensor Availability Learning (SAL). Specifically, SMoE organizes RGB, LiDAR, and joint fusion into specialized pathways, enabling full-width unimodal representations while retaining the original multimodal features via a bounded residual. Beyond sensor dropout, SAL employs a staged curriculum with explicit routing supervision, progressively improving robustness under severe sensing conditions. Remarkably, SAL also yields notable gains for conventional models, highlighting its broader potential for resilient multimodal learning. Extensive experiments demonstrate that SpikeOcc maintains competitive full-sensor accuracy while markedly raising the performance floor under sensor outages. SpikeOcc illustrates the promise of neuromorphic computing, pointing toward more reliable and energy-efficient autonomous driving.},
+}
+
 @misc{huang_tiejun_17ec2ad5e04c,
   title = {SpikePingpong: Spike Vision-based Fast-Slow Pingpong Robot System},
   author = {Hao Wang and Chengkai Hou and Xianglong Li and Yankai Fu and Chenxuan Li and Ning Chen and Gaole Dai and Jiaming Liu and Tiejun Huang and Shanghang Zhang},
@@ -476,7 +487,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2604.15862},
   url = {https://doi.org/10.48550/ARXIV.2604.15862},
-  howpublished = {CoRR},
+  howpublished = {IEEE Transactions on Pattern Analysis and Machine Intelligence},
   annotation = {中文辅助译名：Splats++ 中的 Splats:鲁棒且可推广的 3D 高斯 Splatting 隐写术。},
   abstract = {3D Gaussian Splatting (3DGS) has recently redefined the paradigm of 3D reconstruction, striking an unprecedented balance between visual fidelity and computational efficiency. As its adoption proliferates, safeguarding the copyright of explicit 3DGS assets has become paramount. However, existing invisible message embedding frameworks struggle to reconcile secure and high-capacity data embedding with intrinsic asset utility, often disrupting the native rendering pipeline or exhibiting vulnerability to structural perturbations. In this work, we present \textbf\textitSplats in Splats++, a unified and pipeline-agnostic steganography framework that seamlessly embeds high-capacity 3D/4D content directly within the native 3DGS representation. Grounded in a principled analysis of the frequency distribution of Spherical Harmonics (SH), we propose an importance-graded SH coefficient encryption scheme that achieves imperceptible embedding without compromising the original expressive power. To fundamentally resolve the geometric ambiguities that lead to message leakage, we introduce a \textbfHash-Grid Guided Opacity Mapping mechanism. Coupled with a novel \textbfGradient-Gated Opacity Consistency Loss, our formulation enforces a stringent spatial-attribute coupling between the original and hidden scenes, effectively projecting the discrete attribute mapping into a continuous, attack-resilient latent manifold. Extensive experiments demonstrate that our method substantially outperfo},
 }
@@ -860,7 +871,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2504.04924},
   url = {https://doi.org/10.48550/ARXIV.2504.04924},
-  howpublished = {CoRR},
+  howpublished = {Photonics Research},
   annotation = {中文辅助译名：用于事件相机的事件间间隔显微镜。},
   abstract = {Event cameras detect intensity changes rather than absolute intensity, recording variations as a stream of “event.” Intensity reconstruction from these sparse events remains a significant challenge. Previous approaches focused on transforming motion-induced events into videos or achieving intensity imaging for static scenes through modulation devices at the acquisition end. In this paper, we present inter-event interval microscopy (IEIM), a paradigm-shifting technique enabling static and dynamic fluorescence imaging through photon flux-to-temporal encoding, which integrates a pulse-light modulation device into a microscope equipped with an event camera. We also develop the inter-event interval (IEI) reconstruction algorithm for IEIM, which quantifies time intervals between consecutive events at each pixel. With a fixed threshold in the event camera, this time interval can directly encode intensity. The integration of pulse modulation enables IEIM to achieve static and dynamic fluorescence imaging with a fixed event camera. We evaluate the state-of-the-art performance of IEIM using simulated and real-world data under both static and dynamic scenes. We also demonstrate that IEIM achieves high-dynamic, high-speed imaging at 800 Hz in mimetic dynamic mice brain tissues. Furthermore, we show that IEIM enables imaging the movements of in vivo freshwater euglenae at 500 Hz.},
 }
@@ -978,7 +989,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2510.19560},
   url = {https://doi.org/10.48550/ARXIV.2510.19560},
-  howpublished = {CoRR},
+  howpublished = {IEEE Trans. Neural Networks Learn. Syst.},
   annotation = {中文辅助译名：HAD：用于弥合基于事件的对象跟踪中的时空差距的分层不对称蒸馏。},
   abstract = {RGB cameras excel at capturing rich texture details with high spatial resolution, whereas event cameras offer exceptional temporal resolution and a high dynamic range (HDR). Leveraging their complementary strengths can substantially enhance object tracking under challenging conditions, such as high-speed motion, HDR environments, and dynamic background interference. However, a significant spatio-temporal asymmetry exists between these two modalities due to their fundamentally different imaging mechanisms, hindering effective multi-modal integration. To address this issue, we propose Hierarchical Asymmetric Distillation (HAD), a multi-modal knowledge distillation framework that explicitly models and mitigates spatio-temporal asymmetries. Specifically, HAD proposes a hierarchical alignment strategy that minimizes information loss while maintaining the student network's computational efficiency and parameter compactness. Extensive experiments demonstrate that HAD consistently outperforms state-of-the-art methods, and comprehensive ablation studies further validate the effectiveness and necessity of each designed component. The code will be released soon.},
 }

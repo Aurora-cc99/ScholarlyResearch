@@ -113,6 +113,17 @@
   abstract = {OBJECTIVE: The comorbidity between Attention Deficit/Hyperactivity Disorder (ADHD) and Autism Spectrum Disorder (ASD) is a complex, poorly understood phenomenon. This study investigates the neural mechanisms underlying this comorbidity through the lens of brain-heart interactions, integrating distinct physiological systems to elucidate potential pathophysiological differences. METHODS: Resting-state EEG and ECG were recorded from 63 children with ADHD, 44 with comorbid ADHD-ASD, and an exploratory cohort of 23 with pure ASD. Heartbeat-Evoked Potentials (HEP) and Heartbeat-Induced Networks (HINs) were computed. Mediation analysis explored whether brain connectivity features mediate the observed HEP waveform differences. RESULTS: Compared to the comorbid group, the ADHD group exhibited attenuated negative HEP amplitudes (150-200 ms post-R-peak). The comorbid group also demonstrated distinct characteristic path lengths in theta and alpha bands (eyes-open) and higher theta global efficiency (eyes-closed). Importantly, theta global efficiency mediated the group differences in HEP amplitudes (p=0.016). Exploratory analyses with the pure ASD cohort confirmed these alterations were comorbidity-specific and not strictly driven by ASD traits. CONCLUSION: This study reveals distinct resting-state brain-heart interaction patterns in children with pure ADHD compared to comorbid ADHD-ASD. The enhanced brain network efficiency observed in the comorbid group suggests the presence of distinct},
 }
 
+@misc{pan_gang_c5989f704a1ce606,
+  title = {Migrate Computation, Not Data: Fault Recovery in Neuromorphic Many-Core Systems},
+  author = {Linshan Jiang and Xin Du and Di Yu and Gang Pan and Shuiguang Deng and Peiling Zhu and Muyang Cao},
+  year = {2026},
+  doi = {10.48550/ARXIV.2610.26985},
+  url = {https://doi.org/10.48550/ARXIV.2610.26985},
+  howpublished = {CoRR},
+  annotation = {中文辅助译名：迁移计算，而非数据：神经形态多核系统中的故障恢复},
+  abstract = {As neuromorphic systems scale to thousands of near-memory cores, aging-induced permanent faults in neuron-update datapaths become an important obstacle to long-term deployment. Existing online recovery methods typically retire a faulty core and migrate its neurons, along with their weights and membrane states, to healthy cores. This whole-core treatment incurs high recovery traffic and makes recovery depend on scarce destinations; at high utilization, there may be enough surviving compute capacity but insufficient free storage to copy the affected neuron context. This paper presents SpikeRelay, an online recovery framework for diagnosed compute-unit faults. SpikeRelay exploits the fact that, in many neuromorphic cores, the compute datapath, local SRAM, and router are distinct modules: a compute fault need not destroy stored weights and states or disconnect the core from the NoC. Instead of retiring a faulty core and migrating its neuron data, SpikeRelay converts the faulty core into a storage-and-forwarding node while offloading neuron-update computation to a healthy rescue core. This decoupling of storage and computation eliminates recovery-time data migration and greatly reduces spare-SRAM requirements. Consequently, SpikeRelay sustains 100\% recovery at 92.2\% SRAM utilization and a 50\% fault rate, whereas the best baseline achieves only 22.1\%.},
+}
+
 @misc{pan_gang_41ff23b333db,
   title = {EEG Biomarkers for Affective Disorders Diagnosis: An Evaluation and Validation Study},
   author = {Sha Zhao and Yitian Liu and Jiquan Wang and Ruizhe Zhang and Yilin Wang and Haiteng Jiang and Shijian Li and Tao Li and Gang Pan},
@@ -601,7 +612,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2502.13572},
   url = {https://doi.org/10.48550/ARXIV.2502.13572},
-  howpublished = {CoRR},
+  howpublished = {International Conference on Learning Representations},
   annotation = {中文辅助译名：从压缩效率的角度改进脉冲神经网络的稀疏结构学习。},
   abstract = {The human brain utilizes spikes for information transmission and dynamically reorganizes its network structure to boost energy efficiency and cognitive capabilities throughout its lifespan. Drawing inspiration from this spike-based computation, Spiking Neural Networks (SNNs) have been developed to construct event-driven models that emulate this efficiency. Despite these advances, deep SNNs continue to suffer from over-parameterization during training and inference, a stark contrast to the brain's ability to self-organize. Furthermore, existing sparse SNNs are challenged by maintaining optimal pruning levels due to a static pruning ratio, resulting in either under- or over-pruning. In this paper, we propose a novel two-stage dynamic structure learning approach for deep SNNs, aimed at maintaining effective sparse training from scratch while optimizing compression efficiency. The first stage evaluates the compressibility of existing sparse subnetworks within SNNs using the PQ index, which facilitates an adaptive determination of the rewiring ratio for synaptic connections based on data compression insights. In the second stage, this rewiring ratio critically informs the dynamic synaptic connection rewiring process, including both pruning and regrowth. This approach significantly improves the exploration of sparse structure training in deep SNNs, adapting sparsity dynamically from the point view of compression efficiency. Our experiments demonstrate that this sparse training appr},
 }
@@ -751,6 +762,7 @@
   url = {https://doi.org/10.1016/J.KNOSYS.2025.112999},
   howpublished = {Knowl. Based Syst.},
   annotation = {中文辅助译名：脉冲神经网络中的上下文门控:通过局部和全局可塑性的整合实现终身学习。},
+  abstract = {Humans learn multiple tasks in succession with minimal mutual interference, through the context gating mechanism in the prefrontal cortex (PFC). The brain-inspired models of spiking neural networks (SNN) have drawn massive attention for their energy efficiency and biological plausibility. To overcome catastrophic forgetting when learning multiple tasks in sequence, current SNN models for lifelong learning focus on memory reserving or regularization-based modification, while lacking SNN to replicate human experimental behavior. Inspired by biological context-dependent gating mechanisms found in PFC, we propose SNN with context gating trained by the local plasticity rule (CG-SNN) for lifelong learning. The iterative training between global and local plasticity for task units is designed to strengthen the connections between task neurons and hidden neurons and preserve the multi-task relevant information. The experiments show that the proposed model is effective in maintaining the past learning experience and has better task-selectivity than other methods during lifelong learning. Our results provide new insights that the CG-SNN model can extend context gating with good scalability on different SNN architectures with different spike-firing mechanisms. Thus, our models have good potential for parallel implementation on neuromorphic hardware and model human's behavior.},
 }
 
 @misc{pan_gang_11079cc89aa8,
@@ -834,6 +846,7 @@
   url = {https://doi.org/10.1007/978-3-031-78172-8_11},
   howpublished = {ICPR (6)},
   annotation = {中文辅助译名：使用监督对比学习的图像合成框架。},
+  abstract = {Text-to-image (T2I) generation aims at producing realistic images corresponding to text descriptions. Generative Adversarial Network (GAN) has proven to be successful in this task. Typical T2I GANs are 2 phase methods that first pretrain an inter-modal representation from aligned image-text pairs and then use GAN to train image generator on that basis. However, such representation ignores the inner-modal semantic correspondence, e.g. the images with same label. The semantic label in priory describes the inherent distribution pattern with underlying cross-image relationships, which is supplement to the text description for understanding the full characteristics of image. In this paper, we propose a framework leveraging both inter- and inner-modal correspondence by label guided supervised contrastive learning. We extend the T2I GANs to two parameter-sharing contrast branches in both pretraining and generation phases. This integration effectively clusters the semantically similar image-text pair representations, thereby fostering the generation of higher-quality images. We demonstrate our framework on four novel T2I GANs by both single-object dataset CUB and multi-object dataset COCO, achieving significant improvements in the Inception Score (IS) and Frechet Inception Distance (FID) metrics of imagegeneration evaluation. Notably, on more complex multi-object COCO, our framework improves FID by 30.1%, 27.3%, 16.2% and 17.1% for AttnGAN, DM-GAN, SSA-GAN and GALIP, respectively. We},
 }
 
 @misc{pan_gang_a6dd83b0b38b,
@@ -1073,6 +1086,7 @@
   url = {https://doi.org/10.18653/V1/2025.FINDINGS-EMNLP.427},
   howpublished = {EMNLP (Findings)},
   annotation = {中文辅助译名：ASD-iLLM：基于真实临床对话干预数据集的自闭症儿童干预大语言模型},
+  abstract = {Currently, leveraging large language models (LLMs) for autism intervention is a significant yet challenging task, particularly when directly employing LLMs as an intervention doctor. Researchers have mainly focused on using prompt engineering for role play as an intervention doctor and integrating auxiliary elements such as visual stimuli to enhance the sensory experience of the intervention, while neglecting the challenge that LLMs’ inherent dialogue style and intervention strategies do not meet the requirements of clinical dialogue interventions. To fill the gap, we propose a comprehensive framework for training LLMs to conduct dialogue interventions in accordance with the principles of Applied Behavior Analysis (ABA) which is commonly used by clinicians. Specifically, we collected clinical recordings of dialogue interventions for autistic children and constructed the topic dialogue dataset ASD-iLLM-8k. By incorporating the system prompt based on the ABA and ASD-iLLM-8k dataset, we fine-tuned LLMs to develop ASD-iLLM. We also proposed a role-play strategy in which LLMs act as autistic children to comprehensively evaluate the doctor model’s capabilities at the dialogue level. Extensive experiments indicate that ASD-iLLM outperforms existing models in both automatic and human evaluation, with intervention strategies and dialogue style more closely resembling those of clinical intervention doctors. Our dataset, model, and code are available on https://github.com/Shuzhong-Lai/A},
 }
 
 @misc{pan_gang_15d4864e1c4a,
@@ -2516,7 +2530,7 @@
   year = {2023},
   doi = {10.48550/ARXIV.2310.05053},
   url = {https://doi.org/10.48550/ARXIV.2310.05053},
-  howpublished = {CoRR},
+  howpublished = {IEEE Trans. Neural Networks Learn. Syst.},
   annotation = {中文辅助译名：FP3O：支持灵活参数共享的多智能体协作近端策略优化},
   abstract = {Existing multi-agent PPO algorithms lack compatibility with different types of parameter sharing when extending the theoretical guarantee of PPO to cooperative multi-agent reinforcement learning (MARL). In this paper, we propose a novel and versatile multi-agent PPO algorithm for cooperative MARL to overcome this limitation. Our approach is achieved upon the proposed full-pipeline paradigm, which establishes multiple parallel optimization pipelines by employing various equivalent decompositions of the advantage function. This procedure successfully formulates the interconnections among agents in a more general manner, i.e., the interconnections among pipelines, making it compatible with diverse types of parameter sharing. We provide a solid theoretical foundation for policy improvement and subsequently develop a practical algorithm called Full-Pipeline PPO (FP3O) by several approximations. Empirical evaluations on Multi-Agent MuJoCo and StarCraftII tasks demonstrate that FP3O outperforms other strong baselines and exhibits remarkable versatility across various parameter-sharing configurations.},
 }

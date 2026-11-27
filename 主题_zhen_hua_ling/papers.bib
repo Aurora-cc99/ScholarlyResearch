@@ -316,6 +316,7 @@
   url = {https://doi.org/10.48550/ARXIV.2609.03283},
   howpublished = {CoRR},
   annotation = {中文辅助译名：语义足以用于语音平均意见得分预测吗？},
+  abstract = {Mean Opinion Score (MOS) is the gold standard for evaluating synthesized speech naturalness. However, current automatic MOS predictors are dominated by self-supervised learning (SSL) models that prioritize high-level semantics, potentially compromising their ability to capture critical acoustic details. In this paper, we systematically investigate representations from three paradigms: SSLs, acoustic-only neural audio codecs (NACs), and unified NACs that integrate semantics into reconstruction-based architectures. Extensive benchmarking on the standard BVCC and multiple out-of-domain (OOD) datasets demonstrates that features synergizing semantic understanding with fine-grained acoustic modeling achieve a higher performance upper bound in speech quality assessment. Ultimately, our findings highlight that semantics alone are not enough; a dual focus on semantic content and acoustic fidelity is essential for robust MOS prediction.},
 }
 
 @misc{zhen_hua_ling_32871f51792996ce,
@@ -358,6 +359,7 @@
   url = {https://doi.org/10.48550/ARXIV.2601.13007},
   howpublished = {CoRR},
   annotation = {中文辅助译名：ArchAgent：使用大语言模型进行可扩展的遗留软件架构恢复},
+  abstract = {Recovering accurate architecture from large-scale legacy software is hindered by architectural drift, missing relations, and the limited context of Large Language Models (LLMs). We present ArchAgent, a scalable agent-based framework that combines static analysis, adaptive code segmentation, and LLM-powered synthesis to reconstruct multiview, business-aligned architectures from cross-repository codebases. ArchAgent introduces scalable diagram generation with contextual pruning and integrates cross-repository data to identify business-critical modules. Evaluations of typical large-scale GitHub projects show significant improvements over existing benchmarks. An ablation study confirms that dependency context improves the accuracy of generated architectures of production-level repositories, and a real-world case study demonstrates effective recovery of critical business logics from legacy projects. The dataset is available at https://github.com/panrusheng/arch-eval-benchmark.},
 }
 
 @misc{zhen_hua_ling_c8dc51c1cd8decea,
@@ -388,7 +390,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2609.04648},
   url = {https://doi.org/10.48550/ARXIV.2609.04648},
-  howpublished = {CoRR},
+  howpublished = {Conference on Empirical Methods in Natural Language Processing (EMNLP)},
   annotation = {中文辅助译名：ConsensusBench：通过结果奖励致密化进行 LLM 推理的共识节点基准},
   abstract = {Reinforcement learning (RL) has become one of the primary paradigms for reasoning enhancement of large language models (LLMs).In particular, Group Relative Policy Optimization (GRPO) and related algorithms have demonstrated strong performance with outcome-level rewards.However, these methods depend solely on the final answer, without feedback regarding which intermediate steps contribute to success or failure.As task complexity and reasoning trajectory length increase, such sparse final-answer rewards become increasingly insufficient.To address this limitation, we introduce CONSENSUSBENCH, a novel dataset designed to provide rule-based process-level signals.We posit that a correct final answer relies on a small set of intermediate conclusions throughout the reasoning process, which can be seen as a verifiable sub-outcome.We identify these sub-outcomes by filtering correct trajectories from N rollouts and clustering semantically equivalent intermediate statements.We call these clustered statements as Consensus Nodes.By integrating a rule-based process reward derived from these nodes into GRPO-style algorithms, we develop a new reinforcement learning signal named Consen-susPR.It directly reduces the reward sparsity of outcome reward across long reasoning trajectories.To facilitate systematic process-level evaluation, we introduce three metrics to our benchmark: Final Answer Accuracy (Acc), Node Coverage Rate (NCR), and Tokens per Node (TPN).Experiments across AIME 2024, AIME 20},
 }
@@ -455,6 +457,7 @@
   url = {https://doi.org/10.48550/ARXIV.2601.14777},
   howpublished = {CoRR},
   annotation = {中文辅助译名：FunCineForge：用于不同电影场景中零镜头电影配音的统一数据集工具包和模型},
+  abstract = {Movie dubbing is the task of synthesizing speech from scripts conditioned on video scenes, requiring accurate lip sync, faithful timbre transfer, and proper modeling of character identity and emotion. However, existing methods face two major limitations: (1) high-quality multimodal dubbing datasets are limited in scale, suffer from high word error rates, contain sparse annotations, rely on costly manual labeling, and are restricted to monologue scenes, all of which hinder effective model training; (2) existing dubbing models rely solely on the lip region to learn audio-visual alignment, which limits their applicability to complex live-action cinematic scenes, and exhibit suboptimal performance in lip sync, speech quality, and emotional expressiveness. To address these issues, we propose FunCineForge, which comprises an end-to-end production pipeline for large-scale dubbing datasets and an MLLM-based dubbing model designed for diverse cinematic scenes. Using the pipeline, we construct the first Chinese television dubbing dataset with rich annotations, and demonstrate the high quality of these data. Experiments across monologue, narration, dialogue, and multi-speaker scenes show that our dubbing model consistently outperforms SOTA methods in audio quality, lip sync, timbre transfer, and instruction following. Code and demos are available at https://anonymous.4open.science/w/FunCineForge.},
 }
 
 @misc{zhen_hua_ling_451f548b4daedf0b,
@@ -549,7 +552,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2608.28233},
   url = {https://doi.org/10.48550/ARXIV.2608.28233},
-  howpublished = {CoRR},
+  howpublished = {Conference on Empirical Methods in Natural Language Processing (EMNLP)},
   annotation = {中文辅助译名：REINS：具有稀疏自动编码器功能的拒绝增强型抑制转向},
   abstract = {Steering with Sparse Autoencoders (SAEs) offers a lightweight inference-time path for adapting the behavior of large language models without retraining.By exposing sparse and interpretable features, SAE steering provides a promising interface for safety control that guides harmful continuations toward refusal.However, we observe that complex wrappers can still undermine existing SAE steering methods on harmful prompts.To evaluate this failure mode systematically, we construct Generalized Undercover Instruction Safety Evaluation (GUISE), a dataset of harmful prompts with complex wrappers.Existing single direction SAE steering methods do not reliably produce refusals on harmful prompts, suggesting that refusal enhancement alone can be too weak when the harmful continuation path remains active.This motivates us to propose Refusal-Enhanced INhibitory Steering (REINS), which suppresses harmful continuation features and enhances safe refusal features in the same SAE feature space.Experiments on GUISE and other datasets show that prior methods either intervene too weakly or achieve only apparent safety through collapse, while REINS substantially reduces harmful responses, markedly improves safe refusals and largely preserves general capabilities.The dataset and code are publicly available at https://github.com/Geralt1020/REINS.},
 }
@@ -569,9 +572,21 @@
   title = {TangleScore: Tangle-Guided Purge and Imprint for Unstructured Knowledge Editing},
   author = {Yuhao Sun and Jun-Yu Ma and Ziqi Peng and Hao-Xiang Xu and Zhen-Hua Ling and Jia-Chen Gu},
   year = {2026},
-  url = {https://dblp.org/rec/conf/iclr/XuPMSLG26},
+  url = {https://proceedings.iclr.cc/paper_files/paper/2026/hash/61889fb323cbc8a566542088e946e19a-Abstract-Conference.html},
   howpublished = {ICLR},
   annotation = {中文辅助译名：TangleScore：用于非结构化知识编辑的缠结引导清除和印记},
+  abstract = {Large language models (LLMs) struggle with inaccurate and outdated information, driving the emergence of knowledge editing as a lightweight alternative. Despite their effectiveness in modifying structured knowledge, existing editing methods often fail to generalize to unstructured cases, particularly those involving inherently hard-to-edit knowledge, where the original facts tend to be more resistant to change. To address this, we propose a metric, TangleScore, that quantifies the intrinsic difficulty of editing a given knowledge instance. This difficulty, in turn, strongly correlates with the model’s ability to generalize the edit to paraphrased and related prompts. Building on this insight, we introduce a TangleScore-driven method termed Purge-Imprint Patch Editing (PIPE), an editing framework that adaptively modulates the purge and imprint of knowledge based on TangleScore of the target knowledge to be edited, thus adjusting the editing strength to match the instance's difficulty, thereby enabling more precise and effective model updates. Experiments applying PIPE to four LLMs of varying sizes on two unstructured knowledge editing datasets show that PIPE significantly outperforms previous editing methods by 6.49% in terms of generalization performance. Extensive evaluation show that PIPE also exhibits effectiveness in structured knowledge editing and strong robustness under batch and sequential editing.},
+}
+
+@misc{zhen_hua_ling_810956dd1300398c,
+  title = {UMelCodec: An Ultra-Low-Bitrate and Lightweight Mel-Domain Neural Speech Codec},
+  author = {Hui-Peng Du and Yang Ai and Zhen-Hua Ling},
+  year = {2026},
+  doi = {10.1109/lsp.2026.3754950},
+  url = {https://doi.org/10.1109/lsp.2026.3754950},
+  howpublished = {IEEE Signal Processing Letters},
+  annotation = {中文辅助译名：UMelCodec：一种超低比特率、轻量化的Mel域神经语音编解码器},
+  abstract = {Ultra-low-bitrate speech coding is crucial for bandwidth-constrained communication and compact storage, but preserving intelligibility, naturalness, and fine-grained acoustic details at bitrates of only a few hundred bps remains challenging. Existing purely acoustic codecs generally operate at relatively high bitrates, whereas incorporating semantic representations can reduce the bitrate, but at the cost of increased complexity. Therefore, we propose UMelCodec, a purely acoustic neural speech codec operating in the mel domain at an ultra-low bitrate of 325 bps with a lightweight architecture. UMelCodec consists of two stages. In the first mel-domain coding stage, alias-free Snake-ConvNeXt (AF-SC) encoder–decoder backbones model temporal and harmonic structures, a factorized single-codebook vector quantizer (VQ) enables ultra-low-bitrate quantization, and a multi-scale mel-spectrogram discriminator (MSMD) improves mel-spectrogram reconstruction. In the second waveform synthesis stage, a lightweight modified discrete cosine transform (MDCT)-based neural vocoder predicts the MDCT spectrum from the reconstructed mel spectrogram and recovers the waveform through inverse MDCT. Experiments on LibriTTS dataset demonstrate that UMelCodec outperforms strong baselines across most objective reconstruction metrics while maintaining competitive subjective naturalness. In terms of model complexity and inference efficiency, UMelCodec has only 19.67 M parameters, requires 1.93 G MACs, and sup},
 }
 
 @misc{zhen_hua_ling_0a89000a90bd8520,
@@ -615,6 +630,7 @@
   url = {https://doi.org/10.1016/J.NEUNET.2025.107562},
   howpublished = {Neural Networks},
   annotation = {中文辅助译名：并行显式估计幅度谱和相位谱以实现高质量语音增强},
+  abstract = {Phase information has a significant impact on speech perceptual quality and intelligibility. However, existing speech enhancement methods encounter limitations in explicit phase estimation due to the non-structural nature and wrapping characteristics of the phase, leading to a bottleneck in enhanced speech quality. To overcome the above issue, in this paper, we proposed MP-SENet, a novel Speech Enhancement Network that explicitly enhances Magnitude and Phase spectra in parallel. The proposed MP-SENet comprises a Transformer-embedded encoder-decoder architecture. The encoder aims to encode the input distorted magnitude and phase spectra into time-frequency representations, which are further fed into time-frequency Transformers for alternatively capturing time and frequency dependencies. The decoder comprises a magnitude mask decoder and a phase decoder, directly enhancing magnitude and wrapped phase spectra by incorporating a magnitude masking architecture and a phase parallel estimation architecture, respectively. Multi-level loss functions explicitly defined on the magnitude spectra, wrapped phase spectra, and short-time complex spectra are adopted to jointly train the MP-SENet model. A metric discriminator is further employed to compensate for the incomplete correlation between these losses and human auditory perception. Experimental results demonstrate that our proposed MP-SENet achieves state-of-the-art performance across multiple speech enhancement tasks, including speec},
 }
 
 @misc{zhen_hua_ling_44122952d5f448eb,
@@ -636,6 +652,7 @@
   url = {https://doi.org/10.21437/INTERSPEECH.2025-700},
   howpublished = {INTERSPEECH},
   annotation = {中文辅助译名：从脑电图解码说话者标准化音调以实现普通话感知},
+  abstract = {The same speech content produced by different speakers exhibits significant differences in pitch contour, yet listeners' semantic perception remains unaffected. This phenomenon may stem from the brain's perception of pitch contours being independent of individual speakers' pitch ranges. In this work, we recorded electroencephalogram (EEG) while participants listened to Mandarin monosyllables with varying tones, phonemes, and speakers. The CE-ViViT model is proposed to decode raw or speaker-normalized pitch contours directly from EEG. Experimental results demonstrate that the proposed model can decode pitch contours with modest errors, achieving performance comparable to state-of-the-art EEG regression methods. Moreover, speaker-normalized pitch contours were decoded more accurately, supporting the neural encoding of relative pitch.},
 }
 
 @misc{zhen_hua_ling_f66b3bdbbfabc91b,
@@ -777,6 +794,7 @@
   url = {https://doi.org/10.21437/INTERSPEECH.2025-1752},
   howpublished = {INTERSPEECH},
   annotation = {中文辅助译名：列表：使用语言模型进行多语言语音合成的独立于语言的语音标记},
+  abstract = {Recently, language model (LM)-based speech synthesis models have shown remarkable naturalness and powerful zero-shot capabilities. In this paradigm, discrete speech tokens play a critical role. Prior work has proposed using automatic speech recognition (ASR) tasks to enhance the semantic information and alignment with text in tokens. However, the commonly used byte-pair encoding (BPE) tokenizer in ASR task leads to significant differences in the text token sets of different languages, making it difficult to exploit language-shared information. This paper proposes to use the International Phonetic Alphabet (IPA) as the training target for ASR to learn language-independent speech tokens. In addition, we propose to use a timbre converter for speaker disentanglement in the speech synthesis model. Our proposed approach effectively improves the speaker similarity and expressiveness in both multilingual and cross-lingual zero-shot speech synthesis.},
 }
 
 @misc{zhen_hua_ling_c25a6df7bc6c0b05,
@@ -840,7 +858,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2509.23755},
   url = {https://doi.org/10.48550/ARXIV.2509.23755},
-  howpublished = {CoRR},
+  howpublished = {IEEE International Conference on Acoustics Speech and Signal Processing},
   annotation = {中文辅助译名：通过参数重要性分析了解语音大语言模型中的文本能力退化},
   abstract = {The integration of speech into Large Language Models (LLMs) has substantially expanded their capabilities, but often at the cost of weakening their core textual competence. This degradation limits the ability of speech-enabled LLMs to fully exploit their pre-trained text-based knowledge. In this work, we analyze the underlying mechanisms of this issue through a focused study of the widely used encoder-adaptor paradigm. We propose an analytical framework based on parameter importance estimation, which reveals that fine-tuning for speech introduces a textual importance distribution shift: the layer-wise allocation of parameters critical to textual reasoning is disrupted. Building on this insight, we investigate two mitigation strategies: layer-wise learning rate scheduling and Low-Rank Adaptation (LoRA), both aim to preserve the original parameter distribution. Experimental results show that both approaches better maintain textual competence than full fine-tuning, while also improving downstream spoken question answering performance. Furthermore, our analysis offers a principled explanation for the effectiveness of the proposed mitigation strategies, linking their benefits to the structural properties of textual knowledge in LLMs.},
 }
@@ -875,6 +893,7 @@
   url = {https://doi.org/10.1016/J.PATCOG.2025.111432},
   howpublished = {Pattern Recognit.},
   annotation = {中文辅助译名：通过语音基础模型的知识蒸馏进行视听表示学习},
+  abstract = {Audio-visual representation learning is crucial for advancing multimodal speech processing tasks, such as lipreading and audio-visual speech recognition. Recently, speech foundation models (SFMs) have shown remarkable generalization capabilities across various speech-related tasks. Building on this progress, we propose an audio-visual representation learning model that leverages cross-modal knowledge distillation from SFMs. In our method, SFMs serve as teachers, from which multi-layer hidden representations are extracted using clean audio inputs. We also introduce a multi-teacher ensemble method to distill the student, which receives audio-visual data as inputs. A novel representational knowledge distillation loss is employed to train the student during pretraining, which is also applied during finetuning to further enhance the performance on downstream tasks. Our experiments utilized both a self-supervised SFM, WavLM, and a supervised SFM, iFLYTEK-speech. The results demonstrated that our proposed method achieved superior or at least comparable performance to previous state-of-the-art baselines across automatic speech recognition, visual speech recognition, and audio-visual speech recognition tasks. Additionally, comprehensive ablation studies and the visualization of learned representations were conducted to evaluate the effectiveness of our proposed method.},
 }
 
 @misc{zhen_hua_ling_70c62d537d08b7d4,
@@ -894,7 +913,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2510.09974},
   url = {https://doi.org/10.48550/ARXIV.2510.09974},
-  howpublished = {CoRR},
+  howpublished = {IEEE Transactions on Audio Speech and Language Processing},
   annotation = {中文辅助译名：通用离散域语音增强},
   abstract = {In real-world scenarios, speech signals are inevitably corrupted by various types of interference, making speech enhancement (SE) a critical task for robust speech processing. However, most existing SE methods only handle a limited range of distortions, such as additive noise, reverberation, or band limitation, while the study of SE under multiple simultaneous distortions remains limited. This gap affects the generalization and practical usability of SE methods in real-world environments. To address this gap, this paper proposes a novel Universal Discrete-domain SE model called UDSE. UDSE primarily works to enhance speech by predicting clean discrete tokens that are quantized by the residual vector quantizer (RVQ) of a pre-trained neural speech codec and are predicted in accordance with the RVQ rules. Specifically, UDSE first extracts global features from the degraded speech. Guided by these global features, the clean token prediction for each VQ follows the rules of RVQ, where the prediction of each VQ relies on the results of the preceding ones. Finally, the predicted clean tokens from all VQs are decoded to reconstruct the clean speech waveform. During training, the UDSE model employs a teacher-forcing strategy, and is optimized with cross-entropy loss. Experimental results confirm that the proposed UDSE model can effectively enhance speech degraded by various conventional and unconventional distortions, e.g., additive noise, reverberation, band limitation, clipping, phase},
 }
@@ -1069,7 +1088,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2509.14684},
   url = {https://doi.org/10.48550/ARXIV.2509.14684},
-  howpublished = {CoRR},
+  howpublished = {IEEE International Conference on Acoustics Speech and Signal Processing},
   annotation = {中文辅助译名：DAIEN-TTS：用于环境感知文本到语音合成的解缠结音频填充},
   abstract = {This paper presents DAIEN-TTS, a zero-shot text-to-speech (TTS) framework that enables ENvironment-aware synthesis through Disentangled Audio Infilling. By leveraging separate speaker and environment prompts, DAIEN-TTS allows independent control over the timbre and background environment of the synthesized speech. Built upon F5-TTS, the proposed DAIEN-TTS first incorporates a pre-trained speech-environment separation (SES) module to disentangle the environmental speech into mel-spectrograms of clean speech and environment audio. Two random span masks of varying lengths are then applied to both mel-spectrograms, which, together with the text embedding, serve as conditions for infilling the masked environmental mel-spectrogram, enabling the simultaneous continuation of personalized speech and time-varying environmental audio. To further enhance controllability during inference, we adopt dual classifier-free guidance (DCFG) for the speech and environment components and introduce a signal-to-noise ratio (SNR) adaptation strategy to align the synthesized speech with the environment prompt. Experimental results demonstrate that DAIEN-TTS generates environmental personalized speech with high naturalness, strong speaker similarity, and high environmental fidelity.},
 }
@@ -1157,6 +1176,7 @@
   url = {https://doi.org/10.48550/ARXIV.2502.11094},
   howpublished = {CoRR},
   annotation = {中文辅助译名：SyncSpeech：基于 Temporal Masked Transformer 的低延迟、高效双流文本转语音},
+  abstract = {Current text-to-speech (TTS) models face a persistent limitation: autoregressive (AR) models suffer from low generation efficiency, while modern non-autoregressive (NAR) models experience high latency due to their unordered temporal nature. To bridge this divide, we introduce SyncSpeech, an efficient and low-latency TTS model based on the proposed Temporal Mask Transformer (TMT) paradigm. TMT synergistically unifies the temporally ordered generation of AR models with the parallel decoding efficiency of NAR models. TMT is realized through a meticulously designed sequence construction rule, a corresponding training objective, and a specialized hybrid attention mask. Furthermore, with the primary aim of enhancing training efficiency, a high-probability masking strategy is introduced, which also leads to a significant improvement in overall model performance. During inference, SyncSpeech achieves high efficiency by decoding all speech tokens corresponding to each newly arrived text token in a single step, and low latency by beginning to generate speech immediately upon receiving the second text token from the streaming input. Evaluations show that SyncSpeech maintains speech quality comparable to the modern AR TTS model, while achieving a 5.8-fold reduction in first-packet latency and an 8.8-fold improvement in real-time factor. Speech samples are available at https://SyncSpeech.github.io/https://SyncSpeech.github.io/.},
 }
 
 @misc{zhen_hua_ling_cdfa0b9bca5e6998,
@@ -1178,6 +1198,7 @@
   url = {https://doi.org/10.48550/ARXIV.2505.10599},
   howpublished = {CoRR},
   annotation = {中文辅助译名：UDDETTS：统一离散和维度情感以实现可控的情感文本转语音},
+  abstract = {Recent large language models (LLMs) have made great progress in the field of text-to-speech (TTS), but they still face major challenges in synthesizing fine-grained emotional speech in an interpretable manner. Traditional methods rely on discrete emotion labels to control emotion categories and intensities, which cannot capture the complexity and continuity of human emotional perception and expression. The lack of large-scale emotional speech datasets with balanced emotion distributions and fine-grained emotional annotations often causes overfitting in synthesis models and impedes effective emotion control. To address these issues, we propose UDDETTS, a universal LLM framework unifying discrete and dimensional emotions for controllable emotional TTS. This model introduces the interpretable Arousal-Dominance-Valence (ADV) space for dimensional emotion description and supports emotion control driven by either discrete emotion labels or nonlinearly quantified ADV values. Furthermore, a semi-supervised training strategy is designed to comprehensively utilize diverse speech datasets with different types of emotional annotations to train the UDDETTS. Experiments show that UDDETTS achieves linear emotion control along three interpretable dimensions, and exhibits superior end-to-end emotional speech synthesis capabilities. Code and demos are available at: https://anonymous.4open.science/w/UDDETTS.},
 }
 
 @misc{zhen_hua_ling_5c27b1fe3e8b7ced,
@@ -1207,7 +1228,7 @@
   year = {2024},
   doi = {10.48550/ARXIV.2404.08857},
   url = {https://doi.org/10.48550/ARXIV.2404.08857},
-  howpublished = {CoRR},
+  howpublished = {IEEE Transactions on Audio Speech and Language Processing},
   annotation = {中文辅助译名：带文本提示的语音属性编辑},
   abstract = {Despite recent advancements in speech generation with text prompt providing control over speech style, voice attributes in synthesized speech remain elusive and challenging to control. This paper introduces a novel task: voice attribute editing with text prompt, with the goal of making relative modifications to voice attributes according to the actions described in the text prompt. To solve this task, VoxEditor, an end-to-end generative model, is proposed. In VoxEditor, addressing the insufficiency of text prompt, a Residual Memory (ResMem) block is designed, that efficiently maps voice attributes and these descriptors into the shared feature space. Additionally, the ResMem block is enhanced with a voice attribute degree prediction (VADP) block to align voice attributes with corresponding descriptors, addressing the imprecision of text prompt caused by non-quantitative descriptions of voice attributes. We also establish the open-source VCTK-RVA dataset, which leads the way in manual annotations detailing voice characteristic differences among different speakers. Extensive experiments demonstrate the effectiveness and generalizability of our proposed method in terms of both objective and subjective metrics. The dataset and audio samples are available on the website.},
 }
@@ -1790,7 +1811,7 @@
   year = {2023},
   doi = {10.48550/ARXIV.2310.10322},
   url = {https://doi.org/10.48550/ARXIV.2310.10322},
-  howpublished = {CoRR},
+  howpublished = {Transactions on machine learning research},
   annotation = {中文辅助译名：通过双向语言模型编辑解开逆转魔咒},
   abstract = {Large language models (LLMs) are prone to hallucinate unintended text due to false or outdated knowledge. Since retraining LLMs is resource intensive, there has been a growing interest in model editing. Despite the emergence of benchmarks and approaches, existing unidirectional editing and evaluation paradigms have failed to explore the reversal curse. In this paper, we study bidirectional language model editing, aiming to provide a rigorous evaluation to assess if edited LLMs can recall the editing knowledge bidirectionally. A metric of reverse generalization is introduced and a benchmark dubbed Bidirectional Assessment for Knowledge Editing (BAKE) is constructed to evaluate if post-edited models can recall the edited knowledge in the reverse direction of editing. We conduct extensive experiments using a variety of editing methods and LLMs. The results show that while most editing methods are able to accurately recall editing facts along the modification direction, they exhibit substantial systematic deficiencies when evaluating in the reverse direction. To further investigate the underlying causes of reversal curse and to explore potential strategies for mitigation, a detailed analysis is conducted from three perspectives. Our findings reveal that although In-Context Learning (ICL) can mitigate the reversal curse to a certain extent, it lacks continuity, is limited by the input length, and may introduce hallucinations. Therefore, combining the advantages of ICL and other ed},
 }

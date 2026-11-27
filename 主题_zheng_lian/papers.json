@@ -48,7 +48,7 @@
     "openalex_author_id": "https://openalex.org/A5001973434",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -625,7 +625,7 @@
     "openalex_author_id": "https://openalex.org/A5001973434",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 5,
+    "cited_by_count": 7,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -780,7 +780,7 @@
     "openalex_author_id": "https://openalex.org/A5135670889",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 1,
+    "cited_by_count": 3,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "arXiv exact normalized-title match",
@@ -1181,7 +1181,11 @@
       "于子桐：视觉感知、语音信号与通用人工智能",
       "彭小江：情感与大模型评测基准、数据集及综述"
     ],
-    "dblp_key": "journals/corr/abs-2608-25664"
+    "dblp_key": "journals/corr/abs-2608-25664",
+    "abstract_en": "Existing affective benchmarks largely rely on fixed recordings, where observation conditions are predetermined before inference. Consequently, they mainly evaluate passive affect recognition while overlooking a key question for embodied agents: how to actively acquire informative affective evidence. We introduce AffectSim, a controllable interactive 3D simulation benchmark for embodied affective perception. AffectSim represents affective behaviors as replayable 3D episodes and separates the underlying behavior from how it is observed, enabling systematic control over distance, orientation, occlusion, scene geometry, and agent viewpoint. It contains 27,647 episodes across five emotion categories and 57 scenes. Across 24 frozen perception-model configurations, we show that observation quality substantially affects recognition. To examine whether active sensing can recover this gap, we establish a training-free heuristic baseline, which improves recognition in 21 of 24 settings. Building on this, we propose Evidence-Aware Observation Gate (EAOG) to adaptively assess whether additional observation is still beneficial. These results show that affective perception depends not only on the observed behavior, but also on how evidence is acquired. By making observation acquisition experimentally controllable, AffectSim provides a foundation for studying embodied affective perception in interactive 3D environments. All benchmark assets, code, and simulation environments will be released.",
+    "abstract_source": "arxiv_api",
+    "pdf_url": "https://arxiv.org/pdf/2608.25664",
+    "abstract_zh": "现有的情感基准主要依赖固定录音，其中观察条件在推理之前就已预设。因此，它们主要评估被动情感识别，而忽略了体现化智能体的一个关键问题：如何主动获取有信息量的情感证据。我们引入了 AffectSim，一种可控的交互式 3D 仿真基准，用于体现化情感感知。AffectSim 将情感行为表示为可重放的 3D 情节，并将潜在行为与其观察方式分开，从而能够系统地控制距离、方向、遮挡、场景几何和智能体视角。它包含 5 个情绪类别和 57 个场景的 27,647 个情节。在 24 个固定感知模组中……"
   },
   {
     "title": "AStar: Boosting Multimodal Reasoning with Automated Structured Thinking",
@@ -1622,12 +1626,14 @@
     "scholar_ids": [
       "zheng_lian",
       "bjorn_schuller",
-      "zebang_cheng"
+      "zebang_cheng",
+      "zhi_qi_cheng"
     ],
     "scholar_names": [
       "连政",
       "Björn W. Schuller",
-      "程泽邦"
+      "程泽邦",
+      "Zhi-Qi Cheng"
     ],
     "source_record_ids": [
       "zheng_lian_3a9a346851fd"
@@ -1682,13 +1688,29 @@
         ],
         "confidence": "medium",
         "note": ""
+      },
+      "zhi_qi_cheng": {
+        "category_id": "emotion_benchmark",
+        "label": "情感数据集、基准与评测",
+        "scholar_name": "Zhi-Qi Cheng",
+        "secondary_tags": [
+          "情感智能评测",
+          "多模态情感理解",
+          "情感计算与LLM",
+          "多模态情感识别",
+          "情感理解",
+          "情感大模型"
+        ],
+        "confidence": "medium",
+        "note": ""
       }
     },
     "global_record_id": "450bb5e765a4fbb5",
     "primary_categories_by_scholar": [
       "连政：脑电基准、数据与评测",
       "Björn W. Schuller：情感大模型、知识推理与评测基准",
-      "程泽邦：情感与大模型评测基准、数据集及综述"
+      "程泽邦：情感与大模型评测基准、数据集及综述",
+      "Zhi-Qi Cheng：情感数据集、基准与评测"
     ],
     "dblp_key": "journals/corr/abs-2604-23348",
     "abstract_en": "Recent multimodal large language models (MLLMs) have shown strong capabilities in perception, reasoning, and generation, and are increasingly used in applications such as social robots and human-computer interaction, where understanding human emotions is essential. However, existing benchmarks mainly formulate emotion understanding as a static recognition problem, leaving it largely unclear whether current MLLMs can understand emotion as a dynamic process that evolves, shifts between states, and unfolds across diverse social contexts. To bridge this gap, we present EmoTrans, a benchmark for evaluating emotion dynamics understanding in multimodal videos. EmoTrans contains 1,000 carefully collected and manually annotated video clips, covering 12 real-world scenarios, and further provides over 3,000 task-specific question-answer (QA) pairs for fine-grained evaluation. The benchmark introduces four tasks, namely Emotion Change Detection (ECD), Emotion State Identification (ESI), Emotion Transition Reasoning (ETR), and Next Emotion Prediction (NEP), forming a progressive evaluation framework from coarse-grained detection to deeper reasoning and prediction. We conduct a comprehensive evaluation of 18 state-of-the-art MLLMs on EmoTrans and obtain two main findings. First, although current MLLMs show relatively stronger performance on coarse-grained emotion change detection, they still struggle with fine-grained emotion dynamics modeling. Second, socially complex settings, especially multi-person scenarios, remain substantially challenging, while reasoning-oriented variants do not consistently yield clear improvements. To facilitate future research, we publicly release the benchmark, evaluation protocol, and code at https://github.com/Emo-gml/EmoTrans.",
@@ -1838,7 +1860,7 @@
     "openalex_author_id": "https://openalex.org/A5027572653",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 3,
+    "cited_by_count": 4,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -1981,7 +2003,7 @@
     "source_url": "https://dblp.org/rec/journals/corr/abs-2605-22177.html",
     "openalex_id": "",
     "openalex_author_id": "",
-    "cited_by_count": 0,
+    "cited_by_count": 2,
     "abstract_en": "The proliferation of large language models (LLMs) and modular skills has endowed autonomous agents with increasingly powerful capabilities. Existing frameworks typically rely on monolithic LLMs and fixed logic to interface with these skills. This gives rise to a critical bottleneck: different LLMs offer distinct advantages across diverse domains, yet current frameworks fail to exploit the complementary strengths of models and skills, thereby limiting their performance on downstream tasks. In this paper, we present Maestro (Multimodal Agent for Expert-Skill Targeted Reinforced Orchestration), a Reinforcement Learning (RL)-driven orchestration framework that reframes heterogeneous multimodal tasks as a sequential decision-making process over a hierarchical model-skill registry. Rather than consolidating all knowledge into a single model, Maestro trains a lightweight policy to dynamically compose ensembles of frozen expert models and a two-tier skill library, deciding at each step whether to invoke an external expert, which model-skill pair to select, and when to terminate. The policy is optimized via outcome-based RL, requiring no step-level supervision. We evaluate Maestro across ten representative multimodal benchmarks spanning mathematical reasoning, chart understanding, high-resolution perception, and domain-specific analysis. With only a 4B orchestrator, Maestro achieves an average accuracy of 70.1%, surpassing both GPT-5 (69.3%) and Gemini-2.5-Pro (68.7%). Crucially, the learned coordination policy generalizes to unseen models and skills without retraining: augmenting the registry with out-of-domain experts yields a 59.5% average on four challenging benchmarks, outperforming all closed-source baselines. Maestro further maintains high computational efficiency with low latency. The source code is available at https://github.com/jinyangwu/Maestro.",
     "abstract_zh": "大语言模型（LLM）和模块化技能的激增赋予了自主智能体越来越强大的能力。现有框架通常依赖于整体大语言模型和固定逻辑来与这些技能交互。这就产生了一个关键瓶颈：不同的大语言模型在不同领域提供独特的优势，但当前的框架无法利用模型和技能的互补优势，从而限制了它们在下游任务上的表现。在本文中，我们提出了 Maestro（用于专家技能目标强化编排的多模态智能体），这是一种强化学习 (RL) 驱动的编排框架，可重构异构多模态...",
     "abstract_source": "arxiv_api",
@@ -2044,9 +2066,77 @@
       "连政：脑电基准、数据与评测",
       "陶建华：脑电基准、数据与评测"
     ],
-    "resource_status": "已关联公开代码/数据/模型资源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "eeg_benchmark",
     "primary_category": "脑电基准、数据与评测"
+  },
+  {
+    "title": "MedJev: A System One Vision-Language Decision Model for Fast and Effective Medical Image Understanding",
+    "title_en": "MedJev: A System One Vision-Language Decision Model for Fast and Effective Medical Image Understanding",
+    "title_zh": "MedJev：用于快速高效医疗影像理解的一体化视觉-语言决策模型",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": [
+      "Fan Zhang",
+      "Hao Wu",
+      "Jinyang Wu",
+      "Hongyu Qu",
+      "Zheng Lian",
+      "Dongfu Yin",
+      "Qingsong Wen",
+      "Pheng‐Ann Heng"
+    ],
+    "doi": "10.48550/arxiv.2611.20992",
+    "dblp_key": "",
+    "paper_url": "https://arxiv.org/abs/2611.20992",
+    "pdf_url": "https://arxiv.org/pdf/2611.20992",
+    "source_url": "https://openalex.org/W7234802650",
+    "abstract_en": "Medical image understanding with vision-language models (VLMs) typically relies on autoregressively generating reasoning and answer tokens. These unnecessary tokens make the inference cost scale with the response length and force the answer to be parsed from free-form text, incurring avoidable latency and decision errors. To this end, we introduce \\textsc{MedJev}, a \\emph{system one} vision-language decision model that maps medical images, questions, and candidate answers directly to decisions in a single multimodal forward pass, without any autoregressive generation process. For fast inference, \\textsc{MedJev} removes the upper language layers and the generative output pathway, while keeping the full vision pathway and all visual tokens. On this shortened backbone, a decision head scores each candidate by pretrained query--key matching and refines the scores with a lightweight multilayer perceptron (MLP) residual, coupling the pretrained matching structure with task-specific nonlinear discrimination. Built on Qwen3.5-4B, \\textsc{MedJev}-4B improves both accuracy and speed over the original model on each of four medical image classification and visual question answering benchmarks, with an absolute accuracy gain of \\textbf{7.93\\%} and a \\textbf{6.04$\\times$} end-to-end speedup. Further comparison with 20 cutting-edge models shows that \\textsc{MedJev}-4B achieves state-of-the-art performance and inference speed among 4B--9B general and medical VLMs, indicating that direct multimodal decision making is an effective route to fast and effective medical image understanding.",
+    "abstract_zh": "利用视觉-语言模型（VLMs）进行医学图像理解通常依赖于自回归地生成推理和答案标记。这些不必要的标记使推理成本随响应长度而增加，并迫使答案必须从自由文本中解析，从而导致不必要的延迟和决策错误。为此，我们引入了\\textsc{MedJev}，一个\\emph{系统一}视觉-语言决策模型，它将医学图像、问题和候选答案直接映射到一次多模态前向传递中的决策，而无需任何自回归生成过程。为了实现快速推理，\\textsc{MedJev}移除了上层语言层和生成输出路径，同时保留了完整的视觉路径和所有视觉标记。O...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 1,
+    "topics": [
+      "多模态与大语言模型"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5001973434，2026-11-27更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "zheng_lian_eba8580778294c0c",
+    "global_record_id": "eba8580778294c0c",
+    "scholar_id": "zheng_lian",
+    "scholar_name": "连政",
+    "scholar_ids": [
+      "zheng_lian"
+    ],
+    "scholar_names": [
+      "连政"
+    ],
+    "source_record_ids": [
+      "zheng_lian_eba8580778294c0c"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "zheng_lian": {
+        "category_id": "eeg_foundation",
+        "label": "脑电基础模型与通用解码",
+        "scholar_name": "连政",
+        "secondary_tags": [
+          "多模态与大语言模型"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "连政：脑电基础模型与通用解码"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "eeg_foundation",
+    "primary_category": "脑电基础模型与通用解码",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
   },
   {
     "title": "MER 2026: From Discriminative Emotion Recognition to Generative Emotion Understanding",
@@ -2102,7 +2192,7 @@
     "openalex_author_id": "https://openalex.org/A5135670889",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 14,
+    "cited_by_count": 15,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "arXiv exact normalized-title match",
@@ -2135,7 +2225,8 @@
       "bjorn_schuller",
       "erik_cambria",
       "xiaojiang_peng",
-      "zebang_cheng"
+      "zebang_cheng",
+      "zhi_qi_cheng"
     ],
     "scholar_names": [
       "陶建华",
@@ -2145,7 +2236,8 @@
       "Björn W. Schuller",
       "Erik Cambria",
       "彭小江",
-      "程泽邦"
+      "程泽邦",
+      "Zhi-Qi Cheng"
     ],
     "source_record_ids": [
       "jianhua_tao_0a595a9c5e70",
@@ -2270,6 +2362,21 @@
         ],
         "confidence": "medium",
         "note": ""
+      },
+      "zhi_qi_cheng": {
+        "category_id": "emotion_benchmark",
+        "label": "情感数据集、基准与评测",
+        "scholar_name": "Zhi-Qi Cheng",
+        "secondary_tags": [
+          "情感计算",
+          "语音与对话",
+          "多模态情感理解",
+          "人机交互",
+          "情感智能",
+          "脑电情感计算与脑机接口"
+        ],
+        "confidence": "medium",
+        "note": ""
       }
     },
     "global_record_id": "ddce5ddae6a2dfb0",
@@ -2281,7 +2388,8 @@
       "Björn W. Schuller：自然语言处理、多模态学习与通用方法",
       "Erik Cambria：自然语言处理、多模态学习与通用方法",
       "彭小江：情感与大模型评测基准、数据集及综述",
-      "程泽邦：情感与大模型评测基准、数据集及综述"
+      "程泽邦：情感与大模型评测基准、数据集及综述",
+      "Zhi-Qi Cheng：情感数据集、基准与评测"
     ],
     "dblp_key": "journals/corr/abs-2604-19417",
     "pdf_url": "https://doi.org/10.1145/3767308.3838604",
@@ -2333,7 +2441,7 @@
     "openalex_author_id": "https://openalex.org/A5027572653",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 82,
+    "cited_by_count": 89,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -2602,13 +2710,15 @@
       "zheng_lian",
       "guoying_zhao",
       "bjorn_schuller",
-      "erik_cambria"
+      "erik_cambria",
+      "jianhua_tao"
     ],
     "scholar_names": [
       "连政",
       "赵国英",
       "Björn W. Schuller",
-      "Erik Cambria"
+      "Erik Cambria",
+      "陶建华"
     ],
     "source_record_ids": [
       "zheng_lian_e8337a839a90",
@@ -2676,6 +2786,21 @@
         ],
         "confidence": "medium",
         "note": ""
+      },
+      "jianhua_tao": {
+        "category_id": "eeg_affect",
+        "label": "情感脑电与多模态生理信号",
+        "scholar_name": "陶建华",
+        "secondary_tags": [
+          "情感智能评测",
+          "多模态情感理解",
+          "情感计算与LLM",
+          "多模态情感识别",
+          "情感理解",
+          "情感大模型"
+        ],
+        "confidence": "medium",
+        "note": ""
       }
     },
     "global_record_id": "17877ad4e3ef488e",
@@ -2683,7 +2808,8 @@
       "连政：脑电基准、数据与评测",
       "赵国英：情感理解与多模态推理",
       "Björn W. Schuller：自然语言处理、多模态学习与通用方法",
-      "Erik Cambria：自然语言处理、多模态学习与通用方法"
+      "Erik Cambria：自然语言处理、多模态学习与通用方法",
+      "陶建华：情感脑电与多模态生理信号"
     ],
     "pdf_url": "https://doi.org/10.1145/3767308.3842131",
     "abstract_en": "MRAC 2026 marks the fourth edition of this workshop. The official website is available at: https://react-ws.github.io/2026_mrac/. Centered on affective computing, the workshop emphasizes multimodal, generative, and responsible AI technologies. This year, we received 40 submissions, a new milestone that underscores the growing interest in our workshop within the research community. The workshop has two tracks: Track 1 hosts the MER 2026 Challenge, comprising four tracks: MER-Cross focuses on emotion recognition in dyadic interactions; MER-FG targets fine-grained emotion recognition; MER-Prefer centers on human emotion preferences; and MER-PS integrates physiological signals for emotion recognition. MER 2026 has attracted approximately 300 registered teams, with 108 participating in MER-Cross, 64 in MER-FG, 82 in MER-Prefer, and 111 in MER-PS. We also invite participants to submit their challenge solutions to our workshop. Track 2 mainly focuses on the multimodal, generative, and responsible Affective Computing area. The creation, evaluation, and deployment of emotion-AI models require large amounts of multimodal data spanning RGB images, video, audio, text, and physiological signals. In principle, the development of any AI system must be guided by a concern for its impact on humans. The aim should be to augment and enhance human capabilities, not replace them, while drawing inspiration from human intelligence and prioritizing safety. MRAC 2026 aims to bring together affective computing researchers to advance the development of this field.",
@@ -2770,12 +2896,14 @@
     "scholar_ids": [
       "zheng_lian",
       "karim_jerbi",
-      "zebang_cheng"
+      "zebang_cheng",
+      "zhi_qi_cheng"
     ],
     "scholar_names": [
       "连政",
       "卡里姆·杰尔比",
-      "程泽邦"
+      "程泽邦",
+      "Zhi-Qi Cheng"
     ],
     "source_record_ids": [
       "zheng_lian_3307550782d9",
@@ -2828,13 +2956,29 @@
         ],
         "confidence": "medium",
         "note": ""
+      },
+      "zhi_qi_cheng": {
+        "category_id": "emotion_benchmark",
+        "label": "情感数据集、基准与评测",
+        "scholar_name": "Zhi-Qi Cheng",
+        "secondary_tags": [
+          "情感智能评测",
+          "多模态情感理解",
+          "情感计算与LLM",
+          "多模态情感识别",
+          "情感理解",
+          "情感大模型"
+        ],
+        "confidence": "medium",
+        "note": ""
       }
     },
     "global_record_id": "e1002f974354b382",
     "primary_categories_by_scholar": [
       "连政：脑电基准、数据与评测",
       "卡里姆·杰尔比：脑电基础模型与通用解码",
-      "程泽邦：情感大模型、多模态指令微调与共情生成"
+      "程泽邦：情感大模型、多模态指令微调与共情生成",
+      "Zhi-Qi Cheng：情感数据集、基准与评测"
     ],
     "pdf_url": "https://doi.org/10.1145/3767308.3842142",
     "abstract_en": "Multimedia intelligence primarily models observable content and behavior, yet many human-centered tasks depend on neural and bodily dynamics. Multimodal neurophysiological intelligence addresses this gap by relating EEG, fNIRS, ECG, EMG, and other biosignals to synchronized multimedia and contextual information. We synthesize 13 NeuroMM 2026 Workshop and Grand Challenge papers across four directions: neuroclinical analysis; context, behavior, and well-being; personalized generation; and brain--computer interfaces. The interictal epileptiform discharge (IED) Grand Challenge grounds this agenda in a clinical case combining physiological evidence with observable context. Across these directions, we identify three priorities: explicit modality roles, validation across time, people, devices, and recording conditions, and evaluation aligned with intended use and deployment-time data access. NeuroMM thus extends human-aware multimedia toward task-grounded integration of behavior, context, and physiology.",
@@ -2919,11 +3063,13 @@
     "resource_status": "本轮未关联到独立资源；不等于作者未开源，未逐篇全文穷尽检索",
     "scholar_ids": [
       "zheng_lian",
-      "zebang_cheng"
+      "zebang_cheng",
+      "zhi_qi_cheng"
     ],
     "scholar_names": [
       "连政",
-      "程泽邦"
+      "程泽邦",
+      "Zhi-Qi Cheng"
     ],
     "source_record_ids": [
       "zheng_lian_dccb986e41a0"
@@ -2963,12 +3109,28 @@
         ],
         "confidence": "medium",
         "note": ""
+      },
+      "zhi_qi_cheng": {
+        "category_id": "emotion_benchmark",
+        "label": "情感数据集、基准与评测",
+        "scholar_name": "Zhi-Qi Cheng",
+        "secondary_tags": [
+          "情感智能评测",
+          "多模态情感理解",
+          "情感计算与LLM",
+          "多模态情感识别",
+          "情感理解",
+          "情感大模型"
+        ],
+        "confidence": "medium",
+        "note": ""
       }
     },
     "global_record_id": "bfafdd862013c325",
     "primary_categories_by_scholar": [
       "连政：脑电基准、数据与评测",
-      "程泽邦：情感大模型、多模态指令微调与共情生成"
+      "程泽邦：情感大模型、多模态指令微调与共情生成",
+      "Zhi-Qi Cheng：情感数据集、基准与评测"
     ],
     "pdf_url": "https://doi.org/10.1145/3767308.3837694",
     "abstract_en": "Interictal epileptiform discharges (IEDs) support epilepsy diagnosis, but automated analysis is challenged by sparse, heterogeneous events that resemble normal variants and physiological or acquisition artifacts. NeuroMM 2026 advances multimodal neurophysiological intelligence by combining EEG-centered physiology with synchronized multimedia evidence of behavior and recording context. Its public release contains 25,426 four-second epochs from 84 subjects, while held-out evaluation spans physiological IED detection, context-enhanced detection, and five-class spatial-distribution classification. Controlled baselines show that visual context can substantially improve compatible models but is not consistently beneficial, and validation-to-hidden rank shifts expose generalization limits. The benchmark supports reproducible IED research and motivates reliability-aware fusion, artifact robustness, and deployment-efficient evaluation.",
@@ -3153,12 +3315,18 @@
       "情感理解与情感智能",
       "情感大模型与多模态基础模型",
       "情感计算与情绪理解",
-      "多模态与大语言模型"
+      "多模态与大语言模型",
+      "情感智能",
+      "强化学习与决策优化"
     ],
     "verification": "主题筛选候选；核心纳入（情感智能评测与情感计算）；批量作者作品扩展记录",
     "status": "候选条目/需按作者主页继续核验",
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_d8ca553c80fc"
+    ],
+    "code_urls": [
+      "https://github.com/waHAHJIAHAO/OneEmo"
+    ],
     "data_urls": [],
     "model_urls": [],
     "openalex_id": "",
@@ -3192,7 +3360,7 @@
     "scholar_id": "zheng_lian",
     "scholar_name": "连政",
     "work_title_group": "fc6911cc0a48",
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源，未逐篇全文穷尽检索",
+    "resource_status": "已关联公开资源入口",
     "scholar_ids": [
       "zheng_lian",
       "xiaojiang_peng"
@@ -3246,7 +3414,11 @@
       "连政：脑电基准、数据与评测",
       "彭小江：情感与大模型评测基准、数据集及综述"
     ],
-    "dblp_key": "journals/corr/abs-2608-06013"
+    "dblp_key": "journals/corr/abs-2608-06013",
+    "abstract_en": "Multimodal Large Language Models (MLLMs) have demonstrated remarkable capabilities in emotional intelligence. However, prevailing research predominantly focuses on task-specific specialization, often neglecting inter-task synergy and leaving latent reasoning potential underexplored. To bridge this gap, we introduce OneEmo, a unified affective generalist capable of mastering emotion perception, comprehension, and interaction. For this purpose, we first construct EmoWorld-130K, a comprehensive dataset that distills specialized affective knowledge into explicit reasoning trajectories via a human-in-the-loop workflow. Supervised fine-tuning on this corpus reveals significant mutual benefits derived from multi-task learning. Second, to fully unlock the latent reasoning potential, we propose Emo-Chord, a novel reinforcement learning strategy that stabilizes optimization through unified multi-task reward allocation. Extensive experiments demonstrate that OneEmo achieves state-of-the-art performance against similarly sized baselines across most benchmarks. Notably, despite having significantly fewer parameters than commercial models, OneEmo delivers highly competitive results. This paper paves the way for more reliable and interpretable affective computing. The code is available at https://github.com/waHAHJIAHAO/OneEmo.",
+    "abstract_source": "arxiv_api",
+    "pdf_url": "https://arxiv.org/pdf/2608.06013",
+    "abstract_zh": "多模态大型语言模型（MLLMs）在情绪智能方面展示了卓越的能力。然而，现有研究主要集中于特定任务的专业化，往往忽略任务间的协同效应，使潜在的推理能力未被充分探索。为弥补这一空白，我们提出了 OneEmo，一种统一的情感通用模型，能够掌握情绪感知、理解和交互。为此，我们首先构建了 EmoWorld-130K，这是一套综合性数据集，通过人机结合的工作流程将专业情感知识提炼为明确的推理轨迹。在该语料上进行的监督微调显示了多任务学习带来的显著互惠效益。其次，为了完全无监督地…"
   },
   {
     "title": "OPID: On-Policy Skill Distillation for Agentic Reinforcement Learning",
@@ -3334,7 +3506,7 @@
       "连政：脑电基础模型与通用解码",
       "陶建华：脑电基础模型与通用解码"
     ],
-    "resource_status": "已关联公开代码/数据/模型资源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "eeg_foundation",
     "primary_category": "脑电基础模型与通用解码"
   },
@@ -3438,11 +3610,13 @@
     "source_url": "https://dblp.org/rec/journals/ai/RenYWTLWLFBZ26.html",
     "openalex_id": "https://openalex.org/W4415025624",
     "openalex_author_id": "",
-    "cited_by_count": 0,
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "topics": [],
+    "cited_by_count": 4,
+    "abstract_en": "Neural speech generation (NSG) has rapidly advanced as a key component of artificial intelligence-generated content, enabling the generation of high-quality, highly realistic speech for diverse applications. This development increases the risk of technique misuse and threatens social security. Audio watermarking can embed imperceptible marks into generated audio, providing a promising approach for secure NSG usage. However, current audio watermarking methods are mainly applied at the audio-level or feature-level, which are not suitable for open-sourced scenarios where source codes and model weights are released. To address this limitation, we propose a Plug-and-play Parameter-level WaterMarking (P2Mark) method for NSG. Specifically, we embed watermarks into the released model weights, offering a reliable solution for proactively tracing and protecting model copyrights in open-source scenarios. During training, we introduce a lightweight watermark adapter into the pre-trained model, allowing watermark information to be merged into the model via this adapter. This design ensures both the flexibility to modify the watermark before model release and the security of embedding the watermark within model parameters after model release. Meanwhile, we propose a gradient orthogonal projection optimization strategy to ensure the quality of the generated audio and the accuracy of watermark preservation. Experimental results on two mainstream waveform decoders in NSG (i.e., vocoder and codec) demonstrate that P2Mark achieves comparable performance to state-of-the-art audio watermarking methods that are not applicable to open-source white-box protection scenarios, in terms of watermark extraction accuracy, watermark imperceptibility, and robustness.",
+    "abstract_zh": "神经语音生成（NSG）作为人工智能生成内容的关键组成部分，已经快速发展，使得在多种应用中生成高质量、高度逼真的语音成为可能。这一发展增加了技术滥用的风险，并威胁社会安全。音频水印可以在生成的音频中嵌入不可察觉的标记，为安全使用NSG提供了一种有前景的方法。然而，目前的音频水印方法主要应用于音频层或特征层，这不适用于源代码和模型权重被公开的开源场景。为了解决这一限制，我们提出了一种用于NSG的即插即用参数级水印（P2Mark）方法。具体而言，我们在...",
+    "abstract_source": "arxiv_api",
+    "topics": [
+      "脑电基础大模型"
+    ],
     "verification": "DBLP官方SPARQL作者身份核验记录（PID: 213/7387-4）",
     "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql",
@@ -3537,7 +3711,7 @@
     "openalex_author_id": "https://openalex.org/A5001973434",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -3603,7 +3777,8 @@
     "pdf_url": "https://arxiv.org/pdf/2610.15772",
     "abstract_en": "Recent focus in agentic reinforcement learning (RL) seeks to improve credit assignment in long-horizon tasks. One promising direction combines reinforcement learning with verifiable rewards (RLVR) and on-policy self-distillation (OPSD), integrating trajectory-level advantages with dense token-level supervision. This line of work often conditions a teacher model on privileged context, such as agentic skills, to score tokens generated by the student policy. Despite their progress, they largely overlook the on-policy evolution of agentic skills and the reliability of teacher supervision. Towards this end, we introduce Recursive Self-Improving Policy Optimization (RSIPO), a self-evolving agentic RL framework that enables agentic skills and the policy model to co-evolve throughout the training process. Specifically, RSIPO enables the policy itself to extract skills from completed trajectories and explicitly optimizes its skill-generation capability through trajectory replay. It further employs empirical Bayes shrinkage to dynamically calibrate the student's trust in teacher scores, accounting for the fact that skill-enhanced teacher guidance can sometimes be less reliable. Experiments with Qwen-family models on embodied interaction and search-based agentic tasks demonstrate that RSIPO outperforms all the compared baseline approaches. With Qwen2.5-7B as the base model, RSIPO achieves an average success rate of 98.6\\% on ALFWorld, yielding absolute improvements of 2.5\\% and 17.4\\% over the second-best baseline and standard GRPO, respectively.",
     "abstract_source": "openalex_verified",
-    "abstract_zh": "最近对代理强化学习（RL）的关注旨在改善长期任务中的学分分配。一个有前途的方向将强化学习与可验证奖励（RLVR）和策略自蒸馏（OPSD）相结合，将轨迹级优势与密集Token级监督相结合。这一系列工作通常会在特权上下文（例如代理技能）上条件化教师模型，以对学生策略生成的令牌进行评分。尽管取得了进步，但他们在很大程度上忽视了代理技能的政策演变和教师监督的可靠性。为此，我们引入递归自我改进策略优化（RSIPO），一种自我进化代理......"
+    "abstract_zh": "最近对代理强化学习（RL）的关注旨在改善长期任务中的学分分配。一个有前途的方向将强化学习与可验证奖励（RLVR）和策略自蒸馏（OPSD）相结合，将轨迹级优势与密集Token级监督相结合。这一系列工作通常会在特权上下文（例如代理技能）上条件化教师模型，以对学生策略生成的令牌进行评分。尽管取得了进步，但他们在很大程度上忽视了代理技能的政策演变和教师监督的可靠性。为此，我们引入递归自我改进策略优化（RSIPO），一种自我进化代理......",
+    "dblp_key": "journals/corr/abs-2610-15772"
   },
   {
     "title": "SEED: Self-Evolving On-Policy Distillation for Agentic Reinforcement Learning",
@@ -3691,7 +3866,7 @@
       "连政：脑电基础模型与通用解码",
       "陶建华：脑电基础模型与通用解码"
     ],
-    "resource_status": "已关联公开代码/数据/模型资源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "eeg_foundation",
     "primary_category": "脑电基础模型与通用解码"
   },
@@ -3895,7 +4070,7 @@
     "openalex_author_id": "https://openalex.org/A5001973434",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 3,
+    "cited_by_count": 5,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -4108,7 +4283,7 @@
     "scholar_id": "zheng_lian",
     "scholar_name": "连政",
     "work_title_group": "3f2581243583",
-    "resource_status": "已关联公开代码/数据/模型资源",
+    "resource_status": "已关联公开资源入口",
     "scholar_ids": [
       "zheng_lian",
       "jianhua_tao"
@@ -4315,7 +4490,7 @@
     "scholar_id": "zheng_lian",
     "scholar_name": "连政",
     "work_title_group": "c3d738e36ff0",
-    "resource_status": "已关联公开代码/数据/模型资源",
+    "resource_status": "已关联公开资源入口",
     "scholar_ids": [
       "zheng_lian",
       "licai_sun",
@@ -5062,7 +5237,7 @@
     "openalex_author_id": "https://openalex.org/A5001973434",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 17,
+    "cited_by_count": 18,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -5089,7 +5264,7 @@
     "scholar_id": "zheng_lian",
     "scholar_name": "连政",
     "work_title_group": "f2d7211efe6d",
-    "resource_status": "已关联公开代码/数据/模型资源",
+    "resource_status": "已关联公开资源入口",
     "scholar_ids": [
       "zheng_lian",
       "panorama_e298ea16b5bc"
@@ -5153,7 +5328,7 @@
     "title_en": "Rethinking Facial Expression Recognition in the Era of Multimodal Large Language Models: Benchmark, Datasets, and Beyond",
     "title_zh": "重新思考多模态大语言模型时代的面部表情识别：基准，数据集及其他",
     "year": 2025,
-    "venue": "arXiv (Cornell University)",
+    "venue": "IEEE Transactions on Multimedia",
     "authors": [
       "Fan Zhang",
       "Haoxuan Li",
@@ -5263,7 +5438,7 @@
     ],
     "dblp_key": "journals/corr/abs-2511-00389",
     "pdf_url": "https://arxiv.org/pdf/2511.00389",
-    "abstract_en": "Multimodal Large Language Models (MLLMs) have revolutionized numerous research fields, including computer vision and affective computing. As a pivotal challenge in this interdisciplinary domain, facial expression recognition (FER) has evolved from separate, domain-specific models to more unified approaches. One promising avenue to unify FER tasks is converting conventional FER datasets into visual question-answering (VQA) formats, enabling the direct application of powerful generalist MLLMs for inference. However, despite the success of cutting-edge MLLMs in various tasks, their performance on FER tasks remains largely unexplored. To address this gap, we provide FERBench, a systematic benchmark that incorporates 20 state-of-the-art MLLMs across four widely used FER datasets. Our results reveal that, while MLLMs exhibit good classification performance, they still face significant limitations in reasoning and interpretability. To this end, we introduce post-training strategies aimed at enhancing the facial expression reasoning capabilities of MLLMs. Specifically, we curate two high-quality and large-scale datasets: UniFER-CoT-230K for cold-start initialization and UniFER-RLVR-360K for reinforcement learning with verifiable rewards (RLVR), respectively. Building upon them, we develop a unified and interpretable FER foundation model termed UniFER-7B, which outperforms many open-sourced and closed-source generalist MLLMs (e.g., Gemini-2.5-Pro and Qwen2.5-VL-72B).",
+    "abstract_en": "Multimodal Large Language Models (MLLMs) have revolutionized numerous research fields, including computer vision and affective computing. As a pivotal challenge in this interdisciplinary domain, facial expression recognition (FER) has evolved from separate, domain-specific models to more unified approaches. One promising avenue to unify FER tasks is converting conventional FER datasets into visual question-answering (VQA) formats, enabling the direct application of powerful generalist MLLMs for inference. However, despite the success of cutting-edge MLLMs in various tasks, their performance on FER tasks remains largely unexplored. To address this gap, we provide FERBENCH, a systematic benchmark that incorporates 20 state-of-the-art MLLMs across four widely used FER datasets. Our results reveal that, while MLLMs exhibit good classification performance, they still face significant limitations in reasoning and interpretability. To this end, we introduce post-training strategies aimed at enhancing the facial expression reasoning capabilities of MLLMs. Specifically, we curate UNIFER-RLVR-360K for reinforcement learning with verifiable rewards (RLVR) and UNIFER-CoT-230K for cold-start initialization, and further construct a rigorously filtered UNIFER-CoT-220K variant. Building upon these resources, we develop a unified and interpretable FER model termed UNIFER-7B. The original 230K model achieves 68.84% accuracy and 55.32% macro-F1 on FERBENCH, while the filtered 220K variant reaches 69.44% and 56.18%, respectively. UNIFER-7B establishes the strongest results among the evaluated unified MLLM-based FER approaches and, after dataset-specific fine-tuning, remains competitive with specialized discriminative FER models.",
     "abstract_source": "openalex_verified",
     "abstract_zh": "多模态大语言模型 (MLLM) 彻底改变了许多研究领域，包括计算机视觉和情感计算。作为这个跨学科领域的关键挑战，面部表情识别（FER）已经从单独的、特定于领域的模型发展到更统一的方法。统一 FER 任务的一种有希望的途径是将传统的 FER 数据集转换为视觉问答 (VQA) 格式，从而能够直接应用强大的通用 MLLM 进行推理。然而，尽管尖端 MLLM 在各种任务中取得了成功，但它们在 FER 任务上的表现在很大程度上仍未得到探索。为了解决这一差距，我们提供了 FERBench，一个系统基准测试..."
   },
@@ -5272,7 +5447,7 @@
     "title_en": "AffectGPT: A New Dataset, Model, and Benchmark for Emotion Understanding with Multimodal Large Language Models",
     "title_zh": "AffectGPT：使用多模态大语言模型进行情感理解的新数据集、模型和基准",
     "year": 2025,
-    "venue": "arXiv (Cornell University)",
+    "venue": "ICML",
     "authors": [
       "Zheng Lian",
       "Haoyu Chen",
@@ -5316,7 +5491,7 @@
     "openalex_author_id": "https://openalex.org/A5027572653",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 152,
+    "cited_by_count": 175,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -5344,7 +5519,8 @@
       "panorama_e298ea16b5bc",
       "bin_liu_casia",
       "xiaojiang_peng",
-      "zebang_cheng"
+      "zebang_cheng",
+      "zhi_qi_cheng"
     ],
     "scholar_names": [
       "孙立才",
@@ -5353,7 +5529,8 @@
       "刘瑞",
       "刘斌",
       "彭小江",
-      "程泽邦"
+      "程泽邦",
+      "Zhi-Qi Cheng"
     ],
     "source_record_ids": [
       "licai_sun_9d098495a468",
@@ -5470,6 +5647,21 @@
         ],
         "confidence": "medium",
         "note": ""
+      },
+      "zhi_qi_cheng": {
+        "category_id": "emotion_benchmark",
+        "label": "情感数据集、基准与评测",
+        "scholar_name": "Zhi-Qi Cheng",
+        "secondary_tags": [
+          "情感视觉",
+          "多模态学习",
+          "自监督学习",
+          "多模态大模型",
+          "情感计算与情绪理解",
+          "多模态与大语言模型"
+        ],
+        "confidence": "medium",
+        "note": ""
       }
     },
     "global_record_id": "4a5f4b88e0ba692c",
@@ -5480,7 +5672,8 @@
       "刘瑞：情感数据集、基准与评测",
       "刘斌：通用预训练大模型、视听生成与基础方法",
       "彭小江：通用预训练大模型、视听生成与基础方法",
-      "程泽邦：通用预训练大模型、视听生成与基础方法"
+      "程泽邦：通用预训练大模型、视听生成与基础方法",
+      "Zhi-Qi Cheng：情感数据集、基准与评测"
     ],
     "dblp_key": "journals/corr/abs-2501-16566",
     "pdf_url": "https://arxiv.org/pdf/2501.16566",
@@ -5572,7 +5765,7 @@
       "连政：脑电基准、数据与评测",
       "陶建华：脑电基准、数据与评测"
     ],
-    "resource_status": "已关联公开代码/数据/模型资源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "eeg_benchmark",
     "primary_category": "脑电基准、数据与评测"
   },
@@ -5624,7 +5817,7 @@
     "openalex_author_id": "https://openalex.org/A5001973434",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 51,
+    "cited_by_count": 52,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -5651,7 +5844,7 @@
     "scholar_id": "zheng_lian",
     "scholar_name": "连政",
     "work_title_group": "f94054c08497",
-    "resource_status": "已关联公开代码/数据/模型资源",
+    "resource_status": "已关联公开资源入口",
     "scholar_ids": [
       "zheng_lian",
       "jianhua_tao"
@@ -5970,7 +6163,7 @@
     "title_en": "EmoPrefer: Can Large Language Models Understand Human Emotion Preferences?",
     "title_zh": "EmoPrefer：大型语言模型能否理解人类情感偏好？",
     "year": 2025,
-    "venue": "arXiv preprint",
+    "venue": "ICLR",
     "authors": [
       "Zheng Lian",
       "Licai Sun",
@@ -6737,7 +6930,7 @@
     "openalex_author_id": "https://openalex.org/A5058509635",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 71,
+    "cited_by_count": 80,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -6776,7 +6969,8 @@
       "erik_cambria",
       "bin_liu_casia",
       "xiaojiang_peng",
-      "zebang_cheng"
+      "zebang_cheng",
+      "zhi_qi_cheng"
     ],
     "scholar_names": [
       "连政",
@@ -6789,7 +6983,8 @@
       "Erik Cambria",
       "刘斌",
       "彭小江",
-      "程泽邦"
+      "程泽邦",
+      "Zhi-Qi Cheng"
     ],
     "source_record_ids": [
       "zheng_lian_83373cb06f4d",
@@ -6965,6 +7160,21 @@
         ],
         "confidence": "medium",
         "note": ""
+      },
+      "zhi_qi_cheng": {
+        "category_id": "emotion_benchmark",
+        "label": "情感数据集、基准与评测",
+        "scholar_name": "Zhi-Qi Cheng",
+        "secondary_tags": [
+          "情感智能评测",
+          "多模态情感理解",
+          "情感计算与LLM",
+          "多模态情感识别",
+          "情感理解",
+          "情感大模型"
+        ],
+        "confidence": "medium",
+        "note": ""
       }
     },
     "global_record_id": "ecfe66c6cbdfb069",
@@ -6979,7 +7189,8 @@
       "Erik Cambria：情感大模型、知识推理与评测基准",
       "刘斌：通用预训练大模型、视听生成与基础方法",
       "彭小江：通用预训练大模型、视听生成与基础方法",
-      "程泽邦：通用预训练大模型、视听生成与基础方法"
+      "程泽邦：通用预训练大模型、视听生成与基础方法",
+      "Zhi-Qi Cheng：情感数据集、基准与评测"
     ],
     "dblp_key": "journals/corr/abs-2504-19423",
     "pdf_url": "https://doi.org/10.1145/3746027.3762007",
@@ -7081,7 +7292,7 @@
     "primary_categories_by_scholar": [
       "连政：脑电基准、数据与评测"
     ],
-    "resource_status": "已关联公开代码/数据/模型资源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "eeg_benchmark",
     "primary_category": "脑电基准、数据与评测"
   },
@@ -7090,7 +7301,7 @@
     "title_en": "MME-Emotion: A Holistic Evaluation Benchmark for Emotional Intelligence in Multimodal Large Language Models",
     "title_zh": "MME-Emotion：多模态大语言模型中情绪智力的整体评估基准",
     "year": 2025,
-    "venue": "arXiv preprint",
+    "venue": "ICLR",
     "authors": [
       "Fan Zhang",
       "Zebang Cheng",
@@ -10360,7 +10571,7 @@
     "title_en": "OV-MER: Towards Open-Vocabulary Multimodal Emotion Recognition",
     "title_zh": "OV-MER：迈向开放词汇多模态情感识别",
     "year": 2024,
-    "venue": "arXiv (Cornell University)",
+    "venue": "ICML",
     "authors": [
       "Zheng Lian",
       "Haiyang Sun",
@@ -10407,7 +10618,7 @@
     "openalex_author_id": "https://openalex.org/A5027572653",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 53,
+    "cited_by_count": 78,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",

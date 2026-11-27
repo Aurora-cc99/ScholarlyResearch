@@ -31,6 +31,17 @@
   abstract = {Path planning is a fundamental task in robotics, autonomous systems, and spatial optimization, in which real-time and energy-efficient computations are crucial. Conventional digital architectures exhibit limited parallelism when exploring large search spaces, leading to challenges in power efficiency, latency, and scalability. The Ising model offers a promising hardware framework for addressing such problems through energy-minimization dynamics. The spins that represent obstacles and paths in an Ising model update simultaneously, providing substantial acceleration in large-scale pathfinding. However, existing implementations are constrained by inefficient problem mapping and are typically limited to two-dimensional (2D) scenarios. To address these challenges, this work presents a CMOS Ising machine with a three-dimensional (3D) lattice topology for efficient 3D path planning, achieving a 91.3% reduction in transistor count compared with prior work. CMOS simulations verify that the proposed system correctly solves a 16 × 16 × 16 maze within 45 iterations, consuming 8.625 μW per spin and occupying 496.31 μm2per spin.},
 }
 
+@misc{yuchao_yang_58e0c6766d5c1e4a,
+  title = {In Situ Quantization with Memory‐Transistor Transfer Unit Based on Electrochemical Random‐Access Memory for Edge Applications},
+  author = {Zhen Yang and Yuxiang Yang and Baiqian Wang and Yaoyu Tao and Pan Zelun and Lei Cai and Teng Zhang and Longhao Yan and Xianbin Li and Yuchao Yang},
+  year = {2026},
+  doi = {10.1002/advs.202521815},
+  url = {https://doi.org/10.1002/advs.202521815},
+  howpublished = {Advanced Science},
+  annotation = {中文辅助译名：基于电化学随机存取存储器的记忆晶体管传输单元在边缘应用中的原位量化},
+  abstract = {In-memory computing based on nonvolatile synaptic arrays with computing functions has significantly improved the computing energy efficiency of neural networks. However, current synaptic devices are mostly limited to accelerating matrix-vector multiplication operators, and the differentiated requirements for device characteristics in the training/inference stage have led to a sharp increase in the integration complexity of hybrid synaptic units. Hence, for low-precision quantization calculations of networks, a compact synaptic unit based on ionic nonvolatile memory-transistor coupling integration, which enables in situ approximate weight quantization without additional binary programming while maintaining parallel MVM computing capabilities, is developed. Results show that the quantization function, derived from the cell's physical electrical properties, achieves classification accuracy in binary neural networks comparable to the ideal quantization function. This approach supports low-precision continual learning, mitigates catastrophic forgetting, and enables efficient computations for binary/ternary large language models. At a 4 Mb array scale, ECRAM- and RRAM-based units achieve energy consumption advantage of 25.51× and 4.84×, respectively, over traditional digital platforms, offering a robust in situ quantization framework for low-precision edge training.},
+}
+
 @misc{yuchao_yang_ddc0973389ae4164,
   title = {A sub–10-millisecond neural dynamical system based on phase-change memristors},
   author = {Lei Cai and Yaoyu Tao and Chenchen Xie and Longhao Yan and S B Li and Ruihong Shen and Zelun Pan and Xile Wang and Bowen Wang and Daijing Shi and Yihang Zhu and Teng Zhang and Yixin Zhu and Xi Li and Zhitang Song and Ru Huang and Yuchao Yang},
@@ -50,6 +61,61 @@
   url = {https://doi.org/10.5281/ZENODO.19162997},
   howpublished = {来源待核},
   annotation = {中文辅助译名：基于相变忆阻器的亚 10ms 神经动力学系统},
+}
+
+@misc{yuchao_yang_fc754e82c76e9115,
+  title = {Memristor-Based Division-Free Parallel Architecture for Stagewise Quantized Softmax Computation},
+  author = {Houze He and Yaoyu Tao and Yuchao Yang and Hailong Jiao},
+  year = {2026},
+  doi = {10.1109/tcsi.2026.3743677},
+  url = {https://doi.org/10.1109/tcsi.2026.3743677},
+  howpublished = {IEEE Transactions on Circuits and Systems I Regular Papers},
+  annotation = {中文辅助译名：基于忆阻器的无除法并行架构用于分阶段量化Softmax计算},
+  abstract = {Attention-based artificial intelligence (AI) models have achieved remarkable success in natural language processing (NLP) and computer vision (CV), yet their edge deployment is limited by computing and memory resources. Although memristor crossbar arrays provide high-density storage and efficient in-memory computing capability, the nonlinearity of softmax in attention mechanisms still imposes substantial hardware cost. To mitigate this issue, we propose a stagewise quantization scheme with tunable precision to achieve a favorable tradeoff between model accuracy and hardware complexity. A memristor-based parallel two-dimensional lookup table (2D-LUT) engine with a CAM-based decoder is designed to enable division-free lookup computation. Furthermore, an efficient parallel softmax computation architecture based on memristor arrays is presented. Based on measurement-informed analog simulations and gate-level digital simulations in a 40-nm CMOS technology, the proposed softmax computation scheme achieves a per-stage peak throughput of 1.2 G/s. Using real softmax-input traces sampled from BERT-base on the QNLI dataset, MobileViT-xxs on the ImageNet-1k dataset, and Qwen3.5-0.8B on the BoolQ dataset, the proposed scheme delivers energy efficiencies of 2.85 TOPS/W, 2.00 TOPS/W, and 2.47 TOPS/W, respectively. These results are$2.9\times $to$6.1\times $higher compared with the energy efficiency of the state-of-the-art memristor-based softmax designs while incurring less than 0.3% accura},
+}
+
+@misc{yuchao_yang_b59d58fd96a9e1d0,
+  title = {Highly Tunable Self-Terminating P-Bits Based on Threshold Switching Memristors},
+  author = {Yuxiang Yang and Yang Yang and Zhen Yang and Pek Jun Tiw and Lianfeng Yu and Wenshuo Yue and Yuheng Liu and Jiaxin Liu and Yuzhe Wang and Keqin Liu and Bonan Yan and Teng Zhang and Yunyi Fu and Yuchao Yang},
+  year = {2026},
+  doi = {10.1109/led.2026.3736465},
+  url = {https://doi.org/10.1109/led.2026.3736465},
+  howpublished = {IEEE Electron Device Letters},
+  annotation = {中文辅助译名：基于阈值切换忆阻器的高度可调自终止P-比特},
+  abstract = {Probabilistic computing networks (PCNs) provide promising solutions for combinatorial optimization problems. However, probabilistic bits (p-bits) based on stochastic devices typically suffer from a limited control voltage range ($\Delta V_\text ctrl\text )$, leading to performance degradation and increasing hardware overhead. P-bits based on the stochastic threshold switching (TS) behavior of devices were investigated regarding the relationship between the current-voltage characteristics of elements connected in series with the TS devices and the tunability of the p-bits, revealing that highly nonlinear elements with saturation characteristics and sufficient current supply are preferable. Utilizing TS memristors, highly tunable p-bits were implemented, whose$\Delta V_\text ctrl$reaches 3.81 V. The autocorrelation of the memristive switching and the resulting bitstream was assessed and effectively suppressed by adopting pump-probe scheme. To enhance reliability, a self-terminating strategy was implemented by feedback in digital circuits. Finally, an invertible AND gate is demonstrated, exhibiting high robustness and accuracy enabled by the high tunability of the p-bits. The proposed p-bits show potential for constructing high-density, high-accuracy PCNs.},
+}
+
+@misc{yuchao_yang_fcc146ee23fb9208,
+  title = {Spectral power and functional connectivity alterations in multiple system atrophy revealed by resting-state EEG},
+  author = {Chunyi Wang and Xue Zhu and Yi Zhang and Liche Zhou and Sijia Huang and Qianyi Yin and Yuchao Yang and Ningdi Luo and Tifei Yuan and Yuyan Tan and Wei Wu and J S Liu},
+  year = {2026},
+  doi = {10.1038/s41531-026-01482-w},
+  url = {https://doi.org/10.1038/s41531-026-01482-w},
+  howpublished = {npj Parkinson's Disease},
+  annotation = {中文辅助译名：静息态EEG揭示多系统萎缩中的谱功率及功能连接变化},
+  abstract = {Multiple system atrophy (MSA) is an aggressive α-synucleinopathy characterized by motor and autonomic dysfunction. Elucidating neurophysiological patterns can provide crucial insights into the underlying neural mechanisms. Resting-state electroencephalography (EEG) and fMRI data were collected from 69 healthy controls and 123 MSA patients, comprising a discovery cohort (n = 97) and an independent validation cohort (n = 26). MSA patients showed reduced delta power in the cerebellar, frontoparietal, visual I, and limbic networks, with widespread increases in theta and high gamma power. Amplitude-based connectivity decreased across the alpha, beta, and gamma bands in subcortical, cerebellar, default mode, motor, and visual I networks, with increased theta-band synchrony involving motor, visual II, and frontoparietal networks. These EEG abnormalities were corroborated by fMRI connectivity, highlighting cross-modal consistency. Canonical correlation analysis revealed associations between EEG features and motor/non-motor symptom severity. Interpretable stacking models accurately classified MSA-C and MSA-P subtypes and predicted UMSARS progression in longitudinal follow-up. These findings identified aberrant neural activity and network dysfunction in MSA, highlighting EEG as a promising biomarker for disease monitoring.},
+}
+
+@misc{yuchao_yang_87d0427fdca0f6fe,
+  title = {Temporal-context-aware dynamic encoding with a VO 2 memristive neuron},
+  author = {Jiakang Qiu and Qihang Ding and Pek Jun Tiw and Jiaxin Liu and Yuzhe Wang and Yang Yang and Yuxiang Yang and Yanghao Wang and Yuqi Li and Ye Liu and Zhongyuan Li and Longhao Yan and Teng Zhang and Yuchao Yang},
+  year = {2026},
+  doi = {10.1088/2634-4386/aeba11},
+  url = {https://doi.org/10.1088/2634-4386/aeba11},
+  howpublished = {Neuromorphic Computing and Engineering},
+  annotation = {中文辅助译名：具备时间-上下文感知的动态编码与VO2忆阻神经元},
+  abstract = {Efficient dynamic perception requires sensory systems to capture not only instantaneous stimulus changes but also the temporal context established by successive events. Here, we demonstrate a temporal-context-aware dynamic encoding scheme based on a volatile VO 2 memristive neuron. By progressively extending conventional leaky integrate-and-fire operation to phasic and short-term-plasticity-inspired dynamics, the proposed neuron transforms sustained inputs into sparse transient spikes while incorporating recent event history into spike generation. Rising and falling input transitions are selectively encoded as transient spike responses, and a decaying internal state further modulates subsequent responses according to event polarity and inter-event timing. Successive events with the same polarity enhance the subsequent response, whereas those with opposite polarities suppress it, with the modulation strength continuously governed by the inter-event interval. Consequently, event polarity, temporal proximity, and recent stimulus history are jointly embedded into spike generation at the sensory front end, reducing the need for downstream extraction of temporal correlations. Integrated with a spiking neural network, the proposed encoding scheme achieves a mean classification accuracy of 89.06% on a four-class UTD-MHAD action-recognition task, substantially outperforming conventional leaky integrate-and-fire and phasic leaky integrate-and-fire encodings. These results demonstrate t},
+}
+
+@misc{yuchao_yang_c9155b962906e177,
+  title = {A Reconfigurable Memristive Spiking Neuron Enabling Advanced Neuromorphic Computing},
+  author = {Pek Jun Tiw and Yuqi Li and Zhongyuan Li and Qihang Ding and Yuzhe Wang and Jiarong Wang and Yuchao Yang},
+  year = {2026},
+  doi = {10.1002/advs.77375},
+  url = {https://doi.org/10.1002/advs.77375},
+  howpublished = {Advanced Science},
+  annotation = {中文辅助译名：可重构忆阻脉冲神经元，实现先进类脑计算},
+  abstract = {Biological neurons exhibit internal complexity that enables a variety of spiking behaviors, complex encoding strategies, and the possibility of advanced networks that underpin cognitive brain functions. Neuromorphic computing, especially using memristors with biologically plausible dynamics, is imperative to realizing next-generation artificial intelligence. However, current attempts still rely on simple neurons with limited support for novel network algorithms. This work proposes a multi-mode reconfigurable memristive spiking neuron with a simple transistor-capacitor feedback circuit that enables fast-spiking, adaptive spiking, phasic bursting, or single-spiking. Every spike train parameter in each mode can be freely tuned. With this, a multiplexed encoding strategy in a hazard avoidance application is demonstrated, wherein 3 driving actions and 6 maneuvering control variables are encoded using distinct spiking modes and spike train parameters. Furthermore, long-short-term memory spiking neural networks (LSNN) that incorporate either heterogeneous slow time constants or dynamic mode switching are proposed, demonstrating up to 8.0% and 13.7% improvements in accuracy in highly temporal tasks compared with homogeneous LSNNs, while also exhibiting superior generalization capabilities. The ability to support these advanced encoding and network strategies distinguishes the proposed reconfigurable neuron from existing implementations, highlighting its potential to empower more adva},
 }
 
 @misc{yuchao_yang_e9d66fed2b272f8d,
@@ -84,6 +150,16 @@
   abstract = {Analog compute‐in‐memory (CIM) technology utilizes the physical characteristics of memory devices to cancel the repeated data movement between memory and processors. Since this method gets rid of the signal domain conversion, analog CIM is suitable for the post‐sensing processing systems. However, two critical challenges emerge: a lack of area‐efficient analog buffers to complete the analog computing flow and the inevitable accumulation of noise throughout the continuous signal path. Previous works either incur extra power and space costs to mitigate these issues or compromise the analog CIM concept by introducing digital circuits. In this article, we borrow the concepts of episodic memory in human brains to experimentally implement a memristor‐based neuromorphic denoising process. We experimentally demonstrate a homogeneous memristor processing unit for both temporal storage and neural network computation, imitating the synapses in the human brain. Furthermore, based on previous research on functional modeling of episodic memory, we experimentally demonstrate an analog neuromorphic denoising system utilizing the proposed homogeneous memristor cores. Thanks to this neuromorphic design, compared with the latest analog computing neural network works, the proposed method improves the power efficiency by times, saves overall on‐chip analog buffer by times, and achieves area efficiency improvement.},
 }
 
+@misc{yuchao_yang_a16954b88e9d5e29,
+  title = {Frequency-specific dynamic characteristics of brain networks during salt taste perception: an EEG-based functional and effective connectivity analysis},
+  author = {Tong Liu and He Wang and Yuchao Yang and Jinxia Liu and Qun Wang and Hong Men and Yan Shi},
+  year = {2026},
+  doi = {10.1007/s11571-026-10558-5},
+  url = {https://doi.org/10.1007/s11571-026-10558-5},
+  howpublished = {Cognitive Neurodynamics},
+  annotation = {中文辅助译名：盐味感知过程中大脑网络的频率特异性动态特征：基于EEG的功能与有效连接分析},
+}
+
 @misc{yuchao_yang_b03e3151e1962856,
   title = {Phase-Change Memory Based Passive Timing Circuits for DRAM Refresh Management},
   author = {Anjunyi Fan and Yingming Lu and Guangyu Sun and Bing Li and Bonan Yan and Yuchao Yang},
@@ -95,15 +171,37 @@
   abstract = {Timers play a crucial role in integrated circuit design. Cycle-based stamp counters are commonly used in various applications, such as CPU timing management and DRAM refresh operations. However, precise counting with digital counters comes with significant overhead. We propose a novel Phase-Change Memory (PCM) based passive timer for efficient timing. The passive and spontaneous conductance drift effect of PCM makes the timer highly energy-efficient. Through experiments using measured PCM conductance drift data, we compare our proposed PCM-based passive timer with traditional timers implemented in CMOS circuits. Our design achieves 121× better area efficiency and 8125.7× higher power efficiency compared to previous solutions. In the context of DRAM refresh management, the proposed solution requires only 0.1% area overhead and 0.14% power overhead, showcasing its practicality and efficiency.},
 }
 
+@misc{yuchao_yang_623a4d9c7e161ad9,
+  title = {Synergistic short and long spacer fluorinated chain extenders for low refractive index waterborne polyurethane acrylate coatings},
+  author = {Haoxin Jing and Yuchao Yang and Lei Yang and Y Zhang and Caiping Ma and Jianbing Wu and Baojun Wang and Yao Xu and Lixia Ling},
+  year = {2026},
+  doi = {10.1039/d6py00273k},
+  url = {https://doi.org/10.1039/d6py00273k},
+  howpublished = {Polymer Chemistry},
+  annotation = {中文辅助译名：用于低折射率水性聚氨酯丙烯酸涂层的协同短长间隔氟化链扩展剂},
+  abstract = {Synergistic incorporation of short spacer F-DEOA and long flexible spacer F-PETMP enables constraint release of fluorinated side chains, achieving low refractive index and high hydrophobicity in waterborne UV-curable polyurethane acrylate coatings.},
+}
+
 @misc{yuchao_yang_d673f05822668175,
   title = {A Language-Guided Multimodal Foundation Model for Zero-Shot and Multi-Task Brain Signal Analysis},
   author = {Mingzhi Chen and Yiyu Gui and Guibo Luo and Yuchao Yang},
   year = {2026},
   doi = {10.48550/ARXIV.2609.15740},
   url = {https://doi.org/10.48550/ARXIV.2609.15740},
-  howpublished = {CoRR},
+  howpublished = {Advanced Intelligent Systems},
   annotation = {中文辅助译名：用于零样本和多任务脑信号分析的语言引导多模态基础模型},
-  abstract = {Brain signal analysis is essential for both neuroscience research and clinical diagnostics, yet current approaches face critical limitations. End-to-end models require task-specific retraining and exhibit limited generalization, while pre-trained models lack semantic depth and still depend on extensive fine-tuning. Meanwhile, general-purpose multimodal foundation models, though powerful in other domains, struggle to interpret brain signals due to representational misalignment and lack of domain knowledge. This study introduces a multimodal foundation model for zero-shot and multi-task brain signal analysis (METIS) through a unified language-signal alignment framework. METIS is pretrained on the largest and most diverse brain-signal corpus to date, comprising over 70,000 h of recordings from more than 11,000 subjects across 20 datasets. In a comprehensive zero-shot evaluation across 12 datasets, METIS outperformed the leading generalist model by over 20.9% in average accuracy. Remarkably, without any fine-tuning, METIS's performance matches or exceeds that of supervised, task-specific models. Furthermore, METIS demonstrates exceptional data efficiency and strong generalization, achieving an average AUROC advantage of over 16.0% in few-shot settings and 15.9% in cross-dataset transfer. This work establishes a new paradigm for general-purpose brain signal analysis, paving the way for next-generation neurotechnology.},
+  abstract = {Brain signal analysis is essential for both neuroscience research and clinical diagnostics, yet current approaches face critical limitations. End‐to‐end models require task‐specific retraining and exhibit limited generalization, while pre‐trained models lack semantic depth and still depend on extensive fine‐tuning. Meanwhile, general‐purpose multimodal foundation models, though powerful in other domains, struggle to interpret brain signals due to representational misalignment and lack of domain knowledge. This study introduces a M ultimodal foundation mod E l for zero‐sho T and mult I ‐ta S k brain signal analysis (METIS) through a unified language‐signal alignment framework. METIS is pretrained on the largest and most diverse brain‐signal corpus to date, comprising over 70 000 h of recordings from more than 11 000 subjects across 20 datasets. In a comprehensive zero‐shot evaluation across 12 datasets, METIS outperformed the leading generalist model by over 20.9% in average accuracy. Remarkably, without any fine‐tuning, METIS's performance matches or exceeds that of supervised, task‐specific models. Furthermore, METIS demonstrates exceptional data efficiency and strong generalization, achieving an average AUROC advantage of over 16.0% in few‐shot settings and 15.9% in cross‐dataset transfer. This work establishes a new paradigm for general‐purpose brain signal analysis, paving the way for next‐generation neurotechnology. The code is available at https://github.com/mingzhi‐c/m},
+}
+
+@misc{yuchao_yang_8f96ab839032149f,
+  title = {Intelligent Bioelectrical Sensing and Deep Learning Framework for Non‐Invasive Monitoring of Plant Alkaline Stress},
+  author = {Ji Qi and Yuchao Yang and Jintao Yao and Haoran Wang and Yue Wang and Qun Wang and Yan Shi and Qiuping Wang and Hong Men},
+  year = {2026},
+  doi = {10.1111/ppl.70954},
+  url = {https://doi.org/10.1111/ppl.70954},
+  howpublished = {Physiologia Plantarum},
+  annotation = {中文辅助译名：用于无创监测植物碱性胁迫的智能生物电传感与深度学习框架},
+  abstract = {Alkaline stress disrupts ion balance and physiological homeostasis in plants, yet its timely assessment remains challenging because conventional phenotyping methods are often destructive, discontinuous, or delayed relative to the onset of stress symptoms. In this study, we developed a non-invasive plant electrophysiological sensing framework for the identification of alkaline stress in Clivia. Thin-film patch electrodes were used to record bioelectrical signals under five alkaline gradients (pH 7.0, 7.5, 8.0, 8.5, and 9.0) in a controlled environment. The acquired signals were subjected to wavelet denoising and normalization, and were then analyzed using a dedicated deep learning model, the Spatial Channel Alkaline Stress Network (SCANet). To provide a more rigorous evaluation of generalization, model performance was assessed using plant-wise five-fold cross-validation. Under this protocol, SCANet achieved 97.51% ± 0.77% accuracy, 97.55% ± 0.75% precision, 97.51% ± 0.77% recall, and 97.52% ± 0.77% F1-score, outperforming representative convolutional and transformer-based baselines. Ablation experiments further showed that both the spatial reconstruction module and the channel reconstruction module contributed to performance improvement, and that a 30 s input window provided the best balance between signal completeness and discrimination. These results indicate that plant electrophysiological signals can support accurate, non-destructive identification of alkaline stress level},
 }
 
 @misc{yuchao_yang_e6dfe3ef0db3f67e,
@@ -115,6 +213,17 @@
   howpublished = {DAC},
   annotation = {中文辅助译名：在内存计算加速器中签署交叉列而不是神经网络权重},
   abstract = {Weights in neural networks (NNs) are signed. Resistive Random Access Memory (RRAM), though a promising computing in-memory (CiM) for NN acceleration, is inherently unipolar as the conductance can only be positive, making it challenging to represent signed weights. Existing mainstream solutions utilize a differential pair of RRAM cells for representing a signed weight, which double the array size and significantly increase peripheral circuit cost, limiting the scalability and energy efficiency of CiM accelerators. In this work, instead of assigning a specific sign to each weight, we treat each column of the CiM crossbar as a unit and assign an identical sign to the entire column. To do this, we propose a Sign-Align Training and Mapping (SATM) framework that regularizes the network during training so that all weights mapped to the same column of a CiM crossbar share an identical sign. A Per-column Sign Register (PSR) is added to the array's periphery to store the learned 1-bit sign configuration for each respective column. The experimental results show that the proposed SATM achieves up to 49.3% reduction in area overhead and up to 60.7% reduction in energy consumption for AlexNet, ResNet18, VGG16, ResNet50, and vision transformer models compared to differential-pair implementations.},
+}
+
+@misc{yuchao_yang_69cc16adbe2c3ae3,
+  title = {Spatial Optimization of Electrophysiological Signal Acquisition in Clivia Leaves Under a Controlled Leaf-Surface Salt-Treatment Model},
+  author = {Ji Qi and Yuchao Yang and Yicheng Wang and Haoran Wang and Qiuping Wang and Yan Shi and Yanwei Wang and Hong Men},
+  year = {2026},
+  doi = {10.3390/plants15091363},
+  url = {https://doi.org/10.3390/plants15091363},
+  howpublished = {Plants},
+  annotation = {中文辅助译名：在受控叶面盐处理模型下，对君子兰叶片电生理信号采集的空间优化},
+  abstract = {Plant electrophysiological signals can rapidly reflect the dynamic responses of plants to external stimuli, giving them strong potential for nondestructive monitoring and early state recognition. However, differences among plant organs, as well as spatial heterogeneity within the same organ, may substantially affect signal quality and stability because of variations in tissue structure and local physiological activity. To address this issue, this study used Clivia as an experimental model and established a controlled local leaf-surface salt-treatment paradigm to systematically evaluate the relative discriminative ability of electrophysiological signals recorded from different spatial positions on leaves. First, stepwise screening of longitudinal leaf regions and leaf hierarchy was performed using 0 mM and 100 mM NaCl agarose gel treatments to determine the optimal signal acquisition position. Then, based on the selected position, a five-level NaCl treatment recognition task was constructed, and LRPNet, a residual network integrating PoolFormer and an efficient channel attention mechanism, was proposed for multi-gradient classification of plant electrophysiological signals. The results showed that, within the current experimental framework, the basal region of the top leaf exhibited the highest relative separability and the best overall recognition performance. In the five-gradient recognition task, LRPNet achieved the highest mean Accuracy of 92.21% among the compared models.},
 }
 
 @misc{yuchao_yang_7c85e98a5fd9388f,
@@ -157,6 +266,7 @@
   url = {https://doi.org/10.1109/JSSC.2026.3699609},
   howpublished = {IEEE J. Solid State Circuits},
   annotation = {中文辅助译名：PANDA：用于癫痫监测的可重构癫痫发作预测和检测神经网络加速器},
+  abstract = {For effective healthcare management of epilepsy patients in a non-hospital environment, continuous monitoring of EEG signals is crucial, where wearable intelligent devices are essential. The existing seizure monitoring devices, however, cannot achieve high sensitivity, a short detection latency, a low false alarm rate (FAR), as well as ultra-low-power computing simultaneously. These devices also struggle to keep pace with the rapid iteration of seizure monitoring algorithms. In this article, PANDA, a reconfigurable seizure Prediction ANd Detection neural network Accelerator, is proposed. A lightweight, two-stage seizure monitoring framework with temporal neural network splitting (TNNS) is deployed on PANDA, which significantly reduces the amount of computations while maintaining high classification performance. An input channel first-output stationary (IFOS) dataflow, a zero activation skipping (ZAS) scheme, and orthogonal data reuse technique are employed to enhance the computation efficiency. A weight cache with statistical information (WCSI) is also proposed to minimize weight memory access. Furthermore, PANDA employs a custom instruction set, enabling the flexible deployment of various neural networks. PANDA is fabricated using a 65-nm CMOS technology and evaluated on two open-source datasets. For the CHB-MIT scalp EEG dataset, PANDA achieves 99.0% sensitivity, 0.47/h FAR, and 3.49 s detection latency. For the SWEC-ETHZ iEEG dataset, PANDA achieves a 98.2% sensitivity, 0.},
 }
 
 @misc{yuchao_yang_5f251da579a9067a,
@@ -247,6 +357,60 @@
   abstract = {ABSTRACT UV curable coatings were widely used in various functional optical film fields, and the waterborne UV curable coatings prepared by waterborne polyurethane acrylate (WPUA) have received widespread attention due to the environmentally friendly advantages compared to solvent‐based UV coatings. However, the properties of WPUA such as ethanol wipe resistance and abrasion resistance can hardly reach the performance of solvent‐based UV coatings. In this study, the crosslinking structure and rigid ring structure were used in pre‐chain extension before emulsification; furthermore, 3.3′‐dimethyl‐4.4′‐diaminodicyclohexylmethane (DMDC) and tetra(3‐mercaptopropionic acid) pentaerythritol ester (PETMP) were introduced as crosslinking agents after emulsification, which obtained a series of WPUA emulsions with excellent comprehensive properties, such as ethanol resistance and wear resistance, and they were successfully applied to the preparation of functional coatings of optical films. According to DFT calculations, it was found that −SH and −NH2 preferentially reacted with −NCO instead of double bonds in the system, resulting in the introduction of crosslinking structures, rigid rings, and C−S bonds into the molecular chain. When the molar ratio of −SH to −NH2 was 1:6, the coating's resistance to ethanol wiping reached 130 times, with a wear mass loss of 9.4 mg, exhibiting good toughness, thermal stability, and transparency.},
 }
 
+@misc{yuchao_yang_656e7cfb54d59410,
+  title = {High-performance SAnPEK membranes with selective porogen-induced ion transport channels for aqueous organic redox flow batteries},
+  author = {Songwei Zhang and Bengui Zhang and Qian Liu and Zhenfeng Sun and Chao Yang and Tao Li and Yuchao Yang and Zhihan Song and Jingjun He and Feixiang Zhai and Enlei Zhang and Kangjun Wang},
+  year = {2025},
+  doi = {10.1016/j.jpowsour.2025.238549},
+  url = {https://doi.org/10.1016/j.jpowsour.2025.238549},
+  howpublished = {Journal of Power Sources},
+  annotation = {中文辅助译名：高性能SAnPEK膜，具有选择性孔诱导的离子传输通道，用于水性有机氧化还原流电池},
+}
+
+@misc{yuchao_yang_129de3fbddde0b94,
+  title = {An Efficient Pipeline Programming Scheme Based on 40nm PCM Compute-in-Memory Chip for CNNs},
+  author = {Xile Wang and Longhao Yan and Xi Li and Yaoyu Tao and Zhitang Song and Yuchao Yang},
+  year = {2025},
+  doi = {10.1109/edtm61175.2025.11041605},
+  url = {https://doi.org/10.1109/edtm61175.2025.11041605},
+  howpublished = {IEEE Electron Devices Technology & Manufacturing Conference (EDTM)},
+  annotation = {中文辅助译名：基于40nm PCM内存计算芯片的高效流水线编程方案，用于卷积神经网络（CNN）},
+  abstract = {Phase change memory has emerged as a promising candidate for in-memory computing. The conventional write-verify programming scheme for multilevel cells necessitates numerous iterative programming cycles and is susceptible to conductance drift effects. This paper presents the adaptive pulse width programming and pipeline programming scheme to reduce programming cycles by 71.2 % and mitigate the conductance drift. Furthermore, we validate the proposed method through image classification tasks, achieving an accuracy of 91.7% on a PCM-based compute-in-memory chip.},
+}
+
+@misc{yuchao_yang_0398f41d52ae43a8,
+  title = {Decoding food odor-evoked EEG signals: odor recognition and brain region analysis using Mixed Feature Attention Network (MFANet)},
+  author = {Yuchen Guo and Yuchao Yang and Shi Yan and Yuxiang Ying and Hong Men},
+  year = {2025},
+  doi = {10.26599/fshw.2025.9250482},
+  url = {https://doi.org/10.26599/fshw.2025.9250482},
+  howpublished = {Food Science and Human Wellness},
+  annotation = {中文辅助译名：解码食物气味引发的脑电信号：使用混合特征注意力网络（MFANet）进行气味识别和脑区分析},
+  abstract = {Olfactory cues play a crucial role in food selection, with undesirable odors often being perceived as indicative of spoiled or inferior food. However, odor perception is highly subjective and prone to low reproducibility. Electroencephalographic (EEG) signals induced by odors contain rich information that can be leveraged to decode food odors. In this study, we employed EEG and source localization signals triggered by 8 different food odors as input data and proposed a Mixed Feature Attention Network (MFANet) to differentiate between food odors. Firstly, we established an experimental paradigm for olfactory EEG data collection and source localization signal processing. Secondly, we introduced a mixed feature data mining strategy, which effectively integrates both global and local features of the data. Experimental results demonstrated that MFANet achieved an average accuracy of 97.35% in distinguishing between the 8 food odors. Moreover, using standardized low resolution brain electromagnetic tomography (sLORETA) source localization, we identified significant differences in brain regions activated by different food odors, particularly in the right temporal lobe, where activation differences between pleasant and unpleasant odors were statistically significant (t > 5, P < 0.001). In conclusion, MFANet effectively mined the information contained in olfactory EEG data and successfully differentiated between the eight food odors. It also captured subtle differences in brain activa},
+}
+
+@misc{yuchao_yang_4c26a3842b00d845,
+  title = {A Fused Silica Inductive Vibrating Ring Gyroscope with 3.8-Million Quality Factor},
+  author = {Kai Wu and Xinyu Wang and Qingsong Li and Maobo Wang and Yuchao Yang and Xuezhong Wu and Dingbang Xiao},
+  year = {2025},
+  doi = {10.1109/aim64088.2025.11175875},
+  url = {https://doi.org/10.1109/aim64088.2025.11175875},
+  howpublished = {IEEE/ASME International Conference on Advanced Intelligent Mechatronics},
+  annotation = {中文辅助译名：具有380万品质因数的熔融石英感应振动环陀螺仪},
+  abstract = {This paper presents the improvement approaches and experimental tests of a fused silica inductive vibrating ring gyroscope. By optimizing the external anchor of the ring resonator from a square to a circular shape and enhancing the metal film deposition process, the quality factor of the gyroscope was increased to 3.8 million. After mechanical trimming based on femtosecond laser ablation, the frequency splitting was reduced to 22 mHz. The device demonstrated a peak-to-peak angle-dependent bias of 0.161°/s under the rate-integrating mode, a scale factor repeatability of 1.60 ppm, and a high-speed rotation angle tracking error of 0.8°, highlighting its potential for high-speed inertial sensing applications.},
+}
+
+@misc{yuchao_yang_cd55f58462fd7f10,
+  title = {A 1308 TOPS/W Charge-Mode ReRAM CIM Macro with 4T2R2C Differential Cell and FIA-Based Analog Accumulation for AI Inference},
+  author = {Longhao Yan and Zelun Pan and Zhe Zhan and Daijing Shi and Yihang Zhu and Yaoyu Tao and Yuchao Yang},
+  year = {2025},
+  doi = {10.1109/esserc66193.2025.11214056},
+  url = {https://doi.org/10.1109/esserc66193.2025.11214056},
+  howpublished = {学术期刊/预印本},
+  annotation = {中文辅助译名：具有4T2R2C差分单元和基于FIA模拟累加的AI推理电荷模式ReRAM CIM宏，性能达到1308 TOPS/W},
+  abstract = {ReRAM-based Compute-in-Memory (CIM) chips have shown great potential in the field of AI inference. However, traditional ReRAM CIMs use current-mode or voltage-mode computation methods. On one hand, the low on/off ratio of devices limits the enhancement of array row parallelism. On the other hand, significant direct currents within arrays and peripheral computation circuits lead to substantial energy overhead. Furthermore, due to issues like IR-drop, these methods also exhibit computational nonlinearity problems. In this work, we fabricate a 40 nm charge-mode compute-in-memory chip that employs a novel charge-mode ReRAM cell structure and the FIA-based charge-domain analog accumulation method. This design significantly enhances the on/off signal radio, reduces direct currents within arrays and improves computational linearity (0.9992 of$\mathrmR^2$), achieving peak throughput and energy efficiency of 53.47 TOPS and 1308.24 TOS/W (normalized to 1b), respectively.},
+}
+
 @misc{yuchao_yang_868f241bb9d32190,
   title = {Longitudinal insights from iron accumulation in motor system of prodromal and clinical Parkinson’s disease},
   author = {Sijia Huang and Liche Zhou and Zhenghao Li and Tian Zeng and Yuchao Yang and Ningyuan Wang and Qianyi Yin and Xiaojin Wang and Hongjiang Wei and Jun Liu},
@@ -289,6 +453,28 @@
   howpublished = {Scientific Reports},
   annotation = {中文辅助译名：使用 YOLOv8 和上下文感知卷积在复杂场景中进行稳健的面罩检测},
   abstract = {Aiming to address the challenges of reduced detection accuracy in face mask applications due to mutual occlusion, lighting variations, and detection distance, this paper proposes a face mask detection algorithm tailored for complex environments. First, we construct a comprehensive face mask dataset. Then, based on the YOLOv8 architecture, we enhance the C2f module in the backbone network by incorporating depth-separable convolutions to better capture the color and texture features of the target. We also integrate the SENet attention mechanism to further optimize feature extraction efficiency. To improve the transmission of fine-grained face mask features within the network, we introduce context-aware convolutions in the Neck module, which facilitates the integration of contextual semantic information and enriches the feature details of small targets. Building on this, we design an enhanced detection head, DAM-Head, which amplifies target saliency and improves both target recognition and localization accuracy. Experimental results demonstrate that the proposed algorithm achieves a mean Average Precision (mAP) of 98.11% and a Frames Per Second (FPS) rate of 135.61 on the constructed dataset, outperforming other mainstream algorithms in both accuracy and real-time performance.},
+}
+
+@misc{yuchao_yang_b469a98cd276289c,
+  title = {A 40nm 48.7F 2 Bit 1T2R Resistive Memory Bitcell Array for Adaptive Vector-Symbolic in-Memory Computing},
+  author = {Wenshuo Yue and Zhaokun Jing and Lintao Ye and Tianyao Patrick Xiao and Pek Jun Tiw and Yihan Fu and Yuxiang Yang and Mo Guang and Kaiwen Long and Daijing Shi and H. Vicky Zhao and Teng Zhang and Bonan Yan and Yuchao Yang},
+  year = {2025},
+  doi = {10.1109/esserc66193.2025.11214018},
+  url = {https://doi.org/10.1109/esserc66193.2025.11214018},
+  howpublished = {学术期刊/预印本},
+  annotation = {中文辅助译名：适用于自适应矢量符号内存计算的40nm 48.7F 2位1T2R电阻式存储单元阵列},
+  abstract = {This work introduces a 1T2R (1-Transistor-2RRAM) resistive memory with high memory density, stability, and adaptive in-memory computing capabilities. Enabled by a parallel current-voltage sensing scheme, the fabricated memory attains a high cell density with the size of$\mathbf4 8. 7 F^2 /$bit. The scheme enhances the high/low ratio by$1.29 \times$and ensures stability across varying temperatures. The 1 T 2 R array enables adaptable inmemory computing for different operations in vector-symbolic architectures, supporting both encoding and prediction phases while achieving$67.5 \%-71.0 \%$energy savings and$22.0 \%-49.7 \%$memory reduction compared to conventional approaches.},
+}
+
+@misc{yuchao_yang_7b8b9d42f8cd6032,
+  title = {Harnessing Turing Instability Through $\textVO_2$ Based Negative Feedback Loop Coupling System},
+  author = {Yanghao Wang and Pek Jun Tiw and Yaoyu Tao and Teng Zhang and Yuchao Yang},
+  year = {2025},
+  doi = {10.1109/esserc66193.2025.11213964},
+  url = {https://doi.org/10.1109/esserc66193.2025.11213964},
+  howpublished = {学术期刊/预印本},
+  annotation = {中文辅助译名：通过基于$ extVO_2$的负反馈回路耦合系统利用图灵不稳定性},
+  abstract = {This work proposes a novel coupling mechanism of$\textVO_2$nonlinear oscillators based on the edge-of-chaos characteristic. Nonlinear oscillators are realized through the physical dynamics of Mott phase-change devices, and their collective behavior enables high speed and energy-efficient computation. The coupling of$\textVO_2$devices is demonstrated through both experiments and simulations, revealing a novel operating principle based on Turing instability and negative feedback loop. Persistent oscillations are observed only with coupling, indicating edge-of-chaos behavior. Furthermore, a dynamic computing system coupling ten$\textVO_2$devices is proposed for efficient encoding. The results demonstrate a speed of approximately$40 \mu ~\mathrms$and a coupling energy of$2.24 \mu ~\mathrmJ$. This work advances the understanding of Turing instability-induced coupling coupling in physical systems, highlighting its advantages of high speed and energy efficiency, and its potential applications in unconventional computing.},
 }
 
 @misc{yuchao_yang_1e075e0b83ef6190,
@@ -418,6 +604,17 @@
   howpublished = {ICCV},
   annotation = {中文辅助译名：Evagaussians：事件流辅助模糊图像的高斯泼溅},
   abstract = {3D Gaussian Splatting (3D-GS) has demonstrated exceptional capabilities in 3D scene reconstruction and novel view synthesis. However, its training heavily depends on high-quality, sharp images and accurate camera poses. Fulfilling these requirements can be challenging in non-ideal real-world scenarios, where motion-blurred images are commonly encountered in high-speed moving cameras or low-light environments that require long exposure times. To address these challenges, we introduce Event Stream Assisted Gaussian Splatting (EvaGaussians), a novel approach that integrates event streams captured by an event camera to assist in reconstructing high-quality 3D-GS from blurry images. Capitalizing on the high temporal resolution and dynamic range offered by the event camera, we leverage the event streams to explicitly model the formation process of motion-blurred images and guide the deblurring reconstruction of 3D-GS. By jointly optimizing the 3D-GS parameters and recovering camera motion trajectories during the exposure time, our method can robustly facilitate the acquisition of high-fidelity novel views with intricate texture details. We comprehensively evaluated our method and compared it with previous state-of-the-art deblurring rendering methods. Both qualitative and quantitative comparisons demonstrate that our method surpasses existing techniques in restoring fine details from blurry images and producing high-fidelity novel views.},
+}
+
+@misc{yuchao_yang_e47ae55e6b5de6f8,
+  title = {OpenPIM: An Open-Source Programmable Processing-In-Memory Accelerator Design & Pipeline Simulation Framework},
+  author = {R.S.C. Wang and Wenshuo Yue and Daijing Shi and Yuchao Yang and Bonan Yan},
+  year = {2025},
+  doi = {10.1109/icicm66614.2025.11316078},
+  url = {https://doi.org/10.1109/icicm66614.2025.11316078},
+  howpublished = {International Conference on Integrated Circuits and Microsystems (ICICM)},
+  annotation = {中文辅助译名：OpenPIM：开源可编程内存处理加速器设计与流水线模拟框架},
+  abstract = {Processing-in-memory (PIM) is a promising choice for accelerating deep neural networks (DNNs) featuring high efficiency and low power. However, the rapid upscaling of neural network model sizes poses a crucial challenge for the limited on-chip PIM capacity. When the PIM presumption of “pre-loading DNN weights/parameters only once before repetitive computing” is no longer practical, concurrent writing and computing techniques become necessary for PIM. We implement an open-source full-fledged PIM-based accelerator, named OpenPIM, with register-transfer-level (RTL) design and simulation framework. It is available at https://github.com/author288/openpim. OpenPIM features simulating the impact of the external memory bandwidth outside the PIM, which is often considered as the bottleneck for the overall PIM accelerator performance. Moreover, OpenPIM supports various pipelining schemes, including naive ping-pong, in situ concurrent write/compute and generalized pingpoing. Experiments show that the generalized ping-pong strategy achieves acceleration of over $1.67 \times$ when fully utilizing the off-chip memory bandwidth. When further limiting the off-chip memory bandwidth ranging in $\mathbf8 \sim \mathbf2 5 6$ bytes per clock cycle, the proposed generalized ping-pong strategy accelerates $1.22 \sim 7.71 \times$ versus naive ping-pong. OpenPIM provides an effective toolkit to analyze off-chip memory bandwidth centric pipelining strategy to maximize the utilization and performanc},
 }
 
 @misc{yuchao_yang_3a7d17efa510de2c,

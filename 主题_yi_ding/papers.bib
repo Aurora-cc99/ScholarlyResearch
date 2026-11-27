@@ -6,6 +6,7 @@
   url = {https://doi.org/10.1007/978-981-92-1947-6_46},
   howpublished = {PAKDD (Data Science 2)},
   annotation = {中文辅助译名：基于脑电图的情绪识别中的图神经网络：一项调查},
+  abstract = {Compared to other modalities, EEG-based emotion recognition can intuitively respond to the emotional patterns in the human brain and, therefore, has become one of the most concerning tasks in the brain-computer interfaces field. Since dependencies within brain regions are closely related to emotion, a significant trend is to develop Graph Neural Networks (GNNs) for EEG-based emotion recognition. However, brain region dependencies in emotional EEG have physiological bases that distinguish GNNs in this field from those in other time series fields. Besides, there is neither a comprehensive review nor guidance for constructing GNNs in EEG-based emotion recognition. In the survey, our categorization reveals the commonalities and differences of existing approaches under a unified framework of graph construction. We analyze and categorize methods from three stages in the framework to provide clear guidance on constructing GNNs in EEG-based emotion recognition. In addition, we discuss several open challenges and future directions, such as Temporal full-connected graph and Graph condensation.},
 }
 
 @misc{yi_ding_2cfd3a42a94067bb,
@@ -14,7 +15,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2602.04260},
   url = {https://doi.org/10.48550/ARXIV.2602.04260},
-  howpublished = {CoRR},
+  howpublished = {IEEE Trans. Pattern Anal. Mach. Intell.},
   annotation = {中文辅助译名：多模态情感识别的解耦层次蒸馏},
   abstract = {Human multimodal emotion recognition (MER) seeks to infer human emotions by integrating information from language, visual, and acoustic modalities. Although existing MER approaches have achieved promising results, they still struggle with inherent multimodal heterogeneities and varying contributions from different modalities. To address these challenges, we propose a novel framework, Decoupled Hierarchical Multimodal Distillation (DHMD). DHMD decouples each modality's features into modality-irrelevant (homogeneous) and modality-exclusive (heterogeneous) components using a self-regression mechanism. The framework employs a two-stage knowledge distillation (KD) strategy: (1) coarse-grained KD via a Graph Distillation Unit (GD-Unit) in each decoupled feature space, where a dynamic graph facilitates adaptive distillation among modalities, and (2) fine-grained KD through a cross-modal dictionary matching mechanism, which aligns semantic granularities across modalities to produce more discriminative MER representations. This hierarchical distillation approach enables flexible knowledge transfer and effectively improves cross-modal feature alignment. Experimental results demonstrate that DHMD consistently outperforms state-of-the-art MER methods, achieving 1.3\%/2.4\% (ACC$_7$), 1.3\%/1.9\% (ACC$_2$) and 1.9\%/1.8\% (F1) relative improvement on CMU-MOSI/CMU-MOSEI dataset, respectively. Meanwhile, visualization results reveal that both the graph edges and dictionary activations in DH},
 }
@@ -45,7 +46,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2604.12579},
   url = {https://doi.org/10.48550/ARXIV.2604.12579},
-  howpublished = {CoRR},
+  howpublished = {International Conference on Machine Learning},
   annotation = {中文辅助译名：通过双曲混合曲率专家进行基于脑电图的多模态学习},
   abstract = {Electroencephalography (EEG)-based multimodal learning integrates brain signals with complementary modalities to improve mental state assessment, providing great clinical potential. The effectiveness of such paradigms largely depends on the representation learning on heterogeneous modalities. For EEG-based paradigms, one promising approach is to leverage their hierarchical structures, as recent studies have shown that both EEG and associated modalities (e.g., facial expressions) exhibit hierarchical structures reflecting complex cognitive processes. However, Euclidean embeddings struggle to represent these hierarchical structures due to their flat geometry, while hyperbolic spaces, with their exponential growth property, are naturally suited for them. In this work, we propose EEG-MoCE, a novel hyperbolic mixture-of-curvature experts framework designed for multimodal neurotechnology. EEG-MoCE assigns each modality to an expert in a learnable-curvature hyperbolic space, enabling adaptive modeling of its intrinsic geometry. A curvature-aware fusion strategy then dynamically weights experts, emphasizing modalities with richer hierarchical information. Extensive experiments on benchmark datasets demonstrate that EEG-MoCE achieves state-of-the-art performance, including emotion recognition, sleep staging, and cognitive assessment. Code is available at https://github.com/zhourunhe/EEG-MoCE.},
 }
@@ -59,6 +60,17 @@
   howpublished = {CoRR},
   annotation = {中文辅助译名：AutoBCI：基于脑电图的脑机接口的预测引导代理神经架构发现},
   abstract = {EEG-based brain-computer interfaces support a broad range of applications, yet designing decoding architectures that perform well across diverse tasks remains challenging. We introduce AutoBCI, an agentic framework in which a Designer Agent and a Forecaster Agent support the discovery and selection of EEG decoding architectures across tasks. The Designer Agent performs Pool-Guided Architecture Discovery (PGAD), generating and refining architectures through training and validation across multiple EEG tasks, such as emotion recognition, motor imagery, and sleep staging. The Forecaster Agent performs Performance Estimation from Early Knowledge (PEEK), using architecture code, the training protocol, and early learning curves to predict full-budget validation performance and select promising candidates for continued training. Across 14 EEG datasets spanning motor imagery, emotion recognition, and sleep staging, we evaluate AutoBCI with six LLMs, including Opus 5.5 and GPT 5.6 Sol, and compare the architectures selected by the search procedure against ten baselines: six conventional EEG models and four foundation models. The architecture discovered by AutoBCI with Claude Opus 5.5 achieves 64.16% average test balanced accuracy (bAcc), compared with 63.87% for REVE, the strongest baseline on this metric. Using ten observed epochs, PEEK reduces mean absolute error in predicting average validation bAcc from 2.20 to 1.36 percentage points, a 38.1% reduction relative to the best-observed},
+}
+
+@misc{ziyu_jia_eece3f14cc1e,
+  title = {DEFT: Disentanglement-Enhanced Fine-Tuning for EEG Foundation Models},
+  author = {Ziyu Jia},
+  year = {2026},
+  doi = {10.48550/ARXIV.2610.14497},
+  url = {https://yi-ding-cs.github.io/publications/},
+  howpublished = {NeurIPS 2026},
+  annotation = {中文辅助译名：DEFT：面向脑电基础模型的解耦增强微调},
+  abstract = {EEG foundation models (EFMs) have improved EEG representation learning by transferring knowledge from large-scale multi-subject pretraining to downstream tasks. However, their pretrained embeddings often retain substantial subject-related variation, placing an additional burden on the downstream classifier, especially in cross-subject settings. To address this issue, we propose Disentangled EFM Fine-Tuning (DEFT), a plug-and-play adapter for EFM fine-tuning. DEFT encourages branch disentanglement of pretrained tokens into task-oriented content and subject-consistent style, then performs downstream prediction from the content branch. It instantiates this factorize-before-classify design with recursive Gaussian refinement, temporal-variance regularization, subject-aware contrastive learning, and reconstruction. Experiments across multiple EEG datasets and four EFM backbones show that DEFT improves matched fine-tuning baselines. Further ablations and analyses support the intended content/style branch organization.},
 }
 
 @misc{yi_ding_ac9253ea6e2b01ed,
@@ -105,13 +117,24 @@
   abstract = {Electroencephalography (EEG) decoding models often generalize poorly across datasets and subjects due to domain shifts in acquisition protocols and individual neurophysiology. We propose EEG-PRIME, a two-stage EEG foundation model for cross-dataset multi-task decoding. EEG-PRIME combines masked pretraining with prototype-aligned instruction tuning to enable instruction-aware and subject-invariant decoding across diverse BCI paradigms. During pretraining, an EEG encoder learns transferable representations through masked reconstruction with frequency-cutoff spectral augmentation. During instruction tuning, EEG-PRIME incorporates task-semantic, dataset-specific, and subject-invariant conditioning. The resulting conditioning signal modulates the Q-Former through Layer-wise Query Modulation, while frozen text embeddings of class labels serve as prototypes for cosine-similarity-based prediction across heterogeneous label spaces. Experiments on sixteen datasets covering motor imagery, emotion recognition, ADHD detection, covert speech, and mental workload show consistent improvements over state-of-the-art baselines and prior EEG foundation models under cross-subject settings. On two additional held-out datasets, EEG-PRIME achieves balanced accuracy comparable to within-session calibration models without target-domain optimization, calibration, or linear probing, demonstrating promising zero-shot transfer capability.},
 }
 
+@misc{yi_ding_e1a20bd8ae1f1149,
+  title = {ForeDiffusion: Foresight-Conditioned Diffusion Policy via Future View Construction for Robot Manipulation},
+  author = {Weize Xie and Yi Ding and Ying He and Leilei Wang and Binwen Bai and Zheyi Zhao and Chenyang Wang and F. Richard Yu},
+  year = {2026},
+  doi = {10.1609/aaai.v40i22.38934},
+  url = {https://doi.org/10.1609/aaai.v40i22.38934},
+  howpublished = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  annotation = {中文辅助译名：ForeDiffusion：通过未来视图构建进行机器人操作的前瞻条件扩散策略},
+  abstract = {Diffusion strategies have advanced visual motor control by progressively denoising high-dimensional action sequences, providing a promising method for robot manipulation. However, as task complexity increases, the success rate of existing baseline models decreases considerably. Analysis indicates that current diffusion strategies are confronted with two limitations. First, these strategies only rely on short-term observations as conditions. Second, the training objective remains limited to a single denoising loss, which leads to error accumulation and causes grasping deviations. To address these limitations, this paper proposes Foresight-Conditioned Diffusion (ForeDiffusion), by injecting the predicted future view representation into the diffusion process. As a result, the policy is guided to be forward-looking, enabling it to correct trajectory deviations. Following this design, ForeDiffusion employs a dual loss mechanism, combining the traditional denoising loss and the consistency loss of future observations, to achieve the unified optimization. Extensive evaluation on the Adroit suite and the MetaWorld benchmark demonstrates that ForeDiffusion achieves an average success rate of 80% for the overall task, significantly outperforming the existing mainstream diffusion methods by approximately 20% in high difficulty tasks, while maintaining more stable performance across the entire tasks.},
+}
+
 @misc{yi_ding_80933c28a8cb1840,
   title = {HEEGNet: Hyperbolic Embeddings for EEG},
   author = {Shanglin Li and Shiwen Chu and Okan Koç and Yi Ding and Qibin Zhao and Motoaki Kawanabe and Ziheng Chen},
   year = {2026},
   doi = {10.48550/ARXIV.2601.03322},
   url = {https://doi.org/10.48550/ARXIV.2601.03322},
-  howpublished = {CoRR},
+  howpublished = {ICLR},
   annotation = {中文辅助译名：HEEGNet：脑电图的双曲嵌入},
   abstract = {Electroencephalography (EEG)-based brain-computer interfaces facilitate direct communication with a computer, enabling promising applications in human-computer interactions. However, their utility is currently limited because EEG decoding often suffers from poor generalization due to distribution shifts across domains (e.g., subjects). Learning robust representations that capture underlying task-relevant information would mitigate these shifts and improve generalization. One promising approach is to exploit the underlying hierarchical structure in EEG, as recent studies suggest that hierarchical cognitive processes, such as visual processing, can be encoded in EEG. While many decoding methods still rely on Euclidean embeddings, recent work has begun exploring hyperbolic geometry for EEG. Hyperbolic spaces, regarded as the continuous analogue of tree structures, provide a natural geometry for representing hierarchical data. In this study, we first empirically demonstrate that EEG data exhibit hyperbolicity and show that hyperbolic embeddings improve generalization. Motivated by these findings, we propose HEEGNet, a hybrid hyperbolic network architecture to capture the hierarchical structure in EEG and learn domain-invariant hyperbolic embeddings. To this end, HEEGNet combines both Euclidean and hyperbolic encoders and employs a novel coarse-to-fine domain adaptation strategy. Extensive experiments on multiple public EEG datasets, covering visual evoked potentials, emotion reco},
 }
@@ -155,6 +178,7 @@
   url = {https://doi.org/10.1145/3770855.3817622},
   howpublished = {KDD (2)},
   annotation = {中文辅助译名：REM-Flow：通过生成知识重播实现稳健且可扩展的多中心睡眠分期},
+  abstract = {Sleep staging is an indispensable step for assessing sleep quality and diagnosing disorders, relying heavily on mining actionable clinical knowledge from complex physiological time series. However, establishing robust and generalizable knowledge representations in multi-center contexts remains a fundamental challenge in medical data mining. This is primarily due to distribution shifts arising from subject variability and device heterogeneity. Existing solutions exhibit limited global robustness in multi-center expansion scenarios, meaning adaptation to new centers leads to catastrophic forgetting of pre-learned knowledge. Furthermore, conventional mitigation strategies often require storing raw historical data, which is incompatible with the medical privacy constraints of multi-center data sharing. To bridge these gaps, we propose REM-Flow, a Robust and Extensible Multi-Center sleep staging framework for multi-center continuous adaptation scenarios. At its core lies a novel generative knowledge-replay strategy that consolidates cross-center knowledge by reconstructing the latent distributions of historical domains under privacy-preserving constraints on data sharing. By synergizing with a hybrid knowledge distillation objective, the model actively adapts to new centers while effectively mitigating catastrophic forgetting. Extensive experiments on public sleep datasets demonstrate that REM-Flow achieves superior performance in both knowledge retention and continuous adaptation},
 }
 
 @misc{yi_ding_6a6775665e7f06f8,
@@ -212,6 +236,17 @@
   abstract = {Brain foundation models (BFMs) represent a transformative paradigm in computational neuroscience that leverages large-scale pretraining on diverse neural signals to achieve robust generalization across tasks, modalities, and experimental contexts. This survey article establishes the first comprehensive definition and framework for BFMs, systematically examining their construction, core methodologies, and applications. We present key approaches for data processing and training strategies alongside diverse applications spanning brain decoding and scientific discovery. Through critical analysis of recent methodological innovations, we identify fundamental challenges that must be addressed to realize the full potential of BFMs, including advancing data quality and standardization, optimizing model architectures, improving training efficiency, and enhancing interpretability. By bridging the gap between neuroscience and artificial intelligence (AI), BFMs present unprecedented opportunities to revolutionize brain research, clinical diagnostics, and therapeutic interventions. This article serves as a foundational reference for researchers and practitioners seeking to understand and advance this emerging field.},
 }
 
+@misc{yi_ding_0e8641d580a5eb9a,
+  title = {Can a Unimodal Language Agent Provide Preferences to Tune a Multimodal Vision-Language Model?},
+  author = {Sazia Tabasum Mim and J. Morris and Manish Dhakal and Yanming Xiu and Maria A. Gorlatova and Yi Ding},
+  year = {2025},
+  doi = {10.18653/v1/2025.findings-ijcnlp.133},
+  url = {https://doi.org/10.18653/v1/2025.findings-ijcnlp.133},
+  howpublished = {International Joint Conference on Natural Language Processing and Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (IJCNLP-AACL)},
+  annotation = {中文辅助译名：单模态语言代理能否提供偏好以调整多模态视觉语言模型？},
+  abstract = {To explore a more scalable path for adding multimodal capabilities to existing LLMs, this paper addresses a fundamental question: Can a unimodal LLM, relying solely on text, reason about its own informational needs and provide effective feedback to optimize a multimodal model? To answer this, we propose a method that enables a language agent to give feedback to a vision-language model (VLM) to adapt text generation to the agent’s preferences. Our results from different experiments affirm this hypothesis, showing that LLM preference feedback significantly enhances VLM descriptions. Using our proposed method, we find that the VLM can supply multimodal scene descriptions to help the LLM better understand multimodal context, leading to improvements of maximum 13% in absolute accuracy compared to the baseline multimodal approach. Furthermore, a human study validated our AI-driven feedback, showing a 64.6% preference alignment rate between the LLM’s choices and human judgments. Extensive experiments provide insights on how and why the method works and its limitations.},
+}
+
 @misc{wei_bang_jiang_543d76fa5cc6,
   title = {Towards Robust Multimodal Physiological Foundation Models: Handling Arbitrary Missing Modalities},
   author = {Wei-Bang Jiang and Fu, Xi and Ding, Yi and Cuntai Guan},
@@ -262,7 +297,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2503.08977},
   url = {https://aip.seu.edu.cn/wmzheng/main.htm},
-  howpublished = {CoRR},
+  howpublished = {IEEE Trans. Image Process.},
   annotation = {中文辅助译名：用于跨域面部动作单元检测的解耦双重对比学习},
   abstract = {Despite the impressive performance of current vision-based facial action unit (AU) detection approaches, they are heavily susceptible to the variations across different domains and the cross-domain AU detection methods are under-explored. In response to this challenge, we propose a decoupled doubly contrastive adaptation (D$^2$CA) approach to learn a purified AU representation that is semantically aligned for the source and target domains. Specifically, we decompose latent representations into AU-relevant and AU-irrelevant components, with the objective of exclusively facilitating adaptation within the AU-relevant subspace. To achieve the feature decoupling, D$^2$CA is trained to disentangle AU and domain factors by assessing the quality of synthesized faces in cross-domain scenarios when either AU or domain attributes are modified. To further strengthen feature decoupling, particularly in scenarios with limited AU data diversity, D$^2$CA employs a doubly contrastive learning mechanism comprising image and feature-level contrastive learning to ensure the quality of synthesized faces and mitigate feature ambiguities. This new framework leads to an automatically learned, dedicated separation of AU-relevant and domain-relevant factors, and it enables intuitive, scale-specific control of the cross-domain facial image synthesis. Extensive experiments demonstrate the efficacy of D$^2$CA in successfully decoupling AU and domain factors, yielding visually pleasing cross-domain synthe},
 }
@@ -359,7 +394,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2501.03764},
   url = {https://doi.org/10.48550/ARXIV.2501.03764},
-  howpublished = {CoRR},
+  howpublished = {ICASSP},
   annotation = {中文辅助译名：SelectiveFinetuning：通过选择性域对齐增强睡眠分期中的迁移学习},
   abstract = {In practical sleep stage classification, a key challenge is the variability of EEG data across different subjects and environments. Differences in physiology, age, health status, and recording conditions can lead to domain shifts between data. These domain shifts often result in decreased model accuracy and reliability, particularly when the model is applied to new data with characteristics different from those it was originally trained on, which is a typical manifestation of negative transfer. To address this, we propose SelectiveFinetuning in this paper. Our method utilizes a pretrained Multi Resolution Convolutional Neural Network (MRCNN) to extract EEG features, capturing the distinctive characteristics of different sleep stages. To mitigate the effect of domain shifts, we introduce a domain aligning mechanism that employs Earth Mover Distance (EMD) to evaluate and select source domain data closely matching the target domain. By finetuning the model with selective source data, our SelectiveFinetuning enhances the model's performance on target domain that exhibits domain shifts compared to the data used for training. Experimental results show that our method outperforms existing baselines, offering greater robustness and adaptability in practical scenarios where data distributions are often unpredictable.},
 }
@@ -381,7 +416,7 @@
   year = {2024},
   doi = {10.48550/ARXIV.2408.06027},
   url = {https://doi.org/10.48550/ARXIV.2408.06027},
-  howpublished = {CoRR},
+  howpublished = {SSRN Electronic Journal},
   annotation = {中文辅助译名：基于脑电图的情绪识别的综合调查：基于图的视角},
   abstract = {Compared to other modalities, electroencephalogram (EEG) based emotion recognition can intuitively respond to emotional patterns in the human brain and, therefore, has become one of the most focused tasks in affective computing. The nature of emotions is a physiological and psychological state change in response to brain region connectivity, making emotion recognition focus more on the dependency between brain regions instead of specific brain regions. A significant trend is the application of graphs to encapsulate such dependency as dynamic functional connections between nodes across temporal and spatial dimensions. Concurrently, the neuroscientific underpinnings behind this dependency endow the application of graphs in this field with a distinctive significance. However, there is neither a comprehensive review nor a tutorial for constructing emotion-relevant graphs in EEG-based emotion recognition. In this paper, we present a comprehensive survey of these studies, delivering a systematic review of graph-related methods in this field from a methodological perspective. We propose a unified framework for graph applications in this field and categorize these methods on this basis. Finally, based on previous studies, we also present several open challenges and future directions in this field.},
 }

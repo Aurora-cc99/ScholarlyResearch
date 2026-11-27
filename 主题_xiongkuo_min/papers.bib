@@ -26,6 +26,18 @@
   url = {https://doi.org/10.1007/978-3-032-37592-6_25},
   howpublished = {ECCV (23)},
   annotation = {中文辅助译名：从开环到闭环：用于生成参考一致图像的测试时迭代优化框架},
+  abstract = {While controllable image generation has made significant strides by incorporating visual reference conditions, existing methods predominantly operate as open-loop systems. They inject control signals in a strictly feed-forward manner, failing to guarantee strict fidelity to the reference due to the absence of active feedback and error correction mechanisms. To address this fundamental limitation, we propose a novel test-time iterative optimization framework that reformulates reference-consistent generation as a closed-loop dynamic tracking problem. By treating the pre-trained generative model as a control plant, our framework employs a sensor-controller architecture driven by a modified Proportional-Integral-Derivative (PID) algorithm. This mechanism iteratively optimizes the latent control signals at test time based on the sensed discrepancy between the generated output and the reference target. Notably, this approach is entirely training-free, model-agnostic, and integrates seamlessly around existing diffusion pipelines. Extensive evaluations across ID-preserving, pose-controlled, and depth-controlled generation tasks validate the universality of our method. Empirical results demonstrate improvements over computation-matched open-loop baselines, achieving relative performance gains of up to 25.36\% for facial similarity, alongside spatial error reductions of up to 27.71\% for pose alignment and 28.50\% for depth consistency. More broadly, this work offers a new conceptual p},
+}
+
+@misc{xiongkuo_min_e54487b5d1192250,
+  title = {Assessment of Visually Induced Motion Sickness in Simulated Augmented Reality with Panoramic Backgrounds},
+  author = {Pengfei Wang and Yixuan Gao and Huiyu Duan and Xuelin Liu and Xiongkuo Min and Yuming Fang and Jia Wang},
+  year = {2026},
+  doi = {10.1109/ojid.2026.3754908},
+  url = {https://doi.org/10.1109/ojid.2026.3754908},
+  howpublished = {IEEE Open Journal on Immersive Displays},
+  annotation = {中文辅助译名：带全景背景的模拟增强现实中视觉诱发晕动症的评估},
+  abstract = {Simulated augmented reality (AR) presents dynamic virtual content within a panoramic visual context, but how the spatial and motion characteristics of local virtual content influence visually induced motion sickness (VIMS) remains unclear. This study systematically examines VIMS across moving virtual-window configurations that vary in angular extent, motion settings, surrounding visual reference, and video content. Thirteen participants completed controlled trials involving different window angular extents, motion patterns, panoramic backgrounds, video contents, oscillation frequencies, and relative motion amplitudes. Trial-level VIMS ratings were analyzed using mixed-effects models and complemented by pre/post Simulator Sickness Questionnaire scores. Results indicated that larger-window conditions showed higher VIMS ratings. Under the tested settings, 2-D COM produced higher ratings than single-axis motion, and ratings increased with oscillation frequency and relative amplitude. Video content also significantly modulates discomfort, whereas no significant main effect is observed for the panoramic background. Both experiments showed trends consistent with within-session symptom accumulation. These results characterize VIMS across the tested configurations, in which window extent and motion kinematics varied together. They further highlight the need to consider window extent, motion settings, and visual content jointly when designing comfortable AR experiences.},
 }
 
 @misc{xiongkuo_min_45a30f013793e914,
@@ -48,6 +60,17 @@
   howpublished = {IEEE Trans. Pattern Anal. Mach. Intell.},
   annotation = {中文辅助译名：发展生物智能的不断进化的适应性：一种新颖的受生物启发的视频显着性预测持续学习模型},
   abstract = {In the era of deep learning, video saliency prediction task still remains major challenge due to the issue of catastrophic forgetting during feature learning. Most prior works commonly employ generative replay strategies to generate pseudo-samples from previous tasks, enabling them to recall the data distribution. However, scaling up generative replay to accommodate class-incremental and task-incremental settings poses challenges, as generated data with low quality can severely deteriorate performance. Additionally, existing advances mainly focus on preserving memory stability to alleviate catastrophic forgetting, but they remain difficult to flexibly adapt to incremental changes in dynamic scenes. To achieve a better balance between memory stability and learning plasticity, we propose a novel biologically-inspired continual learning (BICL) model tailored to effectively predict human attention in dynamic scenes while mitigate catastrophic forgetting. In particular, inspired by the function of the hippocampus in the human neural system, we elaborately design a visual saliency memory bank module to explicitly store and retrieve representative features from previous tasks. Furthermore, drawing inspiration from the Drosophila $\gamma$γMB system, we propose an active forgetting strategy equipped with multiple parallel adaptive learner modules, which can appropriately attenuate old memories in parameter distribution to enhance learning plasticity to adapt to new tasks, and accordin},
+}
+
+@misc{xiongkuo_min_37c7bf7be2c73029,
+  title = {Perceptual Quality Assessment for Stylized Talking Heads},
+  author = {Farong Wen and Yuhang Zhang and Yuqin Cao and Y Zhou and Ziying Wang and Yu Xu and 学 元好 and Jiezhang Cao and Yu Wang and Y Zhou and Xiaohong Liu and Xiongkuo Min and Guangtao Zhai},
+  year = {2026},
+  doi = {10.1109/icassp55912.2026.11461498},
+  url = {https://doi.org/10.1109/icassp55912.2026.11461498},
+  howpublished = {IEEE International Conference on Acoustics Speech and Signal Processing},
+  annotation = {中文辅助译名：风格化会说话头像的感知质量评估},
+  abstract = {Stylized talking heads (STHs) play a vital role in the entertainment industry, but the development of traditionally hand-crafted or modeled characters is hindered by low efficiency. Speech-driven methods provide a new avenue for generating STHs, enabling automatic manipulation of expressions and lip movements. However, despite the rapid growth of these methods, their performance on stylized faces suffers from limited generalization ability, raising concerns about perceptual quality. Moreover, existing digital human quality assessment algorithms are primarily designed for real faces, largely overlooking the distinct characteristics of STHs. To address this challenge, this paper presents the Stylized Talking Head Quality Assessment (STHQA) dataset, comprising 216 stylized facial images, 54 audio clips, and 1,667 videos generated by 8 speech-driven methods, with subjective annotations for multidimensional quality. Based on this dataset, we propose a no-reference assessment method that captures animation-specific features to predict quality scores. Experimental results demonstrate its superiority over mainstream methods in aligning with human perception of STHs. The dataset and algorithm are released at https://github.com/FarongWen/STHQA.},
 }
 
 @misc{xiongkuo_min_90f8256eaa449ff2,
@@ -135,7 +158,7 @@
   url = {https://doi.org/10.1609/AAAI.V40I27.39386},
   howpublished = {AAAI},
   annotation = {中文辅助译名：扩大感知视频质量评估},
-  abstract = {The data scaling law has significantly enhanced large multi-modal models (LMMs) performance across various downstream tasks. However, in the domain of perceptual video quality assessment (VQA), the potential of data scaling remains unprecedented due to the scarcity of labeled resources and the insufficient scale of datasets. To address this, we propose OmniVQA, a framework designed to efficiently build high-quality, machine-dominated synthetic multi-modal instruction databases (MIDBs) for VQA. We then scale up to create OmniVQA-Chat-400K, the largest dataset in the VQA field concurrently. Our focus is on the technical and aesthetic quality dimensions, with abundant in-context instruction data to provide fine-grained VQA knowledge. Additionally, we build the OmniVQA-MOS-20K dataset to enhance the model's quantitative quality rating capabilities. We then introduce a complementary training strategy that effectively leverages the knowledge from datasets for different tasks. Furthermore, we propose the OmniVQA-FG (fine-grain)-Benchmark to evaluate the fine-grained performance of models. Our results demonstrate that our models achieve state-of-the-art performance in both tasks.},
+  abstract = {The data scaling law has been shown to significantly enhance the performance of large multi-modal models (LMMs) across various downstream tasks. However, in the domain of perceptual video quality assessment (VQA), the potential of scaling law remains unprecedented due to the scarcity of labeled resources and the insufficient scale of datasets. To address this, we propose \textbfOmniVQA, an efficient framework designed to efficiently build high-quality, human-in-the-loop VQA multi-modal instruction databases (MIDBs). We then scale up to create \textbfOmniVQA-Chat-400K, the largest MIDB in the VQA field concurrently. Our focus is on the technical and aesthetic quality dimensions, with abundant in-context instruction data to provide fine-grained VQA knowledge. Additionally, we have built the \textbfOmniVQA-MOS-20K dataset to enhance the model's quantitative quality rating capabilities. We then introduce a \textbfcomplementary training strategy that effectively leverages the knowledge from datasets for quality understanding and quality rating tasks. Furthermore, we propose the \textbfOmniVQA-FG (fine-grain)-Benchmark to evaluate the fine-grained performance of the models. Our results demonstrate that our models achieve state-of-the-art performance in both quality understanding and rating tasks.},
 }
 
 @misc{xiongkuo_min_093282b1dc161b42,
@@ -187,9 +210,42 @@
   year = {2026},
   doi = {10.48550/ARXIV.2607.16742},
   url = {https://doi.org/10.48550/ARXIV.2607.16742},
-  howpublished = {CoRR},
+  howpublished = {IEEE Trans. Circuits Syst. Video Technol.},
   annotation = {中文辅助译名：人工智能生成的以人为本的视频的多维质量评估：数据集和模型},
   abstract = {AI-generated human-centric videos play a crucial role in a wide range of modern applications. However, they often suffer from quality issues and semantic mismatches, underscoring the importance of effective quality assessment for such videos. To this end, we extend our previous dataset HVEval with pairwise preference annotations, resulting in HVEval+, the largest holistic quality assessment dataset for AI-generated human-centric videos, which comprises 1k prompts based on a comprehensive taxonomy, 20k videos generated by 24 text-to-video (T2V) models, and extensive human annotations, including 60k mean opinion scores (MOSs) and 60k preference pairs across 3 dimensions (i.e., spatial quality, temporal quality, and text-video correspondence), as well as 20k category-specific question-answer (Q&A) pairs. Along with the HVEval+ dataset, we further propose MoE-Rater, a Mixture-of-Experts (MoE)-inspired and multimodal large language model (MLLM)-based all-in-one method that supports multi-dimensional quality rating, multi-dimensional pairwise comparison, and category-specific question answering within a single model. Specifically, we introduce Mixture of Projector Experts (MoPE) and Mixture of LoRA Experts (MoLE), together with a three-stage training strategy consisting of task-aware pre-training, task-specific adaptation, and adaptive routing optimization, to effectively unify multiple tasks, resulting in superior performance on both HVEval+ and Human-AGVQA datasets. Extensive exp},
+}
+
+@misc{xiongkuo_min_43000542d3de4c02,
+  title = {Who is a Better Dresser: Your Personal Quality Assessment Agent for Virtual Try-On Digital Humans},
+  author = {Xiongkuo Min and Zicheng Zhang and Jiezhang Cao and Guangtao Zhai and Yanwei Jiang and Farong Wen and Xiaohong Liu and Yingjie Zhou and Jun Jia},
+  year = {2026},
+  doi = {10.1109/TMM.2026.3705165},
+  url = {https://doi.org/10.1109/TMM.2026.3705165},
+  howpublished = {IEEE Trans. Multim.},
+  annotation = {中文辅助译名：谁是更好的穿着者：您的虚拟试穿数字人个性化质量评估代理},
+  abstract = {Designing and purchasing well-fitting clothing is essential for domains like online shopping and virtual reality. However, this process is currently time-consuming and challenging for both designers and consumers because there is an inability to preview try-on results before making purchases. To address these issues, various virtual try-on (VTON) technologies, often referred to as “dressers,” have been developed. These dressers enable users to upload digital representations of themselves and garments to quickly obtain fitting results, driving advancements in the apparel industry and the burgeoning field of virtual digital humans. However, existing dressers frequently exhibit noticeable quality issues in their generated outputs, which adversely impact consumer decision-making and hinder designers' efforts to refine clothing designs. Consequently, there is an urgent need for a systematic quality assessment of these dressers. In this study, we construct the VTHQA dataset by collecting 1,790 virtual try-on human images (VTHIs) generated from six representative dressers, using AI-generated digital human portraits and clothing. Through initial observations, we identify and categorize five prevalent distortion types, highlighting the limitations of current dressers. To gather precise user feedback, we conduct a subjective quality assessment and distortion categorization for VTHIs by recruiting volunteers. Based on the VTHQA dataset, we further develop an end-to-end quality assessmen},
+}
+
+@misc{xiongkuo_min_fc438b1a210f5fd7,
+  title = {Who is a Better Masker: Subjective and Objective Quality Assessment of Face Swap Videos},
+  author = {Yingjie Zhou and Zhaohe Lv and Han Wang and Xin Ma and Farong Wen and Zicheng Zhang and Yucheng Zhu and Xiaohong Liu and Xiongkuo Min and Yu Zhou and Jiezhang Cao and Guangtao Zhai},
+  year = {2026},
+  doi = {10.1109/tmm.2026.3733224},
+  url = {https://doi.org/10.1109/tmm.2026.3733224},
+  howpublished = {IEEE Transactions on Multimedia},
+  annotation = {中文辅助译名：谁是更好的掩码者：换脸视频的主观与客观质量评估},
+  abstract = {Artificial intelligence (AI)-based face-swapping technology, commonly referred to as “Maskers,” has gained widespread application in film production, television, and digital arts. By enabling the rapid synthesis of realistic facial representations, Maskers play a pivotal role in generating hyper-realistic digital humans. However, due to inherent differences in algorithmic design and implementation, substantial quality disparities exist among Maskers, which can significantly affect users' quality-of-experience of Face Swap Videos (FSVs). To address this issue, we conduct a systematic evaluation of 6 representative Maskers and construct the first Face Swap Video Quality Assessment (FSVQA) dataset, comprising 1,200 FSVs that integrate both AI-generated and real facial content. Subjective experiments confirm significant quality differences among various Maskers, specifically identifying 8 common degenerations and revealing their limitations in synthesizing different types of FSV. Moreover, we propose GRIM, a novel objective quality assessment method for FSVs that comprehensively perceives global quality, identity, facial motion, and deepfake detection features. Experimental results demonstrate that the proposed method outperforms existing approaches, providing a reliable quantitative index and valuable guidance for the advancement of Maskers.},
+}
+
+@misc{xiongkuo_min_81dc8a9d4392931d,
+  title = {Subjective and Objective QoE Assessment for Real-Time Streaming Interactive Digital Human},
+  author = {Y Zhou and Jing Wan and Farong Wen and Zicheng Zhang and Xiaohong Liu and Y Zhou and Jiezhang Cao and Yu Wang and Xiongkuo Min and Guangtao Zhai},
+  year = {2026},
+  doi = {10.1145/3820052},
+  url = {https://doi.org/10.1145/3820052},
+  howpublished = {ACM Transactions on Multimedia Computing Communications and Applications},
+  annotation = {中文辅助译名：实时流式交互数字人主观与客观 QoE 评估},
+  abstract = {Web3 technologies enable novel forms of real-time digital human streaming media by supporting both high-fidelity transmission and interactive user engagement. However, Real-Time Streaming Interactive Digital Humans (RTSIDHs) remain vulnerable to network instability, resulting in buffering, latency, visual degradation, and audio–video desynchronization that substantially impair user Quality of Experience (QoE). To effectively perceive these distortions, we present RDHQA, the first large-scale RTSIDH Quality Assessment dataset. RDHQA comprises 134 representative interaction scenarios with 8 digital human avatars as high-quality references, along with 1,340 distorted samples generated by simulating 5 common streaming degradations. Based on extensive subjective evaluations, we further propose SAV-PF, an audio–visual quality assessment method built on the human foundation model Sapiens and informed by cognitive principles such as the primacy effect and forgetting curve. Experimental results demonstrate that SAV-PF achieves superior performance over existing objective QoE assessment approaches, providing a more accurate prediction of user experience. This work is open sourced at https://github.com/zyj-2000/RDHQA under the CC BY-NC 4.0 licence.},
 }
 
 @misc{xiongkuo_min_3b9cd17479c25495,
@@ -211,6 +267,7 @@
   url = {https://doi.org/10.1016/J.DISPLA.2026.103494},
   howpublished = {Displays},
   annotation = {中文辅助译名：使用大语言模型评估图像编辑：综合基准和中间层探测方法},
+  abstract = {Evaluating text-guided image editing (TIE) methods remains a challenging problem, as reliable assessment should simultaneously consider perceptual quality, alignment with textual instructions, and preservation of original image content. Despite rapid progress in TIE models, existing evaluation benchmarks remain limited in scale and often show weak correlation with human perceptual judgments. In this work, we introduce TIEdit, a benchmark for systematic evaluation of text-guided image editing methods. TIEdit consists of 512 source images paired with editing prompts across eight representative editing tasks, producing 5,120 edited images generated by ten state-of-the-art TIE models. To obtain reliable subjective ratings, 20 experts are recruited to produce 307,200 raw subjective ratings, which accumulates into 15,360 mean opinion scores (MOSs) across three evaluation dimensions: perceptual quality, editing alignment, and content preservation. Beyond the benchmark itself, we further propose EditProbe, an LLM-based evaluator that estimates editing quality via intermediate-layer probing of hidden representations. Instead of relying solely on final model outputs, EditProbe extracts informative representations from intermediate layers of multimodal large language models to better capture semantic and perceptual relationships between source images, editing instructions, and edited results. Experimental results demonstrate that widely used automatic evaluation metrics show limited cor},
 }
 
 @misc{xiongkuo_min_e5099f7d49703311,
@@ -231,7 +288,18 @@
   url = {https://doi.org/10.18653/v1/2026.acl-long.1853},
   howpublished = {Proceedings of the conference - Association for Computational Linguistics. Meeting},
   annotation = {中文辅助译名：市场基准：经济和贸易竞争的大型语言模型基准测试},
-  abstract = {Yushuo Zheng, Huiyu Duan, Zicheng Zhang, Yucheng Zhu, Xiongkuo Min, Guangtao Zhai. Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2026.},
+  abstract = {The ability of large language models (LLMs) to manage and acquire economic resources remains unclear. In this paper, we introduce Market-Bench , a comprehensive benchmark that evaluates the capabilities of LLMs in economically-relevant tasks through economic and trade competition. Specifically, we construct a configurable multi-agent supply chain economic model where LLMs act as retailer agents responsible for procuring and retailing merchandise. In the procurement stage, LLMs bid for limited inventory in budget-constrained auctions. In the retail stage, LLMs set retail prices, generate marketing slogans, and provide them to buyers through a role-based attention mechanism for purchase. Market-Bench logs complete trajectories of bids, prices, slogans, sales, and balance-sheet states, enabling automatic evaluation with economic, operational, and semantic metrics. Benchmarking on 20 open- and closed-source LLM agents reveals significant performance disparities and winner-take-most phenomenon, i.e. , only a small subset of LLM retailers can consistently achieve capital appreciation, while many hover around the break-even point despite similar semantic matching scores. Market-Bench provides a reproducible testbed for studying how LLMs interact in competitive markets.},
+}
+
+@misc{xiongkuo_min_ef376dd52b7fbd97,
+  title = {The New Frontier of Quality Evaluation for Visual Sensors: A Survey of Large Multimodal Model-Based Methods},
+  author = {Qihang Ge and Xiongkuo Min and Sijing Wu and Yunhao Li and Guangtao Zhai},
+  year = {2026},
+  doi = {10.3390/s26082530},
+  url = {https://doi.org/10.3390/s26082530},
+  howpublished = {Sensors},
+  annotation = {中文辅助译名：视觉传感器质量评估的新前沿：基于大型多模态模型方法的综述},
+  abstract = {Visual quality assessment is entering a new frontier as media evolve from static images to temporally dynamic videos and 3D content. These visual signals are typically captured by sensing devices such as cameras and depth sensors, whose acquisition characteristics significantly influence perceptual quality. Traditional quality models, including distortion-centric and regression-based approaches, perform well on conventional degradations but struggle to evaluate higher-level attributes such as semantic plausibility and structural coherence in modern AI-generated and multimodal scenarios. The emergence of large multimodal models (LMMs), including vision-language models (VLMs) and multimodal large language models (MLLMs), reshapes the evaluation paradigm by enabling semantic grounding, instruction-driven assessment, and explainable reasoning. This survey presents a unified perspective on visual quality assessment for sensor-captured visual data across image, video, and 3D modalities. We review conventional deep learning approaches and recent LMM-based methods, highlighting how multimodal fusion and language-conditioned reasoning transform quality assessment from scalar prediction to perceptual intelligence. Finally, we discuss key challenges and future opportunities for building efficient, robust, and sensor-aware visual quality assessment systems.},
 }
 
 @misc{xiongkuo_min_07a30ac0ce7d3143,
@@ -254,6 +322,16 @@
   howpublished = {CoRR},
   annotation = {中文辅助译名：通过检索增强生成增强 LMM 的图像质量评估能力},
   abstract = {Large Multimodal Models (LMMs) have recently shown remarkable promise in low-level visual perception tasks, particularly in Image Quality Assessment (IQA), demonstrating strong zero-shot capability. However, achieving state-of-the-art performance often requires computationally expensive fine-tuning methods, which aim to align the distribution of quality-related token in output with image quality levels. Inspired by recent training-free works for LMM, we introduce IQARAG, a novel, training-free framework that enhances LMMs' IQA ability. IQARAG leverages Retrieval-Augmented Generation (RAG) to retrieve some semantically similar but quality-variant reference images with corresponding Mean Opinion Scores (MOSs) for input image. These retrieved images and input image are integrated into a specific prompt. Retrieved images provide the LMM with a visual perception anchor for IQA task. IQARAG contains three key phases: Retrieval Feature Extraction, Image Retrieval, and Integration & Quality Score Generation. Extensive experiments across multiple diverse IQA datasets, including KADID, KonIQ, LIVE Challenge, and SPAQ, demonstrate that the proposed IQARAG effectively boosts the IQA performance of LMMs, offering a resource-efficient alternative to fine-tuning for quality assessment.},
+}
+
+@misc{xiongkuo_min_4e861102ea4d85a2,
+  title = {Enhancing the Power of GUI Agents by Reinforcement Learning},
+  author = {G H Liu and Renjie Ding and Ziheng Jia and Xin Peng and Kexin Huang and Fei Huang and Guangtao Zhai and Xiongkuo Min},
+  year = {2026},
+  doi = {10.1007/978-981-95-9507-5_7},
+  url = {https://doi.org/10.1007/978-981-95-9507-5_7},
+  howpublished = {Communications in computer and information science},
+  annotation = {中文辅助译名：通过强化学习增强 GUI 智能体的能力},
 }
 
 @misc{xiongkuo_min_71ae6a88a748687f,
@@ -287,6 +365,17 @@
   abstract = {Geolocation, the task of identifying the geographic location of an image, requires abundant world knowledge and complex reasoning abilities. Though advanced large multimodal models (LMMs) have shown superior aforementioned capabilities, their performance on the geolocation task remains unexplored. To this end, we introduce \textbfWanderBench, the first open access global geolocation benchmark designed for actionable geolocation reasoning in embodied scenarios. WanderBench contains over 32K panoramas across six continents, organized as navigable graphs that enable physical actions such as rotation and movement, transforming geolocation from static recognition into interactive exploration. Building on this foundation, we propose \textbfGeoAoT (Action of Thought), a \underlineGeolocation framework with \underlineAction of \underlineThough, which couples reasoning with embodied actions. Instead of generating textual reasoning chains, GeoAoT produces actionable plans such as, approaching landmarks or adjusting viewpoints, to actively reduce uncertainty. We further establish an evaluation protocol that jointly measures geolocation accuracy and difficulty-aware geolocation questioning ability. Experiments on 19 large multimodal models show that GeoAoT achieves superior fine-grained localization and stronger generalization in dynamic environments. WanderBench and GeoAoT define a new paradigm for actionable, reasoning driven geolocation in embodied visual understanding.},
 }
 
+@misc{xiongkuo_min_b623c57c808da643,
+  title = {Cross-Modal Spatial Alignment Method for Full-Reference Textured Mesh Quality Assessment},
+  author = {Kang Fu and Huiyu Duan and Zicheng Zhang and Yunhao Li and Yucheng Zhu and Jia Wang and Xiongkuo Min and Ke Gu and Patrick Le Callet and Guangtao Zhai},
+  year = {2026},
+  doi = {10.1109/tmm.2026.3746090},
+  url = {https://doi.org/10.1109/tmm.2026.3746090},
+  howpublished = {IEEE Transactions on Multimedia},
+  annotation = {中文辅助译名：用于全参考纹理网格质量评估的跨模态空间对齐方法},
+  abstract = {Textured meshes have become an essential representation for immersive multimedia applications, where reliable objective quality assessment is required to guide compression, transmission, and rendering systems. Existing model-based and projection-based methods typically rely on either intrinsic mesh attributes or rendered observations alone. However, model-based approaches may overlook perceptual distortions in the projection domain, while projection-based approaches may fail to capture intrinsic geometric degradations. In this paper, we propose theCross-ModalSpatialAlignment (CMSA) method, a hybrid structure for full-reference textured mesh quality assessment. CMSA first samples anchor faces from the reference mesh and searches for spatially corresponding local regions on the distorted mesh. For each aligned region, it jointly extracts face-level geometric attributes and multi-modal projection patches, including RGB, depth, and normal information. A geometry encoder and a projection encoder are then employed to encode the intrinsic 3D structure and rendered appearance, respectively. The resulting features are integrated through local gated fusion, refined by reference-guided cross-attention, and finally regressed to the perceptual quality score. Extensive experiments on the TSMD, SJTU-TMQA, and YANA datasets demonstrate that CMSA achieves state-of-the-art or highly competitive performance against model-based, point-based, projection-based, and hybrid quality assessment method},
+}
+
 @misc{xiongkuo_min_1dab0b7747349906,
   title = {Preference-guided debiasing for no-reference enhancement image quality assessment},
   author = {Shiqi Gao and Kang Fu and Zitong Xu and Huiyu Duan and Xiongkuo Min and Jia Wang and Guangtao Zhai},
@@ -295,6 +384,7 @@
   url = {https://doi.org/10.1016/J.IMAVIS.2026.106033},
   howpublished = {Image Vis. Comput.},
   annotation = {中文辅助译名：用于无参考增强图像质量评估的偏好引导去偏},
+  abstract = {Current no-reference image quality assessment (NR-IQA) models for enhanced images often struggle to generalize, as they tend to overfit to the distinct patterns of specific enhancement algorithms rather than evaluating genuine perceptual quality. To address this issue, we propose a preference-guided debiasing framework for no-reference enhancement image quality assessment (EIQA). Specifically, we first learn a continuous enhancement-preference embedding space using supervised contrastive learning, where images generated by similar enhancement styles are encouraged to have closer representations. Based on this, we further estimate the enhancement-induced nuisance component contained in the raw quality representation and remove it before quality regression. In this way, the model is guided to focus on algorithm-invariant perceptual quality cues instead of enhancement-specific visual fingerprints. To facilitate stable optimization, we adopt a two-stage training strategy that first learns the enhancement-preference space and then performs debiased quality prediction. Extensive experiments on public EIQA benchmarks demonstrate that the proposed method effectively mitigates algorithm-induced representation bias and achieves superior robustness and cross-algorithm generalization compared with existing approaches.},
 }
 
 @misc{xiongkuo_min_41b9d5ad5519be49,
@@ -317,6 +407,17 @@
   howpublished = {CVPR},
   annotation = {中文辅助译名：Adapter Shield：具有内置身份验证的统一框架，用于防止未经授权的零样本图像到图像生成},
   abstract = {With the rapid progress in diffusion models, image synthesis has advanced to the stage of zero-shot image-to-image generation, where high-fidelity replication of facial identities or artistic styles can be achieved using just one portrait or artwork, without modifying any model weights. Although these techniques significantly enhance creative possibilities, they also pose substantial risks related to intellectual property violations, including unauthorized identity cloning and stylistic imitation. To counter such threats, this work presents Adapter Shield, the first universal and authentication-integrated solution aimed at defending personal images from misuse in zero-shot generation scenarios. We first investigate how current zero-shot methods employ image encoders to extract embeddings from input images, which are subsequently fed into the UNet of diffusion models through cross-attention layers. Inspired by this mechanism, we construct a reversible encryption system that maps original embeddings into distinct encrypted representations according to different secret keys. The authorized users can restore the authentic embeddings via a decryption module and the correct key, enabling normal usage for authorized generation tasks. For protection purposes, we design a multi-target adversarial perturbation method that actively shifts the original embeddings toward designated encrypted patterns. Consequently, protected images are embedded with a defensive layer that ensures unauthor},
+}
+
+@misc{xiongkuo_min_5af1167d353231d7,
+  title = {AGTI-Bench: A Human-Aligned Benchmark for Text-Aware Text-to-Image Generation},
+  author = {Zhichao Ma and Jiarui Wang and Xiongkuo Min},
+  year = {2026},
+  doi = {10.1145/3767308.3838635},
+  url = {https://doi.org/10.1145/3767308.3838635},
+  howpublished = {ACM International Conference on Multimedia (ACM MM)},
+  annotation = {中文辅助译名：AGTI-Bench：面向文本的文本到图像生成的人类对齐基准},
+  abstract = {Rendering clear and accurate text is a critical capability of text-to-image (T2I) models. Despite rapid advances in T2I generation, the systematic and human-aligned evaluation of text rendering remains underexplored. Existing benchmarks often suffer from limited scenario coverage, a lack of bilingual support, and an over-reliance on unvalidated automated metrics. To address this gap, we introduce AGTI-Bench, a dedicated benchmark for evaluating text-aware AI-generated text images (AGTIs). AGTI-Bench is characterized by three core features: (1) Bilingual and Diverse Scenarios, covering typical real-world text-bearing image types with native Chinese--English support; (2) Multi-dimensional Evaluation, focusing on text accuracy, text rendering quality, and overall image quality; and (3) Human Preference Alignment, supported by large-scale subjective annotations. Our analysis reveals that while OCR-based methods excel at verifying text content, multimodal large language model (MLLM) evaluators achieve stronger alignment with human preferences for perceptual quality assessment. Furthermore, our benchmarking of representative T2I models uncovers significant performance disparities across the three evaluation dimensions, underscoring the necessity of multi-dimensional assessment for text-aware image generation. The dataset and code are publicly available at https://github.com/mzcha0/AGTI-Bench-dataset.},
 }
 
 @misc{xiongkuo_min_8277610c6205dfb1,
@@ -359,6 +460,7 @@
   url = {https://doi.org/10.1016/J.PATCOG.2026.114567},
   howpublished = {Pattern Recognit.},
   annotation = {中文辅助译名：DHQA-4D：用于动态 4D 数字人体质量评估的大规模数据集和基于 LMM 的指标},
+  abstract = {With the rapid development of 3D scanning and reconstruction technologies, dynamic digital human avatars based on 4D meshes have become increasingly popular. A high-precision dynamic digital human avatar can be applied to various fields such as game production, animation generation, and remote immersive communication. However, these 4D human avatar meshes are prone to being degraded by various types of noise during the processes of collection, compression, and transmission, thereby affecting the viewing experience of users. In light of this fact, quality assessment of dynamic 4D digital humans becomes increasingly important. In this paper, we first propose a large-scale dynamic digital human quality assessment dataset, DHQA-4D, which contains 32 high-quality real-scanned 4D human mesh sequences, 1920 distorted textured 4D human meshes degraded by 11 textured distortions, as well as their corresponding textured and non-textured mean opinion scores (MOSs). Equipped with DHQA-4D dataset, we analyze the influence of different types of distortion on human perception for textured dynamic 4D meshes and non-textured dynamic 4D meshes. Additionally, we propose DynaMesh-Rater, a novel large multimodal model (LMM) based approach that is able to assess both textured 4D meshes and non-textured 4D meshes. Concretely, DynaMesh-Rater elaborately extracts multi-dimensional features, including visual features from a projected 2D video, motion features from cropped video clips, and geometry fea},
 }
 
 @misc{xiongkuo_min_f3a3a1d486a02e45,
@@ -402,6 +504,7 @@
   url = {https://doi.org/10.1007/978-3-032-37098-3_16},
   howpublished = {ECCV (62)},
   annotation = {中文辅助译名：EditHF-1M：用于图像编辑的百万级丰富的人类偏好反馈},
+  abstract = {Recent text-guided image editing (TIE) models have achieved remarkable progress, while many edited images still suffer from issues such as artifacts, unexpected editings, unaesthetic contents. Although some benchmarks and methods have been proposed for evaluating edited images, scalable evaluation models are still lacking, which limits the development of human feedback reward models for image editing. To address the challenges, we first introduce \textbfEditHF-1M, a million-scale image editing dataset with over 29M human preference pairs and 148K human mean opinion ratings, both evaluated from three dimensions, \textiti.e., visual quality, instruction alignment, and attribute preservation. Based on EditHF-1M, we propose \textbfEditHF, a multimodal large language model (MLLM) based evaluation model, to provide human-aligned feedback from image editing. Finally, we introduce \textbfEditHF-Reward, which utilizes EditHF as the reward signal to optimize the text-guided image editing models through reinforcement learning. Extensive experiments show that EditHF achieves superior alignment with human preferences and demonstrates strong generalization on other datasets. Furthermore, we fine-tune the Qwen-Image-Edit using EditHF-Reward, achieving significant performance improvements, which demonstrates the ability of EditHF to serve as a reward model to scale-up the image editing. Both the dataset and code will be released in our GitHub repository: https://github.com/IntMeGroup},
 }
 
 @misc{xiongkuo_min_e630738afa50f3db,
@@ -421,7 +524,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2602.01173},
   url = {https://doi.org/10.48550/ARXIV.2602.01173},
-  howpublished = {CoRR},
+  howpublished = {International Conference on Machine Learning},
   annotation = {中文辅助译名：EEmo-Logic：用于综合图像诱发情绪评估的统一数据集和多阶段框架},
   abstract = {Understanding the multi-dimensional attributes and intensity nuances of image-evoked emotions is pivotal for advancing machine empathy and empowering diverse human-computer interaction applications. However, existing models are still limited to coarse-grained emotion perception or deficient reasoning capabilities. To bridge this gap, we introduce EEmoDB, the largest image-evoked emotion understanding dataset to date. It features $5$ analysis dimensions spanning $5$ distinct task categories, facilitating comprehensive interpretation. Specifically, we compile $1.2M$ question-answering (QA) pairs (EEmoDB-QA) from $125K$ images via automated generation, alongside a $36K$ dataset (EEmoDB-Assess) curated from $25K$ images for fine-grained assessment. Furthermore, we propose EEmo-Logic, an all-in-one multimodal large language model (MLLM) developed via instruction fine-tuning and task-customized group relative preference optimization (GRPO) with novel reward design. Extensive experiments demonstrate that EEmo-Logic achieves robust performance in in-domain and cross-domain datasets, excelling in emotion QA and fine-grained assessment. The dataset and code are available at https://github.com/workerred/EEmo-Logic.},
 }
@@ -432,9 +535,20 @@
   year = {2026},
   doi = {10.48550/ARXIV.2602.03558},
   url = {https://doi.org/10.48550/ARXIV.2602.03558},
-  howpublished = {CoRR},
+  howpublished = {IEEE Transactions on Circuits and Systems for Video Technology},
   annotation = {中文辅助译名：ELIQ：用于不断演变的人工智能生成图像质量评估的无标签框架},
   abstract = {Generative text-to-image models are advancing at an unprecedented pace, continuously shifting the perceptual quality ceiling and rendering previously collected labels unreliable for newer generations. To address this, we present ELIQ, a Label-free Framework for Quality Assessment of Evolving AI-generated Images. Specifically, ELIQ focuses on visual quality and prompt-image alignment, automatically constructs positive and aspect-specific negative pairs to cover both conventional distortions and AIGC-specific distortion modes, enabling transferable supervision without human annotations. Building on these pairs, ELIQ adapts a pre-trained multimodal model into a quality-aware critic via instruction tuning and predicts two-dimensional quality using lightweight gated fusion and a Quality Query Transformer. Experiments across multiple benchmarks demonstrate that ELIQ consistently outperforms existing label-free methods, generalizes from AI-generated content (AIGC) to user-generated content (UGC) scenarios without modification, and paves the way for scalable and label-free quality assessment under continuously evolving generative models. The code will be released upon publication.},
+}
+
+@misc{xiongkuo_min_504456998f0edb55,
+  title = {EmoGenie: Benchmarking and Evaluating Expressed and Evoked Emotion in T2I Generation with MLLMs},
+  author = {Xiongkuo Min and Guangtao Zhai and Huiyu Duan and Zixuan Xing and Zhaolin Cai and Shengyan Li and Lancheng Gao},
+  year = {2026},
+  doi = {10.48550/ARXIV.2610.18455},
+  url = {https://doi.org/10.48550/ARXIV.2610.18455},
+  howpublished = {CoRR},
+  annotation = {中文辅助译名：EmoGenie：使用多模态大语言模型在文本到图像生成中基于表现和唤起情感的基准测试与评估},
+  abstract = {Rapid advances in artificial intelligence-generated content (AIGC) have significantly promoted using text-to-image (T2I) models to generate images with specific affective intentions. However, the emotional effects conveyed by generated images frequently deviate from target expectations, and it remains unclear whether multimodal large language models (MLLMs) can reliably interpret the emotion of AI-generated visual content. Existing affective benchmarks are predominantly built on natural images, while affective studies of generated images have largely focused on emotions expressed in portraits, lacking a unified benchmark for studying the emotions expressed and evoked by generated images. We therefore introduce EmoGenie, a benchmark of emotion for AI-generated images that evaluates capabilities in T2I generation and MLLM understanding across expressed and evoked emotions. It comprises 6,400 images generated by eight T2I models using 800 emotion-targeted prompts, annotated with question-answer (QA) pairs, termed EmoGenie-QA, and continuous human ratings, termed EmoGenie-Assess. EmoGenie-QA contains 90,000 closed-set questions in single-image and image-pair settings, as well as 1,057 open-ended questions for emotion description. EmoGenie-Assess benchmarks continuous affective and aesthetic prediction using 13,175 mean opinion scores (MOSs) aggregated from human ratings in terms of valence, arousal, dominance, and aesthetic quality. We further develop EmoProbe, which combines emo},
 }
 
 @misc{xiongkuo_min_27c9392f2696738f,
@@ -485,9 +599,20 @@
   year = {2026},
   doi = {10.48550/ARXIV.2607.04675},
   url = {https://doi.org/10.48550/ARXIV.2607.04675},
-  howpublished = {CoRR},
+  howpublished = {IEEE International Conference on Multimedia and Expo workshops},
   annotation = {中文辅助译名：ICME 2026 高精度制造跨场景缺陷检测与细粒度严重程度分级大挑战},
   abstract = {This paper presents the IEEE International Conference on Multimedia and Expo (ICME) 2026 Grand Challenge on Cross-Scenario Defect Detection and Fine-Grained Severity Grading for High-Precision Manufacturing. The challenge is motivated by two key limitations of existing industrial defect inspection systems: (1) current deep learning-based methods often suffer significant performance degradation when deployed in unseen production scenarios, and (2) most benchmarks neglect severity-aware assessment, which is critical for risk control and yield optimization. To address these limitations, we design two complementary tracks: Track 1 (Cross-Scenario Defect Detection) targets accurate defect detection, localization, and classification across diverse unseen production environments; Track 2 (Fine-Grained Severity Grading) requires assigning each detected defect an industry-standard severity level, including Acceptable, Marginal NG, NG, and Gross NG. We construct a large-scale industrial dataset of high-resolution microscopic images spanning seven representative defect categories, comprising over 3,800 images with pixel-level instance annotations for Track 1 and over 2,600 images with severity-grade labels for Track 2. The challenge attracted 86 registered participants with 130 submissions; during the final testing phase, 21 teams submitted results and 12 teams provided models with technical reports. The resulting benchmark, together with the diverse and effective solutions contributed },
+}
+
+@misc{xiongkuo_min_b374b99d346ff1f3,
+  title = {Icme 2026 Grand Challenge on Scientific Image Quality Assessment},
+  author = {Wenzhe Li and Ye Shen and Guangtao Zhai and Xiongkuo Min and Liang Chen and Chunyi Li and Zicheng Zhang and Qihang Yan and Xiaohong Liu and Yiji Guo and Wei Zhou and Wenlong Zhang and Junying Wang and Farong Wen},
+  year = {2026},
+  doi = {10.1109/ICMEW69720.2026.11720703},
+  url = {https://doi.org/10.1109/ICMEW69720.2026.11720703},
+  howpublished = {ICMEW},
+  annotation = {中文辅助译名：ICME 2026 科学图像质量评估大挑战},
+  abstract = {The rapid integration of artificial intelligence into scientific workflows has increased the need for reliable Scientific Image Quality Assessment (SIQA). This paper presents the ICME 2026 Grand Challenge on SIQA, which benchmarks the capabilities of current large models to evaluate scientific imagery across four key dimensions: Validity, Completeness, Clarity, and Conformity. The challenge comprises two tracks: SIQA-U (Understanding), emphasizing multi-dimensional reasoning, and SIQA-S (Scoring), focusing on alignment with expert human judgment. Using the SIQA dataset, which spans diverse scientific domains and contains high-quality expert annotations, the competition attracts participation from seven international teams. Our analysis of submitted methods reveals a notable trend toward supervised fine-tuning and ensemble-based MLLM architectures. While top-performing models exhibit strong correlation with human perceptual scores, the results underscore a persistent gap in deep scientific reasoning.},
 }
 
 @misc{xiongkuo_min_b589e695233c3fd4,
@@ -518,7 +643,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2603.00490},
   url = {https://doi.org/10.48550/ARXIV.2603.00490},
-  howpublished = {CoRR},
+  howpublished = {CVPR},
   annotation = {中文辅助译名：LifeEval：以自我为中心的日常生活任务中辅助人工智能的多模式基准},
   abstract = {The rapid progress of Multimodal Large Language Models (MLLMs) marks a significant step toward artificial general intelligence, offering great potential for augmenting human capabilities. However, their ability to provide effective assistance in dynamic, real-world environments remains largely underexplored. Existing video benchmarks predominantly assess passive understanding through retrospective analysis or isolated perception tasks, failing to capture the interactive and adaptive nature of real-time user assistance. To bridge this gap, we introduce LifeEval, a multimodal benchmark designed to evaluate real-time, task-oriented human-AI collaboration in daily life from an egocentric perspective. LifeEval emphasizes three key aspects: task-oriented holistic evaluation, egocentric real-time perception from continuous first-person streams, and human-assistant collaborative interaction through natural dialogues. Constructed via a rigorous annotation pipeline, the benchmark comprises 4,075 high-quality question-answer pairs across 6 core capability dimensions. Extensive evaluations of 26 state-of-the-art MLLMs on LifeEval reveal substantial challenges in achieving timely, effective and adaptive interaction, highlighting essential directions for advancing human-centered interactive intelligence.},
 }
@@ -607,6 +732,17 @@
   howpublished = {ICLR},
   annotation = {中文辅助译名：ODI-Bench：MLLM 能否理解沉浸式全向环境？},
   abstract = {Omnidirectional images (ODIs) provide full 360x180 view which are widely adopted in VR, AR and embodied intelligence applications. While multi-modal large language models (MLLMs) have demonstrated remarkable performance on conventional 2D image and video understanding benchmarks, their ability to comprehend the immersive environments captured by ODIs remains largely unexplored. To address this gap, we first present ODI-Bench, a novel comprehensive benchmark specifically designed for omnidirectional image understanding. ODI-Bench contains 2,000 high-quality omnidirectional images and over 4,000 manually annotated question-answering (QA) pairs across 10 fine-grained tasks, covering both general-level and spatial-level ODI understanding. Extensive experiments are conducted to benchmark 20 representative MLLMs, including proprietary and open-source models, under both close-ended and open-ended settings. Experimental results reveal that current MLLMs still struggle to capture the immersive context provided by ODIs. To this end, we further introduce Omni-CoT, a training-free method which significantly enhances MLLMs' comprehension ability in the omnidirectional environment through chain-of-thought reasoning across both textual information and visual cues. Both the benchmark and the code will be released at https://github.com/ylylyl-sjtu/ODI-Bench.},
+}
+
+@misc{xiongkuo_min_5d6f51c30a2793e6,
+  title = {OmniV-Bench: Can MLLMs Comprehend Immersive Spatio-temporal Scenes?},
+  author = {Liu Yang and Huiyu Duan and Yixuan Gao and Sirui Liu and Lu Liu and Zhaolin Cai and Ke Gu and Xiongkuo Min and Xiaoping Zhang and Guangtao Zhai},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.31022},
+  url = {https://arxiv.org/abs/2611.31022},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：OmniV-Bench：多模态大语言模型能够理解沉浸式时空场景吗？},
+  abstract = {Omnidirectional videos (ODVs) capture dynamic environments with a full $360^\circ$ field of view, providing rich spatial context and temporal dynamics for applications such as virtual reality (VR), augmented reality (AR), and embodied intelligence. Recent multimodal large language models (MLLMs) have made great progress in spatial and temporal understanding, yet their ability to comprehend the immersive 360 spatio-temporal information conveyed by ODVs remains largely unexplored. To bridge this gap, we first introduce OmniV-Bench, a Benchmark designed to comprehensively evaluate the capabilities of MLLMs on spatio-temporal Omnidirectional Video understanding. OmniV-Bench contains 4,123 high-quality ODVs collected from diverse scenes, along with 8,923 human-annotated question-answer pairs spanning 11 fine-grained tasks across three categories, i.e., general, spatial, and spatio-temporal understanding. Extensive benchmark experiments reveal that the spatio-temporal complexity of ODVs poses significant challenges for current MLLMs. To address these limitations, we further propose OmniV-Harness, an agentic harness that enhances ODV understanding through viewpoint-guided evidence initialization and task-relevant evidence acquisition with adaptive tool use. Comprehensive experiments demonstrate that OmniV-Harness consistently improves immersive spatio-temporal reasoning ability of MLLMs. Both OmniV-Bench and OmniV-Harness will be released upon publication.},
 }
 
 @misc{xiongkuo_min_fb78723df2cd4f35,
@@ -706,6 +842,17 @@
   annotation = {中文辅助译名：STM-SalNet：一种受生物学启发的时空记忆网络，用于视频显着性预测},
 }
 
+@misc{xiongkuo_min_95053b8e2c463bfb,
+  title = {ThemeIQA: Theme-Oriented Generated Image Quality Assessment},
+  author = {Jing Liu and Jingrui Liu and Xiongkuo Min and Jiexiao Yu and Huiyu Duan and Guangtao Zhai},
+  year = {2026},
+  doi = {10.1109/tip.2026.3744699},
+  url = {https://doi.org/10.1109/tip.2026.3744699},
+  howpublished = {IEEE Transactions on Image Processing},
+  annotation = {中文辅助译名：ThemeIQA：面向主题的生成图像质量评估},
+  abstract = {With the rapid advancement of generative AI, large-scale text-to-image models are widely used in content creation. Creative demands are shifting from single images to serialized expressions, leading to a rise in groups of consecutively generated images with a shared semantic theme. However, assessing theme-oriented quality within such image groups remains challenging. Current AIGC quality assessment methods are predominantly tailored for individual images or consecutive video frames, rendering them inadequate for evaluating image groups. To address this challenge, this paper proposes ThemeIQA, a no-reference AIGC image quality assessment method tailored for theme-conditioned image set, with the goal of predicting overall theme-oriented quality. ThemeIQA jointly considers both single-image and cross-image perspectives, and provides fine-grained scores along four dimensions: perceptual quality, text-image alignment, subject consistency, and scene richness. Specifically, the subject consistency branch integrates text-conditioned subject features with intra-group similarity features to construct a group-level similarity-augmented representation for prediction. In addition, to mitigate the negative impact of repetitive scene content on visual perception, the scene richness branch introduces a discrepancy measurement module to characterize the extent of background variation among images within the group. Furthermore, to validate the proposed method, a large-scale theme-conditioned },
+}
+
 @misc{xiongkuo_min_4ad1ef3c8a283f0e,
   title = {TREND-10K: A Comprehensive Dataset for Next-Generation Video Quality Assessment Based on Preference-Driven Media},
   author = {Ziheng Jia and Zicheng Zhang and Junqi Zhang and Jiaying Qian and Jiarui Wang and Yushuo Zheng and Xiongkuo Min},
@@ -758,7 +905,7 @@
   url = {https://doi.org/10.1609/aaai.v40i4.37248},
   howpublished = {Proceedings of the AAAI Conference on Artificial Intelligence},
   annotation = {中文辅助译名：VQAThinker：通过强化学习探索可概括和可解释的视频质量评估},
-  abstract = {Video quality assessment (VQA) aims to objectively quantify perceptual quality degradation in alignment with human visual perception. Despite recent advances, existing VQA models still suffer from two critical limitations: poor generalization to out-of-distribution (OOD) videos and limited explainability, which restrict their applicability in real-world scenarios. To address these challenges, we propose VQAThinker, a reasoning-based VQA framework that leverages large multimodal models (LMMs) with reinforcement learning to jointly model video quality understanding and scoring, emulating human perceptual decision-making. Specifically, we adopt group relative policy optimization (GRPO), a rule-guided reinforcement learning algorithm that enables reasoning over video quality under score-level supervision, and introduce three VQA-specific rewards: (1) a bell-shaped regression reward that increases rapidly as the prediction error decreases and becomes progressively less sensitive near the ground truth; (2) a pairwise ranking reward that guides the model to correctly determine the relative quality between video pairs; and (3) a temporal consistency reward that encourages the model to prefer temporally coherent videos over their perturbed counterparts. Extensive experiments demonstrate that VQAThinker achieves state-of-the-art performance on both in-domain and OOD VQA benchmarks, showing strong generalization for video quality scoring. Furthermore, evaluations on video quality unders},
+  abstract = {Video quality assessment (VQA) aims to objectively quantify perceptual quality degradation in alignment with human visual perception. Despite recent advances, existing VQA models still suffer from two critical limitations: \textitpoor generalization to out-of-distribution (OOD) videos and \textitlimited explainability, which restrict their applicability in real-world scenarios. To address these challenges, we propose \textbfVQAThinker, a reasoning-based VQA framework that leverages large multimodal models (LMMs) with reinforcement learning to jointly model video quality understanding and scoring, emulating human perceptual decision-making. Specifically, we adopt group relative policy optimization (GRPO), a rule-guided reinforcement learning algorithm that enables reasoning over video quality under score-level supervision, and introduce three VQA-specific rewards: (1) a \textbfbell-shaped regression reward that increases rapidly as the prediction error decreases and becomes progressively less sensitive near the ground truth; (2) a \textbfpairwise ranking reward that guides the model to correctly determine the relative quality between video pairs; and (3) a \textbftemporal consistency reward that encourages the model to prefer temporally coherent videos over their perturbed counterparts. Extensive experiments demonstrate that VQAThinker achieves state-of-the-art performance on both in-domain and OOD VQA benchmarks, showing strong generalization for video quality sco},
 }
 
 @misc{xiongkuo_min_124ba25ce8f1af98,
@@ -930,9 +1077,9 @@
   year = {2025},
   doi = {10.48550/ARXIV.2504.09291},
   url = {https://doi.org/10.48550/ARXIV.2504.09291},
-  howpublished = {CoRR},
+  howpublished = {ACM Multimedia},
   annotation = {中文辅助译名：迈向可解释的部分 AIGC 图像质量评估},
-  abstract = {The rapid advancement of AI-driven visual generation technologies has catalyzed significant breakthroughs in image manipulation, particularly in achieving photorealistic localized editing effects on natural scene images (NSIs). Despite extensive research on image quality assessment (IQA) for AI-generated images (AGIs), most studies focus on fully AI-generated outputs (e.g., text-to-image generation), leaving the quality assessment of partial-AIGC images (PAIs)-images with localized AI-driven edits an almost unprecedented field. Motivated by this gap, we construct the first large-scale PAI dataset towards explainable partial-AIGC image quality assessment (EPAIQA), the EPAIQA-15K, which includes 15K images with localized AI manipulation in different regions and over 300K multi-dimensional human ratings. Based on this, we leverage large multi-modal models (LMMs) and propose a three-stage model training paradigm. This paradigm progressively trains the LMM for editing region grounding, quantitative quality scoring, and quality explanation. Finally, we develop the EPAIQA series models, which possess explainable quality feedback capabilities. Our work represents a pioneering effort in the perceptual IQA field for comprehensive PAI quality assessment.},
+  abstract = {The rapid advancement of AI-driven visual generation technologies has catalyzed significant breakthroughs in image manipulation, particularly in achieving photorealistic localized editing effects on natural scene images (NSIs). Despite extensive research on image quality assessment (IQA) for AI-generated images (AGIs), most studies focus on fully AI-generated outputs (e.g., text-to-image generation), leaving the quality assessment of partial-AIGC images (PAIs)-images with localized AI-driven edits-an almost unprecedented field. Motivated by this gap, we construct the first large-scale PAI dataset towards explainable partial-AIGC image quality assessment (EPAIQA), the EPAIQA-15K , which includes 15K images with localized AI manipulation in different regions and over 300K multi-dimensional human ratings. Based on this, we leverage large multi-modal models (LMMs) and propose a three-stage model training paradigm. This paradigm progressively trains the LMM for editing region grounding, quantitative quality scoring, and quality explanation. Finally, we develop the EPAIQA series models , which possess explainable quality feedback capabilities. Our work represents a pioneering effort in the perceptual IQA field for comprehensive PAI quality assessment. The dataset is already available at https://github.com/jzhws/Partial-AIGC-IQA.},
 }
 
 @misc{xiongkuo_min_1e536ce2eebf46ab,
@@ -946,6 +1093,26 @@
   abstract = {Ultra-low bitrate image compression is a challenging and demand- ing topic. With the development of Large Multimodal Models (LMMs), a Cross Modality Compression (CMC) paradigm of Image-Text- Image has emerged. Compared with traditional codecs, this semantic- level compression can reduce image data size to 0.1% or even lower, which has strong potential applications. However, CMC has cer- tain defects in consistency with the original image and perceptual quality. To inspire insights into such a problem, we introduce CMC- Bench, a benchmark of the cooperative performance of Image-to- Text (I2T) and Text-to-Image (T2I) models for image compression. This benchmark covers 18,000 and 40,000 images respectively to verify 6 mainstream I2T and 12 T2I models, including 160,000 sub- jective preference scores annotated by human experts. At ultra-low bitrates, it proves that the combination of some I2T and T2I models has surpassed the most advanced visual signal codecs; meanwhile, it highlights where LMMs can be further optimized toward the compression task. We encourage LMM developers to participate in this test to promote the evolution of visual signal codec protocols.},
 }
 
+@misc{xiongkuo_min_bbacc097d878e2e6,
+  title = {Towards Step-wise Logical Reasoning: A General Large Framework for Visual Attention Estimation},
+  author = {Dandan Zhu and Yitian Kou and Kaiwei Zhang and Wei Sun and Fei Jiang and Xiongkuo Min and Guangtao Zhai},
+  year = {2025},
+  doi = {10.2139/ssrn.5995694},
+  url = {https://doi.org/10.2139/ssrn.5995694},
+  howpublished = {SSRN Electronic Journal},
+  annotation = {中文辅助译名：迈向逐步逻辑推理：通用大框架视觉注意力估计},
+}
+
+@misc{xiongkuo_min_e0a4146d654ad4b2,
+  title = {An End-to-End Full-Reference and No-Reference Quality Assessment Model for 360$$^\circ $$ VR Videos},
+  author = {Dun Pei and Ziheng Jia and Wei Sun and Huiyu Duan and Xiongkuo Min},
+  year = {2025},
+  doi = {10.1007/978-981-96-4279-3_22},
+  url = {https://doi.org/10.1007/978-981-96-4279-3_22},
+  howpublished = {Communications in computer and information science},
+  annotation = {中文辅助译名：面向 360$$^\circ$$ VR 视频的端到端全参考与无参考质量评估模型},
+}
+
 @misc{xiongkuo_min_b3d396bc7c750892,
   title = {Evaluating Dataset Watermarking for Fine-tuning Traceability of Customized Diffusion Models: A Comprehensive Benchmark and Removal Approach},
   author = {Xincheng Wang and Hanchi Sun and Wenjun Sun and Kejun Xue and Wangqiu Zhou and Jianbo Zhang and Wei Sun and Dandan Zhu and Xiongkuo Min and Jun Jia and Zhijun Fang},
@@ -954,7 +1121,7 @@
   url = {https://doi.org/10.48550/ARXIV.2511.19316},
   howpublished = {CoRR},
   annotation = {中文辅助译名：评估数据集水印以微调定制扩散模型的可追溯性：综合基准和删除方法},
-  abstract = {Recent fine-tuning techniques for diffusion models enable them to reproduce specific image sets, such as particular faces or artistic styles, but also introduce copyright and security risks. Dataset watermarking has been proposed to ensure traceability by embedding imperceptible watermarks into training images, which remain detectable in outputs even after fine-tuning. However, current methods lack a unified evaluation framework. To address this, this paper establishes a general threat model and introduces a comprehensive evaluation framework encompassing Universality, Transmissibility, and Robustness. Experiments show that existing methods perform well in universality and transmissibility, and exhibit some robustness against common image processing operations, yet still fall short under real-world threat scenarios. To reveal these vulnerabilities, the paper further proposes a practical watermark removal method that fully eliminates dataset watermarks without affecting fine-tuning, highlighting a key challenge for future research.},
+  abstract = {Recently, numerous fine-tuning techniques for diffusion models have been developed, enabling diffusion models to generate content that closely resembles a specific image set, such as specific facial identities and artistic styles. However, this advancement also poses potential security risks. The primary risk comes from copyright violations due to using public domain images without authorization to finetune diffusion models. Furthermore, if such models generate harmful content linked to the source images, tracing the origin of the fine-tuning data is crucial to clarify responsibility. To achieve fine-tuning traceability of customized diffusion models, dataset watermarking for diffusion model has been proposed, involving embedding imperceptible watermarks into images that require traceability. Notably, even after using the watermarked images to finetune diffusion models, the watermarks remain detectable in the generated outputs. However, existing dataset watermarking approaches lack a unified framework for performance evaluation, thereby limiting their effectiveness in practical scenarios. To address this gap, this paper first establishes a generalized threat model and subsequently introduces a comprehensive framework for evaluating dataset watermarking methods, comprising three dimensions: Universality, Transmissibility, and Robustness. Our evaluation results demonstrate that existing methods exhibit universality across diverse fine-tuning approaches and tasks, as well as tra},
 }
 
 @misc{xiongkuo_min_c3cc834e0ee9c9ae,
@@ -1172,7 +1339,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2507.15709},
   url = {https://doi.org/10.48550/ARXIV.2507.15709},
-  howpublished = {CoRR},
+  howpublished = {ICCVW},
   annotation = {中文辅助译名：通过自我训练和知识蒸馏进行高效的人脸图像质量评估},
   abstract = {Face image quality assessment (FIQA) is essential for various face-related applications. Although FIQA has been extensively studied and achieved significant progress, the computational complexity of FIQA algorithms remains a key concern for ensuring scalability and practical deployment in real-world systems. In this paper, we aim to develop a computationally efficient FIQA method that can be easily deployed in real-world applications. Specifically, our method consists of two stages: training a powerful teacher model and distilling a lightweight student model from it. To build a strong teacher model, we adopt a self-training strategy to improve its capacity. We first train the teacher model using labeled face images, then use it to generate pseudo-labels for a set of unlabeled images. These pseudo-labeled samples are used in two ways: (1) to distill knowledge into the student model, and (2) to combine with the original labeled images to further enhance the teacher model through self-training. The enhanced teacher model is used to further pseudo-label another set of unlabeled images for distilling the student models. The student model is trained using a combination of labeled images, pseudo-labeled images from the original teacher model, and pseudo-labeled images from the enhanced teacher model. Experimental results demonstrate that our student model achieves comparable performance to the teacher model with an extremely low computational overhead. Moreover, our method achieved },
 }
@@ -1381,6 +1548,7 @@
   url = {https://doi.org/10.1007/978-3-031-91856-8_16},
   howpublished = {ECCV Workshops (10)},
   annotation = {中文辅助译名：AIM 2024 超高清盲照片质量评估挑战赛},
+  abstract = {We introduce the AIM 2024 UHD-IQA Challenge, a competition to advance the No-Reference Image Quality Assessment (NR-IQA) task for modern, high-resolution photos. The challenge is based on the recently released UHD-IQA Benchmark Database, which comprises 6,073 UHD-1 (4K) images annotated with perceptual quality ratings from expert raters. Unlike previous NR-IQA datasets, UHD-IQA focuses on highly aesthetic photos of superior technical quality, reflecting the ever-increasing standards of digital photography. This challenge aims to develop efficient and effective NR-IQA models. Participants are tasked with creating novel architectures and training strategies to achieve high predictive performance on UHD-1 images within a computational budget of 50G MACs. This enables model deployment on edge devices and scalable processing of extensive image collections. Winners are determined based on a combination of performance metrics, including correlation measures (SRCC, PLCC, KRCC), absolute error metrics (MAE, RMSE), and computational efficiency (G MACs). To excel in this challenge, participants leverage techniques like knowledge distillation, low-precision inference, and multi-scale training. By pushing the boundaries of NR-IQA for high-resolution photos, the UHD-IQA Challenge aims to stimulate the development of practical models that can keep pace with the rapidly evolving landscape of digital photography. The innovative solutions emerging from this competition will have implications f},
 }
 
 @misc{xiongkuo_min_9c4de5b3c9eb,
@@ -1616,7 +1784,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2506.22790},
   url = {https://doi.org/10.48550/ARXIV.2506.22790},
-  howpublished = {CoRR},
+  howpublished = {ICMEW},
   annotation = {中文辅助译名：ICME 2025 通用 HDR 和 SDR 视频质量测量大挑战},
   abstract = {This paper reports IEEE International Conference on Multimedia \& Expo (ICME) 2025 Grand Challenge on Generalizable HDR and SDR Video Quality Measurement. With the rapid development of video technology, especially High Dynamic Range (HDR) and Standard Dynamic Range (SDR) contents, the need for robust and generalizable Video Quality Assessment (VQA) methods has become increasingly demanded. Existing VQA models often struggle to deliver consistent performance across varying dynamic ranges, distortion types, and diverse content. This challenge was established to benchmark and promote VQA approaches capable of jointly handling HDR and SDR content. In the final evaluation phase, five teams submitted seven models along with technical reports to the Full Reference (FR) and No Reference (NR) tracks. Among them, four methods outperformed VMAF baseline, while the top-performing model achieved state-of-the-art performance, setting a new benchmark for generalizable video quality assessment.},
 }
@@ -1627,7 +1795,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2501.00848},
   url = {https://doi.org/10.48550/ARXIV.2501.00848},
-  howpublished = {CoRR},
+  howpublished = {ICME},
   annotation = {中文辅助译名：IllusionBench：视觉语言模型中视觉错觉理解的大规模综合基准},
   abstract = {Current Visual Language Models (VLMs) show impressive image understanding but struggle with visual illusions, especially in real-world scenarios. Existing benchmarks focus on classical cognitive illusions, which have been learned by state-of-the-art (SOTA) VLMs, revealing issues such as hallucinations and limited perceptual abilities. To address this gap, we introduce IllusionBench, a comprehensive visual illusion dataset that encompasses not only classic cognitive illusions but also real-world scene illusions. This dataset features 1,051 images, 5,548 question-answer pairs, and 1,051 golden text descriptions that address the presence, causes, and content of the illusions. We evaluate ten SOTA VLMs on this dataset using true-or-false, multiple-choice, and open-ended tasks. In addition to real-world illusions, we design trap illusions that resemble classical patterns but differ in reality, highlighting hallucination issues in SOTA models. The top-performing model, GPT-4o, achieves 80.59% accuracy on true-or-false tasks and 76.75% on multiple-choice questions, but still lags behind human performance. In the semantic description task, GPT-4o's hallucinations on classical illusions result in low scores for trap illusions, even falling behind some open-source models. IllusionBench is, to the best of our knowledge, the largest and most comprehensive benchmark for visual illusions in VLMs to date.},
 }
@@ -1737,7 +1905,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2505.12098},
   url = {https://doi.org/10.48550/ARXIV.2505.12098},
-  howpublished = {CoRR},
+  howpublished = {International Conference on Machine Learning},
   annotation = {中文辅助译名：LOVE：对文本到视频生成和视频到文本解释进行基准测试和评估},
   abstract = {Recent advancements in large multimodal models (LMMs) have driven substantial progress in both text-to-video (T2V) generation and video-to-text (V2T) interpretation tasks. However, current AI-generated videos (AIGVs) still exhibit limitations in terms of perceptual quality and text-video alignment. Therefore, a reliable and scalable automatic model for AIGV evaluation is desirable, which heavily relies on the scale and quality of human annotations. To this end, we present AIGVE-60K, a comprehensive dataset and benchmark for AI-Generated Video Evaluation, which features (i) comprehensive tasks, encompassing 3,050 extensive prompts across 20 fine-grained task dimensions, (ii) the largest human annotations, including 120K mean-opinion scores (MOSs) and 60K question-answering (QA) pairs annotated on 58,500 videos generated from 30 T2V models, and (iii) bidirectional benchmarking and evaluating for both T2V generation and V2T interpretation capabilities. Based on AIGVE-60K, we propose LOVE, a LMM-based metric for AIGV Evaluation from multiple dimensions including perceptual preference, text-video correspondence, and task-specific accuracy in terms of both instance level and model level. Comprehensive experiments demonstrate that LOVE not only achieves state-of-the-art performance on the AIGVE-60K dataset, but also generalizes effectively to a wide range of other AIGV evaluation benchmarks. These findings highlight the significance of the AIGVE-60K dataset. Database and codes are a},
 }
@@ -1815,7 +1983,7 @@
   url = {https://doi.org/10.18653/v1/2025.acl-long.612},
   howpublished = {Proceedings of the conference - Association for Computational Linguistics. Meeting},
   annotation = {中文辅助译名：MLLM基准的冗余原则},
-  abstract = {Zicheng Zhang, Xiangyu Zhao, Xinyu Fang, Chunyi Li, Xiaohong Liu, Xiongkuo Min, Haodong Duan, Kai Chen, Guangtao Zhai. Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2025.},
+  abstract = {With the rapid iteration of Multi-modality Large Language Models (MLLMs) and the evolving demands of the field, the number of benchmarks produced annually has surged into the hundreds. The rapid growth has inevitably led to significant redundancy among benchmarks. Therefore, it is crucial to take a step back and critically assess the current state of redundancy and propose targeted principles for constructing effective MLLM benchmarks. In this paper, we focus on redundancy from three key perspectives: 1) Redundancy of benchmark capability dimensions, 2) Redundancy in the number of test questions, and 3) Cross-benchmark redundancy within specific domains. Through the comprehensive analysis over hundreds of MLLMs’ performance across more than 20 benchmarks, we aim to quantitatively measure the level of redundancy lies in existing MLLM evaluations, provide valuable insights to guide the future development of MLLM benchmarks, and offer strategies to refine and address redundancy issues effectively.},
 }
 
 @misc{xiongkuo_min_4378c49ba361c042,
@@ -1835,7 +2003,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2504.13131},
   url = {https://doi.org/10.48550/ARXIV.2504.13131},
-  howpublished = {CoRR},
+  howpublished = {CVPR Workshops},
   annotation = {中文辅助译名：NTIRE 2025 关于短格式 UGC 视频质量评估和增强的挑战：方法和结果},
   abstract = {This paper presents a review for the NTIRE 2025 Challenge on Short-form UGC Video Quality Assessment and Enhancement. The challenge comprises two tracks: (i) Efficient Video Quality Assessment (KVQ), and (ii) Diffusionbased Image Super-Resolution (KwaiSR). Track 1 aims to advance the development of lightweight and efficient video quality assessment (VQA) models, with an emphasis on eliminating reliance on model ensembles, redundant weights, and other computationally expensive components in the previous IQA/VQA competitions. Track 2 introduces a new short-form UGC dataset tailored for single-image super-resolution, i.e., the KwaiSR dataset. It consists of 1,800 synthetically generated S-UGC image pairs and 1,900 real-world S-UGC images, which are split into training, validation, and test sets using a ratio of 8:1:1. The primary objective of the challenge is to drive research that benefits the user experience of short-form UGC platforms such as Kwai and TikTok. This challenge attracted 266 participants and received 18 valid final submissions with corresponding fact sheets, significantly contributing to the progress of short-form UGC VQA and image superresolution. The project is publicly available at https://github.com/lixinustc/KVQE-Challenge-CVPR-NTIRE2025.},
 }
@@ -1846,7 +2014,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2505.16314},
   url = {https://doi.org/10.48550/ARXIV.2505.16314},
-  howpublished = {CoRR},
+  howpublished = {CVPR Workshops},
   annotation = {中文辅助译名：NTIRE 2025 关于文本到图像生成模型质量评估的挑战},
   abstract = {This paper reports on the NTIRE 2025 challenge on Text to Image (T2I) generation model quality assessment, which will be held in conjunction with the New Trends in Image Restoration and Enhancement Workshop (NTIRE) at CVPR 2025. The aim of this challenge is to address the fine-grained quality assessment of text-to-image generation models. This challenge evaluates text-to-image models from two aspects: image-text alignment and image structural distortion detection, and is divided into the alignment track and the structural track. The alignment track uses the EvalMuse-40K, which contains around 40K AI-Generated Images (AIGIs) generated by 20 popular generative models. The alignment track has a total of 371 registered participants. A total of 1,883 submissions are received in the development phase, and 507 submissions are received in the test phase. Finally, 12 participating teams submitted their models and fact sheets. The structure track uses the EvalMuse-Structure, which contains 10,000 AI-Generated Images (AIGIs) with corresponding structural distortion mask. A total of 211 participants have registered in the structure track. A total of 1155 submissions are received in the development phase, and 487 submissions are received in the test phase. Finally, 8 participating teams submitted their models and fact sheets. Almost all methods have achieved better results than baseline methods, and the winning methods in both tracks have demonstrated superior prediction performance on T2},
 }
@@ -1923,7 +2091,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2506.23852},
   url = {https://doi.org/10.48550/ARXIV.2506.23852},
-  howpublished = {CoRR},
+  howpublished = {ACM Multimedia},
   annotation = {中文辅助译名：RGC-VQA：机器人生成视频质量评估的探索数据库},
   abstract = {As camera-equipped robotic platforms become increasingly integrated into daily life, robotic-generated videos have begun to appear on streaming media platforms, enabling us to envision a future where humans and robots coexist. We innovatively propose the concept of Robotic-Generated Content (RGC) to term these videos generated from egocentric perspective of robots. The perceptual quality of RGC videos is critical in human-robot interaction scenarios, and RGC videos exhibit unique distortions and visual requirements that differ markedly from those of professionally-generated content (PGC) videos and user-generated content (UGC) videos. However, dedicated research on quality assessment of RGC videos is still lacking. To address this gap and to support broader robotic applications, we establish the first Robotic-Generated Content Database (RGCD), which contains a total of 2,100 videos drawn from three robot categories and sourced from diverse platforms. A subjective VQA experiment is conducted subsequently to assess human visual perception of robotic-generated videos. Finally, we conduct a benchmark experiment to evaluate the performance of 11 state-of-the-art VQA models on our database. Experimental results reveal significant limitations in existing VQA models when applied to complex, robotic-generated content, highlighting a critical need for RGC-specific VQA models. Our RGCD is publicly available at: https://github.com/IntMeGroup/RGC-VQA.},
 }
@@ -1969,6 +2137,17 @@
   howpublished = {CoRR},
   annotation = {中文辅助译名：TDVE-Assessor：使用 LMM 对文本驱动视频编辑的质量进行基准测试和评估},
   abstract = {Text-driven video editing is rapidly advancing, yet its rigorous evaluation remains challenging due to the absence of dedicated video quality assessment (VQA) models capable of discerning the nuances of editing quality. To address this critical gap, we introduce TDVE-DB, a large-scale benchmark dataset for text-driven video editing. TDVE-DB consists of 3,857 edited videos generated from 12 diverse models across 8 editing categories, and is annotated with 173,565 human subjective ratings along three crucial dimensions, i.e., edited video quality, editing alignment, and structural consistency. Based on TDVE-DB, we first conduct a comprehensive evaluation for the 12 state-of-the-art editing models revealing the strengths and weaknesses of current video techniques, and then benchmark existing VQA methods in the context of text-driven video editing evaluation. Building on these insights, we propose TDVE-Assessor, a novel VQA model specifically designed for text-driven video editing assessment. TDVE-Assessor integrates both spatial and temporal video features into a large language model (LLM) for rich contextual understanding to provide comprehensive quality assessment. Extensive experiments demonstrate that TDVE-Assessor substantially outperforms existing VQA models on TDVE-DB across all three evaluation dimensions, setting a new state-of-the-art. Both TDVE-DB and TDVE-Assessor will be released upon the publication.},
+}
+
+@misc{xiongkuo_min_3c5d6a8f1d18ab28,
+  title = {TIRE 2025 challenge on Text to Image Generation Model Quality Assessment},
+  author = {Shuhao Han and Haotian Fan and Fangyuan Kong and Wenjie Liao and Chunle Guo and Chongyi Li and Radu Timofte and Liang Li and Tao Li and Junhui Cui and Yunqiu Wang and Yang Tai and Jingwei Sun and Jianhui Sun and Xinli Yue and Tianyi Wang and Huan Hou and Junda Lu and Xinyang Huang and Zitang Zhou and Zijian Zhang and Xuhui Zheng and Xuecheng Wu and Chong Peng and Xuezhi Cao and Trong-Hieu Nguyen-Mau and Minh-Hoang Le and Minh-Khoa Le-Phan and Duy-Nam Ly and Hai-Dang Nguyen and Minh–Triet Tran and Yukang Lin and Yan Hong and Chuanbiao Song and Siyuan Li and Jun Lan and Zhichao Zhang and Xinyue Li and Wei Sun and Zicheng Zhang and Yunhao Li and Xiaohong Liu and Guangtao Zhai and Zitong Xu and Huiyu Duan and Jiarui Wang and Guang Ma and Yang Liu and Lu Liu and Qiang Hu and Xiongkuo Min and Zichuan Wang and Zhenchen Tang and Bo Peng and Jing Dong and Fengbin Guan and Zihao Yu and Yiting Lu and Wei Luo and Xin Li and Minhao Lin and Haofeng Chen and Xuanxuan He and Kele Xu and Qisheng Xu and Zijian Gao and Tianjiao Wan and Bo-Cheng Qiu and Chih–Chung Hsu and Chia-Ming Lee and Yu-Fan Lin and Bo Yu and Zehao Wang and Da Mu and Mingxiu Chen and Junkang Fang and Huamei Sun and Wending Zhao and Zhiyu Wang and Wang Liu and Weikang Yu and Puhong Duan and Bin Sun and Xudong Kang and Shutao Li and Shuai He and Lingzhi Fu and Heng Cong and Rongyu Zhang and Jiarong He and Zhishan Qiao and Yongqing Huang and Zewen Chen and Zhe Pang and Juan Wang and Jian Guo and Zhizhuo Shao and Ziyu Feng and Bing Li and Weiming Hu},
+  year = {2025},
+  doi = {10.1109/cvprw67362.2025.00107},
+  url = {https://doi.org/10.1109/cvprw67362.2025.00107},
+  howpublished = {IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)},
+  annotation = {中文辅助译名：TIRE 2025 文本到图像生成模型质量评估挑战},
+  abstract = {This paper reports on the NTIRE 2025 challenge on Text to Image (T2I) generation model quality assessment, which will be held in conjunction with the New Trends in Image Restoration and Enhancement Workshop (NTIRE) at CVPR 2025. The aim of this challenge is to address the fine-grained quality assessment of text-to-image generation models. This challenge evaluates text-to-image models from two aspects: image-text alignment and image structural distortion detection, and is divided into the alignment track and the structural track. The alignment track uses the EvalMuse-40K, which contains around 40K AI-Generated Images (AIGIs) generated by 20 popular generative models. The alignment track has a total of 371 registered participants. A total of 1,883 submissions are received in the development phase, and 507 submissions are received in the test phase. Finally, 12 participating teams submitted their models and fact sheets. The structure track uses the EvalMuse-Structure, which contains 10,000 AI-Generated Images (AIGIs) with corresponding structural distortion mask. A total of 211 participants have registered in the structure track. A total of 1155 submissions are received in the development phase, and 487 submissions are received in the test phase. Finally, 8 participating teams submitted their models and fact sheets. Almost all methods have achieved better results than baseline methods, and the winning methods in both tracks have demonstrated superior prediction performance on T2},
 }
 
 @misc{xiongkuo_min_9caa21b796c446bd,
@@ -2023,6 +2202,7 @@
   url = {https://doi.org/10.1109/iccvw69036.2025.00355},
   howpublished = {IEEE International Conference on Computer Vision Workshops},
   annotation = {中文辅助译名：VQualA 2025 大型多模态模型视觉质量比较挑战：方法和结果},
+  abstract = {This paper presents a summary of the VQualA 2025 Challenge on Visual Quality Comparison for Large Multimodal Models (LMMs), hosted as part of the ICCV 2025 Work-shop on Visual Quality Assessment. The challenge aims to evaluate and enhance the ability of state-of-the-art LMMs to perform open-ended and detailed reasoning about visual quality differences across multiple images. To this end, the competition introduces a novel benchmark comprising thousands of coarse-to-fine grained visual quality comparison tasks, spanning single images, pairs, and multi-image groups. Each task requires models to provide accurate quality judgments. The competition emphasizes holistic evaluation protocols, including 2AFC-based binary preference and multi-choice questions (MCQs). Around 100 participants submitted entries, with five models demonstrating the emerging capabilities of instruction-tuned LMMs on quality assessment. This challenge marks a significant step toward open-domain visual quality reasoning and comparison and serves as a catalyst for future research on inter-pretable and human-aligned quality evaluation systems.},
 }
 
 @misc{xiongkuo_min_324a0f5d8204c0a4,
@@ -2031,7 +2211,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2509.02969},
   url = {https://doi.org/10.48550/ARXIV.2509.02969},
-  howpublished = {CoRR},
+  howpublished = {ICCVW},
   annotation = {中文辅助译名：VQualA 2025 短视频参与度预测挑战赛：方法和结果},
   abstract = {This paper presents an overview of the VQualA 2025 Challenge on Engagement Prediction for Short Videos, held in conjunction with ICCV 2025. The challenge focuses on understanding and modeling the popularity of user-generated content (UGC) short videos on social media platforms. To support this goal, the challenge uses a new short-form UGC dataset featuring engagement metrics derived from real-world user interactions. This objective of the Challenge is to promote robust modeling strategies that capture the complex factors influencing user engagement. Participants explored a variety of multi-modal features, including visual content, audio, and metadata provided by creators. The challenge attracted 97 participants and received 15 valid test submissions, contributing significantly to progress in short-form UGC video engagement prediction.},
 }
@@ -2536,7 +2716,7 @@
   year = {2024},
   doi = {10.48550/ARXIV.2411.17237},
   url = {https://doi.org/10.48550/ARXIV.2411.17237},
-  howpublished = {CoRR},
+  howpublished = {International Conference on Learning Representations},
   annotation = {中文辅助译名：Grounding-IQA：用于图像质量评估的多模态语言基础模型},
   abstract = {The development of multimodal large language models (MLLMs) enables the evaluation of image quality through natural language descriptions. This advancement allows for more detailed assessments. However, these MLLM-based IQA methods primarily rely on general contextual descriptions, sometimes limiting fine-grained quality assessment. To address this limitation, we introduce a new image quality assessment (IQA) task paradigm, **grounding-IQA**. This paradigm integrates multimodal referring and grounding with IQA to realize more fine-grained quality perception, thereby extending existing IQA. Specifically, grounding-IQA comprises two subtasks: grounding-IQA-description (GIQA-DES) and visual question answering (GIQA-VQA). GIQA-DES involves detailed descriptions with precise locations (e.g., bounding boxes), while GIQA-VQA focuses on quality QA for local regions. To realize grounding-IQA, we construct a corresponding dataset, GIQA-160K, through our proposed automated annotation pipeline. Furthermore, we develop a well-designed benchmark, GIQA-Bench. The benchmark evaluates the grounding-IQA performance from three perspectives: description quality, VQA accuracy, and grounding precision. Experiments demonstrate that our proposed method facilitates the more fine-grained IQA application. Code: https://github.com/zhengchen1999/Grounding-IQA.},
 }
