@@ -17,6 +17,7 @@
   url = {https://doi.org/10.1145/3770855.3817966},
   howpublished = {ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)},
   annotation = {中文辅助译名：G 2 LoRA：用于文本属性图上图持续学习的梯度正交低秩适应框架},
+  abstract = {LLM-as-Aligner has emerged as a prevalent pre-training paradigm for Text-Attributed Graphs (TAGs), aligning graph and text modalities into a shared embedding space via CLIP-style contrastive learning. While effective on individual downstream tasks, we observe severe catastrophic forgetting when such models are sequentially fine-tuned on streaming tasks. Although parameter-efficient fine-tuning alleviates forgetting to some extent, it remains insufficient to resolve task interference and ineffective knowledge transfer. In this work, we study graph continual learning for LLM-as-Aligner models on TAGs, with the goal of mitigating interference while promoting positive transfer across tasks. This setting introduces two fundamental challenges: (1) heterogeneous downstream tasks induce shifting optimization objectives, hindering unified fine-tuning; and (2) graph and text encoders exhibit different sensitivities to adaptation, making uncoordinated updates prone to misalignment. To address these challenges, we propose G 2 LoRA, a continual learning framework for TAGs. G 2 LoRA unifies node-, link-, and graph-level tasks under a single graph--text alignment objective, and enables consistent optimization across domain/class/task incremental modes. To reduce task interference while encouraging positive transfer, G 2 LoRA performs category-aware gradient projection in structured subspaces, resolving conflicting updates and enabling conditional backward transfer to balance forward and bac},
 }
 
 @misc{chaoqi_yang_982847e24b76747a,
@@ -137,7 +138,7 @@
   url = {https://doi.org/10.18653/v1/2025.findings-emnlp.848},
   howpublished = {Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)},
   annotation = {中文辅助译名：DrAgent：赋予大型语言模型作为多跳医学推理的医疗智能体的能力},
-  abstract = {Fenglin Liu, Zheng Li, Hongjian Zhou, Qingyu Yin, Jingfeng Yang, Xin Liu, Zhengyang Wang, Xianfeng Tang, Shiyang Li, Xiang He, Ruijie Wang, Bing Yin, Xiao Gu, Lei Clifton, David A. Clifton. Findings of the Association for Computational Linguistics: EMNLP 2025. 2025.},
+  abstract = {Although large language models (LLMs) have demonstrated outperforming human experts in medical examinations, it remains challenging to adopt LLMs in real-world clinical decision-making that typically involves multi-hop medical reasoning. Common practices include prompting commercial LLMs and fine-tuning LLMs on medical data. However, in the clinical domain, using commercial LLMs raises privacy concerns regarding sensitive patient data. Fine-tuning competitive medical LLMs for different tasks usually requires extensive data and computing resources, which are difficult to acquire, especially in medical institutions with limited infrastructure. We propose DrAgent, which can build LLMs as agents to deliver accurate medical decision-making and reasoning. In implementation, we take a lightweight LLM as the backbone to collaborate with diverse clinical tools. To make efficient use of data, DrAgent introduces recursive curriculum learning to optimize the LLM in an easy-to-hard progression. The results show that our approach achieves competitive performance on diverse datasets.},
 }
 
 @misc{chaoqi_yang_3f1fe6c291ae2e85,
@@ -146,7 +147,7 @@
   year = {2025},
   doi = {10.48550/arxiv.2510.17881},
   url = {https://arxiv.org/abs/2510.17881},
-  howpublished = {arXiv (Cornell University)},
+  howpublished = {Transactions on machine learning research},
   annotation = {中文辅助译名：POPI：通过优化的自然语言偏好推理个性化大语言模型},
   abstract = {Large language models (LLMs) are typically aligned with population-level preferences, despite substantial variation across individual users. We introduce POPI, a user-level personalization framework that separates the problem into two components connected by a natural-language interface: a shared inference model that distills heterogeneous user signals into a concise preference summary, and a shared generator that conditions on this summary to produce personalized responses. Both components are trained under a unified preference-optimization objective, with reinforcement learning handling the non-differentiable inference step. This objective decomposes into generator approximation error and summary informativeness, revealing how a single loss simultaneously drives accurate generation and informative summarization. Because the interface is natural language, learned summaries can be inferred once per user and reused across different generators -- including frozen, black-box commercial APIs. Across four personalization benchmarks, POPI generally improves personalization quality while reducing context overhead by up to an order of magnitude.},
 }

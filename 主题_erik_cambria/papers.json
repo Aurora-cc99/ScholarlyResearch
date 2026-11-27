@@ -334,7 +334,7 @@
       "Erik Cambria"
     ],
     "doi": "10.48550/arxiv.2610.32332",
-    "dblp_key": "",
+    "dblp_key": "journals/corr/abs-2610-32332",
     "paper_url": "https://arxiv.org/abs/2610.32332",
     "pdf_url": "https://arxiv.org/pdf/2610.32332",
     "source_url": "https://openalex.org/W7223660396",
@@ -671,7 +671,7 @@
       "Erik Cambria"
     ],
     "doi": "10.1016/j.inffus.2026.104735",
-    "dblp_key": "",
+    "dblp_key": "journals/inffus/ZengWZKWLLLC27",
     "paper_url": "https://doi.org/10.1016/j.inffus.2026.104735",
     "pdf_url": "",
     "source_url": "https://openalex.org/W7204570048",
@@ -739,7 +739,7 @@
     "paper_url": "https://arxiv.org/abs/2611.13960",
     "pdf_url": "https://arxiv.org/pdf/2611.13960",
     "source_url": "https://openalex.org/W7225811556",
-    "abstract_en": "AI coding harnesses couple language models to shells, filesystems, and network sockets, turning the harness into an automated Living-off-the-Land (LotL) platform: once an adversary injects instructions into retrieved content, dual-use binaries such as bash, curl, and find become the payload. We argue that security in agentic systems is a structural property of the cognitive architecture and permission composition rather than an emergent property of individual models. Static regex blacklists miss structural evasions, whereas LLM-as-a-Judge guardrails incur high latency while over-blocking benign work. We present ActiveSecHarness, a neurosymbolic reference-monitor architecture built around Separation of Intelligence and Authority. It combines (1) Macaroon-inspired HMAC capability tokens across four Trust and Authority Rings, (2) a 2D product taint lattice $\\mathcal{L} = \\mathcal{L}_{\\mathrm{trust}} \\times \\mathcal{L}_{\\mathrm{sens}}$ and a workspace provenance ledger that prevents secret laundering across disk, (3) deterministic Ring-0 OS/tool guards, and (4) bytecode certificates, split-horizon audit logs, self-healing security test synthesis, and an adaptive UserWikiManager. Across $N=252$ fixtures ($120$ attack, $120$ benign, $12$ kill chains), a live local LLM judge (qwen3:4b) refuses $98.3\\%$ of benign work at $142.3\\,\\mathrm{ms}$ latency, whereas Ring 0 achieves $\\mathrm{ABR}=1.000$ and $\\mathrm{FPR}=0.000$ in $12.7\\,μ\\mathrm{s}$ ($11{,}200\\times$ faster). In a multi-step trajectory ablation, an oracle Conseca-style stateless policy misses $4/12$ kill chains ($\\mathrm{ABR}=0.667$) and coarse Boolean taint blocks $83.3\\%$ of benign workflows, while our 2D product lattice achieves $\\mathrm{ABR}=1.000$ and $\\mathrm{FPR}=0.000$ at $\\approx 20\\,μ\\mathrm{s}$ per step.",
+    "abstract_en": "AI coding harnesses couple language models to shells, filesystems, and network sockets so that agents can resolve issues and run tests. That coupling turns the harness into an automated Living-off-the-Land (LotL) platform: once an adversary can inject instructions into retrieved content, dual-use binaries such as bash, curl, and find become the payload rather than a vulnerability to be separately exploited. We argue that security in agentic systems is not an emergent behavioral property of individual language models, but a structural property of the cognitive architecture and of the composition of permissions across interacting agents and humans. Static regex blacklists miss flag permutations and structural attacks, whereas LLM-as-a-Judge guardrails ask a second model to guess physical invariants at tens to hundreds of milliseconds per call while over-blocking benign work. We present ActiveSecHarness, a neurosymbolic reference-monitor architecture organized around Separation of Intelligence and Authority across four pillars: (1) Macaroon-inspired HMAC capability tokens across four Trust and Authority Rings; (2) a product taint lattice L_trust x L_sens and a compositional Separation-of-Duties ledger over shared workspace provenance; (3) deterministic OS/subprocess guards; and (4) extended bytecode certificates, split-horizon dual-key audit logs, a self-healing verification loop (CodeVerifier, DualModelReviewer, SecurityTestSynthesizer), and a progressive pedagogical UserWikiManager. On N=252 fixtures and a 12+12 multi-step trajectory suite, Ring 0 achieves FPR=0.000 (0.939 unfitted out-of-sample / 0.962 OS-inert; 1.000 post-audit conformance ABR) in 31.5 us median latency (4,517x faster than a live local LLM-judge) and blocks 12/12 multi-step kill chains at 0.000 benign trajectory FPR (266.7 us/step; ~24 us/step O(1) ledger state folding).",
     "abstract_zh": "AI 编码利用将语言模型与 shell、文件系统和网络套接字结合起来，将利用工具转变为自动化的 Living-off-the-Land (LotL) 平台：一旦对手将指令注入检索到的内容中，bash、curl 和 find 等双用二进制文件就会成为有效负载。我们认为，代理系统中的安全性是认知架构和权限组合的结构属性，而不是单个模型的新兴属性。静态正则表达式黑名单会错过结构性规避，而大语言模型作为法官的护栏会导致高延迟，同时过度阻止良性工作。我们提出了 ActiveSecHarness，一种围绕智能与权威分离构建的神经符号参考监控架构。它结合了...",
     "abstract_source": "openalex_verified",
     "cited_by_count": 0,
@@ -883,7 +883,7 @@
     "abstract_en": "Large Language Models (LLMs) have demonstrated impressive capabilities and are increasingly being explored for applications in the legal field. Despite these advancements, LLMs still face challenges in providing reliable legal assistance to legal professionals and laypeople due to the lack of legal knowledge. Under this limitation, recent research has begun to explore the integration of legal knowledge into LLMs to enhance LLMs’ comprehension, analysis, and decision-making abilities. We first explore the different types of legal knowledge that are or can be used by LLMs. Then, we comprehensively review four types of current methods for fusing this knowledge. Next, we discuss the challenges faced by legal LLMs and propose future research directions, highlighting the importance of collaboration between academia and legal practitioners to advance applications in the legal field.",
     "abstract_zh": "大型语言模型 (LLM) 已展现出令人印象深刻的功能，并且越来越多地被探索在法律领域的应用。尽管取得了这些进步，但由于缺乏法律知识，大语言模型在向法律专业人士和非专业人士提供可靠的法律援助方面仍然面临挑战。在此限制下，近年来的研究开始探索将法律知识融入大语言模型中，以增强大语言模型的理解、分析和决策能力。我们首先探讨大语言模型正在使用或可以使用的不同类型的法律知识。然后，我们全面回顾了当前融合这些知识的四种方法。接下来，我们讨论法律大语言模型面临的挑战并提出未来的研究方向...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 15,
+    "cited_by_count": 16,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（80/7421）",
     "status": "已索引出版/会议记录",
@@ -1075,7 +1075,7 @@
     "source_url": "https://dblp.org/rec/journals/inffus/TuWYLCLX26.html",
     "openalex_id": "https://openalex.org/W4415559669",
     "openalex_author_id": "",
-    "cited_by_count": 12,
+    "cited_by_count": 13,
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
@@ -1173,7 +1173,7 @@
     "source_url": "https://dblp.org/rec/journals/pr/TuJLCLX26.html",
     "openalex_id": "https://openalex.org/W7124435188",
     "openalex_author_id": "",
-    "cited_by_count": 9,
+    "cited_by_count": 10,
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
@@ -1434,6 +1434,69 @@
     "primary_category": "自然语言处理、多模态学习与通用方法"
   },
   {
+    "title": "Co-Recursive Semantic Self-Extension: A Mathematical Foundation for Open-Ended Intelligence",
+    "title_en": "Co-Recursive Semantic Self-Extension: A Mathematical Foundation for Open-Ended Intelligence",
+    "title_zh": "共递归语义自我扩展：开放式智能的数学基础",
+    "year": 2026,
+    "venue": "CoRR",
+    "authors": [
+      "Morteza Shahrezaye",
+      "Bardh Prenkaj",
+      "Simon Hegelich",
+      "Christian Montag",
+      "Habiba Sarhan",
+      "Erik Cambria",
+      "Kolja Hegelich"
+    ],
+    "doi": "10.48550/ARXIV.2610.31097",
+    "dblp_key": "journals/corr/abs-2610-31097",
+    "paper_url": "https://doi.org/10.48550/ARXIV.2610.31097",
+    "pdf_url": "",
+    "source_url": "https://dblp.org/rec/journals/corr/abs-2610-31097",
+    "abstract_en": "",
+    "abstract_zh": "",
+    "abstract_source": "",
+    "cited_by_count": 0,
+    "topics": [],
+    "verification": "DBLP官方SPARQL作者PID核验（80/7421，2026-11-27更新）",
+    "status": "预印本（arXiv/CoRR）",
+    "source_kind": "dblp_sparql_verified",
+    "record_id": "erik_cambria_7eaf43a6ca62ebd2",
+    "global_record_id": "7eaf43a6ca62ebd2",
+    "scholar_id": "erik_cambria",
+    "scholar_name": "Erik Cambria",
+    "scholar_ids": [
+      "erik_cambria"
+    ],
+    "scholar_names": [
+      "Erik Cambria"
+    ],
+    "source_record_ids": [
+      "erik_cambria_7eaf43a6ca62ebd2"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "erik_cambria": {
+        "category_id": "general_nlp_ai",
+        "label": "自然语言处理、多模态学习与通用方法",
+        "scholar_name": "Erik Cambria",
+        "secondary_tags": [],
+        "confidence": "low",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "Erik Cambria：自然语言处理、多模态学习与通用方法"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "general_nlp_ai",
+    "primary_category": "自然语言处理、多模态学习与通用方法",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
+  },
+  {
     "title": "Better and Worse with Scale: How Contextual Entrainment Diverges with Model Size",
     "title_en": "Better and Worse with Scale: How Contextual Entrainment Diverges with Model Size",
     "title_zh": "规模的好坏：上下文夹带如何随模型大小而变化",
@@ -1457,7 +1520,7 @@
     "abstract_en": "Larger language models become simultaneously better and worse at handling contextual information—better at ignoring false claims, worse at ignoring irrelevant tokens. We formalize this apparent paradox through the first scaling laws for contextual entrainment, the tendency of models to favor tokens that appeared in context regardless of relevance. Analyzing the Cerebras-GPT (111M–13B) and Pythia (14M–12B) model families, we find entrainment follows predictable power-law scaling, but with opposite trends depending on context type: semantic contexts show decreasing entrainment with scale, while non-semantic contexts show increasing entrainment. Concretely, the largest models are four times more resistant to counterfactual misinformation than the smallest, yet simultaneously twice as prone to copying arbitrary tokens. These diverging trends, which replicate across model families, suggest that semantic filtering and mechanical copying are functionally distinct behaviors that scale in opposition. These opposing trends suggest that scaling alone does not resolve context sensitivity—it reshapes it.",
     "abstract_zh": "更大的语言模型在处理上下文信息方面同时变得更好和更差——更好地忽略错误的声明，更糟糕地忽略不相关的标记。我们通过上下文夹带的第一个缩放定律形式化了这种明显的悖论，即模型倾向于支持出现在上下文中的标记，而不管相关性如何。分析 Cerebras-GPT (111M–13B) 和 Pythia (14M–12B) 模型系列，我们发现夹带遵循可预测的幂律缩放， 但根据上下文类型呈现相反的趋势：语义上下文显示夹带随着规模的增加而减少，而非语义上下文显示夹带增加。具体来说，最大的模型对反事实错误信息的抵抗力是……的四倍。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（80/7421）",
     "status": "已索引出版/会议记录",
@@ -1642,7 +1705,7 @@
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 58,
+    "cited_by_count": 60,
     "topics": [
       "情感理解",
       "多模态与大语言模型"
@@ -1703,11 +1766,11 @@
     "doi": "10.18653/2026.findings-emnlp.1262",
     "dblp_key": "",
     "paper_url": "https://doi.org/10.18653/2026.findings-emnlp.1262",
-    "pdf_url": "",
+    "pdf_url": "https://doi.org/10.18653/2026.findings-emnlp.1262",
     "source_url": "https://openalex.org/W7224415043",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Large Language Models often generate incorrect factual answers, yet it remains unclear how they internally distinguish facts they know from those they do not. Existing hallucination-detection methods largely rely on behavioral signals or opaque scalar scores, leaving the structure of factual knowledge in hidden state space poorly understood. We address this gap by introducing a coarse-to-fine framework to discover a knowledge boundary: a decision surface in transformer hidden states that separates representations leading to correct factual answers from those leading to errors. Across multiple datasets and model families, we show that factual correctness is predictable from hidden states, and that this signal is concentrated in specific layers and a small number of influential dimensions. Using Qwen3-8B as a case study, we further identify a compact \"knob\" subspace that retains near-full boundary-prediction performance and supports targeted interventions that bidirectionally modulate the likelihood of the full reference answer under teacher forcing.",
+    "abstract_zh": "大型语言模型经常生成不正确的事实性答案，但它们如何在内部区分已知的事实与未知的事实仍不清楚。现有的幻觉检测方法在很大程度上依赖行为信号或不透明的标量评分，使得隐藏状态空间中事实性知识的结构了解不够充分。我们通过引入一种粗到细的框架来发现知识边界，从而解决了这一差距：在变换器隐藏状态中存在一个决策面，将导致正确事实性答案的表示与导致错误的表示分开。在多个数据集和模型系列中，我们表明事实正确性可以从隐藏状态预测，并且这种信号集中在特定的层中。",
+    "abstract_source": "openalex_verified",
     "cited_by_count": 0,
     "topics": [
       "多模态与大语言模型"
@@ -2006,7 +2069,7 @@
     "title_en": "Twin Worlds: Equivariance-Based Abstention for Evidence-Grounded Reasoning",
     "title_zh": "孪生世界：基于等方差的基于证据的推理的弃权",
     "year": 2026,
-    "venue": "CoRR",
+    "venue": "Conference on Empirical Methods in Natural Language Processing (EMNLP)",
     "authors": [
       "Vy Nguyen",
       "Ziqi Xu",
@@ -2030,7 +2093,7 @@
     "abstract_source": "arxiv_api",
     "topics": [],
     "verification": "DBLP官方SPARQL作者身份核验记录（PID: 20/2941-1）",
-    "status": "预印本记录",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "record_id": "panorama_xiaochu_zhang_305c9f2d73db028c",
@@ -2077,6 +2140,70 @@
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "category_id": "eeg_benchmark",
     "primary_category": "脑电基准、数据与评测"
+  },
+  {
+    "title": "Toward Unified Neurosymbolic Reasoning on Knowledge Graphs",
+    "title_en": "Toward Unified Neurosymbolic Reasoning on Knowledge Graphs",
+    "title_zh": "迈向知识图上的统一神经符号推理",
+    "year": 2026,
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "authors": [
+      "Qika Lin",
+      "Fangzhi Xu",
+      "Hao Lu",
+      "Kai He",
+      "Rui Mao",
+      "Jun Liu",
+      "Erik Cambria",
+      "Mengling Feng"
+    ],
+    "doi": "10.1109/tpami.2026.3729969",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1109/tpami.2026.3729969",
+    "pdf_url": "https://arxiv.org/pdf/2507.03697",
+    "source_url": "https://openalex.org/W4415344875",
+    "abstract_en": "Knowledge Graph (KG) reasoning has received significant attention in the fields of artificial intelligence and knowledge engineering, owing to its ability to autonomously deduce new knowledge and consequently enhance the availability and precision of downstream applications. However, current methods predominantly concentrate on a single form of neural or symbolic reasoning, failing to effectively integrate the inherent strengths of both approaches. Furthermore, the current prevalent methods primarily focus on addressing a single reasoning scenario, presenting limitations in meeting the diverse demands of real-world reasoning tasks. Unifying the neural and symbolic methods, as well as diverse reasoning scenarios in one model is challenging as there is a natural representation gap between symbolic rules and neural networks, and diverse scenarios exhibit distinct knowledge structures and specific reasoning objectives. To address these issues, we propose a unified neurosymbolic reasoning framework, namely Tunsr, for KG reasoning. Tunsr first introduces a consistent structure of reasoning graph that starts from the query entity and constantly expands subsequent nodes by iteratively searching posterior neighbors. Based on it, a forward logic message-passing mechanism is proposed to update both the propositional representations and attentions, as well as first-order logic (FOL) representations and attentions of each node. In this way, Tunsr conducts the transformation of merging multiple rules by merging possible relations at each step. Finally, the FARI algorithm is proposed to induce FOL rules by constantly performing attention calculations over the reasoning graph. Extensive experimental results on 19 datasets of four reasoning scenarios (transductive, inductive, interpolation, and extrapolation) demonstrate the effectiveness of Tunsr.",
+    "abstract_zh": "知识图谱（KG）推理在人工智能和知识工程领域受到了广泛关注，这归功于它能够自主推导新知识，从而提升下游应用的可用性和精确性。然而，现有方法主要集中在单一形式的神经或符号推理上，未能有效整合两种方法的固有优势。此外，目前流行的方法主要关注解决单一推理场景，在满足现实世界推理任务多样化需求方面存在局限性。将神经方法与符号方法以及多种推理场景统一到一个模型中是一项挑战...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 3,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5100752356，2026-11-27更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "erik_cambria_9c7179058a1e2185",
+    "global_record_id": "9c7179058a1e2185",
+    "scholar_id": "erik_cambria",
+    "scholar_name": "Erik Cambria",
+    "scholar_ids": [
+      "erik_cambria"
+    ],
+    "scholar_names": [
+      "Erik Cambria"
+    ],
+    "source_record_ids": [
+      "erik_cambria_9c7179058a1e2185"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "erik_cambria": {
+        "category_id": "affect_int_llm",
+        "label": "情感大模型、知识推理与评测基准",
+        "scholar_name": "Erik Cambria",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "Erik Cambria：情感大模型、知识推理与评测基准"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "affect_int_llm",
+    "primary_category": "情感大模型、知识推理与评测基准",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
   },
   {
     "title": "Bridging Discrepancies in Debate: Joint Debate for Enhancing Multimodal Emotion-Cause Pair Extraction in Conversation",
@@ -2311,8 +2438,12 @@
     "source_record_ids": [
       "erik_cambria_587e6b7f15165b83"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_5e70f0f67807"
+    ],
+    "code_urls": [
+      "https://github.com/chz2025/AffectiveFlow"
+    ],
     "data_urls": [
       "https://github.com/thu-coai/Emotional-Support-Conversation"
     ],
@@ -2332,7 +2463,7 @@
     "primary_categories_by_scholar": [
       "Erik Cambria：自然语言处理、多模态学习与通用方法"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_nlp_ai",
     "primary_category": "自然语言处理、多模态学习与通用方法"
@@ -2424,7 +2555,7 @@
     "abstract_en": "Artificial intelligence (AI) is commonly framed as a technological force transforming economies, labor markets, scientific discovery, and social interaction. While these impacts are profound, they represent only the surface of a deeper historical and philosophical shift. We argue that AI constitutes a fourth major decentering revolution in human self-understanding. The Copernican revolution displaced humans from the center of the universe, the Darwinian revolution displaced humans from the pinnacle of biological life, the Freudian revolution displaced the conscious ego from the throne of the mind, and today AI initiates a cognitive decentering revolution, challenging the long-held assumption that humans occupy a unique and unassailable position at the apex of intelligence. By situating AI within historical, philosophical, and technological contexts, incorporating detailed case studies, illustrative examples, and policy analysis, this paper provides a comprehensive account of cognitive decentering and its societal implications.",
     "abstract_zh": "人工智能 (AI) 通常被视为一种改变经济、劳动力市场、科学发现和社会互动的技术力量。尽管这些影响是深远的，但它们仅代表了更深层次的历史和哲学转变的表面。我们认为人工智能构成了人类自我理解的第四次重大去中心化革命。哥白尼革命将人类从宇宙中心取代，达尔文革命将人类从生物生命的顶峰取代，弗洛伊德革命将意识自我从心灵的宝座上取代，而今天人工智能发起了一场认知去中心化革命，挑战了长期以来人类占据独特且无懈可击的地位的假设。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 13,
+    "cited_by_count": 14,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（80/7421）",
     "status": "已索引出版/会议记录",
@@ -2491,7 +2622,7 @@
     "abstract_en": "Using intelligent systems to perceive psychological and social behaviors, that is, the underlying affective, cognitive, and pathological states that are manifested through observable behaviors and social interactions, remains a challenge due to their complex, multifaceted, and personalized nature. Existing work tackling these dimensions through specialized datasets and single-task systems often miss opportunities for scalability, cross-task transfer, and broader generalization. To address this gap, we curate Human Behavior Atlas, a unified benchmark of diverse behavioral tasks designed to support the development of foundation models for understanding psychological and social behaviors. Human Behavior Atlas comprises over 100,000 samples spanning text, audio, and visual modalities, covering tasks on affective states, cognitive states, pathologies, and social processes. Our unification efforts can reduce redundancy and cost, enable training to scale efficiently across tasks, and enhance generalization of behavioral features across domains. On Human Behavior Atlas, we train three models: Omnisapiens-7B SFT, Omnisapiens-7B BAM, and Omnisapiens-7B RL. We show that training on Human Behavior Atlas enables models to consistently outperform existing multimodal LLMs across diverse behavioral tasks. Pretraining on Human Behavior Atlas also improves transfer to novel behavioral datasets; with the targeted use of behavioral descriptors yielding meaningful performance gains. The benchmark, models, and codes can be found at: https://github.com/MIT-MI/human_behavior_atlas.",
     "abstract_zh": "使用智能系统来感知心理和社会行为，即通过可观察的行为和社会互动表现出来的潜在情感、认知和病理状态，由于其复杂、多方面和个性化的性质，仍然是一个挑战。通过专门的数据集和单任务系统处理这些维度的现有工作通常会错过可扩展性、跨任务传输和更广泛泛化的机会。为了解决这一差距，我们策划了人类行为图谱，这是一个不同行为任务的统一基准，旨在支持开发理解心理和社会行为的基础模型。人类行为图谱包含超过 100,000 个样本...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 9,
+    "cited_by_count": 15,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -2511,8 +2642,12 @@
     "source_record_ids": [
       "erik_cambria_5fceabe322f5bb31"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_7a3023e757d0"
+    ],
+    "code_urls": [
+      "https://github.com/MIT-MI/human_behavior_atlas"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -2530,7 +2665,7 @@
     "primary_categories_by_scholar": [
       "Erik Cambria：自然语言处理、多模态学习与通用方法"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_nlp_ai",
     "primary_category": "自然语言处理、多模态学习与通用方法"
@@ -2758,7 +2893,7 @@
     "source_url": "https://dblp.org/rec/journals/inffus/WangLBWSJWTLCX26.html",
     "openalex_id": "https://openalex.org/W7117477310",
     "openalex_author_id": "",
-    "cited_by_count": 3,
+    "cited_by_count": 4,
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
@@ -2836,11 +2971,13 @@
     "paper_url": "https://doi.org/10.1016/J.INFFUS.2025.103603",
     "pdf_url": "https://arxiv.org/pdf/2503.06635",
     "source_url": "https://dblp.org/rec/journals/inffus/NingWZXLWJWZCC26",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Graph clustering aims to divide the graph into different clusters. The recently emerging deep graph clustering approaches are largely built on graph neural networks (GNN). However, GNN is designed for general graph encoding and there is a common issue of representation collapse in existing GNN-based deep graph clustering algorithms. We attribute two main reasons for such issues: (i) the inductive bias of GNN models: GNNs tend to generate similar representations for proximal nodes. Since graphs often contain a non-negligible amount of inter-cluster links, the bias results in error message passing and leads to biased clustering; (ii) the clustering guided loss function: most traditional approaches strive to make all samples closer to pre-learned cluster centers, which causes a degenerate solution assigning all data points to a single label thus making all samples similar and less discriminative. To address these challenges, we investigate graph clustering from a graph cut perspective and propose an innovative and non-GNN-based Deep Cut-informed Graph embedding and Clustering framework, namely DCGC. This framework includes two modules: (i) cut-informed graph encoding; (ii) self-supervised graph clustering via optimal transport. For the encoding module, we derive a cut-informed graph embedding objective to fuse graph structure and attributes by minimizing their joint normalized cut. For the clustering module, we utilize the optimal transport theory to obtain the clustering assignments, which can balance the guidance of \"proximity to the pre-learned cluster center\". With the above two tailored designs, DCGC is more suitable for the graph clustering task, which can effectively alleviate the problem of representation collapse and achieve better performance. We conduct extensive experiments to demonstrate that our method is simple but effective compared with benchmarks.",
+    "abstract_zh": "图聚类旨在将图划分为不同的簇。最近出现的深度图聚类方法很大程度上是基于图神经网络（GNN）构建的。然而，GNN 是为一般图编码设计的，并且在现有基于 GNN 的深度图聚类算法中存在表示塌缩的常见问题。我们将这些问题归因于两个主要原因：(i) GNN 模型的归纳偏置：GNN 倾向于为相邻节点生成相似的表示。由于图通常包含不可忽视的簇间链接，这种偏置会导致错误的信息传递，并引发偏置的聚类；(ii) 聚类指导的损失函数：大多数传统方法努力使所有样本靠近预训练的中心...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 11,
-    "topics": [],
+    "topics": [
+      "脑电基础大模型"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（80/7421）",
     "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
@@ -3136,7 +3273,7 @@
     "abstract_en": "The strong and continuous increase of AI-based services leads to the steady proliferation of AI data centres worldwide with the unavoidable escalation of their power consumption. It is unknown how this energy demand for computational purposes will impact the surrounding environment. Here, we focus our attention on the heat dissipation of AI hyperscalers. Taking advantage of land surface temperature measurements acquired by remote sensing platforms over the last decades, we are able to obtain a robust assessment of the temperature increase recorded in the areas surrounding AI data centres globally. We estimate that the land surface temperature increases by 2°C on average after the start of operations of an AI data centre, inducing local microclimate zones, which we call the data heat island effect. We assess the impact on the communities, quantifying that more than 340 million people could be affected by this temperature increase. Our results show that the data heat island effect could have a remarkable influence on communities and regional welfare in the future, hence becoming part of the conversation around environmentally sustainable AI worldwide.",
     "abstract_zh": "基于人工智能的服务的强劲和持续增长导致全球人工智能数据中心的稳步增长，其功耗不可避免地增加。目前尚不清楚这种用于计算目的的能源需求将如何影响周围环境。在这里，我们重点关注人工智能超大规模处理器的散热问题。利用过去几十年遥感平台获取的地表温度测量结果，我们能够对全球人工智能数据中心周围区域记录的温度上升情况进行可靠的评估。我们估计，人工智能数据中心开始运营后，地表温度平均升高2°C，导致当地微...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 19,
+    "cited_by_count": 21,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（80/7421）",
     "status": "预印本（arXiv/CoRR）",
@@ -3196,7 +3333,7 @@
     "abstract_en": "As large language models (LLMs) gain millions of individual and business users, their rapid adoption has raised critical questions about economic sustainability and commercialization strategies. This paper examines monetization strategies for LLMs, providing a structured overview of existing and emerging revenue models, including subscription and pay-per-use access plans. Particular emphasis is placed on the potential of advertising-based models that leverage the unique strengths of LLMs. The paper also presents eight potential scenarios for the commercial future of LLMs, ranging from advertising-based, hybrid, and public sector funding models to the dominance of open source solutions and blockchain-based microtransactions. Drawing parallels to the evolution of search engine monetization, the authors argue that hybrid approaches (e.g., combining advertising revenue with other sources) may represent the most viable future for funding LLMs. This work contributes to a deeper understanding of the commercial forces shaping the next phase of generative artificial intelligence deployment.",
     "abstract_zh": "随着大型语言模型 (LLM) 获得数百万个人和企业用户，它们的快速采用引发了有关经济可持续性和商业化策略的关键问题。本文探讨了大语言模型的货币化策略，对现有和新兴的收入模式（包括订阅和按使用付费访问计划）进行了结构化概述。特别强调利用大语言模型独特优势的基于广告的模式的潜力。该论文还提出了大语言模型商业未来的八种潜在场景，从基于广告的、混合的和公共部门的融资模式到开源解决方案和基于区块链的微交易的主导地位。平行绘制...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 3,
+    "cited_by_count": 4,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -3409,7 +3546,7 @@
     "paper_url": "https://doi.org/10.18653/2026.findings-emnlp.1565",
     "pdf_url": "https://aclanthology.org/2026.findings-emnlp.1565.pdf",
     "source_url": "https://openalex.org/W7224154712",
-    "abstract_en": "Emotion understanding from text has predominantly been approached through discrete classification.Yet perspectives in psychology and neuroscience suggest affective states may also be continuous, context-dependent, and temporally structured.Building on this, we investigate emotion representations as latent dynamical trajectories within transformer embedding spaces.Using GoEmotions and MELD across four transformer architectures, we analyze the geometric organization and temporal evolution of learned emotional states.We find that latent trajectories exhibit temporal persistence and structured transition dynamics, while prediction error increases during emotion shifts, signaling expectation violation.We additionally introduce trajectory-level latent interventions for controlled emotional transitions through directional operations in representation space.Finally, manifold capacity analysis reveals partially aligned and variably separable emotional manifolds, suggesting shared geometric organization across affective representations.",
+    "abstract_en": "Emotion understanding from text has been predominantly approached through discrete classification frameworks. However, complementary perspectives in psychology and neuroscience suggest that affective states may also exhibit continuous, context-dependent, and temporally structured properties. Building on this perspective, we investigate emotion representations as latent dynamical trajectories within transformer embedding spaces. Using GoEmotions and MELD across four transformer architectures, we analyze the geometric organization and temporal evolution of learned emotional states. We find that latent trajectories exhibit temporal persistence and structured transition dynamics, while the prediction error increases during emotion shifts, acting as a signal of expectation violation. We additionally introduce trajectory-level latent interventions enabling controllable emotional transitions through directional operations in representation space. Finally, manifold capacity analysis reveals partially aligned and variably separable emotional manifolds, suggesting shared geometric organization across affective representations.",
     "abstract_zh": "对文本的情感理解主要是通过离散分类来实现的。然而，心理学和神经科学的观点表明，情感状态也可能是连续的、上下文相关的和时间结构化的。在此基础上，我们研究了情感表示作为Transformer嵌入空间中的潜在动态轨迹。在四种Transformer架构中使用 GoEmotions 和 MELD，我们分析了学习情感状态的几何组织和时间演化。我们发现潜在轨迹表现出时间持久性和结构化过渡动态，而预测情绪变化期间错误会增加，表明违反了预期。我们还引入了轨迹级 l...",
     "abstract_source": "openalex_verified",
     "cited_by_count": 0,
@@ -3459,7 +3596,7 @@
     "title_en": "Reasoning through Evolution: Automatic Meta-path Discovery for LLM-based Fake News Detection",
     "title_zh": "通过进化推理：基于 LLM 的假新闻检测的自动元路径发现",
     "year": 2026,
-    "venue": "CoRR",
+    "venue": "ACM International Conference on Multimedia (ACM MM)",
     "authors": [
       "Yuting Zhang",
       "Ziyi Zhou",
@@ -3473,17 +3610,18 @@
     "doi": "10.48550/ARXIV.2609.18597",
     "dblp_key": "journals/corr/abs-2609-18597",
     "paper_url": "https://doi.org/10.48550/ARXIV.2609.18597",
-    "pdf_url": "",
+    "pdf_url": "https://doi.org/10.1145/3767308.3835390",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2609-18597",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Propagation structures provide crucial evidence for fake news detection, yet existing approaches primarily rely on supervised GNN-based models, which require substantial labeled data and exhibit limited generalization. Although large language models (LLMs) exhibit strong reasoning capabilities, directly feeding them raw propagation graphs creates a significant modality mismatch and severe information overload, making structure-aware reasoning unreliable in zero-shot and few-shot settings. To bridge this gap, we propose MAGER, a multi-agent genetic evolution framework that automatically discovers meta-paths optimized for LLM reasoning. By compressing complex propagation graphs into informative subgraphs, the evolved meta-paths alleviate both information overload and modality mismatch, enabling frozen LLMs to perform structure-aware veracity reasoning. We further introduce a graph in-context learning strategy that retrieves semantically and structurally similar demonstrations to strengthen classification and reasoning. Extensive experiments show that MAGER substantially improves frozen LLMs as standalone fake news detectors in data-efficient settings. Our code is available at https://github.com/SenticNet/MAGER.",
+    "abstract_zh": "传播结构为虚假新闻检测提供了关键证据，但现有方法主要依赖于监督的基于图神经网络（GNN）的模型，这些模型需要大量标注数据，并且泛化能力有限。尽管大型语言模型（LLM）表现出强大的推理能力，直接将原始传播图输入给它们会产生显著的模态不匹配和严重的信息过载，从而使在零样本和少样本设置下的结构感知推理不可靠。为弥合这一差距，我们提出了MAGER，一个多智能体遗传进化框架，可以自动发现针对LLM推理优化的元路径。通过将复杂的传播图压缩为信息丰富的子图，所进化的元路径缓解了双重...",
+    "abstract_source": "openalex_verified",
     "cited_by_count": 0,
     "topics": [
-      "多模态与大语言模型"
+      "多模态与大语言模型",
+      "强化学习与决策优化"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（80/7421）",
-    "status": "预印本（arXiv/CoRR）",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
     "record_id": "erik_cambria_e840a87f2a45062e",
     "global_record_id": "e840a87f2a45062e",
@@ -3498,9 +3636,15 @@
     "source_record_ids": [
       "erik_cambria_e840a87f2a45062e"
     ],
-    "resource_ids": [],
-    "code_urls": [],
-    "data_urls": [],
+    "resource_ids": [
+      "res_gh_a985ba48257a"
+    ],
+    "code_urls": [
+      "https://github.com/SenticNet/MAGER"
+    ],
+    "data_urls": [
+      "https://sentic.net/downloads/"
+    ],
     "model_urls": [],
     "scholar_categories": {
       "erik_cambria": {
@@ -3517,7 +3661,7 @@
     "primary_categories_by_scholar": [
       "Erik Cambria：情感大模型、知识推理与评测基准"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "affect_int_llm",
     "primary_category": "情感大模型、知识推理与评测基准"
@@ -3545,7 +3689,7 @@
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 0,
+    "cited_by_count": 2,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5100752356）",
     "status": "已索引出版记录",
@@ -3599,7 +3743,7 @@
       "Erik Cambria"
     ],
     "doi": "10.1016/j.inffus.2026.104607",
-    "dblp_key": "",
+    "dblp_key": "journals/inffus/MinDFMC27",
     "paper_url": "https://doi.org/10.1016/j.inffus.2026.104607",
     "pdf_url": "",
     "source_url": "https://openalex.org/W7167611534",
@@ -3669,10 +3813,10 @@
     "paper_url": "https://doi.org/10.1016/J.INFFUS.2025.103964",
     "pdf_url": "https://arxiv.org/pdf/2511.01444",
     "source_url": "https://dblp.org/rec/journals/inffus/HuangGHWCF26",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "cited_by_count": 25,
+    "abstract_en": "Multimodal sentiment analysis has received significant attention across diverse research domains. Despite advancements in algorithm design, existing approaches suffer from two critical limitations: insufficient learning of noise-contaminated unimodal data, leading to corrupted cross-modal interactions, and inadequate fusion of multimodal representations, resulting in discarding discriminative unimodal information while retaining multimodal redundant information. To address these challenges, this paper proposes a Double Information Bottleneck (DIB) strategy to obtain a powerful, unified compact multimodal representation. Implemented within the framework of low-rank Renyi's entropy functional, DIB offers enhanced robustness against diverse noise sources and computational tractability for high-dimensional data, as compared to the conventional Shannon entropy-based methods. The DIB comprises two key modules: 1) learning a sufficient and compressed representation of individual unimodal data by maximizing the task-relevant information and discarding the superfluous information, and 2) ensuring the discriminative ability of multimodal representation through a novel attention bottleneck fusion mechanism. Consequently, DIB yields a multimodal representation that effectively filters out noisy information from unimodal data while capturing inter-modal complementarity. Extensive experiments on CMU-MOSI, CMU-MOSEI, CH-SIMS, and MVSA-Single validate the effectiveness of our method. The model achieves 47.4% accuracy under the Acc-7 metric on CMU-MOSI and 81.63% F1-score on CH-SIMS, outperforming the second-best baseline by 1.19%. Under noise, it shows only 0.36% and 0.29% performance degradation on CMU-MOSI and CMU-MOSEI respectively.",
+    "abstract_zh": "多模态情感分析在各类研究领域中受到了广泛关注。尽管算法设计取得了进展，现有方法仍存在两个关键局限性：对噪声污染的单模态数据学习不足，导致跨模态交互受损；以及多模态表示的融合不充分，导致丢失具有区分性的单模态信息，同时保留了多模态冗余信息。为了解决这些问题，本文提出了一种双信息瓶颈（DIB）策略，以获得强大、统一且紧凑的多模态表示。在低秩Renyi熵泛函框架下实现的DIB，对多样化噪声表现出增强的鲁棒性……",
+    "abstract_source": "arxiv_api",
+    "cited_by_count": 26,
     "topics": [
       "情感理解",
       "多模态与大语言模型"
@@ -3695,7 +3839,10 @@
     ],
     "resource_ids": [],
     "code_urls": [],
-    "data_urls": [],
+    "data_urls": [
+      "http://multicomp.cs.cmu.edu/resources/cmu-mosei-dataset/",
+      "http://multicomp.cs.cmu.edu/resources/cmu-mosi-dataset/"
+    ],
     "model_urls": [],
     "scholar_categories": {
       "erik_cambria": {
@@ -3781,6 +3928,68 @@
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "affect_int_llm",
     "primary_category": "情感大模型、知识推理与评测基准"
+  },
+  {
+    "title": "Metaphors We Campaign by: Political Metaphor Analysis in U.S. Presidential Campaigns (1960--2024)",
+    "title_en": "Metaphors We Campaign by: Political Metaphor Analysis in U.S. Presidential Campaigns (1960--2024)",
+    "title_zh": "我们竞选的隐喻：美国总统竞选中的政治隐喻分析（1960--2024）",
+    "year": 2026,
+    "venue": "Underline Science Inc.",
+    "authors": [
+      "Cognitive Science Society 2026",
+      "Erik Cambria",
+      "Shuangyan Deng",
+      "Rui Mao",
+      "Máté Tringer",
+      "Xulang Zhang"
+    ],
+    "doi": "10.48448/tvk1-zn18",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.48448/tvk1-zn18",
+    "pdf_url": "https://doi.org/10.48448/tvk1-zn18",
+    "source_url": "https://openalex.org/W7239392510",
+    "abstract_en": "We present an exploratory computational analysis of cognitive patterns in U.S. presidential campaign manifestos through metaphorical concept mappings. We examine documents from 1960 to 2024, using MetaPro to extract metaphors from both the Republican and Democratic parties' rhetoric. Our goal is to propose a novel way of political analysis by generating insights into the cognitive foundations of election rhetoric and revealing distinct patterns. Our research focused on three key ideas: (1) the evolution of the conceptual landscape of campaign rhetoric over six decades, (2) the different metaphorical strategies of incumbent and challenger campaigns, and (3) the divergence of Democratic and Republican parties in their metaphorical repertoires. The analysis reveals a moderate decline in cross-cycle mapping turnover over the observed timeline, as well as structural differences between incumbents and challengers, and the parties themselves, suggesting that political polarization is observable even at the level of metaphors.",
+    "abstract_zh": "我们提出了一种探索性的计算分析方法，通过隐喻概念映射研究美国总统竞选宣言中的认知模式。我们审查了从1960年到2024年的文献，使用MetaPro从共和党和民主党的言辞中提取隐喻。我们的目标是通过深入洞察选举言辞的认知基础，并揭示不同的模式，提出一种新的政治分析方法。我们的研究集中在三个关键观点： (1) 竞选言辞概念格局在六十年间的演变，(2) 现任与挑战者竞选的不同隐喻策略，以及 (3) 民主党与共和党在隐喻库上的差异...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5100752356，2026-11-27更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "erik_cambria_903b49516059cdef",
+    "global_record_id": "903b49516059cdef",
+    "scholar_id": "erik_cambria",
+    "scholar_name": "Erik Cambria",
+    "scholar_ids": [
+      "erik_cambria"
+    ],
+    "scholar_names": [
+      "Erik Cambria"
+    ],
+    "source_record_ids": [
+      "erik_cambria_903b49516059cdef"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "erik_cambria": {
+        "category_id": "general_nlp_ai",
+        "label": "自然语言处理、多模态学习与通用方法",
+        "scholar_name": "Erik Cambria",
+        "secondary_tags": [],
+        "confidence": "low",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "Erik Cambria：自然语言处理、多模态学习与通用方法"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "general_nlp_ai",
+    "primary_category": "自然语言处理、多模态学习与通用方法",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
   },
   {
     "title": "Can saliency maps flag chest radiograph classifier errors at a new hospital? An external validation study",
@@ -3939,14 +4148,14 @@
       "Mengling Feng"
     ],
     "doi": "10.1016/j.inffus.2026.104827",
-    "dblp_key": "",
+    "dblp_key": "journals/inffus/LinXPSDXHZZCMF27",
     "paper_url": "https://doi.org/10.1016/j.inffus.2026.104827",
     "pdf_url": "https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.177127364.46765828",
     "source_url": "https://openalex.org/W7216221912",
     "abstract_en": "Large Language Models (LLMs) are rapidly transforming intelligent healthcare and medicine. However, their successful clinical deployment depends on reliable and explainable medical reasoning rather than surface-level text generation. This survey reviews LLM reasoning in medicine. It covers foundational datasets, training-time optimization, test-time reasoning, collaborative agents, and reasoning evaluation. We distinguish two complementary design axes. Individual-model optimization improves the reasoning behavior of a model or module through supervised fine-tuning, reinforcement-based fine-tuning, or test-time control. Collaborative-agent design specifies how one or more such modules exchange evidence, invoke tools, and aggregate decisions at the system level. Collaborative-agent design does not replace individual-model optimization. Contemporary agent systems commonly compose prompted or individually trained modules, including SFT- and GRPO-optimized planners, routers, and aggregators. This compositional view clarifies both the promise and the current limitations of agents. Structured collaboration can support transparency, error recovery, and heterogeneous evidence integration in workflow-oriented tasks. However, it does not provide an inherent advantage over a strong single LLM on narrowly scoped questions. Combining individual-model optimization with collaborative-agent design offers substantial potential for advancing future medical intelligence.",
     "abstract_zh": "大型语言模型 (LLM) 正在迅速改变智能医疗保健和医学。然而，它们的成功临床部署取决于可靠且可解释的医学推理，而不是表面水平的文本生成。这项调查回顾了医学大语言模型推理。它涵盖基础数据集、训练时优化、测试时推理、协作智能体和推理评估。我们区分两个互补的设计轴。个体模型优化通过监督微调、基于强化的微调或测试时间控制来改善模型或模块的推理行为。协作智能体设计指定一个或多个此类模块如何交换证据、调用工具和聚合决策……",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "topics": [
       "多模态与大语言模型",
       "强化学习与决策优化",
@@ -4061,6 +4270,73 @@
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_nlp_ai",
     "primary_category": "自然语言处理、多模态学习与通用方法"
+  },
+  {
+    "title": "Neurosymbolic ESG Sentiment Features for S&P 500 Sustainability Reports and ESG News: Data and Code",
+    "title_en": "Neurosymbolic ESG Sentiment Features for S&P 500 Sustainability Reports and ESG News: Data and Code",
+    "title_zh": "用于标普500可持续性报告和ESG新闻的神经符号ESG情感特征：数据和代码",
+    "year": 2026,
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "authors": [
+      "Wihan van der Heever",
+      "Xianxun Zhu",
+      "Cai Lian Luo",
+      "Ranjan Satapathy",
+      "Erik Cambria"
+    ],
+    "doi": "10.5281/zenodo.24525749",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.5281/zenodo.24525749",
+    "pdf_url": "https://doi.org/10.5281/zenodo.24525749",
+    "source_url": "https://openalex.org/W7239874275",
+    "abstract_en": "Document-level sentiment features extracted with the SenticNet ensemble API from 345 ESG news articles and 664 S&P 500 sustainability reports (Kaggle), with a FinBERT baseline computed on identical 800-character chunks. Includes a data-quality exclusion list identifying 24 reports in the source dataset that are mismatched to the scored company, duplicated across years or near-empty; the cleaned analysis sample of 612 reports from 230 companies; the robustness, baseline and correlation tables; and the Python code that reproduces them. Source texts are not redistributed. Supporting data for: van der Heever et al., \"Neurosymbolic ESG Sentiment Analysis: A Feature Validation Study Against Disaggregated ESG Sub-Scores\", submitted to Data (MDPI).",
+    "abstract_zh": "使用 SenticNet 集成 API 从 345 篇 ESG 新闻文章和 664 份 S&P 500 可持续发展报告（Kaggle）中提取的文档级情感特征，并在相同的 800 字符块上计算了 FinBERT 基线。包括一个数据质量排除列表，标识出源数据集中与评分公司不匹配、跨年份重复或几乎为空的 24 份报告；清理后的分析样本为来自 230 家公司的 612 份报告；稳健性、基线和相关性表格；以及可重现这些结果的 Python 代码。源文本不再重新分发。支持的数据用于：van der Heever 等人，《Neurosymbolic ESG Sentiment Analysis: A Feature Validation Study Against Disaggregated ESG Sub-Scores》，已提交至 Data (MDPI)。",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "情感理解"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5100752356，2026-11-27更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "erik_cambria_d0e4eda31127c1eb",
+    "global_record_id": "d0e4eda31127c1eb",
+    "scholar_id": "erik_cambria",
+    "scholar_name": "Erik Cambria",
+    "scholar_ids": [
+      "erik_cambria"
+    ],
+    "scholar_names": [
+      "Erik Cambria"
+    ],
+    "source_record_ids": [
+      "erik_cambria_d0e4eda31127c1eb"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [
+      "https://sentic.net/downloads/"
+    ],
+    "model_urls": [],
+    "scholar_categories": {
+      "erik_cambria": {
+        "category_id": "affect_int_llm",
+        "label": "情感大模型、知识推理与评测基准",
+        "scholar_name": "Erik Cambria",
+        "secondary_tags": [
+          "情感理解"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "Erik Cambria：情感大模型、知识推理与评测基准"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "affect_int_llm",
+    "primary_category": "情感大模型、知识推理与评测基准",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
   },
   {
     "title": "Code and trained models for an external validation of saliency maps as error flags for chest radiograph classifiers",
@@ -4210,7 +4486,7 @@
     "abstract_en": "Personalized affective dialogue systems are critical for mental health applications, where responses must be emotionally appropriate and tailored to individual users. However, most existing large language model (LLM) based approaches rely on deterministic personalization, ignore uncertainty in affective understanding, and are difficult to deploy under privacy constraints. In this paper, we propose PALLM, a personalized affective large language modeling framework designed for privacy-preserving mental health dialogue. PALLM decouples personalization into two complementary components: a deterministic personalization layer that captures stable user preferences, and a Bayesian affective representation layer that models dynamic emotional states and uncertainty. By restricting uncertainty modeling to affective representations rather than full LLM parameters, PALLM achieves efficient and scalable personalization under federated learning. Extensive experiments on EmpatheticDialogues and a real-world mental health conversation dataset show that PALLM improves affective alignment and robustness compared with non-personalized and partially personalized baselines.",
     "abstract_zh": "个性化情感对话系统对于心理健康应用至关重要，其中的响应必须在情感上适当并针对个人用户量身定制。然而，大多数现有的基于大语言模型（LLM）的方法依赖于确定性个性化，忽略了情感理解的不确定性，并且在隐私限制下难以部署。在本文中，我们提出了 PALLM，一种个性化情感大语言建模框架，专为保护隐私的心理健康对话而设计。 PALLM 将个性化分解为两个互补的组件：捕获稳定用户偏好的确定性个性化层，以及对动态情绪状态进行建模的贝叶斯情感表示层……",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 3,
+    "cited_by_count": 5,
     "topics": [
       "情感大模型",
       "情感智能",
@@ -4685,7 +4961,7 @@
       "Erik Cambria"
     ],
     "doi": "10.1016/j.inffus.2026.104655",
-    "dblp_key": "",
+    "dblp_key": "journals/inffus/ShenWYZMC27",
     "paper_url": "https://doi.org/10.1016/j.inffus.2026.104655",
     "pdf_url": "",
     "source_url": "https://openalex.org/W7171565991",
@@ -4731,6 +5007,80 @@
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_nlp_ai",
     "primary_category": "自然语言处理、多模态学习与通用方法"
+  },
+  {
+    "title": "Improving and Expanding Video Editing Capabilities Without Videos",
+    "title_en": "Improving and Expanding Video Editing Capabilities Without Videos",
+    "title_zh": "在没有视频的情况下改进和扩展视频编辑功能",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": [
+      "Ji Xie",
+      "Yanhao Jia",
+      "Xiangpeng Yang",
+      "Martin Q. Ma",
+      "Sihan Xu",
+      "Erik Cambria",
+      "Louis‐Philippe Morency"
+    ],
+    "doi": "10.48550/arxiv.2611.34941",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.48550/arxiv.2611.34941",
+    "pdf_url": "https://doi.org/10.48550/arxiv.2611.34941",
+    "source_url": "https://openalex.org/W7240061576",
+    "abstract_en": "Image editing models can follow a wide range of instructions, but video editing models still lag behind, limited in part by the difficulty of collecting paired source and edited videos. Is it possible to transfer advanced image editing capabilities to video editors without new paired videos? We introduce Image-to-Video Transfer (I2VT), which improves pretrained video editors and expands them to new editing tasks using an image editor. It enables efficient post-training with no architectural changes and no new videos, using only individual images. Our key idea is to let the video editor role-play as an image editor: it edits an image as a one-frame video, with the image editor guiding the video editor's predictions at each denoising step. Although the video editor sees only single images during training, at test time it applies the improved and expanded capabilities to whole video clips while preserving temporal consistency. To push the boundaries of video editing, we introduce OpenVE++, an extension of OpenVE-Bench that adds four new editing tasks useful for video production, including action changes, expression changes, body movements, and scene relighting. Our experiments across three different video editors show that I2VT improves existing editing capabilities and expands them to new tasks, and our models achieve state-of-the-art (SOTA) performance on both OpenVE-Bench and OpenVE++.",
+    "abstract_zh": "图像编辑模型可以遵循广泛的指令，但视频编辑模型仍然落后，这在一定程度上受到收集成对源视频和编辑后视频的难度的限制。是否有可能在不需要新的成对视频的情况下，将先进的图像编辑能力转移到视频编辑器上？我们提出了图像到视频转移（Image-to-Video Transfer, I2VT），它利用图像编辑器来改进预训练的视频编辑器，并将其扩展到新的编辑任务。它实现了高效的后训练，不需要架构更改，也不需要新增视频，只使用单张图像。我们的关键思想是让视频编辑器扮演图像编辑器的角色：将图像作为单帧视频进行编辑，图像编辑器在每个消噪步骤中指导视频编辑器的预测。",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5081398601，2026-11-27更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "louis_philippe_morency_bd98b8d4ccd1991c",
+    "global_record_id": "bd98b8d4ccd1991c",
+    "scholar_id": "louis_philippe_morency",
+    "scholar_name": "Louis-Philippe Morency",
+    "scholar_ids": [
+      "louis_philippe_morency",
+      "erik_cambria"
+    ],
+    "scholar_names": [
+      "Louis-Philippe Morency",
+      "Erik Cambria"
+    ],
+    "source_record_ids": [
+      "louis_philippe_morency_bd98b8d4ccd1991c"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "louis_philippe_morency": {
+        "category_id": "general_vision_ai",
+        "label": "视觉感知、语音信号与通用人工智能",
+        "scholar_name": "Louis-Philippe Morency",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      },
+      "erik_cambria": {
+        "category_id": "general_nlp_ai",
+        "label": "自然语言处理、多模态学习与通用方法",
+        "scholar_name": "Erik Cambria",
+        "secondary_tags": [],
+        "confidence": "low",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "Louis-Philippe Morency：视觉感知、语音信号与通用人工智能",
+      "Erik Cambria：自然语言处理、多模态学习与通用方法"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "general_vision_ai",
+    "primary_category": "视觉感知、语音信号与通用人工智能",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
   },
   {
     "title": "Enhancing Language Models for Robust Greenwashing Detection",
@@ -5236,7 +5586,7 @@
     "abstract_en": "Multimodal emotion analysis is pivotal in decoding complex human affect by integrating diverse data sources such as text, audio, and visual signals. In this article, we introduce contextual interaction-based multimodal emotion analysis with enhanced semantic information (CIME), a novel spatio-temporal interaction network that significantly improves emotion recognition accuracy and robustness. CIME employs a text-centric cross-modal attention mechanism to refine semantic representations, while simultaneously leveraging a graph convolutional network to model contextual dialog information by capturing both intraspeaker and interspeaker relationships. This dual approach enables the effective fusion of modality-specific cues and the mining of latent emotional associations across modalities. Extensive experiments conducted on benchmark datasets—including IEMOCAP and MOSEI—demonstrate that CIME consistently outperforms existing state-of-the-art methods in terms of overall classification accuracy and weighted F1-scores. Furthermore, detailed ablation studies underscore the critical contributions of both the cross-modal attention and graph-based contextual modules.",
     "abstract_zh": "多模态情感分析对于通过集成文本、音频和视觉信号等不同数据源来解码复杂的人类情感至关重要。在本文中，我们介绍了基于上下文交互的具有增强语义信息的多模态情感分析（CIME），这是一种新颖的时空交互网络，可以显着提高情感识别的准确性和鲁棒性。 CIME 采用以文本为中心的跨模式注意机制来细化语义表示，同时利用图卷积网络通过捕获说话者内部和说话者之间的关系来建模上下文对话信息。这种双重方法能够有效融合特定模态的线索和挖掘...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 88,
+    "cited_by_count": 90,
     "topics": [
       "情感理解",
       "多模态与大语言模型"
@@ -5525,8 +5875,12 @@
     "source_record_ids": [
       "erik_cambria_1ed2fce78cb7758a"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_1c0aede1da58"
+    ],
+    "code_urls": [
+      "https://github.com/JJJingLi/Diff-Oracle"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -5542,7 +5896,7 @@
     "primary_categories_by_scholar": [
       "Erik Cambria：情感大模型、知识推理与评测基准"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "affect_int_llm",
     "primary_category": "情感大模型、知识推理与评测基准"
@@ -5568,7 +5922,7 @@
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 4,
+    "cited_by_count": 5,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -5617,7 +5971,7 @@
     "title_en": "EconECPE: A Span-Level Emotion-Cause Dataset for Financial Social Media",
     "title_zh": "EconECPE：金融社交媒体的跨度情感原因数据集",
     "year": 2026,
-    "venue": "学术期刊/会议",
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
     "authors": [
       "Federico Lorenzo Bruno",
       "Simone Adobati",
@@ -5697,7 +6051,7 @@
     "abstract_en": "Long-horizon video generation has advanced in visual quality, yet existing methods still struggle to maintain knowledge consistency and coherent pedagogical narratives across multi-shot instructional videos, especially in STEM domains. To address these challenges, we propose EduStory, a unified framework for reliable instructional video generation. EduStory integrates pedagogical state modeling to track persistent knowledge states, script-guided structured control to organize multi-shot narratives, and learning-oriented evaluation metrics to assess knowledge fidelity and constraint satisfaction. To support rigorous evaluation, we further introduce EduVideoBench, a diagnostic benchmark with multi-granularity annotations, including pedagogical storyboards, shot-level semantics, and knowledge state transitions, together with baseline tasks for controllable instructional video generation. Extensive experiments demonstrate that domain-aware state modeling and structured control substantially reduce narrative breakdown and improve alignment with instructional intent. These results highlight the significance of domain-specific structural constraints and tailored benchmarks for advancing reliable, controllable, and also trustworthy long-horizon video generation.",
     "abstract_zh": "长视野视频生成在视觉质量方面取得了进步，但现有方法仍然难以在多镜头教学视频中保持知识一致性和连贯的教学叙述，尤其是在 STEM 领域。为了应对这些挑战，我们提出了 EduStory，这是一个用于可靠的教学视频生成的统一框架。 EduStory 集成了用于跟踪持久知识状态的教学状态建模、用于组织多镜头叙述的脚本引导结构化控制以及用于评估知识保真度和约束满意度的面向学习的评估指标。为了支持严格的评估，我们进一步引入了 EduVideoBench，一个具有多粒度注释的诊断基准，包括教学...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 1,
+    "cited_by_count": 2,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（80/7421）",
     "status": "预印本（arXiv/CoRR）",
@@ -5760,7 +6114,7 @@
     "abstract_en": "Multimodal sentiment analysis in federated learning environments faces significant challenges due to missing modalities, heterogeneous data distributions, and unreliable client updates. Existing federated approaches often struggle to maintain robust performance under these practical conditions. In this paper, we propose FedUAF, a unified multimodal federated learning framework that addresses these challenges through uncertainty-aware fusion and reliability-guided aggregation. FedUAF explicitly models modality-level uncertainty during local training and leverages client reliability to guide global aggregation, enabling effective learning under incomplete and noisy multimodal data. Extensive experiments on CMU-MOSI and CMU-MOSEI demonstrate that FedUAF consistently outperforms state-of-the-art federated baselines across various missing-modality patterns and Non-IID settings. Moreover, FedUAF exhibits superior robustness against noisy clients, highlighting its potential for real-world multimodal federated applications.",
     "abstract_zh": "由于模态缺失、数据分布异构和客户端更新不可靠，联合学习环境中的多模态情感分析面临着重大挑战。现有的联合方法通常难以在这些实际条件下保持稳健的性能。在本文中，我们提出了 FedUAF，这是一个统一的多模式联合学习框架，它通过不确定性感知融合和可靠性引导聚合来应对这些挑战。 FedUAF 在本地训练期间明确模拟模态级别的不确定性，并利用客户可靠性来指导全局聚合，从而在不完整和嘈杂的多模态数据下实现有效学习。 CMU-MOSI 和 CMU-MOSEI 上的大量实验证明...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 17,
+    "cited_by_count": 18,
     "topics": [
       "情感理解",
       "多模态与大语言模型"
@@ -5828,10 +6182,10 @@
     "paper_url": "https://doi.org/10.1016/J.INFFUS.2026.104253",
     "pdf_url": "https://arxiv.org/pdf/2404.01336",
     "source_url": "https://dblp.org/rec/journals/inffus/ZhouZZLCL26",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "cited_by_count": 63,
+    "abstract_en": "Existing benchmarks for fake news detection have significantly contributed to the advancement of models in assessing the authenticity of news content. However, these benchmarks typically focus solely on news pertaining to a single semantic topic or originating from a single platform, thereby failing to capture the diversity of multi-domain news in real scenarios. In order to understand fake news across various domains, the external knowledge and fine-grained annotations are indispensable to provide precise evidence and uncover the diverse underlying strategies for fabrication, which are also ignored by existing benchmarks. To address this gap, we introduce a novel multi-domain knowledge-enhanced benchmark with fine-grained annotations, named \\textbf{FineFake}. FineFake encompasses 16,909 data samples spanning six semantic topics and eight platforms. Each news item is enriched with multi-modal content, potential social context, semi-manually verified common knowledge, and fine-grained annotations that surpass conventional binary labels. Furthermore, we formulate three challenging tasks based on FineFake and propose a knowledge-enhanced domain adaptation network. Extensive experiments are conducted on FineFake under various scenarios, providing accurate and reliable benchmarks for future endeavors. The entire FineFake project is publicly accessible as an open-source repository at \\url{https://github.com/Accuser907/FineFake}.",
+    "abstract_zh": "现有的虚假新闻检测基准在促进新闻内容真实性评估模型的发展方面起到了重要作用。然而，这些基准通常仅关注单一语义主题的新闻或来源于单一平台的新闻，因此未能捕捉现实场景中多领域新闻的多样性。为了理解各个领域的虚假新闻，外部知识和细粒度标注是不可或缺的，它们能够提供精准的证据并揭示多样化的伪造策略，但现有基准也忽略了这一点。为了解决这一空白，我们引入了一个具有细粒度标注的全新多领域增强知识基准，名为...",
+    "abstract_source": "arxiv_api",
+    "cited_by_count": 64,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（80/7421）",
     "status": "已索引出版/会议记录",
@@ -5849,9 +6203,15 @@
     "source_record_ids": [
       "erik_cambria_4e5224476f04ce74"
     ],
-    "resource_ids": [],
-    "code_urls": [],
-    "data_urls": [],
+    "resource_ids": [
+      "res_gh_255008e94148"
+    ],
+    "code_urls": [
+      "https://github.com/Accuser907/FineFake"
+    ],
+    "data_urls": [
+      "https://github.com/Accuser907/FineFake"
+    ],
     "model_urls": [],
     "scholar_categories": {
       "erik_cambria": {
@@ -5866,7 +6226,7 @@
     "primary_categories_by_scholar": [
       "Erik Cambria：情感大模型、知识推理与评测基准"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "affect_int_llm",
     "primary_category": "情感大模型、知识推理与评测基准"
@@ -5963,7 +6323,7 @@
     "abstract_en": "Multimodal sentiment analysis (MSA) on social media is increasingly critical for understanding complex emotional expressions, yet it faces significant challenges in data-scarce environments where annotated multimodal content is limited. Here, we present FMSA, a novel framework that integrates prompt-based learning with advanced vision-language models to enable robust few-shot MSA. Our approach leverages an instruction-aware Query Transformer (Q-Former) to dynamically extract and align visual features with task-specific textual prompts, enhancing cross-modal fusion. We introduce a distributed consistency sampling strategy to construct representative few-shot datasets, ensuring statistical diversity under constrained conditions. Evaluated across six benchmark social media datasets-including MVSA-S, MVSA-M, and Twitter-Depression-FMSA outperforms state-of-the-art methods, achieving an accuracy of 63.47% and an F1 score of 57.34% on MVSA-S with full data, and 61.25% accuracy with 56.06% F1 in few-shot settings using just 1% of the data. By fine-tuning lightweight components while preserving pretrained model robustness, FMSA mitigates overfitting and delivers generalizable performance. We also release a curated few-shot dataset as a community resource. This framework advances MSA by offering an efficient, scalable solution for interpreting multimodal emotions in low-resource scenarios.",
     "abstract_zh": "社交媒体上的多模态情感分析（MSA）对于理解复杂的情感表达越来越重要，但在数据稀缺的环境中，带注释的多模态内容有限，它面临着巨大的挑战。在这里，我们提出了 FMSA，这是一种新颖的框架，它将基于提示的学习与先进的视觉语言模型相结合，以实现强大的小样本 MSA。我们的方法利用指令感知查询转换器（Q-Former）来动态提取视觉特征并将其与特定于任务的文本提示对齐，从而增强跨模式融合。我们引入了分布式一致性采样策略来构建代表性的少样本数据集，确保约束条件下的统计多样性。评估了阿...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 21,
+    "cited_by_count": 22,
     "topics": [
       "情感理解",
       "多模态与大语言模型"
@@ -6102,7 +6462,7 @@
     "abstract_en": "Accurate emotion categorization in social media is critical for applications ranging from mental-health monitoring to market intelligence, yet it remains hampered by two key challenges: the scarcity of high-quality labeled data and the complexity of multimodal content. Here, we introduce Guided Polarity Prompt Learning for Enhanced Emotion Analysis (GPPLEA), a unified framework that addresses both challenges by injecting explicit polarity guidance into pre-trained language models and by leveraging self-supervised visual representation learning. First, we construct a compact few-shot dataset via stratified sampling to preserve label distributions under extreme annotation budgets. Next, we enrich image representations through a rotation-prediction pretext task, and we cast text classification as masked-token prediction guided by a library of positive and negative exemplar prompts. Finally, we fuse image and text embeddings in a shared transformer, steered by polarity prompts that anchor the model’s attention to emotional cues. Evaluated on four benchmark multimodal datasets, GPPLEA consistently outperforms state-of-the-art few-shot and full-data baselines, achieving up to a 2.3% absolute gain in accuracy under 1% training data. Our results demonstrate that guided polarity prompting not only amplifies learning from limited labels but also preserves robust generalization in real-world social media contexts.",
     "abstract_zh": "社交媒体中准确的情绪分类对于从心理健康监测到市场情报等应用至关重要，但它仍然受到两个关键挑战的阻碍：高质量标记数据的稀缺和多模式内容的复杂性。在这里，我们介绍了用于增强情绪分析的引导极性提示学习（GPPLEA），这是一个统一的框架，通过将明确的极性指导注入到预先训练的语言模型中并利用自我监督的视觉表示学习来解决这两个挑战。首先，我们通过分层采样构建一个紧凑的少镜头数据集，以在极端注释预算下保留标签分布。接下来，我们通过旋转预测来丰富图像表示......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 16,
+    "cited_by_count": 17,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -6397,8 +6757,12 @@
     "source_record_ids": [
       "erik_cambria_f0b334646d02b032"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_c85b57d61f75"
+    ],
+    "code_urls": [
+      "https://github.com/avinanand/IRIS-Interleaved-Reinforcement-"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -6416,7 +6780,7 @@
     "primary_categories_by_scholar": [
       "Erik Cambria：情感大模型、知识推理与评测基准"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "affect_int_llm",
     "primary_category": "情感大模型、知识推理与评测基准"
@@ -6443,10 +6807,10 @@
     "paper_url": "https://doi.org/10.18653/V1/2026.FINDINGS-ACL.926",
     "pdf_url": "https://aclanthology.org/2026.findings-acl.926.pdf",
     "source_url": "https://dblp.org/rec/conf/acl/LiuLFJZMWPC26",
-    "abstract_en": "Legal general intelligence (GI) refers to artificial intelligence (AI) that encompasses legal understanding, reasoning, and decision-making, simulating the expertise of legal experts across domains.However, existing benchmarks are result-oriented and fail to systematically evaluate the legal intelligence of large language models (LLMs), hindering the development of legal GI.To address this, we propose LexGenius, an expert-level Chinese legal benchmark for evaluating legal GI in LLMs.It follows a Dimension-Task-Ability framework, covering seven dimensions, eleven tasks, and twenty abilities.We use the recent legal cases and exam questions to create multiple-choice questions with a combination of manual and LLM reviews to reduce data leakage risks, ensuring accuracy and reliability through multiple rounds of checks.We evaluate 12 state-of-the-art LLMs using LexGenius and conduct an in-depth analysis.We find significant disparities across legal intelligence abilities for LLMs, with even the best LLMs lagging behind human legal professionals.We believe LexGenius can assess the legal intelligence abilities of LLMs and enhance legal GI development.Our project is available at https",
+    "abstract_en": "Legal general intelligence (GI) refers to artificial intelligence (AI) that encompasses legal understanding, reasoning, and decision-making, simulating the expertise of legal experts across domains. However, existing benchmarks are result-oriented and fail to systematically evaluate the legal intelligence of large language models (LLMs), hindering the development of legal GI. To address this, we propose LexGenius, an expert-level Chinese legal benchmark for evaluating legal GI in LLMs. It follows a Dimension-Task-Ability framework, covering seven dimensions, eleven tasks, and twenty abilities. We use the recent legal cases and exam questions to create multiple-choice questions with a combination of manual and LLM reviews to reduce data leakage risks, ensuring accuracy and reliability through multiple rounds of checks. We evaluate 12 state-of-the-art LLMs using LexGenius and conduct an in-depth analysis. We find significant disparities across legal intelligence abilities for LLMs, with even the best LLMs lagging behind human legal professionals. We believe LexGenius can assess the legal intelligence abilities of LLMs and enhance legal GI development.Our project is available at https://github.com/QwenQKing/LexGenius.",
     "abstract_zh": "法律通用智能（GI）是指涵盖法律理解、推理和决策的人工智能（AI），模拟跨领域法律专家的专业知识。然而，现有基准以结果为导向，未能系统地评估大语言模型（LLM）的法律智能，阻碍了法律通用智能的发展。针对这一问题，我们提出了LexGenius，一个用于评估大语言模型法律通用智能的专家级中国法律基准。它遵循维度-任务-能力框架，涵盖七个维度、十一个任务、二十个能力。我们利用近期的法律案例和考试题目，制作选择题，结合人工和LLM审阅，减少数据泄露...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -6466,9 +6830,15 @@
     "source_record_ids": [
       "erik_cambria_92d9072e5942c947"
     ],
-    "resource_ids": [],
-    "code_urls": [],
-    "data_urls": [],
+    "resource_ids": [
+      "res_gh_e4bcec207e90"
+    ],
+    "code_urls": [
+      "https://github.com/QwenQKing/LexGenius"
+    ],
+    "data_urls": [
+      "https://github.com/QwenQKing/LexGenius"
+    ],
     "model_urls": [],
     "scholar_categories": {
       "erik_cambria": {
@@ -6485,7 +6855,7 @@
     "primary_categories_by_scholar": [
       "Erik Cambria：情感大模型、知识推理与评测基准"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "affect_int_llm",
     "primary_category": "情感大模型、知识推理与评测基准"
@@ -6516,7 +6886,7 @@
     "abstract_en": "Reasoning has become central to how Large Language Models (LLMs) are evaluated and interpreted, spanning Chain-of-Thought (CoT), mathematical problem-solving, multi-hop question answering, code generation, retrieval-augmented reasoning, tool use, and multimodal decision-making. In this survey, we introduce the Periodic Table of LLM Reasoning, a framework organizing 300+ recent papers by reasoning paradigm, methodological mechanism, evaluation setting, and failure mode. We classify LLM reasoning into nine paradigms: Chain-of-Thought, Multi-Hop, Mathematical, Commonsense, Visual and Temporal, Code and Algorithmic, Retrieval-Augmented, Tool-Augmented or Agentic, and Reinforcement Learning-based reasoning. For each, we review approaches, including prompting, architectural interventions, supervised fine-tuning, verifier-guided inference, reward modeling, retrieval, tool interfaces, agentic workflows, and benchmark design. We argue that LLM reasoning is not a single emergent capability but a family of scaffolded behaviors shaped by model scale, task structure, external memory, supervision, and evaluation protocols. We synthesize recurring failure modes, including hallucinated reasoning, brittle multi-step inference, spurious rationales, weak causal grounding, poor out-of-distribution generalization, benchmark contamination, and unreliable self-verification. Progress is difficult to compare across paradigms because gains may arise from prompting, retrieval, verifier design, or benchmark structure rather than general reasoning ability. The survey connects methods to their assumptions, strengths, and failure modes, providing a reference map of the field and a diagnostic framework for future work. We conclude that robust LLM reasoning will require meta-reasoning, multimodal and temporal grounding, adaptive tool use, and principled evaluation under distribution shift.",
     "abstract_zh": "推理已成为评估和解释大型语言模型 (LLM) 的核心，涵盖思维链 (CoT)、数学问题解决、多跳问答、代码生成、检索增强推理、工具使用和多模式决策。在本次调查中，我们介绍了LLM推理周期表，这是一个根据推理范式、方法机制、评估设置和失败模式组织了300多篇近期论文的框架。我们将 LLM 推理分为九个范式：思想链、多跳、数学、常识、视觉和时间、代码和算法、检索增强、工具增强或代理以及基于强化学习的推理。对于每一个，我们都会审查方法，包括......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 3,
+    "cited_by_count": 4,
     "topics": [
       "多模态与大语言模型",
       "强化学习与决策优化"
@@ -6585,7 +6955,7 @@
     "abstract_en": "Aligning Large Language Models (LLMs) with human preferences is critical, yet traditional fine-tuning methods are computationally expensive and inflexible. While test-time alignment offers a promising alternative, existing approaches often rely on distorted trajectory-level signals or inefficient sampling, fundamentally capping performance and failing to preserve the generative diversity of the base model. This paper introduces LLMdoctor, a novel framework for efficient test-time alignment that operates via a patient-doctor paradigm. It integrates token-level reward acquisition with token-level flow-guided preference optimization (TFPO) to steer a large, frozen $\\textit{patient}$ LLM with a smaller, specialized $\\textit{doctor}$ model. Unlike conventional methods that rely on trajectory-level rewards, LLMdoctor first extracts fine-grained, token-level preference signals from the patient model's behavioral variations. These signals then guide the training of the doctor model via TFPO, which establishes flow consistency across all subtrajectories, enabling precise token-by-token alignment while inherently preserving generation diversity. Extensive experiments demonstrate that LLMdoctor significantly outperforms existing test-time alignment methods and even surpasses the performance of full fine-tuning approaches like DPO.",
     "abstract_zh": "让大型语言模型 (LLM) 与人类偏好保持一致至关重要，但传统的微调方法计算成本高昂且不灵活。虽然测试时间对齐提供了一种有前途的替代方案，但现有方法通常依赖于扭曲的轨迹级信号或低效的采样，从根本上限制了性能并且无法保留基本模型的生成多样性。本文介绍了 LLMdoctor，这是一种通过患者-医生范例进行有效测试时间对齐的新颖框架。它将Token级奖励获取与Token级流程引导偏好优化（TFPO）相结合，以引导大型、冻结的 $\\textit{patent}$ LLM 与较小的、专业的 $\\textit{doctor}$ 模型。不列...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "topics": [
       "多模态与大语言模型",
       "强化学习与决策优化"
@@ -6725,7 +7095,7 @@
     "abstract_en": "Large language models (LLMs) typically operate in a question-answering paradigm, where the quality of the input prompt critically affects the response. Automated Prompt Optimization (APO) aims to overcome the cognitive biases of manually crafted prompts and explore a broader prompt design space. However, existing APO methods often suffer from rigid template structures and inefficient exploration in the prompt space. To this end, we propose a Multi-Agent Adaptive Reasoning with Socratic guidance framework (MARS) for APO. MARS consists of five complementary agents and formulates the optimization process as a Partially Observable Markov Decision Process (POMDP), enabling adaptive prompt refinement through explicit state modeling and interactive feedback. Specifically, a Planner agent generates flexible optimization trajectories, a Teacher-Critic-Student triad engages in Socratic-style dialogue to iteratively optimize the prompt based on pseudo-gradient signals in the text space, and a Target agent executes the prompt in downstream tasks to provide performance feedback. MARS integrates reasoning, feedback, and state transition into a unified hidden-state evolution process, improving both the effectiveness and interpretability of optimization. Extensive experiments on multiple datasets demonstrate that MARS outperforms existing APO methods in terms of optimization performance, search efficiency, and interpretability.",
     "abstract_zh": "大型语言模型 (LLM) 通常在问答范式中运行，其中输入提示的质量严重影响响应。自动提示优化（APO）旨在克服手工制作提示的认知偏差，探索更广阔的提示设计空间。然而，现有的 APO 方法往往存在模板结构僵化和提示空间探索效率低下的问题。为此，我们为 APO 提出了带有苏格拉底指导框架的多智能体自适应推理（MARS）。 MARS 由五个互补智能体组成，并将优化过程制定为部分可观察马尔可夫决策过程 (POMDP)，通过显式状态建模和交互实现自适应提示细化...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 36,
+    "cited_by_count": 37,
     "topics": [
       "强化学习与决策优化"
     ],
@@ -6823,7 +7193,7 @@
     "openalex_author_id": "https://openalex.org/A5135670889",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 14,
+    "cited_by_count": 15,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "arXiv exact normalized-title match",
@@ -6856,7 +7226,8 @@
       "bjorn_schuller",
       "erik_cambria",
       "xiaojiang_peng",
-      "zebang_cheng"
+      "zebang_cheng",
+      "zhi_qi_cheng"
     ],
     "scholar_names": [
       "陶建华",
@@ -6866,7 +7237,8 @@
       "Björn W. Schuller",
       "Erik Cambria",
       "彭小江",
-      "程泽邦"
+      "程泽邦",
+      "Zhi-Qi Cheng"
     ],
     "source_record_ids": [
       "jianhua_tao_0a595a9c5e70",
@@ -6991,6 +7363,21 @@
         ],
         "confidence": "medium",
         "note": ""
+      },
+      "zhi_qi_cheng": {
+        "category_id": "emotion_benchmark",
+        "label": "情感数据集、基准与评测",
+        "scholar_name": "Zhi-Qi Cheng",
+        "secondary_tags": [
+          "情感计算",
+          "语音与对话",
+          "多模态情感理解",
+          "人机交互",
+          "情感智能",
+          "脑电情感计算与脑机接口"
+        ],
+        "confidence": "medium",
+        "note": ""
       }
     },
     "global_record_id": "ddce5ddae6a2dfb0",
@@ -7002,7 +7389,8 @@
       "Björn W. Schuller：自然语言处理、多模态学习与通用方法",
       "Erik Cambria：自然语言处理、多模态学习与通用方法",
       "彭小江：情感与大模型评测基准、数据集及综述",
-      "程泽邦：情感与大模型评测基准、数据集及综述"
+      "程泽邦：情感与大模型评测基准、数据集及综述",
+      "Zhi-Qi Cheng：情感数据集、基准与评测"
     ],
     "dblp_key": "journals/corr/abs-2604-19417",
     "pdf_url": "https://doi.org/10.1145/3767308.3838604",
@@ -7220,13 +7608,15 @@
       "zheng_lian",
       "guoying_zhao",
       "bjorn_schuller",
-      "erik_cambria"
+      "erik_cambria",
+      "jianhua_tao"
     ],
     "scholar_names": [
       "连政",
       "赵国英",
       "Björn W. Schuller",
-      "Erik Cambria"
+      "Erik Cambria",
+      "陶建华"
     ],
     "source_record_ids": [
       "zheng_lian_e8337a839a90",
@@ -7294,6 +7684,21 @@
         ],
         "confidence": "medium",
         "note": ""
+      },
+      "jianhua_tao": {
+        "category_id": "eeg_affect",
+        "label": "情感脑电与多模态生理信号",
+        "scholar_name": "陶建华",
+        "secondary_tags": [
+          "情感智能评测",
+          "多模态情感理解",
+          "情感计算与LLM",
+          "多模态情感识别",
+          "情感理解",
+          "情感大模型"
+        ],
+        "confidence": "medium",
+        "note": ""
       }
     },
     "global_record_id": "17877ad4e3ef488e",
@@ -7301,7 +7706,8 @@
       "连政：脑电基准、数据与评测",
       "赵国英：情感理解与多模态推理",
       "Björn W. Schuller：自然语言处理、多模态学习与通用方法",
-      "Erik Cambria：自然语言处理、多模态学习与通用方法"
+      "Erik Cambria：自然语言处理、多模态学习与通用方法",
+      "陶建华：情感脑电与多模态生理信号"
     ],
     "pdf_url": "https://doi.org/10.1145/3767308.3842131",
     "abstract_en": "MRAC 2026 marks the fourth edition of this workshop. The official website is available at: https://react-ws.github.io/2026_mrac/. Centered on affective computing, the workshop emphasizes multimodal, generative, and responsible AI technologies. This year, we received 40 submissions, a new milestone that underscores the growing interest in our workshop within the research community. The workshop has two tracks: Track 1 hosts the MER 2026 Challenge, comprising four tracks: MER-Cross focuses on emotion recognition in dyadic interactions; MER-FG targets fine-grained emotion recognition; MER-Prefer centers on human emotion preferences; and MER-PS integrates physiological signals for emotion recognition. MER 2026 has attracted approximately 300 registered teams, with 108 participating in MER-Cross, 64 in MER-FG, 82 in MER-Prefer, and 111 in MER-PS. We also invite participants to submit their challenge solutions to our workshop. Track 2 mainly focuses on the multimodal, generative, and responsible Affective Computing area. The creation, evaluation, and deployment of emotion-AI models require large amounts of multimodal data spanning RGB images, video, audio, text, and physiological signals. In principle, the development of any AI system must be guided by a concern for its impact on humans. The aim should be to augment and enhance human capabilities, not replace them, while drawing inspiration from human intelligence and prioritizing safety. MRAC 2026 aims to bring together affective computing researchers to advance the development of this field.",
@@ -7327,13 +7733,15 @@
     "doi": "10.48550/ARXIV.2608.29661",
     "dblp_key": "journals/corr/abs-2608-29661",
     "paper_url": "https://doi.org/10.48550/ARXIV.2608.29661",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2608.29661",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2608-29661",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Meteorological reanalysis encodes extreme weather through continuous, physically constrained fields, posing a fundamental challenge for vision-language models (VLMs) whose perceptual assumptions are shaped by natural images. Tropical cyclones exemplify this mismatch: critical properties such as intensity extrema, asymmetry, spatial extent, and physical impacts arise from field-level organization rather than object-centric visual cues. Existing approaches address this gap through text alignment or annotation, treating the problem as multimodal supervision rather than representation design. We introduce Physics-Aware Visual Abstraction (PAVA), a plug-and-play physics-aware representation and annotation interface that maps physical reanalysis fields to visually identifiable and semantically grounded perceptual abstractions for supervision and evaluation in vision-language reasoning. Building on PAVA, we construct OmniClimate-TC, a benchmark for tropical cyclone analysis spanning five classes of reasoning and nine tasks, with 243,890 physically grounded instruction-tuning pairs. Using PAVA-aligned supervision, we adapt VLMs and provide evidence that this representation design improves reasoning over tropical cyclone hazard fields. Our results position OmniClimate-TC as a benchmark for multimedia reasoning over structured geophysical fields, and highlight representation design as a key ingredient for physically grounded reasoning in scientific media.",
+    "abstract_zh": "气象再分析通过连续的、物理约束的场来编码极端天气，这对视觉-语言模型（VLMs）构成了根本性挑战，因为这些模型的感知假设是由自然图像塑造的。热带气旋体现了这种不匹配：关键特性如强度极值、不对称性、空间范围和物理影响源自场级组织，而非以对象为中心的视觉线索。现有方法通过文本对齐或标注来解决这一差距，将问题视为多模态监督，而非表示设计。我们提出了物理感知视觉抽象（PAVA），这是一种即插即用的、物理感知的表示和标注接口，它映射物理再分析...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "多模态与大语言模型"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（80/7421）",
     "status": "预印本（arXiv/CoRR）",
     "source_kind": "dblp_sparql_verified",
@@ -7445,7 +7853,7 @@
     "title_en": "OmniSapiens: A Foundation Model for Social Behavior Processing via Heterogeneity-Aware Relative Policy Optimization",
     "title_zh": "OmniSapiens：通过异质性感知相对策略优化进行社会行为处理的基础模型",
     "year": 2026,
-    "venue": "CoRR",
+    "venue": "International Conference on Machine Learning",
     "authors": [
       "Paul Pu Liang",
       "Gianmarco Mengaldo",
@@ -7468,12 +7876,12 @@
     "abstract_en": "Socially intelligent AI systems must reason across diverse human behavioral tasks and generalize to new social contexts. However, behavioral data is inherently heterogeneous, comprising diverse modalities and prediction targets that produce uneven training signals across samples, creating imbalanced learning dynamics that challenge existing AI models. To address this, we develop Omnisapiens-7B 2.0, a foundation model for social behavior processing that explicitly addresses learning from heterogeneous behavioral data. This is enabled through Heterogeneity-Aware Relative Policy Optimization, a new RL method that rebalances learning signals across samples by approximating each sample's contribution to the policy update and using these estimates to drive geometrically centered, inertially smoothed advantage modulation for stable training. Omnisapiens-7B 2.0 achieves the best and most consistent performance across 10 behavioral tasks, while also attaining the best performance on all five held-out benchmarks, with gains of up to +12.02% and +9.37% respectively. Furthermore, it demonstrates more consistent and interpretable reasoning traces, supporting reliable real-world behavioral applications. Our model is available at https://github.com/MIT-MI/human_behavior_atlas.",
     "abstract_zh": "社交智能人工智能系统必须对不同的人类行为任务进行推理，并推广到新的社会环境。然而，行为数据本质上是异构的，包括不同的模式和预测目标，这些数据会在样本之间产生不均匀的训练信号，从而产生不平衡的学习动态，对现有的人工智能模型提出挑战。为了解决这个问题，我们开发了 Omnisapiens-7B 2.0，这是一种社会行为处理的基础模型，明确解决了从异构行为数据中学习的问题。这是通过异质性感知相对策略优化实现的，这是一种新的 RL 方法，通过近似每个样本对策略更新的贡献并使用这些估计来重新平衡样本之间的学习信号......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "topics": [
       "强化学习与决策优化"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（80/7421）",
-    "status": "预印本（arXiv/CoRR）",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
     "record_id": "erik_cambria_2075a1a760766c9a",
     "global_record_id": "2075a1a760766c9a",
@@ -7488,8 +7896,12 @@
     "source_record_ids": [
       "erik_cambria_2075a1a760766c9a"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_7a3023e757d0"
+    ],
+    "code_urls": [
+      "https://github.com/MIT-MI/human_behavior_atlas"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -7507,7 +7919,7 @@
     "primary_categories_by_scholar": [
       "Erik Cambria：情感大模型、知识推理与评测基准"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "affect_int_llm",
     "primary_category": "情感大模型、知识推理与评测基准"
@@ -7627,8 +8039,12 @@
     "source_record_ids": [
       "erik_cambria_5de83e00c3997ba0"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_63ca53ccbd9b"
+    ],
+    "code_urls": [
+      "https://github.com/QwenQKing/Prompt-R1"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -7647,7 +8063,7 @@
     "primary_categories_by_scholar": [
       "Erik Cambria：情感大模型、知识推理与评测基准"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "affect_int_llm",
     "primary_category": "情感大模型、知识推理与评测基准"
@@ -7812,7 +8228,7 @@
     "abstract_en": "Large language models (LLMs) have shown potential in assisting scientific research, yet their ability to discover high-quality research hypotheses remains unexamined due to the lack of a dedicated benchmark.To address this gap, we introduce the first large-scale benchmark for evaluating LLMs on a sufficient set of scientific discovery sub-tasks-inspiration retrieval, hypothesis composition, and hypothesis ranking-where sufficient means that perfectly solving these sub-tasks perfectly solves the overall discovery task.We develop an automated LLM-based framework that extracts critical components-research questions, background surveys, inspirations, and hypotheses-from papers across 12 disciplines, with expert validation confirming its accuracy.To prevent data contamination, we focus exclusively on publications from 2024 onward, ensuring minimal overlap with LLM pretraining data; our automated framework further enables automatic extraction of even more recent papers as LLM pretraining cutoffs advance, supporting scalable and contamination-free automatic renewal of this discovery benchmark.Our evaluation shows that, across disciplines, LLMs excel at inspiration retrieval-an out-of-distribution task-suggesting their ability to surface novel knowledge associations.",
     "abstract_zh": "大型语言模型 (LLM) 在协助科学研究方面显示出潜力，但由于缺乏专用基准，它们发现高质量研究假设的能力仍未得到检验。为了解决这一差距，我们引入了第一个大规模基准，用于在足够的科学发现子任务集（灵感检索、假设构成和假设排名）上评估 LLM，其中“足够”意味着完美地解决这些子任务，完美地解决了整体发现任务。我们开发了一个基于 LLM 的自动化框架，该框架提取关键组成部分——研究问题、背景调查、灵感和假设——来自 12 个学科的论文，并经过专家验证确认其准确性...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 90,
+    "cited_by_count": 96,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -7901,8 +8317,12 @@
     "source_record_ids": [
       "erik_cambria_d1cb6956ddc147b3"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_7a705223fc3a"
+    ],
+    "code_urls": [
+      "https://github.com/beita6969/ScienceClaw"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -7920,7 +8340,7 @@
     "primary_categories_by_scholar": [
       "Erik Cambria：情感大模型、知识推理与评测基准"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "affect_int_llm",
     "primary_category": "情感大模型、知识推理与评测基准"
@@ -7953,7 +8373,7 @@
     "abstract_en": "Multilingual text embeddings are often assumed to encode meaning in a perspective-independent semantic space, yielding stable similarity judgments across tasks and languages. Our results show that this assumption does not hold in practice. We introduce SEA-BED, a large-scale benchmark covering 10 Southeast Asian (SEA) languages and diverse embedding tasks, designed to systematically examine how embedding performance varies across tasks, languages, and language-task combinations. Across extensive evaluations, we observe that no single model performs uniformly well across SEA languages; task difficulty differs markedly within languages, and success on one task does not reliably generalize to others. Language-task analyses further reveal highly non-uniform performance landscapes, where performance varies across different language-task combinations. These findings call for closer attention to performance measurements that provide an expansive view across languages and tasks to uncover inconsistencies in semantic representation. Based on these observations, we provide insights for future model development, including data, algorithmic, and architectural considerations.",
     "abstract_zh": "多语言文本嵌入通常被认为在独立于视角的语义空间中编码含义，从而在任务和语言之间产生稳定的相似性判断。我们的结果表明这个假设在实践中并不成立。我们推出了 SEA-BED，这是一个涵盖 10 种东南亚 (SEA) 语言和各种嵌入任务的大型基准，旨在系统地检查嵌入性能在任务、语言和语言-任务组合之间的变化。通过广泛的评估，我们发现没有一个模型在 SEA 语言中表现一致；不同语言之间的任务难度存在显着差异，一项任务的成功并不能可靠地推广到其他任务。语言任务分析进一步揭示了高度...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（80/7421）",
     "status": "已索引出版/会议记录",
@@ -8015,7 +8435,7 @@
     "abstract_en": "Large language models (LLMs) generate fluent, context-rich text but suffer from hallucinations and limited interpretability. We introduce SenticNet 9, a neurosymbolic framework that automates commonsense reasoning while preserving transparency. It leverages conceptual primitive discovery (CPD) to learn foundational concepts and a time shift mechanism (TSM) to iteratively refine them through temporal feedback. This combination yields a scalable, cognitively inspired architecture that merges symbolic interpretability with LLM generalization. Experiments show SenticNet 9 outperforming embeddings, transformers, and state-of-the-art LLMs across tasks, delivering higher accuracy without sacrificing explainability.",
     "abstract_zh": "大型语言模型 (LLM) 可以生成流畅、上下文丰富的文本，但会产生幻觉且可解释性有限。我们引入了 SenticNet 9，这是一种神经符号框架，可以在保持透明度的同时自动进行常识推理。它利用概念基元发现 (CPD) 来学习基本概念，并利用时移机制 (TSM) 通过时间反馈迭代地完善它们。这种组合产生了一个可扩展的、受认知启发的架构，将符号可解释性与大语言模型泛化相结合。实验表明，SenticNet 9 在各个任务中的性能优于嵌入、Transformer和最先进的 LLM，在不牺牲可解释性的情况下提供更高的准确性。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 21,
+    "cited_by_count": 22,
     "topics": [
       "情感大模型",
       "多模态与大语言模型"
@@ -8086,7 +8506,7 @@
     "abstract_en": "In recent years, a variety of powerful LLM-based agentic systems have been applied to automate complex tasks through task orchestration. However, existing orchestration methods still face key challenges, including strategy collapse under reward maximization, high gradient variance with opaque credit assignment, and unguided skill evolution whose decisions are typically made by directly prompting an LLM to judge rather than derived from principled training signals. To address these challenges, we propose SkillFlow, a flow-based framework that takes a trainable Supervisor as the agent and a structured environment with dynamic skill library and frozen executor, automating task orchestration through multi-turn interaction. SkillFlow employs Tempered Trajectory Balance (TTB), a regression-based flow-matching loss that samples trajectories proportional to reward, preserving diverse orchestration strategies rather than collapsing to a single mode. The same flow objective yields a jointly learned backward policy that provides transparent per-step credit assignment at zero additional inference cost. Building on these flow diagnostics, a recursive skill evolution mechanism determines when to evolve, what skills to create or prune, and where decision gaps lie -- closing the loop from training signal to autonomous capability growth. Experimental results on 14 datasets show that SkillFlow significantly outperforms baselines across question answering, mathematical reasoning, code generation, and real-world interactive decision making tasks. Our code is available at https://github.com/beita6969/SkillFlow.",
     "abstract_zh": "近年来，各种强大的基于LLM的智能体系统已被应用于通过任务编排自动化复杂的任务。然而，现有的编排方法仍然面临关键挑战，包括奖励最大化下的策略崩溃、信用分配不透明的高梯度方差，以及无指导的技能进化，其决策通常是通过直接提示大语言模型做出判断而不是从有原则的训练信号中得出。为了应对这些挑战，我们提出了 SkillFlow，这是一个基于流程的框架，以可训练的 Supervisor 作为智能体，以及具有动态技能库和冻结执行器的结构化环境，通过多轮交互自动化任务编排。 SkillFlow 采用 Tem...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 8,
+    "cited_by_count": 9,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -8106,8 +8526,12 @@
     "source_record_ids": [
       "erik_cambria_5435ddca2285b01e"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_9523a4d1bb01"
+    ],
+    "code_urls": [
+      "https://github.com/beita6969/SkillFlow"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -8125,7 +8549,7 @@
     "primary_categories_by_scholar": [
       "Erik Cambria：情感大模型、知识推理与评测基准"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "affect_int_llm",
     "primary_category": "情感大模型、知识推理与评测基准"
@@ -8277,7 +8701,7 @@
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 11,
+    "cited_by_count": 12,
     "topics": [
       "医学影像与脑疾病诊断"
     ],
@@ -8397,7 +8821,7 @@
     "title_en": "TextNCA: Neural Cellular Automata for Language Modeling via Hierarchical Local Attention",
     "title_zh": "TextNCA：通过分层局部注意力进行语言建模的神经细胞自动机",
     "year": 2026,
-    "venue": "CoRR",
+    "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
     "authors": [
       "Zhengkui Wang",
       "Rajiv Ratn Shah",
@@ -8421,7 +8845,7 @@
     "cited_by_count": 1,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（80/7421）",
-    "status": "预印本（arXiv/CoRR）",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
     "record_id": "erik_cambria_42ce305eea575b05",
     "global_record_id": "42ce305eea575b05",
@@ -8543,7 +8967,7 @@
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 3,
+    "cited_by_count": 5,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -8747,7 +9171,7 @@
     "abstract_en": "In AI-facilitated teaching, leveraging various query styles to interpret abstract educational content is crucial for delivering effective and accessible learning experiences. However, existing retrieval systems predominantly focus on natural text-image matching and lack the capacity to address the diversity and ambiguity inherent in real-world educational scenarios. To address this limitation, we develop a lightweight and efficient multi-modal retrieval module, named Uni-Retrieval, which extracts query-style prototypes and dynamically matches them with tokens from a continually updated Prompt Bank. This Prompt Bank encodes and stores domain-specific knowledge by leveraging a Mixture-of-Expert Low-Rank Adaptation (MoE-LoRA) module and can be adapted to enhance Uni-Retrieval's capability to accommodate unseen query types at test time. To enable natural language educational content generation, we integrate the original Uni-Retrieval with a compact instruction-tuned language model, forming a complete retrieval-augmented generation pipeline named Uni-RAG. Given a style-conditioned query, Uni-RAG first retrieves relevant educational materials and then generates human-readable explanations, feedback, or instructional content aligned with the learning objective. Experimental results on SER and other multi-modal benchmarks show that Uni-RAG outperforms baseline retrieval and RAG systems in both retrieval accuracy and generation quality, while maintaining low computational cost. Our framework provides a scalable, pedagogically grounded solution for intelligent educational systems, bridging retrieval and generation to support personalized, explainable, and efficient learning assistance across diverse STEM scenarios.",
     "abstract_zh": "在人工智能辅助的教学中，利用各种查询方式来解释抽象的教育内容对于提供有效且易于访问的学习体验至关重要。然而，现有的检索系统主要关注自然文本图像匹配，缺乏解决现实世界教育场景中固有的多样性和模糊性的能力。为了解决这个限制，我们开发了一个轻量级且高效的多模式检索模块，名为 Uni-Retrieval，它提取查询式原型并动态地将它们与不断更新的 Prompt Bank 中的令牌进行匹配。该提示库通过利用专家混合低阶适应 (MoE-LoRA) 模块来编码和存储特定领域的知识，并且可以...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 8,
+    "cited_by_count": 9,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -9002,7 +9426,7 @@
     "abstract_en": "Logical reasoning consistently plays a fundamental and significant role in the domains of knowledge engineering and artificial intelligence. Recently, Large Language Models (LLMs) have emerged as a noteworthy innovation in natural language processing (NLP). However, the question of whether LLMs can effectively address the task of logical reasoning, which requires gradual cognitive inference similar to human intelligence, remains unanswered. To this end, we aim to bridge this gap and provide comprehensive evaluations in this paper. First, to offer systematic evaluations, we select fifteen typical logical reasoning datasets and organize them into deductive, inductive, abductive and mixed-form reasoning settings. Considering the comprehensiveness of evaluations, we include 3 early-era representative LLMs and 4 trending LLMs. Second, different from previous evaluations relying only on simple metrics (e.g.,accuracy), we propose fine-level evaluations in objective and subjective manners, covering both answers and explanations, includinganswer correctness,explain correctness,explain completenessandexplain redundancy. Additionally, to uncover the logical flaws of LLMs, problematic cases will be attributed to five error types from two dimensions, i.e.,evidence selection processandreasoning process. Third, to avoid the influences of knowledge bias and concentrate purely on benchmarking the logical reasoning capability of LLMs, we propose a new dataset with neutral content. Based on the in-depth evaluations, this paper finally forms a general evaluation scheme of logical reasoning capability from six dimensions (i.e.,Correct,Rigorous,Self-aware,Active,OrientedandNo hallucination). It reflects the pros and cons of LLMs and gives guiding directions for future works.",
     "abstract_zh": "逻辑推理在知识工程和人工智能领域始终发挥着基础和重要作用。最近，大型语言模型（LLM）已成为自然语言处理（NLP）领域值得注意的创新。然而，大语言模型能否有效解决逻辑推理任务（需要类似于人类智能的渐进式认知推理）的问题仍然没有答案。为此，我们旨在弥合这一差距并在本文中提供全面的评估。首先，为了提供系统评估，我们选择了 15 个典型的逻辑推理数据集，并将它们组织为演绎、归纳、溯因和混合形式推理设置。综合考虑...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 239,
+    "cited_by_count": 244,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（80/7421）",
     "status": "已索引出版/会议记录",
@@ -9253,7 +9677,7 @@
     "source_url": "https://dblp.org/rec/journals/tcss/LuoLWLCZHYX25.html",
     "openalex_id": "https://openalex.org/W4410985811",
     "openalex_author_id": "",
-    "cited_by_count": 11,
+    "cited_by_count": 13,
     "abstract_en": "Sexism has become a pressing issue, driven by the rapid-spreading influence of societal norms, media portrayals, and online platforms that perpetuate and amplify gender biases. Curbing sexism has emerged as a critical challenge globally. Being capable of recognizing sexist statements and behaviors is of particular importance since it is the first step in mind change. This survey provides an extensive overview of recent advancements in sexism detection. We present details of the various resources used in this field and methodologies applied to the task, covering different languages, modalities, models, and approaches. Moreover, we examine the specific challenges these models encounter in accurately identifying and classifying sexism. Additionally, we highlight areas that require further research and propose potential new directions for future exploration in the domain of sexism detection. Through this comprehensive exploration, we strive to contribute to the advancement of interdisciplinary research, fostering a collective effort to combat sexism in its multifaceted manifestations.",
     "abstract_zh": "由于社会规范、媒体描绘和在线平台的影响迅速蔓延，性别歧视已成为一个紧迫的问题，这些社会规范、媒体描绘和在线平台使性别偏见永久化和放大。遏制性别歧视已成为全球面临的一项严峻挑战。能够识别性别歧视的言论和行为尤为重要，因为这是改变思想的第一步。这项调查广泛概述了性别歧视检测的最新进展。我们详细介绍了该领域使用的各种资源以及应用于该任务的方法，涵盖不同的语言、模式、模型和方法。此外，我们还研究了这些模型在准确识别和分类性别歧视方面遇到的具体挑战。另外...",
     "abstract_source": "openalex_doi",
@@ -9533,7 +9957,7 @@
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 75,
+    "cited_by_count": 77,
     "topics": [
       "情感理解",
       "多模态与大语言模型"
@@ -9602,7 +10026,7 @@
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 19,
+    "cited_by_count": 20,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -9796,7 +10220,7 @@
     "abstract_en": "This research proposes a novel approach to financial sentiment analysis by integrating knowledge graphs with Retrieval-Augmented Generation (RAG) techniques. The core innovation lies in transforming traditional financial texts into structured knowledge graph representations, capturing entities, relationships, and attributes inherent in financial data. These knowledge graphs are leveraged within a RAG framework powered by large language models, enhancing the system's ability to retrieve relevant information and generate accurate sentiment assessments. Utilizing datasets such as PhraseBank and Twitter Financial News, the proposed method effectively captures nuanced and hidden sentiments often overlooked by traditional techniques. Experimental observations indicate that this approach significantly enhances both reliability and interpretability of sentiment analysis compared to using models such as GPT-4omini. The system relies on the structured knowledge within the knowledge graphs, enabling more context-aware and evidence-based sentiment evaluations rather than depending solely on the model's internal representations. Moreover, this method improves retrieval efficiency and accuracy without requiring additional training processes, saving computational resources, and facilitating easier deployment in real-world applications. By avoiding the need for extensive fine-tuning or large-scale parameter updates, this approach offers a sustainable and scalable solution for financial sentiment analysis. The expected outcome is a robust, contextaware sentiment analysis system that provides comprehensive and reliable sentiment assessments, enhancing transparency and explainability in the financial decision-making process. This can ultimately aid investors, analysts, and policymakers by providing deeper insight into market sentiments and trends.",
     "abstract_zh": "这项研究通过将知识图与检索增强生成（RAG）技术相结合，提出了一种新的金融情绪分析方法。核心创新在于将传统金融文本转化为结构化知识图谱表示，捕获金融数据固有的实体、关系和属性。这些知识图在由大型语言模型提供支持的 RAG 框架中得到利用，增强了系统检索相关信息和生成准确情绪评估的能力。利用 PhraseBank 和 Twitter 财经新闻等数据集，所提出的方法有效地捕捉了传统技术经常忽视的微妙和隐藏的情绪。实验...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 3,
+    "cited_by_count": 4,
     "topics": [
       "情感大模型",
       "情感理解",
@@ -9862,7 +10286,7 @@
     "abstract_en": "Financial sentiment analysis has emerged as a crucial tool for deciphering the complex narratives within financial markets. However, the accuracy of sentiment attribution to specific financial entities remains a significant challenge. This study introduces a novel framework that integrates state-of-the-art coreference resolution (CR) with a robust causal inference methodology—propensity score matching (PSM) and difference-in-differences (DID)—to precisely measure the impact of entity-specific sentiment. Coreference resolution is employed to accurately attribute sentiments to financial entities, significantly enhancing the precision of the sentiment signal. By leveraging a financial domain-adapted language model (FinBERT) and a comprehensive analytical framework, we demonstrate the causal impact of CR-enhanced sentiment on key financial metrics. To address the 'black-box' nature of predictive models, we further employ SHapley Additive exPlanations (SHAP) to interpret our Random Forest sentiment predictions, identifying the primary drivers of market sentiment. The findings contribute to a deeper understanding of sentiment-market dynamics, revealing the nuanced, causal impact of sentiment on market behavior. The implications of this study extend beyond academic contributions, offering valuable, interpretable insights for investment strategies, risk management, and regulatory oversight. This research represents a significant step forward in applying advanced, data-driven, and interpretable techniques to financial decision-making.",
     "abstract_zh": "金融情绪分析已成为解读金融市场复杂叙事的重要工具。然而，对特定金融实体的情绪归因的准确性仍然是一个重大挑战。本研究引入了一种新颖的框架，它将最先进的共指消解（CR）与强大的因果推理方法（倾向得分匹配（PSM）和双重差异（DID））相结合，以精确衡量特定实体情绪的影响。采用共指解析来准确地将情绪归因于金融实体，显着提高了情绪信号的精度。通过利用金融领域适应语言模型 (FinBERT) 和全面的...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 3,
+    "cited_by_count": 4,
     "topics": [
       "情感理解"
     ],
@@ -9925,7 +10349,7 @@
     "abstract_en": "Metaphors are seen as psycholinguistic phenomena that reveal human cognition. However, their neural basis in naturalistic contexts remains underexplored, although it offers insights into how metaphors shape everyday cognition at the neural level. In this study, we examine how metaphors are reflected in brain activity using electroencephalography (EEG). We analyze EEG data collected during naturalistic reading conditions, where participants read texts without explicit cues indicating the presence of metaphors. Using MetaPro, an advanced metaphor processing tool, we aim to identify the neural signatures of metaphor perception in real-world contexts. Our results reveal significant differences in EEG patterns between metaphorical and literal language. Metaphorical cognition is associated with increased high-frequency EEG variability and enhanced functional connectivity in the left hemisphere. Case studies suggest that different metaphorical concept mappings correspond to distinct neurocognitive patterns. These findings provide important neural evidence for the use of metaphorical concept mappings to analyze and differentiate cognitive processes.",
     "abstract_zh": "隐喻被视为揭示人类认知的心理语言现象。然而，它们在自然主义背景下的神经基础仍未得到充分探索，尽管它提供了隐喻如何在神经层面塑造日常认知的见解。在这项研究中，我们利用脑电图（EEG）检查隐喻如何反映在大脑活动中。我们分析了在自然阅读条件下收集的脑电图数据，其中参与者在没有明确提示表明隐喻存在的情况下阅读文本。使用先进的隐喻处理工具 MetaPro，我们的目标是识别现实世界中隐喻感知的神经特征。我们的结果揭示了隐喻和字面意义之间的脑电图模式存在显着差异......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 4,
+    "cited_by_count": 5,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（80/7421）",
     "status": "已索引出版/会议记录",
@@ -9987,7 +10411,7 @@
     "abstract_en": "The success of artificial intelligence (AI), and deep learning models in particular, has led to their widespread adoption across various industries due to their ability to process huge amounts of data and learn complex patterns. However, due to their lack of explainability, there are significant concerns regarding their use in critical sectors, such as finance and healthcare, where decision-making transparency is of paramount importance. In this paper, we provide a comparative survey of methods that aim to improve the explainability of deep learning models within the context of finance. We categorize the collection of explainable AI methods according to their corresponding characteristics, and we review the concerns and challenges of adopting explainable AI methods, together with future directions we deemed appropriate and important.",
     "abstract_zh": "人工智能 (AI)，特别是深度学习模型的成功，由于其处理大量数据和学习复杂模式的能力，已在各个行业得到广泛采用。然而，由于它们缺乏可解释性，人们对其在金融和医疗保健等关键领域的使用存在重大担忧，这些领域的决策透明度至关重要。在本文中，我们对旨在提高金融背景下深度学习模型的可解释性的方法进行了比较调查。我们根据相应的特征对可解释的人工智能方法的集合进行分类，并回顾了采用...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 275,
+    "cited_by_count": 287,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（80/7421）",
     "status": "已索引出版/会议记录",
@@ -10463,7 +10887,7 @@
     "abstract_en": "Previous multimodal emotion-cause analysis in conversations (MEC-AC) has predominantly focused on English, overlooking the applicability of existing methods in multilingual contexts. To bridge this gap, we construct a Chinese contextual dataset (MEC4) to investigate how language and culture diversity influences existing MECAC approaches. Moreover, prior studies often rely on average pooling or frame sampling to extract visual and acoustic features from video and audio of long dialogues, which inevitably results in the loss of temporal dynamics and emotionally salient cues. To overcome these limitations, we propose a memory-inspired multilingual multimodal framework (M3F) based on large language model (LLM), which can effectively capture the temporal and global informative features of non-linguistic modalities through memory bank module. This module simulates the way memory is stored in human cognitive processes and incrementally aggregates past visual and acoustic features in an autoregressive manner, enabling effective reference during future sequence modeling. Through rigorous experiments and insightful analyses, we find that cultural differences cause variations in how emotional expressions in English and Chinese languages rely on modalities.",
     "abstract_zh": "以前的对话中的多模态情绪原因分析（MEC-AC）主要集中在英语上，忽视了现有方法在多语言环境中的适用性。为了弥补这一差距，我们构建了一个中文语境数据集 (MEC4)，以研究语言和文化多样性如何影响现有的 MECAC 方法。此外，先前的研究通常依赖于平均池化或帧采样来从长对话的视频和音频中提取视觉和声学特征，这不可避免地导致时间动态和情感显着线索的丢失。为了克服这些限制，我们提出了一种基于大语言模型（LLM）的受记忆启发的多语言多模态框架（M3F），它可以有效地捕获...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 10,
+    "cited_by_count": 12,
     "topics": [
       "情感大模型",
       "多模态与大语言模型"
@@ -10540,13 +10964,16 @@
     "doi": "10.48550/ARXIV.2503.09647",
     "dblp_key": "journals/corr/abs-2503-09647",
     "paper_url": "https://doi.org/10.48550/ARXIV.2503.09647",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2503.09647",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2503-09647",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "This paper introduces a methodology leveraging Large Language Models (LLMs) for sector-level portfolio allocation through systematic analysis of macroeconomic conditions and market sentiment. Our framework emphasizes top-down sector allocation by processing multiple data streams simultaneously, including policy documents, economic indicators, and sentiment patterns. Empirical results demonstrate superior risk-adjusted returns compared to traditional cross momentum strategies, achieving a Sharpe ratio of 2.51 and portfolio return of 8.79% versus -0.61 and -1.39% respectively. These results suggest that LLM-based systematic macro analysis presents a viable approach for enhancing automated portfolio allocation decisions at the sector level.",
+    "abstract_zh": "本文介绍了一种方法，利用大型语言模型（LLMs）通过系统分析宏观经济状况和市场情绪来进行行业层面的投资组合配置。我们的框架强调自上而下的行业分配，通过同时处理多种数据流，包括政策文件、经济指标和情绪模式。实证结果表明，与传统的跨动量策略相比，该方法在风险调整后的收益方面表现更优，夏普比率达到2.51，投资组合回报率为8.79%，而传统策略分别为-0.61和-1.39%。这些结果表明，基于LLM的系统宏观分析为提升行业层面自动化投资组合配置决策提供了可行的方法。",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "情感大模型",
+      "多模态与大语言模型"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（80/7421）",
     "status": "预印本（arXiv/CoRR）",
     "source_kind": "dblp_sparql_verified",
@@ -10739,7 +11166,7 @@
     "abstract_en": "Cognitive Science has profoundly shaped disciplines such as Artificial Intelligence (AI), Philosophy, Psychology, Neuroscience, Linguistics, and Culture. Many breakthroughs in AI trace their roots to cognitive theories, while AI itself has become an indispensable tool for advancing cognitive research. This reciprocal relationship motivates a comprehensive review of the intersections between AI and Cognitive Science. By synthesizing key contributions from both perspectives, we observe that AI progress has largely emphasized practical task performance, whereas its cognitive foundations remain conceptually fragmented. We argue that the future of AI within Cognitive Science lies not only in improving performance but also in constructing systems that deepen our understanding of the human mind. Promising directions include aligning AI behaviors with cognitive frameworks, situating AI in embodiment and culture, developing personalized cognitive models, and rethinking AI ethics through cognitive co-evaluation.",
     "abstract_zh": "认知科学深刻地影响了人工智能（AI）、哲学、心理学、神经科学、语言学和文化等学科。人工智能的许多突破都可以追溯到认知理论，而人工智能本身已经成为推进认知研究不可或缺的工具。这种相互关系激发了对人工智能和认知科学之间交叉点的全面回顾。通过综合两个角度的关键贡献，我们观察到人工智能的进步在很大程度上强调了实际任务的表现，而其认知基础在概念上仍然支离破碎。我们认为，认知科学领域人工智能的未来不仅在于提高性能，还在于构建系统......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 10,
+    "cited_by_count": 11,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（80/7421）",
     "status": "预印本（arXiv/CoRR）",
@@ -10784,7 +11211,7 @@
     "title_en": "A Survey of Quantized Graph Representation Learning: Connecting Graph Structures with Large Language Models",
     "title_zh": "量化图表示学习综述：将图结构与大型语言模型连接起来",
     "year": 2025,
-    "venue": "CoRR",
+    "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
     "authors": [
       "Yiming Xu",
       "Qika Lin",
@@ -10805,7 +11232,7 @@
     "cited_by_count": 3,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（80/7421）",
-    "status": "预印本（arXiv/CoRR）",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
     "record_id": "erik_cambria_2af9c84253174a88",
     "global_record_id": "2af9c84253174a88",
@@ -10883,8 +11310,12 @@
     "source_record_ids": [
       "erik_cambria_cd454785ae9b5858"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_eb470921f681"
+    ],
+    "code_urls": [
+      "https://github.com/MohammadAnas5/Clip-sAnimalStereotyping"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -10902,7 +11333,7 @@
     "primary_categories_by_scholar": [
       "Erik Cambria：情感大模型、知识推理与评测基准"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "affect_int_llm",
     "primary_category": "情感大模型、知识推理与评测基准"
@@ -10990,7 +11421,7 @@
     "abstract_en": "Large Language Models (LLMs) are capable of generating persuasive Natural Language Explanations (NLEs) to justify their answers.However, the faithfulness of these explanations should not be readily trusted at face value.Recent studies have proposed various methods to measure the faithfulness of NLEs, typically by inserting perturbations at the explanation or feature level.We argue that these approaches are neither comprehensive nor correctly designed according to the established definition of faithfulness.Moreover, we highlight the risks of grounding faithfulness findings on out-of-distribution samples.In this work, we leverage a causal mediation technique called activation patching, to measure the faithfulness of an explanation towards supporting the explained answer.Our proposed metric, Causal Faithfulness quantifies the consistency of causal attributions between explanations and the corresponding model outputs as the indicator of faithfulness.We experimented across models varying from 2B to 27B parameters and found that models that underwent alignment-tuning tend to produce more faithful and plausible explanations.We posit that Causal Faithfulness is a promising improvement over existing faithfulness tests by taking into account the model's internal computations and avoiding out-of-distribution concerns that could otherwise undermine the validity of faithfulness assessments.We release the code in https://github.com/ SenticNet/causal-faithfulness",
     "abstract_zh": "大型语言模型 (LLM) 能够生成有说服力的自然语言解释 (NLE) 来证明其答案的合理性。然而，这些解释的忠实度不应轻易相信表面价值。最近的研究提出了各种方法来衡量 NLE 的忠实度，通常是通过在解释或特征级别插入扰动。我们认为这些方法既不全面，也不根据既定的忠实度定义正确设计。此外，我们强调了建立忠实度发现的风险在分布外样本上。在这项工作中，我们利用一种称为激活补丁的因果中介技术来衡量对支持的解释的忠实度...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 30,
+    "cited_by_count": 34,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（80/7421）",
     "status": "已索引出版/会议记录",
@@ -11050,9 +11481,9 @@
     "paper_url": "https://doi.org/10.1007/978-981-96-8197-6_31",
     "pdf_url": "https://arxiv.org/pdf/2501.12433",
     "source_url": "https://dblp.org/rec/conf/pakdd/AmanNSAC25",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Animal stereotypes are deeply embedded in human culture and language. They often shape our perceptions and expectations of various species. Our study investigates how animal stereotypes manifest in vision-language models during the task of image generation. Through targeted prompts, we explore whether DALL-E perpetuates stereotypical representations of animals, such as \"owls as wise,\" \"foxes as unfaithful,\" etc. Our findings reveal significant stereotyped instances where the model consistently generates images aligned with cultural biases. The current work is the first of its kind to examine animal stereotyping in vision-language models systematically and to highlight a critical yet underexplored dimension of bias in AI-generated visual content.",
+    "abstract_zh": "动物刻板印象深深植根于人类的文化和语言中。它们常常影响我们对各种物种的认知和期望。我们的研究调查了动物刻板印象在视觉-语言模型在图像生成任务中是如何表现的。通过有针对性的提示，我们探索了DALL-E是否延续了动物的刻板化表现，例如“猫头鹰聪明”、“狐狸不忠诚”等。我们的研究结果显示出显著的刻板化实例，模型持续生成与文化偏见一致的图像。当前的研究是首个系统地考察视觉-语言模型中动物刻板印象的工作，并突出了一种在AI生成视觉内容中重要但尚未充分研究的偏见维度。",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 3,
     "topics": [
       "多模态与大语言模型"
@@ -11182,7 +11613,7 @@
     "abstract_en": "Named Entity Recognition (NER) is commonly used when summarising news articles and legal documents. It can extract the names of politicians or organisations and help determine the aspect of a positive or negative sentiment. Previous surveys have only provided a shallow review of NER with respect to a certain datatype. In contrast, here a much deeper coverage of different approaches is provided. First articles with respect to the learning method are discussed, such as supervised or unsupervised. Next, popular models that combine two or more learning methods are introduced in a bottom-up approach. The most popular NER algorithms are compared on a recently crawled 2024 election dataset from Australia. The effect of different parameters such as number of epochs and learning rate is explored. It is concluded that pre-trained NER models are limited in their ability to model new entities and disambiguate their context. Using the sentiment score together with a state space model over entities in a sentence might help overcome these challenges.",
     "abstract_zh": "命名实体识别 (NER) 通常在总结新闻文章和法律文档时使用。它可以提取政治家或组织的名字，并帮助确定积极或消极情绪的方面。以前的调查仅对特定数据类型的 NER 进行了粗浅的回顾。相比之下，这里提供了对不同方法的更深入的介绍。第一篇关于学习方法的文章进行了讨论，例如监督或无监督。接下来，以自下而上的方法引入结合两种或多种学习方法的流行模型。最流行的 NER 算法在最近抓取的澳大利亚 2024 年选举数据集上进行了比较。不同参数的影响，例如...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 71,
+    "cited_by_count": 78,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（80/7421）",
     "status": "已索引出版/会议记录",
@@ -11299,11 +11730,13 @@
     "paper_url": "https://doi.org/10.18653/V1/2025.NAACL-LONG.514",
     "pdf_url": "https://aclanthology.org/2025.naacl-long.514.pdf",
     "source_url": "https://dblp.org/rec/conf/naacl/RangaMCC25",
-    "abstract_en": "Sriram Ranga, Rui Mao, Erik Cambria, Anupam Chattopadhyay. Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers). 2025.",
+    "abstract_en": "Large language models (LLMs) have replaced the metaphorical monkeys in the \"infinite monkeys\" thought experiment with machines that mirror human writing.With LLMs being used to generate content at an unprecedented scale, concerns over their misuse and the saturation of the content space with artificially generated material are growing.We foresee a point in the future where a vast majority of all the possible text in a given language would have already been generated, leading to a \"Plagiarism Singularity\".In this paper, we provide predictions on how far we are from this singularity in the form of an estimate of the volume of content that needs to be generated to reach this singularity.We use an LLM to calculate the probability distribution of sentences in the English language collected from a large dataset.We then estimate the minimum number of sentences to be generated to cover different percentiles of the probability mass of the set of all sentences, assuming they follow the calculated distribution, by treating the problem as an instance of the coupon collector's problem.We find that breaching the standard 20% plagiarism limit would only need around 10 30 sentences to be generated, which we estimate to happen in approximately 40 years from now.",
     "abstract_zh": "Sriram Ranga、Rui Mao、Erik Cambria、Anupam Chattopadhyay。计算语言学协会美洲国家分会 2025 年会议论文集：人类语言技术（第一卷：长论文）。 2025 年。",
     "abstract_source": "openalex_verified",
     "cited_by_count": 4,
-    "topics": [],
+    "topics": [
+      "多模态与大语言模型"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（80/7421）",
     "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
@@ -11427,7 +11860,7 @@
     "source_url": "https://dblp.org/rec/journals/inffus/WangMLCM25.html",
     "openalex_id": "https://openalex.org/W4406807125",
     "openalex_author_id": "",
-    "cited_by_count": 26,
+    "cited_by_count": 28,
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
@@ -11506,13 +11939,15 @@
     "doi": "10.48550/ARXIV.2505.17425",
     "dblp_key": "journals/corr/abs-2505-17425",
     "paper_url": "https://doi.org/10.48550/ARXIV.2505.17425",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2505.17425",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2505-17425",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Multimodal models like CLIP have gained significant attention due to their remarkable zero-shot performance across various tasks. However, studies have revealed that CLIP can inadvertently learn spurious associations between target variables and confounding factors. To address this, we introduce \\textsc{Locate-Then-Correct} (LTC), a contrastive framework that identifies spurious attention heads in Vision Transformers via mechanistic insights and mitigates them through targeted ablation. Furthermore, LTC identifies salient, task-relevant attention heads, enabling the integration of discriminative features through orthogonal projection to improve classification performance. We evaluate LTC on benchmarks with inherent background and gender biases, achieving over a $>50\\%$ gain in worst-group accuracy compared to non-training post-hoc baselines. Additionally, we visualize the representation of selected heads and find that the presented interpretation corroborates our contrastive mechanism for identifying both spurious and salient attention heads. Code available at https://github.com/wj210/CLIP_LTC.",
+    "abstract_zh": "像 CLIP 这样的多模态模型由于其在各种任务上的显著零样本性能而备受关注。然而，研究发现 CLIP 可能无意中学习到目标变量与混杂因素之间的虚假关联。为了解决这一问题，我们提出了 \\textsc{Locate-Then-Correct} (LTC) 框架，这是一种对比学习框架，通过机制性洞察识别视觉变换器中的虚假注意力头，并通过针对性消融进行缓解。此外，LTC 识别出显著的、与任务相关的注意力头，使通过正交投影整合判别特征以提高分类性能成为可能。我们在具有固有背景和性别偏差的基准上评估 LTC...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "多模态与大语言模型"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（80/7421）",
     "status": "预印本（arXiv/CoRR）",
     "source_kind": "dblp_sparql_verified",
@@ -11529,8 +11964,12 @@
     "source_record_ids": [
       "erik_cambria_735fa660f45db681"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_abc4ec64bc39"
+    ],
+    "code_urls": [
+      "https://github.com/wj210/CLIP_LTC"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -11546,7 +11985,7 @@
     "primary_categories_by_scholar": [
       "Erik Cambria：自然语言处理、多模态学习与通用方法"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_nlp_ai",
     "primary_category": "自然语言处理、多模态学习与通用方法"
@@ -11900,7 +12339,7 @@
     "abstract_en": "Aspect-based sentiment analysis (ABSA) performs fine-grained analysis on text to determine a specific aspect category and a sentiment polarity. Recently, machine learning models have played a key role in ABSA tasks. In particular, transformer-based pre-trained models have achieved promising results in natural language processing tasks. Therefore, we propose a permutation based XLNet fine-tuning model for aspect category detection and sentiment polarity detection. Our model learns bidirectional contexts via positional encoding and factorization order. We evaluate the proposed permutation language model on three ABSA datasets, namely, SentiHood, SemEval 2015, and SemEval 2016. Specifically, we studied the ABSA tasks in a constrained system with a multi-class environment. Our result indicates that the proposed permutation language model achieves a better result.",
     "abstract_zh": "基于方面的情感分析 (ABSA) 对文本执行细粒度分析，以确定特定方面类别和情感极性。最近，机器学习模型在 ABSA 任务中发挥了关键作用。特别是，基于 Transformer 的预训练模型在自然语言处理任务中取得了可喜的结果。因此，我们提出了一种基于排列的 XLNet 微调模型，用于方面类别检测和情感极性检测。我们的模型通过位置编码和分解顺序来学习双向上下文。我们在三个 ABSA 数据集（即 SentiHood、SemEval 2015 和 SemEval 2016）上评估了所提出的排列语言模型。具体来说，我们研究了约束系统中的 ABSA 任务...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "topics": [
       "情感理解"
     ],
@@ -11968,7 +12407,7 @@
     "abstract_en": "Refusal is a key safety behavior in aligned language models, yet the internal mechanisms driving refusals remain opaque.In this work, we conduct a mechanistic study of refusal in instruction-tuned LLMs using sparse autoencoders to identify latent features that causally mediate refusal behaviors.We apply our method to two open-source chat models and intervene on refusal-related features to assess their influence on generation, validating their behavioral impact across multiple harmful datasets.This enables a fine-grained inspection of how refusal manifests at the activation level and addresses key research questions such as investigating upstream-downstream latent relationship and understanding the mechanisms of adversarial jailbreaking techniques.We also establish the usefulness of refusal features in enhancing generalization for linear probes to outof-distribution adversarial samples in classification tasks.We open source our code in https: //github.com/SenticNet/Refusal-SAE.",
     "abstract_zh": "拒绝是对齐语言模型中的关键安全行为，但驱动拒绝的内部机制仍然不透明。在这项工作中，我们使用稀疏自动编码器对指令调整的 LLM 中的拒绝进行机制研究，以识别因果性介导拒绝行为的潜在特征。我们将我们的方法应用于两个开源聊天模型，并对与拒绝相关的特征进行干预，以评估它们对生成的影响，验证它们对多种有害行为的影响。这使得能够对激活级别的拒绝如何表现进行细粒度的检查，并解决关键的研究问题，例如调查上下游潜在关系和了解对抗性越狱技术的机制......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 29,
+    "cited_by_count": 33,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -12168,7 +12607,7 @@
     "abstract_en": "Multimodal aspect-based sentiment classification (MASC) is an emerging task due to an increase in user-generated multimodal content on social platforms, aimed at predicting sentiment polarity toward specific aspect targets (i.e., entities or attributes explicitly mentioned in text-image pairs). Despite extensive efforts and significant achievements in existing MASC, substantial gaps remain in understanding fine-grained visual content and the cognitive rationales derived from semantic content and impressions (cognitive interpretations of emotions evoked by image content). In this study, we present Chimera: acognitive and aesthetic sentiment causality understanding framework to derive fine-grained holistic features of aspects and infer the fundamental drivers of sentiment expression from both semantic perspectives and affective-cognitive resonance (the synergistic effect between emotional responses and cognitive interpretations). The framework aligns visual patches with words, extracts coarse and fine-grained visual features, translates them into textual descriptions, and uses LLM-generated sentimental causes and impressions to boost sensitivity to affective cues. Experiments on MASC datasets show the model's effectiveness and greater flexibility compared to LLMs like GPT-4o. We have publicly released the complete implementation and dataset athttps://github.com/Xillv/Chimera",
     "abstract_zh": "由于社交平台上用户生成的多模态内容的增加，基于多模态方面的情感分类（MASC）是一项新兴任务，旨在预测针对特定方面目标（即文本图像对中明确提到的实体或属性）的情感极性。尽管现有的 MASC 做出了广泛的努力并取得了重大成就，但在理解细粒度的视觉内容以及源自语义内容和印象的认知原理（对图像内容引发的情感的认知解释）方面仍然存在巨大差距。在这项研究中，我们提出了 Chimera：认知和审美情感因果关系理解框架，以推导方面的细粒度整体特征并推断未来...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 82,
+    "cited_by_count": 85,
     "topics": [
       "情感大模型",
       "情感理解",
@@ -12359,11 +12798,11 @@
     "doi": "10.48550/ARXIV.2508.12072",
     "dblp_key": "journals/corr/abs-2508-12072",
     "paper_url": "https://doi.org/10.48550/ARXIV.2508.12072",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2508.12072",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2508-12072",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Despite extensive safety-tuning, large language models (LLMs) remain vulnerable to jailbreak attacks via adversarially crafted instructions, reflecting a persistent trade-off between safety and task performance. In this work, we propose Intent-FT, a simple and lightweight fine-tuning approach that explicitly trains LLMs to infer the underlying intent of an instruction before responding. By fine-tuning on a targeted set of adversarial instructions, Intent-FT enables LLMs to generalize intent deduction to unseen attacks, thereby substantially improving their robustness. We comprehensively evaluate both parametric and non-parametric attacks across open-source and proprietary models, considering harmfulness from attacks, utility, over-refusal, and impact against white-box threats. Empirically, Intent-FT consistently mitigates all evaluated attack categories, with no single attack exceeding a 50\\% success rate -- whereas existing defenses remain only partially effective. Importantly, our method preserves the model's general capabilities and reduces excessive refusals on benign instructions containing superficially harmful keywords. Furthermore, models trained with Intent-FT accurately identify hidden harmful intent in adversarial attacks, and these learned intentions can be effectively transferred to enhance vanilla model defenses. We publicly release our code at https://github.com/wj210/Intent_Jailbreak.",
+    "abstract_zh": "尽管经过广泛的安全调优，大型语言模型（LLM）仍然容易受到通过对抗性设计的指令进行的越狱攻击，这反映了安全性与任务性能之间持续存在的权衡。在本研究中，我们提出了Intent-FT，一种简单轻量的微调方法，明确训练LLM在响应之前推断指令的潜在意图。通过在针对性的一组对抗性指令上进行微调，Intent-FT使LLM能够将意图推断推广到未见过的攻击中，从而显著提高其鲁棒性。我们在开源和专有模型上全面评估了参数化和非参数化攻击，考虑了攻击带来的有害性、实用性、过度拒绝等因素…",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [
       "多模态与大语言模型"
@@ -12384,8 +12823,12 @@
     "source_record_ids": [
       "erik_cambria_9dc1a6d4928ed9c2"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_91e4b0c690bb"
+    ],
+    "code_urls": [
+      "https://github.com/wj210/Intent_Jailbreak"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -12403,7 +12846,7 @@
     "primary_categories_by_scholar": [
       "Erik Cambria：自然语言处理、多模态学习与通用方法"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_nlp_ai",
     "primary_category": "自然语言处理、多模态学习与通用方法"
@@ -12488,7 +12931,7 @@
     "abstract_en": "The advent of text-to-video generation models has revolutionized content creation as it produces high-quality videos from textual prompts. However, concerns regarding inherent biases in such models have prompted scrutiny, particularly regarding gender representation. Our study investigates the presence of gender bias in OpenAI’s Sora, a state-of-the-art text-to-video generation model. We uncover significant evidence of bias by analyzing the generated videos from a diverse set of gender-neutral and stereotypical prompts. The results indicate that Sora disproportionately associates specific genders with stereotypical behaviors and professions, which reflects societal prejudices embedded in its training data.",
     "abstract_zh": "文本到视频生成模型的出现彻底改变了内容创建，因为它可以根据文本提示生成高质量的视频。然而，对此类模型固有偏见的担忧引发了审查，特别是在性别代表性方面。我们的研究调查了 OpenAI 的 Sora（一种最先进的文本到视频生成模型）中是否存在性别偏见。我们通过分析根据不同的中性和刻板提示生成的视频，发现了偏见的重要证据。结果表明，Sora 不成比例地将特定性别与刻板行为和职业联系起来，这反映了其训练数据中嵌入的社会偏见。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 20,
+    "cited_by_count": 21,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（54/4934）",
     "status": "已索引出版/会议记录",
@@ -12559,13 +13002,15 @@
     "doi": "10.48550/ARXIV.2509.09154",
     "dblp_key": "journals/corr/abs-2509-09154",
     "paper_url": "https://doi.org/10.48550/ARXIV.2509.09154",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2509.09154",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2509-09154",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Recent advances in agentic AI have led to systems capable of autonomous task execution and language-based reasoning, yet their spatial reasoning abilities remain limited and underexplored, largely constrained to symbolic and sequential processing. In contrast, human spatial intelligence, rooted in integrated multisensory perception, spatial memory, and cognitive maps, enables flexible, context-aware decision-making in unstructured environments. Therefore, bridging this gap is critical for advancing Agentic Spatial Intelligence toward better interaction with the physical 3D world. To this end, we first start from scrutinizing the spatial neural models as studied in computational neuroscience, and accordingly introduce a novel computational framework grounded in neuroscience principles. This framework maps core biological functions to six essential computation modules: bio-inspired multimodal sensing, multi-sensory integration, egocentric-allocentric conversion, an artificial cognitive map, spatial memory, and spatial reasoning. Together, these modules form a perspective landscape for agentic spatial reasoning capability across both virtual and physical environments. On top, we conduct a framework-guided analysis of recent methods, evaluating their relevance to each module and identifying critical gaps that hinder the development of more neuroscience-grounded spatial reasoning modules. We further examine emerging benchmarks and datasets and explore potential application domains ranging from virtual to embodied systems, such as robotics. Finally, we outline potential research directions, emphasizing the promising roadmap that can generalize spatial reasoning across dynamic or unstructured environments. We hope this work will benefit the research community with a neuroscience-grounded perspective and a structured pathway. Our project page can be found at Github.",
+    "abstract_zh": "近来在自主型人工智能方面的进展已经产生了能够自主执行任务和基于语言推理的系统，但它们的空间推理能力仍然有限且未被充分探索，在很大程度上仅限于符号和顺序处理。相比之下，人类的空间智能根植于综合的多感官感知、空间记忆和认知地图，使其能够在非结构化环境中进行灵活、情境感知的决策。因此，弥合这一差距对于推进自主型空间智能，以更好地与物理三维世界互动至关重要。为此，我们首先从审视计算神经科学中研究的空间神经模型开始，并据此引入一种新颖的计算模...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "多模态与大语言模型"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（80/7421）",
     "status": "预印本（arXiv/CoRR）",
     "source_kind": "dblp_sparql_verified",
@@ -12627,7 +13072,7 @@
     "abstract_en": "The utilization of large language models (LLMs) in the Healthcare domain has generated both excitement and concern due to their ability to effectively respond to freetext queries with certain professional knowledge. This survey outlines the capabilities of the currently developed LLMs for Healthcare and explicates their development process, with the aim of providing an overview of the development roadmap from traditional Pretrained Language Models (PLMs) to LLMs. Specifically, we first explore the potential of LLMs to enhance the efficiency and effectiveness of various Healthcare applications highlighting both the strengths and limitations. Secondly, we conduct a comparison between the previous PLMs and the latest LLMs, as well as comparing various LLMs with each other. Then we summarize related Healthcare training data, training methods, optimization strategies, and usage. Finally, the unique concerns associated with deploying LLMs in Healthcare settings are investigated, particularly regarding fairness, accountability, transparency and ethics. Our survey provide a comprehensive investigation from perspectives of both computer science and Healthcare specialty. Besides the discussion about Healthcare concerns, we supports the computer science community by compiling a collection of open source resources, such as accessible datasets, the latest methodologies, code implementations, and evaluation benchmarks in the Github. Summarily, we contend that a significant paradigm shift is underway, transitioning from PLMs to LLMs. This shift encompasses a move from discriminative AI approaches to generative AI approaches, as well as a shift from model-centered methodologies to data-centered methodologies. Also, we determine that the biggest obstacle of using LLMs in Healthcare are fairness, accountability, transparency and ethics.",
     "abstract_zh": "大型语言模型 (LLM) 在医疗保健领域的使用既令人兴奋又令人担忧，因为它们能够有效地响应具有一定专业知识的自由文本查询。本次调查概述了当前开发的医疗保健大语言模型的能力，并阐述了其开发流程，旨在概述从传统预训练语言模型（PLM）到大语言模型的发展路线图。具体来说，我们首先探讨大语言模型在提高各种医疗保健应用程序的效率和有效性方面的潜力，强调其优点和局限性。其次，我们对以前的PLM和最新的LLM进行比较，以及比较...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 254,
+    "cited_by_count": 261,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（80/7421）",
     "status": "已索引出版/会议记录",
@@ -12872,7 +13317,7 @@
     "abstract_en": "Enriching sentences with qualitative knowledge is crucial for enhancing sentiment prediction and making the most of the available labelled data for training models. This is particularly important in domains like the financial one, where texts are usually brief and contain much-implied information. In this article, we introduce FLEX (Financial Language Enhancement with Guided LLM Execution), an automated system capable of retrieving information from a Large Language Model (LLM) to enrich financial sentences, making them more knowledge-dense and explicit. FLEX generates multiple potentially enhanced sentences and uses a new logic to determine the most suitable one. To mitigate hallucinations in LLMs, we developed a new algorithm to select the most appropriate sentences. This approach ensures the original meaning is preserved, reduces excessive syntactic similarity between versions, and maintains the lowest possible perplexity. These enhanced sentences are more interpretable and directly useful for downstream tasks like financial sentiment analysis (FSA). Compared to state-of-the-art methods, FLEX shows improvements in the accuracy of processing FSA tasks.",
     "abstract_zh": "用定性知识丰富句子对于增强情感预测和充分利用可用的标记数据进行训练模型至关重要。这在金融领域尤其重要，因为这些领域的文本通常很简短并且包含很多隐含的信息。在本文中，我们介绍 FLEX（带有引导 LLM 执行的金融语言增强），这是一个自动化系统，能够从大型语言模型 (LLM) 中检索信息以丰富金融句子，使它们更加知识密集和明确。 FLEX 生成多个可能增强的句子，并使用一种新的逻辑来确定最合适的一个。为了减轻大语言模型的幻觉，我们开发了一种新算法来选择......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "topics": [
       "情感大模型",
       "情感理解",
@@ -12939,9 +13384,9 @@
     "pdf_url": "",
     "source_url": "https://dblp.org/rec/journals/expert/DuZMXC25",
     "abstract_en": "Financial sentiment analysis (FSA) has seen substantial advancements with the use of large language models (LLMs). Previous research highlighted the effectiveness of retrieval-augmented generation (RAG) and multiagent LLMs for FSA as these approaches alleviate the problems of hallucination, a lack of factual knowledge, and limited complex problem-solving capability. Despite this, the interplay and potential synergies between these two methods remain largely unexplored. This study presents a notable leap forward by introducing a retrieval-augmented multiagent system (RAMAS) to enhance LLM-based FSA performance. An RAMAS is specifically designed to deepen understanding of the critical factors that are inherent in FSA and mimic human-like consensus-making processes by adaptively learning from semantically similar few-shot samples and engaging in conversations among the generator, discriminator, and arbitrator agents. Our evaluation of RAMASs demonstrates improved accuracy and F1-score across multiple established FSA benchmark datasets.",
-    "abstract_zh": "",
+    "abstract_zh": "金融情绪分析（FSA）在使用大型语言模型（LLM）方面取得了显著进展。以往的研究强调了检索增强生成（RAG）和多智能体LLM在FSA中的有效性，因为这些方法缓解了幻觉问题、事实知识缺乏以及复杂问题解决能力有限的问题。尽管如此，这两种方法之间的相互作用和潜在协同作用仍 largely 未被探索。本研究通过引入检索增强多智能体系统（RAMAS）来提高基于LLM的FSA性能，展示了显著的进步。RAMAS专门设计用于加深对FSA中固有关键因素的理解，并模拟类似人类的行为...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 20,
+    "cited_by_count": 22,
     "topics": [
       "情感大模型",
       "情感理解",
@@ -13136,9 +13581,9 @@
     "paper_url": "https://doi.org/10.1016/J.INFFUS.2024.102726",
     "pdf_url": "https://arxiv.org/pdf/2407.17487",
     "source_url": "https://dblp.org/rec/journals/inffus/OngMSFCSM25",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Sustainability commonly refers to entities, such as individuals, companies, and institutions, having a non-detrimental (or even positive) impact on the environment, society, and the economy. With sustainability becoming a synonym of acceptable and legitimate behaviour, it is being increasingly demanded and regulated. Several frameworks and standards have been proposed to measure the sustainability impact of corporations, including United Nations' sustainable development goals and the recently introduced global sustainability reporting framework, amongst others. However, the concept of corporate sustainability is complex due to the diverse and intricate nature of firm operations (i.e. geography, size, business activities, interlinks with other stakeholders). As a result, corporate sustainability assessments are plagued by subjectivity both within data that reflect corporate sustainability efforts (i.e. corporate sustainability disclosures) and the analysts evaluating them. This subjectivity can be distilled into distinct challenges, such as incompleteness, ambiguity, unreliability and sophistication on the data dimension, as well as limited resources and potential bias on the analyst dimension. Put together, subjectivity hinders effective cost attribution to entities non-compliant with prevailing sustainability expectations, potentially rendering sustainability efforts and its associated regulations futile. To this end, we argue that Explainable Natural Language Processing (XNLP) can significantly enhance corporate sustainability analysis. Specifically, linguistic understanding algorithms (lexical, semantic, syntactic), integrated with XAI capabilities (interpretability, explainability, faithfulness), can bridge gaps in analyst resources and mitigate subjectivity problems within data.",
+    "abstract_zh": "可持续性通常是指个体、公司和机构等实体对环境、社会和经济产生无害（甚至积极）影响的能力。随着可持续性成为可接受和合法行为的同义词，它正被越来越多地要求和规范。已经提出了若干框架和标准来衡量企业的可持续性影响，包括联合国的可持续发展目标以及最近推出的全球可持续性报告框架等。然而，由于企业运营的多样性和复杂性（例如地理位置、规模、业务活动、与其他实体的关联等），企业可持续性的概念本身是复杂的。",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 56,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（80/7421）",
@@ -13265,7 +13710,7 @@
     "abstract_en": "Named entity recognition (NER) is a fundamental task in numerous downstream applications. Recently, researchers have employed pre-trained language models (PLMs) and large language models (LLMs) to address this task. However, fully leveraging the capabilities of PLMs and LLMs with minimal human effort remains challenging. In this article, we propose GPT4NER, a method that prompts LLMs to resolve the few-shot NER task. GPT4NER constructs effective prompts using three key components: entity definition, few-shot examples, and chain-of-thought. By prompting LLMs with these effective prompts, GPT4NER transforms few-shot NER, traditionally considered as a sequence labeling problem, into a sequence-generation problem. We conduct experiments on two benchmark datasets, CoNLL2003 and OntoNotes5.0, and compare the performance of GPT4NER to representative state-of-the-art models in both few-shot and fully supervised settings. Experimental results demonstrate that GPT4NER achieves an F 1 score of 83.15% on CoNLL2003 and 70.37% on OntoNotes5.0, significantly outperforming few-shot baselines by an average margin of 7 points. Compared to fully supervised baselines, GPT4NER achieves 87.9% of its best performance on CoNLL2003 and 76.4% of its best performance on OntoNotes5.0. We also utilize a relaxed-match metric for evaluation and report performance in the sub-task of named entity extraction (NEE), and experiments demonstrate their usefulness to help better understand model behaviors in the NER task.",
     "abstract_zh": "命名实体识别 (NER) 是众多下游应用程序中的一项基本任务。最近，研究人员采用预训练语言模型（PLM）和大型语言模型（LLM）来解决这项任务。然而，以最少的人力充分利用 PLM 和 LLM 的功能仍然具有挑战性。在本文中，我们提出了 GPT4NER，一种提示 LLM 解决少样本 NER 任务的方法。 GPT4NER 使用三个关键组件构建有效的提示：实体定义、少量示例和思路。通过用这些有效的提示来提示大语言模型，GPT4NER 将传统上被视为序列标记问题的小样本 NER 转化为序列生成问题。我们对两个...进行了实验",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5100752356）",
     "status": "已索引出版记录",
@@ -13517,7 +13962,7 @@
     "abstract_en": "Sustainability reports are key for evaluating companies' environmental, social and governance (ESG) performance.To analyze these reports, NLP approaches can efficiently extract ESG insights at scale.However, even the most advanced NLP methods lack robustness against ESG content that is greenwashed -i.e.sustainability claims that are misleading, exaggerated, and fabricated.Accordingly, existing NLP approaches often extract insights that reflect misleading or exaggerated sustainability claims rather than objective ESG performance.To tackle this issue, we introduce A3CG -Aspect-Action Analysis with Cross-Category Generalization, as a novel dataset to improve the robustness of ESG analysis amid the prevalence of greenwashing.By explicitly linking sustainability aspects with their associated actions, A3CG facilitates a more fine-grained and transparent evaluation of sustainability claims, ensuring that insights are grounded in verifiable actions rather than vague or misleading rhetoric.Additionally, A3CG emphasizes cross-category generalization.This ensures robust model performance in aspectaction analysis even when companies change their reports to selectively favor certain sustainability areas.Through experiments on A3CG, we analyze state-of-the-art supervised models and LLMs, uncovering their limitations and outlining key directions for future research.",
     "abstract_zh": "可持续发展报告是评估公司环境、社会和治理 (ESG) 绩效的关键。为了分析这些报告，NLP 方法可以有效地大规模提取 ESG 见解。然而，即使是最先进的 NLP 方法也缺乏针对被粉饰的 ESG 内容（即误导性、夸大和捏造的可持续发展声明）的鲁棒性。因此，现有的 NLP 方法通常提取反映误导性或夸大可持续发展声明的见解，而不是客观的 ESG 绩效。为了解决这个问题，我们引入了 A3CG -Aspect-Action Analysis with Cross-Category Generalization，作为一个新颖的数据集，以提高 ESG 分析在洗绿盛行的情况下的稳健性。通过明确链接...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 33,
+    "cited_by_count": 38,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（80/7421）",
     "status": "已索引出版/会议记录",
@@ -13772,7 +14217,7 @@
     "abstract_en": "Sentiment analysis has emerged as a prominent research domain within the realm of natural language processing, garnering increasing attention and a growing body of literature. While numerous literature reviews have examined sentiment analysis techniques, methods, topics and applications, there remains a gap in the literature concerning thematic trends and research methodologies in sentiment analysis, particularly in the context of Chinese text. This study addresses this gap by presenting a comprehensive survey dedicated to the progression of research subjects, methods and trends in sentiment analysis of Chinese text. Employing a framework that combines keyword co-occurrence analysis with a sophisticated community detection algorithm, this survey offers a novel perspective on the landscape of Chinese sentiment analysis research. By tracing the interplay between research methodologies and emerging topics over the past two decades, our study not only facilitates a comparative analysis of their correlations but also illuminates evolving patterns, identifying significant hotspots and trends over time for Chinese language text analysis. This invaluable insight provides a roadmap for researchers seeking to navigate the intricate terrain of sentiment analysis within the context of Chinese language. Moreover, this paper extends beyond the academic realm, offering practical insights into sentiment analysis methodologies and themes while pinpointing avenues for future exploration, technical limitations, and directions for sentiment analysis of Chinese text.",
     "abstract_zh": "情感分析已成为自然语言处理领域的一个重要研究领域，吸引了越来越多的关注和越来越多的文献。尽管大量文献综述已经研究了情感分析技术、方法、主题和应用，但关于情感分析的主题趋势和研究方法的文献仍然存在空白，特别是在中文文本的背景下。本研究通过提出一项全面的调查来弥补这一差距，该调查致力于研究中文文本情感分析的主题、方法和趋势的进展。采用将关键字共现分析与复杂的社区检测算法相结合的框架，这...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 69,
+    "cited_by_count": 70,
     "topics": [
       "情感理解"
     ],
@@ -14508,7 +14953,7 @@
     "abstract_en": "Remote sensing image captioning (RSIC) is an important task in environmental monitoring and disaster assessment. However, existing methods are constrained by redundant feature interference, insufficient multi-scale feature integration, and cross-modal semantic gaps, leading to limited performance in scenarios requiring fine-grained descriptions and semantic integrity, such as disaster assessment and emergency response. In this letter, we propose a Cross-Modal Semantic Alignment Model for Remote Sensing Image Captioning (CSA-RSIC), addressing these challenges with three innovations. First, we designed an Adaptive Feature Selection Module (AFSM) that generates channel weights through dual pooling. The AFSM dynamically weights the most informative features at each scale to improve caption accuracy. Second, we propose a Cross-Scale Feature Aggregation Module (CFAM) that constructs a hierarchical feature pyramid by aligning multi-scale resolutions and performs attention-guided fusion with enhanced weighting via AFSM, ensuring the effective integration of fine-grained and global semantic information. Finally, a novel loss function that combines contrastive learning and consistency loss is proposed to enhance the semantic alignment between visual and textual features. Experiments on three datasets show the advancement of CSA-RSIC over strong baselines, indicating its effectiveness in enhancing both semantic completeness and accuracy.",
     "abstract_zh": "遥感图像字幕（RSIC）是环境监测和灾害评估中的一项重要任务。然而，现有方法受到冗余特征干扰、多尺度特征集成不足和跨模态语义间隙的限制，导致在需要细粒度描述和语义完整性的场景（例如灾害评估和应急响应）中性能有限。在这封信中，我们提出了一种用于遥感图像描述的跨模态语义对齐模型（CSA-RSIC），通过三项创新来应对这些挑战。首先，我们设计了一个自适应特征选择模块（AFSM），它通过双池化生成通道权重。 AFSM 动态权重最多的信息. ..",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 9,
+    "cited_by_count": 10,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -14750,7 +15195,7 @@
     "title_en": "MAPS: A Multi-Agent Framework Based on Big Seven Personality and Socratic Guidance for Multimodal Scientific Problem Solving",
     "title_zh": "MAPS：基于大七人格和苏格拉底指导的多模式科学问题解决的多智能体框架",
     "year": 2025,
-    "venue": "CoRR",
+    "venue": "AAAI Publications (The Association for the Advancement of Artificial Intelligence (AAAI))",
     "authors": [
       "Qika Lin",
       "Jian Zhang",
@@ -14776,7 +15221,7 @@
       "强化学习与决策优化"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（80/7421）",
-    "status": "预印本（arXiv/CoRR）",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
     "record_id": "erik_cambria_bbd86ce3b8825120",
     "global_record_id": "bbd86ce3b8825120",
@@ -14833,11 +15278,11 @@
     "doi": "10.48550/ARXIV.2503.16874",
     "dblp_key": "journals/corr/abs-2503-16874",
     "paper_url": "https://doi.org/10.48550/ARXIV.2503.16874",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2503.16874",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2503-16874",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Large language models (LLMs) typically operate in a question-answering paradigm, where the quality of the input prompt critically affects the response. Automated Prompt Optimization (APO) aims to overcome the cognitive biases of manually crafted prompts and explore a broader prompt design space. However, existing APO methods often suffer from rigid template structures and inefficient exploration in the prompt space. To this end, we propose a Multi-Agent Adaptive Reasoning with Socratic guidance framework (MARS) for APO. MARS consists of five complementary agents and formulates the optimization process as a Partially Observable Markov Decision Process (POMDP), enabling adaptive prompt refinement through explicit state modeling and interactive feedback. Specifically, a Planner agent generates flexible optimization trajectories, a Teacher-Critic-Student triad engages in Socratic-style dialogue to iteratively optimize the prompt based on pseudo-gradient signals in the text space, and a Target agent executes the prompt in downstream tasks to provide performance feedback. MARS integrates reasoning, feedback, and state transition into a unified hidden-state evolution process, improving both the effectiveness and interpretability of optimization. Extensive experiments on multiple datasets demonstrate that MARS outperforms existing APO methods in terms of optimization performance, search efficiency, and interpretability.",
+    "abstract_zh": "大型语言模型（LLMs）通常以问答范式运行，其中输入提示的质量会直接影响响应。自动提示优化（APO）旨在克服手动制作提示的认知偏差，并探索更广泛的提示设计空间。然而，现有的APO方法通常存在模板结构僵硬和提示空间探索效率低的问题。为此，我们提出了一个带有苏格拉底指导的多智能体自适应推理框架（MARS）用于APO。MARS由五个互补的智能体构成，并将优化过程表述为部分可观测马尔可夫决策过程（POMDP），通过显式的状态建模和交互式...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [
       "强化学习与决策优化"
@@ -14903,7 +15348,7 @@
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 22,
+    "cited_by_count": 23,
     "topics": [
       "情感理解",
       "多模态与大语言模型"
@@ -15013,7 +15458,7 @@
     "openalex_author_id": "https://openalex.org/A5058509635",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 71,
+    "cited_by_count": 80,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -15052,7 +15497,8 @@
       "erik_cambria",
       "bin_liu_casia",
       "xiaojiang_peng",
-      "zebang_cheng"
+      "zebang_cheng",
+      "zhi_qi_cheng"
     ],
     "scholar_names": [
       "连政",
@@ -15065,7 +15511,8 @@
       "Erik Cambria",
       "刘斌",
       "彭小江",
-      "程泽邦"
+      "程泽邦",
+      "Zhi-Qi Cheng"
     ],
     "source_record_ids": [
       "zheng_lian_83373cb06f4d",
@@ -15241,6 +15688,21 @@
         ],
         "confidence": "medium",
         "note": ""
+      },
+      "zhi_qi_cheng": {
+        "category_id": "emotion_benchmark",
+        "label": "情感数据集、基准与评测",
+        "scholar_name": "Zhi-Qi Cheng",
+        "secondary_tags": [
+          "情感智能评测",
+          "多模态情感理解",
+          "情感计算与LLM",
+          "多模态情感识别",
+          "情感理解",
+          "情感大模型"
+        ],
+        "confidence": "medium",
+        "note": ""
       }
     },
     "global_record_id": "ecfe66c6cbdfb069",
@@ -15255,7 +15717,8 @@
       "Erik Cambria：情感大模型、知识推理与评测基准",
       "刘斌：通用预训练大模型、视听生成与基础方法",
       "彭小江：通用预训练大模型、视听生成与基础方法",
-      "程泽邦：通用预训练大模型、视听生成与基础方法"
+      "程泽邦：通用预训练大模型、视听生成与基础方法",
+      "Zhi-Qi Cheng：情感数据集、基准与评测"
     ],
     "dblp_key": "journals/corr/abs-2504-19423",
     "pdf_url": "https://doi.org/10.1145/3746027.3762007",
@@ -15288,7 +15751,7 @@
     "abstract_en": "Scientific discovery plays a pivotal role in advancing human society, and recent progress in large language models (LLMs) suggests their potential to accelerate this process. However, it remains unclear whether LLMs can autonomously generate novel and valid hypotheses in chemistry. In this work, we investigate whether LLMs can discover high-quality chemistry hypotheses given only a research background-comprising a question and/or a survey-without restriction on the domain of the question. We begin with the observation that hypothesis discovery is a seemingly intractable task. To address this, we propose a formal mathematical decomposition grounded in a fundamental assumption: that most chemistry hypotheses can be composed from a research background and a set of inspirations. This decomposition leads to three practical subtasks-retrieving inspirations, composing hypotheses with inspirations, and ranking hypotheses - which together constitute a sufficient set of subtasks for the overall scientific discovery task. We further develop an agentic LLM framework, MOOSE-Chem, that is a direct implementation of this mathematical decomposition. To evaluate this framework, we construct a benchmark of 51 high-impact chemistry papers published and online after January 2024, each manually annotated by PhD chemists with background, inspirations, and hypothesis. The framework is able to rediscover many hypotheses with high similarity to the groundtruth, successfully capturing the core innovations-while ensuring no data contamination since it uses an LLM with knowledge cutoff date prior to 2024. Finally, based on LLM's surprisingly high accuracy on inspiration retrieval, a task with inherently out-of-distribution nature, we propose a bold assumption: that LLMs may already encode latent scientific knowledge associations not yet recognized by humans.",
     "abstract_zh": "科学发现在人类社会的进步中发挥着关键作用，大型语言模型（LLM）的最新进展表明它们有加速这一进程的潜力。然而，目前尚不清楚大语言模型是否可以自主地产生新颖且有效的化学假设。在这项工作中，我们研究大语言模型是否可以在仅给出研究背景（包括问题和/或调查）的情况下发现高质量的化学假设，而不受问题领域的限制。我们首先观察到假设发现是一项看似棘手的任务。为了解决这个问题，我们提出了一种基于基本假设的正式数学分解：大多数化学假设可以由研究基础组成......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 85,
+    "cited_by_count": 128,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -15366,12 +15829,12 @@
     "doi": "10.52202/085713-2979",
     "dblp_key": "conf/nips/YangLGLLXBOCZ25",
     "paper_url": "https://doi.org/10.52202/085713-2979",
-    "pdf_url": "",
+    "pdf_url": "https://doi.org/10.52202/085713-2979",
     "source_url": "https://dblp.org/rec/conf/nips/YangLGLLXBOCZ25",
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 0,
+    "cited_by_count": 2,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -15436,13 +15899,16 @@
     "doi": "10.48550/ARXIV.2505.17873",
     "dblp_key": "journals/corr/abs-2505-17873",
     "paper_url": "https://doi.org/10.48550/ARXIV.2505.17873",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2505.17873",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2505-17873",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Hypothesis ranking is vital for automated scientific discovery, especially in cost-intensive, throughput-limited natural science domains. Current methods focus on pre-experiment ranking, relying solely on language model reasoning without empirical feedback. We introduce experiment-guided ranking, which prioritizes hypotheses based on feedback from prior tests. Due to the impracticality of real experiments, we propose a simulator grounded in domain-specific concepts that models hypothesis performance as a function of similarity to a hidden ground truth, perturbed by noise. Validated against 124 hypotheses with experimentally reported outcomes, the simulator approximates real results with consistent trend alignment. Although deviations exist, they mimic wet-lab noise, promoting more robust ranking strategies. We frame experiment-guided ranking as a sequential decision-making problem and propose an in-context reinforcement learning (ICRL) framework. Our LLM-based policy decomposes hypotheses into functional elements, clusters them by mechanistic roles, and prioritizes recombinations based on feedback. Experiments show our approach significantly outperforms pre-experiment baselines and strong ablations. Our toolkit, comprising the simulator and ICRL framework, enables systematic research on experiment-guided ranking, with the policy serving as a strong proof of concept.",
+    "abstract_zh": "假设排序对于自动化科学发现至关重要，尤其是在成本高昂、通量有限的自然科学领域。当前方法侧重于实验前排序，仅依赖语言模型推理而不依赖实证反馈。我们引入了实验指导排序，它根据先前测试的反馈来优先排序假设。由于真实实验不可行，我们提出了一个基于特定领域概念的模拟器，该模拟器将假设的表现建模为与隐藏的真实结果相似性的函数，并受噪声干扰。在对124个有实验报告结果的假设进行验证后，该模拟器能够以一致的趋势模拟实际结果。尽管存在偏差，...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "多模态与大语言模型",
+      "强化学习与决策优化"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（80/7421）",
     "status": "预印本（arXiv/CoRR）",
     "source_kind": "dblp_sparql_verified",
@@ -15685,7 +16151,7 @@
     "abstract_en": "This paper presents Neural Memory Retriever (NMRet), a novel retrieval architecture that addresses the context length limitations of large language models through an integrated memory system. The architecture combines three key components: a stateful neural memory module for abstract longterm memory, a vector store for concrete contextual memory, and a reasoning compressor for managing intermediate context. Through a multi-step reasoning loop, NMRet orchestrates these components to enhance retrieval performance while mitigating context window growth. We evaluate the system on three diverse datasets (CoQA, ai-arxiv2, and TextVQA), demonstrating its effectiveness particularly in factual retrieval tasks. While the current implementation shows promising results, our analysis reveals opportunities for further optimization in handling conversational and multi-modal contexts. The work contributes a flexible framework for memory-augmented retrieval that can be adapted to various information retrieval scenarios.",
     "abstract_zh": "本文提出了神经记忆检索器（NMRet），这是一种新颖的检索架构，通过集成的记忆系统解决大型语言模型的上下文长度限制。该架构结合了三个关键组件：用于抽象长期记忆的状态神经记忆模块、用于具体上下文记忆的向量存储以及用于管理中间上下文的推理压缩器。通过多步骤推理循环，NMRet 协调这些组件以增强检索性能，同时减轻上下文窗口增长。我们在三个不同的数据集（CoQA、ai-arxiv2 和 TextVQA）上评估该系统，证明其有效性，特别是在事实检索任务中。虽然当前的实施表明......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（80/7421）",
     "status": "已索引出版/会议记录",
@@ -15748,7 +16214,7 @@
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 160,
+    "cited_by_count": 165,
     "topics": [
       "情感理解",
       "多模态与大语言模型"
@@ -15817,11 +16283,11 @@
     "doi": "10.48550/ARXIV.2508.12243",
     "dblp_key": "journals/corr/abs-2508-12243",
     "paper_url": "https://doi.org/10.48550/ARXIV.2508.12243",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2508.12243",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2508-12243",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Multilingual text embeddings are often assumed to encode meaning in a perspective-independent semantic space, yielding stable similarity judgments across tasks and languages. Our results show that this assumption does not hold in practice. We introduce SEA-BED, a large-scale benchmark covering 10 Southeast Asian (SEA) languages and diverse embedding tasks, designed to systematically examine how embedding performance varies across tasks, languages, and language-task combinations. Across extensive evaluations, we observe that no single model performs uniformly well across SEA languages; task difficulty differs markedly within languages, and success on one task does not reliably generalize to others. Language-task analyses further reveal highly non-uniform performance landscapes, where performance varies across different language-task combinations. These findings call for closer attention to performance measurements that provide an expansive view across languages and tasks to uncover inconsistencies in semantic representation. Based on these observations, we provide insights for future model development, including data, algorithmic, and architectural considerations.",
+    "abstract_zh": "多语言文本嵌入通常被认为在一个与视角无关的语义空间中编码意义，从而在不同任务和语言之间产生稳定的相似性判断。我们的结果表明，这一假设在实际中并不成立。我们提出了 SEA-BED，这是一个覆盖 10 种东南亚（SEA）语言和多样化嵌入任务的大规模基准，旨在系统地检查嵌入性能如何在任务、语言以及语言-任务组合之间变化。在广泛的评估中，我们观察到，没有单一模型能够在东南亚语言中均匀表现良好；各语言内部的任务难度差异显著，并且在某一任务上的成功不能可靠地推广到其他任务。语言-任务分析进一步揭示了高度...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（80/7421）",
@@ -15908,7 +16374,7 @@
     "abstract_en": "Recently, Large Language Models (LLMs) have dominated much of the artificial intelligence scene with their ability to process and generate natural languages. However, the majority of LLM research and development remains English-centric, leaving low-resource languages such as those in the Southeast Asian (SEA) region under-represented. To address this representation gap, we introduce Llama-SEA-LION-v3-8B-IT and Gemma-SEA-LION-v3-9B-IT, two cutting-edge multilingual LLMs designed for SEA languages. The SEA-LION family of LLMs supports 11 SEA languages, namely English, Chinese, Indonesian, Vietnamese, Malay, Thai, Burmese, Lao, Filipino, Tamil, and Khmer. Our work leverages large-scale multilingual continued pre-training with a comprehensive post-training regime involving multiple stages of instruction fine-tuning, alignment, and model merging. Evaluation results on multilingual benchmarks indicate that our models achieve state-of-the-art performance across LLMs supporting SEA languages. We open-source the models to benefit the wider SEA community.",
     "abstract_zh": "最近，大型语言模型（LLM）凭借其处理和生成自然语言的能力在人工智能领域占据主导地位。然而，大多数大语言模型研究和开发仍然以英语为中心，导致东南亚 (SEA) 地区等资源匮乏的语言的代表性不足。为了解决这一代表性差距，我们引入了 Llama-SEA-LION-v3-8B-IT 和 Gemma-SEA-LION-v3-9B-IT，这是两个专为 SEA 语言设计的尖端多语言大语言模型。 SEA-LION 大语言模型系列支持 11 种 SEA 语言，即英语、中文、印度尼西亚语、越南语、马来语、泰语、缅甸语、老挝语、菲律宾语、泰米尔语和高棉语。我们的工作利用大规模多语言持续预培训和全面的计划...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 60,
+    "cited_by_count": 62,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -16062,7 +16528,7 @@
     "abstract_en": "This study examines the capacity of Small Language Models (SLMs) for complex sentiment analysis tasks through a novel multi-layered prompting strategy. The approach guides model reasoning across four layers: lexical, contextual, pragmatic, and cultural. The SLMs are also prompted to generate structured rationales based on these layers. 6 SLMs from three model families (DeepSeek R1, LLaMA and Qwen) are evaluated on a curated dataset testing sentiment polarity, subjectivity, and irony detection. High-capacity LLM judges (Claude and GPT4o) evaluate the quality of the structured rationales generated by the baseline using a structured. Comparative analysis reveal mixed effectiveness of the multi-layered prompting approach: while certain models, such as the Qwen family, show improved performance and rank the highest in explanation quality, other SLM families demonstrate limited benefits or even degraded performance. Furthermore, while most Small Language Models (SLMs) underperform across sentiment tasks relative to traditional machine learning baselines, the Qwen family stands out, achieving comparable performance and notably higher irony detection rate (0.446 for Qwen 38 B compared to 0.277). These findings underscore the model-dependent nature of prompting strategies and highlight both the potential and current limitations of SLMs in interpreting culturally embedded sentiment.",
     "abstract_zh": "本研究通过新颖的多层提示策略检验了小语言模型 (SLM) 执行复杂情感分析任务的能力。该方法指导模型推理跨越四个层面：词汇、语境、语用和文化。 SLM 还被提示根据这些层生成结构化的基本原理。在测试情感极性、主观性和讽刺检测的精选数据集上评估来自三个模型系列（DeepSeek R1、LLaMA 和 Qwen）的 6 个 SLM。高能力的 LLM 法官（Claude 和 GPT4o）使用结构化评估基线生成的结构化基本原理的质量。比较分析揭示了多层提示方法的混合有效性：虽然某些模型...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 1,
+    "cited_by_count": 2,
     "topics": [
       "情感大模型",
       "情感理解",
@@ -43648,7 +44114,7 @@
     "pdf_url": "https://doi.org/10.1609/aaai.v32i1.11559",
     "source_url": "https://dblp.org/rec/conf/aaai/CambriaPHK18",
     "abstract_en": "With the recent development of deep learning, research in AI has gained new vigor and prominence. While machine learning has succeeded in revitalizing many research fields, such as computer vision, speech recognition, and medical diagnosis, we are yet to witness impressive progress in natural language understanding. One of the reasons behind this unmatched expectation is that, while a bottom-up approach is feasible for pattern recognition, reasoning and understanding often require a top-down approach. In this work, we couple sub-symbolic and symbolic AI to automatically discover conceptual primitives from text and link them to commonsense concepts and named entities in a new three-level knowledge representation for sentiment analysis. In particular, we employ recurrent neural networks to infer primitives by lexical substitution and use them for grounding common and commonsense knowledge by means of multi-dimensional scaling.",
-    "abstract_zh": "",
+    "abstract_zh": "随着深度学习的最新发展，人工智能研究获得了新的活力和重要性。虽然机器学习在振兴许多研究领域方面取得了成功，例如计算机视觉、语音识别和医学诊断，但我们在自然语言理解方面仍未见到令人印象深刻的进展。这种未达到预期的原因之一是，虽然自下而上的方法在模式识别中是可行的，但推理和理解通常需要自上而下的方法。在本研究中，我们结合了子符号和符号人工智能，从文本中自动发现概念原语，并将其与日常常识概念和命名实体链接，形成一种用于情感分析的新的三级知识表示。在本研究中...",
     "abstract_source": "openalex_verified",
     "cited_by_count": 464,
     "topics": [
@@ -45053,7 +45519,7 @@
     "pdf_url": "",
     "source_url": "https://dblp.org/rec/journals/expert/CambriaPGT17",
     "abstract_en": "Although most works approach it as a simple categorization problem, sentiment analysis is actually a suitcase research problem that requires tackling many natural language processing (NLP) tasks. The expression “sentiment analysis” itself is a big suitcase (like many others related to affective computing, such as emotion recognition or opinion mining) that all of us use to encapsulate our jumbled idea about how our minds convey emotions and opinions through natural language. The authors address the composite nature of the problem via a three-layer structure inspired by the “jumping NLP curves” paradigm. In particular, they argue that there are (at least) 15 NLP problems that need to be solved to achieve human-like performance in sentiment analysis.",
-    "abstract_zh": "",
+    "abstract_zh": "虽然大多数研究将其视为一个简单的分类问题，但情感分析实际上是一个‘行李箱式’的研究问题，需要处理许多自然语言处理（NLP）任务。“情感分析”这一表达本身就是一个大行李箱（就像许多与情感计算相关的其他问题，例如情绪识别或观点挖掘），我们都用它来概括我们对心智如何通过自然语言传达情绪和观点的混乱理解。作者通过一个受“跳跃式NLP曲线”范式启发的三层结构来解决这一复合性问题。具体而言，他们认为要实现类人水平的情感分析，至少需要解决15个NLP问题。",
     "abstract_source": "openalex_verified",
     "cited_by_count": 532,
     "topics": [
@@ -46818,7 +47284,7 @@
     "pdf_url": "https://napier-repository.worktribe.com/output/1792450",
     "source_url": "https://dblp.org/rec/conf/icdm/PoriaCCH16",
     "abstract_en": "Technology has enabled anyone with an Internet connection to easily create and share their ideas, opinions and content with millions of other people around the world. Much of the content being posted and consumed online is multimodal. With billions of phones, tablets and PCs shipping today with built-in cameras and a host of new video-equipped wearables like Google Glass on the horizon, the amount of video on the Internet will only continue to increase. It has become increasingly difficult for researchers to keep up with this deluge of multimodal content, let alone organize or make sense of it. Mining useful knowledge from video is a critical need that will grow exponentially, in pace with the global growth of content. This is particularly important in sentiment analysis, as both service and product reviews are gradually shifting from unimodal to multimodal. We present a novel method to extract features from visual and textual modalities using deep convolutional neural networks. By feeding such features to a multiple kernel learning classifier, we significantly outperform the state of the art of multimodal emotion recognition and sentiment analysis on different datasets.",
-    "abstract_zh": "",
+    "abstract_zh": "技术使得任何有互联网连接的人都可以轻松地创建和分享他们的想法、观点和内容给全世界数百万的人。在线发布和消费的内容大多是多模态的。随着如今数十亿部手机、平板电脑和个人电脑配备了内置摄像头，以及像谷歌眼镜这样的新型视频可穿戴设备的出现，互联网上的视频数量只会继续增加。研究人员要跟上这种多模态内容的激增变得越来越困难，更不用说对其进行组织或理解了。从视频中挖掘有用的知识是一种关键需求，这种需求将会随着全球内容的增长而指数级增长。特别是...",
     "abstract_source": "openalex_verified",
     "cited_by_count": 710,
     "topics": [
@@ -50941,7 +51407,7 @@
     "pdf_url": "https://doi.org/10.1609/aaai.v29i1.9230",
     "source_url": "https://dblp.org/rec/conf/aaai/CambriaFBP15",
     "abstract_en": "Predicting the affective valence of unknown multi-word expressions is key for concept-level sentiment analysis. AffectiveSpace 2 is a vector space model, built by means of random projection, that allows for reasoning by analogy on natural language con- cepts. By reducing the dimensionality of affec- tive common-sense knowledge, the model allows semantic features associated with concepts to be generalized and, hence, allows concepts to be intu- itively clustered according to their semantic and affective relatedness. Such an affective intuition (so called because it does not rely on explicit fea- tures, but rather on implicit analogies) enables the inference of emotions and polarity conveyed by multi-word expressions, thus achieving efficient concept-level sentiment analysis.",
-    "abstract_zh": "",
+    "abstract_zh": "预测未知多词表达的情感价值对于概念层面的情感分析至关重要。AffectiveSpace 2 是一个向量空间模型，通过随机投影构建，允许对自然语言概念进行类比推理。通过降低情感常识知识的维度，该模型使与概念相关的语义特征得以泛化，从而允许根据语义和情感相关性直观地对概念进行聚类。这种情感直觉（之所以称为直觉，是因为它不依赖于显式特征，而是依赖于隐式类比）使得能够推断多词表达所传达的情绪和极性，从而实现高效的...",
     "abstract_source": "openalex_verified",
     "cited_by_count": 213,
     "topics": [

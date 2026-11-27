@@ -108,6 +108,17 @@
   abstract = {This chapter presents the implementation of an intent recognition system based on ERNIE 3.0, framing the task as a multi-label text classification problem. Using the CrossWOZ dataset, the study demonstrates how ERNIE 3.0 leverages large-scale pre-training with text and knowledge graphs to effectively capture semantic representations. The workflow covers data preprocessing, feature conversion, model construction, and training with Adam optimization and binary cross-entropy loss, evaluated using Macro F1 and Micro F1 metrics. Experimental results show that the model achieves strong performance, with stable convergence and high F1 scores on validation and test sets. The chapter concludes with prediction examples and exercises, illustrating the practical application of ERNIE 3.0 to improve the accuracy and robustness of intent recognition in real-world dialogue and search scenarios.},
 }
 
+@misc{chengqing_zong_1cada92cfe492313,
+  title = {Introduction},
+  author = {Chengqing Zong and Yuanzhang Zhao and Yanjun Ma},
+  year = {2026},
+  doi = {10.1007/978-981-92-0682-7_1},
+  url = {https://doi.org/10.1007/978-981-92-0682-7_1},
+  howpublished = {Springer eBooks},
+  annotation = {中文辅助译名：简介},
+  abstract = {This chapter serves as an introduction to Natural Language Processing (NLP), defining the field and its core research areas. It provides a historical overview of NLP methods, starting with early template and rule-based approaches, moving to corpus-based statistical methods that include generative and discriminative models, and culminating in the current neural network-based methods, such as Transformers and large language models (LLMs). The chapter outlines the book's structure, which will focus on neural network techniques, covering basic models, key technologies, and application systems. Finally, it introduces the practical implementation platform used for the book's exercises, Baidu's PaddlePaddle, and provides details on its setup, along with the specific APIs and datasets that will be used.},
+}
+
 @misc{chengqing_zong_64e3bafcdb89d855,
   title = {Divergent neural dynamics of multidimensional semantic access for concrete and abstract words},
   author = {Yunhao Zhang and Shaonan Wang and Chengqing Zong and Nan Lin},
@@ -126,6 +137,7 @@
   url = {https://doi.org/10.48550/ARXIV.2603.15434},
   howpublished = {CoRR},
   annotation = {中文辅助译名：聆听回声：通过标量-语言混合强化学习实现用户反应感知策略优化},
+  abstract = {While current emotional support dialogue systems typically rely on expert-defined scalar rewards for alignment, these signals suffer from severe information sparsity. They cannot explain why a response failed or how to adapt to dynamic user states, often diverging from the actual goal of facilitating positive emotional shifts. In practice, the most direct and reliable learning signal emerges from the user's continuous reactions during ongoing interaction. We therefore propose Reaction Aware Policy Optimization (RAPO), a framework that optimizes over interaction consequences rather than rubric scores. RAPO treats dialogue as a reaction-driven process and utilizes simulated user responses to generate dense natural-language feedback through three core components: Hindsight Dialogue Selection, which isolates pivotal turns that meaningfully alter user emotional trajectories; Generative Hindsight Feedback, which transforms user reactions into contrastive ranking signals and natural-language critiques; and Scalar-Verbal Hybrid Policy Optimization, which couples scalar reward optimization for global alignment with verbal feedback distillation for fine-grained semantic refinement. Extensive experiments on ESC and Sotopia demonstrate that RAPO significantly outperforms strong reinforcement learning baselines in driving positive interaction outcomes.},
 }
 
 @misc{chengqing_zong_d2acdf3a4a0bcfc6,
@@ -241,9 +253,11 @@
   title = {Enough is as good as a feast: A Comprehensive Analysis of How Reinforcement Learning Mitigates Task Conflicts in LLMs},
   author = {Jinliang Lu and Zixuan Ren and Junhong Wu and Hua Wu and Haifeng Wang and Chengqing Zong and Dai Dai and Yang Zhao},
   year = {2026},
-  url = {https://dblp.org/rec/conf/iclr/RenLWZDWWZ26},
+  doi = {10.48550/ARXIV.2607.22039},
+  url = {https://doi.org/10.48550/ARXIV.2607.22039},
   howpublished = {ICLR},
   annotation = {中文辅助译名：知足常乐：强化学习如何缓解大语言模型任务冲突的综合分析},
+  abstract = {Model merging plays a crucial role in consolidating multiple specialized models into a single, unified model, especially in the era of large language models (LLMs). Recent research has primarily focused on developing strategies to enhance merging performance with the trained models, while the impact of training paradigms, such as supervised fine-tuning (SFT) and reinforcement learning (RL), on the effectiveness of model merging remains underexplored. In this study, we systematically explore the merging behavior of RL-trained LLMs compared to those trained with traditional SFT. Through comprehensive evaluations across five representative tasks, we find that RL significantly reduces task conflicts and results in less performance degradation after merging, making RL-trained models particularly well-suited for this process. To unearth the reasons behind the superior suitability of RL for model merging, we conduct extensive empirical experiments and theoretical analyses. Our findings highlight three key factors: (1) On-policy training data in RL control the gradient updates in a smaller magnitude, reducing the risk of overwriting existing knowledge for other tasks in the model. (2) The RL optimization objective, which favors ``\textitenough is as good as a feast", progressively reduces the magnitude and the number of conflict parameter updates as the model converges. (3) Joint optimization of positive and negative examples in RL steers the model towards an unbiased task-specific},
 }
 
 @misc{chengqing_zong_600bb5c3eabc1df9,
@@ -347,9 +361,11 @@
   title = {HTAM: Hierarchical Transition-Attended Memory for Operator Optimization},
   author = {Yue Wang and Yining Zhang and Zedong Dan and Mingyang Yi and Chengqing Zong and Tianhe Jia and Xuwen Xiang and Chen Wang},
   year = {2026},
-  url = {https://dblp.org/rec/conf/emnlp/ZhangYWXJDZW26},
+  doi = {10.48550/ARXIV.2605.29734},
+  url = {https://doi.org/10.48550/ARXIV.2605.29734},
   howpublished = {EMNLP},
   annotation = {中文辅助译名：HTAM：用于操作员优化的分层转换参与内存},
+  abstract = {High-performance GPU kernels are essential for efficient LLM deployment, yet optimizing them remains expertise-intensive. Recent LLM-based code generation makes automatic GPU operator generation promising, but operator optimization remains a hardware-aware search problem. Existing LLM-based methods face a granularity mismatch: coarse hints are reusable but hard to execute, whereas detailed memories are actionable but enlarge the search space and obscure optimization bottlenecks. The key challenge is therefore to organize optimization experience at an appropriate granularity. To address this issue, this paper proposes HTAM (Hierarchical Transition-Attended Memory), a coarse-to-fine framework for LLM-based operator optimization. HTAM builds a two-level Hierarchical Transition Graph (HTG) to organize coarse global directions, detailed local strategies, and transition experience between optimization steps. During each evolution step, HTAM selects a global direction from the current state and recent optimization history, retrieves the corresponding local strategy memory, and uses it to guide concrete CUDA code generation. Experiments on KernelBench demonstrate that HTAM improves correctness, fast-solution rate, and speedup over LLM-based baselines, while backend and Robust-KBench studies indicate transferable benefits from structured memory.},
 }
 
 @misc{chengqing_zong_20c83f5b9c15f64a,
@@ -360,6 +376,7 @@
   url = {https://doi.org/10.1007/978-3-032-04630-7_29},
   howpublished = {ICDAR (5)},
   annotation = {中文辅助译名：ICDAR 2025 面向复杂布局的端到端文档图像机器翻译竞赛},
+  abstract = {Document Image Machine Translation (DIMT) seeks to translate text embedded in document images from one language to another by jointly modeling both textual content and page layout, bridging optical character recognition (OCR) and natural language processing (NLP). The DIMT 2025 Challenge advances research on end-to-end document image translation, a rapidly evolving area within multimodal document understanding. The competition features two tracks, OCR-free and OCR-based, each with two subtasks for small (less than 1B parameters) and large (greater than 1B parameters) models. Participants submit a single unified DIMT system, with the option to incorporate provided OCR transcripts. Running from December 10, 2024 to April 20, 2025, the competition attracted 69 teams and 27 valid submissions in total. Track 1 had 34 teams and 13 valid submissions, while Track 2 had 35 teams and 14 valid submissions. In this report, we present the challenge motivation, dataset construction, task definitions, evaluation protocol, and a summary of results. Our analysis shows that large-model approaches establish a promising new paradigm for translating complex-layout document images and highlight substantial opportunities for future research.},
 }
 
 @misc{chengqing_zong_0fb33175e6142a69,
@@ -368,7 +385,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2603.09414},
   url = {https://doi.org/10.48550/ARXIV.2603.09414},
-  howpublished = {CoRR},
+  howpublished = {IEEE Transactions on Multimedia},
   annotation = {中文辅助译名：PromptDLA：以描述性知识为线索的领域感知提示文档布局分析框架},
   abstract = {Document Layout Analysis (DLA) is crucial for document artificial intelligence and has recently received increasing attention, resulting in an influx of large-scale public DLA datasets. Existing work often combines data from various domains in recent public DLA datasets to improve the generalization of DLA. However, directly merging these datasets for training often results in suboptimal model performance, as it overlooks the different layout structures inherent to various domains. These variations include different labeling styles, document types, and languages. This paper introduces PromptDLA, a domain-aware Prompter for Document Layout Analysis that effectively leverages descriptive knowledge as cues to integrate domain priors into DLA. The innovative PromptDLA features a unique domain-aware prompter that customizes prompts based on the specific attributes of the data domain. These prompts then serve as cues that direct the DLA toward critical features and structures within the data, enhancing the model's ability to generalize across varied domains. Extensive experiments show that our proposal achieves state-of-the-art performance among DocLayNet, PubLayNet, M6Doc, and D$^4$LA. Our code is available on GitHub.},
 }
@@ -424,6 +441,7 @@
   url = {https://doi.org/10.48550/ARXIV.2510.02272},
   howpublished = {CoRR},
   annotation = {中文辅助译名：并行尺度法则：通过跨语言视角揭示推理泛化},
+  abstract = {Recent advances in Reinforcement Post-Training (RPT) have substantially improved the mathematical reasoning capabilities of large language models (LLMs), but it remains unclear how well such gains transfer across languages. In this work, we study cross-lingual mathematical reasoning transfer in English-centric LLMs under controlled multilingual evaluation. We first evaluate a range of English-centric reasoning models on multilingual mathematical reasoning benchmarks and find that transfer is highly variable across initial model choice, target language, and training paradigm. Through controlled comparative experiments, we further find that stronger English-centric initialization does not necessarily lead to stronger relative transfer efficiency, even when it yields higher multilingual reasoning accuracy. Finally, we show that the largest improvement comes from moving beyond English-only supervision: adding a single parallel language yields a substantial gain, while further gains from additional languages are smaller but consistent. Overall, our results highlight the need to evaluate multilingual mathematical reasoning directly, using both absolute performance and relative transfer-efficiency metrics.},
 }
 
 @misc{chengqing_zong_0481a4c603f8b9be,
@@ -476,7 +494,7 @@
   url = {https://doi.org/10.18653/V1/2025.NAACL-LONG.474},
   howpublished = {NAACL (Long Papers)},
   annotation = {中文辅助译名：更加关注图像：大量面向图像的多模态概括},
-  abstract = {Min Xiao, Junnan Zhu, Feifei Zhai, Chengqing Zong, Yu Zhou. Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers). 2025.},
+  abstract = {Existing multimodal summarization approaches struggle with scenarios involving numerous images as input, leading to a heavy load for readers. Summarizing both the input text and numerous images helps readers quickly grasp the key points of multimodal input. This paper introduces a novel task, Numerous Images-Oriented Multimodal Summarization (NIMMS). To benchmark this task, we first construct the dataset based on a public multimodal summarization dataset. Considering that most existing metrics evaluate summaries from a unimodal perspective, we propose a new Multimodal Information evaluation (M-info) method, measuring the differences between the generated summary and the multimodal input. Finally, we compare various summarization methods on NIMMS and analyze associated challenges. Experimental results have shown that M-info correlates more closely with human judgments than five widely used metrics. Meanwhile, existing models struggle with summarizing numerous images. We hope that this research will shed light on the development of multimodal summarization. Furthermore, our code and dataset will be released to the public.},
 }
 
 @misc{chengqing_zong_faf888ffdba9c851,
@@ -507,7 +525,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2507.08425},
   url = {https://doi.org/10.48550/ARXIV.2507.08425},
-  howpublished = {CoRR},
+  howpublished = {Studies in Informatics and Control},
   annotation = {中文辅助译名：特定学科研究中大型语言模型的调查：挑战、方法和机遇},
   abstract = {Large Language Models (LLMs) have demonstrated their transformative potential across numerous disciplinary studies, reshaping the existing research methodologies and fostering interdisciplinary collaboration. However, a systematic understanding of their integration into diverse disciplines remains underexplored. This survey paper provides a comprehensive overview of the application of LLMs in interdisciplinary studies, categorising research efforts from both a technical perspective and with regard to their applicability. From a technical standpoint, key methodologies such as supervised fine-tuning, retrieval-augmented generation, agent-based approaches, and tool-use integration are examined, which enhance the adaptability and effectiveness of LLMs in discipline-specific contexts. From the perspective of their applicability, this paper explores how LLMs are contributing to various disciplines including mathematics, physics, chemistry, biology, and the humanities and social sciences, demonstrating their role in discipline-specific tasks. The prevailing challenges are critically examined and the promising research directions are highlighted alongside the recent advances in LLMs. By providing a comprehensive overview of the technical developments and applications in this field, this survey aims to serve as an invaluable resource for the researchers who are navigating the complex landscape of LLMs in the context of interdisciplinary studies.},
 }
@@ -542,6 +560,7 @@
   url = {https://doi.org/10.18653/V1/2025.FINDINGS-ACL.1213},
   howpublished = {ACL (Findings)},
   annotation = {中文辅助译名：通过同步自检 OCR 能力来提高 MLLM 的文档图像机器翻译},
+  abstract = {Multimodal Large Language Models (MLLMs) have shown strong performance in document image tasks, especially Optical Character Recognition (OCR). However, they struggle with Document Image Machine Translation (DIMT), which requires handling both cross-modal and cross-lingual challenges. Previous efforts to enhance DIMT capability through Supervised Fine-Tuning (SFT) on the DIMT dataset often result in the forgetting of the model’s existing monolingual abilities, such as OCR. To address these challenges, we introduce a novel fine-tuning paradigm, named Synchronously Self-Reviewing (SSR) its OCR proficiency, inspired by the concept “Bilingual Cognitive Advantage”. Specifically, SSR prompts the model to generate OCR text before producing translation text, which allows the model to leverage its strong monolingual OCR ability while learning to translate text across languages. Comprehensive experiments demonstrate the proposed SSR learning helps mitigate catastrophic forgetting, improving the generalization ability of MLLMs on both OCR and DIMT tasks. The code will be released upon acceptance.},
 }
 
 @misc{chengqing_zong_7f33168927738308,
@@ -563,7 +582,7 @@
   url = {https://doi.org/10.18653/V1/2025.NAACL-LONG.364},
   howpublished = {NAACL (Long Papers)},
   annotation = {中文辅助译名：研究同步机器翻译中的幻觉：知识蒸馏解决方案和组件分析},
-  abstract = {Donglei Yu, Xiaomian Kang, Yuchen Liu, Feifei Zhai, Nanchang Cheng, Yu Zhou, Chengqing Zong. Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers). 2025.},
+  abstract = {Simultaneous Machine Translation (SiMT) generates target translation before receiving the whole source sentence and faces a serious hallucination problem. In contrast, traditional offline machine translation (OMT) models exhibit significantly fewer hallucinations. Motivated by this disparity, we propose Knowledge Distillation for SiMT (KD-SiMT), a simple yet effective method that utilizes the OMT model to mitigate hallucinations in SiMT. Experiments on Zh → En and De → En tasks demonstrate that KD-SiMT effectively reduces hallucinations and enhances the SiMT performance. Furthermore, we systematically investigate the deficiencies in SiMT models related to serious hallucinations and the effect of KD-SiMT. Specifically, we design targeted tasks and metrics to quantitatively evaluate the components in SiMT models from the perspectives of model structure and knowledge acquisition. Our analyses reveal that inaccurate source representations and imbalanced cross-attention are more likely to occur in SiMT models when generating hallucinations, while KD-SiMT alleviates these issues. Besides, we find that KD-SiMT equips SiMT models with sufficient faithfulness knowledge in training, thus reducing hallucinations.},
 }
 
 @misc{chengqing_zong_a8819d8759200918,
@@ -596,7 +615,7 @@
   url = {https://doi.org/10.18653/V1/2025.ACL-LONG.606},
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：用于文档图像机器翻译的单模态与多模态大语言模型的混合模态对齐},
-  abstract = {Document Image Machine Translation (DIMT) aims to translate text within document images, facing generalization challenges due to limited training data and the complex interplay between visual and textual information. To address these challenges, we introduce M4Doc, a novel single-to-mix modality alignment framework leveraging Multimodal Large Language Models (MLLMs). M4Doc aligns an image-only encoder with the multimodal representations of an MLLM, pre-trained on large-scale document image datasets. This alignment enables a lightweight DIMT model to learn crucial visual-textual correlations during training. During inference, M4Doc bypasses the MLLM, maintaining computational efficiency while benefiting from its multimodal knowledge. Comprehensive experiments demonstrate substantial improvements in translation quality, especially in cross-domain generalization and challenging document image scenarios.},
+  abstract = {Document Image Machine Translation (DIMT) aims to translate text within document images, facing generalization challenges due to limited training data and the complex interplay between visual and textual information. To address these challenges, we introduce M4Doc, a novel single-to-mix Modality alignment framework leveraging Multimodal Large Language Models (MLLMs). M4Doc aligns an imageonly encoder with the multimodal representations of an MLLM, pre-trained on large-scale document image datasets. This alignment enables a lightweight DIMT model to learn crucial visual-textual correlations during training. During inference, M4Doc bypasses the MLLM, maintaining computational efficiency while benefiting from its multimodal knowledge. Comprehensive experiments demonstrate substantial improvements in translation quality, especially in cross-domain generalization and challenging document image scenarios. The code will be released upon acceptance.},
 }
 
 @misc{chengqing_zong_53bd640cca8c3347,
@@ -629,6 +648,7 @@
   url = {https://doi.org/10.1007/S10579-025-09843-2},
   howpublished = {Lang. Resour. Evaluation},
   annotation = {中文辅助译名：MulCogBench：用于评估中文和英文计算语言模型的多模态认知基准数据集},
+  abstract = {Pre-trained computational language models have recently made remarkable progress in harnessing the language abilities which were considered unique to humans. Their success has raised interest in whether these models represent and process language like humans. To answer this question, this paper proposes MulCogBench, a multi-modal cognitive benchmark dataset collected from native Chinese and English participants. It encompasses a variety of cognitive data, including subjective semantic ratings, eye-tracking, functional magnetic resonance imaging (fMRI), and magnetoencephalography (MEG). To assess the relationship between language models and cognitive data, we conducted a similarity-encoding analysis which decodes cognitive data based on its pattern similarity with textual embeddings. Results show that language models share significant similarities with human cognitive data and the similarity patterns are modulated by the data modality and stimuli complexity. Specifically, context-aware models outperform context-independent models as language stimulus complexity increases. The shallow layers of context-aware models are better aligned with the high-temporal-resolution MEG signals whereas the deeper layers show more similarity with the high-spatial-resolution fMRI. These results indicate that language models have a delicate relationship with brain language representations. Moreover, the results between Chinese and English are highly consistent, suggesting the generalizability of },
 }
 
 @misc{chengqing_zong_6a167550f0ee51b2,
@@ -639,7 +659,7 @@
   url = {https://doi.org/10.18653/V1/2025.EMNLP-DEMOS.70},
   howpublished = {EMNLP (System Demonstrations)},
   annotation = {中文辅助译名：OpenS2S：推进完全开源的端到端同理心大型语音语言模型},
-  abstract = {Chen Wang, Tianyu Peng, Wen Yang, YiNan Bai, Guangfu Wang, Jun Lin, Lanpeng Jia, Lingxiang Wu, Jinqiao Wang, Chengqing Zong, Jiajun Zhang. Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing: System Demonstrations. 2025.},
+  abstract = {Empathetic interaction is a cornerstone of human-machine communication, due to the need for understanding speech enriched with paralinguistic cues and generating emotional and expressive responses. However, the most powerful empathetic LSLMs are increasingly closed off, leaving the crucial details about the architecture, data and development opaque to researchers. Given the critical need for transparent research into the LSLMs and empathetic behavior, we present OpenS2S, a fully open-source, transparent and end-to-end LSLM designed to enable empathetic speech interactions. Based on our empathetic speech-to-text model BLSP-Emo, OpenS2S further employs a streaming interleaved decoding architecture to achieve low-latency speech generation. To facilitate end-to-end training, OpenS2S incorporates an automated data construction pipeline that synthesizes diverse, high-quality empathetic speech dialogues at low cost. By leveraging large language models to generate empathetic content and controllable text-to-speech systems to introduce speaker and emotional variation, we construct a scalable training corpus with rich paralinguistic diversity and minimal human supervision. We release the fully open-source OpenS2S model, including the dataset, model weights, pre-training and fine-tuning codes, to empower the broader research community and accelerate innovation in empathetic speech systems.},
 }
 
 @misc{chengqing_zong_660aca70fdfed52f,
@@ -650,7 +670,7 @@
   url = {https://doi.org/10.18653/V1/2025.EMNLP-MAIN.161},
   howpublished = {EMNLP},
   annotation = {中文辅助译名：SHIFT：为视频引导机器翻译选择有用的信息框架},
-  abstract = {Video-guided Machine Translation (VMT) aims to improve translation quality by integrating contextual information from paired short video clips.Mainstream VMT approaches typically incorporate multimodal information by uniformly sampling frames from the input videos.However, this paradigm frequently incurs significant computational overhead and introduces redundant multimodal content, which degrades both efficiency and translation quality.To tackle these challenges, we propose SHIFT (Selected Helpful Informative Frame for Translation).It is a lightweight, plug-andplay framework designed for VMT with Multimodal Large Language Models (MLLMs).SHIFT adaptively selects a single informative key frame when visual context is necessary; otherwise, it relies solely on textual input.This process is guided by a dedicated clustering module and a selector module.Experimental results demonstrate that SHIFT enhances the performance of MLLMs on the VMT task while simultaneously reducing computational cost, without sacrificing generalization ability.},
+  abstract = {Video-guided Machine Translation (VMT) aims to improve translation quality by integrating contextual information from paired short video clips. Mainstream VMT approaches typically incorporate multimodal information by uniformly sampling frames from the input videos. However, this paradigm frequently incurs significant computational overhead and introduces redundant multimodal content, which degrades both efficiency and translation quality. To tackle these challenges, we propose SHIFT (Selected Helpful Informative Frame for Translation). It is a lightweight, plug-and-play framework designed for VMT with Multimodal Large Language Models (MLLMs). SHIFT adaptively selects a single informative key frame when visual context is necessary; otherwise, it relies solely on textual input. This process is guided by a dedicated clustering module and a selector module. Experimental results demonstrate that SHIFT enhances the performance of MLLMs on the VMT task while simultaneously reducing computational cost, without sacrificing generalization ability. The code will be released upon acceptance.},
 }
 
 @misc{chengqing_zong_637111f857c2a4e5,
@@ -703,7 +723,7 @@
   url = {https://doi.org/10.18653/V1/2025.ACL-LONG.577},
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：TROVE：通过源句追踪和关系分类进行细粒度文本来源的挑战},
-  abstract = {LLMs have achieved remarkable fluency and coherence in text generation, yet their widespread adoption has raised concerns about content reliability and accountability.In highstakes domains, it is crucial to understand where and how the content is created.To address this, we introduce the Text pROVEnance (TROVE) challenge, designed to trace each sentence of a target text back to specific source sentences within potentially lengthy or multi-document inputs.Beyond identifying sources, TROVE annotates the fine-grained relationships (quotation, compression, inference, and others), providing a deep understanding of how each target sentence is formed.To benchmark TROVE, we construct our dataset by leveraging three public datasets covering 11 diverse scenarios (e.g., QA and summarization) in English and Chinese, spanning source texts of varying lengths (0-5k, 5-10k, 10k+), emphasizing the multi-document and long-document settings essential for provenance.To ensure high-quality data, we employ a three-stage annotation process: sentence retrieval, GPT-4o provenance, and human provenance.We evaluate 11 LLMs under direct prompting and retrieval-augmented paradigms, revealing that retrieval is essential for robust performance, larger models perform better in complex relationship classification, and closed-source models often lead, yet open-source models show significant promise, particularly with retrieval augmentation.We make our dataset available here:},
+  abstract = {LLMs have achieved remarkable fluency and coherence in text generation, yet their widespread adoption has raised concerns about content reliability and accountability. In high-stakes domains, it is crucial to understand where and how the content is created. To address this, we introduce the Text pROVEnance (TROVE) challenge, designed to trace each sentence of a target text back to specific source sentences within potentially lengthy or multi-document inputs. Beyond identifying sources, TROVE annotates the fine-grained relationships (quotation, compression, inference, and others), providing a deep understanding of how each target sentence is formed.To benchmark TROVE, we construct our dataset by leveraging three public datasets covering 11 diverse scenarios (e.g., QA and summarization) in English and Chinese, spanning source texts of varying lengths (0–5k, 5–10k, 10k+), emphasizing the multi-document and long-document settings essential for provenance. To ensure high-quality data, we employ a three-stage annotation process: sentence retrieval, GPT-4o provenance, and human provenance. We evaluate 11 LLMs under direct prompting and retrieval-augmented paradigms, revealing that retrieval is essential for robust performance, larger models perform better in complex relationship classification, and closed-source models often lead, yet open-source models show significant promise, particularly with retrieval augmentation. We make our dataset available here: https://github.com/ZNLP/ZNL},
 }
 
 @misc{chengqing_zong_0879e79ce2dce4f4,

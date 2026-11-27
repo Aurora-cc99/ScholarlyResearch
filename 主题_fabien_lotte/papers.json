@@ -1027,6 +1027,65 @@
     "primary_category": "脑电情感识别与多模态生理计算"
   },
   {
+    "title": "Exploring the Contribution of Median Nerve Stimulation to EEG-Based Mental Workload Decoding: A Pilot Study",
+    "title_en": "Exploring the Contribution of Median Nerve Stimulation to EEG-Based Mental Workload Decoding: A Pilot Study",
+    "title_zh": "探讨正中神经刺激对基于EEG的心理工作负荷解码的贡献：一项初步研究",
+    "year": 2026,
+    "venue": "HAL",
+    "authors": [
+      "Pierre-Baptiste Mathieu De Carvalho",
+      "Fabien Lotte",
+      "Sébastien Rimbert"
+    ],
+    "doi": "",
+    "dblp_key": "",
+    "paper_url": "https://hal.science/hal-05868913v1",
+    "pdf_url": "https://hal.science/hal-05868913v1",
+    "source_url": "https://openalex.org/W7236874311",
+    "abstract_en": "Reliable EEG-based mental workload estimation remains challenging. This ongoing pilot study investigates whether median nerve stimulation (MNS), used as a somatosensory cognitive probe, elicits responses sensitive to working memory load and improves workload decoding. Three participants performed a 0/1/2-Back task with and without MNS during 64-channel EEG recording. We classified 0-Back versus 2-Back using block-wise cross-validation. Linear discriminant analysis (LDA) using theta/alpha/beta band power achieved 53-82% balanced accuracy, with lower scores under MNS in all participants. A shallow convolutional neural network showed no consistent MNS benefit. LDA using baseline-normalized, pulse-locked mu/beta power yielded 44-58% balanced accuracy. Only one LDA result reached p < 0.05 before correction, and none would survive multiple-testing correction. In two participants, the MNS-minus-no-MNS contrast suggested a smaller beta rebound at 2-Back than 0-Back. Further analyses and a larger sample are needed to assess whether MNS responses can complement conventional spectral features for workload decoding.",
+    "abstract_zh": "基于可靠脑电图(EEG)的心理工作负荷估计仍然具有挑战性。本正在进行的试点研究探讨了中位神经刺激(MNS)作为躯体感觉认知探针，是否能够引发对工作记忆负荷敏感的反应并改善工作负荷解码。三名参与者在进行0/1/2-Back任务时，同时有和没有MNS干预，并记录64通道EEG。我们使用分块交叉验证对0-Back与2-Back进行分类。使用theta/alpha/beta频段功率的线性判别分析(LDA)实现了53-82%的平衡准确率，但在所有参与者中，MNS干预下的得分较低。浅层卷积神经网络未显示出MNS的稳定益处。使用基线归一化、脉冲锁定的mu/beta功率的LDA获得了44-58%的平衡准确率...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5043350807，2026-11-27更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "fabien_lotte_daf70ad3cd76c0bf",
+    "global_record_id": "daf70ad3cd76c0bf",
+    "scholar_id": "fabien_lotte",
+    "scholar_name": "Fabien Lotte",
+    "scholar_ids": [
+      "fabien_lotte"
+    ],
+    "scholar_names": [
+      "Fabien Lotte"
+    ],
+    "source_record_ids": [
+      "fabien_lotte_daf70ad3cd76c0bf"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "fabien_lotte": {
+        "category_id": "eeg_affect_rec",
+        "label": "脑电情感识别与多模态生理计算",
+        "scholar_name": "Fabien Lotte",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "Fabien Lotte：脑电情感识别与多模态生理计算"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "eeg_affect_rec",
+    "primary_category": "脑电情感识别与多模态生理计算",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
+  },
+  {
     "title": "Toward studying collaborative coupling with hyperscanning (research plan)",
     "title_en": "Toward studying collaborative coupling with hyperscanning (research plan)",
     "title_zh": "研究超扫描的协作耦合（研究计划）",
@@ -1508,7 +1567,7 @@
     "abstract_en": "We investigate whether a generative model can supply useful synthetic motor-imagery (MI) electroencephalography (EEG) trials that improve the accuracy of independent downstream classifiers. We train a class-conditional variational autoencoder (CVAE) with an integrated latent classifier on the Zhou motor-imagery dataset, using the learned per-class prior as a generator: sampling the prior for a given label and decoding it into a synthetic, label-consistent signal. A constraint on the covariance matrix of the generated data encourages preservation of covariance structure, and the model is trained with a schedule that alternates ordinary VAE training with a decoder-focused phase that sharpens the generative pathway used for augmentation. We measure the effect of adding synthetic trials to the training set under two evaluation protocols -- within-user (pooled 60/20/20 split across subjects) and cross-user (leave-one-subject-out, LOSO) -- across four representative EEG classification pipelines: Common Spatial Patterns with Linear Discriminant Analysis (CSP+LDA), tangent-space features with a Support Vector Machine (TGSP+SVM), Minimum Distance to Riemannian Mean (MDM), and a neural network based on EEGNetv4 (henceforth EEGNet). Results are aggregated across independent augmentation draws, random seeds (within-user), or leave-one-subject-out folds (cross-user), with uncertainty reported as 95\\% confidence intervals (Student's $t$-distribution) computed over per-seed/per-fold averages. We find that synthetic EEG from the CVAE is most credible as a source of class-structured, covariance-like data rather than as a substitute for real raw EEG: it can raise the point estimate for MDM, but the broader augmentation claim remains conservative -- observed gains are small and classifier-dependent.",
     "abstract_zh": "我们研究生成模型是否可以提供有用的合成运动想象（MI）脑电图（EEG）试验，以提高独立下游分类器的准确性。我们在 Zhou 运动图像数据集上训练一个带有集成潜在分类器的类条件变分自动编码器（CVAE），使用学习到的每类先验作为生成器：对给定标签的先验进行采样并将其解码为合成的、标签一致的信号。对生成数据的协方差矩阵的约束鼓励保留协方差结构，并且模型的训练时间表将普通 VAE 训练与以解码器为中心的阶段交替进行，从而锐化用于增强的生成路径。我们我...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [
       "脑电情感识别",
       "脑机接口与神经解码"
@@ -1705,9 +1764,9 @@
     "paper_url": "https://doi.org/10.1007/978-3-032-03924-8_15",
     "pdf_url": "https://arxiv.org/pdf/2505.02402",
     "source_url": "https://dblp.org/rec/conf/gsi/SurrelYLC25",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "The goal of this paper is to show how different machine learning tools on the Riemannian manifold $\\mathcal{P}_d$ of Symmetric Positive Definite (SPD) matrices can be united under a probabilistic framework. For this, we will need several Gaussian distributions defined on $\\mathcal{P}_d$. We will show how popular classifiers on $\\mathcal{P}_d$ can be reinterpreted as Bayes Classifiers using these Gaussian distributions. These distributions will also be used for outlier detection and dimension reduction. By showing that those distributions are pervasive in the tools used on $\\mathcal{P}_d$, we allow for other machine learning tools to be extended to $\\mathcal{P}_d$.",
+    "abstract_zh": "本文的目标是展示，在对称正定矩阵（SPD）的黎曼流形$\\mathcal{P}_d$上的不同机器学习工具，如何在概率框架下加以统一。为此，我们将需要在$\\mathcal{P}_d$上定义多个高斯分布。我们将展示如何利用这些高斯分布重新解释_d\\mathcal{P}上的流行分类器为贝叶斯分类器。这些分布还将用于异常值检测和维度缩减。通过证明这些分布普遍存在于$\\mathcal{P}_d$所用工具中，我们允许其他机器学习工具扩展至$\\mathcal{P}_d。",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 1,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（80/910）",
@@ -1935,7 +1994,7 @@
     "abstract_en": "Circular and non-flat data distributions are prevalent across diverse domains of data science, yet their specific geometric structures often remain underutilized in machine learning frameworks. A principled approach to accounting for the underlying geometry of such data is pivotal, particularly when extending statistical models, like the pervasive Gaussian distribution. In this work, we tackle those issue by focusing on the manifold of symmetric positive definite (SPD) matrices, a key focus in information geometry. We introduce a non-isotropic wrapped Gaussian by leveraging the exponential map, we derive theoretical properties of this distribution and propose a maximum likelihood framework for parameter estimation. Furthermore, we reinterpret established classifiers on SPD through a probabilistic lens and introduce new classifiers based on the wrapped Gaussian model. Experiments on synthetic and real-world datasets demonstrate the robustness and flexibility of this geometry-aware distribution, underscoring its potential to advance manifold-based data analysis. This work lays the groundwork for extending classical machine learning and statistical methods to more complex and structured data.",
     "abstract_zh": "圆形和非平坦数据分布在数据科学的各个领域都很普遍，但它们特定的几何结构在机器学习框架中通常仍未得到充分利用。解释此类数据的基础几何形状的原则性方法至关重要，特别是在扩展统计模型（例如普遍的高斯分布）时。在这项工作中，我们通过关注对称正定（SPD）矩阵的流形来解决这些问题，这是信息几何的一个关键焦点。我们通过利用指数图引入非各向同性包裹高斯分布，推导出该分布的理论属性，并提出参数估计的最大似然框架。此外，我们重新解释...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 6,
+    "cited_by_count": 9,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（80/910）",
     "status": "已索引出版/会议记录",
@@ -1995,7 +2054,7 @@
     "abstract_en": "Symmetric Positive Definite (SPD) matrices are pervasive in machine learning, from data features (such as covariance matrices) to optimization process. These matrices induce a Riemannian structure, where the curvature plays a critical role in the success of approaches based on those geometries. Yet, for ML practitioners wanting to visualize SPD matrices, the existing (flat) Euclidean approaches will hide the curvature of the manifold. To overcome this lack of expressivity in the existing algorithms, we introduce Riemannian versions of two state-of-the-art techniques, namely t-SNE and Multidimensional Scaling. Therefore, we are able to reduce a set of c × c SPD matrices into a set of 2 × 2 SPD matrices in order to capture the curvature information and avoid any distortion induced by flattening the representation in a Euclidean setup. Moreover, our approaches pave the way for targeting more general dimensionality reduction applications while preserving the geometry of the data. We performed experiments on controlled synthetic dataset to ensure that the lowdimensional representation preserves the geometric properties of both SPD Gaussian and geodesics. We also conduct experiments on various real datasets, such as video, anomaly detection, brain signal and others.",
     "abstract_zh": "对称正定 (SPD) 矩阵在机器学习中普遍存在，从数据特征（例如协方差矩阵）到优化过程。这些矩阵产生了黎曼结构，其中曲率对于基于这些几何形状的方法的成功起着至关重要的作用。然而，对于想要可视化 SPD 矩阵的 ML 从业者来说，现有的（平坦）欧几里得方法将隐藏流形的曲率。为了克服现有算法缺乏表达能力的问题，我们引入了两种最先进技术的黎曼版本，即 t-SNE 和多维尺度。因此，我们能够将一组 c × c SPD 矩阵简化为一组 2 × 2 SPD 矩阵，以便捕获曲率信息...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 4,
+    "cited_by_count": 7,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（80/910）",
     "status": "已索引出版/会议记录",
@@ -2329,11 +2388,11 @@
     "doi": "10.48550/ARXIV.2505.03308",
     "dblp_key": "journals/corr/abs-2505-03308",
     "paper_url": "https://doi.org/10.48550/ARXIV.2505.03308",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2505.03308",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2505-03308",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Neurofeedback training (NFT) aims to teach self-regulation of brain activity through real-time feedback, but suffers from highly variable outcomes and poorly understood mechanisms, hampering its validation. To address these issues, we propose a formal computational model of the NFT closed loop. Using Active Inference, a Bayesian framework modelling perception, action, and learning, we simulate agents interacting with an NFT environment. This enables us to test the impact of design choices (e.g., feedback quality, biomarker validity) and subject factors (e.g., prior beliefs) on training. Simulations show that training effectiveness is sensitive to feedback noise or bias, and to prior beliefs (highlighting the importance of guiding instructions), but also reveal that perfect feedback is insufficient to guarantee high performance. This approach provides a tool for assessing and predicting NFT variability, interpret empirical data, and potentially develop personalized training protocols.",
+    "abstract_zh": "神经反馈训练（NFT）旨在通过实时反馈教授大脑活动的自我调节，但由于结果高度不稳定且机制尚不清楚，验证工作受到阻碍。为了解决这些问题，我们提出了NFT闭环的正式计算模型。使用主动推理（Active Inference），一种模拟感知、行动和学习的贝叶斯框架，我们模拟了智能体与NFT环境的交互。这使我们能够测试设计选择（例如反馈质量、生物标志物有效性）和受试者因素（例如先验信念）对训练的影响。模拟结果显示，训练效果对反馈噪声或偏差以及先验信念敏感（强调指导性说明的重要性）...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（80/910）",
@@ -2460,7 +2519,7 @@
     "abstract_en": "Objective. Predicting performance in brain–computer interfaces (BCIs) is crucial for enhancing user experience, optimizing training and identifying the most efficient BCI approach for each individual. Approach. This study explores the use of median nerve stimulation (MNS) as a predictor of motor imagery (MI)-BCI performance. MNS induces event related (de)synchronization (ERD/ERS) patterns in the brain that are similar to those generated during MI tasks, providing a non-invasive, user-independent, and easy-to-setup method for performance prediction. Main results. Our proposed predictor, based on the minimum value of the ERD induced by the MNS, not only exhibits a robust correlation with the MI-BCI performance accuracy (rho = −0.71, p < 0.001), but also effectively predicts this performance with a significant correlation (rho = 0.61, mean absolute error = 9.0, p < 0.01). These results demonstrate its validity as a reliable predictor of MI-BCI performance. Significance. By systematically analyzing patterns induced by MNS and correlating them with subsequent MI-BCI task performance, we aim to establish a robust predictive method of motor activity to each individual only based on MNS, making it possible, among other things, to passively predict BCI deficiency or proficiency, and to potentially adapt BCI parameters for an efficient BCI experience or BCI-based recovery.",
     "abstract_zh": "客观。预测脑机接口 (BCI) 的性能对于增强用户体验、优化培训以及为每个人确定最有效的 BCI 方法至关重要。方法。本研究探讨了使用正中神经刺激 (MNS) 作为运动想象 (MI)-BCI 表现的预测因子。 MNS 在大脑中诱导事件相关（去）同步 (ERD/ERS) 模式，这些模式与 MI 任务期间生成的模式类似，从而提供一种非侵入性、独立于用户且易于设置的性能预测方法。主要结果。我们提出的预测器基于 MNS 引起的 ERD 最小值，不仅表现出与 MI-BCI 性能准确性的稳健相关性（rho = -0.71，p < 0.001...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 4,
+    "cited_by_count": 5,
     "topics": [
       "脑机接口与神经解码"
     ],
@@ -2800,8 +2859,12 @@
     "source_record_ids": [
       "fabien_lotte_fc277a251cdec117"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_4f8128e5d44e"
+    ],
+    "code_urls": [
+      "https://github.com/dtrocellier/brain_kart"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -2819,7 +2882,7 @@
     "primary_categories_by_scholar": [
       "Fabien Lotte：生理情感数据库、基准与综述"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "eeg_affect_bench",
     "primary_category": "生理情感数据库、基准与综述"
@@ -2924,7 +2987,7 @@
     "classification_note": "旧版本 global_record_id 兼容条目。",
     "openalex_id": "https://openalex.org/W4408386941",
     "openalex_author_id": "https://openalex.org/A5040440605",
-    "cited_by_count": 11,
+    "cited_by_count": 14,
     "abstract_en": "Abstract Objective. Machine learning’s (MLs) ability to capture intricate patterns makes it vital in neural engineering research. With its increasing use, ensuring the validity and reproducibility of ML methods is critical. Unfortunately, this has not always been the case in practice, as there have been recent retractions across various scientific fields due to the misuse of ML methods and validation procedures. To address these concerns, we propose the first version of the neural engineering reproducibility and validity essentials for ML (NERVE-ML) checklist, a framework designed to promote the transparent, reproducible, and valid application of ML in neural engineering. Approach. We highlight some of the unique challenges of model validation in neural engineering, including the difficulties from limited subject numbers, repeated or non-independent samples, and high subject heterogeneity. Through detailed case studies, we demonstrate how different validation approaches can lead to divergent scientific conclusions, highlighting the importance of selecting appropriate procedures guided by the NERVE-ML checklist. Effectively addressing these challenges and properly scoping scientific conclusions will ensure that ML contributes to, rather than hinders, progress in neural engineering. Main results. Our case studies demonstrate that improper validation approaches can result in flawed studies or overclaimed scientific conclusions, complicating the scientific discourse. The NERVE-ML checklist effectively addresses these concerns by providing guidelines to ensure that ML approaches in neural engineering are reproducible and lead to valid scientific conclusions. Significance. By effectively addressing these challenges and properly scoping scientific conclusions guided by the NERVE-ML checklist, we aim to help pave the way for a future where ML reliably enhances the quality and impact of neural engineering research.",
     "abstract_source": "openalex_verified",
     "abstract_zh": "抽象目标。机器学习 (ML) 捕捉复杂模式的能力使其在神经工程研究中至关重要。随着其使用的不断增加，确保机器学习方法的有效性和可重复性变得至关重要。不幸的是，实践中情况并非总是如此，最近由于机器学习方法和验证程序的滥用，各个科学领域都出现了撤稿事件。为了解决这些问题，我们提出了第一版 ML 的神经工程再现性和有效性要素 (NERVE-ML) 检查表，该框架旨在促进 ML 在神经工程中透明、可再现和有效的应用。方法。我们高度重视..."
@@ -3862,7 +3925,7 @@
     "pdf_url": "https://inria.hal.science/hal-04746676v1/file/Aesthetic_Preference_Decoding_Graz2024-2.pdf",
     "source_url": "https://openalex.org/W4403620933",
     "abstract_en": "Brain-Computer-Interfaces (BCIs) able to decode aesthetic preference could improve user experience in digital spaces by personalizing aesthetic stimuli selection without requiring explicit user feedback that might interrupt aesthetic experience. However, neuroscientific understanding of aesthetic experience remains lacking, while the tried and tested BCI classification algorithms have not yet been applied to decode aesthetic preferences from EEG signals. We thus conducted an experiment in which participants where exposed to visual artworks in a virtual museum and requested to grade their preferences for each of them, all this while their EEG was being measured. Previous neuroaesthetic research suggested that oscillatory modulations in different neural frequency bands could be informative of aesthetic preference. Therefore, we tested a time-frequency feature classification method widely used in BCIs, i.e. Filterbank Common Spatial Patterns feature extraction together with shrinkage Linear Discriminant Analysis, in a 2-class aesthetic preference classification problem. We report promising aesthetic preference decoding accuracies significantly and substantially above chance level.",
-    "abstract_zh": "",
+    "abstract_zh": "能够解码审美偏好的脑-机接口（BCI）可以通过个性化选择审美刺激来改善数字空间中的用户体验，而无需显式的用户反馈，从而不会中断审美体验。然而，对审美体验的神经科学理解仍然不足，而经过验证的BCI分类算法尚未被应用于从脑电图（EEG）信号解码审美偏好。因此，我们进行了一项实验，参与者在虚拟博物馆中观看视觉艺术作品，并被要求对每件作品的偏好进行评分，同时测量他们的脑电图。先前的神经美学研究表明，不同频率的振荡调制在...",
     "abstract_source": "openalex_verified",
     "cited_by_count": 1,
     "topics": [
@@ -6178,7 +6241,7 @@
     "pdf_url": "https://inria.hal.science/hal-03920680v1/document",
     "source_url": "https://openalex.org/W4213213249",
     "abstract_en": "Motor imagery-based brain–computer interfaces (MI-BCIs) rely on interactions between humans and machines. The (learning) characteristics of both components are key to understand and improve performances. Data-driven methods are often used to select/extract features with very little neurophysiological prior. Should they include prior knowledge and which one? We study the relationship between MI-BCI performances and characteristics of a commonly used subject-specific Most Discriminant Frequency Band (MDFB). Our results showed a correlation between the selected MDFB characteristics (mean and width) and performances. While a causal link could not be determined, online MI-BCI performances obtained using a constrained algorithm --enforcing characteristics associated to high performances– seemed higher than with an unconstrained algorithm. Finally, we used machine learning to 1) predict MI-BCI performances from MDFB characteristics and 2) select automatically the optimal algorithm. This way, the constrained algorithm could improve performances for subjects with either clearly distinct or no distinct EEG patterns.",
-    "abstract_zh": "",
+    "abstract_zh": "基于运动意象的脑–机接口（MI-BCI）依赖于人类与机器之间的互动。理解和提高性能的关键在于两者（学习）特性的研究。数据驱动的方法通常用于在几乎没有神经生理先验的情况下选择或提取特征。它们是否应包含先验知识以及应该包含哪些知识？我们研究了MI-BCI性能与常用的特定个体最具判别力频段（MDFB）特性之间的关系。我们的结果显示，所选择的MDFB特性（均值和宽度）与性能之间存在相关性。尽管无法确定因果关系，但使用受限算法——强制特性……时获得的在线MI-BCI性能……",
     "abstract_source": "openalex_verified",
     "cited_by_count": 15,
     "topics": [
@@ -8553,7 +8616,7 @@
     "pdf_url": "https://cris.maastrichtuniversity.nl/ws/files/93722934/Herff_2019_Workshops_of_the_seventh_international.pdf",
     "source_url": "https://openalex.org/W2995539552",
     "abstract_en": "The Seventh International Brain-Computer Interface (BCI) Meeting was held May 21-25th, 2018 at the Asilomar Conference Grounds, Pacific Grove, California, United States. The interactive nature of this conference was embodied by 25 workshops covering topics in BCI (also called brain-machine interface) research. Workshops covered foundational topics such as hardware development and signal analysis algorithms, new and imaginative topics such as BCI for virtual reality and multi-brain BCIs, and translational topics such as clinical applications and ethical assumptions of BCI development. BCI research is expanding in the diversity of applications and populations for whom those applications are being developed. BCI applications are moving toward clinical readiness as researchers struggle with the practical considerations to make sure that BCI translational efforts will be successful. This paper summarizes each workshop, providing an overview of the topic of discussion, references for additional information, and identifying future issues for research and development that resulted from the interactions and discussion at the workshop.",
-    "abstract_zh": "",
+    "abstract_zh": "第七届国际脑-机接口（BCI）会议于2018年5月21日至25日在美国加利福尼亚州太平洋格罗夫的阿西洛马会议场地举行。此次会议的互动性体现在涵盖BCI（亦称脑-机接口）研究主题的25个研讨会中。研讨会涵盖了基础主题，如硬件开发和信号分析算法；新颖且富有创意的主题，如用于虚拟现实的BCI和多脑BCI；以及转化主题，如BCI开发的临床应用和伦理假设。BCI研究正在扩展其应用的多样性以及这些应用所针对的人群。BCI应用正在向…",
     "abstract_source": "openalex_verified",
     "cited_by_count": 15,
     "topics": [
@@ -8690,7 +8753,7 @@
     "pdf_url": "https://inria.hal.science/hal-02375400",
     "source_url": "https://openalex.org/W2990160919",
     "abstract_en": "Results that do not confirm expectations are generally referred to as ‘negative’ results. While essential for scientific progress, they are too rarely reported in the literature – Brain–Machine Interface (BMI) research is no exception. This led us to organize a workshop on BMI negative results during the 2018 International BCI meeting. The outcomes of this workshop are reported herein. First, we demonstrate why (valid) negative results are useful, and even necessary for BMIs. These results can be used to confirm or disprove current BMI knowledge, or to refine current theories. Second, we provide concrete examples of such useful negative results, including the limits in BMI-control for complete locked-in users and predictors of motor imagery BMI performances. Finally, we suggest levers to promote the diffusion of (valid) BMI negative results, e.g. promoting hypothesis-driven research using valid statistical tools, organizing special issues dedicated to BMI negative results, or convincing institutions and editors that negative results are valuable.",
-    "abstract_zh": "",
+    "abstract_zh": "通常不符合预期的结果被称为“负面”结果。虽然它们对于科学进步至关重要，但在文献中报道的频率过低——脑机接口（BMI）研究也不例外。这促使我们在2018年国际BCI会议期间组织了一次关于BMI负面结果的研讨会。本文报告了此次研讨会的成果。首先，我们展示了为什么（有效的）负面结果对于BMI是有用的，甚至是必要的。这些结果可以用来确认或推翻现有的BMI知识，或用来完善现有理论。其次，我们提供了此类有用负面结果的具体示例，包括完全锁定状态用户的BMI控制限制以及运动意象的预测因素...",
     "abstract_source": "openalex_verified",
     "cited_by_count": 18,
     "topics": [
@@ -14727,7 +14790,7 @@
     "pdf_url": "https://inria.hal.science/hal-01111843",
     "source_url": "https://dblp.org/rec/conf/bci3/LotteJ15",
     "abstract_en": "Although EEG-based BCI are very promising for numerous applications, they mostly remain prototypes not used outside laboratories, due to their low reliability. Poor BCI performances are partly due to imperfect EEG signal processing algorithms but also to the user, who may not be able to produce reliable EEG patterns. This paper presents some of our current work that aims at addressing the latter, i.e., at guiding users to learn BCI control mastery. First, this paper identifies some theoretical (based on human learning psychology models) and practical limitations of current standard BCI training approaches and thus the need for alternative ones. To try to address these limitations, we conducted a study to explore what kind of users can use a BCI and why, and will present the main results. We also present new feedback types we designed to help users to learn BCI control skills more efficiently.",
-    "abstract_zh": "",
+    "abstract_zh": "尽管基于脑电图（EEG）的脑机接口（BCI）在众多应用中非常有前景，但由于其可靠性低，大多仍停留在实验室原型阶段，未被广泛使用。BCI 性能不佳部分归因于不完善的 EEG 信号处理算法，但也与用户有关，用户可能无法产生可靠的 EEG 模式。本文介绍了我们当前的一些工作，旨在解决后者，即引导用户学习掌握 BCI 控制。首先，本文指出了当前标准 BCI 训练方法的一些理论（基于人类学习心理模型）和实际局限性，因此需要替代方法。为尝试解决这些局限性，我们进行了研究，以探索哪类用户能够使用...",
     "abstract_source": "openalex_verified",
     "cited_by_count": 79,
     "topics": [
@@ -16632,6 +16695,63 @@
     "primary_category": "脑电情感识别与多模态生理计算"
   },
   {
+    "title": "Grâce au numérique, on peut lire dans les pensées",
+    "title_en": "Grâce au numérique, on peut lire dans les pensées",
+    "title_zh": "通过数字技术，人们可以读心",
+    "year": 2013,
+    "venue": "HAL",
+    "authors": [
+      "Fabien Lotte"
+    ],
+    "doi": "",
+    "dblp_key": "",
+    "paper_url": "https://inria.hal.science/hal-00863574",
+    "pdf_url": "",
+    "source_url": "https://openalex.org/W582932732",
+    "abstract_en": "",
+    "abstract_zh": "",
+    "abstract_source": "",
+    "cited_by_count": 0,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5043350807）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "fabien_lotte_7e1437803f7f651d",
+    "global_record_id": "7e1437803f7f651d",
+    "scholar_id": "fabien_lotte",
+    "scholar_name": "Fabien Lotte",
+    "scholar_ids": [
+      "fabien_lotte"
+    ],
+    "scholar_names": [
+      "Fabien Lotte"
+    ],
+    "source_record_ids": [
+      "fabien_lotte_7e1437803f7f651d"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "fabien_lotte": {
+        "category_id": "general_ml_biomed",
+        "label": "通用模式识别、临床脑科学与跨领域应用",
+        "scholar_name": "Fabien Lotte",
+        "secondary_tags": [],
+        "confidence": "low",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "Fabien Lotte：通用模式识别、临床脑科学与跨领域应用"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "general_ml_biomed",
+    "primary_category": "通用模式识别、临床脑科学与跨领域应用",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
+  },
+  {
     "title": "New Results - Training Approaches for Brain-Computer Interfaces",
     "title_en": "New Results - Training Approaches for Brain-Computer Interfaces",
     "title_zh": "新成果——脑机接口的训练方法",
@@ -16876,62 +16996,6 @@
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "eeg_affect_rec",
     "primary_category": "脑电情感识别与多模态生理计算"
-  },
-  {
-    "title": "Grâce au numérique, on peut lire dans les pensées",
-    "title_en": "Grâce au numérique, on peut lire dans les pensées",
-    "title_zh": "Grâce au numérique, on peut lire dans les pensées",
-    "year": 2013,
-    "venue": "HAL",
-    "authors": [
-      "Fabien Lotte"
-    ],
-    "doi": "",
-    "dblp_key": "",
-    "paper_url": "https://inria.hal.science/hal-00863574",
-    "pdf_url": "",
-    "source_url": "https://openalex.org/W582932732",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "cited_by_count": 0,
-    "topics": [],
-    "verification": "OpenAlex作者实体与机构消歧核验（A5043350807）",
-    "status": "已索引出版记录",
-    "source_kind": "openalex_verified",
-    "record_id": "fabien_lotte_7e1437803f7f651d",
-    "global_record_id": "7e1437803f7f651d",
-    "scholar_id": "fabien_lotte",
-    "scholar_name": "Fabien Lotte",
-    "scholar_ids": [
-      "fabien_lotte"
-    ],
-    "scholar_names": [
-      "Fabien Lotte"
-    ],
-    "source_record_ids": [
-      "fabien_lotte_7e1437803f7f651d"
-    ],
-    "resource_ids": [],
-    "code_urls": [],
-    "data_urls": [],
-    "model_urls": [],
-    "scholar_categories": {
-      "fabien_lotte": {
-        "category_id": "general_ml_biomed",
-        "label": "通用模式识别、临床脑科学与跨领域应用",
-        "scholar_name": "Fabien Lotte",
-        "secondary_tags": [],
-        "confidence": "low",
-        "note": ""
-      }
-    },
-    "primary_categories_by_scholar": [
-      "Fabien Lotte：通用模式识别、临床脑科学与跨领域应用"
-    ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
-    "category_id": "general_ml_biomed",
-    "primary_category": "通用模式识别、临床脑科学与跨领域应用"
   },
   {
     "title": "BCI Research at Inria Bordeaux: Making BCI Designs Usable Outside the Lab",
@@ -17447,7 +17511,7 @@
     "pdf_url": "https://hal.science/hal-00743522",
     "source_url": "https://dblp.org/rec/conf/vrst/LarrueSALHN12",
     "abstract_en": "The goal of this study is to explore new navigation methods in Virtual Reality (VR) and to understand the impact of motor activity on spatial cognition, and more precisely the question of the spatial learning transfer. We present a user study comparing two interfaces with different motor activities: the first one, a walking interface (a treadmill with rotation) gives the user a high level of sensorimotor activity (especially body-based and vestibular information). The second one, a brain computer interface (BCI), enables the user to navigate in a virtual environment (VE) without any motor activity, by using brain activity only. The task consisted in learning a path in a virtual city built from a 3D model of a real city with either one of these two interfaces (named treadmill condition and BCI condition), or in the real city directly (the real condition). Then, participants had to recall spatial knowledge, according to six different tasks assessing spatial memory and transfer. We also evaluated the ergonomics of these two interfaces and the presence felt by participants. Surprisingly, contrary to expectations, our results showed similar performances whatever the spatial restitution tasks or the interfaces used, very close to that of the real condition, which tends to indicate that motor activity is not essential to learn and transfer spatial knowledge. Even if BCI seems to be less natural to use than the treadmill, our study suggests that BCI is a promising interface for studying spatial cognition.",
-    "abstract_zh": "",
+    "abstract_zh": "本研究的目标是探索虚拟现实（VR）中的新导航方法，并理解运动活动对空间认知的影响，更具体而言是空间学习迁移的问题。我们展示了一项用户研究，比较了两种具有不同运动活动的界面：第一种是步行界面（带旋转的跑步机），为用户提供高水平的感觉运动活动（尤其是基于身体和前庭的信息）。第二种是脑机接口（BCI），使用户能够仅通过脑活动在虚拟环境（VE）中导航，而无需任何运动活动。任务包括在一个由真实城市的3D模型构建的虚拟城市中使用其中一种界面学习一条路径…",
     "abstract_source": "openalex_verified",
     "cited_by_count": 17,
     "topics": [
@@ -18472,7 +18536,7 @@
     "pdf_url": "",
     "source_url": "https://dblp.org/rec/conf/ACMace/LotteFTIHL09",
     "abstract_en": "Brain-Computer Interfaces (BCI) are communication systems that enable users to interact with computers using only brain activity. This activity is generally measured by ElectroEncephaloGraphy (EEG). A major limitation of BCI is the electrical sensitivity of EEG which causes severe deterioration of the signals when the user is moving. This constrains current EEG-based BCI to be used only by sitting and still subjects, hence limiting the use of BCI for applications such as video games. In this paper, we proposed a feasibility study to discover whether a BCI system, here based on the P300 brain signal, could be used with a moving subject. We recorded EEG signals from 5 users in 3 conditions: sitting, standing and walking. Analysis of the recorded signals suggested that despite the noise generated by the user's motion, it was still possible to detect the P300 in the signals in each of the three conditions. This opens new perspective of applications using a wearable P300-based BCI as input device, e.g., for entertainment and video games.",
-    "abstract_zh": "",
+    "abstract_zh": "脑-机接口（BCI）是一种通信系统，使用户能够仅通过大脑活动与计算机进行交互。这种活动通常通过脑电图（EEG）来测量。BCI 的一个主要限制是 EEG 的电信号敏感性，当用户移动时，信号会严重退化。这限制了当前基于 EEG 的 BCI 只能由坐着且保持静止的受试者使用，因此限制了 BCI 在视频游戏等应用中的使用。在本文中，我们提出了一项可行性研究，以探讨基于 P300 脑信号的 BCI 系统是否可以在移动的受试者中使用。我们记录了 5 个用户在三种状态下的 EEG 信号：坐着、站立和行走。对记录信号的分析显示...",
     "abstract_source": "openalex_verified",
     "cited_by_count": 59,
     "topics": [
@@ -18664,7 +18728,7 @@
     "pdf_url": "http://infoscience.epfl.ch/record/176125",
     "source_url": "https://dblp.org/rec/journals/computer/LecuyerLRLHS08",
     "abstract_en": "Major challenges must be tackled for brain-computer interfaces to mature into an established communications medium for VR applications, which will range from basic neuroscience studies to developing optimal peripherals and mental gamepads and more efficient brain-signal processing techniques.",
-    "abstract_zh": "",
+    "abstract_zh": "为了让脑-机接口发展成为虚拟现实应用的成熟通信媒介，必须解决重大挑战，这些应用将涵盖从基础神经科学研究到开发优化的外设和脑控游戏手柄，以及更高效的大脑信号处理技术等多个方面。",
     "abstract_source": "openalex_verified",
     "cited_by_count": 478,
     "topics": [
@@ -19838,7 +19902,7 @@
     "pdf_url": "https://inria.hal.science/inria-00134951",
     "source_url": "https://openalex.org/W626707801",
     "abstract_en": "This paper introduces the use of a Fuzzy Inference System (FIS) for classification in EEG-based Brain-Computer Interfaces (BCI) systems. We present our FIS algorithm and compare it, on motor imagery signals, with three other popular classifiers, widely used in the BCI community. Our results show that FIS outperformed a Linear Classifier and reached the same level of accuracy as Support Vector Machine and neural networks. Thus, FIS-based classification is suitable for BCI design. Furthermore, FIS algorithms have two additionnal advantages: they are readable and easily extensible.",
-    "abstract_zh": "",
+    "abstract_zh": "本文介绍了模糊推理系统（FIS）在基于脑电图（EEG）的脑-机接口（BCI）系统中的分类应用。我们提出了我们的FIS算法，并在运动意象信号上将其与BCI社区广泛使用的其他三种流行分类器进行了比较。我们的结果显示，FIS的表现优于线性分类器，并且达到了与支持向量机和神经网络相同的准确水平。因此，基于FIS的分类适用于BCI设计。此外，FIS算法还有两个额外优点：它们易于理解且易于扩展。",
     "abstract_source": "openalex_verified",
     "cited_by_count": 25,
     "topics": [

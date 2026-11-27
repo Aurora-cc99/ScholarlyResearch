@@ -553,7 +553,7 @@
     "openalex_author_id": "https://openalex.org/A5057283436",
     "semantic_scholar_id": "3a5ba0a27256ac842b7e3cbb18c1a65b679c1049",
     "semantic_scholar_author_id": "2295893958",
-    "cited_by_count": 1,
+    "cited_by_count": 2,
     "publication_types": "preprint",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -864,6 +864,74 @@
     "abstract_zh": "简介同步采集EEG-fMRI信号是一种神经影像技术，旨在将EEG的高时间分辨率和fMRI的高空间分辨率相结合，以获得大脑活动的准确动态映射。然而，在 fMRI 下记录 EEG 是有代价的，因为由于强 MRI 磁场 $B_0$ 和梯度切换，它会极大地影响 EEG 信号。这会导致两种主要类型的伪影：梯度伪影和运动伪影。运动伪影是由磁场中的闭合电路感应电流（楞次-法拉第感应定律）这一事实引起的。运动可以通过心肺活动产生，..."
   },
   {
+    "title": "GALA: Gallery-Level Alignment for Real-Life Vision Decoding from EEG",
+    "title_en": "GALA: Gallery-Level Alignment for Real-Life Vision Decoding from EEG",
+    "title_zh": "GALA：用于从 EEG 解码现实视觉的画廊级对齐",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": [
+      "Philippe Forest",
+      "Giulia Lioi",
+      "Mai Pham Quyen",
+      "Alix Lamouroux",
+      "Javen Shi",
+      "Adrien Merlini"
+    ],
+    "doi": "10.48550/arxiv.2611.24206",
+    "dblp_key": "",
+    "paper_url": "https://arxiv.org/abs/2611.24206",
+    "pdf_url": "https://arxiv.org/pdf/2611.24206",
+    "source_url": "https://openalex.org/W7236765031",
+    "abstract_en": "Neural decoding of visual experience from electroencephalography (EEG) has achieved strong performance in intra-subject settings, but current methods fail to generalize across individuals: on the standard 200-way benchmark THINGS-EEG-2, top-1 accuracy drops from above 80% within subjects to about 32% for an unseen subject. Adapting a pre-trained encoder to new subjects and sessions typically requires labeled data, a bottleneck whose collection time severely limits practical device deployment. In a practical Brain-Computer Interface (BCI), however, the possible outcomes are known in advance and form a gallery of candidates, and the unlabeled EEG of the user accumulates as soon as the device is used. We propose a new setting, incremental transductive calibration, in which the decoder is calibrated regularly on all the unlabeled EEG received so far and on the known gallery, without any labels. This setting is closer to the conditions of a deployed BCI than the zero-shot and batch evaluations in current use. We evaluate it with a protocol in which queries arrive one at a time, with unknown and possibly unequal frequencies, and each query is decoded before it is used for calibration. In this setting, we introduce GALA : GAllery-Level Alignment, a label-free calibration method which registers the unlabeled EEG embeddings onto the gallery through shrinkage whitening, hubness correction and a Sinkhorn--Procrustes alignment with query frequencies estimated from the buffer, updated after every query. On THINGS-EEG-2, with a gallery of 200 images, it raises the top-1 accuracy on a new subject from 28% to 67% over 53 minutes of use. Across 60 evaluation settings that vary the gallery size, the query frequencies and the number of repetitions averaged per query, GALA is the most accurate label-free method in every setting, 6.6 points above the best competing method on average at the end of the stream.",
+    "abstract_zh": "通过脑电图（EEG）进行视觉体验的神经解码在受试者内部环境中取得了优异表现，但当前方法未能在个体间推广：在标准的200路基准测试THINGS-EEG-2中，前一准确率在受试者中超过80%降至未被观察的受试者约32%。将预先训练好的编码器适配到新的受试者和新会话时，通常需要带标签的数据，这一瓶颈的收集时间严重限制了设备的实际部署。然而，在实际的脑机接口（BCI）中，可能的结果事先已知并形成候选结果库，用户未标记的脑电图一旦使用设备便会积累。我们提出了一种新的设置——增量传输......",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "脑电基础大模型",
+      "脑机接口与神经解码"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5057283436，2026-11-27更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "giulia_lioi_2b5df94e4dbaa716",
+    "global_record_id": "2b5df94e4dbaa716",
+    "scholar_id": "giulia_lioi",
+    "scholar_name": "朱莉娅·廖伊",
+    "scholar_ids": [
+      "giulia_lioi"
+    ],
+    "scholar_names": [
+      "朱莉娅·廖伊"
+    ],
+    "source_record_ids": [
+      "giulia_lioi_2b5df94e4dbaa716"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "giulia_lioi": {
+        "category_id": "eeg_foundation",
+        "label": "脑电基础模型与通用解码",
+        "scholar_name": "朱莉娅·廖伊",
+        "secondary_tags": [
+          "脑电基础大模型",
+          "脑机接口与神经解码"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "朱莉娅·廖伊：脑电基础模型与通用解码"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "eeg_foundation",
+    "primary_category": "脑电基础模型与通用解码",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
+  },
+  {
     "title": "LSD Relaxes Structural Constraints on Brain Dynamics: A Connectome Harmonic MEG Study",
     "title_en": "LSD Relaxes Structural Constraints on Brain Dynamics: A Connectome Harmonic MEG Study",
     "title_zh": "LSD 放松对大脑动力学的结构约束：连接组谐波 MEG 研究",
@@ -1006,7 +1074,7 @@
     "openalex_author_id": "https://openalex.org/A5051870567",
     "semantic_scholar_id": "dbe37f6b06e68f3a6fc3fac84db8be305ec32b4b",
     "semantic_scholar_author_id": "2243936288",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "publication_types": "article",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -1720,7 +1788,7 @@
     "openalex_author_id": "https://openalex.org/A5057283436",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 22,
+    "cited_by_count": 23,
     "publication_types": "article",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -1812,7 +1880,7 @@
     "openalex_author_id": "https://openalex.org/A5051870567",
     "semantic_scholar_id": "4bd4eb927e9d11b1b9567cf54a39d768d636fbff",
     "semantic_scholar_author_id": "2243936288",
-    "cited_by_count": 148,
+    "cited_by_count": 159,
     "publication_types": "conference-paper",
     "candidate_source": false,
     "source_kind": "Semantic Scholar author works",

@@ -60,7 +60,7 @@
   url = {https://doi.org/10.18653/V1/2026.ACL-DEMO.4},
   howpublished = {ACL (3)},
   annotation = {中文辅助译名：符号思想：整合语言模型和符号推理以实现一致且可解释的人际关系理解},
-  abstract = {Understanding character relationships is essential for interpreting complex narratives and conducting socially grounded AI research.However, manual annotation is time-consuming and low in coverage, while large language models (LLMs) often produce hallucinated or logically inconsistent outputs.We present Sym-bolicThought, a human-in-the-loop framework that combines LLM-based extraction with symbolic reasoning.The system constructs editable character relationship graphs, refines them using seven types of logical constraints, and enables real-time validation and conflict resolution through an interactive interface.To support logical supervision and explainable social analysis, we release a dataset of 160 interpersonal relationships with corresponding logical structures.Experiments show that SymbolicThought improves annotation accuracy and consistency while significantly reducing time cost, offering a practical tool for narrative understanding, explainable AI, and LLM evaluation.The source code and dataset are publicly available on GitHub 1 .},
+  abstract = {Understanding character relationships is essential for interpreting complex narratives and conducting socially grounded AI research. However, manual annotation is time-consuming and low in coverage, while large language models (LLMs) often produce hallucinated or logically inconsistent outputs. We present SymbolicThought, a human-in-the-loop framework that combines LLM-based extraction with symbolic reasoning. The system constructs editable character relationship graphs, refines them using seven types of logical constraints, and enables real-time validation and conflict resolution through an interactive interface. To support logical supervision and explainable social analysis, we release a dataset of 160 interpersonal relationships with corresponding logical structures. Experiments show that SymbolicThought improves annotation accuracy and consistency while significantly reducing time cost, offering a practical tool for narrative understanding, explainable AI, and LLM evaluation. The source code and dataset are publicly available on GitHub (https://github.com/BLPXSPG/SymbolicThought).},
 }
 
 @misc{xu_ruifeng_492df1e8d0c4b4c1,
@@ -113,6 +113,7 @@
   url = {https://doi.org/10.48550/ARXIV.2609.01067},
   howpublished = {CoRR},
   annotation = {中文辅助译名：通过反事实用户参与模拟进行世界模型引导的强化学习},
+  abstract = {Reinforcement learning for user-centric agents is limited by the cost, latency, and risk of collecting online feedback, as well as by the lack of counterfactual comparisons under the same user state. In this paper, we propose World Model-Guided Reinforcement Learning via counterfactual user engagement simulation (WMG-RL), a framework in which a frozen user simulator provides reward supervision before real user exposure. Motivated by language world models, we instantiate the simulator as a User Engagement World Model (UEWM), which treats a recommended item as the agent action and the user's heterogeneous feedback as the environment observation. Rather than learning one fixed environment transition, UEWM learns to infer user-specific dynamics from engagement history and apply them to candidate items. In WMG-RL, a downstream policy proposes multiple candidate items for the same history; UEWM predicts the corresponding engagement feedback in parallel; and the simulated feedback is converted into dense rewards for policy optimization. Experiments show that UEWM provides reliable and transferable reward signals across domains, and that WMG-RL enables a compact 1.7B student policy to match or surpass much larger LLMs on downstream recommendation tasks.},
 }
 
 @misc{xu_ruifeng_66d936f0a531e83e,
@@ -133,6 +134,7 @@
   url = {https://doi.org/10.48550/ARXIV.2607.20485},
   howpublished = {CoRR},
   annotation = {中文辅助译名：语言模型与现实世界用户期望的期望一致},
+  abstract = {Large language models (LLMs) have demonstrated remarkable performance on standard benchmarks, yet it remains largely unexplored whether they truly meet user expectations. Existing evaluation approaches, relying on model heuristics, expert rubrics, or user simulation, fail to capture the diversity and subtlety of real human expectations, causing models to appear competent while misaligning with what users actually seek. We present the first systematic study of user expectations in real-world LLM interactions, proposing a principled procedure to extract semantically rich expectations and introducing ExpectBench, a benchmark grounded in real user expectations. Analyses reveal that current LLMs struggle to satisfy and anticipate what users hope to obtain, highlighting a fundamental source of misalignment. Building on these observations, we propose LENS, a lightweight latent expectation-aware response generation framework. LENS enables models to internalize user expectations and generate better-aligned responses, consistently improving expectation satisfaction and underscoring the importance of explicitly modeling user expectations for realistic human-AI alignment.},
 }
 
 @misc{bin_liang_cuhk_9e4bd321804c4445,
@@ -143,6 +145,7 @@
   url = {https://doi.org/10.48550/ARXIV.2609.02998},
   howpublished = {CoRR},
   annotation = {中文辅助译名：蒸馏前验证：按策略蒸馏的提示级教师门控},
+  abstract = {On-policy distillation (OPD) accelerates post-training by providing dense token-level supervision from a frozen teacher on the student's own rollouts. Vanilla OPD applies this supervision uniformly across prompts, without checking whether the teacher is reliable for each prompt. Because reverse KL is mode-seeking, a confidently wrong teacher can induce a strong yet misleading update. Distributional proxies, such as entropy or teacher-student likelihood agreement, measure uncertainty or agreement but do not directly verify outcome correctness. We introduce Teacher-Gated On-Policy Distillation (TGOPD), built on the principle that teacher reliability should be verified at the prompt level before dense supervision is admitted. TGOPD estimates reliability from a small set of verifier-scored teacher probes and routes each prompt exclusively to dense OPD when the reliability check passes or to verifier-grounded GRPO otherwise. Across 4B and 35B students in mathematics, code, and instruction following, TGOPD outperforms Vanilla OPD in all six single-domain settings and achieves higher seven-benchmark averages at both scales under multi-domain training. By using otherwise-idle teacher capacity for reliability estimation, TGOPD also reduces teacher-side compute waste in asynchronous OPD, increasing teacher-node GPU utilization from 9.8% to 78.9% in the measured 4B single-domain run.},
 }
 
 @misc{xu_ruifeng_57888bfaa148,
@@ -156,6 +159,26 @@
   abstract = {Multimodal Stance Detection (MSD) is a crucial task for understanding public opinion on social media.Existing methods predominantly operate by learning to fuse modalities.They lack an explicit reasoning process to discern how inter-modal dynamics, such as irony or conflict, collectively shape the user's final stance, leading to frequent misjudgments.To address this, we advocate for a paradigm shift from learning to fuse to learning to reason.We introduce MIND, a Meta-cognitive Intuitivereflective Network for Dual-reasoning.Inspired by the dual-process theory of human cognition, MIND operationalizes a self-improving loop.It first generates a rapid, intuitive hypothesis by querying evolving Modality and Semantic Experience Pools.Subsequently, a meta-cognitive reflective stage uses Modality-CoT and Semantic-CoT to scrutinize this initial judgment, distill superior adaptive strategies, and evolve the experience pools themselves.These dual experience structures are continuously refined during training and recalled at inference to guide robust and context-aware stance decisions.Extensive experiments on the MMSD benchmark demonstrate that our MIND significantly outperforms most baseline models and exhibits strong generalization.},
 }
 
+@misc{xu_ruifeng_e074cfdaa3593f34,
+  title = {Self-Evolving Agents Can Repair Failures but Struggle to Generalize from Them},
+  author = {Weixiang Zhao and Yanyan Zhao and Bin Liang and Yichen Zhang and Bing Qin and Ruifeng Xu and Jinming Bai and Ting Liu},
+  year = {2026},
+  doi = {10.48550/ARXIV.2610.22984},
+  url = {https://doi.org/10.48550/ARXIV.2610.22984},
+  howpublished = {CoRR},
+  annotation = {中文辅助译名：自我进化代理可以修复失败，但难以从中泛化},
+}
+
+@misc{bin_liang_cuhk_d812c4d9eb89152b,
+  title = {CivWorldBench: Evaluating Language World Models in Structured Multi-Agent Sandbox Worlds},
+  author = {Zhengwei Tao and Kuan Li and Bin Liang and Kam-Fai Wong and Jiaxuan You and Haofei Yu and Liang Chen and Chenran Cai and Miaomiao Li and Ang Li},
+  year = {2026},
+  doi = {10.48550/ARXIV.2610.16450},
+  url = {https://doi.org/10.48550/ARXIV.2610.16450},
+  howpublished = {CoRR},
+  annotation = {中文辅助译名：CivWorldBench：在结构化多智能体沙盒世界中评估语言世界模型},
+}
+
 @misc{bin_liang_cuhk_bf0dd18b8cbc31b5,
   title = {EventWeave: A Dynamic Framework for Capturing Core and Supporting Events in Dialogue Systems},
   author = {Binyang Li and Zhengyi Zhao and Bin Liang and Yiming Du and Shubo Zhang and Zhongyang Li and Kam-Fai Wong and Baojun Wang},
@@ -164,7 +187,7 @@
   url = {https://doi.org/10.18653/V1/2026.ACL-LONG.198},
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：EventWeave：用于捕获对话系统中的核心和支持事件的动态框架},
-  abstract = {Zhengyi Zhao, Shubo Zhang, Yiming Du, Bin Liang, Baojun Wang, Zhongyang Li, Binyang Li, Kam-Fai Wong. Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2026.},
+  abstract = {Large language models have improved dialogue systems, but often process conversational turns in isolation, overlooking the event structures that guide natural interactions. Hence we introduce EventWeave, a framework that explicitly models relationships between conversational events to generate more contextually appropriate dialogue responses. EventWeave constructs a dynamic event graph that distinguishes between core events (main goals) and supporting events (interconnected details), employing a multi-head attention mechanism to selectively determine which events are most relevant to the current turn. Unlike summarization or standard graph-based approaches, our method captures three distinct relationship types between events, allowing for more nuanced context modeling. Experiments on three dialogue datasets demonstrate that EventWeave produces more natural and contextually appropriate responses while requiring less computational overhead than models processing the entire dialogue history. Ablation studies confirm improvements stem from better event relationship modeling rather than increased information density. Our approach effectively balances comprehensive context understanding with generating concise responses, maintaining strong performance across various dialogue lengths through targeted optimization techniques.},
 }
 
 @misc{xu_ruifeng_a5efb02761e80768,
@@ -182,9 +205,11 @@
   title = {Memory-T1: Reinforcement Learning for Temporal Reasoning in Multi-session Agents},
   author = {Fei Mi and Jeff Z. Pan and Boyang Xue and Lifeng Shang and Haoli Bai and Kam-Fai Wong and Zhaowei Wang and Yiming Du and Baojun Wang and Bin Liang and Wenyu Huang and Yuxin Jiang and Yifan Xiang and Xingshan Zeng},
   year = {2026},
-  url = {https://dblp.org/rec/conf/iclr/DuWXWHXLZMBSPJW26},
+  doi = {10.48550/ARXIV.2512.20092},
+  url = {https://doi.org/10.48550/ARXIV.2512.20092},
   howpublished = {ICLR},
   annotation = {中文辅助译名：Memory-T1：多会话智能体中时间推理的强化学习},
+  abstract = {Temporal reasoning over long, multi-session dialogues is a critical capability for conversational agents. However, existing works and our pilot study have shown that as dialogue histories grow in length and accumulate noise, current long-context models struggle to accurately identify temporally pertinent information, significantly impairing reasoning performance. To address this, we introduce Memory-T1, a framework that learns a time-aware memory selection policy using reinforcement learning (RL). It employs a coarse-to-fine strategy, first pruning the dialogue history into a candidate set using temporal and relevance filters, followed by an RL agent that selects the precise evidence sessions. The RL training is guided by a multi-level reward function optimizing (i) answer accuracy, (ii) evidence grounding, and (iii) temporal consistency. In particular, the temporal consistency reward provides a dense signal by evaluating alignment with the query time scope at both the session-level (chronological proximity) and the utterance-level (chronological fidelity), enabling the agent to resolve subtle chronological ambiguities. On the Time-Dialog benchmark, Memory-T1 boosts a 7B model to an overall score of 67.0\%, establishing a new state-of-the-art performance for open-source models and outperforming a 14B baseline by 10.2\%. Ablation studies show temporal consistency and evidence grounding rewards jointly contribute to a 15.0\% performance gain. Moreover, Memory-T1 maintains robus},
 }
 
 @misc{bin_liang_cuhk_91171b98c5c004c6,
@@ -195,6 +220,7 @@
   url = {https://doi.org/10.48550/ARXIV.2608.26101},
   howpublished = {CoRR},
   annotation = {中文辅助译名：RefVideo-6M：用于教学视频编辑的可靠的基于参考的数据集},
+  abstract = {Recent advances in video editing have been largely driven by large-scale instruction-based datasets. However, existing datasets still suffer from two critical limitations. First, target videos are commonly produced by automatic editing models, which may introduce visible artifacts and unreliable supervision signals. Second, most public datasets rely primarily on textual instructions, while lacking visual references that are crucial for precise, identity-preserving, and controllable editing. To address these limitations, we introduce RefVideo-6M, a large-scale reference-guided editing dataset containing 5 million video editing samples and 1 million image editing samples. To ensure reliable supervision, our dataset uses a construction pipeline that treats artifact-free real videos as editing targets and generates quality-filtered input conditions with multiple editing experts. In addition, it provides approximately 6 million visual references, covering diverse reference types and editing scenarios, thereby enabling models to learn fine-grained visual correspondence beyond text-only instructions. Based on RefVideo-6M, we further train a reference-guided video editing model, Ref-MoT, to evaluate the effectiveness and scalability of the proposed dataset. Extensive experiments demonstrate that RefVideo-6M provides substantially more reliable supervision than existing datasets and enables the training of powerful editing models with improved visual quality, controllability, and refe},
 }
 
 @misc{bin_liang_cuhk_038d0469de31904e,
@@ -205,6 +231,7 @@
   url = {https://doi.org/10.48550/ARXIV.2609.35954},
   howpublished = {CoRR},
   annotation = {中文辅助译名：ROSS：通过选择性监督从自我生成的部署中重新学习},
+  abstract = {Large language model post-training generates self-generated rollouts through reinforcement learning and on-policy distillation, yet this experience is often treated as stale once the policy advances. Historical rollouts can remain compatible with a later policy while preserving behaviors that the policy no longer expresses reliably. However, they may also contain mistakes, abandoned attempts, and redundant actions that should not be imitated, motivating finer-grained selective supervision. We introduce ROSS (Relearning from Self-Generated Rollouts through Selective Supervision), which preserves the full historical trajectory as context while applying loss only to selected model-generated continuations. Across domain-specific reinforcement learning, multi-teacher on-policy distillation, and agentic reinforcement learning, ROSS consistently improves upstream checkpoints and outperforms baselines across mathematics, code generation, instruction following, and software engineering. On Qwen3.6-35B-A3B, ROSS improves the six-benchmark MOPD average from 58.40% to 62.20% and SWE-bench Verified from 64.20% to 68.40%. These results show that self-rollout training leaves behind reusable behavioral experience that can yield further gains through offline supervised fine-tuning (SFT), without additional policy rollouts.},
 }
 
 @misc{bin_liang_cuhk_344691df4ac4bf9c,
@@ -225,6 +252,7 @@
   url = {https://doi.org/10.48550/ARXIV.2503.23673},
   howpublished = {CoRR},
   annotation = {中文辅助译名：地点和地点：生物医学合成数据增强的迭代辩论},
+  abstract = {In Biomedical Natural Language Processing (BioNLP) tasks, such as Relation Extraction, Named Entity Recognition, and Text Classification, the scarcity of high-quality data remains a significant challenge. This limitation poisons large language models to correctly understand relationships between biological entities, such as molecules and diseases, or drug interactions, and further results in potential misinterpretation of biomedical documents. To address this issue, current approaches generally adopt the Synthetic Data Augmentation method which involves similarity computation followed by word replacement, but counterfactual data are usually generated. As a result, these methods disrupt meaningful word sets or produce sentences with meanings that deviate substantially from the original context, rendering them ineffective in improving model performance. To this end, this paper proposes a biomedical-dedicated rationale-based synthetic data augmentation method. Beyond the naive lexicon similarity, specific bio-relation similarity is measured to hold the augmented instance having a strong correlation with bio-relation instead of simply increasing the diversity of augmented data. Moreover, a multi-agents-involved reflection mechanism helps the model iteratively distinguish different usage of similar entities to escape falling into the mis-replace trap. We evaluate our method on the BLURB and BigBIO benchmark, which includes 9 common datasets spanning four major BioNLP tasks. Our ex},
 }
 
 @misc{xu_ruifeng_806c17182b741108,
@@ -301,6 +329,7 @@
   url = {https://doi.org/10.48550/ARXIV.2510.11052},
   howpublished = {CoRR},
   annotation = {中文辅助译名：潜在细化解码：通过细化信念状态来增强基于扩散的语言模型},
+  abstract = {Autoregressive (AR) models remain the dominant paradigm for natural language generation, but their strictly sequential decoding process leads to high inference latency. Recent diffusion-inspired language models, such as LLaDA and Dream, alleviate this issue through parallel generation, yet they still face two key limitations: information loss, since predictive distributions over non-finalised tokens are discarded at each step, and unstable commitment dynamics, where local token decisions are not sufficiently coordinated at the global level. We propose Latent Refinement Decoding (LRD), a two-stage decoding framework consisting of Latent Refinement and a Predictive Feedback Loop. In the first stage, LRD keeps masked positions as distributional mixtures of predicted tokens and the mask embedding, enabling the model to form more globally consistent beliefs before committing tokens. In the second stage, LRD progressively finalises confident tokens while preserving uncertain ones for further iterative refinement, with KL-divergence dynamics serving as a stable criterion for convergence and early stopping. Experiments show that LRD improves performance on both coding tasks, including HumanEval by 6.3 and MBPP by 2.6, and reasoning tasks, including GSM8K by 2.9 and MATH500 by 3.8, while achieving up to 10.6x overall speedup. Moreover, LRD is compatible with single-token decoding, multi-token threshold commitment, and system-level accelerators; when combined with Fast-dLLM, it reaches},
 }
 
 @misc{xu_ruifeng_c9764196908afef3,
@@ -354,7 +383,7 @@
   url = {https://aclanthology.org/2025.naacl-long.362/},
   howpublished = {ACL Anthology author bibliography},
   annotation = {中文辅助译名：通过反事实增强校准减轻姿态检测中大型语言模型的偏差},
-  abstract = {Ang Li, Jingqian Zhao, Bin Liang, Lin Gui, Hui Wang, Xi Zeng, Xingwei Liang, Kam-Fai Wong, Ruifeng Xu. Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers). 2025.},
+  abstract = {Stance detection is critical for understanding the underlying position or attitude expressed toward a topic. Large language models (LLMs) have demonstrated significant advancements across various natural language processing tasks including stance detection, however, their performance in stance detection is limited by biases and spurious correlations inherent due to their data-driven nature. Our statistical experiment reveals that LLMs are prone to generate biased stances due to sentiment-stance spurious correlations and preference towards certain individuals and topics. Furthermore, the results demonstrate a strong negative correlation between stance bias and stance detection performance, underscoring the importance of mitigating bias to enhance the utility of LLMs in stance detection. Therefore, in this paper, we propose a Counterfactual Augmented Calibration Network (FACTUAL), which a novel calibration network is devised to calibrate potential bias in the stance prediction of LLMs. Further, to address the challenge of effectively learning bias representations and the difficulty in the generalizability of debiasing, we construct counterfactual augmented data. This approach enhances the calibration network, facilitating the debiasing and out-of-domain generalization. Experimental results on in-target and zero-shot stance detection tasks show that the proposed FACTUAL can effectively mitigate biases of LLMs, achieving state-of-the-art results.},
 }
 
 @misc{xu_ruifeng_0904401b4d6b7af6,
@@ -398,7 +427,7 @@
   url = {https://aclanthology.org/2025.emnlp-main.1069/},
   howpublished = {ACL Anthology author bibliography},
   annotation = {中文辅助译名：通过Fragment-then-Compose 框架},
-  abstract = {Cai Ke, Yiming Du, Bin Liang, Yifan Xiang, Lin Gui, Zhongyang Li, Baojun Wang, Yue Yu, Hui Wang, Kam-Fai Wong, Ruifeng Xu. Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing. 2025.},
+  abstract = {Large language models (LLMs) have made significant breakthroughs in extracting useful information from conversation history to enhance the response in long-term conversations. Summarizing useful information from historical conversations has achieved remarkable performance, which, however, may introduce irrelevant or redundant information, making it difficult to flexibly choose and integrate key information from different sessions during memory retrieval. To address this issue, we propose a Fragment-then-Compose framework, a novel memory utilization approach for long-term open-domain conversation, called *FraCom*. To be specific, inspired by the concept of proposition representation from Cognitive Psychology, we first represent the conversation history as a series of predicates plus arguments for propositional representation to preserve key information useful for memory ("**Fragment**”). Then, we compose propositional graphs for the conversation history based on the connection between shared arguments ("**Compose**”). During retrieval, we retrieve relevant propositions from the graph based on arguments from the current query. This essentially allows for flexible and effective utilization of related information in long-term memory for better response generation towards a query. Experimental results on four long-term open-domain conversation datasets demonstrate the effectiveness of our *FraCom* in memory utilization and its ability to enhance response generation for LLMs.},
 }
 
 @misc{xu_ruifeng_33a3bafb0a28,
@@ -430,7 +459,7 @@
   url = {https://aclanthology.org/2025.acl-long.593/},
   howpublished = {ACL Anthology author bibliography},
   annotation = {中文辅助译名：用于论证质量评估的多角色框架},
-  abstract = {Bojun Jin, Jianzhu Bao, Yufang Hou, Yang Sun, Yice Zhang, Huajie Wang, Bin Liang, Ruifeng Xu. Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2025.},
+  abstract = {Argument quality assessment faces inherent challenges due to its subjective nature, where different evaluators may assign varying quality scores for an argument based on personal perspectives. Although existing datasets collect opinions from multiple annotators to model subjectivity, most existing computational methods fail to consider multi-perspective evaluation. To address this issue, we propose MPAQ, a multi-persona framework for argument quality assessment that simulates diverse evaluator perspectives through large language models. It first dynamically generates targeted personas tailored to an input argument, then simulates each persona’s reasoning process to evaluate the argument quality from multiple perspectives. To effectively generate fine-grained quality scores, we develop a coarse-to-fine scoring strategy that first generates a coarse-grained integer score and then refines it into a fine-grained decimal score. Experiments on IBM-Rank-30k and IBM-ArgQ-5.3kArgs datasets demonstrate that MPAQ consistently outperforms strong baselines while providing comprehensive multi-perspective rationales.},
 }
 
 @misc{xu_ruifeng_fa9fc99d41348397,
@@ -545,7 +574,7 @@
   url = {https://doi.org/10.18653/V1/2025.EMNLP-MAIN.176},
   howpublished = {EMNLP},
   annotation = {中文辅助译名：MemeReaCon：探索大型视觉语言模型中的语境模因理解},
-  abstract = {Zhengyi Zhao, Shubo Zhang, Yuxi Zhang, Yanxi Zhao, Yifan Zhang, Zezhong Wang, Huimin Wang, Yutian Zhao, Bin Liang, Yefeng Zheng, Binyang Li, Kam-Fai Wong, Xian Wu. Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing. 2025.},
+  abstract = {Memes have emerged as a popular form of multimodal online communication, where their interpretation heavily depends on the specific context in which they appear. Current approaches predominantly focus on isolated meme analysis, either for harmful content detection or standalone interpretation, overlooking a fundamental challenge: the same meme can express different intents depending on its conversational context. This oversight creates an evaluation gap: although humans intuitively recognize how context shapes meme interpretation, Large Vision Language Models (LVLMs) can hardly understand context-dependent meme intent. To address this critical limitation, we introduce MemeReaCon, a novel benchmark specifically designed to evaluate how LVLMs understand memes in their original context. We collected memes from five different Reddit communities, keeping each meme’s image, the post text, and user comments together. We carefully labeled how the text and meme work together, what the poster intended, how the meme is structured, and how the community responded. Our tests with leading LVLMs show a clear weakness: models either fail to interpret critical information in the contexts, or overly focus on visual details while overlooking communicative purpose. MemeReaCon thus serves both as a diagnostic tool exposing current limitations and as a challenging benchmark to drive development toward more sophisticated LVLMs of the context-aware understanding.},
 }
 
 @misc{bin_liang_cuhk_43d158472a450d1f,
@@ -562,9 +591,11 @@
   title = {PEARL: Towards Permutation-Resilient LLMs},
   author = {Li Shen and Yang Deng and Xiaoyan Zhao and Bin Liang and Kam-Fai Wong and Liang Chen},
   year = {2025},
-  url = {https://dblp.org/rec/conf/iclr/000100Z0W25},
+  doi = {10.48550/ARXIV.2502.14628},
+  url = {https://doi.org/10.48550/ARXIV.2502.14628},
   howpublished = {ICLR},
   annotation = {中文辅助译名：PEARL：走向具有排列弹性的大语言模型},
+  abstract = {The in-context learning (ICL) capability of large language models (LLMs) enables them to perform challenging tasks using provided demonstrations. However, ICL is highly sensitive to the ordering of demonstrations, leading to instability in predictions. This paper shows that this vulnerability can be exploited to design a natural attack - difficult for model providers to detect - that achieves nearly 80% success rate on LLaMA-3 by simply permuting the demonstrations. Existing mitigation methods primarily rely on post-processing and fail to enhance the model's inherent robustness to input permutations, raising concerns about safety and reliability of LLMs. To address this issue, we propose Permutation-resilient learning (PEARL), a novel framework based on distributionally robust optimization (DRO), which optimizes model performance against the worst-case input permutation. Specifically, PEARL consists of a permutation-proposal network (P-Net) and the LLM. The P-Net generates the most challenging permutations by treating it as an optimal transport problem, which is solved using an entropy-constrained Sinkhorn algorithm. Through minimax optimization, the P-Net and the LLM iteratively optimize against each other, progressively improving the LLM's robustness. Experiments on synthetic pre-training and real-world instruction tuning tasks demonstrate that PEARL effectively mitigates permutation attacks and enhances performance. Notably, despite being trained on fewer shots and shorter},
 }
 
 @misc{xu_ruifeng_b31b7fdb76aa96c7,
@@ -592,9 +623,11 @@
   title = {Señorita-2M: A High-Quality Instruction-based Dataset for General Video Editing by Video Specialists},
   author = {Bojia Zi and Xianbiao Qi and Youze Huang and Marco Chen and Shihao Zhao and Rong Xiao and Shaozhe Hao and Kam-Fai Wong and Bin Liang and Penghui Ruan},
   year = {2025},
-  url = {https://dblp.org/rec/conf/nips/ZiRCQHZHLXW25},
+  doi = {10.48550/ARXIV.2502.06734},
+  url = {https://doi.org/10.48550/ARXIV.2502.06734},
   howpublished = {NeurIPS},
   annotation = {中文辅助译名：Señorita-2M：基于指令的高质量数据集，供视频专家进行一般视频编辑},
+  abstract = {Recent advancements in video generation have spurred the development of video editing techniques, which can be divided into inversion-based and end-to-end methods. However, current video editing methods still suffer from several challenges. Inversion-based methods, though training-free and flexible, are time-consuming during inference, struggle with fine-grained editing instructions, and produce artifacts and jitter. On the other hand, end-to-end methods, which rely on edited video pairs for training, offer faster inference speeds but often produce poor editing results due to a lack of high-quality training video pairs. In this paper, to close the gap in end-to-end methods, we introduce Señorita-2M, a high-quality video editing dataset. Señorita-2M consists of approximately 2 millions of video editing pairs. It is built by crafting four high-quality, specialized video editing models, each crafted and trained by our team to achieve state-of-the-art editing results. We also propose a filtering pipeline to eliminate poorly edited video pairs. Furthermore, we explore common video editing architectures to identify the most effective structure based on current pre-trained generative model. Extensive experiments show that our dataset can help to yield remarkably high-quality video editing results. More details are available at https://senorita-2m-dataset.github.io.},
 }
 
 @misc{bin_liang_cuhk_416fc16a51f10a0d,
@@ -674,7 +707,8 @@
   title = {Bounded and Uniform Energy-based Out-of-distribution Detection for Graphs},
   author = {Xiaofang Zhang and Lin Gui and Xingkai Yao and Shenzhi Yang and An Liu and Bin Liang},
   year = {2024},
-  url = {https://dblp.org/rec/conf/icml/YangLLGYZ24},
+  doi = {10.48550/ARXIV.2504.13429},
+  url = {https://doi.org/10.48550/ARXIV.2504.13429},
   howpublished = {ICML},
   annotation = {中文辅助译名：基于有界和均匀能量的图分布外检测},
 }
@@ -761,7 +795,7 @@
   year = {2024},
   doi = {10.48550/ARXIV.2403.05427},
   url = {https://doi.org/10.48550/ARXIV.2403.05427},
-  howpublished = {CoRR},
+  howpublished = {IEEE Transactions on Audio Speech and Language Processing},
   annotation = {中文辅助译名：用贴纸回复：贴纸检索的新数据集和模型},
   abstract = {Using stickers in online chatting is very prevalent on social media platforms, where the stickers used in the conversation can express someone's intention/emotion/attitude in a vivid, tactful, and intuitive way. Existing sticker retrieval research typically retrieves stickers based on context and the current utterance delivered by the user. That is, the stickers serve as a supplement to the current utterance. However, in the real-world scenario, using stickers to express what we want to say rather than as a supplement to our words only is also important. Therefore, in this paper, we create a new dataset for sticker retrieval in conversation, called \textbfStickerInt, where stickers are used to reply to previous conversations or supplement our words. Based on the created dataset, we present a simple yet effective framework for sticker retrieval in conversation based on the learning of intention and the cross-modal relationships between conversation context and stickers, coined as \textbfInt-RA. Specifically, we first devise a knowledge-enhanced intention predictor to introduce the intention information into the conversation representations. Subsequently, a relation-aware sticker selector is devised to retrieve the response sticker via cross-modal relationships. Extensive experiments on two datasets show that the proposed model achieves state-of-the-art performance and generalization capability in sticker retrieval. The dataset and source code of this work are released at h},
 }

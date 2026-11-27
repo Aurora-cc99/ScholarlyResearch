@@ -86,11 +86,13 @@
     "paper_url": "https://doi.org/10.1145/3770855.3817966",
     "pdf_url": "https://doi.org/10.1145/3770855.3817966",
     "source_url": "https://openalex.org/W7197050092",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "LLM-as-Aligner has emerged as a prevalent pre-training paradigm for Text-Attributed Graphs (TAGs), aligning graph and text modalities into a shared embedding space via CLIP-style contrastive learning. While effective on individual downstream tasks, we observe severe catastrophic forgetting when such models are sequentially fine-tuned on streaming tasks. Although parameter-efficient fine-tuning alleviates forgetting to some extent, it remains insufficient to resolve task interference and ineffective knowledge transfer. In this work, we study graph continual learning for LLM-as-Aligner models on TAGs, with the goal of mitigating interference while promoting positive transfer across tasks. This setting introduces two fundamental challenges: (1) heterogeneous downstream tasks induce shifting optimization objectives, hindering unified fine-tuning; and (2) graph and text encoders exhibit different sensitivities to adaptation, making uncoordinated updates prone to misalignment. To address these challenges, we propose G 2 LoRA, a continual learning framework for TAGs. G 2 LoRA unifies node-, link-, and graph-level tasks under a single graph--text alignment objective, and enables consistent optimization across domain/class/task incremental modes. To reduce task interference while encouraging positive transfer, G 2 LoRA performs category-aware gradient projection in structured subspaces, resolving conflicting updates and enabling conditional backward transfer to balance forward and backward knowledge flow. To further prevent cross-modal drift, G 2 LoRA introduces gradient magnitude modulation to coordinate update rates between graph and text encoders. Extensive experiments on benchmark datasets demonstrate that G 2 LoRA consistently outperforms strong baselines across different backbone architectures, achieving superior continual performance and transferability.",
+    "abstract_zh": "LLM-as-Aligner 已成为文本属性图（TAGs）的一种流行预训练范式，通过类似 CLIP 的对比学习将图和文本模态对齐到共享的嵌入空间。虽然在单独的下游任务上效果显著，但我们观察到，当此类模型在流式任务上进行连续微调时，会出现严重的灾难性遗忘。尽管参数高效的微调在一定程度上缓解了遗忘，但仍不足以解决任务干扰问题，也无法有效实现知识迁移。在本工作中，我们研究了 TAGs 上 LLM-as-Aligner 模型的图持续学习，目标是减轻干扰，同时促进跨任务的正向迁移。该设置引入了两个基本挑战：（1...",
+    "abstract_source": "openalex_verified",
     "cited_by_count": 1,
-    "topics": [],
+    "topics": [
+      "多模态与大语言模型"
+    ],
     "verification": "OpenAlex作者实体与机构消歧核验（A5001199597）",
     "status": "已索引出版记录",
     "source_kind": "openalex_verified",
@@ -219,7 +221,7 @@
     "abstract_en": "Explicit Chain-of-Thought (CoT) improves the reasoning performance of large language models (LLMs) but often incurs high inference cost due to verbose token-level traces. While recent approaches reduce this overhead via concise prompting or step pruning, they largely truncate what the model says rather than internalize what the model thinks. Latent reasoning offers a promising alternative by performing computation in the hidden space, yet prior methods face two critical challenges. Many existing approaches rely on rigid point-to-point alignment, forcing a latent token to approximate the final representation of a reasoning step, which can be insufficient to capture the dense, variable-length semantics of an entire reasoning segment. Furthermore, these methods often suffer from a lack of interpretability: latent states are commonly produced by unconstrained optimization or embedding mixing, yielding vectors that are difficult to decode or audit under the pretrained language head. We propose SPOT (Span-level Pause Of Thought), a flexible framework that compresses explicit CoT into compact latent <pause> tokens without enforcing a fixed response template. At the core of SPOT is Span-level Semantic Alignment, a Sinkhorn optimal-transport objective that softly matches each <pause> token to the semantics of an entire reasoning segment, overcoming the rigidity of step-end alignment. To further improve interpretability, SPOT introduces a Frozen-Head Decoding Constraint that keeps latent states directly decodable as token distributions under the frozen pretrained LM head, enabling readable keyword interpretations of latent thoughts. Moreover, with two-stage training and without direct token-level supervision on <pause>, SPOT enables controllable implicit reasoning intensity at inference. Experiments on main reasoning benchmarks demonstrate that SPOT improves accuracy by 2.3 points on average while reducing generated tokens by 37.5% and provides faithful semantic interpretations of the latent reasoning process.",
     "abstract_zh": "显式思想链 (CoT) 提高了大型语言模型 (LLM) 的推理性能，但由于详细的标记级跟踪，通常会产生较高的推理成本。虽然最近的方法通过简洁的提示或步骤修剪来减少这种开销，但它们很大程度上截断了模型所说的内容，而不是内化了模型的想法。潜在推理通过在隐藏空间中执行计算提供了一种有前途的替代方案，但现有方法面临两个关键挑战。许多现有方法依赖于严格的点对点对齐，迫使潜在标记近似推理步骤的最终表示，这可能不足以捕获整个推理段的密集、可变长度语义。进一步...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5001199597）",
     "status": "已索引出版记录",
@@ -309,7 +311,7 @@
     "abstract_en": "Large language model (LLM) agents are moving beyond prompting alone. ChatGPT marked the rise of general-purpose LLM assistants, DeepSeek showed that on-policy reinforcement learning with verifiable rewards can improve reasoning and tool use, and OpenClaw highlights a newer direction in which agents accumulate persistent memory and reusable skills. Yet the research landscape remains fragmented across post-training, retrieval, memory, and skill systems. This survey studies these developments under a single notion of \\emph{adaptation}: improving an agent, its tools, or their interaction after pretraining. We organize the field with a four-paradigm framework spanning agent adaptation and tool adaptation. On the agent side, A1 (tool-execution-signaled) and A2 (agent-output-signaled) improve the agent itself through supervised fine-tuning, preference optimization, and reinforcement learning with verifiable rewards. On the tool side, T1 (agent-agnostic) provides reusable pre-trained modules any agent can call, while T2 (agent-supervised) uses the agent's outputs to train memory systems, skill libraries, or lightweight subagents. Using this framework, we review post-training methods, adaptive memory architectures, and agent skills; compare their trade-offs in cost, flexibility, and generalization; and summarize evaluation practices across deep research, software development, computer use, and drug discovery. We conclude by outlining open problems in agent-tool co-adaptation, continual learning, safety, and efficient deployment.",
     "abstract_zh": "大型语言模型 (LLM) 智能体正在超越单纯的提示。 ChatGPT 标志着通用 LLM 助理的兴起，DeepSeek 表明具有可验证奖励的策略强化学习可以改善推理和工具使用，而 OpenClaw 则强调了智能体积累持久记忆和可重用技能的新方向。然而，培训后、检索、记忆和技能系统的研究领域仍然支离破碎。这项调查在\\emph{适应}的单一概念下研究了这些发展：在预训练后改进智能体、其工具或它们的交互。我们用涵盖智能体适应和工具适应的四范式框架来组织该领域。在智能体端，A1（工具-执行-si...",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 52,
+    "cited_by_count": 56,
     "topics": [
       "多模态与大语言模型",
       "强化学习与决策优化"
@@ -457,7 +459,7 @@
     "abstract_en": "Learning from preference feedback is essential for aligning large language models (LLMs) with human values and improving the quality of generated responses.However, existing preference learning methods rely heavily on curated data from humans or advanced LLMs, which is costly and difficult to scale.In this work, we present PUGC, a novel framework that leverages implicit human Preferences in unlabeled User-Generated Content (UGC) to generate preference data.Although UGC is not explicitly created to guide LLMs in generating human-preferred responses, it often reflects valuable insights and implicit preferences from its creators that has the potential to address readers' questions.PUGC transforms UGC into user queries and generates responses from the policy model.The UGC is then leveraged as a reference text for response scoring, aligning the model with these implicit preferences.This approach improves the quality of preference data while enabling scalable, domain-specific alignment.Experimental results on Alpaca Eval 2 show that models trained with DPO and PUGC achieve a 9.37% performance improvement over traditional methods, setting a 35.93% state-of-the-art length-controlled win rate using Mistral-7B-Instruct.Further studies highlight gains in reward quality, domain-specific alignment effectiveness, robustness against UGC quality, and theory of mind capabilities.Our code and dataset are available at https:// zhaoxuan.info/PUGC.github.io/.",
     "abstract_zh": "从偏好反馈中学习对于使大语言模型 (LLM) 与人类价值观保持一致并提高生成的响应的质量至关重要。然而，现有的偏好学习方法严重依赖于人类或高级 LLM 的精选数据，这是昂贵且难以扩展的。在这项工作中，我们提出了 PUGC，这是一种新颖的框架，它利用未标记的用户生成内容 (UGC) 中的隐式人类偏好来生成偏好数据。尽管 UGC 并不是明确创建的来指导 LLM 生成人类偏好的PUGC 将 UGC 转化为用户查询并生成响应...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 23,
+    "cited_by_count": 26,
     "topics": [
       "强化学习与决策优化"
     ],
@@ -586,7 +588,7 @@
     "abstract_en": "This paper presents the Local Homophily Graph Neural Network (LH-GNN), a novel framework for Graph Anomaly Detection (GAD).Anomalous activities in graphs often exhibit a complex interplay of homophily and heterophily, with our analysis revealing that anomalous nodes typically display a higher degree of heterophily compared to normal nodes.Existing GNN-based methods start to incorporate heterophily modeling but fail to address two critical challenges: (1) the efficiency challenge, as traditional spectral decomposition based methods are computationally expensive, and (2) the local homophily estimation challenge, where prior knowledge of node-wise homophily ratios is often unavailable.To address these challenges, LH-GNN introduces a lightweight polynomial graph filter that dynamically adjusts to node-specific homophily ratios, enabling efficient representation learning for both normal and anomalous nodes through adaptable heterophilic and homophilic bases.This design achieves linear time complexity, significantly improving computational efficiency.Additionally, we propose an iterative prototype learning strategy to estimate local homophily values without requiring additional labels.This strategy leverages class prototypes and uncertainty measures to assign reliable pseudolabels, effectively capturing node-wise homophily.Together, these innovations enable LH-GNN to overcome the limitations of existing methods.Extensive experiments on four benchmark datasets demonstrate that LH-GNN outperforms state-of-the-art methods in both effectiveness and efficiency, achieving 4.4% improvements in detection accuracy and 11× computational speedup 1 .",
     "abstract_zh": "本文提出了局部同质图神经网络（LH-GNN），这是一种用于图异常检测（GAD）的新颖框架。图中的异常活动通常表现出同质和异质的复杂相互作用，我们的分析表明，与正常节点相比，异常节点通常表现出更高程度的异质性。现有的基于 GNN 的方法开始纳入异质性建模，但未能解决两个关键挑战：（1）与传统方法一样，效率挑战基于谱分解的方法计算成本很高，并且（2）局部同质性估计挑战，其中节点同质性比率的先验知识通常无法获得。为了解决这些挑战，LH-GNN 引入了一种轻量级...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 7,
+    "cited_by_count": 8,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5001199597）",
     "status": "已索引出版记录",
@@ -669,7 +671,7 @@
     "abstract_en": "Interictal epileptiform discharges (IEDs) are crucial for epilepsy diagnosis and management. New electroencephalographic (EEG) devices with fewer electrodes are more accessible, but their ability to detect IEDs is uncertain. The aim of this study is to determine whether IEDs can be reliably detected in reduced-channel EEG data, enabling broader epilepsy diagnosis. Using EEG samples from 3378 patients and an external validation set of 51 patients, we trained Cyclops, a deep neural network designed to function across various channel configurations. Performance was evaluated using area under the receiver operating characteristic curve (AUROC) and other clinically relevant metrics, including IED source location sensitivity. Cyclops demonstrated strong performance even with minimal channels. AUROC for one channel was .876 (95% confidence interval [CI] = .854-.897); best configuration based on a clinically available product was .950 (95% CI = .936-.962); for the detection of focal IEDs with two local channels, AUROC values ranged from .701 (95% CI = .656-.745) to .930 (95% CI = .902-.955), with a median AUROC of .809. On the external validation set, performance ranged from .692 (95% CI = .593-.782) to .949 (95% CI = .922-.972), with a median AUROC of .846. Thus, Cyclops demonstrates that effective IED detection is possible with reduced EEG setups, enhancing accessibility and expanding epilepsy diagnosis to broader patient populations.",
     "abstract_zh": "发作间期癫痫样放电（IED）对于癫痫的诊断和治疗至关重要。电极较少的新型脑电图 (EEG) 设备更容易使用，但其检测简易爆炸装置的能力尚不确定。本研究的目的是确定是否可以在减少通道脑电图数据中可靠地检测到简易爆炸装置，从而实现更广泛的癫痫诊断。使用来自 3378 名患者的脑电图样本和 51 名患者的外部验证集，我们训练了 Cyclops，这是一种旨在跨各种通道配置运行的深度神经网络。使用受试者工作特征曲线下面积 (AUROC) 和其他临床相关指标（包括简易爆炸装置源位置敏感性）评估性能。独眼巨人展示了...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 4,
+    "cited_by_count": 5,
     "topics": [
       "医学影像与脑疾病诊断"
     ],
@@ -681,10 +683,12 @@
     "scholar_id": "chaoqi_yang",
     "scholar_name": "杨超麒",
     "scholar_ids": [
-      "chaoqi_yang"
+      "chaoqi_yang",
+      "jing_jin_ecust"
     ],
     "scholar_names": [
-      "杨超麒"
+      "杨超麒",
+      "金晶"
     ],
     "source_record_ids": [
       "chaoqi_yang_fd41ae7c1031d6e3"
@@ -703,10 +707,21 @@
         ],
         "confidence": "medium",
         "note": ""
+      },
+      "jing_jin_ecust": {
+        "category_id": "eeg_affect_rec",
+        "label": "脑电情感识别与多模态生理计算",
+        "scholar_name": "金晶",
+        "secondary_tags": [
+          "医学影像与脑疾病诊断"
+        ],
+        "confidence": "medium",
+        "note": ""
       }
     },
     "primary_categories_by_scholar": [
-      "杨超麒：脑电基础大模型与自监督预训练"
+      "杨超麒：脑电基础大模型与自监督预训练",
+      "金晶：脑电情感识别与多模态生理计算"
     ],
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
@@ -805,7 +820,7 @@
     "abstract_en": "Methods from machine learning (ML) have transformed the implementation of Perception-Cognition-Communication-Action loops in Cyber-Physical Systems (CPS) and the Internet of Things (IoT), replacing mechanistic and basic statistical models with those derived from data. However, the first generation of ML approaches, which depend on supervised learning with annotated data to create task-specific models, faces significant limitations in scaling to the diverse sensor modalities, deployment configurations, application tasks, and operating dynamics characterizing real-world CPS-IoT systems. The success of task-agnostic foundation models (FMs), including multimodal large language models (LLMs), in addressing similar challenges across natural language, computer vision, and human speech has generated considerable enthusiasm for and exploration of FMs and LLMs as flexible building blocks in CPS-IoT analytics pipelines, promising to reduce the need for costly task-specific engineering. Nonetheless, a significant gap persists between the current capabilities of FMs and LLMs in the CPS-IoT domain and the requirements they must meet to be viable for CPS-IoT applications. In this paper, we analyze and characterize this gap through a thorough examination of the state of the art and our research, which extends beyond it in various dimensions. Based on the results of our analysis and research, we identify essential desiderata that CPS-IoT domain-specific FMs and LLMs must satisfy to bridge this gap. We also propose actions by CPS-IoT researchers to collaborate in developing key community resources necessary for establishing FMs and LLMs as foundational tools for the next generation of CPS-IoT systems.",
     "abstract_zh": "机器学习 (ML) 方法改变了网络物理系统 (CPS) 和物联网 (IoT) 中感知-认知-通信-行动循环的实现方式，用源自数据的模型取代了机械模型和基本统计模型。然而，第一代 ML 方法依赖于带注释数据的监督学习来创建特定于任务的模型，在扩展到表征现实世界 CPS-IoT 系统的各种传感器模式、部署配置、应用程序任务和操作动态方面面临着重大限制。任务无关的基础模型（FM），包括多模态大语言模型（LLM），在解决自然语言领域的类似挑战方面取得了成功……",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 30,
+    "cited_by_count": 31,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -877,11 +892,14 @@
     "paper_url": "https://doi.org/10.18653/v1/2025.findings-emnlp.848",
     "pdf_url": "https://aclanthology.org/2025.findings-emnlp.848.pdf",
     "source_url": "https://openalex.org/W4416034121",
-    "abstract_en": "Fenglin Liu, Zheng Li, Hongjian Zhou, Qingyu Yin, Jingfeng Yang, Xin Liu, Zhengyang Wang, Xianfeng Tang, Shiyang Li, Xiang He, Ruijie Wang, Bing Yin, Xiao Gu, Lei Clifton, David A. Clifton. Findings of the Association for Computational Linguistics: EMNLP 2025. 2025.",
+    "abstract_en": "Although large language models (LLMs) have demonstrated outperforming human experts in medical examinations, it remains challenging to adopt LLMs in real-world clinical decision-making that typically involves multi-hop medical reasoning. Common practices include prompting commercial LLMs and fine-tuning LLMs on medical data. However, in the clinical domain, using commercial LLMs raises privacy concerns regarding sensitive patient data. Fine-tuning competitive medical LLMs for different tasks usually requires extensive data and computing resources, which are difficult to acquire, especially in medical institutions with limited infrastructure. We propose DrAgent, which can build LLMs as agents to deliver accurate medical decision-making and reasoning. In implementation, we take a lightweight LLM as the backbone to collaborate with diverse clinical tools. To make efficient use of data, DrAgent introduces recursive curriculum learning to optimize the LLM in an easy-to-hard progression. The results show that our approach achieves competitive performance on diverse datasets.",
     "abstract_zh": "刘凤林，李正，周洪建，尹庆宇，杨景峰，刘鑫，王正阳，唐咸丰，李世阳，何翔，王瑞杰，尹冰，顾晓，雷·克利夫顿，大卫·A·克利夫顿。计算语言学协会的调查结果：EMNLP 2025。2025。",
     "abstract_source": "openalex_verified",
     "cited_by_count": 5,
-    "topics": [],
+    "topics": [
+      "多模态与大语言模型",
+      "医学影像与脑疾病诊断"
+    ],
     "verification": "OpenAlex作者实体与机构消歧核验（A5001199597）",
     "status": "已索引出版记录",
     "source_kind": "openalex_verified",
@@ -925,7 +943,7 @@
     "title_en": "POPI: Personalizing LLMs via Optimized Natural Language Preference Inference",
     "title_zh": "POPI：通过优化的自然语言偏好推理个性化大语言模型",
     "year": 2025,
-    "venue": "arXiv (Cornell University)",
+    "venue": "Transactions on machine learning research",
     "authors": [
       "Chen, Yizhuo",
       "Xin Liu",
@@ -952,7 +970,7 @@
       "强化学习与决策优化"
     ],
     "verification": "OpenAlex作者实体与机构消歧核验（A5001199597）",
-    "status": "预印本",
+    "status": "已索引出版/会议记录",
     "source_kind": "openalex_verified",
     "record_id": "chaoqi_yang_3f1fe6c291ae2e85",
     "global_record_id": "3f1fe6c291ae2e85",

@@ -100,7 +100,7 @@
   year = {2026},
   doi = {10.1016/J.NEUCOM.2026.134374},
   url = {https://arxiv.org/abs/2412.20714},
-  howpublished = {arXiv preprint},
+  howpublished = {Neurocomputing},
   annotation = {中文辅助译名：利用脉冲神经网络进行有效且高效的皮质内脑信号解码},
   abstract = {A brain-computer interface (BCI) facilitates direct interaction between the brain and external devices. To concurrently achieve high decoding accuracy and low energy consumption in invasive BCIs, we propose a novel spiking neural network (SNN) framework incorporating local synaptic stabilization (LSS) and channel-wise attention (CA), termed LSS-CA-SNN. LSS optimizes neuronal membrane potential dynamics, boosting classification performance, while CA refines neuronal activation, effectively reducing energy consumption. Furthermore, we introduce SpikeDrop, a data augmentation strategy designed to expand the training dataset thus enhancing model generalizability. Experiments on invasive spiking datasets recorded from two rhesus macaques demonstrated that LSS-CA-SNN surpassed state-of-the-art artificial neural networks (ANNs) in both decoding accuracy and energy efficiency, achieving 0.80-3.87% performance gains and 14.78-43.86 times energy saving. This study highlights the potential of LSS-CA-SNN and SpikeDrop in advancing invasive BCI applications.},
 }
@@ -113,6 +113,17 @@
   url = {https://doi.org/10.1016/j.knosys.2026.115508},
   howpublished = {Knowledge-Based Systems},
   annotation = {中文辅助译名：脉冲神经网络用于皮质内大脑信号解码的网络},
+  abstract = {Decoding brain signals accurately and efficiently is crucial for intra-cortical brain-computer interfaces. Traditional decoding approaches based on neural activity vector features suffer from low accuracy, whereas deep learning based approaches have high computational cost. To improve both the decoding accuracy and efficiency, this paper proposes a spiking neural network (SNN) for effective and energy-efficient intra-cortical brain signal decoding. We also propose a feature fusion approach, which integrates the manually extracted neural activity vector features with those extracted by a deep neural network, to further improve the decoding accuracy. Experiments in decoding motor-related intra-cortical brain signals of two rhesus macaques demonstrated that our SNN model achieved higher accuracy than traditional artificial neural networks; more importantly, it was tens or hundreds of times more efficient. The SNN model is very suitable for high precision and low power applications like intra-cortical brain-computer interfaces.},
+}
+
+@misc{dongrui_wu_515b052e3dad79c8,
+  title = {An efficient brain-heart coupling learning system for emotion recognition},
+  author = {Dongrui Gao and Liu Deng and Zongyao Peng and Qinghua Wang and H Zhang and Shihong Liu and Dingming Wu and Pengrui Li},
+  year = {2026},
+  doi = {10.1016/j.neunet.2026.108856},
+  url = {https://doi.org/10.1016/j.neunet.2026.108856},
+  howpublished = {Neural Networks},
+  annotation = {中文辅助译名：面向情感识别的高效脑-心耦合学习系统},
 }
 
 @misc{dongrui_wu_96a0b19edbe14962,
@@ -124,6 +135,17 @@
   howpublished = {CoRR},
   annotation = {中文辅助译名：脑电图基础模型：进展、基准测试和开放问题},
   abstract = {Electroencephalography (EEG) foundation models (FMs) have recently emerged as a promising paradigm for brain-computer interfaces, aiming to learn transferable neural representations from large-scale heterogeneous recordings. Despite rapid progress, a fair and comprehensive comparison of existing EEG FMs is still lacking, owing to inconsistent pre-training objectives, preprocessing choices, and downstream evaluation protocols. To fill this gap, we present EEG-FM-Compass. We first review 55 representative models and organize their design choices into a unified taxonomic framework including data standardization, model architectures, and self-supervised pre-training strategies. We then evaluate 12 open source FMs and competitive specialist baselines across 13 EEG datasets spanning nine brain-computer interface paradigms. Emphasizing real-world deployments, we consider both cross-subject generalization under a leave-one-subject-out protocol and rapid calibration under a within-subject few-shot setting. We further compare full-parameter fine-tuning with linear probing to assess the transferability of pre-trained representations, and examine the relationship between model scale and downstream performance. Our results indicate that: 1) linear probing is frequently insufficient; 2) specialist models trained from scratch remain competitive across many tasks; and 3) larger FMs do not necessarily yield better generalization performance under current data regimes and training practices.},
+}
+
+@misc{dongrui_wu_4a0a90b32f99650d,
+  title = {Electroencephalography Enables Continuous Decoding of Hand Motion Angles in Polar Coordinates},
+  author = {Xiaohan Lu and Yifeng Chen and Zhiying Li and Jinqiu Zhao and Yijie Zhou and Dongrui Wu and Mingming Zhang},
+  year = {2026},
+  doi = {10.34133/cbsystems.0469},
+  url = {https://doi.org/10.34133/cbsystems.0469},
+  howpublished = {Cyborg and Bionic Systems},
+  annotation = {中文辅助译名：脑电图实现手部运动角度的极坐标连续解码},
+  abstract = {Hand movements in task space are typically represented using either Cartesian or polar coordinate systems. While Cartesian coordinates are commonly used in electroencephalography (EEG)-based brain-computer interface (BCI) studies, polar coordinates offer a more natural representation for circular motion by directly encoding angular information. This study investigates the feasibility of continuous decoding of hand motion angles in polar coordinates using EEG signals. In the paradigm, human participants engaged in bimanual circular tracing with a fixed radius while their EEG signals were recorded. To evaluate the feasibility of this approach, 6 deep learning models, including commonly used EEGNet, DeepConvNet, and ShallowConvNet, and their variants incorporating long short-term memory (LSTM) layers, were employed. Performance was assessed using mean squared error (MSE), mean absolute error (MAE), and correlation coefficient (CC) between decoded and actual angles. Across 8 participants, all 6 models significantly outperformed the chance level (P < 0.01), with the best model achieving an MSE of 1.012 rad2, an MAE of 0.627 rad, and a CC of 0.895. These results demonstrate the feasibility of continuous angular decoding of circular hand motion in polar coordinates using EEG signals. This approach offers a promising alternative to traditional Cartesian-based decoding methods, particularly for applications involving circular or rotational movements.},
 }
 
 @misc{dongrui_wu_4ac09fbbc871,
@@ -181,6 +203,16 @@
   abstract = {Steady-State Visual Evoked Potentials (SSVEPs) are widely used in brain-computer interfaces (BCIs) owing to their high signal-to-noise ratio. However, existing asynchronous SSVEP detection approaches face two major limitations: (1) dependence on a single-window decision that fails to utilize temporal information fully; and (2) a single-output mechanism that inadequately distinguishes between intentional control (IC) and non-intentional control (NC) states, resulting in high false positive rates (FPRs). This paper proposes Multi-Start-Point Slice Ensembles with Hard Voting (MSPHV) to alleviate these issues. By integrating windows with different starting points, MSPHV enhances the recognition of both IC and NC states, while a hard voting mechanism improves output stability. Experimental results indicated that MSPHV not only significantly enhanced true positive rates (TPRs), reduced the FPRs in the asynchronous scenario, but also improved accuracy (ACC) by nearly 3-7% in the synchronous scenario. Moreover, this approach contributed to our first-prize achievement in the SSVEP-based BCI competition at the 2025 World Robot Contest Championship (WRCC).},
 }
 
+@misc{dongrui_wu_66ddc317bcba70c8,
+  title = {A Bayesian heterogeneous graph dynamics network for cross-subject EEG decoding},
+  author = {Dingming Wu and Ying Liu and Xiaoping Jing and Shihong Liu},
+  year = {2026},
+  doi = {10.1016/j.eswa.2026.133718},
+  url = {https://doi.org/10.1016/j.eswa.2026.133718},
+  howpublished = {Expert Systems with Applications},
+  annotation = {中文辅助译名：一种用于跨被试脑电解码的贝叶斯异质图动态网络},
+}
+
 @misc{dongrui_wu_0af38bd3ad64,
   title = {Temporal Out-of-Distribution Detection for Asynchronous Motor Imagery Brain-Computer Interfaces},
   author = {Chenhao Liu and Siyang Li and Luofei Tan and Dongrui Wu},
@@ -209,7 +241,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2507.11911},
   url = {https://drive.google.com/file/d/1bl1I0AP4Fszs6bdH1KOnVvHY4ADP5m8s/view?usp=sharing},
-  howpublished = {CoRR},
+  howpublished = {Science China Information Sciences},
   annotation = {中文辅助译名：AFPM：用于跨数据集脑电图解码的基于对齐的帧补丁建模},
   abstract = {Electroencephalogram (EEG) decoding models for brain-computer interfaces (BCIs) struggle with cross-dataset learning and generalization due to channel layout inconsistencies, non-stationary signal distributions, and limited neurophysiological prior integration. To address these issues, we propose a plug-and-play Alignment-Based Frame-Patch Modeling (AFPM) framework, which has two main components: 1) Spatial Alignment, which selects task-relevant channels based on brain-region priors, aligns EEG distributions across domains, and remaps the selected channels to a unified layout; and, 2) Frame-Patch Encoding, which models multi-dataset signals into unified spatiotemporal patches for EEG decoding. Compared to 17 state-of-the-art approaches that need dataset-specific tuning, the proposed calibration-free AFPM achieves performance gains of up to 4.40% on motor imagery and 3.58% on event-related potential tasks. To our knowledge, this is the first calibration-free cross-dataset EEG decoding framework, substantially enhancing the practicalness of BCIs in real-world applications.},
 }
@@ -266,6 +298,16 @@
   howpublished = {CoRR},
   annotation = {中文辅助译名：DenoFlow：真实生理伪影下 SSVEP 去噪的流量匹配},
   abstract = {Electroencephalography (EEG)-based brain-computer interfaces (BCIs), particularly steady-state visual evoked potential (SSVEP) systems, are highly vulnerable to noise and artifacts, which severely degrade decoding accuracy. Although recent denoising approaches have shown promise, they are fitted without paired ground truth, can settle on reproducing their input, and are optimized on waveform distance alone, which says nothing about whether the output stays decodable. To address these issues, we propose DenoFlow, which casts SSVEP denoising as transport: instead of learning a direct map from a contaminated trial to a clean one, a field network regresses the velocity of the straight path between them, following the rectified-flow formulation, and denoising integrates that field forward from the observation. The field network is an encoder-decoder that sees the contaminated trial at every layer and the path position at its bottleneck, and a classifier trained alongside it supervises the integrated output. Because the observation itself is both the conditioning input and the starting point of the integration, the model never generates a trial from noise, and training reduces to regression, removing the adversarial min-max game. To obtain paired data on datasets with no ground truth, we injected physiological artifacts of the recorded electromyography (EMG) and electrooculography (EOG) signals under a controlled signal-to-noise target. Experiments on two public SSVEP datasets with},
+}
+
+@misc{dongrui_wu_44a9b041dfa5c987,
+  title = {DGE–TCF: Decoding brain representations of driving fatigue based on dynamic geometry enhancement and temporal connectivity filtering},
+  author = {Meng Tang and Pengrui Li and Zongyao Peng and Shihong Liu and Haokai Zhang and Manqing Wang and Jun Chen and Xinmin Ding and Dingming Wu and Dongrui Gao},
+  year = {2026},
+  doi = {10.1016/j.bspc.2026.110786},
+  url = {https://doi.org/10.1016/j.bspc.2026.110786},
+  howpublished = {Biomedical Signal Processing and Control},
+  annotation = {中文辅助译名：DGE–TCF：基于动态几何增强和时序连接过滤的驾驶疲劳脑表征解码},
 }
 
 @misc{dongrui_wu_721c0ebf47cc,
@@ -334,6 +376,16 @@
   annotation = {中文辅助译名：FSTAM-net：用于运动图像解码和可视化分析的双重注意力网络},
 }
 
+@misc{dongrui_wu_53a494cbcc9a0e6a,
+  title = {HADANet: hybrid attentive domain adaptation for cross-subject motor imagery EEG decoding},
+  author = {Dingming Wu and Meng Tang and Shihong Liu},
+  year = {2026},
+  doi = {10.1007/s11571-026-10510-7},
+  url = {https://doi.org/10.1007/s11571-026-10510-7},
+  howpublished = {Cognitive Neurodynamics},
+  annotation = {中文辅助译名：HADANet：面向跨被试运动意象脑电解码的混合注意域自适应方法},
+}
+
 @misc{dongrui_wu_6b0fa16d280e730d,
   title = {HaptiNet: Networked Haptic Robots Enable Physical Co-presence in Geographically-Unconstrained Rehabilitation},
   author = {Chenyang Sun and Mingjie Dong and Haodong Deng and Yudong Liu and Yi-Feng Chen and Jun Lin and Changlong Huang and Jie Guo and Yantong Liu and Yang Liu and Yuzhou Lin and Jianjun Long and Zheng Xing and Sining Zhao and Xuemin Zhang and Zhiyong Wang and Zhenhong Li and Dongrui Wu and Honghai Liu and Jian S. Dai and Mingming Zhang},
@@ -345,6 +397,17 @@
   abstract = {Cooperative rehabilitation enhances engagement, task performance, and social-motor interaction, yet it demands physical co-presence: users must transmit forces, coordinate movements, and infer intent through haptic contact. Telerehabilitation promises to expand access for patients constrained by distance, mobility, or clinical disparities, yet current techniques remain predominantly audiovisual while leaving users haptically and physically isolated. Here, we introduce HaptiNet, a networked haptic robotic system enabling physical co-presence for geographically distributed users via force-mediated interaction. Each robotic terminal features a low-inertia, long-stroke design with high force-feedback capacity, tailored for haptic rendering in upper-limb training. Building on these terminals, HaptiNet creates a distributed haptic network with an imitation-learning-based delay compensator, enabling users to physically perceive and coordinate with one another over distance. We validated HaptiNet in 284 healthy participants and 111 patients with neurological impairments across progressively realistic settings, including laboratory tests, cross-city deployments, and clinical applications. HaptiNet preserved task-level force rendering consistency across single-user and multi-user scenarios. Compared with solo and visual cooperative training, haptic cooperation improved task performance by 24% and 22%, respectively, while also boosting engagement and interpersonal motor synchrony. Acros},
 }
 
+@misc{dongrui_wu_84441d77d8f54dbc,
+  title = {HUST-HandRaiseMI: An EEG Dataset for Left-Hand and Right-Hand Raising Motor Imagery},
+  author = {Dongrui Wu and Hongbin Wang and Tianwang Jia and Ziwei Wang},
+  year = {2026},
+  doi = {10.5281/ZENODO.23093818},
+  url = {https://doi.org/10.5281/ZENODO.23093818},
+  howpublished = {Zenodo (CERN European Organization for Nuclear Research)},
+  annotation = {中文辅助译名：HUST-HandRaiseMI：用于左手和右手抬动运动影像的脑电图数据集},
+  abstract = {HUST-HandRaiseMI is an electroencephalography (EEG) dataset for left-hand and right-hand raising motor imagery (MI), collected from five right-handed participants. Each participant completed two sessions of 100 trials each, yielding 1,000 trials balanced between the two classes. Participants imagined clenching the cued hand into a fist and raising it during a four-second imagery period. EEG was recorded at 1,000 Hz using 17 electrodes positioned according to the international 10–10 system. The dataset provides raw recordings and event markers in ten NumPy NPZ files, one per session. All recorded trials are retained without filtering, resampling, or artifact-based removal. Please refer to the accompanying README.md for detailed acquisition information, data organization, usage examples, and known data-quality notes. If you use HUST-HandRaiseMI in your research, we would appreciate a citation to the dataset. The associated manuscript is currently under review, and its citation details will be added here once publicly available.},
+}
+
 @misc{dongrui_wu_73bbc8edf616,
   title = {KDFNet: Knowledge-data fusion network for motor imagery based brain-computer interfaces},
   author = {Xue Jiang and Lubin Meng and Xinru Chen and Wei Li and Dongrui Wu},
@@ -353,6 +416,16 @@
   url = {https://drive.google.com/file/d/1FkIej3grWXiWPVtyps9r-ACaT8DxBO6S/view?usp=sharing},
   howpublished = {Inf. Sci.},
   annotation = {中文辅助译名：KDFNet：用于基于运动想象的脑机接口的知识数据融合网络},
+}
+
+@misc{dongrui_wu_0c1d83d0bb572cd6,
+  title = {KDHNet: A Knowledge-Driven Hybrid Network for Limited-Calibration SSVEP Decoding},
+  author = {Dongrui Wu and Ziwei Wang and Zhentao He},
+  year = {2026},
+  doi = {10.48550/ARXIV.2610.33058},
+  url = {https://doi.org/10.48550/ARXIV.2610.33058},
+  howpublished = {CoRR},
+  annotation = {中文辅助译名：KDHNet：一个基于知识的混合网络，用于有限校准SSVEP解码},
 }
 
 @misc{dongrui_wu_d0fd098a6927,
@@ -374,6 +447,7 @@
   url = {https://drive.google.com/file/d/1Fs4LMG2qCtB5BfKXAzPhjKxqy5zFZIqW/view?usp=sharing},
   howpublished = {Knowl. Based Syst.},
   annotation = {中文辅助译名：MIRepNet：一个管道和预训练模型基于脑电图的运动想象分类},
+  abstract = {Brain-computer interfaces (BCIs) enable direct communication between the brain and external devices. Recent EEG foundation models aim to learn generalized representations across diverse BCI paradigms. However, these approaches overlook fundamental paradigm-specific neurophysiological distinctions, limiting their generalization ability. Importantly, in practical BCI deployments, the specific paradigm such as motor imagery (MI) for stroke rehabilitation or assistive robotics, is generally determined prior to data acquisition. This paper proposes MIRepNet, the first EEG foundation model tailored for the MI paradigm. MIRepNet comprises a high-quality EEG preprocessing pipeline incorporating a neurophysiologically-informed channel template, adaptable to EEG headsets with arbitrary electrode configurations. Furthermore, we introduce a hybrid pretraining strategy that combines self-supervised masked token reconstruction and supervised MI classification, facilitating rapid adaptation and accurate decoding on novel downstream MI tasks with fewer than 30 trials per class. Extensive evaluations across five public MI datasets demonstrated that MIRepNet consistently achieved state-of-the-art performance, significantly outperforming both specialized and generalized EEG models. Our code will be available on GitHub\footnotehttps://github.com/staraink/MIRepNet.},
 }
 
 @misc{dongrui_wu_6e12879e888d,
@@ -473,13 +547,23 @@
   abstract = {OBJECTIVE: A non-invasive brain-computer interface (BCI) enables direct interaction between the user and external devices, typically via electroencephalogram (EEG) signals. This paper tackles the problem of decoding EEG signals across different headsets, which is challenging due to differences in the number and locations of the electrodes. METHODS: We propose a spatial distillation based distribution alignment (SDDA) approach for heterogeneous cross-headset transfer in non-invasive BCIs. SDDA uses first spatial distillation to make use of the full set of electrodes, and then input/feature/output space distribution alignments to cope with the significant differences between the source and target domains. RESULTS: Extensive experiments on six EEG datasets from two BCI paradigms demonstrated that SDDA achieved superior performance in both offline unsupervised domain adaptation and online supervised domain adaptation scenarios, consistently outperforming 10 classical and state-of-the-art transfer learning algorithms. SIGNIFICANCE: Our approach enables effective transfer between heterogenous EEG headsets, improving and expediting BCI calibration.},
 }
 
+@misc{dongrui_wu_8e71d86205670266,
+  title = {SMCL: Siamese contrastive learning informed by EEG spatiotemporal representations for auditory attention decoding},
+  author = {Dongrui Gao and Jian Ning and Zongyao Peng and Min Wang and Liping Xie and Haokai Zhang and Shihong Liu and Hongli Chang and Dingming Wu and Pengrui Li},
+  year = {2026},
+  doi = {10.1016/j.bspc.2026.110667},
+  url = {https://doi.org/10.1016/j.bspc.2026.110667},
+  howpublished = {Biomedical Signal Processing and Control},
+  annotation = {中文辅助译名：SMCL：基于脑电时空表征的孪生对比学习用于听觉注意解码},
+}
+
 @misc{dongrui_wu_891ee820805f,
   title = {StackingNet: collective inference across independent AI foundation models},
   author = {Siyang Li and Chenhao Liu and Dongrui Wu and Zhigang Zeng and Lieyun Ding},
   year = {2026},
   doi = {10.48550/ARXIV.2602.13792},
   url = {https://drive.google.com/file/d/1A_kDlAXohI2K-n_vdaMhrvgkl4ItDK5z/view?usp=sharing},
-  howpublished = {CoRR},
+  howpublished = {Advanced Science},
   annotation = {中文辅助译名：StackingNet：跨独立人工智能基础模型的集体推理},
   abstract = {Artificial intelligence built on large foundation models has transformed language understanding, computer vision, and reasoning, yet these systems remain isolated and cannot readily share their capabilities. Coordinating the complementary strengths of independently developed, black-box foundation models is essential for trustworthy intelligent systems, yet no established method exists. Here we show that such coordination can be achieved through a meta-ensemble framework termed StackingNet, which aggregates the output predictions of independent models at inference. StackingNet improves accuracy, reduces individual-model error and group-wise disparities, ranks model reliability, and identifies or prunes models that degrade performance, all without access to internal parameters or training data. Across language comprehension, visual attribute estimation, and academic paper rating, it consistently outperforms individual models and classic ensembles, with gains that persist when the base models are uniformly strong. These gains stem from variance reduction and consensus alignment among independent models rather than from any emergent group cognition, and they widen as the model pool grows more diverse. By turning model diversity from a source of inconsistency into a resource for cooperation, StackingNet offers a practical path toward coordinated artificial intelligence, where progress emerges not only from larger single models but from principled cooperation among many specialized},
 }
@@ -528,6 +612,17 @@
   abstract = {Brain-computer interfaces (BCIs) enable direct communication between the brain and external devices. This review highlights the core decoding algorithms that enable multimodal BCIs, including a dissection of the elements, a unified view of diversified approaches, and a comprehensive analysis of the present state of the field. We emphasize algorithmic advancements in cross-modality mapping, sequential modeling, besides classic multi-modality fusion, illustrating how these novel AI approaches enhance decoding of brain data. The current literature of BCI applications on visual, speech, and affective decoding are comprehensively explored. Looking forward, we draw attention on the impact of emerging architectures like multimodal Transformers, and discuss challenges such as brain data heterogeneity and common errors. This review also serves as a bridge in this interdisciplinary field for experts with neuroscience background and experts that study AI, aiming to provide a comprehensive understanding for AI-powered multimodal BCIs.},
 }
 
+@misc{dongrui_wu_0a5646fe9ef8a127,
+  title = {Discovery of the reward function for embodied reinforcement learning agents},
+  author = {Renzhi Lu and Zonghe Shao and Yuemin Ding and Ruijuan Chen and Dongrui Wu and Housheng Su and Tao Yang and Fumin Zhang and Jun Wang and Yang Shi and Zhong‐Ping Jiang and Ding Han and Hai‐Tao Zhang},
+  year = {2025},
+  doi = {10.1038/s41467-025-66009-y},
+  url = {https://doi.org/10.1038/s41467-025-66009-y},
+  howpublished = {Nature Communications},
+  annotation = {中文辅助译名：发现具身强化学习智能体的奖励函数},
+  abstract = {Reward maximization is a fundamental principle in both the survival and evolution of biological organisms. In particular, in the contexts of cognitive science and embodied agents, reward-driven behavior has been widely regarded as important in terms of governing complex cognitive abilities such as perception, imitation, and learning. Among the frameworks that are aimed at establishing such abilities, reinforcement learning (RL), which leverages reward maximization to facilitate intelligent decision-making in embodied agents, has been proven to be particularly promising. Importantly, the inherent complexity and uncertainty of real-world tasks pose significant challenges when designing effective reward functions for embodied RL agents. Conventional methods typically rely on manually engineered or externally tuned reward signals, and therefore require significant domain expertise, associated with considerable human efforts and a long convergence time; these issues may even trigger mission failure. This work introduces a bilevel optimization framework that discovers optimal reward functions for embodied reinforcement learning agents through a mechanism called regret minimization. The approach accelerates policy optimization and enhances adaptability across diverse tasks. These findings can support the broader adoption of embodied RL agents in the behavioral and computational sciences and neurosciences, thereby paving the way for artificial general intelligence.},
+}
+
 @misc{dongrui_wu_9cd8c38720b0,
   title = {User-wise perturbations for user identity protection in EEG-based BCIs},
   author = {Xiaoqing Chen and Siyang Li and Yunlu Tu and Ziwei Wang and Dongrui Wu},
@@ -556,7 +651,7 @@
   year = {2025},
   doi = {10.1088/1741-2552/ae1ea2},
   url = {https://drive.google.com/file/d/1zIyY2b0BA6s31ufpYLCAYfmyxx9iBN0e/view?usp=sharing},
-  howpublished = {CoRR},
+  howpublished = {Journal of Neural Engineering},
   annotation = {中文辅助译名：基于脑磁图（MEG）的非侵入性中文语音解码},
   abstract = {Abstract Objective. As an emerging paradigm of brain–computer interfaces (BCIs), speech BCI has the potential to directly reflect auditory perception and thoughts, offering a promising communication alternative for patients with aphasia. Chinese is one of the most widely spoken languages in the world, whereas there is very limited research on speech BCIs for Chinese language. Approach. This paper reports a text-magnetoencephalography (MEG) dataset for non-invasive Chinese speech BCIs. It also proposes a multi-modality assisted speech decoding (MASD) algorithm to capture both text and acoustic information embedded in brain signals during speech activities. Main results. Experiment results demonstrated the effectiveness of both our text-MEG dataset and our proposed MASD algorithm. Significance. To our knowledge, this is the first study on multi-modality assisted decoding for non-invasive Chinese speech BCIs.},
 }
@@ -674,6 +769,47 @@
   annotation = {中文辅助译名：一种轻量级脉冲神经网络基于脑电图的运动想象分类},
 }
 
+@misc{dongrui_wu_6a1ad88cc2107592,
+  title = {A Brain-Inspired Multimodal Fusion-Based Dynamic Obstacle Avoidance Approach for Mobile Robots},
+  author = {Yuxiao Sun and Xinxing Chen and Jian Huang and Dongrui Wu},
+  year = {2025},
+  doi = {10.1109/cbs65871.2025.11267594},
+  url = {https://doi.org/10.1109/cbs65871.2025.11267594},
+  howpublished = {IEEE International Conference on Cyborg and Bionic Systems (CBS)},
+  annotation = {中文辅助译名：一种受大脑启发的多模态融合动态避障方法用于移动机器人},
+  abstract = {Autonomous obstacle avoidance in dynamic and unknown environments is essential for mobile robots, forming a prerequisite for many high-level tasks. However, existing methods are often constrained by the limited computational and energy resources of mobile platforms, making it challenging to ensure both obstacle avoidance performance and operational efficiency. In contrast, the human brain demonstrates remarkable adaptability and exploration capabilities in unfamiliar environments while consuming an extremely small amount of energy. Inspired by this, we propose a novel brain-inspired obstacle avoidance method that integrates brain-like perception, data fusion, and control strategies, offering both computational and energy efficiency. We employ a bio-inspired event camera to efficiently capture motion cues of objects in the environment and extract salient features using a spiking-driven self-attention-based event variational autoencoder (SDSA-EVAE). To compensate for the lack of depth information, we incorporate LiDAR to complement visual input through a multimodal fusion algorithm inspired by neuronal diversity. This functionality is achieved using a reinforcement learning framework that leverages a hybrid architecture of artificial neural networks (ANNs) and spiking neural networks (SNNs). Comparative simulations with baseline models demonstrate the effectiveness of our approach, while physical experiments validate its practical applicability. Furthermore, deployment on a neu},
+}
+
+@misc{dongrui_wu_dabfdd7d553bd3f2,
+  title = {An adaptive decoupling learning system informed by the brain functional structure for EEG decoding},
+  author = {Pengrui Li and Maoqin Peng and Haokai Zhang and Shihong Liu and Dongrui Gao and Yun Qin and Dingming Wu and Tiejun Liu},
+  year = {2025},
+  doi = {10.1016/j.neunet.2025.108228},
+  url = {https://doi.org/10.1016/j.neunet.2025.108228},
+  howpublished = {Neural Networks},
+  annotation = {中文辅助译名：一种以脑功能结构为指导的自适应解耦学习系统，用于脑电图解码},
+}
+
+@misc{dongrui_wu_5afee7cd4a28aded,
+  title = {A coupling of common–private topological patterns learning approach for cross-subject emotion recognition},
+  author = {Haokai Zhang and Pengrui Li and Hongli Chang and Shihong Liu and Yun Qin and Jiaxin Xie and Manqing Wang and Dongrui Gao and Dingming Wu},
+  year = {2025},
+  doi = {10.1016/j.bspc.2025.107550},
+  url = {https://doi.org/10.1016/j.bspc.2025.107550},
+  howpublished = {Biomedical Signal Processing and Control},
+  annotation = {中文辅助译名：一种用于跨被试情感识别的通用-私有拓扑模式耦合学习方法},
+}
+
+@misc{dongrui_wu_02b2330c68b250fe,
+  title = {A multidimensional adaptive transformer network for fatigue detection},
+  author = {Dingming Wu and Liu Deng and Quanping Lu and Shihong Liu},
+  year = {2025},
+  doi = {10.1007/s11571-025-10224-2},
+  url = {https://doi.org/10.1007/s11571-025-10224-2},
+  howpublished = {Cognitive Neurodynamics},
+  annotation = {中文辅助译名：用于疲劳检测的多维自适应Transformer网络},
+}
+
 @misc{dongrui_wu_9593469a86ab,
   title = {Sparse knowledge sharing (SKS) for privacy-preserving domain incremental seizure detection},
   author = {Jiayu An and Ruimin Peng and Zhenbang Du and Heng Liu and Feng Hu and Kai Shu and Dongrui Wu},
@@ -715,6 +851,7 @@
   url = {https://doi.org/10.1109/mci.2025.3542516},
   howpublished = {IEEE Computational Intelligence Magazine},
   annotation = {中文辅助译名：CIS出版物聚焦 [出版物聚焦]},
+  abstract = {“This exposition discusses continuous-time reinforcement learning (CT-RL) for the control of affine nonlinear systems. We review four seminal methods that are the centerpieces of the most recent results on CT-RL control. We survey the theoretical results of the four methods, highlighting their fundamental importance and successes by including discussions on problem formulation, key assumptions, algorithm procedures, and theoretical guarantees. Subsequently, we evaluate the performance of the control designs to provide analyses and insights on the feasibility of these design methods for applications from a control designer's point of view. Through systematic evaluations, we point out when theory diverges from practical controller synthesis. We, furthermore, introduce a new quantitative analytical framework to diagnose the observed discrepancies. Based on the analyses and the insights gained through quantitative evaluations, we point out potential future research directions to unleash the potential of CT-RL control algorithms in addressing the identified challenges.”},
 }
 
 @misc{dongrui_wu_f59bdec6446457e5,
@@ -734,7 +871,7 @@
   year = {2025},
   doi = {10.1109/ICCVW69036.2025.00042},
   url = {https://doi.org/10.1109/ICCVW69036.2025.00042},
-  howpublished = {arXiv preprint},
+  howpublished = {ICCVW},
   annotation = {中文辅助译名：FusionGen：基于特征融合的少样本脑电图数据生成},
   abstract = {Brain-computer interfaces (BCIs) provide potential for applications ranging from medical rehabilitation to cognitive state assessment by establishing direct communication pathways between the brain and external devices via electroencephalography (EEG). However, EEG-based BCIs are severely constrained by data scarcity and significant inter-subject variability, which hinder the generalization and applicability of EEG decoding models in practical settings. To address these challenges, we propose FusionGen, a novel EEG data generation framework based on disentangled representation learning and feature fusion. By integrating features across trials through a feature matching fusion module and combining them with a lightweight feature extraction and reconstruction pipeline, FusionGen ensures both data diversity and trainability under limited data constraints. Extensive experiments on multiple publicly available EEG datasets demonstrate that FusionGen significantly outperforms existing augmentation techniques, yielding notable improvements in classification accuracy.},
 }
@@ -758,6 +895,7 @@
   url = {https://drive.google.com/file/d/1IGxlGOnRAF5_H1lotW6ySx9EIjVXgZEi/view?usp=sharing},
   howpublished = {Knowl. Based Syst.},
   annotation = {中文辅助译名：MVCNet：用于运动想象分类的多视图对比网络},
+  abstract = {Electroencephalography (EEG)-based brain-computer interfaces (BCIs) enable neural interaction by decoding brain activity for external communication. Motor imagery (MI) decoding has received significant attention due to its intuitive mechanism. However, most existing models rely on single-stream architectures and overlook the multi-view nature of EEG signals, leading to limited performance and generalization. We propose a multi-view contrastive network (MVCNet), a dual-branch architecture that parallelly integrates CNN and Transformer blocks to capture both local spatial-temporal features and global temporal dependencies. To enhance the informativeness of training data, MVCNet incorporates a unified augmentation pipeline across time, frequency, and spatial domains. Two contrastive modules are further introduced: a cross-view contrastive module that enforces consistency of original and augmented views, and a cross-model contrastive module that aligns features extracted from both branches. Final representations are fused and jointly optimized by contrastive and classification losses. Experiments on five public MI datasets across three scenarios demonstrate that MVCNet consistently outperforms nine state-of-the-art MI decoding networks, highlighting its effectiveness and generalization ability. MVCNet provides a robust solution for MI decoding by integrating multi-view information and dual-branch modeling, contributing to the development of more reliable BCI systems.},
 }
 
 @misc{dongrui_wu_700b435ad4da,
@@ -768,6 +906,17 @@
   url = {https://doi.org/10.1016/j.knosys.2025.113603},
   howpublished = {Knowledge-Based Systems},
   annotation = {中文辅助译名：TSPT：用于类增量新类发现的两步提示调整},
+}
+
+@misc{zhiyuan_liu_695d0822a3bfd6f5,
+  title = {UltraRAG: A Modular and Automated Toolkit for Adaptive Retrieval-Augmented Generation},
+  author = {Yishan Li and Sen Mei and Hao Chen and Shi Yu and Yuxuan Chen and Yukun Yan and Ruobing Wang and Dingjun Wu and Dewen Guo and Chaoyue Tang and Zhenghao Liu and Xinze Li and Yixuan Wang and Zhiyuan Liu and Maosong Sun},
+  year = {2025},
+  doi = {10.48550/ARXIV.2504.08761},
+  url = {https://doi.org/10.48550/ARXIV.2504.08761},
+  howpublished = {CoRR},
+  annotation = {中文辅助译名：UltraRAG：用于自适应检索增强生成的模块化自动化工具包},
+  abstract = {Retrieval-Augmented Generation (RAG) significantly enhances the performance of large language models (LLMs) in downstream tasks by integrating external knowledge. To facilitate researchers in deploying RAG systems, various RAG toolkits have been introduced. However, many existing RAG toolkits lack support for knowledge adaptation tailored to specific application scenarios. To address this limitation, we propose UltraRAG, a RAG toolkit that automates knowledge adaptation throughout the entire workflow, from data construction and training to evaluation, while ensuring ease of use. UltraRAG features a user-friendly WebUI that streamlines the RAG process, allowing users to build and optimize systems without coding expertise. It supports multimodal input and provides comprehensive tools for managing the knowledge base. With its highly modular architecture, UltraRAG delivers an end-to-end development solution, enabling seamless knowledge adaptation across diverse user scenarios. The code, demonstration videos, and installable package for UltraRAG are publicly available at https://github.com/OpenBMB/UltraRAG.},
 }
 
 @misc{dongrui_wu_cc7985f797497868,

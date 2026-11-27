@@ -364,8 +364,12 @@
     "source_record_ids": [
       "carlos_busso_78950bba6ba72bab"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_790f50a0f624"
+    ],
+    "code_urls": [
+      "https://github.com/Lab-MSP/MMDyS"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -384,7 +388,7 @@
     "primary_categories_by_scholar": [
       "Carlos Busso：视觉感知、语音信号与通用人工智能"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_vision_ai",
     "primary_category": "视觉感知、语音信号与通用人工智能"
@@ -471,9 +475,9 @@
     "paper_url": "https://doi.org/10.1109/TAFFC.2026.3680785",
     "pdf_url": "https://doi.org/10.1109/taffc.2026.3680785",
     "source_url": "https://dblp.org/rec/journals/taffco/NainiB26",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "In the domain of human-computer interaction, accurately ranking speech samples by their expressive content is crucial for enhancing emotional understanding and response mechanisms. Traditional methods, relying on absolute attribute scores annotated by multiple raters, face challenges in label reliability for training preference learning frameworks. This paper introduces a novel preference learning approach that leverages the inherent trends in raters’ annotations of consecutive samples, circumventing the inconsistencies associated with absolute scoring. By focusing on annotation trends within evaluation sessions, our method significantly reduces the ambiguity in preference labels, providing a more robust foundation for preference learning. Our approach usescurriculum learning(CL) to further refine this approach. Common methods to create relative labels from absolute scores require setting fixed margins to establish preferences. We can avoid fixed thresholds by using CL, where strict margins are used early in training and progressively relaxed. CL’s structured progression inherently aligns with the sequential nature of our preference learning model, enhancing the model’s ability to discern subtle emotional cues within speech samples. Comparative analysis across diverse corpora, including the MSP-Podcast, IEMOCAP, and BIIC-Podcast corpora, reveals that this combination of trend-based preference learning and curriculum learning not only yields superior performance within individual datasets but also demonstrates significant cross-corpus generalizability. This cross-corpus efficacy underscores the robustness and adaptability of our methodology, marking a substantial advancement in the field of emotion recognition and human-computer interaction.",
+    "abstract_zh": "在人机交互领域，准确地根据表达内容对语音样本进行排序，对于增强情感理解和响应机制至关重要。传统方法依赖多个评分者标注的绝对属性分数，但在训练偏好学习框架时面临标签可靠性挑战。本文提出了一种新颖的偏好学习方法，该方法利用评分者对连续样本标注中的内在趋势，从而规避绝对评分带来的不一致性。通过关注评估会话中的标注趋势，我们的方法显著减少了偏好标签的模糊性，为偏好学习提供了更稳健的基础。...",
+    "abstract_source": "openalex_verified",
     "cited_by_count": 0,
     "topics": [
       "情感理解"
@@ -496,7 +500,10 @@
     ],
     "resource_ids": [],
     "code_urls": [],
-    "data_urls": [],
+    "data_urls": [
+      "https://sail.usc.edu/iemocap/",
+      "https://ecs.utdallas.edu/research/researchlabs/msp-lab/MSP-Podcast.html"
+    ],
     "model_urls": [],
     "scholar_categories": {
       "carlos_busso": {
@@ -542,7 +549,7 @@
     "abstract_en": "Generative spoken language models pretrained on large-scale raw audio can continue a speech prompt with appropriate content while preserving attributes like speaker and emotion, serving as foundation models for spoken dialogue. In prior literature, these models are often evaluated using ``global token perplexity'', which directly applies the text perplexity formulation to speech tokens. However, this practice overlooks fundamental differences between speech and text modalities, possibly leading to an underestimation of the speech characteristics. In this work, we propose a variety of likelihood- and generative-based evaluation methods that serve in place of naive global token perplexity. We demonstrate that the proposed evaluations more faithfully reflect perceived generation quality, as evidenced by stronger correlations with human-rated mean opinion scores (MOS). When assessed under the new metrics, the relative performance landscape of spoken language models is reshaped, revealing a significantly reduced gap between the best-performing model and the human topline. Together, these results suggest that appropriate evaluation is critical for accurately assessing progress in spoken language modeling.",
     "abstract_zh": "在大规模原始音频上预训练的生成口语模型可以继续提供适当内容的语音提示，同时保留说话者和情感等属性，作为口语对话的基础模型。在之前的文献中，这些模型通常使用“全局令牌困惑度”进行评估，它将文本困惑度公式直接应用于语音令牌。然而，这种做法忽略了语音和文本模式之间的根本差异，可能导致低估语音特征。在这项工作中，我们提出了各种基于可能性和生成的评估方法，以代替朴素的全局令牌困惑。我们证明所提出的评估更合理......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（87/5752）",
     "status": "已索引出版/会议记录",
@@ -670,13 +677,15 @@
     "doi": "10.48550/ARXIV.2609.02940",
     "dblp_key": "journals/corr/abs-2609-02940",
     "paper_url": "https://doi.org/10.48550/ARXIV.2609.02940",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2609.02940",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2609-02940",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Recent automatic speech recognition (ASR) systems increasingly integrate large language models (LLMs) to leverage their semantic knowledge, either externally through logit fusion or internally through warm initialization. However, how to effectively combine these two strategies remains underexplored. In this work, we refine warm-initialized LLM-based ASR models by leveraging their own pre-adaptation base LLMs, focusing on LoRA-adapted settings where the base LLM is preserved. To achieve this, we propose Hybrid Search, a targeted correction strategy motivated by two observations. First, interaction features that characterize the relationship between LLM-based ASR hidden states and base-LLM hidden states provide informative signals about a token's degree of semantic dependence. Second, selectively refining targeted tokens with high semantic dependence improves ASR performance far beyond naive global LLM-correction methods including rescoring and late fusion. Our analysis suggests that, even after semantic knowledge transfer through warm initialization, LLM-based ASR models can still leverage their base LLM to further improve inference-time performance.",
+    "abstract_zh": "近年来，自动语音识别（ASR）系统越来越多地整合大型语言模型（LLM），以利用其语义知识，这可以通过外部的logit融合或内部的热初始化来实现。然而，如何有效地结合这两种策略仍未得到充分探索。在本工作中，我们通过利用其自身的预适应基础LLM，改进了基于LLM的热初始化ASR模型，重点关注保持基础LLM不变的LoRA适应设置。为实现这一目标，我们提出了混合搜索（Hybrid Search），这是一种有针对性的纠正策略，其灵感来源于两个观察。首先，表征基于LLM的ASR隐藏状态与基础LLM隐藏状态之间关系的交互特征，提供了关于一个…",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "多模态与大语言模型"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（87/5752）",
     "status": "预印本（arXiv/CoRR）",
     "source_kind": "dblp_sparql_verified",
@@ -731,12 +740,12 @@
     "doi": "10.48550/ARXIV.2609.29452",
     "dblp_key": "journals/corr/abs-2609-29452",
     "paper_url": "https://doi.org/10.48550/ARXIV.2609.29452",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2609.29452",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2609-29452",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "cited_by_count": 0,
+    "abstract_en": "Voice agents must complete users' tasks despite noise, reverberation, and competing speech. Evaluating agents' robustness therefore requires following how acoustic conditions affect the conversation and the actions taken on the user's behalf. This overview examines what existing benchmarks reveal about agents' ability to complete tasks under acoustic stress and where further task-based evaluation is required. We then introduce TRACE, a practical workflow for designing, running, and interpreting evaluations of acoustic robustness in task-oriented human-agent interactions: the same agent attempts a specified task with an original recording and an acoustically stressed copy, and the resulting conversations are scored for task completion, wrong actions, recovery, and user effort. Finally, we explain how results from these evaluations can guide changes to an agent to prevent wrong actions and improve recovery.",
+    "abstract_zh": "语音代理必须在噪音、混响和竞争性语音的情况下完成用户的任务。因此，评估代理的鲁棒性需要跟踪声学条件如何影响对话以及代表用户采取的行动。本概述探讨了现有基准测试揭示的代理在声学压力下完成任务的能力，以及进一步基于任务的评估需求。随后，我们介绍了TRACE，这是一个用于设计、运行和解释面向任务的人机交互中声学鲁棒性评估的实用工作流程：同一代理尝试使用原始录音和声学受压版本完成指定任务，然后对结果对话进行任务完成情况、错误...的评分。",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 2,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（87/5752）",
     "status": "预印本（arXiv/CoRR）",
@@ -919,7 +928,7 @@
     "title_en": "Recovering Performance in Speech Emotion Recognition from Discrete Tokens via Multi-Layer Fusion and Paralinguistic Feature Integration",
     "title_zh": "通过多层融合和副语言特征集成恢复离散标记的语音情感识别性能",
     "year": 2026,
-    "venue": "CoRR",
+    "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
     "authors": [
       "Abinay Reddy Naini",
       "Esther Sun",
@@ -938,7 +947,7 @@
       "情感理解"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（87/5752）",
-    "status": "预印本（arXiv/CoRR）",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
     "record_id": "carlos_busso_376da96c5950c2fc",
     "global_record_id": "376da96c5950c2fc",
@@ -1250,7 +1259,7 @@
       "Carlos Busso"
     ],
     "doi": "10.18653/2026.findings-emnlp.1769",
-    "dblp_key": "",
+    "dblp_key": "journals/corr/abs-2610-24409",
     "paper_url": "https://doi.org/10.18653/2026.findings-emnlp.1769",
     "pdf_url": "https://aclanthology.org/2026.findings-emnlp.1769.pdf",
     "source_url": "https://openalex.org/W7223041301",
@@ -1366,7 +1375,7 @@
     "title_en": "ADEPT: RL-Aligned Agentic Decoding of Emotion via Evidence Probing Tools - From Consensus Learning to Ambiguity-Driven Emotion Reasoning",
     "title_zh": "ADEPT：通过证据探测工具对情感进行 RL 对齐代理解码 - 从共识学习到模糊驱动的情感推理",
     "year": 2026,
-    "venue": "CoRR",
+    "venue": "International Conference on Machine Learning",
     "authors": [
       "Abinay Reddy Naini",
       "Bo-Hao Su",
@@ -1382,13 +1391,13 @@
     "abstract_en": "Speech Large Language Models (SLLMs) enable high-level emotion reasoning but often produce ungrounded, text-biased judgments without verifiable acoustic evidence. In contrast, self-supervised speech encoders such as WavLM provide strong acoustic representations yet remain opaque discriminative models with limited interpretability. To bridge this gap, we introduce ADEPT (Agentic Decoding of Emotion via Evidence Probing Tools), a framework that reframes emotion recognition as a multi-turn inquiry process rather than a single-pass prediction. ADEPT transforms an SLLM into an agent that maintains an evolving candidate emotion set and adaptively invokes dedicated semantic and acoustic probing tools within a structured pipeline of candidate generation, evidence collection, and adjudication. Crucially, ADEPT enables a paradigm shift from consensus learning to ambiguity-driven emotion reasoning. Since human affect exhibits inherent complexity and frequent co-occurrence of emotions, we treat minority annotations as informative perceptual signals rather than discarding them as noise. Finally, we integrate Group Relative Policy Optimization (GRPO) with an Evidence Trust Gate to explicitly couple tool-usage behaviors with prediction quality and enforce evidence-grounded reasoning. Experiments show that ADEPT improves primary emotion accuracy in most settings while substantially improving minor emotion characterization, producing explanations grounded in auditable acoustic and semantic evidence.",
     "abstract_zh": "语音大语言模型 (SLLM) 可以实现高级情感推理，但通常会在没有可验证的声学证据的情况下产生无根据的、有文本偏见的判断。相比之下，WavLM 等自监督语音编码器提供了强大的声学表示，但仍然是不透明的判别模型，可解释性有限。为了弥补这一差距，我们引入了 ADEPT（通过证据探测工具对情感进行智能体解码），这是一个将情感识别重新构建为多轮查询过程而不是单通道预测的框架。 ADEPT 将 SLLM 转变为一个智能体，该智能体维护不断变化的候选情绪集，并在候选生成的结构化管道中自适应地调用专用语义和声学探测工具。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 1,
+    "cited_by_count": 2,
     "topics": [
       "情感理解",
       "强化学习与决策优化"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（87/5752）",
-    "status": "预印本（arXiv/CoRR）",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
     "record_id": "carlos_busso_e57aeb49345d5488",
     "global_record_id": "e57aeb49345d5488",
@@ -1586,7 +1595,7 @@
     "abstract_en": "Recent Large Audio Language Models (LALMs) excel in understanding but often lack transparent reasoning.To address this \"black-box\" limitation, we organized the Audio Reasoning Challenge at Interspeech 2026, the first shared task dedicated to evaluating Chain-of-Thought (CoT) quality in the audio domain.The challenge introduced MMAR-Rubrics, a novel instance-level protocol assessing the factuality and logic of reasoning chains.Featured Single Model and Agent tracks, the competition attracting 156 teams from 18 countries and regions.Results show agent systems currently lead in reasoning quality, utilizing iterative tool orchestration and cross-modal analysis.Besides, single models are rapidly advancing via reinforcement learning and sophisticated data pipeline.We details the challenge design, methodology, and a comprehensive analysis of state-of-the-art systems, providing new insights for explainable audio intelligence.1",
     "abstract_zh": "最近的大型音频语言模型（LALM）在理解方面表现出色，但往往缺乏透明的推理。为了解决这种“黑匣子”限制，我们在 Interspeech 2026 上组织了音频推理挑战赛，这是第一个致力于评估音频领域思想链（CoT）质量的共享任务。该挑战赛引入了 MMAR-Rubrics，这是一种新颖的实例级协议，用于评估推理链的事实性和逻辑性。特色单一模型和智能体曲目，竞赛吸引了众多人来自18个国家和地区的156支团队。结果显示，智能体系统目前在推理质量上处于领先地位，利用迭代工具编排和跨模态分析。此外，单一模型通过强化学习和复杂的技术正在快速发展......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 19,
+    "cited_by_count": 20,
     "topics": [
       "多模态与大语言模型",
       "强化学习与决策优化"
@@ -1660,7 +1669,7 @@
     "abstract_en": "The availability of large, high-quality emotional speech databases is essential for advancing speech emotion recognition (SER) in real-world scenarios. However, many existing databases face limitations in size, emotional balance, and speaker diversity. This study describes the MSP-Podcast corpus, summarizing our ten-year effort. The corpus consists of over 400 hours of diverse audio samples from various audio sharing websites, all of which have Common Licenses that permit the distribution of the corpus. We annotate the corpus with rich emotional labels, including primary (single dominant emotion) and secondary (multiple emotions perceived in the audio) emotional categories, as well as emotional attributes for valence, arousal, and dominance. At least five raters annotate these emotional labels. The corpus also has speaker identification for most samples, and human transcriptions of the lexical content of the sentences for the entire corpus. The data collection protocol includes a machine learning-driven pipeline for selecting emotionally diverse recordings, ensuring a balanced and varied representation of emotions across speakers and environments. The resulting database provides a comprehensive, high-quality resource, better suited for advancing SER systems in practical, real-world scenarios.",
     "abstract_zh": "大型、高质量的情感语音数据库的可用性对于在现实场景中推进语音情感识别 (SER) 至关重要。然而，许多现有数据库面临着规模、情感平衡和说话者多样性方面的限制。本研究描述了 MSP-Podcast 语料库，总结了我们十年来的努力。该语料库由来自各个音频共享网站的 400 多个小时的不同音频样本组成，所有这些网站都拥有允许分发该语料库的通用许可证。我们用丰富的情感标签来注释语料库，包括主要（单一主导情感）和次要（音频中感知的多种情感）情感类别，以及效价、唤醒和主导的情感属性......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 63,
+    "cited_by_count": 69,
     "topics": [
       "情感理解"
     ],
@@ -1856,7 +1865,7 @@
     "abstract_en": "LLM agents are increasingly used for social simulation, yet emotion is often treated as a transient cue, causing emotional amnesia and weak long-horizon continuity. We present Sentipolis, a framework for emotionally stateful agents that integrates continuous Pleasure-Arousal-Dominance (PAD) representation, dual-speed emotion dynamics, and emotion--memory coupling. Across thousands of interactions over multiple base models and evaluators, Sentipolis improves emotionally grounded behavior, boosting communication, and emotional continuity. Gains are model-dependent: believability increases for higher-capacity models but can drop for smaller ones, and emotion-awareness can mildly reduce adherence to social norms, reflecting a human-like tension between emotion-driven behavior and rule compliance in social simulation. Network-level diagnostics show reciprocal, moderately clustered, and temporally stable relationship structures, supporting the study of cumulative social dynamics such as alliance formation and gradual relationship change.",
     "abstract_zh": "LLM 智能体越来越多地用于社会模拟，但情感通常被视为短暂的线索，导致情感失忆和长期连续性较弱。我们提出了 Sentipolis，一个情绪状态智能体的框架，它集成了连续的快乐-唤醒-支配（PAD）表示、双速情绪动力学和情绪-记忆耦合。通过多个基础模型和评估器的数千次交互，Sentipolis 改善了基于情感的行为，促进了沟通和情感连续性。收益取决于模型：较高容量模型的可信度会增加，但较小模型的可信度可能会下降，而情绪意识会轻微降低对社会规范的遵守，反映了类似人类的紧张感……",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 3,
     "topics": [
       "情感大模型",
       "多模态与大语言模型"
@@ -2117,7 +2126,7 @@
     "abstract_en": "ObjectivePost-surgical lip symmetry assessment is a key indicator of cleft repair success. Traditional methods rely on distances between anatomical landmarks, which are impractical for video analysis and overlook texture and appearance. We propose an artificial intelligence (AI) approach to automate this process, analyzing lateral lip morphology for a quantitative symmetry evaluation.DesignWe utilize contrastive learning to quantify lip symmetry by measuring the similarity between the representations of the sides, which is subsequently used to classify the severity of asymmetry. Our model does not require patient images for training. Instead, we introduce dissimilarities in face images from open datasets using two methods: temporal misalignment for video frames and face transformations to simulate lip asymmetry observed in the target population. The model differentiates the left and right image representations to assess asymmetry. We evaluated our model on 146 images of patients with repaired cleft lip.ResultsThe deep learning model trained with face transformations categorized patient images into five asymmetry levels, achieving a weighted accuracy of 75% and a Pearson correlation of 0.31 with medical expert human evaluations. The model utilizing temporal misalignment achieved a weighted accuracy of 69% and a Pearson correlation of 0.27 for the same classification task.ConclusionsWe propose an automated approach for assessing lip asymmetry in patients with repaired cleft lip by transforming facial images of control subjects to train a deep learning model, eliminating manual anatomical landmarks. Our promising results provide a more efficient and objective tool for evaluating surgical outcomes.",
     "abstract_zh": "目的术后唇对称性评估是唇裂修复成功的关键指标。传统方法依赖于解剖标志之间的距离，这对于视频分析来说是不切实际的，并且忽略了纹理和外观。我们提出了一种人工智能（AI）方法来自动化这一过程，分析嘴唇侧面形态以进行定量对称性评估。设计我们利用对比学习通过测量侧面表示之间的相似性来量化嘴唇对称性，随后用于对不对称的严重程度进行分类。我们的模型不需要患者图像进行训练。相反，我们使用两种方法从开放数据集中引入人脸图像的差异：时间错位......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 17,
+    "cited_by_count": 18,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5040793194）",
     "status": "已索引出版记录",
@@ -2456,11 +2465,13 @@
     "paper_url": "https://doi.org/10.21437/INTERSPEECH.2025-2112",
     "pdf_url": "",
     "source_url": "https://dblp.org/rec/conf/interspeech/MoteNRRB25",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Unsupervised domain adaptation offers significant potential for cross-lingual speech emotion recognition (SER). Most relevant studies have addressed this problem as a domain mismatch without considering phonetical emotional differences across languages. Our study explores universal discrete speech units obtained with vector quantization of wavLM representations from emotional speech in English, Taiwanese Mandarin, and Russian. We estimate cluster-wise distributions of quantized wavLM frames to quantify phonetic commonalities and differences across languages, vowels, and emotions. Our findings indicate that certain emotion-specific phonemes exhibit cross-linguistic similarities. The distribution of vowels varies with emotional content. Certain vowels across languages show close distributional proximity, offering anchor points for cross-lingual domain adaptation. We also propose and validate a method to quantify phoneme distribution similarities across languages.",
+    "abstract_zh": "无监督领域自适应在跨语言语音情感识别（SER）中具有显著潜力。大多数相关研究将这一问题视为领域不匹配，而未考虑不同语言之间的语音情感差异。我们的研究探索了使用矢量量化从英语、台湾普通话和俄语的情感语音中获得的wavLM表示来获取的通用离散语音单位。我们估计量化wavLM帧的簇级分布，以量化不同语言、元音和情感之间的语音共性与差异。我们的研究发现，某些特定情感的音素表现出跨语言的相似性。元音的分布随情感内容而变化。某些...",
+    "abstract_source": "openalex_verified",
     "cited_by_count": 3,
-    "topics": [],
+    "topics": [
+      "情感理解"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（87/5752）",
     "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
@@ -2703,7 +2714,7 @@
     "title_en": "Towards Emotionally Consistent Text-Based Speech Editing: Introducing EmoCorrector and The ECD-TSE Dataset",
     "title_zh": "实现情感一致的基于文本的语音编辑：EmoCorrector 和 ECD-TSE 数据集简介",
     "year": 2025,
-    "venue": "CoRR",
+    "venue": "INTERSPEECH",
     "authors": [
       "Rui Liu",
       "Pu Gao",
@@ -2719,7 +2730,7 @@
     "source_url": "https://dblp.org/rec/journals/corr/abs-2505-20341.html",
     "openalex_id": "",
     "openalex_author_id": "",
-    "cited_by_count": 1,
+    "cited_by_count": 3,
     "abstract_en": "Text-based speech editing (TSE) modifies speech using only text, eliminating re-recording. However, existing TSE methods, mainly focus on the content accuracy and acoustic consistency of synthetic speech segments, and often overlook the emotional shifts or inconsistency issues introduced by text changes. To address this issue, we propose EmoCorrector, a novel post-correction scheme for TSE. EmoCorrector leverages Retrieval-Augmented Generation (RAG) by extracting the edited text's emotional features, retrieving speech samples with matching emotions, and synthesizing speech that aligns with the desired emotion while preserving the speaker's identity and quality. To support the training and evaluation of emotional consistency modeling in TSE, we pioneer the benchmarking Emotion Correction Dataset for TSE (ECD-TSE). The prominent aspect of ECD-TSE is its inclusion of $<$text, speech$>$ paired data featuring diverse text variations and a range of emotional expressions. Subjective and objective experiments and comprehensive analysis on ECD-TSE confirm that EmoCorrector significantly enhances the expression of intended emotion while addressing emotion inconsistency limitations in current TSE methods. Code and audio examples are available at https://github.com/AI-S2-Lab/EmoCorrector.",
     "abstract_zh": "基于文本的语音编辑 (TSE) 仅使用文本修改语音，无需重新录制。然而，现有的 TSE 方法主要关注合成语音片段的内容准确性和声学一致性，而往往忽视文本变化带来的情感变化或不一致问题。为了解决这个问题，我们提出了 EmoCorrector，一种新颖的 TSE 后校正方案。 EmoCorrector 利用检索增强生成 (RAG)，提取编辑文本的情感特征、检索具有匹配情感的语音样本，并合成与所需情感一致的语音，同时保留说话者的身份和质量。为了支持 TSE 中情绪一致性模型的训练和评估，...",
     "abstract_source": "arxiv_api",
@@ -2727,7 +2738,7 @@
       "情感计算与情绪理解"
     ],
     "verification": "DBLP官方SPARQL作者身份核验记录（PID: 42/469-8）",
-    "status": "预印本记录",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "record_id": "panorama_e298ea16b5bc_95556a902113fc0f",
@@ -2931,11 +2942,11 @@
     "doi": "10.48550/ARXIV.2509.08470",
     "dblp_key": "journals/corr/abs-2509-08470",
     "paper_url": "https://doi.org/10.48550/ARXIV.2509.08470",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2509.08470",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2509-08470",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Speech emotion recognition (SER) plays a critical role in building emotion-aware speech systems, but its performance degrades significantly under noisy conditions. Although speech enhancement (SE) can improve robustness, it often introduces artifacts that obscure emotional cues and adds computational overhead to the pipeline. Multi-task learning (MTL) offers an alternative by jointly optimizing SE and SER tasks. However, conventional shared-backbone models frequently suffer from gradient interference and representational conflicts between tasks. To address these challenges, we propose the Sparse Mixture-of-Experts Representation Integration Technique (Sparse MERIT), a flexible MTL framework that applies frame-wise expert routing over self-supervised speech representations. Sparse MERIT incorporates task-specific gating networks that dynamically select from a shared pool of experts for each frame, enabling parameter-efficient and task-adaptive representation learning. Experiments on the MSP-Podcast corpus show that Sparse MERIT consistently outperforms baseline models on both SER and SE tasks. Under the most challenging condition of -5 dB signal-to-noise ratio (SNR), Sparse MERIT improves SER F1-macro by an average of 12.0% over a baseline relying on a SE pre-processing strategy, and by 3.4% over a naive MTL baseline, with statistical significance on unseen noise conditions. For SE, Sparse MERIT improves segmental SNR (SSNR) by 28.2% over the SE pre-processing baseline and by 20.0% over the naive MTL baseline. These results demonstrate that Sparse MERIT provides robust and generalizable performance for both emotion recognition and enhancement tasks in noisy environments.",
+    "abstract_zh": "语音情感识别（SER）在构建情感感知语音系统中起着关键作用，但在噪声环境下其性能显著下降。尽管语音增强（SE）可以提高鲁棒性，但它常常会引入伪影，掩盖情感线索，并增加管道的计算负担。多任务学习（MTL）提供了一种可选方案，通过联合优化SE和SER任务。然而，传统的共享骨干模型经常遭遇梯度干扰和任务之间的表示冲突。为了解决这些挑战，我们提出了稀疏专家混合表示集成技术（Sparse MERIT），这是一种灵活的MTL框架，在帧级上应用专家路由于自我",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [
       "情感理解"
@@ -2958,7 +2969,9 @@
     ],
     "resource_ids": [],
     "code_urls": [],
-    "data_urls": [],
+    "data_urls": [
+      "https://ecs.utdallas.edu/research/researchlabs/msp-lab/MSP-Podcast.html"
+    ],
     "model_urls": [],
     "scholar_categories": {
       "carlos_busso": {
@@ -3271,9 +3284,9 @@
     "paper_url": "https://doi.org/10.21437/INTERSPEECH.2025-1890",
     "pdf_url": "",
     "source_url": "https://dblp.org/rec/conf/interspeech/RoseroSCSSKHB25",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Zero-shot performance of state-of-the-art automatic speech recognition (ASR) significantly declines on pediatric patients with speech sound disorders (SSDs) due to deviations in phonetic pronunciation. To address this, we train a subject-agnostic ASR system on 77 minutes of pediatric SSD transcribed data, which improved zero-shot ASR by 67.48%. Given the scarcity of data and privacy concerns with children's data, we study the suitability of voice conversion (VC) and text-to-speech (TTS) to synthesize disorder-reflective samples. Our ASR system surpassed zero-shot by 71.72% when leveraging TTS and showed potential for privacy preservation when using VC. Notably, pre-training on synthetic samples alone reduces the required real SSD data to 50 minutes (i.e., 65% of the data), while achieving metrics comparable to the model finetuned with all SSD samples. This study enables ASR technologies to assist individuals with SSDs and facilitates automatic transcription of speech therapy sessions.",
+    "abstract_zh": "由于语音发音的偏差，最先进的自动语音识别（ASR）系统在患有言语声学障碍（SSD）的儿童患者上的零样本表现显著下降。为了解决这一问题，我们在77分钟的儿童SSD转录数据上训练了一个与受试者无关的ASR系统，这将零样本ASR提高了67.48%。鉴于数据稀缺以及儿童数据的隐私问题，我们研究了语音转换（VC）和文本转语音（TTS）在合成反映障碍特征样本方面的适用性。当利用TTS时，我们的ASR系统超越零样本性能71.72%，在使用VC时展示了隐私保护的潜力。值得注意的是，仅在合成样本上进行预训练，可将所需的真实SSD数据量减少到50...",
+    "abstract_source": "openalex_verified",
     "cited_by_count": 7,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（87/5752）",
@@ -3334,7 +3347,7 @@
     "abstract_en": "Deep learning has significantly advanced the field of Speech Emotion Recognition (SER), yet its efficacy in cross-corpus scenarios remains a challenge. To overcome this limitation, recent studies demonstrate the success of multitask learning, which uses auxiliary tasks to reduce difference between source and target dataset (or transfer knowledge from source to target datasets). Despite the efforts, the overall accuracy for cross-corpus SER is still relatively low and needs attention. To improve performance, we propose a multitask framework with SER as the primary task and contrastive learning and information maximization as auxiliary tasks. We design the auxiliary tasks innovatively to use the target data without emotional labels to develop a better understanding of the target data. The core of our multitask framework is a pre-trained transformer. While transformers have gained attention in SER, their application to cross-corpus scenarios is still limited. Multimodal approaches for cross-corpus scenario is substantially limited as well. We use text as the second modality, developing separate multitask transformers for audio and text and conduct decision-level fusion during inference. We use publicly available and widely used speech corpora, including the IEMOCAP, MSP-IMPROV and EMO-DB databases. The results demonstrate the benefits of the proposed approach, achieving improved performance on the benchmark databases in cross-corpus settings.",
     "abstract_zh": "深度学习极大地推进了语音情感识别（SER）领域的发展，但其在跨语料库场景中的功效仍然是一个挑战。为了克服这一限制，最近的研究证明了多任务学习的成功，它使用辅助任务来减少源数据集和目标数据集之间的差异（或将知识从源数据集转移到目标数据集）。尽管做出了这些努力，跨语料库 SER 的总体准确率仍然较低，需要引起注意。为了提高性能，我们提出了一个多任务框架，以 SER 作为主要任务，对比学习和信息最大化作为辅助任务。我们创新地设计了辅助任务，利用没有情感标签的目标数据来开发......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 25,
+    "cited_by_count": 27,
     "topics": [
       "情感理解",
       "多模态与大语言模型"
@@ -3607,9 +3620,9 @@
     "paper_url": "https://doi.org/10.21437/INTERSPEECH.2025-2123",
     "pdf_url": "",
     "source_url": "https://dblp.org/rec/conf/interspeech/MoteRRB25",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Building speech emotion recognition (SER) models for low-resource languages is challenging due to the scarcity of labeled speech data. This limitation mandates the development of cross-lingual unsupervised domain adaptation techniques to effectively utilize labeled data from resource-rich languages. Inspired by the TransVQA framework, we propose a method that leverages a shared quantized feature space to enable knowledge transfer between labeled and unlabeled data across languages. The approach utilizes a quantized codebook to capture shared features, while reducing the domain gap, and aligning class distributions, thereby improving classification accuracy. Additionally, an information loss (InfoLoss) mechanism mitigates critical information loss during quantization. InfoLoss achieves this goal by minimizing the loss within the simplex of posterior class label distributions. The proposed method demonstrates superior performance compared to state-of-the-art baseline approaches.",
+    "abstract_zh": "由于带标签的语音数据稀缺，为低资源语言构建语音情感识别（SER）模型具有挑战性。这一限制要求开发跨语言无监督领域自适应技术，以有效利用资源丰富语言的带标签数据。受到TransVQA框架的启发，我们提出了一种方法，该方法利用共享量化特征空间，实现跨语言带标签和无标签数据之间的知识迁移。该方法使用量化码本来捕捉共享特征，同时减少领域差距，并对类别分布进行对齐，从而提高分类准确率。此外，信息损失（InfoLoss）机制可以缓解关键信息的损失...",
+    "abstract_source": "openalex_verified",
     "cited_by_count": 4,
     "topics": [
       "情感理解"
@@ -3871,11 +3884,14 @@
     "paper_url": "https://doi.org/10.1145/3716553.3750794",
     "pdf_url": "https://doi.org/10.1145/3716553.3750794",
     "source_url": "https://dblp.org/rec/conf/icmi/RoseroHKHB25",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Text-to-image diffusion models demonstrate strong capabilities in generating photorealistic content across diverse domains. However, they remain limited in synthesizing clinically relevant facial anomalies, such as cleft lip, due to the lack of domain-specific representations and adaptation strategies. In this work, we introduce a method for domain-specialized image generation by adapting a publicly available multimodal diffusion model to synthesize prompt-based, realistic facial images of both pre-operative and post-operative cleft lip conditioned on a small set of real images. We compute quantitative metrics to evaluate the realism, identity safety, and diversity of the generated images, including face identity recognition (FIR), Fréchet inception distance (FID), and learned perceptual image patch similarity (LPIPS). In addition, two medical experts independently rated a subset of the generated samples for anatomical plausibility and visual realism. Results show that the adapted model avoids identity leakage, outperforms previous GAN-based approaches in distributional similarity, and achieves average human ratings of 4.85 for realism and 4.81 for anatomical plausibility on a 5-point Likert scale. Beyond qualitative generation, we demonstrate the clinical utility of the generated images by training a lip anomaly detection model on synthetic samples, achieving an accuracy of \\(79\\%\\) on real clinical data. These findings establish a new paradigm for adapting generative models toward generating diverse, clinically meaningful imagery with high fidelity and domain specificity.",
+    "abstract_zh": "文本到图像扩散模型在生成跨多领域的逼真内容方面表现出强大的能力。然而，由于缺乏特定领域的表示和适应策略，它们在合成与临床相关的面部异常（如唇裂）方面仍然有限。在本工作中，我们提出了一种面向特定领域的图像生成方法，通过将公开可用的多模态扩散模型进行适配，以基于提示生成现实的唇裂术前和术后面部图像，并以少量真实图像为条件。我们计算定量指标以评估生成图像的逼真性、身份安全性和多样性，包括面部身份识别(FIR)、Fréchet ...",
+    "abstract_source": "openalex_verified",
     "cited_by_count": 1,
-    "topics": [],
+    "topics": [
+      "多模态与大语言模型",
+      "医学影像与脑疾病诊断"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（87/5752）",
     "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
@@ -4003,10 +4019,10 @@
     "paper_url": "https://doi.org/10.21437/INTERSPEECH.2025-1972",
     "pdf_url": "",
     "source_url": "https://dblp.org/rec/conf/interspeech/NainiGSMUTMGDSB25",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "cited_by_count": 31,
+    "abstract_en": "The Speech Emotion Recognition in Naturalistic Conditions Challenge, part of Interspeech 2025, builds on previous efforts to advance Speech Emotion Recognition (SER) in real-world scenarios. The focus is on recognizing emotions from spontaneous speech, moving beyond controlled datasets. It provides a framework for speaker-independent training, development, and evaluation, with annotations for both categorical and dimensional tasks. The challenge attracted a record number of participants, significantly increasing submissions and benchmarking performances, leading to state-of-the-art results. This paper summarizes key outcomes, analyzing top-performing methods, emerging trends, and innovative directions. We highlight the effectiveness of combining audio and text-based foundational models to achieve robust SER systems. The competition website, with leaderboards, baseline code, and instructions, is available at: \\url{https://lab-msp.com/MSP-Podcast_Competition/IS2025/}.",
+    "abstract_zh": "面向自然条件下语音情感识别的挑战赛，是 Interspeech 2025 的一部分，它在以往推动真实场景语音情感识别（SER）的努力基础上发展而来。该挑战赛的重点是识别自然生成的语音中的情感，超越了受控数据集的限制。它提供了一个独立于说话者的训练、开发和评估框架，并对类别任务和维度任务都进行了标注。该挑战赛吸引了创纪录数量的参与者，显著增加了提交数量和基准性能，从而实现了最先进的结果。本文总结了主要成果，分析了表现最优的方法、新兴趋势和创新方向。我们强调了组合方法的有效性...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 33,
     "topics": [
       "情感理解"
     ],

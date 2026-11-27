@@ -8,6 +8,17 @@
   annotation = {中文辅助译名：AdapHBNA：用于脑部疾病检测的自适应分层时空脑网络分析},
 }
 
+@misc{guangyu_wang_bupt_e8959288d9613fd9,
+  title = {Deep-learning-enabled multi-omics analyses for prediction of future metastasis in cancer},
+  author = {Xiaoying Wang and Maoteng Duan and Anthony J. Snyder and Po‐Lan Su and Jianying Li and Jordan Edward Krull and Jiacheng Jin and Yang Xu and Yuhan Sun and Hu Chen and Weidong Wu and Weiqing Chen and Kai He and Chi Zhang and Sha Cao and Jing Zhao and Dong He Xu and Guangyu Wang and Lang Li and Gang Xin and David Paul Carbone and Zihai Li and Richard L. Carpenter and Qin Ma},
+  year = {2026},
+  doi = {10.1038/s41467-026-76277-x},
+  url = {https://doi.org/10.1038/s41467-026-76277-x},
+  howpublished = {Nature Communications},
+  annotation = {中文辅助译名：基于深度学习的多组学分析用于预测癌症未来转移},
+  abstract = {Metastasis remains the leading cause of cancer-related mortality, yet predicting future metastasis is a major clinical challenge due to the lack of validated biomarkers and effective assessment methods. Here, we present EmitGCL, a deep-learning framework that accurately predicts future metastasis and its corresponding biomarkers. Based on a comprehensive benchmarking comparison, EmitGCL outperforms other computational tools across six cancer types from seven cohorts of patients with superior sensitivity and specificity. It captures occult metastatic cells in a patient with a lymph node-negative breast cancer, who was declared to have no evidence of disease by conventional imaging methods but was later confirmed to have metastatic disease. Notably, EmitGCL identifies HSP90AA1 and HSP90AB1 as predictable biomarkers for future breast cancer metastasis, which we validate by in-vitro pharmacological inhibition of HSP90 that reduced breast cancer cell migration and further support across five independent cohorts of patients (n = 420). Furthermore, we demonstrate YY1 transcription factor as a key driver of breast cancer metastasis, which we corroborate with in-silico, CRISPR-based migration assays, and in vivo mouse lung colonization experiments, suggesting that YY1 is a potential therapeutic target for further investigation.},
+}
+
 @misc{guangyu_wang_bupt_34672f27a5f7bc85,
   title = {Count Evidence, Not Sentences: Tempered Evidence Fusion of LLM Judgments for Long-Text Value Measurement},
   author = {Tianyi Zhang and Guang Zhang and Yuanchao Zhu and Rui Qian and Jiulin Cai and Zhengheng Li and Yuran Chen and Yuhe Wu and Zihan Dong and Junjie Yang and Yujie Chen and Guangyu Wang and Jiaxin Liu},
@@ -16,6 +27,7 @@
   url = {https://doi.org/10.48550/ARXIV.2609.27165},
   howpublished = {CoRR},
   annotation = {中文辅助译名：计数证据，而不是句子：用于长文本价值衡量的大语言模型判决的缓和证据融合},
+  abstract = {Large language models (LLMs) are increasingly used to measure public value orientations from long social media posts, yet such posts often mix background, quotations, concessions, and only a few stance-bearing sentences. Existing approaches either ask the model to predict a document-level label directly, which can be overconfident, or aggregate sentence-level predictions by majority or soft voting, which treat uncertain and decisive sentences as equally informative. We formulate long-text value measurement as a decision-fusion problem and propose Tempered Evidence Fusion (TEF), a training-free rule that weights each sentence's log-odds by its normalized information gain, as derived from a generalized Bayesian posterior. This makes the fused score nearly vanish for uncertain sentences while preserving the Bayes-optimal weight of decisive evidence. We further introduce Multi-event Insight Network Dimensions (MIND), a benchmark of 8,358 Chinese and English posts spanning five years of public events and six value dimensions. On MIND, TEF outperforms the strongest baseline among Direct, Majority Vote, and Soft Vote by an average of 4.5 accuracy points and 4.6 macro-F1 points across five LLMs and two languages. MIND dataset and code are available at https://github.com/Kzczc/ICASSP2027-TEF.},
 }
 
 @misc{guangyu_wang_bupt_3ed7e0d93624e896,
@@ -40,6 +52,17 @@
   abstract = {News-reported social, environmental, and grid events can substantially reshape electricity demand, yet quantifying how such events perturb forecasted load trajectories remains largely unaddressed. Existing news-augmented forecasting studies use news as auxiliary features to reduce prediction error but cannot answer counterfactual questions about demand under alternative event conditions. Counterfactual forecasting naturally formulates this problem by comparing the factual trajectory under observed news with counterfactual trajectories under alternative treatments, such as removing events or injecting hypothetical scenarios. However, counterfactual outcomes are inherently unobservable, so the prediction error cannot be directly minimized from data. This challenge is compounded by confounding: news occurrence is entangled with weather, calendar, and historical load conditions that independently affect demand. Guided by a generalization bound for continuous treatments that decomposes the unobservable counterfactual error into weighted factual loss and representation balance, this paper proposes the News-Aware Counterfactual Load Analysis Framework (NACF) to control this error upper bound through observable training objectives. NACF converts unstructured news into structured event streams via an offline large language model, encodes these as continuous semantic treatments with a no-news baseline, and estimates treatment-dependent load trajectories through a varying-coefficient re},
 }
 
+@misc{guangyu_wang_bupt_98027e0325c65554,
+  title = {Genome-scale molecular profiling from routine histopathology with a multimodal pathology foundation model},
+  author = {Guangyu Wang and Qing Li and Jian Sang and Yiwei Xiao and Pengzhi Zhang and Weiqing Chen and Tu Tran and Zejuan Li and Shengyu Li and Tongwu Zhang},
+  year = {2026},
+  doi = {10.21203/rs.3.rs-9949149/v1},
+  url = {https://doi.org/10.21203/rs.3.rs-9949149/v1},
+  howpublished = {Research Square},
+  annotation = {中文辅助译名：利用多模态病理基础模型从常规组织病理学进行全基因组分子分析},
+  abstract = {Pathology foundation models trained from whole-slide images alone treat tissue morphology as an autonomous visual phenotype, leaving learned representations only weakly anchored to the molecular processes that generate tissue architecture. Here we present Fuji, a multimodal pathology foundation model that grounds morphology in transcriptomic and mutational supervision through a two-stage pretraining strategy: multi-teacher contrastive distillation that harmonizes formalin-fixed paraffin-embedded and fresh-frozen specimens, followed by multimodal multi-task learning that jointly optimizes masked image reconstruction, transcriptomic embedding reconstruction, and attention-aligned mutational signature inference. Trained on 60,546 whole-slide images paired with 45,675 bulk RNA-seq profiles and 22,683 whole-genome sequencing samples drawn from TCGA, GTEx, and CPTAC, Fuji yields a protocol-invariant, genome-informed embedding that we treat as a quantitative coordinate system for probing how genomic states project into tissue architecture. Genome-scale instability phenotypes, microsatellite instability, chromosomal instability, homologous recombination deficiency, and whole-genome duplication, are recoverable from histology with AUCs up to 0.98, consistently exceeding existing pathology foundation models. Extrachromosomal DNA amplification leaves a distinct morphological footprint that stratifies survival independently of tissue lineage. Etiologic mutational processes such as tobacc},
+}
+
 @misc{guangyu_wang_bupt_d62dc4643b362083,
   title = {Towards World Models in Biomedical Research},
   author = {Yang Yue and Zongbo Han and Mingyuan Meng and Ziwei Liu and Ming Li and Ting Chen and Gao Huang and Song Wu and Frank Fu and Jingkun Yue and Xiaoyu Wang and Changwei Ji and Yulin Wang and Athanasios Vasilakos and Xingcai Zhang and Jiangning Song and Siqi Zhang and Yong Li and Guangyu Wang and Xiaohong Liu and Ping Zhang and Yu Liu},
@@ -48,6 +71,7 @@
   url = {https://doi.org/10.48550/ARXIV.2606.05925},
   howpublished = {CoRR},
   annotation = {中文辅助译名：迈向生物医学研究的世界模式},
+  abstract = {A central goal of biomedicine is to understand, predict and ultimately control the dynamic mechanisms by which biological systems respond to perturbations, disease progression and therapeutic intervention. Although foundation models and large language models have accelerated biomedical data interpretation, most current systems remain focused on static pattern recognition rather than prospective simulation of biological futures. Here we propose biomedical world models as a paradigm for AI-driven discovery. These models learn latent representations of molecular, cellular, tissue and clinical states, together with intervention-conditioned dynamics that allow future trajectories to be simulated before actions are taken. We discuss how biomedical world models could function as data engines, environment simulators and scientific planning substrates across applications including virtual cells, organoids, virtual patients and surgical simulation. We outline the data infrastructure, evaluation benchmarks, safety constraints and governance frameworks required. Biomedical world models may provide a foundation for simulation-guided, closed-loop and experimentally actionable biomedical discovery.},
 }
 
 @misc{guangyu_wang_bupt_2f051e3070349886,
@@ -58,6 +82,7 @@
   url = {https://doi.org/10.48550/ARXIV.2609.22107},
   howpublished = {CoRR},
   annotation = {中文辅助译名：融合一切：广义多模态基础模型},
+  abstract = {Making prediction with multimodal data is widely used in diverse scenarios. Existing multimodal fusion models, once deployed, can only handle predefined modalities (e.g., vision, text and audio) and single task, making it difficult to quickly adapt to new downstream applications. Therefore, a natural yet aggressive question arises - whether there exists a general multimodal fusion model that can be applied to arbitrary modality combinations and arbitrary prediction tasks. We argue that a unified multimodal fusion model should not depend on specific modalities and should instead encode transferable patterns of multimodal correlation. To this end, we propose a simple and effective learning paradigm based on training on large-scale synthetic multimodal datasets generated with Structural Multimodal Causal Models (SMCMs), which formally characterizes the generative processes of real-world multimodal data. Building on this framework, we propose the Fusion Anything Model (FAM), a foundation model for generalized multimodal data fusion. By constructing large-scale synthetic multimodal data with diverse correlation patterns, our model encodes transferable multimodal correlations during training and activates appropriate associations through in-context examples during inference. Extensive experiments on 18 real-world datasets spanning 12 modalities and 11 prediction tasks demonstrate that our model achieves competitive performance with specialized models without task-specific adaptatio},
 }
 
 @misc{guangyu_wang_bupt_205bdf0897e79835,
@@ -81,6 +106,27 @@
   annotation = {中文辅助译名：通过统一的多模式框架跨适应性免疫识别进行可推广的突变效应预测},
 }
 
+@misc{guangyu_wang_bupt_21db598bc110c561,
+  title = {Aerobic Exercise Suppresses Tumor Glycolysis And Drives Spatial Metabolic Remodeling Toward Apoptotic Phenotype In Melanoma},
+  author = {Jonghae Lee and Shivanand Pudakalakatti and José S. Enriquez and Weiqing Chen and Alex Tran and Sumedha Pareek and Hannah Savage and Truong Lam and Elysia Cohen and SungNam Cho and Guanshu Liu and Ryan De Maleki and Erin H. Seeley and Jared K. Burks and Jun‐ichi Abe and Guangyu Wang and Pratip K. Bhattacharya and Keri Schadler},
+  year = {2026},
+  doi = {10.1249/01.mss.0001263652.52152.75},
+  url = {https://doi.org/10.1249/01.mss.0001263652.52152.75},
+  howpublished = {Medicine & Science in Sports & Exercise},
+  annotation = {中文辅助译名：有氧运动抑制肿瘤糖酵解并推动黑色素瘤中向凋亡表型的空间代谢重塑},
+}
+
+@misc{guangyu_wang_bupt_631014016f0e1fb0,
+  title = {Abstract Fri086: CD38 NADase Suppresses Sulfite Oxidase (SUOX) and Activates Reverse Complex V to Promote Metabolic Remodeling in Endothelial Cells (ECs) Under Disturbed Flow},
+  author = {Sivareddy Kotla and Jonghae Lee and Kyung Ae Ko and Weiqing Chen and Venkata Subrahman K Samanthapudi and Oanh N. Hoang and Gilbert F. Mejia and Luis Antonio Rivera and Aijun Zhang and Masaki Imanishi and Jung Hyun Kim and Keila Carolina Ostos Mendoza and Anita Deswal and Rajneesh Pathania and Craig N. Morrell and Eduardo N. Chini and Ying Shen and James Martin and Dale J. Hamilton and Erin H. Seeley and Jared K. Burks and Paul S. Brookes and Guangyu Wang and NHAT TU LE and Jun‐ichi Abe},
+  year = {2026},
+  doi = {10.1161/atvb.46.suppl_1.fri086},
+  url = {https://doi.org/10.1161/atvb.46.suppl_1.fri086},
+  howpublished = {Arteriosclerosis Thrombosis and Vascular Biology},
+  annotation = {中文辅助译名：摘要 Fri086: CD38 NAD酶抑制亚硫酸盐氧化酶（SUOX）并激活反向复合体V以促进受扰动血流下内皮细胞（ECs）的代谢重塑},
+  abstract = {Introduction: Atherosclerotic lesions preferentially form in arterial regions exposed to disturbed flow (DF), where ECs exhibit mitochondrial (mt) dysfunction, metabolic reprogramming, and senescence. Hippo pathway kinases LATS1/2 maintain EC homeostasis, but how DF–mediated LATS1/2 suppression drives EC metabolic remodeling remains unclear. Hypothesis: We propose that DF activates CD38, leading to mt dysfunction and metabolic reprogramming that promotes EC senescence and aberrant proliferation by LATS1/2 inhibition. Methods: EC-specific Lats1/2 knockout mice were generated using tamoxifen-inducible Cre systems, and DF was induced by partial carotid ligation. Murine and human plaques were analyzed using COMET™ immunofluorescence, and spatial metabolomics. Bioenergetic profiling included Seahorse XF analysis, 13 C-glucose/ 13 C-glutamine tracing, and pharmacologic modulation of CD38, mtROS, and ATP synthase. Results: Complete Lats1/2 deletion caused fatal edema and vascular leakage, while partial loss produced fragile, highly neovascularized plaques. Spatial proteomics revealed a CD38-driven senescence-associated stemness (SAS) phenotype under LATS1/2 deficiency. Metabolomics showed sulfite and taurine accumulation, consistent with SUOX deficiency. Mechanistically, CD38 suppressed SUOX, induced Complex V reverse-mode, increased succinate flux, and accelerated ATP consumption. Despite ATP depletion, glutamate metabolism and TCA cycle flux were enhanced, sustaining EC proliferat},
+}
+
 @misc{guangyu_wang_bupt_9913c7676e0de659,
   title = {BrainGACCL: Brain Graph Adaptive Co-contrastive Learning with Universum Samples for fMRI-Based Brain Disease Detection},
   author = {Yaru Li and Mingxia Liu and Xiaochuan Wang and Junze Wang and Xiaoming Xi and Guangyu Wang and Lishan Qiao and Limei Zhang and Shuai Zhang},
@@ -89,6 +135,17 @@
   url = {https://doi.org/10.1007/978-981-95-4381-6_15},
   howpublished = {ICONIP (3)},
   annotation = {中文辅助译名：BrainGACCL：使用 Universum 样本进行脑图自适应对比学习，用于基于 fMRI 的脑疾病检测},
+}
+
+@misc{guangyu_wang_bupt_a064df212ec0b309,
+  title = {LATS1/2-CD38 Metabolic Rewiring Links Senescence to Intraplaque Thrombosis},
+  author = {Sivareddy Kotla and Jonghae Lee and Kyung Ae Ko and Weiqing Chen and Venkata Subrahman K Samanthapudi and Oanh N. Hoang and Gilbert F. Mejia and Shengyu Li and Hani Lee and Aijun Zhang and Min Soon Cho and Keri Schadler and Luis Antonio Rivera and Masaki Imanishi and Kay Carlene Tavares Samperio and Jung Hyun Kim and Keila Carolina Ostos Mendoza and Karla N. Mariscal-Reyes and Anita Deswal and John P. Cooke and Keigi Fujiwara and Nicolas L. Palaskas and Efstratios Koutroumpakis and Young Jin Gi and Rajneesh Pathania and Craig N. Morrell and Philip L. Lorenzi and Lin Tan and Iqbal Mahmud and Nordin M.J. Hanssen and Vahid Afshar‐Kharghan and Dale J. Hamilton and Laurent Yvan‐Charvet and Eduardo N. Chini and Joerg Herrmann and Hernan G. Vasquez and Ying Hu Shen and James F. Martin and Haodong Xu and Erin H. Seeley and Jared K. Burks and Paul S. Brookes and Guangyu Wang and Nhat-Tu Le and Jun‐ichi Abe},
+  year = {2026},
+  doi = {10.1161/circresaha.125.327427},
+  url = {https://doi.org/10.1161/circresaha.125.327427},
+  howpublished = {Circulation Research},
+  annotation = {中文辅助译名：LATS1/2-CD38代谢重编程将衰老与斑块内血栓形成联系起来},
+  abstract = {BACKGROUND: Atherothrombosis, which underlies most acute coronary syndromes and is driven by intraplaque thrombosis, preferentially occurs in regions of disturbed blood flow (d-flow). Although LATS1/2 (large tumor suppressor kinases 1 and 2) are known regulators of endothelial mechanotransduction, the mechanisms by which d-flow connects endothelial senescence, proliferation, and intraplaque thrombosis remain poorly understood. METHODS: We investigated endothelial cell (EC)-specific roles of Lats1/2 using inducible EC-specific knockout mice in a partial carotid ligation model. Spatial multiomics of human and mouse plaques was performed using imaging mass cytometry, COMET sequential immunofluorescence, and spatial metabolomics. RESULTS: Tamoxifen-induced deletion of both Lats1 and Lats2 (homozygous) in ECs caused fatal edema and increased vascular permeability. In contrast, Lats1het(±)/Lats2 homo(-/-)-EC-specific knockout mice survived and developed spontaneous atherothrombotic plaques with neovascularization. Spatial proteomics revealed that LATS1/2 loss induced a senescence-associated stemness phenotype driven by CD38 upregulation. Spatial metabolomics showed sulfite and taurine accumulation, indicating SUOX (sulfite oxidase) deficiency. CD38 suppressed SUOX, demonstrated a switch into the reverse mode of mitochondrial complex V, increased succinate dehydrogenase activity, and promoted ATP consumption. Despite ATP depletion, glutamate metabolism and the citric acid cycle flux},
 }
 
 @misc{guangyu_wang_bupt_d92ba25ad9eb7fd1,
@@ -119,6 +176,7 @@
   url = {https://doi.org/10.48550/ARXIV.2606.01394},
   howpublished = {CoRR},
   annotation = {中文辅助译名：UniD3：用于药物疾病发现和推理的知识图增强 RAG 框架},
+  abstract = {Systematic characterization of drug-disease relationships is essential for drug discovery and repurposing, yet is hindered by the heterogeneity and rapid growth of biomedical literature. Existing datasets rely on labor-intensive curation and are often incomplete, while LLM-only approaches suffer from hallucination and weak evidence grounding. We introduce UniD$^3$, a unified framework that integrates Large Language Models with Knowledge Graph-enhanced Retrieval-Augmented Generation (KG-RAG) to extract, organize, and validate drug-disease knowledge across Drug-Disease Matching (DDM), Drug Effectiveness Assessment (DEA), and Drug-Target Analysis (DTA). UniD$^3$ processes 157,849 PubMed articles with Llama 3.3-70B and constructs knowledge graphs via a dual-stage strategy combining paper-level extraction with KG-level consolidation centered on drug and disease entities. These graphs support KG-RAG-based generation of structured datasets, evaluated through external benchmarks, fuzzy matching with curated resources, and clinician review. UniD$^3$ produces six knowledge graphs and large-scale datasets, including 28,915 DDM, 15,042 DEA, and over 4,000 DTA QA pairs. External validation shows strong performance (F1: 0.85-0.87 for DDM/DEA; 0.82 for DTA), with clinician review confirming high reliability (AUROC = 0.90). KG-RAG-augmented models outperform standalone LLMs, and the UniD$^3$ chatbot enables interpretable, citation-supported exploration of drug-disease relationships. UniD$^3$},
 }
 
 @misc{guangyu_wang_bupt_d7e8d6afa9d5ad62,
@@ -132,10 +190,21 @@
   abstract = {Large Language Models (LLMs) are increasingly used for agent-based virtual cell modeling, yet existing frameworks rely on unstructured retrieval or static prompt engineering, injecting noisy evidence and wasting inference budget on redundant tool-use trajectories. We propose VCAgent, a self-evolving framework that optimizes how biological knowledge from external APIs is structured and integrated into LLM reasoning. VCAgent introduces a schema-based slot filling mechanism that transforms raw API responses into compact, typed representations, replacing unstructured text concatenation. To efficiently search the high-dimensional instruction space, we develop Mutation-Guided Monte Carlo Tree Search (MG-MCTS), which combines relevance-based priors derived from inter-API semantic similarity with an adaptive gating strategy to balance exploration and exploitation under a constrained evaluation budget. Experiments on single-cell perturbation prediction across five cell lines show that VCAgent improves both reasoning accuracy and search efficiency across multiple backbone LLMs, substantially outperforming existing prompt optimization methods. Codes are available at https://github.com/LZYBUPT/VCAgent.},
 }
 
+@misc{guangyu_wang_bupt_dc58b6c5fc3cc21f,
+  title = {Targeting Aldehydedehydrogenase: A Novel Mechanism for Colchicine’s Protective Effects Against Radiation-Induced Senescence and Atherosclerosis},
+  author = {Sivareddy Kotla and Venkata Subrahman K Samanthapudi and Gilbert F. Mejia and Oanh Hoang and Luis Eduardo Rivera and Jung Hyun Kim and Shengyu Li and Anilkumar K. Reddy and Weiqing Chen and Jonghae Lee and Kyung Ae Ko and Anita M Deswal and Jared Burks and Nicolas L. Palaskas and Michelle Hidebrandt and Steven Hsesheng Lin and Guangyu Wang and Nhat-Tu Le and Jun‐ichi Abe and Abigail Osborn},
+  year = {2025},
+  doi = {10.1016/j.freeradbiomed.2025.10.024},
+  url = {https://doi.org/10.1016/j.freeradbiomed.2025.10.024},
+  howpublished = {Free Radical Biology and Medicine},
+  annotation = {中文辅助译名：靶向醛脱氢酶：秋水仙碱对放射引起的衰老和动脉粥样硬化的保护作用的新机制},
+}
+
 @misc{guangyu_wang_bupt_052b41ea2e9e3787,
   title = {Helping CLIP See Both the Forest and the Trees: A Decomposition and Description Approach},
   author = {Xue, Leyan and Zongbo Han and Guangyu Wang and Qinghua Hu and Cheng, Mingyue and Changqing Zhang},
   year = {2025},
+  doi = {10.48550/arxiv.2507.03458},
   url = {http://arxiv.org/abs/2507.03458},
   howpublished = {arXiv (Cornell University)},
   annotation = {中文辅助译名：帮助 CLIP 既见森林又见树木：分解和描述方法},
@@ -184,6 +253,28 @@
   howpublished = {Orthopaedic Surgery},
   annotation = {中文辅助译名：对于伴有背塌陷的桡骨远端骨折，背侧垂直双钢板是否可以有效替代掌侧钢板？},
   abstract = {Objective Dorsal articular collapse in distal radius fractures presents unique fixation challenges. While volar locking plating ( VLP ) dominates current practice, dorsal vertical double plating ( DVDP ) offers direct biomechanical support but carries perceived tendon risks. This study compares DVDP versus VLP for dorsally collapsed comminuted fractures. Methods A retrospective cohort of 106 patients (2022–2024) with AO type C2 / C3 fractures received either VLP ( n = 50) or DVDP ( n = 56). General information encompassed gender, age, injured side, injury mechanism, AO classification, time from injury to surgery, operative time and complication profiles. Primary outcomes included 12‐month radiographic parameters (volar tilt, ulnar inclination, and radial height), wrist range of motion ( ROM ), functional scores ( DASH , Gartland‐Werley), and complications. Continuous variables were compared using the Mann–Whitney U test. Categorical variables were analyzed with Pearson's χ 2 test. Results The study cohort comprised 106 patients with dorsally collapsed distal radius fractures ( VLP = 50, DVDP = 56). Baseline characteristics, including age ( VLP median 59 years [ IQR: 55–61.25] vs. DVDP 57 [53–61]), gender distribution (36% vs. 35.7% male), injury mechanism (72% vs. 71.4% falls), and AO classification ( C3 : 76% vs. 76.8%), showed no significant differences (all p > 0.05). At 12‐month follow‐up, all fractures achieved union with comparable radiographic outcomes: volar tilt (10°},
+}
+
+@misc{guangyu_wang_bupt_1c0ca261bc7068fc,
+  title = {Nomogram for spontaneous reduction in pediatric intussusception: a retrospective study},
+  author = {Guangyu Wang and Zhigang Li and Guangqi Duan and Bangzhi Sui and Zhiyuan Jin and Zhenjie Chu and Rui Tang and Xiao Wang and Honglong Ma and Shiqin Qi and Jie Liu},
+  year = {2025},
+  doi = {10.3389/fped.2025.1571203},
+  url = {https://doi.org/10.3389/fped.2025.1571203},
+  howpublished = {Frontiers in Pediatrics},
+  annotation = {中文辅助译名：儿童肠套叠自发复位的列线图：一项回顾性研究},
+  abstract = {Objective: This study aimed to develop a nomogram to predict the probability of spontaneous reduction of intussusception (SROI) in pediatric patients. Methods: Clinical data of children diagnosed with intussusception and admitted to two hospitals in China from May 2023 to December 2024 were retrospectively analyzed. The eligible patients were randomly divided into the training and validation cohorts in a 7:3 ratio. The least absolute shrinkage and selection operator (LASSO) and multivariable logistic regression analyses were employed to identify essential variables for the development of the nomogram. The nomogram's performance was evaluated using receiver operating characteristic (ROC) curves, calibration curves, and decision curve analysis (DCA). Results: A total of 290 cases were included, of whom 114 patients underwent spontaneous reduction. The study identified six predictors of SROI: age, presence of bloody stool (bleed), comorbidities, mode of birth (MOB), intussusception region (right, left, and mid-abdomen), and length. The results demonstrate that older age and short-segment intussusception are significantly associated with an enhanced possibility of SROI. The nomogram demonstrated high discriminatory power with an area under the ROC curve (AUC) of 0.922 in the training cohort and 0.932 in the validation cohort. Calibration curves showed good agreement between predicted and observed outcomes. DCA indicated that the nomogram provided substantial net benefits for clin},
+}
+
+@misc{guangyu_wang_bupt_85f0a379d5494c7f,
+  title = {Impacts of Radiation on Metabolism and Vascular Cell Senescence},
+  author = {Jun‐ichi Abe and Khanh Chau and Anahita Mojiri and Guangyu Wang and Masayoshi Oikawa and Venkata Subrahman K Samanthapudi and Abigail M. Osborn and Keila C Ostos-Mendoza and Karla N. Mariscal-Reyes and Tammay Mathur and Abhishek Jain and Joerg Herrmann and Syed Wamique Yusuf and Sunil Krishnan and Anita Deswal and Steven Hsesheng Lin and Sivareddy Kotla and John P. Cooke and Nhat‐Tu Le},
+  year = {2025},
+  doi = {10.1089/ars.2024.0741},
+  url = {https://doi.org/10.1089/ars.2024.0741},
+  howpublished = {Antioxidants and Redox Signaling},
+  annotation = {中文辅助译名：辐射对代谢和血管细胞衰老的影响},
+  abstract = {Significance: This review investigates how radiation therapy (RT) increases the risk of delayed cardiovascular disease (CVD) in cancer survivors. Understanding the mechanisms underlying radiation-induced CVD is essential for developing targeted therapies to mitigate these effects and improve long-term outcomes for patients with cancer. Recent Advances: Recent studies have primarily focused on metabolic alterations induced by irradiation in various cancer cell types. However, there remains a significant knowledge gap regarding the role of chronic metabolic alterations in normal cells, particularly vascular cells, in the progression of CVD after RT. Critical Issues: This review centers on RT-induced metabolic alterations in vascular cells and their contribution to senescence accumulation and chronic inflammation across the vasculature post-RT. We discuss key metabolic pathways, including glycolysis, the tricarboxylic acid cycle, lipid metabolism, glutamine metabolism, and redox metabolism (nicotinamide adenine dinucleotide/Nicotinamide adenine dinucleotide (NADH) and nicotinamide adenine dinucleotide phosphate (NADP+)/NADPH). We further explore the roles of regulatory proteins such as p53, adenosine monophosphate-activated protein kinase, and mammalian target of rapamycin in driving these metabolic dysregulations. The review emphasizes the impact of immune-vascular crosstalk mediated by the senescence-associated secretory phenotype, which perpetuates metabolic dysfunction, enha},
 }
 
 @misc{guangyu_wang_bupt_d89ab96727fcd99e,
@@ -257,6 +348,7 @@
   url = {https://doi.org/10.48550/ARXIV.2506.18732},
   howpublished = {CoRR},
   annotation = {中文辅助译名：联邦基础模型中具有多个敏感属性的群体公平},
+  abstract = {The deep integration of foundation models (FM) with federated learning (FL) enhances personalization and scalability for diverse downstream tasks, making it crucial in sensitive domains like healthcare. Achieving group fairness has become an increasingly prominent issue in the era of federated foundation models (FFMs), since biases in sensitive attributes might lead to inequitable treatment for under-represented demographic groups. Existing studies mostly focus on achieving fairness with respect to a single sensitive attribute. This renders them unable to provide clear interpretability of dependencies among multiple sensitive attributes which is required to achieve group fairness. Our paper takes the first attempt towards a causal analysis of the relationship between group fairness across various sensitive attributes in the FFM. We extend the FFM structure to trade off multiple sensitive attributes simultaneously and quantify the causal effect behind the group fairness through causal discovery and inference. Extensive experiments validate its effectiveness, offering insights into interpretability towards building trustworthy and fair FFM systems.},
 }
 
 @misc{guangyu_wang_bupt_f7a30400299ef598,
@@ -398,6 +490,17 @@
   abstract = {fertilization (IVF) has significantly advanced the treatment of infertility, yet success rates remain modest due to its complexity and reliance on clinical experience. Recent advances in artificial intelligence (AI) offer promising tools to support decision-making throughout the IVF process. This review summarizes current applications of AI in IVF by organizing studies according to the data modality they use, including structured health records, biomedical images, and omics data. For each modality, we describe representative tasks, model performance, and key methodological progress. We also examine the potential of emerging AI approaches, such as multi-modal learning and large language models. In addition, we acknowledge ongoing challenges, including limited model generalizability, data bias, and the need for clinically validated, transparent AI systems. While the integration of AI into IVF is promising, its success will depend on rigorous validation, ethical safeguards, and interdisciplinary efforts to ensure safe and equitable implementation.},
 }
 
+@misc{guangyu_wang_bupt_83c4cd368a51ff0d,
+  title = {Analysis and experience summary of 64 cases of pediatric closed liver trauma: a retrospective study from two centers in China},
+  author = {Jie Liu and Wenli Xiu and Feifei Wang and Wenjie Bu and Guangyu Wang and Zhenjie Chu and Bao Wang and Ke Xu and Zihui Cheng and Nan L. Xia and Qian Dong and Aiqin Lin},
+  year = {2025},
+  doi = {10.1186/s12893-025-03060-y},
+  url = {https://doi.org/10.1186/s12893-025-03060-y},
+  howpublished = {BMC Surgery},
+  annotation = {中文辅助译名：中国两中心64例儿童闭合性肝脏创伤病例的分析及经验总结：一项回顾性研究},
+  abstract = {BACKGROUD: Pediatric liver trauma is relatively common due to the liver's large size, superficial location, and fragile tissue. OBJECTIVE: To investigate the clinical characteristics, diagnostic and treatment methods of pediatric closed liver trauma, and summarize treatment experiences. METHODS: A retrospective analysis was conducted on 64 pediatric patients with closed liver trauma admitted to Yijishan Hospital and Qingdao University Affiliated Hospital from May 2013 to July 2024. Diagnosis and treatment results were analyzed. Laboratory indicators (Hb, ALT, AST, m-AST, TBIL, PT, APTT) were compared before and after conservative therapy. RESULTS: The study included 39 males and 25 females. According to the AAST Liver Injury Grading Scale, there were 13 Grade I, 30 Grade II, 11 Grade III, 8 Grade IV, and 2 Grade V cases. 51 patients received non-surgical treatment, 11 had surgery due to hemodynamic instability, and 2 Grade V patients died from severe injury. All surviving patients were discharged after recovery with no bleeding or biliary stricture observed during follow-up. Significant differences were found in Hb, ALT, AST, m-AST, PT, and APTT before and after treatment in the non-surgical group (P < 0.05), while TBIL showed no significant difference (P = 0.102). In the surgical group, significant differences were found in Hb, ALT, AST, and m-AST (P < 0.05), but not in PT, APTT, and TBIL (P > 0.05). Logistic regression analysis indicated that Hb and m-AST at admission were },
+}
+
 @misc{guangyu_wang_bupt_f9533eaaccb0dc52,
   title = {Treatment patterns and outcomes in advanced or metastatic gastric/gastroesophageal junction adenocarcinoma in China},
   author = {Jingdong Zhang and Guangyu Wang and Xianhe Xie and Wensheng Pan and Qian Dong and Nianhai Zhang and Jie Dong and Li Zhou and Chan Zhou and Jinnan Li and Grace Segall and Yanqiao Zhang},
@@ -407,6 +510,17 @@
   howpublished = {Future Oncology},
   annotation = {中文辅助译名：中国晚期或转移性胃/胃食管交界处腺癌的治疗模式和结果},
   abstract = {AIMS: Describe the characteristics, treatment patterns and outcomes of Chinese patients with unresectable advanced/metastatic (UAM) gastric/gastroesophageal junction adenocarcinoma (GA/GEJA). METHODS: This multicenter, retrospective, observational study included adults diagnosed with UAM GA/GEJA in China from 2017-2020. RESULTS: Among 2,745 patients, 1,902, 729, and 284 received first-, second- and third-line (1 L, 2 L and 3 L) therapy-respectively. Most patients received chemotherapy alone in 1 L (84.1%) and 2 L (63.6%), and targeted-therapy-based treatment in 3 L (49.2%). Median real-world progression-free survival (rwPFS) was 6.5, 4.2, and 3.2 months in 1 L, 2 L, and 3 L, respectively. CONCLUSIONS: Chinese patients with UAM GA/GEJA mainly received chemotherapy alone in 1 L/2 L and targeted therapy in 3 L. Median rwPFS was short in all lines, highlighting the need for more effective treatments.},
+}
+
+@misc{guangyu_wang_bupt_13a44b2b901a02e5,
+  title = {Reevaluating Anti-Inflammatory Therapy: Targeting Senescence to Balance Anti-Cancer Efficacy and Vascular Disease},
+  author = {Bernardo Casso-Chapa and Norma Alicia Vazquez González and Nhat‐Tu Le and Nicolas L. Palaskas and Kevin Thomas Nead and Lydia P. Eutsey and Venkata Subrahman K Samanthapudi and Abigail M. Osborn and Jonghae Lee and Gilbert F. Mejia and Oanh N. Hoang and Steven Hsesheng Lin and Anita M Deswal and Joerg Herrmann and Guangyu Wang and James L. Kirkland and Sunil Krishnan and Xander H.T. Wehrens and Eduardo N. Chini and Syed Wamique Yusuf and Cezar Iliescu and Abhishek Jain and Jared K. Burks and Erin H. Seeley and Philip L. Lorenzi and Khanh Minh Chau and Keila Carolina Ostos Mendoza and Isabella M. Grumbach and Paul S. Brookes and Nordin M.J. Hanssen and Menno P.J. de Winther and Laurent Yvan‐Charvet and Sivareddy Kotla and Keri Schadler and Jun‐ichi Abe},
+  year = {2025},
+  doi = {10.1161/atvbaha.124.319870},
+  url = {https://doi.org/10.1161/atvbaha.124.319870},
+  howpublished = {Arteriosclerosis Thrombosis and Vascular Biology},
+  annotation = {中文辅助译名：重新评估抗炎治疗：以靶向衰老来平衡抗癌疗效与血管疾病},
+  abstract = {Modulating immune function is a critical strategy in cancer and atherosclerosis treatments. For cancer, boosting or maintaining the immune system is crucial to prevent tumor growth. However, in vascular disease, mitigating immune responses can decrease inflammation and slow atherosclerosis progression. Anti-inflammatory therapy, therefore, presents a unique dilemma for cancer survivors: while it may decrease cardiovascular risk, it might also promote cancer growth and metastasis by suppressing the immune response. Senescence presents a potentially targetable solution to this challenge; senescence increases the risk of both cancer therapy resistance and vascular disease. Exercise, notably, shows promise in delaying this premature senescence, potentially improving cancer outcomes and lowering vascular disease risk post-treatment. This review focuses on the long-term impact of cancer therapies on vascular health. We underscore the importance of modulating senescence to balance cancer treatment's effectiveness and its vascular impact, and we emphasize investigating the role of exercise-mediated suppression of senescence in improving cancer survivorship.},
 }
 
 @misc{guangyu_wang_bupt_b0c9ad1f5571c9b4,
@@ -492,6 +606,7 @@
   url = {https://doi.org/10.1007/978-3-031-72684-2_6},
   howpublished = {ECCV (10)},
   annotation = {中文辅助译名：I-MedSAM：使用 Segment Anything 进行隐式医学图像分割},
+  abstract = {With the development of Deep Neural Networks (DNNs), many efforts have been made to handle medical image segmentation. Traditional methods such as nnUNet train specific segmentation models on the individual datasets. Plenty of recent methods have been proposed to adapt the foundational Segment Anything Model (SAM) to medical image segmentation. However, they still focus on discrete representations to generate pixel-wise predictions, which are spatially inflexible and scale poorly to higher resolution. In contrast, implicit methods learn continuous representations for segmentation, which is crucial for medical image segmentation. In this paper, we propose I-MedSAM, which leverages the benefits of both continuous representations and SAM, to obtain better cross-domain ability and accurate boundary delineation. Since medical image segmentation needs to predict detailed segmentation boundaries, we designed a novel adapter to enhance the SAM features with high-frequency information during Parameter-Efficient Fine-Tuning (PEFT). To convert the SAM features and coordinates into continuous segmentation output, we utilize Implicit Neural Representation (INR) to learn an implicit segmentation decoder. We also propose an uncertainty-guided sampling strategy for efficient learning of INR. Extensive evaluations on 2D medical image segmentation tasks have shown that our proposed method with only 1.6M trainable parameters outperforms existing methods including discrete and implicit methods. },
 }
 
 @misc{guangyu_wang_bupt_a9029034f4400ed2,
@@ -516,6 +631,16 @@
   abstract = {With the rapid development of deep neural networks, significant progress has been made in the analysis of physiological signals such as EEG, greatly improving classification performance. However, the inherent “black-box” nature of these models limits our ability to understand how different brain regions coordinate to drive decisions-especially given that modern EEG architectures (e.g., EEGNet) use gating mechanisms that activate distinct computational pathways for different subjects. To address this, we introduce the MODET-based Interaction Backtracking Method (MIBM), which converts a standard EEGNet into a shallow, wide, and intrinsically interpretable Multi-Order Descartes Expansion Neural Network (MODENN). This “deep-to-broad” transformation makes high-order feature interactions explicit and traceable. Experimentally, the MIBMtransformed EEGNet preserves-or even surpasses-the original model's accuracy across subjects. By exposing each subject's gated pathways as a clear computation graph, MIBM substantially enhances transparency and trustworthiness, marking a paradigm shift from traditional single-feature attribution toward a holistic, network-level interpretability aligned with systems neuroscience.},
 }
 
+@misc{guangyu_wang_bupt_2ae30bf441be6ca2,
+  title = {O-GlcNAcylation promotes angiogenic transdifferentiation to reverse vascular ischemia},
+  author = {Shuang Li and Angqi Lu and Eric S Nagueh and Yanqiang Li and Michael Graber and Kaylee N. Carter and Elisa Morales and Crystina L. Kriss and Kaifu Chen and Junchen Liu and Guangyu Wang and John P. Cooke and Li Lai},
+  year = {2025},
+  doi = {10.1038/s44161-025-00673-7},
+  url = {https://doi.org/10.1038/s44161-025-00673-7},
+  howpublished = {Nature Cardiovascular Research},
+  annotation = {中文辅助译名：O-GlcNAc化促进血管新生转分化以逆转血管缺血},
+}
+
 @misc{guangyu_wang_bupt_26a9835d0d3c2da5,
   title = {OPV: Outcome-based Process Verifier for Efficient Long Chain-of-Thought Verification},
   author = {Zijian Wu and Kong, Lingkai and Wenwei Zhang and Songyang Gao and Gu, Yuzhe and Cai, Zhongrui and Ma, Tianyou and Yuhong Liu and Zhi Wang and Runyuan Ma and Guangyu Wang and Li, Wei and Conghui He and Dahua Lin and Chen, Kai},
@@ -527,6 +652,16 @@
   abstract = {Large language models (LLMs) have achieved significant progress in solving complex reasoning tasks by Reinforcement Learning with Verifiable Rewards (RLVR). This advancement is also inseparable from the oversight automated by reliable verifiers. However, current outcome-based verifiers (OVs) are unable to inspect the unreliable intermediate steps in the long reasoning chains of thought (CoTs). Meanwhile, current process-based verifiers (PVs) have difficulties in reliably detecting errors in the complex long CoTs, limited by the scarcity of high-quality annotations due to the prohibitive costs of human annotations. Therefore, we propose the Outcome-based Process Verifier (OPV), which verifies the rationale process of summarized outcomes from long CoTs to achieve both accurate and efficient verification and enable large-scale annotation. To empower the proposed verifier, we adopt an iterative active learning framework with expert annotations to progressively improve the verification capability of OPV with fewer annotation costs. Specifically, in each iteration, the most uncertain cases of the current best OPV are annotated and then subsequently used to train a new OPV through Rejection Fine-Tuning (RFT) and RLVR for the next round. Extensive experiments demonstrate OPV's superior performance and broad applicability. It achieves new state-of-the-art results on our held-out OPV-Bench, outperforming much larger open-source models such as Qwen3-Max-Preview with an F1 score of 83.1 },
 }
 
+@misc{guangyu_wang_bupt_9930b5333ce992d3,
+  title = {PIDD1 and p90RSK Mediate Radiation-Induced Genomic Instability in Endothelial Cells: Implications for Cardiovascular Disease Prevention},
+  author = {Sivareddy Kotla and Luis Antonio Rivera and Venkata Subrahman K Samanthapudi and Gilbert Mejia and Oanh N. Hoang and Shengyu Li and Weiqing Chen and Jonghae Lee and Jung Hyun Kim and Kevin Thomas Nead and Efstratios Koutroumpakis and Anita Deswal and Rajasekaran Mahalingam and Manjunath A. Nimmakayalu and Sunil Krishnan and Guangyu Wang and Nhat‐Tu Le and Jun‐ichi Abe},
+  year = {2025},
+  doi = {10.1016/j.freeradbiomed.2025.10.023},
+  url = {https://doi.org/10.1016/j.freeradbiomed.2025.10.023},
+  howpublished = {Free Radical Biology and Medicine},
+  annotation = {中文辅助译名：PIDD1 与 p90RSK 在内皮细胞放射诱导基因组不稳定性中起介导作用：对心血管疾病预防的启示},
+}
+
 @misc{guangyu_wang_bupt_9d648c1b3f8a7e6a,
   title = {RoseNet: A Cross-Modal Incongruity Adaptive Graph Learning Network in Multimodal Sentiment Recognition},
   author = {Guangyu Wang and Yujie Chen and Ming Gao and Zhiqiao Wu and Jiafu Tang},
@@ -536,6 +671,17 @@
   howpublished = {International Joint Conference on Neural Networks (IJCNN)},
   annotation = {中文辅助译名：RoseNet：多模态情感识别中的跨模态不协调自适应图学习网络},
   abstract = {With the explosive growth of user-generated content (UGC) in multimedia, multimodal sentiment recognition (MSR) tasks face unprecedented challenges. Specifically, existing MSR models exhibit primary limitations: i) Most approaches rely on predefined cross-modal emotion interaction patterns derived from statistical methods, which may not be applicable to all real-world scenarios; ii) many techniques interpret emotions semantically, hindering the ability to capture the sparsity of emotional transmission; and iii) these techniques overlook discrepancies between emotional expressions in images and text on social media. To address these challenges, we developed a novel cross-modal inconsistency adaptive graph learning network, termed RoseNet.RoseNet employs a token-level image-text mapping relationship (ITTM) to effectively capture cross-modal emotional interaction patterns between images and text. Inspired by the Expectation-Maximization (EM) algorithm, and RoseNet features Graph Learning(GL) and Graph Attention prediction(GAP) modules, which are alternately trained to generate more realistic ITTM. Moreover, a carefully designed loss function ensures the sparsity of emotional transmission. Additionally, RoseNet introduces a semantic-affective contrastive learning strategy that enables more grounded semantic and affective representation learning. Evaluation experiments using two benchmarks derived from real-world social media datasets demonstrate that RoseNet achieves significant },
+}
+
+@misc{guangyu_wang_bupt_903cdfc50d24ab44,
+  title = {SHP2: A Redox-Sensitive Regulator Linking Immune Checkpoint Inhibitor Therapy to Cancer Treatment and Vascular Risk},
+  author = {Silvia Fernanda López Moreno and Stefania Assunto Lenz and Bernardo Casso-Chapa and Angelica Paniagua-Bojorges and Jung Hyun Kim and Nicolas L. Palaskas and Kevin Thomas Nead and Venkata Subrahman K Samanthapudi and Gilbert F. Mejia and Oanh N. Hoang and Jonghae Lee and Steven Hsesheng Lin and Joerg Herrmann and Guangyu Wang and Syed Wamique Yusuf and Cezar Iliescu and Noah I. Beinart and Charlotte Manisty and Masuko Ushio‐Fukai and Tohru Fukai and Pietro Ameri and Roza Nurieva and Michelle A.T. Hildebrandt and Keri Schadler and Efstratios Koutroumpakis and Sivareddy Kotla and Nhat‐Tu Le and Jun‐ichi Abe},
+  year = {2025},
+  doi = {10.3390/antiox14121388},
+  url = {https://doi.org/10.3390/antiox14121388},
+  howpublished = {Antioxidants},
+  annotation = {中文辅助译名：SHP2：一种氧化还原敏感调节因子，将免疫检查点抑制疗法与癌症治疗及血管风险联系起来},
+  abstract = {Src homology 2-domain containing protein tyrosine phosphatase 2 (SHP2), encoded by the Ptpn11 gene (Tyrosine-protein phosphatase non-receptor type 11), is a key downstream effector of PD-1/PD-L1 signaling and is likely important, in addition to immune modulation, in tumor development and vascular homeostasis. SHP2 conveys PD-1 mediated inhibitory signaling in T cells, and is emerging as a therapeutic target. Importantly, there is an association between immune checkpoint inhibitors (ICIs), immune-related adverse events (irAEs), and cardiovascular complications, underscoring the need to understand SHP2's role in these processes. This review aims to summarize current knowledge on SHP2/PTPN11 biology, its role in immune regulation, cancer progression, and vascular homeostasis, and to discuss emerging therapeutic strategies targeting this pathway. The concept of using SHP2 inhibitors with immune checkpoint inhibitors (ICIs) is being investigated to address ICI resistance and to improve anti-tumor efficacy substantially. SHP2 is also being studied in non-cancer cell contexts, and signaling responses can differ by large magnitudes depending on the biological context and stimuli. Under normal circumstances, SHP2 promotes vascular homeostasis in endothelial cells (ECs) and myeloid cells and inhibits inflammation, and the reduction in SHP2 activity by oxidative stress, such as in atherosclerosis or diabetes, upregulates inflammation. In contrast, in response to radiation, the fibrotic },
 }
 
 @misc{guangyu_wang_bupt_4480cf3845a0fe95,

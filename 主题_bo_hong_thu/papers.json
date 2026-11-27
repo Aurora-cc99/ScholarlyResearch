@@ -475,14 +475,16 @@
     "doi": "10.48550/ARXIV.2609.36773",
     "dblp_key": "journals/corr/abs-2609-36773",
     "paper_url": "https://doi.org/10.48550/ARXIV.2609.36773",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2609.36773",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2609-36773",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Clinical scalp electroencephalography (EEG) offers a noninvasive window into neural dynamics of neuropsychiatric disorders. However, discriminative deep models often lack anatomically indexed physiological interpretability. We propose NeuroDyn-EEG, a pretraining framework integrating generative priors from neural dynamics. It couples an extended Jansen-Rit neural mass model, leadfield-based source projection, and simulation-based parameter inversion. Trained on synthetic parameter-EEG pairs within physiological ranges, NeuroDyn-EEG estimates 11 regional parameter families across 90 AAL regions plus one global parameter from standard 19-channel EEG, using only ~2.43M trainable parameters. We evaluate the framework across three levels. First, controlled simulations demonstrate robust parameter recovery under diverse noise conditions, while real resting-state EEG evaluations confirm spectral and phase consistency in an inverse-forward closed loop. Second, on four clinical benchmarks (AD65, PD31, Figshare MDD, and TUAB), NeuroDyn-EEG achieves competitive classification performance, securing the highest BACC, AUROC, and AUCPR on PD31 and MDD, and highest BACC on AD65. Third, post hoc regional analyses reveal disease-specific alterations: local synaptic connectivity C_1 involves the most altered regions in AD65, whereas the firing threshold theta ranks first in MDD, offering testable mechanistic hypotheses. Overall, NeuroDyn-EEG maps scalp EEG to anatomically indexed dynamical parameters, bridging representation learning and mechanistic neurophysiology. Code: https://github.com/Gnosis-Neurodynamics/NeuroDyn-EEG.",
+    "abstract_zh": "临床头皮脑电图（EEG）提供了一种非侵入性的窗口，用于观察神经精神疾病的神经动态。然而，判别性深度模型通常缺乏解剖学索引的生理可解释性。我们提出了 NeuroDyn-EEG，一种整合了神经动态生成先验的预训练框架。它结合了扩展的 Jansen-Rit 神经质模型、基于导联场的源投影以及基于模拟的参数反演。在生理范围内对合成参数-EEG 对进行训练后，NeuroDyn-EEG 可以从标准的 19 通道 EEG 中估计 90 个 AAL 区域的 11 个区域参数族以及一个全局参数，仅使用约 2.43M 个可训练参数。我们在三个层面对该框架进行评估。首先，...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [
-      "脑电基础大模型"
+      "脑电基础大模型",
+      "脉冲神经网络与类脑计算",
+      "医学影像与脑疾病诊断"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（30/6939）",
     "status": "预印本（arXiv/CoRR）",
@@ -500,9 +502,15 @@
     "source_record_ids": [
       "bo_hong_thu_aeda8c01aa15063b"
     ],
-    "resource_ids": [],
-    "code_urls": [],
-    "data_urls": [],
+    "resource_ids": [
+      "res_gh_7e81c49f6ae9"
+    ],
+    "code_urls": [
+      "https://github.com/Gnosis-Neurodynamics/NeuroDyn-EEG"
+    ],
+    "data_urls": [
+      "https://isip.piconepress.com/projects/nedc/html/tuh_eeg/"
+    ],
     "model_urls": [],
     "scholar_categories": {
       "bo_hong_thu": {
@@ -519,7 +527,7 @@
     "primary_categories_by_scholar": [
       "洪波：脑电基础大模型与自监督预训练"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "eeg_foundation",
     "primary_category": "脑电基础大模型与自监督预训练"
@@ -807,10 +815,12 @@
     "scholar_id": "bo_hong_thu",
     "scholar_name": "洪波",
     "scholar_ids": [
-      "bo_hong_thu"
+      "bo_hong_thu",
+      "wu_si"
     ],
     "scholar_names": [
-      "洪波"
+      "洪波",
+      "吴思"
     ],
     "source_record_ids": [
       "bo_hong_thu_7535aa8e621bba09"
@@ -827,10 +837,19 @@
         "secondary_tags": [],
         "confidence": "medium",
         "note": ""
+      },
+      "wu_si": {
+        "category_id": "eeg_foundation",
+        "label": "脑电基础模型与通用解码",
+        "scholar_name": "吴思",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
       }
     },
     "primary_categories_by_scholar": [
-      "洪波：脑电基础大模型与自监督预训练"
+      "洪波：脑电基础大模型与自监督预训练",
+      "吴思：脑电基础模型与通用解码"
     ],
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
@@ -1024,7 +1043,7 @@
     "openalex_author_id": "https://openalex.org/A5082279530",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 138,
+    "cited_by_count": 143,
     "publication_types": "",
     "candidate_source": true,
     "source_kind": "Crossref ORCID-indexed author record",

@@ -17,6 +17,7 @@
   url = {https://doi.org/10.48550/ARXIV.2608.24041},
   howpublished = {CoRR},
   annotation = {中文辅助译名：带有掩码训练的字级时间戳的相对时间间隔表示},
+  abstract = {Although Speech Large Language Models (SpeechLLMs) excel at speech understanding and generation, their capacity for fine-grained, temporally aligned outputs remains underexplored. Our work addresses this gap by enabling SpeechLLMs to jointly model speech content and temporal structure, effectively transforming them from ``content understanding machines" into ``temporal-aware content understanding machines". Specifically, we replace traditional absolute timestamps with relative timestamps, achieving a more compact vocabulary and stronger generalization capabilities. To efficiently infuse timestamp prediction ability into pre-trained large language models, we introduce a hybrid fine-tuning strategy: full-parameter fine-tuning of the timestamp-augmented embedding layer and language model head, combined with LoRA fine-tuning of the decoder layers. Moreover, we design a masked timestamp training objective, preventing the model from over-relying on ground-truth timestamps, and thereby enhancing robustness against noisy real-world annotations. Extensive experiments demonstrate that our approach achieves significant improvements in timestamp prediction accuracy while maintaining strong speech transcription performance.},
 }
 
 @misc{guodong_zhou_b0855fc6359c0371,
@@ -59,6 +60,7 @@
   url = {https://doi.org/10.48550/ARXIV.2603.13776},
   howpublished = {CoRR},
   annotation = {中文辅助译名：检索反馈驱动的精炼和偏好对齐，实现基于 LLM 的高效查询扩展},
+  abstract = {Large language models have recently enabled a generative paradigm for query expansion, but their high inference cost makes direct deployment difficult in practical retrieval systems. To address this issue, a retrieval-feedback-driven distillation and preference-alignment framework is proposed to transfer retrieval-friendly expansion behavior from a strong teacher model to a compact student model. Rather than relying on few-shot exemplars at inference time, the framework first leverages two complementary types of teacher-generated expansions, produced under zero-shot and few-shot prompting conditions, as supervision signals for distillation and as candidate pools for preference construction. A retrieval-metric-driven strategy is then introduced to automatically form chosen/rejected expansion pairs according to nDCG@10 differences, and Direct Preference Optimization is applied to explicitly align generation preferences with retrieval objectives. Experiments on TREC DL19/20/21 and MIRACL-zh show that the proposed approach preserves strong retrieval effectiveness while substantially reducing inference cost. In particular, the distilled Qwen3-4B model reaches about 97% of the teacher (DeepSeek-685B) model's nDCG@10 performance on DL19, and remains effective on the Chinese MIRACL-zh benchmark, demonstrating strong practicality across both English and Chinese retrieval settings.},
 }
 
 @misc{guodong_zhou_435d9b2b33011b41,
@@ -164,6 +166,16 @@
   annotation = {中文辅助译名：通过双图推理释放上下文交互的优势，进行文档级基于方面的情感分析},
 }
 
+@misc{guodong_zhou_6996df6c89a27bab,
+  title = {Aligning LLMs with Sparse Retrieval via Adaptive Sparse Supervision},
+  author = {Tongna Chen and Minghan Li and Guodong Zhou},
+  year = {2026},
+  doi = {10.48550/ARXIV.2610.21877},
+  url = {https://doi.org/10.48550/ARXIV.2610.21877},
+  howpublished = {CoRR},
+  annotation = {中文辅助译名：通过自适应稀疏监督，将LLM与稀疏检索对齐},
+}
+
 @misc{guodong_zhou_2cd5e0ad8fd155bc,
   title = {Danger Depends on the Mind: A Theory-of-Mind Grounded Dataset and Model for Context-Dependent Dangerous Speech},
   author = {Longyin Zhang and Guodong Zhou and Yuanchen Shi and Fang Kong},
@@ -194,6 +206,7 @@
   url = {https://doi.org/10.48550/ARXIV.2602.08917},
   howpublished = {CoRR},
   annotation = {中文辅助译名：用于查询扩展的自动域内示例构建和基于 LLM 的多 LLM 扩展细化},
+  abstract = {Query expansion with large language models is promising but often relies on hand-crafted prompts, manually chosen exemplars, or a single LLM, making it non-scalable and sensitive to domain shift. We present an automated, domain-adaptive QE framework that builds in-domain exemplar pools by harvesting pseudo-relevant passages using a BM25-MonoT5 pipeline. A training-free cluster-based strategy selects diverse demonstrations, yielding strong and stable in-context QE without supervision. To further exploit model complementarity, we introduce a two-LLM ensemble in which two heterogeneous LLMs independently generate expansions and a refinement LLM consolidates them into one coherent expansion. Across TREC DL20, DBPedia, and SciFact, the refined ensemble delivers consistent and statistically significant gains over BM25, Rocchio, zero-shot, and fixed few-shot baselines. The framework offers a reproducible testbed for exemplar selection and multi-LLM generation, and a practical, label-free solution for real-world QE.},
 }
 
 @misc{erik_cambria_fd6c342fd9c09726,
@@ -214,6 +227,7 @@
   url = {https://doi.org/10.48550/ARXIV.2606.18584},
   howpublished = {CoRR},
   annotation = {中文辅助译名：语音驱动的汉语方言端到端语言歧视},
+  abstract = {Language discrimination among similar languages, varieties, and dialects is a challenging natural language processing task. The traditional text-driven focus leads to poor results. In this paper, we explore the effectiveness of speech-driven features towards language discrimination among Chinese dialects. First, we systematically explore the appropriateness of speech-driven MFCC features towards CNN-based language discrimination. Then, we design an end-to-end speech recognition model based on HMM-DNN to predict Chinese dialect words. We adopt attention to extract the discriminative words related to different Chinese dialects. Finally, through a CNN, we combine the word-level embedding and the MFCC-based features. Evaluation of two benchmark Chinese dialect corpora shows the appropriateness and effectiveness of the proposed speech-driven approach to fine-grained Chinese dialect discrimination compared to the state-of-the-art methods.},
 }
 
 @misc{guodong_zhou_912603593ada658a,
@@ -258,6 +272,16 @@
   annotation = {中文辅助译名：DlGR-KB：用于多方对话阅读理解的具有关键块解耦的双层图推理},
 }
 
+@misc{guodong_zhou_f2bad43709e68bb6,
+  title = {DynaRev: Benchmarking Web Agents under Dynamic Goal Revision},
+  author = {Shiqi Zhang and Zesheng Wei and Guodong Zhou and Zhisong Zhang and Hai Zhao},
+  year = {2026},
+  doi = {10.48550/ARXIV.2610.40133},
+  url = {https://doi.org/10.48550/ARXIV.2610.40133},
+  howpublished = {CoRR},
+  annotation = {中文辅助译名：DynaRev：在动态目标修订下评测网页代理},
+}
+
 @misc{guodong_zhou_1161c4703c3a736b,
   title = {GenState-AI: State-Aware Dataset for Text-to-Video Retrieval on AI-Generated Videos},
   author = {Minghan Li and Tongna Chen and Yishuai Zhang and Suchao An and Tianrui Lv and Guodong Zhou},
@@ -266,6 +290,7 @@
   url = {https://doi.org/10.48550/ARXIV.2603.14426},
   howpublished = {CoRR},
   annotation = {中文辅助译名：GenState-AI：用于对 AI 生成的视频进行文本到视频检索的状态感知数据集},
+  abstract = {Existing text-to-video retrieval benchmarks often permit matching from static appearance, making it difficult to determine whether models capture state changes and final outcomes. We introduce GenState-AI, a benchmark comprising 956 AI-generated videos and 195 verified state-change queries across Toy, Cartoon, Home, and Manipulation domains. Its construction uses prompt-controlled variants that target either conflicting temporal/state outcomes or semantic substitutions. Following human verification, all valid videos contribute to subset-level retrieval pools, while complete query-specific triplets support diagnostic hard-negative ordering. We evaluate VCF-Lik, Qwen3-VL, and LanguageBind using both standard Recall@K and triplet-based consistency metrics. Qwen3-VL (8B) achieves the best macro-average R@1 and triplet consistency, while LanguageBind obtains the highest semantic discrimination accuracy. However, stronger retrieval does not consistently yield correct hard-negative ordering, and Qwen3-VL and LanguageBind remain weak on Manipulation triplets, where VCF-Lik performs substantially better. GenState-AI therefore provides a controlled diagnostic testbed for distinguishing global retrieval quality from fine-grained temporal and semantic grounding in AI-generated videos.},
 }
 
 @misc{guodong_zhou_402c08439abb9371,
@@ -318,7 +343,17 @@
   url = {https://doi.org/10.18653/V1/2026.ACL-LONG.1185},
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：S2G-RAG：迭代检索增强 QA 的结构化充分性和差距判断},
-  abstract = {Retrieval-Augmented Generation (RAG) grounds language models in external evidence, but multi-hop question answering remains difficult because iterative pipelines must control what to retrieve next and when the available evidence is adequate.In practice, systems may answer from incomplete evidence chains, or they may accumulate redundant or distractor-heavy text that interferes with later retrieval and reasoning.We propose S2G-RAG (Structured Sufficiency and Gap-judging RAG), an iterative framework with an explicit controller, S2G-Judge.At each turn, S2G-Judge predicts whether the current evidence memory supports answering and, if not, outputs structured gap items that describe the missing information.We map these gap items into the next retrieval query, producing stable multi-turn retrieval trajectories.To reduce noise accumulation, we maintain a sentence-level Evidence Context by extracting a compact set of relevant sentences from retrieved documents.Experiments on TriviaQA, HotpotQA, and 2WikiMultiHopQA show that S2G-RAG improves multi-hop QA performance and robustness under multi-turn retrieval.Furthermore},
+  abstract = {Retrieval-Augmented Generation (RAG) grounds language models in external evidence, but multi-hop question answering remains difficult because iterative pipelines must control what to retrieve next and when the available evidence is adequate. In practice, systems may answer from incomplete evidence chains, or they may accumulate redundant or distractor-heavy text that interferes with later retrieval and reasoning. We propose S2G-RAG (Structured Sufficiency and Gap-judging RAG), an iterative framework with an explicit controller, S2G-Judge. At each turn, S2G-Judge predicts whether the current evidence memory supports answering and, if not, outputs structured gap items that describe the missing information. We map these gap items into the next retrieval query, producing stable multi-turn retrieval trajectories. To reduce noise accumulation, we maintain a sentence-level Evidence Context by extracting a compact set of relevant sentences from retrieved documents. Experiments on TriviaQA, HotpotQA, and 2WikiMultiHopQA show that S2G-RAG improves multi-hop QA performance and robustness under multi-turn retrieval. Furthermore, S2G-RAG can be integrated into existing RAG pipelines with a lightweight component, without modifying the search engine or retraining the generator.},
+}
+
+@misc{guodong_zhou_8e86d3886be89a60,
+  title = {XViewRank: Overlap-Conditioned Score Fusion for LLM-Augmented Sparse Retrieval},
+  author = {Xinxuan Lv and Guodong Zhou and Minghan Li},
+  year = {2026},
+  doi = {10.48550/ARXIV.2610.20122},
+  url = {https://doi.org/10.48550/ARXIV.2610.20122},
+  howpublished = {CoRR},
+  annotation = {中文辅助译名：XViewRank：用于LLM增强稀疏检索的重叠条件分数融合},
 }
 
 @misc{guodong_zhou_80dbd28c51479e59,
@@ -329,6 +364,7 @@
   url = {https://doi.org/10.1007/978-981-97-9434-8_11},
   howpublished = {NLPCC (2)},
   annotation = {中文辅助译名：基于多层序列标记的联合生物医学事件提取},
+  abstract = {In recent years, biomedical event extraction has been dominated by complicated pipeline and joint methods, which need to be simplified. In addition, existing work has not effectively utilized trigger word information explicitly. Hence, we propose MLSL, a method based on multi-layer sequence labeling for joint biomedical event extraction. MLSL does not introduce prior knowledge and complex structures. Moreover, it explicitly incorporates the information of candidate trigger words into the sequence labeling to learn the interaction relationships between trigger words and argument roles. Based on this, MLSL can learn well with just a simple workflow. Extensive experimentation demonstrates the superiority of MLSL in terms of extraction performance compared to other state-of-the-art methods.},
 }
 
 @misc{guodong_zhou_dd96eea2adc53224,
@@ -454,6 +490,7 @@
   url = {https://doi.org/10.18653/V1/2025.EMNLP-MAIN.1004},
   howpublished = {EMNLP},
   annotation = {中文辅助译名：探索用于姿态检测的人工图像生成},
+  abstract = {Stance detection is a task aimed at identifying and analyzing the author’s stance from text. Previous studies have primarily focused on the text, which may not fully capture the implicit stance conveyed by the author. To address this limitation, we propose a novel approach that transforms original texts into artificially generated images and uses the visual representation to enhance stance detection. Our approach first employs a text-to-image model to generate candidate images for each text. These images are carefully crafted to adhere to three specific criteria: textual relevance, target consistency, and stance consistency. Next, we introduce a comprehensive evaluation framework to select the optimal image for each text from its generated candidates. Subsequently, we introduce a multimodal stance detection model that leverages both the original textual content and the generated image to identify the author’s stance. Experiments demonstrate the effectiveness of our approach and highlight the importance of artificially generated images for stance detection.},
 }
 
 @misc{guodong_zhou_737426ec369226fc,
@@ -581,6 +618,7 @@
   url = {https://doi.org/10.48550/ARXIV.2501.17039},
   howpublished = {CoRR},
   annotation = {中文辅助译名：增强长文档检索：利用大型语言模型的细粒度块表示},
+  abstract = {Dense encoders and LLM-based rerankers struggle with long documents: single-vector representations dilute fine-grained relevance, while cross-encoders are often too expensive for practical reranking. We present an efficient long-document reranking framework based on block-level embeddings. Each document is segmented into short blocks and encoded into block embeddings that can be precomputed offline. Given a query, we encode it once and score each candidate document by aggregating top-k query-block similarities with a simple weighted sum, yielding a strong and interpretable block-level relevance signal. To capture dependencies among the selected blocks and suppress redundancy, we introduce Top-k Interaction Refinement (TIR), a lightweight setwise module that applies query-conditioned attention over the top-k blocks and produces a bounded residual correction to block scores. TIR introduces only a small number of parameters and operates on top-k blocks, keeping query-time overhead low. Experiments on long-document reranking benchmarks (TREC DL and MLDR-zh) show that block representations substantially improve over single-vector encoders, and TIR provides consistent additional gains over strong long-document reranking baselines while maintaining practical reranking latency. For example, on TREC DL 2023, NDCG at 10 improves from 0.395 to 0.451 with the same block budget k = 65, using at most 4095 tokens. The resulting model supports interpretability by exposing which blocks drive },
 }
 
 @misc{guodong_zhou_1bf10a95ddf1b7c2,
@@ -623,6 +661,7 @@
   url = {https://doi.org/10.1007/S11432-023-4128-3},
   howpublished = {Sci. China Inf. Sci.},
   annotation = {中文辅助译名：OpenBA：从头开始预训练的开源 15B 双语非对称 Seq2Seq 模型},
+  abstract = {Large language models (LLMs) with billions of parameters have demonstrated outstanding performance on various natural language processing tasks. This report presents OpenBA, an open-sourced 15B bilingual asymmetric seq2seq model, to contribute an LLM variant to the Chinese-oriented open-source model community. We enhance OpenBA with effective and efficient techniques as well as adopt a three-stage training strategy to train the model from scratch. Our solution can also achieve very competitive performance with only 380B tokens, which is better than LLaMA-70B on the BELEBELE benchmark, BLOOM-176B on the MMLU benchmark, GLM-130B on the C-Eval (hard) benchmark. This report provides the main details to pre-train an analogous model, including pre-training data processing, Bilingual Flan data collection, the empirical observations that inspire our model architecture design, training objectives of different stages, and other enhancement techniques. Additionally, we also provide the fine-tuning details of OpenBA on four downstream tasks. We have refactored our code to follow the design principles of the Huggingface Transformers Library, making it more convenient for developers to use, and released checkpoints of different training stages at https://huggingface.co/openBA. More details of our project are available at https://github.com/OpenNLG/openBA.git.},
 }
 
 @misc{guodong_zhou_44dbbb5cdf365d71,
@@ -633,6 +672,7 @@
   url = {https://doi.org/10.48550/ARXIV.2509.07759},
   howpublished = {CoRR},
   annotation = {中文辅助译名：PLM 和 LLM 时代的长文档检索综述},
+  abstract = {The proliferation of long-form documents presents a fundamental challenge to information retrieval (IR), as their length, dispersed evidence, and complex structures demand specialized methods beyond standard passage-level techniques. This survey provides the first comprehensive treatment of long-document retrieval (LDR), consolidating methods, challenges, and applications across three major eras. We systematize the evolution from classical lexical and early neural models to modern pre-trained (PLM) and large language models (LLMs), covering key paradigms like passage aggregation, hierarchical encoding, efficient attention, and the latest LLM-driven re-ranking and retrieval techniques. Beyond the models, we review domain-specific applications, specialized evaluation resources, and outline critical open challenges such as efficiency trade-offs, multimodal alignment, and faithfulness. This survey aims to provide both a consolidated reference and a forward-looking agenda for advancing long-document retrieval in the era of foundation models.},
 }
 
 @misc{guodong_zhou_6e06bd0434591d93,

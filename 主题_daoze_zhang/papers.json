@@ -25,7 +25,7 @@
     "abstract_en": "With the rapid advancement of e-commerce, exploring general representations rather than task-specific ones has attracted increasing research attention. For product understanding, although existing discriminative dual-flow architectures drive progress in this field, they inherently struggle to model the many-to-one alignment between multiple images and texts of products. Therefore, we argue that generative Multimodal Large Language Models (MLLMs) hold significant potential for improving product representation learning. Nevertheless, achieving this goal still remains non-trivial due to several key challenges: the lack of multimodal and aspect-aware modeling modules in typical LLMs; the common presence of background noise in product images; and the absence of a standard benchmark for evaluation. To address these issues, we propose the first generative MLLM-based model named MOON for product representation learning. Our method (1) employs a guided Mixture-of-Experts (MoE) module for targeted modeling of multimodal and aspect-specific product content; (2) effectively detects core semantic regions in product images to mitigate the distraction and interference caused by background noise; and (3) introduces the specialized negative sampling strategy to increase the difficulty and diversity of negative samples. In addition, we release a large-scale multimodal benchmark MBE for various product understanding tasks. Experimentally, our model demonstrates competitive zero-shot performance on both our benchmark and the public dataset, showcasing strong generalization across various downstream tasks, including cross-modal retrieval, product classification, and attribute prediction. Furthermore, the case study and visualization illustrate the effectiveness of MOON for product understanding.",
     "abstract_zh": "随着电子商务的快速发展，探索一般表示而不是特定任务的表示引起了越来越多的研究关注。对于产品理解，尽管现有的判别式双流架构推动了该领域的进步，但它们本质上难以对产品的多个图像和文本之间的多对一对齐进行建模。因此，我们认为生成式多模态大语言模型（MLLM）在改进产品表示学习方面具有巨大潜力。尽管如此，由于几个关键挑战，实现这一目标仍然很重要：典型的大语言模型缺乏多模式和方面感知建模模块；产品图像中普遍存在背景噪音；一个...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 15,
+    "cited_by_count": 17,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -93,7 +93,7 @@
     "abstract_en": "Recent Multimodal Large Language Models (MLLMs) have significantly advanced e-commerce product understanding. However, they still face three challenges: (i) the modality imbalance induced by modality mixed training; (ii) underutilization of the intrinsic alignment relationships among visual and textual information within a product; and (iii) limited handling of noise in e-commerce multimodal data. To address these, we propose MOON2.0, a dynamic modality-balanced MultimOdal representation learning framework for e-commerce prOduct uNderstanding. It comprises: (1) a Modality-driven Mixture-of-Experts (MoE) that adaptively processes input samples by their modality composition, enabling Multimodal Joint Learning to mitigate the modality imbalance; (2) a Dual-level Alignment method to better leverage semantic alignment properties inside individual products; and (3) an MLLM-based Image-text Co-augmentation strategy that integrates textual enrichment with visual expansion, coupled with Dynamic Sample Filtering to improve training data quality. We further release MBE2.0, a co-augmented Multimodal representation Benchmark for E-commerce representation learning and evaluation at https://huggingface.co/datasets/ZHNie/MBE2.0. Experiments show that MOON2.0 delivers state-of-the-art zero-shot performance on MBE2.0 and multiple public datasets. Furthermore, attention-based heatmap visualization provides qualitative evidence of improved multimodal alignment of MOON2.0.",
     "abstract_zh": "最近的多模式大型语言模型（MLLM）显着提高了电子商务产品的理解。然而，他们仍然面临三个挑战：（i）模态混合训练引起的模态不平衡； (ii) 未充分利用产品内视觉和文本信息之间的内在对齐关系； (iii) 对电子商务多模式数据中的噪音处理有限。为了解决这些问题，我们提出了 MOON2.0，一种用于电子商务产品理解的动态模态平衡多模态表示学习框架。它包括：（1）模态驱动的专家混合（MoE），通过模态组成自适应地处理输入样本，使多模态联合学习能够减轻模态不平衡......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 5,
+    "cited_by_count": 8,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -252,10 +252,14 @@
     "source_record_ids": [
       "daoze_zhang_9adee620d6f54b3d"
     ],
-    "resource_ids": [],
+    "resource_ids": [
+      "res_md_4b17c00add20"
+    ],
     "code_urls": [],
     "data_urls": [],
-    "model_urls": [],
+    "model_urls": [
+      "https://huggingface.co/Tao-tse/Sophia"
+    ],
     "scholar_categories": {
       "daoze_zhang": {
         "category_id": "eeg_foundation",
@@ -271,7 +275,7 @@
     "primary_categories_by_scholar": [
       "张道泽：脑电基础大模型与自监督预训练"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "eeg_foundation",
     "primary_category": "脑电基础大模型与自监督预训练"
@@ -281,7 +285,7 @@
     "title_en": "Deep Learning-Powered Electrical Brain Signals Analysis: Advancing Neurological Diagnostics",
     "title_zh": "深度学习驱动的脑电信号分析：推进神经诊断",
     "year": 2025,
-    "venue": "CoRR",
+    "venue": "IEEE Reviews in Biomedical Engineering",
     "authors": [
       "Zhizhang Yuan",
       "Fanqi Shen",
@@ -302,12 +306,12 @@
     "abstract_en": "Neurological disorders pose major global health challenges, driving advances in brain signal analysis. Scalp electroencephalography (EEG) and intracranial EEG (iEEG) are widely used for diagnosis and monitoring. However, dataset heterogeneity and task variations hinder the development of robust deep learning solutions. This review systematically examines recent advances in deep learning approaches for EEG/iEEG-based neurological diagnostics, focusing on applications across 7 neurological conditions using 46 datasets. For each condition, we review representative methods and their quantitative results, integrating performance comparisons with analyses of data usage, model design, and task-specific adaptations, while highlighting the role of pre-trained multi-task models in achieving scalable, generalizable solutions. Finally, we propose a standardized benchmark to evaluate models across diverse datasets and improve reproducibility, emphasizing how recent innovations are transforming neurological diagnostics toward intelligent, adaptable healthcare systems.",
     "abstract_zh": "神经系统疾病构成了全球健康的重大挑战，推动了大脑信号分析的进步。头皮脑电图（EEG）和颅内脑电图（iEEG）广泛用于诊断和监测。然而，数据集异构性和任务变化阻碍了强大的深度学习解决方案的开发。本综述系统地研究了基于 EEG/iEEG 的神经系统诊断的深度学习方法的最新进展，重点关注使用 46 个数据集在 7 种神经系统疾病中的应用。对于每种情况，我们回顾了代表性方法及其定量结果，将性能比较与数据使用分析、模型设计和特定于任务的适应相结合，同时强调了...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 16,
+    "cited_by_count": 19,
     "topics": [
       "脑电基础大模型"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（369/7105）",
-    "status": "预印本（arXiv/CoRR）",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
     "record_id": "daoze_zhang_16ce2e485d73220f",
     "global_record_id": "16ce2e485d73220f",
@@ -583,7 +587,7 @@
     "abstract_en": "Recent development in Large Language Models (LLMs) and Multi-modal Large Language Models (MLLMs) have achieved superior performance and generalization capabilities, covered extensive areas of traditional tasks. However, existing large model training frameworks support only a limited number of models and techniques, particularly lacking in support for new models, which makes fine-tuning LLMs challenging for most developers. Therefore, we develop SWIFT, a customizable one-stop infrastructure for large models. With support of over 350+ LLMs and 80+ MLLMs, SWIFT stands as the open-source framework that provide the most comprehensive support for fine-tuning large models. In particular, it is the first training framework that provides systematic support for MLLMs. Moreover, SWIFT integrates post-training processes such as inference, evaluation, and quantization, to facilitate fast adoptions of large models in various application scenarios, offering helpful utilities like benchmark comparisons among different training techniques.",
     "abstract_zh": "大型语言模型（LLM）和多模态大型语言模型（MLLM）的最新发展已经实现了卓越的性能和泛化能力，涵盖了传统任务的广泛领域。然而，现有的大型模型训练框架仅支持有限数量的模型和技术，尤其缺乏对新模型的支持，这使得LLM的微调对大多数开发人员来说具有挑战性。因此，我们开发了SWIFT，这是一个针对大型模型的可定制的一站式基础设施。 SWIFT 拥有 350 多个 LLM 和 80 多个 MLLM 的支持，是为大型模型微调提供最全面支持的开源框架。特别是，它是第一个提供系统化的培训框架...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 507,
+    "cited_by_count": 552,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（369/7105）",
     "status": "已索引出版/会议记录",

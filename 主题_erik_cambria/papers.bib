@@ -122,7 +122,7 @@
   url = {https://arxiv.org/abs/2611.13960},
   howpublished = {arXiv (Cornell University)},
   annotation = {中文辅助译名：从攻击面到防御架构：代理编码工具的组合安全},
-  abstract = {AI coding harnesses couple language models to shells, filesystems, and network sockets, turning the harness into an automated Living-off-the-Land (LotL) platform: once an adversary injects instructions into retrieved content, dual-use binaries such as bash, curl, and find become the payload. We argue that security in agentic systems is a structural property of the cognitive architecture and permission composition rather than an emergent property of individual models. Static regex blacklists miss structural evasions, whereas LLM-as-a-Judge guardrails incur high latency while over-blocking benign work. We present ActiveSecHarness, a neurosymbolic reference-monitor architecture built around Separation of Intelligence and Authority. It combines (1) Macaroon-inspired HMAC capability tokens across four Trust and Authority Rings, (2) a 2D product taint lattice $\mathcalL = \mathcalL_\mathrmtrust \times \mathcalL_\mathrmsens$ and a workspace provenance ledger that prevents secret laundering across disk, (3) deterministic Ring-0 OS/tool guards, and (4) bytecode certificates, split-horizon audit logs, self-healing security test synthesis, and an adaptive UserWikiManager. Across $N=252$ fixtures ($120$ attack, $120$ benign, $12$ kill chains), a live local LLM judge (qwen3:4b) refuses $98.3\%$ of benign work at $142.3\,\mathrmms$ latency, whereas Ring 0 achieves $\mathrmABR=1.000$ and $\mathrmFPR=0.000$ in $12.7\,μ\mathrms$ ($11,200\times$ faster). In a multi-step},
+  abstract = {AI coding harnesses couple language models to shells, filesystems, and network sockets so that agents can resolve issues and run tests. That coupling turns the harness into an automated Living-off-the-Land (LotL) platform: once an adversary can inject instructions into retrieved content, dual-use binaries such as bash, curl, and find become the payload rather than a vulnerability to be separately exploited. We argue that security in agentic systems is not an emergent behavioral property of individual language models, but a structural property of the cognitive architecture and of the composition of permissions across interacting agents and humans. Static regex blacklists miss flag permutations and structural attacks, whereas LLM-as-a-Judge guardrails ask a second model to guess physical invariants at tens to hundreds of milliseconds per call while over-blocking benign work. We present ActiveSecHarness, a neurosymbolic reference-monitor architecture organized around Separation of Intelligence and Authority across four pillars: (1) Macaroon-inspired HMAC capability tokens across four Trust and Authority Rings; (2) a product taint lattice L_trust x L_sens and a compositional Separation-of-Duties ledger over shared workspace provenance; (3) deterministic OS/subprocess guards; and (4) extended bytecode certificates, split-horizon dual-key audit logs, a self-healing verification loop (CodeVerifier, DualModelReviewer, SecurityTestSynthesizer), and a progressive pedagogical UserWikiMa},
 }
 
 @misc{erik_cambria_dcbc623609bb4d7a,
@@ -221,6 +221,16 @@
   abstract = {Diabetes self-management is shaped not only by knowledge and resources but by implicit cognitive architectures that guide how patients interpret symptoms, data, and control. Existing questionnaire-based measures and surface-level NLP analyses capture explicit constructs and topics, yet they overlook how patients conceptually structure their illness experience. Grounded in Conceptual Metaphor Theory, we propose a scalable framework that reconstructs diabetes self-management cognition from naturalistic patient discourse via computational metaphor analysis. We extract concept mappings from diabetes posts on Reddit using MetaPro 2.0, and summarize them into an interpretable multi-layer taxonomy, spanning embodied grounding, clinical event reasoning, social negotiation, psychological sense-making, instrumental treatment, and long-horizon control. We quantify sociocognitive homophily by correlating demographic and cognitive distance matrices, and test subgroup disparities. Association-rule mining further identifies indicative metaphorical markers that tend to differentiate patient subgroups in this dataset. Beyond demographics, latent class analysis reveals adversarial, managerial, and transactional coping logics. Finally, we explain how key cognitive themes evolve with age and disease duration, highlighting shifts from metric shock to embodied burden and toward resource-based integration. Overall, the results inform the design of precision diabetes education and future cognitively},
 }
 
+@misc{erik_cambria_7eaf43a6ca62ebd2,
+  title = {Co-Recursive Semantic Self-Extension: A Mathematical Foundation for Open-Ended Intelligence},
+  author = {Morteza Shahrezaye and Bardh Prenkaj and Simon Hegelich and Christian Montag and Habiba Sarhan and Erik Cambria and Kolja Hegelich},
+  year = {2026},
+  doi = {10.48550/ARXIV.2610.31097},
+  url = {https://doi.org/10.48550/ARXIV.2610.31097},
+  howpublished = {CoRR},
+  annotation = {中文辅助译名：共递归语义自我扩展：开放式智能的数学基础},
+}
+
 @misc{erik_cambria_29ec953603a429ad,
   title = {Better and Worse with Scale: How Contextual Entrainment Diverges with Model Size},
   author = {Zhengkui Wang and Rajiv Ratn Shah and Dikshant Kukreja and Avinash Anand and Gautam Gupta and Kshitij Sah and Aik Beng Ng and Erik Cambria},
@@ -271,6 +281,7 @@
   url = {https://doi.org/10.18653/2026.findings-emnlp.1262},
   howpublished = {Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)},
   annotation = {中文辅助译名：揭开大语言模型的知识边界和机制“旋钮”},
+  abstract = {Large Language Models often generate incorrect factual answers, yet it remains unclear how they internally distinguish facts they know from those they do not. Existing hallucination-detection methods largely rely on behavioral signals or opaque scalar scores, leaving the structure of factual knowledge in hidden state space poorly understood. We address this gap by introducing a coarse-to-fine framework to discover a knowledge boundary: a decision surface in transformer hidden states that separates representations leading to correct factual answers from those leading to errors. Across multiple datasets and model families, we show that factual correctness is predictable from hidden states, and that this signal is concentrated in specific layers and a small number of influential dimensions. Using Qwen3-8B as a case study, we further identify a compact "knob" subspace that retains near-full boundary-prediction performance and supports targeted interventions that bidirectionally modulate the likelihood of the full reference answer under teacher forcing.},
 }
 
 @misc{erik_cambria_f3cccb4e44269bd6,
@@ -322,9 +333,20 @@
   year = {2026},
   doi = {10.48550/ARXIV.2608.28018},
   url = {https://doi.org/10.48550/ARXIV.2608.28018},
-  howpublished = {CoRR},
+  howpublished = {Conference on Empirical Methods in Natural Language Processing (EMNLP)},
   annotation = {中文辅助译名：孪生世界：基于等方差的基于证据的推理的弃权},
   abstract = {Knowledge-intensive reasoning requires Large Language Models (LLMs) to ground answers in provided evidence. When evidence is insufficient, it is desirable that models abstain rather than confidently generating unsupported answers. Existing abstention methods rely on uncertainty estimation or evidence sufficiency checks, but neither tests whether the reasoning process for generation, driven by the interaction of provided evidence and the model's internal memory parameters, is actually grounded in the evidence. A key contributing factor is that entity mentions in context activate memorised associations, causing models to generate plausible responses ungrounded in evidence. We propose Twin Worlds (TW), a framework for improving reliability in knowledge-intensive reasoning through equivariance-based abstention: unlike invariance, which requires outputs to remain unchanged, equivariance requires outputs to transform correspondingly under entity substitutions. A model grounded in the evidence should produce answers that shift consistently when entities are substituted while their relations are preserved. TW constructs multiple worlds via typed substitutions of the original input that preserve relational structure while reducing parametric priors, and uses equivariance violations as an abstention signal. Across four benchmarks and three model backbones, TW identifies when answers are not reliably grounded in the provided evidence and outperforms uncertainty- and sufficiency-based ba},
+}
+
+@misc{erik_cambria_9c7179058a1e2185,
+  title = {Toward Unified Neurosymbolic Reasoning on Knowledge Graphs},
+  author = {Qika Lin and Fangzhi Xu and Hao Lu and Kai He and Rui Mao and Jun Liu and Erik Cambria and Mengling Feng},
+  year = {2026},
+  doi = {10.1109/tpami.2026.3729969},
+  url = {https://doi.org/10.1109/tpami.2026.3729969},
+  howpublished = {IEEE Transactions on Pattern Analysis and Machine Intelligence},
+  annotation = {中文辅助译名：迈向知识图上的统一神经符号推理},
+  abstract = {Knowledge Graph (KG) reasoning has received significant attention in the fields of artificial intelligence and knowledge engineering, owing to its ability to autonomously deduce new knowledge and consequently enhance the availability and precision of downstream applications. However, current methods predominantly concentrate on a single form of neural or symbolic reasoning, failing to effectively integrate the inherent strengths of both approaches. Furthermore, the current prevalent methods primarily focus on addressing a single reasoning scenario, presenting limitations in meeting the diverse demands of real-world reasoning tasks. Unifying the neural and symbolic methods, as well as diverse reasoning scenarios in one model is challenging as there is a natural representation gap between symbolic rules and neural networks, and diverse scenarios exhibit distinct knowledge structures and specific reasoning objectives. To address these issues, we propose a unified neurosymbolic reasoning framework, namely Tunsr, for KG reasoning. Tunsr first introduces a consistent structure of reasoning graph that starts from the query entity and constantly expands subsequent nodes by iteratively searching posterior neighbors. Based on it, a forward logic message-passing mechanism is proposed to update both the propositional representations and attentions, as well as first-order logic (FOL) representations and attentions of each node. In this way, Tunsr conducts the transformation of merging mul},
 }
 
 @misc{wu_si_05980b7480f2,
@@ -444,6 +466,7 @@
   url = {https://doi.org/10.1016/J.INFFUS.2025.103603},
   howpublished = {Inf. Fusion},
   annotation = {中文辅助译名：深切知情图嵌入和聚类},
+  abstract = {Graph clustering aims to divide the graph into different clusters. The recently emerging deep graph clustering approaches are largely built on graph neural networks (GNN). However, GNN is designed for general graph encoding and there is a common issue of representation collapse in existing GNN-based deep graph clustering algorithms. We attribute two main reasons for such issues: (i) the inductive bias of GNN models: GNNs tend to generate similar representations for proximal nodes. Since graphs often contain a non-negligible amount of inter-cluster links, the bias results in error message passing and leads to biased clustering; (ii) the clustering guided loss function: most traditional approaches strive to make all samples closer to pre-learned cluster centers, which causes a degenerate solution assigning all data points to a single label thus making all samples similar and less discriminative. To address these challenges, we investigate graph clustering from a graph cut perspective and propose an innovative and non-GNN-based Deep Cut-informed Graph embedding and Clustering framework, namely DCGC. This framework includes two modules: (i) cut-informed graph encoding; (ii) self-supervised graph clustering via optimal transport. For the encoding module, we derive a cut-informed graph embedding objective to fuse graph structure and attributes by minimizing their joint normalized cut. For the clustering module, we utilize the optimal transport theory to obtain the clustering assign},
 }
 
 @misc{erik_cambria_ce0ea87e101f7efd,
@@ -530,7 +553,7 @@
   url = {https://doi.org/10.18653/2026.findings-emnlp.1565},
   howpublished = {Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)},
   annotation = {中文辅助译名：通过轨迹建模和受控转换学习潜在空间中的结构化情绪动力学},
-  abstract = {Emotion understanding from text has predominantly been approached through discrete classification.Yet perspectives in psychology and neuroscience suggest affective states may also be continuous, context-dependent, and temporally structured.Building on this, we investigate emotion representations as latent dynamical trajectories within transformer embedding spaces.Using GoEmotions and MELD across four transformer architectures, we analyze the geometric organization and temporal evolution of learned emotional states.We find that latent trajectories exhibit temporal persistence and structured transition dynamics, while prediction error increases during emotion shifts, signaling expectation violation.We additionally introduce trajectory-level latent interventions for controlled emotional transitions through directional operations in representation space.Finally, manifold capacity analysis reveals partially aligned and variably separable emotional manifolds, suggesting shared geometric organization across affective representations.},
+  abstract = {Emotion understanding from text has been predominantly approached through discrete classification frameworks. However, complementary perspectives in psychology and neuroscience suggest that affective states may also exhibit continuous, context-dependent, and temporally structured properties. Building on this perspective, we investigate emotion representations as latent dynamical trajectories within transformer embedding spaces. Using GoEmotions and MELD across four transformer architectures, we analyze the geometric organization and temporal evolution of learned emotional states. We find that latent trajectories exhibit temporal persistence and structured transition dynamics, while the prediction error increases during emotion shifts, acting as a signal of expectation violation. We additionally introduce trajectory-level latent interventions enabling controllable emotional transitions through directional operations in representation space. Finally, manifold capacity analysis reveals partially aligned and variably separable emotional manifolds, suggesting shared geometric organization across affective representations.},
 }
 
 @misc{erik_cambria_e840a87f2a45062e,
@@ -539,8 +562,9 @@
   year = {2026},
   doi = {10.48550/ARXIV.2609.18597},
   url = {https://doi.org/10.48550/ARXIV.2609.18597},
-  howpublished = {CoRR},
+  howpublished = {ACM International Conference on Multimedia (ACM MM)},
   annotation = {中文辅助译名：通过进化推理：基于 LLM 的假新闻检测的自动元路径发现},
+  abstract = {Propagation structures provide crucial evidence for fake news detection, yet existing approaches primarily rely on supervised GNN-based models, which require substantial labeled data and exhibit limited generalization. Although large language models (LLMs) exhibit strong reasoning capabilities, directly feeding them raw propagation graphs creates a significant modality mismatch and severe information overload, making structure-aware reasoning unreliable in zero-shot and few-shot settings. To bridge this gap, we propose MAGER, a multi-agent genetic evolution framework that automatically discovers meta-paths optimized for LLM reasoning. By compressing complex propagation graphs into informative subgraphs, the evolved meta-paths alleviate both information overload and modality mismatch, enabling frozen LLMs to perform structure-aware veracity reasoning. We further introduce a graph in-context learning strategy that retrieves semantically and structurally similar demonstrations to strengthen classification and reasoning. Extensive experiments show that MAGER substantially improves frozen LLMs as standalone fake news detectors in data-efficient settings. Our code is available at https://github.com/SenticNet/MAGER.},
 }
 
 @misc{erik_cambria_0e4709df1402482c,
@@ -571,6 +595,7 @@
   url = {https://doi.org/10.1016/J.INFFUS.2025.103964},
   howpublished = {Inf. Fusion},
   annotation = {中文辅助译名：通过双信息瓶颈进行稳健的多模态情感分析},
+  abstract = {Multimodal sentiment analysis has received significant attention across diverse research domains. Despite advancements in algorithm design, existing approaches suffer from two critical limitations: insufficient learning of noise-contaminated unimodal data, leading to corrupted cross-modal interactions, and inadequate fusion of multimodal representations, resulting in discarding discriminative unimodal information while retaining multimodal redundant information. To address these challenges, this paper proposes a Double Information Bottleneck (DIB) strategy to obtain a powerful, unified compact multimodal representation. Implemented within the framework of low-rank Renyi's entropy functional, DIB offers enhanced robustness against diverse noise sources and computational tractability for high-dimensional data, as compared to the conventional Shannon entropy-based methods. The DIB comprises two key modules: 1) learning a sufficient and compressed representation of individual unimodal data by maximizing the task-relevant information and discarding the superfluous information, and 2) ensuring the discriminative ability of multimodal representation through a novel attention bottleneck fusion mechanism. Consequently, DIB yields a multimodal representation that effectively filters out noisy information from unimodal data while capturing inter-modal complementarity. Extensive experiments on CMU-MOSI, CMU-MOSEI, CH-SIMS, and MVSA-Single validate the effectiveness of our method. The mod},
 }
 
 @misc{erik_cambria_46e4cfbc23dd855a,
@@ -582,6 +607,17 @@
   howpublished = {IEEE Trans. Comput. Soc. Syst.},
   annotation = {中文辅助译名：通过域适应进行跨域情感分类的迁移学习},
   abstract = {The exponential proliferation of user-generated content across online platforms has driven a substantial surge in domain-specific textual data. Consequently, sentiment analysis has emerged to facilitate context-aware, real-time decision making in dynamic, data-intensive domains. Nevertheless, obtaining large-scale annotated data for all domains remains impractical, therefore a necessity for robust cross-domain sentiment classification techniques is still necessary. This work proposes WBiGe a hybrid domain adaptation architecture that combines static and contextual embeddings with a hierarchical BiGRU encoder to exploit semantic structure globally and sentiment cues locally. A lightweight convolutional architecture is used to extract phrase level patterns that are usually ignored by sequential encoders to improve short range sentiment expressions detection. To focus sentiment informative pivots and nonpivots during domain drilldown, a class aware domain alignment mechanism based on weighted maximum mean discrepancy is utilized. Furthermore, an iterative pseudolabeling strategy and dual-level attention modules are incorporated into the architecture to continuously improve target domain prediction to increase the interpretability of the model. The proposed WBiGe framework was extensively assessed using the Amazon benchmark dataset, in which it significantly outperforms the existing models across a wide range of cross-domain classification tasks with a record peak accuracy of 92.},
+}
+
+@misc{erik_cambria_903b49516059cdef,
+  title = {Metaphors We Campaign by: Political Metaphor Analysis in U.S. Presidential Campaigns (1960--2024)},
+  author = {Cognitive Science Society 2026 and Erik Cambria and Shuangyan Deng and Rui Mao and Máté Tringer and Xulang Zhang},
+  year = {2026},
+  doi = {10.48448/tvk1-zn18},
+  url = {https://doi.org/10.48448/tvk1-zn18},
+  howpublished = {Underline Science Inc.},
+  annotation = {中文辅助译名：我们竞选的隐喻：美国总统竞选中的政治隐喻分析（1960--2024）},
+  abstract = {We present an exploratory computational analysis of cognitive patterns in U.S. presidential campaign manifestos through metaphorical concept mappings. We examine documents from 1960 to 2024, using MetaPro to extract metaphors from both the Republican and Democratic parties' rhetoric. Our goal is to propose a novel way of political analysis by generating insights into the cognitive foundations of election rhetoric and revealing distinct patterns. Our research focused on three key ideas: (1) the evolution of the conceptual landscape of campaign rhetoric over six decades, (2) the different metaphorical strategies of incumbent and challenger campaigns, and (3) the divergence of Democratic and Republican parties in their metaphorical repertoires. The analysis reveals a moderate decline in cross-cycle mapping turnover over the observed timeline, as well as structural differences between incumbents and challengers, and the parties themselves, suggesting that political polarization is observable even at the level of metaphors.},
 }
 
 @misc{erik_cambria_8aa5241b406f66ea,
@@ -625,6 +661,17 @@
   url = {https://doi.org/10.1016/J.INFFUS.2026.104483},
   howpublished = {Inf. Fusion},
   annotation = {中文辅助译名：医疗保健中负责任的人工智能：减轻幻觉并增强医学成像中基于多模态融合的推理},
+}
+
+@misc{erik_cambria_d0e4eda31127c1eb,
+  title = {Neurosymbolic ESG Sentiment Features for S&P 500 Sustainability Reports and ESG News: Data and Code},
+  author = {Wihan van der Heever and Xianxun Zhu and Cai Lian Luo and Ranjan Satapathy and Erik Cambria},
+  year = {2026},
+  doi = {10.5281/zenodo.24525749},
+  url = {https://doi.org/10.5281/zenodo.24525749},
+  howpublished = {Zenodo (CERN European Organization for Nuclear Research)},
+  annotation = {中文辅助译名：用于标普500可持续性报告和ESG新闻的神经符号ESG情感特征：数据和代码},
+  abstract = {Document-level sentiment features extracted with the SenticNet ensemble API from 345 ESG news articles and 664 S&P 500 sustainability reports (Kaggle), with a FinBERT baseline computed on identical 800-character chunks. Includes a data-quality exclusion list identifying 24 reports in the source dataset that are mismatched to the scored company, duplicated across years or near-empty; the cleaned analysis sample of 612 reports from 230 companies; the robustness, baseline and correlation tables; and the Python code that reproduces them. Source texts are not redistributed. Supporting data for: van der Heever et al., "Neurosymbolic ESG Sentiment Analysis: A Feature Validation Study Against Disaggregated ESG Sub-Scores", submitted to Data (MDPI).},
 }
 
 @misc{erik_cambria_a08f65498afd087e,
@@ -730,6 +777,17 @@
   url = {https://doi.org/10.1016/j.inffus.2026.104655},
   howpublished = {Information Fusion},
   annotation = {中文辅助译名：用于社区搜索的可控图扩散},
+}
+
+@misc{louis_philippe_morency_bd98b8d4ccd1991c,
+  title = {Improving and Expanding Video Editing Capabilities Without Videos},
+  author = {Ji Xie and Yanhao Jia and Xiangpeng Yang and Martin Q. Ma and Sihan Xu and Erik Cambria and Louis‐Philippe Morency},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.34941},
+  url = {https://doi.org/10.48550/arxiv.2611.34941},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：在没有视频的情况下改进和扩展视频编辑功能},
+  abstract = {Image editing models can follow a wide range of instructions, but video editing models still lag behind, limited in part by the difficulty of collecting paired source and edited videos. Is it possible to transfer advanced image editing capabilities to video editors without new paired videos? We introduce Image-to-Video Transfer (I2VT), which improves pretrained video editors and expands them to new editing tasks using an image editor. It enables efficient post-training with no architectural changes and no new videos, using only individual images. Our key idea is to let the video editor role-play as an image editor: it edits an image as a one-frame video, with the image editor guiding the video editor's predictions at each denoising step. Although the video editor sees only single images during training, at test time it applies the improved and expanded capabilities to whole video clips while preserving temporal consistency. To push the boundaries of video editing, we introduce OpenVE++, an extension of OpenVE-Bench that adds four new editing tasks useful for video production, including action changes, expression changes, body movements, and scene relighting. Our experiments across three different video editors show that I2VT improves existing editing capabilities and expands them to new tasks, and our models achieve state-of-the-art (SOTA) performance on both OpenVE-Bench and OpenVE++.},
 }
 
 @misc{erik_cambria_3be5219a4dc19c54,
@@ -876,7 +934,7 @@
   year = {2026},
   doi = {10.5281/ZENODO.22913761},
   url = {https://doi.org/10.5281/ZENODO.22913761},
-  howpublished = {学术期刊/会议},
+  howpublished = {Zenodo (CERN European Organization for Nuclear Research)},
   annotation = {中文辅助译名：EconECPE：金融社交媒体的跨度情感原因数据集},
   abstract = {Data, code and Supplementary Material for the paper "EconECPE: A Span-Level Emotion-Cause Dataset for Financial Social Media" (IEEE ICDM 2026 Workshops, SENTIRE). EconECPE is a span-level, multi-pair, typed emotion-cause pair extraction (ECPE) dataset built over the complete 2018–2026 r/economics archive. Each comment is annotated with typed pairs: a finance-tuned emotion (7 classes + neutral), verbatim emotion and cause spans, a 16-way economic cause taxonomy, a target asset, intensity and a sarcasm flag. This record contains the frozen annotation specification, JSON schema and prompts; comment manifests with checksums; offset-encoded silver labels (multi-LLM consensus, with vote support), the adjudicated 300-comment gold set and the 100-comment human benchmark; the weekly market panels; rehydration and pipeline code; and the Supplementary Material. No Reddit text is redistributed: spans are stored as character offsets, and the included rehydration script rebuilds the text from the public Arctic Shift archive. Daily market prices (Yahoo Finance) are not redistributed either: tools/fetch_prices.py downloads them over the paper's window. The distilled extraction models are on Hugging Face: https://huggingface.co/EconECPE License: code under MIT; annotations and derived data (data/) under CC BY-NC 4.0.},
 }
@@ -911,6 +969,7 @@
   url = {https://doi.org/10.1016/J.INFFUS.2026.104253},
   howpublished = {Inf. Fusion},
   annotation = {中文辅助译名：FineFake：用于细粒度多域假新闻检测的知识丰富的数据集},
+  abstract = {Existing benchmarks for fake news detection have significantly contributed to the advancement of models in assessing the authenticity of news content. However, these benchmarks typically focus solely on news pertaining to a single semantic topic or originating from a single platform, thereby failing to capture the diversity of multi-domain news in real scenarios. In order to understand fake news across various domains, the external knowledge and fine-grained annotations are indispensable to provide precise evidence and uncover the diverse underlying strategies for fabrication, which are also ignored by existing benchmarks. To address this gap, we introduce a novel multi-domain knowledge-enhanced benchmark with fine-grained annotations, named \textbfFineFake. FineFake encompasses 16,909 data samples spanning six semantic topics and eight platforms. Each news item is enriched with multi-modal content, potential social context, semi-manually verified common knowledge, and fine-grained annotations that surpass conventional binary labels. Furthermore, we formulate three challenging tasks based on FineFake and propose a knowledge-enhanced domain adaptation network. Extensive experiments are conducted on FineFake under various scenarios, providing accurate and reliable benchmarks for future endeavors. The entire FineFake project is publicly accessible as an open-source repository at \urlhttps://github.com/Accuser907/FineFake.},
 }
 
 @misc{erik_cambria_1973d4a4545c7d58,
@@ -1008,7 +1067,7 @@
   url = {https://doi.org/10.18653/V1/2026.FINDINGS-ACL.926},
   howpublished = {ACL (Findings)},
   annotation = {中文辅助译名：LexGenius：法律通用情报大型语言模型的专家级基准},
-  abstract = {Legal general intelligence (GI) refers to artificial intelligence (AI) that encompasses legal understanding, reasoning, and decision-making, simulating the expertise of legal experts across domains.However, existing benchmarks are result-oriented and fail to systematically evaluate the legal intelligence of large language models (LLMs), hindering the development of legal GI.To address this, we propose LexGenius, an expert-level Chinese legal benchmark for evaluating legal GI in LLMs.It follows a Dimension-Task-Ability framework, covering seven dimensions, eleven tasks, and twenty abilities.We use the recent legal cases and exam questions to create multiple-choice questions with a combination of manual and LLM reviews to reduce data leakage risks, ensuring accuracy and reliability through multiple rounds of checks.We evaluate 12 state-of-the-art LLMs using LexGenius and conduct an in-depth analysis.We find significant disparities across legal intelligence abilities for LLMs, with even the best LLMs lagging behind human legal professionals.We believe LexGenius can assess the legal intelligence abilities of LLMs and enhance legal GI development.Our project is available at https},
+  abstract = {Legal general intelligence (GI) refers to artificial intelligence (AI) that encompasses legal understanding, reasoning, and decision-making, simulating the expertise of legal experts across domains. However, existing benchmarks are result-oriented and fail to systematically evaluate the legal intelligence of large language models (LLMs), hindering the development of legal GI. To address this, we propose LexGenius, an expert-level Chinese legal benchmark for evaluating legal GI in LLMs. It follows a Dimension-Task-Ability framework, covering seven dimensions, eleven tasks, and twenty abilities. We use the recent legal cases and exam questions to create multiple-choice questions with a combination of manual and LLM reviews to reduce data leakage risks, ensuring accuracy and reliability through multiple rounds of checks. We evaluate 12 state-of-the-art LLMs using LexGenius and conduct an in-depth analysis. We find significant disparities across legal intelligence abilities for LLMs, with even the best LLMs lagging behind human legal professionals. We believe LexGenius can assess the legal intelligence abilities of LLMs and enhance legal GI development.Our project is available at https://github.com/QwenQKing/LexGenius.},
 }
 
 @misc{erik_cambria_57bf8fbaa2214904,
@@ -1107,6 +1166,7 @@
   url = {https://doi.org/10.48550/ARXIV.2608.29661},
   howpublished = {CoRR},
   annotation = {中文辅助译名：OmniClimate-TC：热带气旋多媒体推理的物理感知视觉抽象},
+  abstract = {Meteorological reanalysis encodes extreme weather through continuous, physically constrained fields, posing a fundamental challenge for vision-language models (VLMs) whose perceptual assumptions are shaped by natural images. Tropical cyclones exemplify this mismatch: critical properties such as intensity extrema, asymmetry, spatial extent, and physical impacts arise from field-level organization rather than object-centric visual cues. Existing approaches address this gap through text alignment or annotation, treating the problem as multimodal supervision rather than representation design. We introduce Physics-Aware Visual Abstraction (PAVA), a plug-and-play physics-aware representation and annotation interface that maps physical reanalysis fields to visually identifiable and semantically grounded perceptual abstractions for supervision and evaluation in vision-language reasoning. Building on PAVA, we construct OmniClimate-TC, a benchmark for tropical cyclone analysis spanning five classes of reasoning and nine tasks, with 243,890 physically grounded instruction-tuning pairs. Using PAVA-aligned supervision, we adapt VLMs and provide evidence that this representation design improves reasoning over tropical cyclone hazard fields. Our results position OmniClimate-TC as a benchmark for multimedia reasoning over structured geophysical fields, and highlight representation design as a key ingredient for physically grounded reasoning in scientific media.},
 }
 
 @misc{erik_cambria_0038f5409a928738,
@@ -1126,7 +1186,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2602.10635},
   url = {https://doi.org/10.48550/ARXIV.2602.10635},
-  howpublished = {CoRR},
+  howpublished = {International Conference on Machine Learning},
   annotation = {中文辅助译名：OmniSapiens：通过异质性感知相对策略优化进行社会行为处理的基础模型},
   abstract = {Socially intelligent AI systems must reason across diverse human behavioral tasks and generalize to new social contexts. However, behavioral data is inherently heterogeneous, comprising diverse modalities and prediction targets that produce uneven training signals across samples, creating imbalanced learning dynamics that challenge existing AI models. To address this, we develop Omnisapiens-7B 2.0, a foundation model for social behavior processing that explicitly addresses learning from heterogeneous behavioral data. This is enabled through Heterogeneity-Aware Relative Policy Optimization, a new RL method that rebalances learning signals across samples by approximating each sample's contribution to the policy update and using these estimates to drive geometrically centered, inertially smoothed advantage modulation for stable training. Omnisapiens-7B 2.0 achieves the best and most consistent performance across 10 behavioral tasks, while also attaining the best performance on all five held-out benchmarks, with gains of up to +12.02% and +9.37% respectively. Furthermore, it demonstrates more consistent and interpretable reasoning traces, supporting reliable real-world behavioral applications. Our model is available at https://github.com/MIT-MI/human_behavior_atlas.},
 }
@@ -1279,7 +1339,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2608.02050},
   url = {https://doi.org/10.48550/ARXIV.2608.02050},
-  howpublished = {CoRR},
+  howpublished = {Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)},
   annotation = {中文辅助译名：TextNCA：通过分层局部注意力进行语言建模的神经细胞自动机},
   abstract = {Neural Cellular Automata (NCAs) generate complex spatial patterns in vision by repeatedly applying a shared local rule to persistent cell states, combining local perception, weightshared iteration, and gated in-place updates.We test this principle in language modelling with TEXTNCA, a 1D causal model in which token positions act as cells, windowed attention provides local perception, and a GRUstyle gate updates their states.Its hierarchical variant cascades increasingly wide attention windows w ∈ 8, 32, 128 and reuses each stage's parameters for T s iterations.We train roughly 30M-parameter models on SlimPajama for 60k steps and evaluate on WikiText-103.TextNCA trails a similarly sized Transformer-6L (60.3 versus 52.8 best-run PPL), so we study it as an analytical probe rather than a performance alternative.Reordering or flattening the windows raises PPL by 16.7-70.8,whereas a non-iterating sliding-window Transformer preserving the staged order performs comparably across three seeds.These results identify the narrow-to-wide schedule as the dominant factor and provide no reliable evidence that iterated weight sharing improves perplexity at this scale.Intermediate-state analyses support a preparethen-decode account in which early stages reorganise representations and the final wide stage performs most next-token loss reduction.},
 }
@@ -1614,6 +1674,7 @@
   url = {https://doi.org/10.48550/ARXIV.2503.09647},
   howpublished = {CoRR},
   annotation = {中文辅助译名：利用 LLMS 在自动交易中进行自上而下的行业分配},
+  abstract = {This paper introduces a methodology leveraging Large Language Models (LLMs) for sector-level portfolio allocation through systematic analysis of macroeconomic conditions and market sentiment. Our framework emphasizes top-down sector allocation by processing multiple data streams simultaneously, including policy documents, economic indicators, and sentiment patterns. Empirical results demonstrate superior risk-adjusted returns compared to traditional cross momentum strategies, achieving a Sharpe ratio of 2.51 and portfolio return of 8.79% versus -0.61 and -1.39% respectively. These results suggest that LLM-based systematic macro analysis presents a viable approach for enhancing automated portfolio allocation decisions at the sector level.},
 }
 
 @misc{erik_cambria_043e46aebd46630d,
@@ -1654,7 +1715,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2502.00681},
   url = {https://doi.org/10.48550/ARXIV.2502.00681},
-  howpublished = {CoRR},
+  howpublished = {Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)},
   annotation = {中文辅助译名：量化图表示学习综述：将图结构与大型语言模型连接起来},
   abstract = {Recent years have witnessed rapid advances in graph representation learning, with the continuous embedding approach emerging as the dominant paradigm.However, such methods encounter issues regarding parameter efficiency, interpretability, and robustness.As a promising solution, Quantized Graph Representation (QGR) learning has recently gained increasing interest, which encodes graph structures with discrete codes instead of conventional continuous embeddings.Given its analogous representation form to natural language, QGR also possesses the capability to seamlessly integrate graph structures with large language models (LLMs).As this emerging paradigm is still in its infancy yet holds significant promise, we undertake this thorough survey to promote its rapid future prosperity.We first present the background of the general quantization methods and their merits.An in-depth demonstration of existing QGR studies is then carried out from the perspectives of quantized strategies, training objectives, distinctive designs, knowledge graph quantization, and applications.Furthermore, we explore the strategies for code dependence learning and integration with LLMs.The final discussion on strengths and limitations aims to provide a comprehensive picture of QGR and inspire future research directions.},
 }
@@ -1700,6 +1761,7 @@
   url = {https://doi.org/10.1007/978-981-96-8197-6_31},
   howpublished = {PAKDD (Workshops)},
   annotation = {中文辅助译名：猫头鹰是聪明的，狐狸是不忠的：揭示视觉语言模型中的动物刻板印象},
+  abstract = {Animal stereotypes are deeply embedded in human culture and language. They often shape our perceptions and expectations of various species. Our study investigates how animal stereotypes manifest in vision-language models during the task of image generation. Through targeted prompts, we explore whether DALL-E perpetuates stereotypical representations of animals, such as "owls as wise," "foxes as unfaithful," etc. Our findings reveal significant stereotyped instances where the model consistently generates images aligned with cultural biases. The current work is the first of its kind to examine animal stereotyping in vision-language models systematically and to highlight a critical yet underexplored dimension of bias in AI-generated visual content.},
 }
 
 @misc{erik_cambria_d3f73cf902ac62dd,
@@ -1742,7 +1804,7 @@
   url = {https://doi.org/10.18653/V1/2025.NAACL-LONG.514},
   howpublished = {NAACL (Long Papers)},
   annotation = {中文辅助译名：剽窃奇点猜想},
-  abstract = {Sriram Ranga, Rui Mao, Erik Cambria, Anupam Chattopadhyay. Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers). 2025.},
+  abstract = {Large language models (LLMs) have replaced the metaphorical monkeys in the "infinite monkeys" thought experiment with machines that mirror human writing.With LLMs being used to generate content at an unprecedented scale, concerns over their misuse and the saturation of the content space with artificially generated material are growing.We foresee a point in the future where a vast majority of all the possible text in a given language would have already been generated, leading to a "Plagiarism Singularity".In this paper, we provide predictions on how far we are from this singularity in the form of an estimate of the volume of content that needs to be generated to reach this singularity.We use an LLM to calculate the probability distribution of sentences in the English language collected from a large dataset.We then estimate the minimum number of sentences to be generated to cover different percentiles of the probability mass of the set of all sentences, assuming they follow the calculated distribution, by treating the problem as an instance of the coupon collector's problem.We find that breaching the standard 20% plagiarism limit would only need around 10 30 sentences to be generated, which we estimate to happen in approximately 40 years from now.},
 }
 
 @misc{erik_cambria_140796ce478d99fa,
@@ -1773,6 +1835,7 @@
   url = {https://doi.org/10.48550/ARXIV.2505.17425},
   howpublished = {CoRR},
   annotation = {中文辅助译名：去偏见 CLIP：解释和纠正注意力头的偏见},
+  abstract = {Multimodal models like CLIP have gained significant attention due to their remarkable zero-shot performance across various tasks. However, studies have revealed that CLIP can inadvertently learn spurious associations between target variables and confounding factors. To address this, we introduce \textscLocate-Then-Correct (LTC), a contrastive framework that identifies spurious attention heads in Vision Transformers via mechanistic insights and mitigates them through targeted ablation. Furthermore, LTC identifies salient, task-relevant attention heads, enabling the integration of discriminative features through orthogonal projection to improve classification performance. We evaluate LTC on benchmarks with inherent background and gender biases, achieving over a $>50\%$ gain in worst-group accuracy compared to non-training post-hoc baselines. Additionally, we visualize the representation of selected heads and find that the presented interpretation corroborates our contrastive mechanism for identifying both spurious and salient attention heads. Code available at https://github.com/wj210/CLIP_LTC.},
 }
 
 @misc{erik_cambria_eb135d67296ad785,
@@ -1914,6 +1977,7 @@
   url = {https://doi.org/10.48550/ARXIV.2508.12072},
   howpublished = {CoRR},
   annotation = {中文辅助译名：通过意图感知大语言模型减少越狱},
+  abstract = {Despite extensive safety-tuning, large language models (LLMs) remain vulnerable to jailbreak attacks via adversarially crafted instructions, reflecting a persistent trade-off between safety and task performance. In this work, we propose Intent-FT, a simple and lightweight fine-tuning approach that explicitly trains LLMs to infer the underlying intent of an instruction before responding. By fine-tuning on a targeted set of adversarial instructions, Intent-FT enables LLMs to generalize intent deduction to unseen attacks, thereby substantially improving their robustness. We comprehensively evaluate both parametric and non-parametric attacks across open-source and proprietary models, considering harmfulness from attacks, utility, over-refusal, and impact against white-box threats. Empirically, Intent-FT consistently mitigates all evaluated attack categories, with no single attack exceeding a 50\% success rate -- whereas existing defenses remain only partially effective. Importantly, our method preserves the model's general capabilities and reduces excessive refusals on benign instructions containing superficially harmful keywords. Furthermore, models trained with Intent-FT accurately identify hidden harmful intent in adversarial attacks, and these learned intentions can be effectively transferred to enhance vanilla model defenses. We publicly release our code at https://github.com/wj210/Intent_Jailbreak.},
 }
 
 @misc{erik_cambria_5c78fcb5b0affacd,
@@ -1945,6 +2009,7 @@
   url = {https://doi.org/10.48550/ARXIV.2509.09154},
   howpublished = {CoRR},
   annotation = {中文辅助译名：心灵遇见空间：从神经科学启发的角度重新思考代理空间智能},
+  abstract = {Recent advances in agentic AI have led to systems capable of autonomous task execution and language-based reasoning, yet their spatial reasoning abilities remain limited and underexplored, largely constrained to symbolic and sequential processing. In contrast, human spatial intelligence, rooted in integrated multisensory perception, spatial memory, and cognitive maps, enables flexible, context-aware decision-making in unstructured environments. Therefore, bridging this gap is critical for advancing Agentic Spatial Intelligence toward better interaction with the physical 3D world. To this end, we first start from scrutinizing the spatial neural models as studied in computational neuroscience, and accordingly introduce a novel computational framework grounded in neuroscience principles. This framework maps core biological functions to six essential computation modules: bio-inspired multimodal sensing, multi-sensory integration, egocentric-allocentric conversion, an artificial cognitive map, spatial memory, and spatial reasoning. Together, these modules form a perspective landscape for agentic spatial reasoning capability across both virtual and physical environments. On top, we conduct a framework-guided analysis of recent methods, evaluating their relevance to each module and identifying critical gaps that hinder the development of more neuroscience-grounded spatial reasoning modules. We further examine emerging benchmarks and datasets and explore potential application domains},
 }
 
 @misc{erik_cambria_414a586764371d0e,
@@ -2039,6 +2104,7 @@
   url = {https://doi.org/10.1016/J.INFFUS.2024.102726},
   howpublished = {Inf. Fusion},
   annotation = {中文辅助译名：用于企业可持续性分析的可解释自然语言处理},
+  abstract = {Sustainability commonly refers to entities, such as individuals, companies, and institutions, having a non-detrimental (or even positive) impact on the environment, society, and the economy. With sustainability becoming a synonym of acceptable and legitimate behaviour, it is being increasingly demanded and regulated. Several frameworks and standards have been proposed to measure the sustainability impact of corporations, including United Nations' sustainable development goals and the recently introduced global sustainability reporting framework, amongst others. However, the concept of corporate sustainability is complex due to the diverse and intricate nature of firm operations (i.e. geography, size, business activities, interlinks with other stakeholders). As a result, corporate sustainability assessments are plagued by subjectivity both within data that reflect corporate sustainability efforts (i.e. corporate sustainability disclosures) and the analysts evaluating them. This subjectivity can be distilled into distinct challenges, such as incompleteness, ambiguity, unreliability and sophistication on the data dimension, as well as limited resources and potential bias on the analyst dimension. Put together, subjectivity hinders effective cost attribution to entities non-compliant with prevailing sustainability expectations, potentially rendering sustainability efforts and its associated regulations futile. To this end, we argue that Explainable Natural Language Processing (XN},
 }
 
 @misc{erik_cambria_692b80f72e75fa5b,
@@ -2282,7 +2348,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2503.16905},
   url = {https://doi.org/10.48550/ARXIV.2503.16905},
-  howpublished = {CoRR},
+  howpublished = {AAAI Publications (The Association for the Advancement of Artificial Intelligence (AAAI))},
   annotation = {中文辅助译名：MAPS：基于大七人格和苏格拉底指导的多模式科学问题解决的多智能体框架},
   abstract = {Collaborative reasoning with multiple agents offers the potential for more robust and diverse problem-solving. However, existing approaches often suffer from homogeneous agent behaviors and lack of reflective and rethinking capabilities. We propose Multi-Agent Personality Shaping (MAPS), a novel framework that enhances reasoning through agent diversity and internal critique. Inspired by the Big Five personality theory, MAPS assigns distinct personality traits to individual agents, shaping their reasoning styles and promoting heterogeneous collaboration. To enable deeper and more adaptive reasoning, MAPS introduces a Critic agent that reflects on intermediate outputs, revisits flawed steps, and guides iterative refinement. This integration of personality-driven agent design and structured collaboration improves both reasoning depth and flexibility. Empirical evaluations across three benchmarks demonstrate the strong performance of MAPS, with further analysis confirming its generalizability across different large language models and validating the benefits of multi-agent collaboration.},
 }
@@ -2295,6 +2361,7 @@
   url = {https://doi.org/10.48550/ARXIV.2503.16874},
   howpublished = {CoRR},
   annotation = {中文辅助译名：MARS：结合苏格拉底式指导的多智能体框架，用于自动提示优化},
+  abstract = {Large language models (LLMs) typically operate in a question-answering paradigm, where the quality of the input prompt critically affects the response. Automated Prompt Optimization (APO) aims to overcome the cognitive biases of manually crafted prompts and explore a broader prompt design space. However, existing APO methods often suffer from rigid template structures and inefficient exploration in the prompt space. To this end, we propose a Multi-Agent Adaptive Reasoning with Socratic guidance framework (MARS) for APO. MARS consists of five complementary agents and formulates the optimization process as a Partially Observable Markov Decision Process (POMDP), enabling adaptive prompt refinement through explicit state modeling and interactive feedback. Specifically, a Planner agent generates flexible optimization trajectories, a Teacher-Critic-Student triad engages in Socratic-style dialogue to iteratively optimize the prompt based on pseudo-gradient signals in the text space, and a Target agent executes the prompt in downstream tasks to provide performance feedback. MARS integrates reasoning, feedback, and state transition into a unified hidden-state evolution process, improving both the effectiveness and interpretability of optimization. Extensive experiments on multiple datasets demonstrate that MARS outperforms existing APO methods in terms of optimization performance, search efficiency, and interpretability.},
 }
 
 @misc{erik_cambria_6bbd3e8b111f1e49,
@@ -2347,6 +2414,7 @@
   url = {https://doi.org/10.48550/ARXIV.2505.17873},
   howpublished = {CoRR},
   annotation = {中文辅助译名：MOOSE-Chem3：通过模拟实验反馈进行实验引导的假设排序},
+  abstract = {Hypothesis ranking is vital for automated scientific discovery, especially in cost-intensive, throughput-limited natural science domains. Current methods focus on pre-experiment ranking, relying solely on language model reasoning without empirical feedback. We introduce experiment-guided ranking, which prioritizes hypotheses based on feedback from prior tests. Due to the impracticality of real experiments, we propose a simulator grounded in domain-specific concepts that models hypothesis performance as a function of similarity to a hidden ground truth, perturbed by noise. Validated against 124 hypotheses with experimentally reported outcomes, the simulator approximates real results with consistent trend alignment. Although deviations exist, they mimic wet-lab noise, promoting more robust ranking strategies. We frame experiment-guided ranking as a sequential decision-making problem and propose an in-context reinforcement learning (ICRL) framework. Our LLM-based policy decomposes hypotheses into functional elements, clusters them by mechanistic roles, and prioritizes recombinations based on feedback. Experiments show our approach significantly outperforms pre-experiment baselines and strong ablations. Our toolkit, comprising the simulator and ICRL framework, enables systematic research on experiment-guided ranking, with the policy serving as a strong proof of concept.},
 }
 
 @misc{zheng_lian_08c32a9e131f,
@@ -2389,6 +2457,7 @@
   url = {https://doi.org/10.48550/ARXIV.2508.12243},
   howpublished = {CoRR},
   annotation = {中文辅助译名：SEA-BED：东南亚嵌入基准},
+  abstract = {Multilingual text embeddings are often assumed to encode meaning in a perspective-independent semantic space, yielding stable similarity judgments across tasks and languages. Our results show that this assumption does not hold in practice. We introduce SEA-BED, a large-scale benchmark covering 10 Southeast Asian (SEA) languages and diverse embedding tasks, designed to systematically examine how embedding performance varies across tasks, languages, and language-task combinations. Across extensive evaluations, we observe that no single model performs uniformly well across SEA languages; task difficulty differs markedly within languages, and success on one task does not reliably generalize to others. Language-task analyses further reveal highly non-uniform performance landscapes, where performance varies across different language-task combinations. These findings call for closer attention to performance measurements that provide an expansive view across languages and tasks to uncover inconsistencies in semantic representation. Based on these observations, we provide insights for future model development, including data, algorithmic, and architectural considerations.},
 }
 
 @misc{erik_cambria_4e5902d7d6308aa8,
