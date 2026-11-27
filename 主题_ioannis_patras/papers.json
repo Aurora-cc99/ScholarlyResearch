@@ -40,9 +40,15 @@
     "source_record_ids": [
       "ioannis_patras_ccb2e2e6a3dcfa67"
     ],
-    "resource_ids": [],
-    "code_urls": [],
-    "data_urls": [],
+    "resource_ids": [
+      "res_gh_53b29376016b"
+    ],
+    "code_urls": [
+      "https://github.com/Caleb-ychen/PCSR-Benchmark"
+    ],
+    "data_urls": [
+      "https://github.com/Caleb-ychen/PCSR-Benchmark"
+    ],
     "model_urls": [],
     "scholar_categories": {
       "ioannis_patras": {
@@ -59,7 +65,7 @@
     "primary_categories_by_scholar": [
       "Ioannis Patras：生理情感数据库、基准与综述"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "eeg_affect_bench",
     "primary_category": "生理情感数据库、基准与综述"
@@ -80,11 +86,11 @@
     "doi": "10.48550/ARXIV.2605.12413",
     "dblp_key": "journals/corr/abs-2605-12413",
     "paper_url": "https://doi.org/10.48550/ARXIV.2605.12413",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2605.12413",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2605-12413",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Multimodal Large Language Models (MLLMs) show strong visual perception, yet remain limited in reasoning about space under changing viewpoints. We study this challenge as Perspective-Conditioned Spatial Reasoning (PCSR) in 360 degree omnidirectional images, where broad scene coverage reduces ambiguity from partial observations without eliminating the need for viewpoint-dependent inference. To assess this capability, we introduce PCSR-Bench, a diagnostic benchmark of 84,373 QA pairs from 2,600 omnidirectional images across 26 indoor environments, organized into eight tasks under three cognitive groups--- Perception, Spatial, and advanced PCSR. We evaluate 14 representative MLLMs and observe a substantial perception--reasoning gap: accuracy reaches 57.59% on Limited Field-of-View Reasoning (T7) but drops to 13.49%, 7.13%, and 0.64% on Relative Direction (T2), Egocentric Rotation (T4), and open-ended Compositional Directional Chains (T3), respectively. To probe the plasticity of this gap, we conduct an RL-based diagnostic study on a 7B-scale model. Reward shaping improves a matched 7B baseline from 31.10% to 60.06% under a controlled setting, suggesting that PCSR exhibits partial plasticity rather than being fully immutable. Still, these gains are task-selective, sensitive to reward design, and partially dependent on the evaluation protocol. These results position PCSR as a key bottleneck in current MLLMs and highlight meaningful yet bounded room for recovery under targeted optimization. Details and access are available at https://github.com/Caleb-ychen/PCSR-Benchmark.",
+    "abstract_zh": "多模态大型语言模型（MLLMs）表现出强大的视觉感知能力，但在面对视角变化时进行空间推理仍然有限。我们将这一挑战研究为360度全向图像中的视角条件空间推理（PCSR），其中广泛的场景覆盖可以减少部分观察带来的歧义，但并不消除对视角依赖推理的需求。为了评估这种能力，我们引入了PCSR-Bench，这是一个诊断基准，包含来自26个室内环境的2,600幅全向图像的84,373个问答对，组织成三个认知组下的八个任务——感知、空间和高级PCSR。我们评估了14个具有代表性的MLLMs，并观察到明显的感知与推理差距：准确率重...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [
       "多模态与大语言模型"
@@ -105,8 +111,12 @@
     "source_record_ids": [
       "ioannis_patras_3985e7191b4e7146"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_53b29376016b"
+    ],
+    "code_urls": [
+      "https://github.com/Caleb-ychen/PCSR-Benchmark"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -124,7 +134,7 @@
     "primary_categories_by_scholar": [
       "Ioannis Patras：通用模式识别、临床脑科学与跨领域应用"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_ml_biomed",
     "primary_category": "通用模式识别、临床脑科学与跨领域应用"
@@ -149,7 +159,7 @@
       "Ioannis Patras"
     ],
     "doi": "10.48550/arxiv.2610.41446",
-    "dblp_key": "",
+    "dblp_key": "journals/corr/abs-2610-41446",
     "paper_url": "https://arxiv.org/abs/2610.41446",
     "pdf_url": "https://arxiv.org/pdf/2610.41446",
     "source_url": "https://openalex.org/W7225087035",
@@ -217,7 +227,7 @@
     "abstract_en": "Monitoring large language models' (LLMs) activations is an effective way to detect harmful requests before they lead to unsafe outputs. However, traditional safety monitors often require the same amount of compute for every query. This creates a trade-off: expensive monitors waste resources on easy inputs, while cheap ones risk missing subtle cases. We argue that safety monitors should be flexible--costs should rise only when inputs are difficult to assess, or when more compute is available. To achieve this, we introduce Truncated Polynomial Classifiers (TPCs), a natural extension of linear probes for dynamic activation monitoring. Our key insight is that polynomials can be trained and evaluated progressively, term-by-term. At test-time, one can early-stop for lightweight monitoring, or use more terms for stronger guardrails when needed. TPCs provide two modes of use. First, as a safety dial: by evaluating more terms, developers and regulators can \"buy\" stronger guardrails from the same model. Second, as an adaptive cascade: clear cases exit early after low-order checks, and higher-order guardrails are evaluated only for ambiguous inputs, reducing overall monitoring costs. On WildGuardMix, across 4 models with up to 30B parameters, we show that TPCs compete with or outperform MLP-based probe baselines of the same size for harmful prompt classification, all the while being more interpretable than their black-box counterparts. Our code is available at http://github.com/james-oldfield/tpc.",
     "abstract_zh": "监视大语言模型 (LLM) 激活是在有害请求导致不安全输出之前检测它们的有效方法。然而，传统的安全监视器通常需要为每个查询进行相同的计算量。这就产生了一种权衡：昂贵的监控器在简单的输入上浪费了资源，而便宜的监控器则可能会错过微妙的情况。我们认为，安全监控器应该是灵活的——只有当输入难以评估或有更多计算可用时，成本才应该上升。为了实现这一目标，我们引入了截断多项式分类器（TPC），这是用于动态激活监测的线性探针的自然扩展。我们的主要见解是多项式可以逐项逐步训练和评估。考试时，在...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 13,
+    "cited_by_count": 20,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（18/1556）",
     "status": "已索引出版/会议记录",
@@ -235,8 +245,12 @@
     "source_record_ids": [
       "ioannis_patras_65104e1f88706602"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_25f8b70ad403"
+    ],
+    "code_urls": [
+      "http://github.com/james-oldfield/tpc"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -252,7 +266,7 @@
     "primary_categories_by_scholar": [
       "Ioannis Patras：通用模式识别、临床脑科学与跨领域应用"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_ml_biomed",
     "primary_category": "通用模式识别、临床脑科学与跨领域应用"
@@ -351,7 +365,7 @@
     "abstract_en": "Current diffusion-based makeup transfer methods commonly use the makeup information encoded by off-the-shelf foundation models (e.g., CLIP) as condition to preserve the makeup style of reference image in the generation. Although effective, these works mainly have two limitations: (1) foundation models pre-trained for generic tasks struggle to capture makeup styles; (2) the makeup features of reference image are injected to the diffusion denoising model as a whole for global makeup transfer, overlooking the facial region-aware makeup features (i.e., eyes, mouth, etc) and limiting the regional controllability for region-specific makeup transfer. To address these, in this work, we propose Facial Region-Aware Makeup features (FRAM), which has two stages: (1) makeup CLIP fine-tuning; (2) identity and facial region-aware makeup injection. For makeup CLIP fine-tuning, unlike prior works using off-the-shelf CLIP, we synthesize annotated makeup style data using GPT-o3 and text-driven image editing model, and then use the data to train a makeup CLIP encoder through self-supervised and image-text contrastive learning. For identity and facial region-aware makeup injection, we construct before-and-after makeup image pairs from the edited images in stage 1 and then use them to learn to inject identity of source image and makeup of reference image to the diffusion denoising model for makeup transfer. Specifically, we use learnable tokens to query the makeup CLIP encoder to extract facial region-aware makeup features for makeup injection, which is learned via an attention loss to enable regional control. As for identity injection, we use a ControlNet Union to encode source image and its 3D mesh simultaneously. The experimental results verify the superiority of our regional controllability and our makeup transfer performance. Code is available at https://github.com/zaczgao/Facial_Region-Aware_Makeup.",
     "abstract_zh": "当前基于扩散的化妆迁移方法通常使用现成的基础模型（例如，CLIP）编码的化妆信息作为在生成中保留参考图像的化妆风格的条件。虽然有效，但这些工作主要有两个局限性：（1）针对通用任务预先训练的基础模型难以捕捉化妆风格； （2）将参考图像的妆容特征作为一个整体注入到扩散去噪模型中以进行全局妆容迁移，忽略了面部区域感知的妆容特征（即眼睛、嘴巴等）并限制了特定区域妆容迁移的区域可控性。为了解决这些问题，在这项工作中，我们提出了面部区域感知化妆功能（FRAM），它具有...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（18/1556）",
     "status": "已索引出版/会议记录",
@@ -369,8 +383,12 @@
     "source_record_ids": [
       "ioannis_patras_12a691c8a0a53f7e"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_72fabbd0d916"
+    ],
+    "code_urls": [
+      "https://github.com/zaczgao/Facial_Region-Aware_Makeup"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -386,7 +404,7 @@
     "primary_categories_by_scholar": [
       "Ioannis Patras：通用模式识别、临床脑科学与跨领域应用"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_ml_biomed",
     "primary_category": "通用模式识别、临床脑科学与跨领域应用"
@@ -460,7 +478,7 @@
     "title_en": "Relax Forcing: Relaxed KV-Memory for Consistent Long Video Generation",
     "title_zh": "松弛强制：松弛 KV 内存以实现一致的长视频生成",
     "year": 2026,
-    "venue": "CoRR",
+    "venue": "British Machine Vision Conference (BMVC)",
     "authors": [
       "Jiankang Deng",
       "Zengqun Zhao",
@@ -480,7 +498,7 @@
     "cited_by_count": 29,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（18/1556）",
-    "status": "预印本（arXiv/CoRR）",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
     "record_id": "ioannis_patras_2eccea521bb3050f",
     "global_record_id": "2eccea521bb3050f",
@@ -529,7 +547,7 @@
       "Matthew Purver"
     ],
     "doi": "10.48550/arxiv.2610.20221",
-    "dblp_key": "",
+    "dblp_key": "journals/corr/abs-2610-20221",
     "paper_url": "https://arxiv.org/abs/2610.20221",
     "pdf_url": "https://arxiv.org/pdf/2610.20221",
     "source_url": "https://openalex.org/W7221986354",
@@ -618,8 +636,12 @@
     "source_record_ids": [
       "ioannis_patras_cd6b601e2c6a5354"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_6bcec7516627"
+    ],
+    "code_urls": [
+      "https://github.com/petezone/Multiturn-Calibration"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -637,7 +659,7 @@
     "primary_categories_by_scholar": [
       "Ioannis Patras：生理情感数据库、基准与综述"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "eeg_affect_bench",
     "primary_category": "生理情感数据库、基准与综述"
@@ -663,7 +685,7 @@
     "abstract_en": "Activation steering controls large language model behavior by adding a direction to hidden activations during inference. For steering to work well, that direction must be a pure signal for the target concept: any confound entangled with it, such as an incidental topic or writing style, is injected into the residual stream alongside the concept itself and degrades the generated text. We introduce Contrastive Covariance Steering (CCS), a training-free method that eliminates this confound variation. CCS projects steering vectors to a low-dimensional subspace obtained in closed form by solving a contrastive variance objective, which retains the directions along which the target concept varies while suppressing directions shared with the other classes. Across three LLMs and four steering domains, CCS consistently beats all baseline steering methods in all $12$ model-domain settings. The largest relative improvement occurs on AxBench and Emotion where we outperform the next strongest steering baseline by $48$ to $70\\%$ and $13$ to $27\\%$, respectively. Furthermore, CCS outperforms naive difference-of-means steering by up to $151\\%$, showcasing the importance of deconfounding concepts. A toy experiment verifies our motivation on why: planting a topic nuisance into the training data reduces unprojected steering by $46\\%$, whereas CCS loses only $12\\%$ and recovers most of the gap to an oracle that explicitly deletes the planted direction. A human study with $23$ raters on $296$ generations reproduces the LLM judge's ranking. Our extensive ablation verifies the importance of our method's components and robustness to the number of nuisance classes. Finally, we extend our method to multi-turn conversations, where CCS sustains both concept expression and fluency, matching system prompt performance as other steering methods drift.",
     "abstract_zh": "激活控制通过在推理过程中向隐藏激活添加方向来控制大型语言模型行为。为了使引导顺利进行，该方向必须是目标概念的纯粹信号：与之纠缠的任何混淆，例如偶然的主题或写作风格，都会与概念本身一起注入到残留流中，并降低生成的文本的质量。我们引入了对比协方差引导（CCS），这是一种无需训练的方法，可以消除这种混杂的变化。 CCS 将转向向量投影到通过求解对比方差目标以闭合形式获得的低维子空间，该子空间保留目标概念变化的方向，同时抑制与其他目标共享的方向...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [
       "情感大模型",
       "多模态与大语言模型"
@@ -817,6 +839,69 @@
     "source_record_ids": [
       "ioannis_patras_9d300287ea0cf73e"
     ],
+    "resource_ids": [
+      "res_gh_5dd86faf3c24"
+    ],
+    "code_urls": [
+      "https://github.com/Open-Debin/CADMA_NeurIPS2026"
+    ],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "ioannis_patras": {
+        "category_id": "eeg_affect_bench",
+        "label": "生理情感数据库、基准与综述",
+        "scholar_name": "Ioannis Patras",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "Ioannis Patras：生理情感数据库、基准与综述"
+    ],
+    "resource_status": "已关联公开资源入口",
+    "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_affect_bench",
+    "primary_category": "生理情感数据库、基准与综述"
+  },
+  {
+    "title": "Counter-DECEIVR: Counterfactual Explanations for Deepfake Detectors using Detector-Guided Rectified Flow Inversion",
+    "title_en": "Counter-DECEIVR: Counterfactual Explanations for Deepfake Detectors using Detector-Guided Rectified Flow Inversion",
+    "title_zh": "Counter-DECEIVR：使用探测器引导的修正流反演实现深度伪造检测器的反事实解释",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": [
+      "Mariano V. Ntrougkas",
+      "Vasileios Mezaris",
+      "Ioannis Patras"
+    ],
+    "doi": "10.48550/arxiv.2611.34032",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.48550/arxiv.2611.34032",
+    "pdf_url": "https://doi.org/10.48550/arxiv.2611.34032",
+    "source_url": "https://openalex.org/W7240105408",
+    "abstract_en": "Deep-learning-generated media are increasingly passed off as real, driving an arms race between image generators and deepfake detectors. Trust in the latter is limited by their often black-box nature; and, while region-based explanations can sometimes be extracted, these become less useful as generation quality improves. Counterfactual examples, which show the minimal change that flips a detector's decision, reveal what evidence drives a verdict, helping analysts decide whether to trust it. This work introduces Counter-DECEIVR (DEtector-guided reCtifiEd flow InVeRsion for counterfactuals), a novel training-free framework that generates counterfactual examples. Counter-DECEIVR steers latents in the velocity field of a rectified flow model using gradients from off-the-shelf deepfake detectors, without training a generator or adapting the detector; unlike prior methods, it requires no per-instance or per-detector fitting and no diffusion training on the target data. It also leverages the detector's explanation maps to concentrate editing to salient regions, turning low-level feature importance into localised counterfactual edits. A single parameter controls the strength of the edits. Across two deepfake detectors and two widely used forensics datasets, Counter-DECEIVR outperforms prior counterfactual generation methods, including training-based ones. Code will be made available upon acceptance.",
+    "abstract_zh": "深度学习生成的媒体越来越多地被冒充为真实内容，这推动了图像生成器与深度伪造检测器之间的军备竞赛。人们对后者的信任受到其通常是黑箱性质的限制；尽管有时可以提取基于区域的解释，但随着生成质量的提高，这些解释的用处变得有限。反事实示例显示了能够改变检测器决定的最小变化，可以揭示是什么证据驱动了判定，从而帮助分析师决定是否信任它。本研究介绍了Counter-DECEIVR（基于检测器的校正流反演反事实生成框架，DEtector-guided reCtifiEd flow InVeRsion for counterfactuals），这是一个无需训练的新型框架，用于生成反事实示例。Counter-DECEIVR通过引导潜变量在校正流模型的速度场中运动来实现…",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5031205865，2026-11-27更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "ioannis_patras_c97dedfbd8d2a4a9",
+    "global_record_id": "c97dedfbd8d2a4a9",
+    "scholar_id": "ioannis_patras",
+    "scholar_name": "Ioannis Patras",
+    "scholar_ids": [
+      "ioannis_patras"
+    ],
+    "scholar_names": [
+      "Ioannis Patras"
+    ],
+    "source_record_ids": [
+      "ioannis_patras_c97dedfbd8d2a4a9"
+    ],
     "resource_ids": [],
     "code_urls": [],
     "data_urls": [],
@@ -835,9 +920,9 @@
       "Ioannis Patras：生理情感数据库、基准与综述"
     ],
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
-    "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "eeg_affect_bench",
-    "primary_category": "生理情感数据库、基准与综述"
+    "primary_category": "生理情感数据库、基准与综述",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
   },
   {
     "title": "CycleCap: Improving VLMs Captioning Performance via Self-Supervised Cycle Consistency Fine-Tuning",
@@ -1054,11 +1139,13 @@
     "paper_url": "https://doi.org/10.1007/978-3-032-37167-6_10",
     "pdf_url": "https://arxiv.org/pdf/2603.14526",
     "source_url": "https://dblp.org/rec/conf/eccv/ZhaoLCGZSDP26",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "cited_by_count": 10,
-    "topics": [],
+    "abstract_en": "The recent success of inference-time scaling in large language models has inspired similar explorations in video diffusion. In particular, motivated by the existence of \"golden noise\" that enhances video quality, prior work has attempted to improve inference by optimising or searching for better initial noise. However, these approaches have notable limitations: they either rely on priors imposed at the beginning of noise sampling or on rewards evaluated only on the denoised and decoded videos. This leads to error accumulation, delayed and sparse reward signals, and prohibitive computational cost, which prevents the use of stronger search algorithms. Crucially, stronger search algorithms are precisely what could unlock substantial gains in controllability, sample efficiency and generation quality for video diffusion, provided their computational cost can be reduced. To fill in this gap, we enable efficient inference-time scaling for video diffusion through latent reward guidance, which provides intermediate, informative and efficient feedback along the denoising trajectory. We introduce a latent reward model that scores partially denoised latents at arbitrary timesteps with respect to visual quality, motion quality, and text alignment. Building on this model, we propose LatSearch, a novel inference-time search mechanism that performs Reward-Guided Resampling and Pruning (RGRP). In the resampling stage, candidates are sampled according to reward-normalised probabilities to reduce over-reliance on the reward model. In the pruning stage, applied at the final scheduled step, only the candidate with the highest cumulative reward is retained, improving both quality and efficiency. We evaluate LatSearch on the VBench-2.0 benchmark and demonstrate that it consistently improves video generation across multiple evaluation dimensions compared to the baseline Wan2.1 model.",
+    "abstract_zh": "近期在大型语言模型中推理时间尺度的成功，启发了视频扩散领域的类似探索。特别是，受“黄金噪声”的激励，这种噪声能提升视频质量，先前的研究尝试通过优化或寻找更好的初始噪声来改进推理。然而，这些方法存在显著局限：它们要么依赖噪声采样开始时施加的先验值，要么仅基于经过去噪和解码的视频来评估奖励。这导致错误累积、延迟且稀疏的奖励信号以及高昂的计算成本，阻碍了更强搜索算法的使用。关键是，更强的搜索算法正是能够在 c...",
+    "abstract_source": "arxiv_api",
+    "cited_by_count": 11,
+    "topics": [
+      "强化学习与决策优化"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（18/1556）",
     "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
@@ -1137,8 +1224,12 @@
     "source_record_ids": [
       "ioannis_patras_537f7b4c7c1f5b61"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_e11011f43cf9"
+    ],
+    "code_urls": [
+      "https://github.com/Open-Debin/TPSO"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -1154,7 +1245,7 @@
     "primary_categories_by_scholar": [
       "Ioannis Patras：生理情感数据库、基准与综述"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "eeg_affect_bench",
     "primary_category": "生理情感数据库、基准与综述"
@@ -1164,7 +1255,7 @@
     "title_en": "ViewSAM: Learning View-aware Cross-modal Semantics for Weakly Supervised Cross-view Referring Multi-Object Tracking",
     "title_zh": "ViewSAM：学习视图感知跨模态语义，用于弱监督跨视图引用多对象跟踪",
     "year": 2026,
-    "venue": "CoRR",
+    "venue": "Research Portal (Queen's University Belfast)",
     "authors": [
       "Chen Feng",
       "Ioannis Patras",
@@ -1192,7 +1283,7 @@
       "多模态与大语言模型"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（18/1556）",
-    "status": "预印本（arXiv/CoRR）",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
     "record_id": "ioannis_patras_afc4e2ab6e3aea48",
     "global_record_id": "afc4e2ab6e3aea48",
@@ -1252,7 +1343,7 @@
     "abstract_en": "Retrieval systems rely on representations learned by increasingly powerful models.However, due to the high training cost and inconsistencies in learned representations, there is significant interest in facilitating communication between representations and ensuring compatibility across independently trained neural networks.In the literature, two primary approaches are commonly used to adapt different learned representations: affine transformations, which adapt well to specific distributions but can significantly alter the original representation, and orthogonal transformations, which preserve the original structure with strict geometric constraints but limit adaptability.A key challenge is adapting the latent spaces of updated models to align with those of previous models on downstream distributions while preserving the newly learned representation spaces.In this paper, we impose a relaxed orthogonality constraint, namely λ-Orthogonality regularization, while learning an affine transformation, to obtain distribution-specific adaptation while retaining the original learned representations.Extensive experiments across various architectures and datasets validate our approach, demonstrating that it preserves the model's zero-shot performance and ensures compatibility across model updates.",
     "abstract_zh": "检索系统依赖于日益强大的模型学习的表示。然而，由于训练成本高且学习表示的不一致，人们对促进表示之间的通信并确保独立训练的神经网络之间的兼容性非常感兴趣。在文献中，通常使用两种主要方法来适应不同的学习表示：仿射变换，它可以很好地适应特定分布，但可以显着改变原始表示；正交变换，可以在严格的几何约束下保留原始结构，但限制适应性。一个关键的挑战是调整更新模型的潜在空间以适应...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 8,
+    "cited_by_count": 9,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5031205865）",
     "status": "已索引出版记录",
@@ -1376,7 +1467,7 @@
     "abstract_en": "Vision-Language Models (VLMs) are crucial for applications requiring integrated understanding textual and visual information. However, existing VLMs struggle with long videos due to computational inefficiency, memory limitations, and difficulties in maintaining coherent understanding across extended sequences. To address these challenges, we introduce ReWind, a novel memory-based VLM designed for efficient long video understanding while preserving temporal fidelity. ReWind operates in a two-stage framework. In the first stage, ReWind maintains a dynamic learnable memory module with a novel read-perceive-write cycle that stores and updates instruction-relevant visual information as the video unfolds. This module utilizes learnable queries and cross-attentions between memory contents and the input stream, ensuring low memory requirements by scaling linearly with the number of tokens. In the second stage, we propose an adaptive frame selection mechanism guided by the memory content to identify instruction-relevant key moments. It enriches the memory representations with detailed spatial information by selecting a few high-resolution frames, which are then combined with the memory contents and fed into a Large Language Model (LLM) to generate the final answer. We empirically demonstrate ReWind’s superior performance in visual question answering (VQA) and temporal grounding tasks, surpassing previous methods on long video benchmarks. Notably, ReWind achieves a +13% score gain and a +12% accuracy improvement on the MovieChat-1K VQA dataset and an +8% mIoU increase on Charades-STA for temporal grounding.",
     "abstract_zh": "视觉语言模型 (VLM) 对于需要综合理解文本和视觉信息的应用至关重要。然而，由于计算效率低下、内存限制以及在扩展序列之间保持连贯理解的困难，现有的 VLM 很难处理长视频。为了应对这些挑战，我们推出了 ReWind，这是一种新型的基于内存的 VLM，旨在高效理解长视频，同时保持时间保真度。 ReWind 在两阶段框架中运行。在第一阶段，ReWind 维护一个动态可学习内存模块，具有新颖的读取-感知-写入周期，可随着视频展开存储和更新与指令相关的视觉信息。该模块利用可学习的查询和...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 34,
+    "cited_by_count": 38,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -1441,7 +1532,7 @@
     "abstract_en": "Learning with Noisy Labels (LNL) reduces reliance on high-quality labeled data but often overlooks open-set noise, where noisy samples belong to unknown classes, unlike closed-set noise within known categories.This paper advances LNL by reformulating the problem to incorporate open-set noise through a complete noise transition matrix, enabling a theoretical comparison of its impact on classification error rates against closed-set noise. Our analysis reveals that open-set noise induces smaller error increases, with distinct effects from 'hard' (semantically similar to inliers) and 'easy' (dissimilar) variants. We evaluate entropy-based detection, finding it effective only for easy open-set noise, and propose solutions leveraging vision-language models and self-supervised learning to address hard noise challenges. For empirical validation, we introduce CIFAR100-O, ImageNet-O, and a WebVision open-set test set, enabling robust benchmarking of LNL methods under open-set noise conditions. Recognizing classification accuracy's limitations in capturing model robustness, we advocate out-of-distribution (OOD) detection as a complementary metric. Our theoretical and empirical results highlight the unique challenges of open-set noise, offering new tools and evaluation frameworks to enhance LNL robustness in real-world scenarios.",
     "abstract_zh": "使用噪声标签学习 (LNL) 减少了对高质量标记数据的依赖，但经常忽略开集噪声，其中噪声样本属于未知类别，这与已知类别内的闭集噪声不同。本文通过重新表述问题，通过完整的噪声转移矩阵合并开集噪声，从而从理论上比较其对分类错误率和闭集噪声的影响，从而改进了 LNL。我们的分析表明，开集噪声会导致较小的误差增加，与“硬”（语义上与内点相似）和“简单”（不相似）变体具有明显的影响。我们评估基于熵的检测，发现它仅对简单的开放集噪声有效，并提出利用视觉语言的解决方案......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -1501,9 +1592,9 @@
     "paper_url": "https://doi.org/10.1007/978-3-031-73411-3_25",
     "pdf_url": "https://arxiv.org/pdf/2407.11168",
     "source_url": "https://dblp.org/rec/conf/eccv/MetaxasTP24",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Self-supervised learning has recently emerged as the preeminent pretraining paradigm across and between modalities, with remarkable results. In the image domain specifically, group (or cluster) discrimination has been one of the most successful methods. However, such frameworks need to guard against heavily imbalanced cluster assignments to prevent collapse to trivial solutions. Existing works typically solve this by reweighing cluster assignments to promote balance, or with offline operations (e.g. regular re-clustering) that prevent collapse. However, the former typically requires large batch sizes, which leads to increased resource requirements, and the latter introduces scalability issues with regard to large datasets. In this work, we propose ExCB, a framework that tackles this problem with a novel cluster balancing method. ExCB estimates the relative size of the clusters across batches and balances them by adjusting cluster assignments, proportionately to their relative size and in an online manner. Thereby, it overcomes previous methods' dependence on large batch sizes and is fully online, and therefore scalable to any dataset. We conduct extensive experiments to evaluate our approach and demonstrate that ExCB: a) achieves state-of-the-art results with significantly reduced resource requirements compared to previous works, b) is fully online, and therefore scalable to large datasets, and c) is stable and effective even with very small batch sizes.",
+    "abstract_zh": "自监督学习最近已经成为跨模态及模态内部的首要预训练范式，并取得了显著成果。特别是在图像领域，分组（或聚类）判别一直是最成功的方法之一。然而，这类框架需要防止聚类分配严重不平衡，以避免坍缩到平凡解。现有工作通常通过重新加权聚类分配以促进平衡，或者通过离线操作（例如定期重新聚类）来防止坍缩。然而，前者通常需要较大的批量大小，这会增加资源需求，而后者在处理大型数据集时会引入可扩展性问题。在本工作中，我们...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 2,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（18/1556）",
@@ -1549,7 +1640,7 @@
     "title_en": "Scaling for Fairness? Analyzing Model Size, Data Composition, and Multilinguality in Vision-Language Bias",
     "title_zh": "扩大规模以实现公平？分析视觉语言偏差中的模型大小、数据构成和多语言性",
     "year": 2025,
-    "venue": "CoRR",
+    "venue": "Transactions on machine learning research",
     "authors": [
       "Matthew Purver",
       "Ioannis Patras",
@@ -1563,12 +1654,12 @@
     "abstract_en": "Vision-language models (VLMs) deliver strong zero-shot recognition but frequently inherit social biases from their training data. We systematically disentangle three design factors -- model size, training-data scale, and training-data source -- by comparing CLIP and OpenCLIP, two models that share an identical contrastive objective yet differ in encoder width and in the image-text corpora on which they are pre-trained (400M proprietary pairs vs. 400M/2B LAION). Across balanced face-analysis benchmarks, enlarging the encoder reduces gender skew in CLIP but amplifies both gender and racial skew in OpenCLIP; increasing the LAION corpus from 400M to 2B further increases OpenCLIP bias. At matched model and data budgets, substituting proprietary data with LAION improves gender fairness while increasing racial skew, underscoring data source as the primary driver of bias patterns. We also evaluate three post-hoc, test-time debiasing strategies -- Bias Prompts, Prompt Array, and SANER. Debiasing reduces but does not eliminate harm, and its effectiveness is source- and size-dependent: Bias Prompts most effectively reduce gender skew in CLIP at smaller model sizes, whereas Prompt Array and SANER more reliably reduce racial skew in OpenCLIP; scaling LAION reconfigures which method is most fair. Taken together, these findings challenge the assumption that bigger models or datasets are automatically fairer and foreground training data source as the key determinant of both bias and mitigation efficacy. We release code and evaluation scripts to enable transparent, reproducible auditing of future VLMs.",
     "abstract_zh": "视觉语言模型 (VLM) 提供强大的零样本识别，但经常从其训练数据中继承社会偏见。我们通过比较 CLIP 和 OpenCLIP，系统地理清了三个设计因素——模型大小、训练数据规模和训练数据源，这两个模型共享相同的对比目标，但编码器宽度和预训练的图像文本语料库不同（400M 专有对与 400M/2B LAION）。在平衡的面部分析基准中，增大编码器可以减少 CLIP 中的性别偏差，但会放大 OpenCLIP 中的性别和种族偏差；将 LAION 语料库从 400M 增加到 2B 进一步增加了 OpenCLIP 偏差。在匹配的模型和数据预算下，替代专有...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 11,
+    "cited_by_count": 12,
     "topics": [
       "多模态与大语言模型"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（18/1556）",
-    "status": "预印本（arXiv/CoRR）",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
     "record_id": "ioannis_patras_ab744a737e2acacb",
     "global_record_id": "ab744a737e2acacb",
@@ -1628,7 +1719,7 @@
     "abstract_en": "This paper presents our approach to tackle the tasks of Known Item Search (KIS) and Video Question Answering (Video QA) by combining state-of-the-art LLMs and cross-modal video retrieval methods. Regarding the KIS task, we analyze and decompose input queries into meaningful and easy-to-handle single-sentence sub-queries using an LLM, and for each sub-query we retrieve the relevant video shots using a learnable cross-modal network. Subsequently, we employ an aggregation module to combine the results of all the sub-queries into a single ranked list of retrieved shots. Regarding the Video QA task, following the retrieval of relevant videos using the aforementioned approach, we propose a methodology that is suitable for audio-visual question answering on long videos. Specifically, we adopt a caption-based LLM framework, which we augment with an audio processing component. To make this efficiently applicable on long videos, we design a keyword-based frame and audio segment selection mechanism, utilizing multimodal LLMs for filtering. This enables our framework to focus on the salient segments of the video. In addition, we implement an LLM-based self-feedback mechanism to check whether the candidate responses answer the original question, which makes our Video QA approach more robust to imperfect re-trieval results.",
     "abstract_zh": "本文介绍了我们通过结合最先进的大语言模型和跨模式视频检索方法来解决已知项目搜索（KIS）和视频问答（视频QA）任务的方法。关于 KIS 任务，我们使用 LLM 分析输入查询并将其分解为有意义且易于处理的单句子查询，对于每个子查询，我们使用可学习的跨模态网络检索相关视频镜头。随后，我们采用聚合模块将所有子查询的结果组合成检索到的镜头的单个排序列表。关于视频 QA 任务，在使用上述方法检索相关视频后，我们提出了一种适用于视听问题和...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -1755,7 +1846,7 @@
     "abstract_en": "Current facial expression recognition (FER) models are often designed in a supervised learning manner and thus are constrained by the lack of large-scale facial expression images with high-quality annotations. Consequently, these models often fail to generalize well, performing poorly on unseen images in inference. Vision-language-based zero-shot models demonstrate a promising potential for addressing such challenges. However, these models lack task-specific knowledge and therefore are not optimized for the nuances of recognizing facial expressions. To bridge this gap, this work proposes a novel method, Exp-CLIP, to enhance zero-shot FER by transferring the task knowledge from large language models (LLMs). Specifically, based on the pre-trained vision-language encoders, we incorporate a projection head designed to map the initial joint vision-language space into a space that captures representations of facial actions. To train this projection head for subsequent zero-shot predictions, we propose to align the projected visual representations with task-specific semantic meanings derived from the LLM encoder, and the text instruction-based strategy is employed to customize the LLM knowledge. Given unlabelled facial data and efficient training of the projection head, Exp-CLIP achieves superior zero-shot results to the CLIP models and several other large vision-language models (LVLMs) on seven in-the-wild FER datasets. The code is available at https://github.com/zengqunzhao/Exp-CLIP.",
     "abstract_zh": "当前的面部表情识别（FER）模型通常以监督学习的方式设计，因此受到缺乏具有高质量注释的大规模面部表情图像的限制。因此，这些模型通常无法很好地泛化，在推理中对未见过的图像表现不佳。基于视觉语言的零样本模型展示了解决此类挑战的巨大潜力。然而，这些模型缺乏特定于任务的知识，因此没有针对识别面部表情的细微差别进行优化。为了弥补这一差距，这项工作提出了一种新方法 Exp-CLIP，通过迁移大型语言模型 (LLM) 的任务知识来增强零样本 FER。具体来说，根据预...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 48,
+    "cited_by_count": 49,
     "topics": [
       "情感理解",
       "多模态与大语言模型"
@@ -1845,8 +1936,12 @@
     "source_record_ids": [
       "ioannis_patras_49eac0ac239f9353"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_e11011f43cf9"
+    ],
+    "code_urls": [
+      "https://github.com/Open-Debin/TPSO"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -1862,7 +1957,7 @@
     "primary_categories_by_scholar": [
       "Ioannis Patras：生理情感数据库、基准与综述"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "eeg_affect_bench",
     "primary_category": "生理情感数据库、基准与综述"
@@ -1885,7 +1980,7 @@
     "pdf_url": "",
     "source_url": "https://dblp.org/rec/journals/tomccap/IonescuPMB25",
     "abstract_en": "This is the foreword of our special issue volume on Realistic Synthetic Data: Generation, Learning, Evaluation organized with the ACM Transactions on Multimedia Computing, Communications, and Applications. It presents the target of the special issue that relates to synthetic data for various modalities, e.g., signals, images, volumes, audio, etc., controllable generation for learning from synthetic data, transfer learning and generalization of models, causality in data generation, addressing bias, limitations and trustworthiness in data generation, evaluation measures/protocols and benchmarks to assess quality of synthetic content, open synthetic datasets and software tools, and ethical aspects of synthetic data. The call for papers received a record number of 40 submissions out of which 15 were finally accepted for publication. This introduction provides an overview of the topics of each of the articles.",
-    "abstract_zh": "",
+    "abstract_zh": "这是我们与 ACM 《多媒体计算、通信与应用事务》(ACM Transactions on Multimedia Computing, Communications, and Applications) 共同组织的关于“真实感合成数据：生成、学习与评估”特别期刊卷的序言。它展示了该特别期刊的目标，即与各种模态的合成数据相关，例如信号、图像、体数据、音频等，可控的合成数据生成以用于学习，模型的迁移学习和泛化，数据生成中的因果关系，解决数据生成中的偏差、局限性和可信度，评估合成内容质量的度量/协议和基准，开放的合成数据集和软件工具，以及合成数据的伦理方面。征稿启事接收…",
     "abstract_source": "openalex_verified",
     "cited_by_count": 1,
     "topics": [],
@@ -1999,14 +2094,14 @@
       "Alberto Del Bimbo",
       "Federico Pernici"
     ],
-    "doi": "",
+    "doi": "10.48550/ARXIV.2509.16664",
     "dblp_key": "conf/nips/RicciBPPB25",
     "paper_url": "",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2509.16664",
     "source_url": "https://dblp.org/rec/conf/nips/RicciBPPB25",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Retrieval systems rely on representations learned by increasingly powerful models. However, due to the high training cost and inconsistencies in learned representations, there is significant interest in facilitating communication between representations and ensuring compatibility across independently trained neural networks. In the literature, two primary approaches are commonly used to adapt different learned representations: affine transformations, which adapt well to specific distributions but can significantly alter the original representation, and orthogonal transformations, which preserve the original structure with strict geometric constraints but limit adaptability. A key challenge is adapting the latent spaces of updated models to align with those of previous models on downstream distributions while preserving the newly learned representation spaces. In this paper, we impose a relaxed orthogonality constraint, namely $λ$-Orthogonality regularization, while learning an affine transformation, to obtain distribution-specific adaptation while retaining the original learned representations. Extensive experiments across various architectures and datasets validate our approach, demonstrating that it preserves the model's zero-shot performance and ensures compatibility across model updates. Code available at: \\href{https://github.com/miccunifi/lambda_orthogonality.git}{https://github.com/miccunifi/lambda\\_orthogonality}.",
+    "abstract_zh": "检索系统依赖于由日益强大的模型学习到的表示。然而，由于高昂的训练成本和学习表示的不一致性，人们对促进表示之间的交流并确保独立训练的神经网络之间的兼容性表现出极大的兴趣。在文献中，通常使用两种主要方法来适应不同的学习表示：仿射变换，它能够很好地适应特定分布，但可能显著改变原始表示；以及正交变换，它在严格的几何约束下保持原始结构，但限制了适应性。一个关键挑战是将更新模型的潜在空间适配到...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（18/1556）",
@@ -2025,8 +2120,14 @@
     "source_record_ids": [
       "ioannis_patras_eeeb232026691ed9"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_bc437ae713f8",
+      "res_gh_581b84896981"
+    ],
+    "code_urls": [
+      "https://github.com/miccunifi/lambda_orthogonality",
+      "https://github.com/miccunifi/lambda"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -2042,7 +2143,7 @@
     "primary_categories_by_scholar": [
       "Ioannis Patras：通用模式识别、临床脑科学与跨领域应用"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_ml_biomed",
     "primary_category": "通用模式识别、临床脑科学与跨领域应用"
@@ -2308,7 +2409,7 @@
       "Vasileios Mezaris"
     ],
     "doi": "10.48550/arxiv.2610.23214",
-    "dblp_key": "",
+    "dblp_key": "journals/corr/abs-2610-23214",
     "paper_url": "https://arxiv.org/abs/2610.23214",
     "pdf_url": "https://arxiv.org/pdf/2610.23214",
     "source_url": "https://openalex.org/W7125515854",
@@ -2446,7 +2547,7 @@
     "abstract_en": "Recent advances in generative models have sparked research on improving model fairness with AI-generated data. However, existing methods often face limitations in the diversity and quality of synthetic data, leading to compromised fairness and overall model accuracy. Moreover, many approaches rely on the availability of demographic group labels, which are often costly to annotate. This paper proposes AIM-Fair, aiming to overcome these limitations and harness the potential of cutting-edge generative models in promoting algorithmic fairness. We investigate a fine-tuning paradigm starting from a biased model initially trained on real-world data without demographic annotations. This model is then fine-tuned using unbiased synthetic data generated by a state-of-the-art diffusion model to improve its fairness. Two key challenges are identified in this fine-tuning paradigm, 1) the low quality of synthetic data, which can still happen even with advanced generative models, and 2) the domain and bias gap between real and synthetic data. To address the limitation of synthetic data quality, we propose Contextual Synthetic Data Generation (CSDG) to generate data using a text-to-image diffusion model (T2I) with prompts generated by a context-aware LLM, ensuring both data diversity and control of bias in synthetic data. To resolve domain and bias shifts, we introduce a novel selective fine-tuning scheme in which only model parameters more sensitive to bias and less sensitive to domain shift are updated. Experiments on CelebA and UTKFace datasets show that our AIM-Fair improves model fairness while maintaining utility, outperforming both fully and partially fine-tuned approaches to model fairness. The code is available at https://github.com/zengqunzhao/AIM-Fair.",
     "abstract_zh": "生成模型的最新进展引发了利用人工智能生成的数据提高模型公平性的研究。然而，现有方法通常面临合成数据多样性和质量的限制，导致公平性和整体模型准确性受损。此外，许多方法依赖于人口统计群体标签的可用性，而这些标签的注释成本通常很高。本文提出AIM-Fair，旨在克服这些限制并利用尖端生成模型的潜力来促进算法公平。我们从最初在没有人口统计注释的真实世界数据上训练的有偏差模型开始研究微调范式。然后使用无偏见的合成数据生成器对该模型进行微调...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 7,
+    "cited_by_count": 8,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -2511,10 +2612,10 @@
     "paper_url": "https://doi.org/10.1007/978-3-031-92648-8_22",
     "pdf_url": "https://arxiv.org/pdf/2408.09153",
     "source_url": "https://dblp.org/rec/conf/eccv/CioniTSP24",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "cited_by_count": 24,
+    "abstract_en": "The steady improvement of Diffusion Models for visual synthesis has given rise to many new and interesting use cases of synthetic images but also has raised concerns about their potential abuse, which poses significant societal threats. To address this, fake images need to be detected and attributed to their source model, and given the frequent release of new generators, realistic applications need to consider an Open-Set scenario where some models are unseen at training time. Existing forensic techniques are either limited to Closed-Set settings or to GAN-generated images, relying on fragile frequency-based \"fingerprint\" features. By contrast, we propose a simple yet effective framework that incorporates features from large pre-trained foundation models to perform Open-Set origin attribution of synthetic images produced by various generative models, including Diffusion Models. We show that our method leads to remarkable attribution performance, even in the low-data regime, exceeding the performance of existing methods and generalizes better on images obtained from a diverse set of architectures. We make the code publicly available at: https://github.com/ciodar/UniversalAttribution.",
+    "abstract_zh": "用于视觉合成的扩散模型的稳步改进催生了许多新的有趣的合成图像应用场景，但也引发了对其潜在滥用的担忧，这对社会构成了重大威胁。为应对这一问题，需要检测假图像并将其归因于其源模型，并且鉴于新生成器的频繁发布，现实应用需要考虑一个开放集场景，其中一些模型在训练时是未见过的。现有取证技术要么仅限于封闭集设置，要么仅限于GAN生成的图像，依赖脆弱的基于频率的“指纹”特征。相比之下，我们提出了一个简单但有效的框架，结合了大型预训练模型的特征...",
+    "abstract_source": "arxiv_api",
+    "cited_by_count": 25,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（18/1556）",
     "status": "已索引出版/会议记录",
@@ -2532,8 +2633,12 @@
     "source_record_ids": [
       "ioannis_patras_e4221dc999db999a"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_cc8a03d84601"
+    ],
+    "code_urls": [
+      "https://github.com/ciodar/UniversalAttribution"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -2549,7 +2654,7 @@
     "primary_categories_by_scholar": [
       "Ioannis Patras：通用模式识别、临床脑科学与跨领域应用"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_ml_biomed",
     "primary_category": "通用模式识别、临床脑科学与跨领域应用"
@@ -2645,7 +2750,7 @@
     "abstract_en": "Video-driven neural face reenactment aims to synthesize realistic facial images that successfully preserve the identity and appearance of a source face, while transferring the target head pose and facial expressions. Existing GAN-based methods suffer from either distortions and visual artifacts or poor reconstruction quality, i.e., the background and several important appearance details, such as hair style/color, glasses and accessories, are not faithfully reconstructed. Recent advances in Diffusion Probabilistic Models (DPMs) enable the generation of high-quality realistic images. To this end, in this paper we present DiffusionAct, a novel method that leverages the photo-realistic image generation of diffusion models to perform neural face reenactment. Specifically, we propose to control the semantic space of a Diffusion Autoencoder (DiffAE), in order to edit the facial pose of the input images, defined as the head pose orientation and the facial expressions. Our method allows one-shot, self, and cross-subject reenactment, without requiring subject-specific fine-tuning. We compare against state-of-the-art GAN-, StyleGAN2-, and diffusion-based methods, showing better or on-par reenactment performance. Project page: https://stelabou.github.io/diffusionact/",
     "abstract_zh": "视频驱动的神经面部重演旨在合成逼真的面部图像，成功保留源面部的身份和外观，同时传输目标头部姿势和面部表情。现有的基于 GAN 的方法存在失真和视觉伪影或重建质量差的问题，即背景和一些重要的外观细节（例如发型/颜色、眼镜和配饰）没有忠实地重建。扩散概率模型 (DPM) 的最新进展使得能够生成高质量的逼真图像。为此，在本文中，我们提出了 DiffusionAct，这是一种利用扩散模型的逼真图像生成来执行神经人脸处理的新颖方法......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 24,
+    "cited_by_count": 26,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（18/1556）",
     "status": "已索引出版/会议记录",
@@ -2764,11 +2869,11 @@
     "doi": "10.48550/ARXIV.2510.22827",
     "dblp_key": "journals/corr/abs-2510-22827",
     "paper_url": "https://doi.org/10.48550/ARXIV.2510.22827",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2510.22827",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2510-22827",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Evaluating text-to-image (T2I) systems requires judging not only whether an image matches a prompt, but also whether socially salient attributes are represented faithfully and without unsupported inference. Existing automated evaluators typically rely on face-centric recognizers or contrastive image--text similarity, which provide limited diagnostic feedback and often force predictions even when visual evidence is ambiguous or absent. For fairness-sensitive attributes such as religion and disability, where cues may be contextual, indirect, or intentionally unspecified, these evaluators can therefore miss failure modes that careful human reviewers would notice. We introduce \\textsc{FairJudge}, an abstention-aware evaluation protocol that uses instruction-following multimodal LLMs as structured judges for social-attribute prediction, profession grounding, and prompt--image alignment. The protocol constrains outputs to closed label sets, requires visible-evidence rationales, supports an explicit \\textsc{unspecified} decision when cues are insufficient, and maps rubric-based alignment judgments to $[-1,1]$. These constraints turn MLLM judging from open-ended assessment into a parseable, auditable evaluation procedure. Across four attribute-prediction benchmarks and three profession/alignment benchmarks, \\textsc{FairJudge} outperforms or complements CLIP, DeepFace, VIEScore, and VQAScore. Ablations show that closed labels, abstention, and evidence reporting are central to reliability. We further introduce \\textsc{DIVERSIFY} and \\textsc{DIVERSIFY-Professions}, two context-rich resources for evaluating social representation and profession grounding beyond face-visible or iconic cues. We release code, prompts, datasets, parser logs, and per-image judge outputs to support reproducible auditing.",
+    "abstract_zh": "评估文本生成图像（T2I）系统不仅需要判断图像是否符合提示，还需要判断社会显著属性是否被忠实呈现且没有未经支持的推断。现有的自动化评估工具通常依赖以人脸为中心的识别器或图像-文本对比相似性，这些工具提供的诊断反馈有限，并且即使在视觉证据模糊或缺失时也常常被迫做出预测。对于诸如宗教和残疾等对公平敏感的属性，其线索可能是情境性的、间接的或故意未说明的，因此这些评估工具可能会忽略仔细的人类评审可以发现的失败模式。我们引入了 extsc{FairJudge}，一种考虑放弃的评估协议，它使用...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [
       "多模态与大语言模型"
@@ -2899,11 +3004,11 @@
     "doi": "10.48550/ARXIV.2509.09438",
     "dblp_key": "journals/corr/abs-2509-09438",
     "paper_url": "https://doi.org/10.48550/ARXIV.2509.09438",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2509.09438",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2509-09438",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Assessing the reliability of Large Language Models (LLMs) by confidence elicitation is a prominent approach to AI safety in high-stakes applications, such as healthcare and finance. Existing methods either require expensive computational overhead or suffer from poor calibration, making them impractical and unreliable for real-world deployment. In this work, we propose GrACE, a Generative Approach to Confidence Elicitation that enables scalable and reliable confidence elicitation for LLMs. GrACE adopts a novel mechanism in which the model expresses confidence by the similarity between the last hidden state and the embedding of a special token appended to the vocabulary, in real-time. We fine-tune the model for calibrating the confidence with targets associated with accuracy. Extensive experiments show that the confidence produced by GrACE achieves the best discriminative capacity and calibration on open-ended generation tasks without resorting to additional sampling or an auxiliary model. Moreover, we propose two confidence-based strategies for test-time scaling with GrACE, which not only improve the accuracy of the final decision but also significantly reduce the number of required samples, highlighting its potential as a practical solution for deploying LLMs with reliable, on-the-fly confidence estimation.",
+    "abstract_zh": "通过置信度引导评估大型语言模型（LLM）的可靠性，是在医疗和金融等高风险应用中保障人工智能安全的一种重要方法。现有方法要么需要昂贵的计算开销，要么存在较差的校准性，使其在实际部署中不切实际且不可靠。在这项工作中，我们提出了GrACE，一种用于置信度引导的生成方法，它能够实现LLM的可扩展和可靠的置信度评估。GrACE采用了一种新颖机制，即模型通过最后隐藏状态与附加到词汇表中的特殊标记的嵌入之间的相似度来实时表达置信度。我们对模型进行微调，以校准置信度...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（18/1556）",
@@ -2961,10 +3066,10 @@
     "paper_url": "https://doi.org/10.1007/978-3-031-91838-4_6",
     "pdf_url": "https://arxiv.org/pdf/2409.11010",
     "source_url": "https://dblp.org/rec/conf/eccv/MengTPT24",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "cited_by_count": 13,
+    "abstract_en": "Generating human portraits is a hot topic in the image generation area, e.g. mask-to-face generation and text-to-face generation. However, these unimodal generation methods lack controllability in image generation. Controllability can be enhanced by exploring the advantages and complementarities of various modalities. For instance, we can utilize the advantages of text in controlling diverse attributes and masks in controlling spatial locations. Current state-of-the-art methods in multimodal generation face limitations due to their reliance on extensive hyperparameters, manual operations during the inference stage, substantial computational demands during training and inference, or inability to edit real images. In this paper, we propose a practical framework - MM2Latent - for multimodal image generation and editing. We use StyleGAN2 as our image generator, FaRL for text encoding, and train an autoencoders for spatial modalities like mask, sketch and 3DMM. We propose a strategy that involves training a mapping network to map the multimodal input into the w latent space of StyleGAN. The proposed framework 1) eliminates hyperparameters and manual operations in the inference stage, 2) ensures fast inference speeds, and 3) enables the editing of real images. Extensive experiments demonstrate that our method exhibits superior performance in multimodal image generation, surpassing recent GAN- and diffusion-based methods. Also, it proves effective in multimodal image editing and is faster than GAN- and diffusion-based methods. We make the code publicly available at: https://github.com/Open-Debin/MM2Latent",
+    "abstract_zh": "生成人人像是图像生成领域的一个热门话题，例如从遮罩生成面部和从文本生成面部。然而，这些单模态生成方法在图像生成中缺乏可控性。通过探索各种模态的优势和互补性，可以增强可控性。例如，我们可以利用文本在控制多样化属性上的优势，以及遮罩在控制空间位置上的优势。当前多模态生成的最先进方法存在局限性，例如依赖大量超参数、推理阶段需要手动操作、训练和推理过程中计算需求高，或者无法编辑真实图像。在本文中，我们提出了一个……",
+    "abstract_source": "arxiv_api",
+    "cited_by_count": 14,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -2984,8 +3089,12 @@
     "source_record_ids": [
       "ioannis_patras_8df052de00fd80cd"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_b0cd5d3a470c"
+    ],
+    "code_urls": [
+      "https://github.com/Open-Debin/MM2Latent"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -3003,7 +3112,7 @@
     "primary_categories_by_scholar": [
       "Ioannis Patras：通用模式识别、临床脑科学与跨领域应用"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_ml_biomed",
     "primary_category": "通用模式识别、临床脑科学与跨领域应用"
@@ -3028,12 +3137,13 @@
     "paper_url": "https://doi.org/10.1007/978-3-031-91581-9_1",
     "pdf_url": "https://arxiv.org/pdf/2303.00180",
     "source_url": "https://dblp.org/rec/conf/eccv/KolliasPATSHP24",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "This paper presents MMA-MRNNet, a novel deep learning architecture for dynamic multi-output Facial Expression Intensity Estimation (FEIE) from video data. Traditional approaches to this task often rely on complex 3-D CNNs, which require extensive pre-training and assume that facial expressions are uniformly distributed across all frames of a video. These methods struggle to handle videos of varying lengths, often resorting to ad-hoc strategies that either discard valuable information or introduce bias. MMA-MRNNet addresses these challenges through a two-stage process. First, the Multiple Models of Affect (MMA) extractor component is a Multi-Task Learning CNN that concurrently estimates valence-arousal, recognizes basic facial expressions, and detects action units in each frame. These representations are then processed by a Masked RNN component, which captures temporal dependencies and dynamically updates weights according to the true length of the input video, ensuring that only the most relevant features are used for the final prediction. The proposed unimodal non-ensemble learning MMA-MRNNet was evaluated on the Hume-Reaction dataset and demonstrated significantly superior performance, surpassing state-of-the-art methods by a wide margin, regardless of whether they were unimodal, multimodal, or ensemble approaches. Finally, we demonstrated the effectiveness of the MMA component of our proposed method across multiple in-the-wild datasets, where it consistently outperformed all state-of-the-art methods across various metrics.",
+    "abstract_zh": "本文提出了MMA-MRNNet，一种用于从视频数据中进行动态多输出面部表情强度估计（FEIE）的新型深度学习架构。传统的方法通常依赖于复杂的三维卷积神经网络（3-D CNN），这些方法需要大量的预训练，并假设面部表情在视频的所有帧中均匀分布。这些方法在处理不同长度的视频时往往表现不佳，常常采用临时策略，要么丢失有价值的信息，要么引入偏差。MMA-MRNNet通过两阶段过程解决了这些挑战。首先，情感多模型（MMA）提取器组件是一个多任务学习CNN，可以同时估计愉悦-激活度数值、识别基本面部表情，…",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 27,
     "topics": [
-      "情感理解"
+      "情感理解",
+      "多模态与大语言模型"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（18/1556）",
     "status": "已索引出版/会议记录",
@@ -3093,7 +3203,7 @@
     "title_en": "P-TAME: Explain Any Image Classifier with Trained Perturbations",
     "title_zh": "P-TAME：用经过训练的扰动解释任何图像分类器",
     "year": 2025,
-    "venue": "CoRR",
+    "venue": "IEEE Open Journal of Signal Processing",
     "authors": [
       "Mariano Ntrougkas",
       "Ioannis Patras",
@@ -3110,7 +3220,7 @@
     "cited_by_count": 2,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（18/1556）",
-    "status": "预印本（arXiv/CoRR）",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
     "record_id": "ioannis_patras_8423cd33af5f9b39",
     "global_record_id": "8423cd33af5f9b39",
@@ -3125,8 +3235,12 @@
     "source_record_ids": [
       "ioannis_patras_8423cd33af5f9b39"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_84130551f05b"
+    ],
+    "code_urls": [
+      "https://github.com/IDT-ITI/P-TAME"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -3142,7 +3256,7 @@
     "primary_categories_by_scholar": [
       "Ioannis Patras：脑电情感识别与多模态生理计算"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "eeg_affect_rec",
     "primary_category": "脑电情感识别与多模态生理计算"
@@ -3166,7 +3280,7 @@
     "abstract_en": "To address computational and memory limitations of Large Multimodal Models in the Video Question-Answering task, several recent methods extract textual representations per frame (e.g., by captioning) and feed them to a Large Language Model (LLM) that processes them to produce the final response. However, in this way, the LLM does not have access to visual information and often has to process repetitive textual descriptions of nearby frames. To address those shortcomings, in this paper, we introduce VidCtx, a novel training-free VideoQA framework which integrates both modalities, i.e. both visual information from input frames and textual descriptions of others frames that give the appropriate context. More specifically, in the proposed framework a pre-trained Large Multimodal Model (LMM) is prompted to extract at regular intervals, question-aware textual descriptions (captions) of video frames. Those will be used as context when the same LMM will be prompted to answer the question at hand given as input a) a certain frame, b) the question and c) the context/caption of an appropriate frame. To avoid redundant information, we chose as context the descriptions of distant frames. Finally, a simple yet effective max pooling mechanism is used to aggregate the frame-level decisions. This methodology enables the model to focus on the relevant segments of the video and scale to a high number of frames. Experiments show that VidCtx achieves competitive performance among approaches that rely on open models on three public Video QA benchmarks, NExT-QA, IntentQA and STAR. Our code is available at https://github.com/IDT-ITI/VidCtx.",
     "abstract_zh": "为了解决视频问答任务中大型多模态模型的计算和内存限制，最近的几种方法提取每帧的文本表示（例如，通过字幕）并将它们提供给大型语言模型（LLM），由其处理它们以产生最终响应。然而，通过这种方式，大语言模型无法访问视觉信息，并且通常必须处理附近帧的重复文本描述。为了解决这些缺点，在本文中，我们引入了 VidCtx，这是一种新颖的免训练 VideoQA 框架，它集成了两种模式，即来自输入帧的视觉信息和提供适当上下文的其他帧的文本描述。更具体地说，在提议的框架中......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 3,
+    "cited_by_count": 4,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -3235,7 +3349,7 @@
     "abstract_en": "Recognising emotions in context involves identifying an individual’s apparent emotions while considering contextual cues from the surrounding scene. Previous approaches to this task have typically designed explicit scene-encoding architectures or incorporated external scene-related information, such as captions. However, these methods often utilise limited contextual information or rely on intricate training pipelines to decouple noise from relevant information. In this work, we leverage the capabilities of Vision-and-Large-Language Models (VLLMs) to enhance in-context emotion classification in a more straightforward manner. Our proposed method follows a simple yet effective two-stage approach. First, we prompt VLLMs to generate natural language descriptions of the subject’s apparent emotion in relation to the visual context. Second, the descriptions, along with the visual input, are used to train a transformer-based architecture that fuses text and visual features before the final classification task. This method not only simplifies the training process but also significantly improves performance. Experimental results demonstrate that the textual descriptions effectively guide the model to constrain the noisy visual input, allowing our fused architecture to outperform individual modalities. Our approach achieves state-of-the-art performance across three datasets, BoLD, EMOTIC, and CAER-S, without bells and whistles. Our code will be made publicly available.",
     "abstract_zh": "识别情境中的情绪涉及识别个人的明显情绪，同时考虑周围场景的情境线索。以前执行此任务的方法通常设计了显式场景编码架构或合并了外部场景相关信息，例如字幕。然而，这些方法通常利用有限的上下文信息或依赖复杂的训练管道来将噪声与相关信息分离。在这项工作中，我们利用视觉和大语言模型（VLLM）的功能以更直接的方式增强上下文情绪分类。我们提出的方法遵循简单而有效的两阶段方法。首先，我们提示 VLLM 生成自然 LAN...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 42,
+    "cited_by_count": 44,
     "topics": [
       "情感理解"
     ],
@@ -8739,7 +8853,7 @@
     "pdf_url": "https://arxiv.org/pdf/1809.04094",
     "source_url": "https://dblp.org/rec/journals/tmm/Kordopatis-Zilos19",
     "abstract_en": "This paper introduces the problem of Fine-grained Incident Video Retrieval (FIVR). Given a query video, the objective is to retrieve all associated videos, considering several types of associations that range from duplicate videos to videos from the same incident. FIVR offers a single framework that contains several retrieval tasks as special cases. To address the benchmarking needs of all such tasks, we construct and present a large-scale annotated video dataset, which we call FIVR-200K, and it comprises 225,960 videos. To create the dataset, we devise a process for the collection of YouTube videos based on major news events from recent years crawled from Wikipedia and deploy a retrieval pipeline for the automatic selection of query videos based on their estimated suitability as benchmarks. We also devise a protocol for the annotation of the dataset with respect to the four types of video associations defined by FIVR. Finally, we report the results of an experimental study on the dataset comparing five state-of-the-art methods developed based on a variety of visual descriptors, highlighting the challenges of the current problem.",
-    "abstract_zh": "",
+    "abstract_zh": "本文介绍了细粒度事件视频检索（FIVR）的问题。给定一个查询视频，其目标是检索所有相关视频，考虑从重复视频到同一事件视频的多种关联类型。FIVR 提供了一个包含多个检索任务作为特例的统一框架。为了满足所有此类任务的基准测试需求，我们构建并呈现了一个大规模注释视频数据集，称为 FIVR-200K，包含225,960个视频。为了创建该数据集，我们设计了一个基于近年来维基百科爬取的重大新闻事件收集 YouTube 视频的流程，并部署了一个检索管道，用于自动选择查询视频...",
     "abstract_source": "openalex_verified",
     "cited_by_count": 97,
     "topics": [],
@@ -9161,7 +9275,7 @@
     "pdf_url": "",
     "source_url": "https://dblp.org/rec/conf/fgr/CorreaP18",
     "abstract_en": "This paper presents a multi-task cascaded deep neural network which jointly predicts people's affective levels (valence and arousal) and personal factors using EEG signals recorded in response to presentation of affective multimedia content. Studied personal factors are the Big-five personality traits, mood (Positive Affect and Negative Affect Schedules) and social context (individual vs group). The cascaded network consists of two levels of prediction. The first level consists of a hybrid network designed to predict affective levels for individual video segments by combining the capabilities of CNN and RNN units. The second level consists of an RNN unit designed to predict personal factors based on the sequence of affective levels predictions of consecutive video segments. The first level reduces the dimensionality of the input while keeping affective information. The fusion of decisions of RNN and CNN networks produces an increase in performance of 3% and 4% f1-score respectively for valence and arousal recognition. And, our results for personal factors recognition, on average, outperform baseline studies by at least 2:7% mean f1-score.",
-    "abstract_zh": "",
+    "abstract_zh": "本文提出了一种多任务级联深度神经网络，该网络能够利用在呈现情感多媒体内容时记录的脑电信号（EEG）联合预测个体的情感水平（愉快度和唤醒度）以及个人因素。研究的个人因素包括五大人格特质、情绪状态（正性情绪和负性情绪量表）以及社会环境（个体与群体）。该级联网络由两个预测层级组成。第一级包括一个混合网络，用于通过结合卷积神经网络（CNN）和循环神经网络（RNN）的能力来预测单个视频片段的情感水平。第二级包括一个RNN单元，用于基于预测的情感水平序列来预测个人因素。",
     "abstract_source": "openalex_verified",
     "cited_by_count": 42,
     "topics": [
@@ -12130,7 +12244,7 @@
     "pdf_url": "https://qmro.qmul.ac.uk/xmlui/bitstream/123456789/22467/1/Yang%20Robust%20Face%20Alignment%20Under%20Occlusion%20via%20Regional%20Predictive%20Power%20Estimation%202015%20Accepted.pdf",
     "source_url": "https://dblp.org/rec/journals/tip/YangHJP15",
     "abstract_en": "Face alignment has been well studied in recent years, however, when a face alignment model is applied on facial images with heavy partial occlusion, the performance deteriorates significantly. In this paper, instead of training an occlusion-aware model with visibility annotation, we address this issue via a model adaptation scheme that uses the result of a local regression forest (RF) voting method. In the proposed scheme, the consistency of the votes of the local RF in each of several oversegmented regions is used to determine the reliability of predicting the location of the facial landmarks. The latter is what we call regional predictive power (RPP). Subsequently, we adapt a holistic voting method (cascaded pose regression based on random ferns) by putting weights on the votes of each fern according to the RPP of the regions used in the fern tests. The proposed method shows superior performance over existing face alignment models in the most challenging data sets (COFW and 300-W). Moreover, it can also estimate with high accuracy (72.4% overlap ratio) which image areas belong to the face or nonface objects, on the heavily occluded images of the COFW data set, without explicit occlusion modeling.",
-    "abstract_zh": "",
+    "abstract_zh": "近年来人脸对齐已经得到了充分研究，然而，当人脸对齐模型应用于存在严重部分遮挡的面部图像时，性能会显著下降。本文中，我们没有通过可见性注释来训练一个遮挡感知模型，而是通过一种模型自适应方案来解决这一问题，该方案利用局部回归森林（RF）投票方法的结果。在提出的方案中，每个过度分割区域中局部RF投票的一致性被用于确定预测面部关键点位置的可靠性。后者就是我们所称的区域预测能力（RPP）。随后，我们自适应了一种整体投票方法（基于随机的级联姿态回归…",
     "abstract_source": "openalex_verified",
     "cited_by_count": 65,
     "topics": [],
@@ -16299,7 +16413,7 @@
     "pdf_url": "",
     "source_url": "https://dblp.org/rec/conf/civr/VrochidisKP10",
     "abstract_en": "This paper describes an approach to optimize query by visual example results, by combining visual features and implicit user feedback in interactive video retrieval. To this end, we propose a framework, in which video processing is performed by employing well established techniques, while implicit user feedback analysis is realized with a graph based approach that processes the user actions and navigation patterns during a search session, in order to initiate semantic relations between the video segments. To combine the visual and implicit feedback information, we train a support vector machine classifier with positive and negative examples generated from the graph structured past user interaction data. Then, the classifier reranks the results of visual search that were initially based on visual features. This framework is embedded in an interactive video search engine and evaluated by conducting a user experiment in two phases: first, we record the user actions during typical retrieval sessions and then, we evaluate the reranking of the results of visual query by example. The evaluation and the results demonstrate that the proposed approach provides an improved ranking in most of the evaluated queries.",
-    "abstract_zh": "",
+    "abstract_zh": "本文描述了一种通过视觉示例结果优化查询的方法，该方法在交互式视频检索中结合了视觉特征和隐式用户反馈。为此，我们提出了一个框架，其中视频处理采用成熟的技术进行，而隐式用户反馈分析则通过基于图的方法实现，该方法处理搜索会话中的用户操作和导航模式，以便在视频片段之间建立语义关联。为了结合视觉和隐式反馈信息，我们利用从图结构化的过去用户交互数据中生成的正负样本训练支持向量机分类器。然后，该分类器重新排序结果...",
     "abstract_source": "openalex_verified",
     "cited_by_count": 7,
     "topics": [],
@@ -16420,7 +16534,7 @@
     "pdf_url": "",
     "source_url": "https://dblp.org/rec/conf/wiamis/KoelstraP09",
     "abstract_en": "Spatio-temporal interest region detectors can be used in the analysis of video to determine sparse, informative regions as candidates for feature extraction. In this paper we compare existing detectors and introduce the new FAST-3D detector, loosely based on the FAST spatial interest region detector. We compare the invariance of detectors to rotation, scale and compression by measuring the similarity between detected interest regions in original and transformed versions of videos. We measure both the repeatability and introduce a new similarity measure based on mutual information. The FAST-3D detector is shown to be on par with the other detectors, while showing a significant increase in speed.",
-    "abstract_zh": "",
+    "abstract_zh": "时空兴趣区域检测器可以用于视频分析，以确定稀疏、有信息量的区域作为特征提取的候选区域。在本文中，我们比较了现有的检测器，并介绍了新的 FAST-3D 检测器，该检测器在一定程度上基于 FAST 空间兴趣区域检测器。我们通过测量原始视频与变换后视频中检测到的兴趣区域之间的相似性，比较了检测器对旋转、尺度和压缩的不变性。我们测量了可重复性，并引入了一种基于互信息的新相似性度量。结果显示，FAST-3D 检测器与其他检测器相当，同时在速度上有显著提高。",
     "abstract_source": "openalex_verified",
     "cited_by_count": 16,
     "topics": [],
@@ -16657,7 +16771,7 @@
     "pdf_url": "",
     "source_url": "https://dblp.org/rec/conf/iccvw/GuoP09",
     "abstract_en": "This paper presents a hierarchical approach to address the problem of 3D human body pose estimation from a single images. In order to deal with multimodality, we learn piecewise mappings from observations to human poses. We first construct a tree on the pose manifold by applying affinity propagation clustering at the different levels of the hierarchy. Support vector machines classifiers are then trained to learn traversing the tree so that new examples/ observations can be classified to the clusters associated to the leaf nodes. Multi-valued Relevance Vector Machine (RVM) regressors are trained at each of the leaf nodes, so to learn local mappings from the observation to the pose space. We propose the use of a geodesic distance during clustering and describe a method for training multi-valued RVMs. The latter alleviates the need to train a separate RVM for each of the dimensions in the pose space. We validate the proposed method using the HumanEva dataset and show promising results.",
-    "abstract_zh": "",
+    "abstract_zh": "本文提出了一种分层方法来解决从单张图像进行三维人体姿态估计的问题。为了处理多模态性，我们学习从观测到人体姿态的分段映射。我们首先通过在层次结构的不同层级上应用亲和传播聚类来构建姿态流形上的树。然后训练支持向量机分类器以学习遍历该树，以便新的样本/观测可以被分类到与叶节点关联的簇。在每个叶节点训练多值相关向量机（RVM）回归器，以学习从观测到姿态空间的局部映射。我们提出在聚类过程中使用测地距离...",
     "abstract_source": "openalex_verified",
     "cited_by_count": 8,
     "topics": [],
@@ -16716,7 +16830,7 @@
     "pdf_url": "https://research.utwente.nl/en/publications/30188368-db79-4edc-bca0-e976be0d5ae9",
     "source_url": "https://dblp.org/rec/conf/cvpr/OikonomopoulosP09",
     "abstract_en": "In this paper we address the problem of localisation and recognition of human activities in unsegmented image sequences. The main contribution of the proposed method is the use of an implicit representation of the spatiotemporal shape of the activity which relies on the spatiotemporal localization of characteristic, sparse, `visual words' and `visual verbs'. Evidence for the spatiotemporal localization of the activity are accumulated in a probabilistic spatiotemporal voting scheme. The local nature of our voting framework allows us to recover multiple activities that take place in the same scene, as well as activities in the presence of clutter and occlusions. We construct class-specific codebooks using the descriptors in the training set, where we take the spatial co-occurrences of pairs of codewords into account. The positions of the codeword pairs with respect to the object centre, as well as the frame in the training set in which they occur are subsequently stored in order to create a spatiotemporal model of codeword co-occurrences. During the testing phase, we use mean shift mode estimation in order to spatially segment the subject that performs the activities in every frame, and the Radon transform in order to extract the most probable hypotheses concerning the temporal segmentation of the activities within the continuous stream.",
-    "abstract_zh": "",
+    "abstract_zh": "在本文中，我们讨论了在未分割的图像序列中定位和识别人类活动的问题。所提出方法的主要贡献是使用活动时空形状的隐式表示，该表示依赖于特征稀疏的“视觉词”和“视觉动词”的时空定位。活动时空定位的证据通过概率时空投票机制进行累积。我们投票框架的局部性质使我们能够在同一场景中恢复多个活动，以及在杂乱和遮挡条件下的活动。我们使用训练集中描述符构建类别特定的码本，...",
     "abstract_source": "openalex_verified",
     "cited_by_count": 31,
     "topics": [
@@ -18826,7 +18940,7 @@
     "pdf_url": "",
     "source_url": "https://dblp.org/rec/conf/icip/PatrasHL02",
     "abstract_en": "This paper addresses the problem of deriving measures that express the degree of the reliability of motion vectors estimated by a block matching motion estimation method. We express the block matching motion estimation scheme in the probabilistic framework and derive the confidence measures in terms of the a-posteriori probabilities of the estimated vectors. The type of the underlying conditional probability distribution of the motion compensated intensity differences (e.g. Laplacian) is derived from the objective criterion of the block matching estimator. All parameters are estimated from data that are derived as a by-product of the motion estimation scheme. The derivation is incorporated in a multiscale scheme. Experimental results are presented for image sequences with known ground-truth motion.",
-    "abstract_zh": "",
+    "abstract_zh": "本文讨论了如何提出用于表示块匹配运动估计方法所估计运动矢量可靠性程度的度量。我们在概率框架下表达块匹配运动估计方案，并以估计矢量的后验概率表示置信度度量。运动补偿强度差的潜在条件概率分布类型（例如拉普拉斯分布）由块匹配估计器的客观准则推导出。所有参数均从作为运动估计方案副产品得到的数据中估计。该推导被纳入多尺度方案中。实验结果表明…",
     "abstract_source": "openalex_verified",
     "cited_by_count": 9,
     "topics": [],

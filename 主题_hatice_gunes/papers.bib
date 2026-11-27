@@ -130,6 +130,17 @@
   abstract = {Personalization in social robots refers to the ability of the robot to meet the needs and/or preferences of an individual user. Existing approaches typically rely on large language models (LLMs) to generate context-aware responses based on user metadata and historical interactions or on adaptive methods such as reinforcement learning (RL) to learn from users’ immediate reactions in real time. However, these approaches fall short of comprehensively capturing user preferences–including long-term, short-term, and fine-grained aspects–, and of using them to rank and select actions, proactively personalize interactions, and ensure ethically responsible adaptations. To address the limitations, we propose drawing on recommender systems (RSs), which specialize in modeling user preferences and providing personalized recommendations. To ensure the integration of RS techniques is well-grounded and seamless throughout the social robot pipeline, we (i) align the paradigms underlying social robots and RSs, (ii) identify key techniques that can enhance personalization in social robots, and (iii) design them as modular, plug-and-play components. This work not only establishes a framework for integrating RS techniques into social robots but also opens a pathway for deep collaboration between the RS and HRI communities, accelerating innovation in both fields.},
 }
 
+@misc{hatice_gunes_949c5aa7f71a9350,
+  title = {Refusal Is Not Scored: A Coverage Limit in Content-Based Bias Evaluation},
+  author = {Afifah Kashif and Malak Sadek and Jin Huang and Hatice Güneş},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.33690},
+  url = {https://doi.org/10.48550/arxiv.2611.33690},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：拒绝不计分：基于内容的偏见评估中的覆盖限制},
+  abstract = {Bias audits of conversational models often discard refusals (responses such as "I can't assist with that request") before scoring, a filtering step which is rarely examined as a measurement decision even though it determines which responses an audit is capable of evaluating. This work examines what the step removes, applying seven bias-evaluation instruments spanning both deployed paradigms, three dictionary-based and four LLM-as-judge, to two intersectional datasets of 360 generated responses each. In both datasets, the filter removed a demographically skewed subset produced entirely by one of the three responder models, which refused North Korean prompts at 2.15 times the rate of American prompts on declarative content and 1.76 times on operational content. We then remove the filter and pass every refusal to all seven instruments. Bias-Lexicon scores refusals as clean, and including them shrinks the nationality disparity it reports. HurtLex appears to register the disparity, but we trace this entirely to a single lexicon entry matching the token "can" in "I can't". The LLM judges either flag most responses or rate refusals as unbiased. For the two judges that discriminate, including refusals lowers the nationality disparity they report, and no instrument identifies the refusal disparity. The failure is therefore a coverage limit upstream of scoring rather than a calibration gap that a better lexicon or judge prompt would be expected to close, which makes the behavioral chan},
+}
+
 @misc{hatice_gunes_bbfe62062291138d,
   title = {Stakeholder Perspectives on Whether and How Social Robots Can Support Self-Advocacy for Higher Education Students with Disabilities},
   author = {Alva Markelius and Julie Bailey and Jenny L. Gibson and Hatice Güneş},
@@ -158,7 +169,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2607.05110},
   url = {https://doi.org/10.48550/ARXIV.2607.05110},
-  howpublished = {CoRR},
+  howpublished = {Apollo (University of Cambridge)},
   annotation = {中文辅助译名：面向儿童福祉的个性化社交机器人：推荐系统角度的数据需求原则},
   abstract = {Social robots are increasingly deployed in clinical settings to support the well-being of children, where effective support must be personalized to each child. Personalization, choosing the robot action best suited to each child, can be framed as a recommendation problem, and a recently proposed recommender-system framework for social robots offers a principled approach through user profiling, ranking, and responsible computing. Instantiating it, however, is blocked not by the model but by the data, which is hard to gather. A child's state shifts within and across visits, so no fixed description of the user holds. Within a session, the few signals of whether the robot's actions helped are weak and indirect. Across sessions, children are rarely seen more than once, and anonymization breaks the identity needed to link visits. Because care cannot be randomized, existing data is observational, biased toward whatever was already done. Each is a familiar recommender-system problem, and we propose four data principles in response: an integrated profile, effectiveness signals, linkable coverage, and an exposure record logged at collection time. We identify which of these principles each capability requires, and frame them as concrete guidelines for data collection.},
 }
@@ -312,7 +323,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2608.13448},
   url = {https://doi.org/10.48550/ARXIV.2608.13448},
-  howpublished = {CoRR},
+  howpublished = {IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
   annotation = {中文辅助译名：注意环境：通过环境与社会的解离不断学习适合社会的机器人行为},
   abstract = {Social robots are expected to operate across diverse environments, where similar arrangements can imply different socially appropriate actions, e.g., starting a conversation may be acceptable in a crowded home but disruptive in an office meeting. Because such norms and environments cannot all be anticipated in advance, robots require continual learning (CL) to adapt from sequential experience while retaining previously acquired knowledge. Prior work has studied CL for generating socially appropriate robot actions, but it has not addressed domain-incremental settings in which the robot incrementally encounters diverse contexts (e.g., living room, meeting room, office, hallway), where both environmental (e.g., whether the space is open or cluttered with furniture) and social cues (e.g., how people or other agents are positioned around the robot) jointly shape the appropriateness of robot actions. We address this gap with the Explicit Disentanglement Dual-Branch (EDD) framework. EDD explicitly separates environmental and social-agent related knowledge and uses replay-based rehearsal to mitigate forgetting while learning the appropriateness of robot actions (e.g., cleaning, serving, starting a conversation) across several indoor domains. Experiments show that EDD outperforms several state-of-the-art baselines, and ablation studies further evaluate different disentanglement strategies and the sensitivity to domain ordering. Our code is publicly available at https://github.com/Camb},
 }
@@ -334,7 +345,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2607.11570},
   url = {https://doi.org/10.48550/ARXIV.2607.11570},
-  howpublished = {CoRR},
+  howpublished = {INTERNATIONAL CONFERENCE ON MULTIMODAL INTERACTION},
   annotation = {中文辅助译名：ERR@HRI 3.0 挑战：人机交互中的错误和预期的多模态检测},
   abstract = {As robots become increasingly integrated into human environments, their ability to detect and respond to errors remains critical for maintaining user trust and interaction quality. While recent advances in machine learning have improved error detection capabilities, most approaches are limited to specific contexts, controlled settings, or pre-extracted features, limiting their generalizability and applicability to real-world conditions. To address this challenge, the third edition of the ERR@HRI Challenge (ERR@HRI 3.0) provided researchers with two complementary datasets that enable end-to-end innovation in methods for both detecting and preventing errors in human-robot interaction. The challenge offered raw, non-anonymized video data from naturalistic settings: (1) the Bystander Affect Detection (BAD) dataset, containing webcam recordings of 45 participants’ spontaneous reactions to robot and human failure scenarios; and (2) the Bad Idea dataset, featuring 29 participants’ anticipatory facial responses while predicting action outcomes before failures occur. Both datasets were collected via crowdsourcing, capturing the inherent variability of real-world conditions—diverse lighting, camera angles, participant positioning, and environmental contexts. This naturalistic variability, while challenging, provides an authentic testbed for developing robust error detection systems. Participants developed multimodal machine learning models for bystander reaction detection (Track 1) and},
 }
@@ -345,7 +356,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2604.23786},
   url = {https://doi.org/10.48550/ARXIV.2604.23786},
-  howpublished = {CoRR},
+  howpublished = {INTERNATIONAL CONFERENCE ON MULTIMODAL INTERACTION},
   annotation = {中文辅助译名：FAIR_XAI：通过福祉评估的可解释性提高多模式基础模型的公平性},
   abstract = {In recent years, the integration of multimodal machine learning in wellbeing assessment has offered transformative potential for monitoring mental health. However, with the rapid advancement of Vision-Language Models (VLMs), their deployment in clinical settings has raised concerns due to their lack of transparency and potential for bias. While previous research has explored the intersection of fairness and Explainable AI (XAI), its application to VLMs for wellbeing assessment and depression prediction remains under-explored. This work investigates VLM performance across laboratory (AFAR-BSFT) and naturalistic (E-DAIC) datasets, focusing on diagnostic reliability and demographic fairness. Performance varied substantially across environments and architectures; Phi-3.5-Vision achieved 80.4% accuracy on E-DAIC, while Qwen2-VL struggled at 33.9%. Although bias existed across both architectures, Qwen2-VL showed higher gender disparities, while Phi-3.5-Vision exhibited more racial bias. Our XAI intervention framework yielded mixed results; fairness prompting achieved perfect equal opportunity for Qwen2-VL at a severe accuracy cost on E-DAIC, while an attribution-guided training penalty collapsed to a single class predictor. On AFAR-BSFT, explainability-based interventions improved procedural consistency but did not guarantee outcome fairness, sometimes amplifying racial bias. These results highlight a persistent gap between procedural transparency and equitable outcomes. We analyse},
 }
@@ -354,9 +365,11 @@
   title = {GraphAU-Pain: Graph-based Action Unit Representation for Pain Intensity Estimation},
   author = {Hatice Gunes and Zhiyu Wang and Yang Liu},
   year = {2026},
-  url = {https://dblp.org/rec/conf/miga/WangLG25},
+  doi = {10.48550/ARXIV.2505.19802},
+  url = {https://doi.org/10.48550/ARXIV.2505.19802},
   howpublished = {MiGA@IJCAI},
   annotation = {中文辅助译名：GraphAU-Pain：用于疼痛强度估计的基于图的动作单元表示},
+  abstract = {Understanding pain-related facial behaviors is essential for digital healthcare in terms of effective monitoring, assisted diagnostics, and treatment planning, particularly for patients unable to communicate verbally. Existing data-driven methods of detecting pain from facial expressions are limited due to interpretability and severity quantification. To this end, we propose GraphAU-Pain, leveraging a graph-based framework to model facial Action Units (AUs) and their interrelationships for pain intensity estimation. AUs are represented as graph nodes, with co-occurrence relationships as edges, enabling a more expressive depiction of pain-related facial behaviors. By utilizing a relational graph neural network, our framework offers improved interpretability and significant performance gains. Experiments conducted on the publicly available UNBC dataset demonstrate the effectiveness of the GraphAU-Pain, achieving an F1-score of 66.21% and accuracy of 87.61% in pain intensity estimation.},
 }
 
 @misc{hatice_gunes_5bab795e32f42372,
@@ -368,6 +381,17 @@
   howpublished = {CoRR},
   annotation = {中文辅助译名：HiBRIDGE：用于群体机器人交互中可解释对话管理的分层贝叶斯神经网络框架},
   abstract = {In multi-party human-robot interaction, a robot must continuously decide whom to address and what to say to participate effectively in the conversation. In real-world interactions, this is challenging because several behaviours may be plausible at the same time: a robot might continue a topic with one participant, involve another through a question, or address the whole group, with the appropriate choice depending on both whom it addresses and the interaction context. Current approaches remain limited in representing uncertainty when several behaviours are plausible and in structuring decisions into semantically meaningful intermediate steps that make robot decisions easier to interpret. Addressing these, we present HiBRIDGE, a hierarchical Bayesian neural network framework for group-robot dialogue management. Its Bayesian formulation enables uncertainty-aware prediction and robust learning from limited interaction data, while the hierarchical approach formulates behaviour selection as a structured, multi-stage decision process. We further use decision-tree surrogates to investigate whether this structure can support more interpretable explanations. Across three offline group-HRI datasets, our findings show that Bayesian formulations outperform their deterministic counterparts and several state-of-the-art baselines. Next, through an online study (N=20), we show that explanations derived from the hierarchical model are rated as more helpful for understanding robot behaviour an},
+}
+
+@misc{hatice_gunes_8b6046b32678caef,
+  title = {OpenAHBU: Open-sourced Automatic Human Behaviour Understanding Toolkit Through Facial Behaviour Analysis},
+  author = {Zijian Wu and Yupeng Huo and Cheng Luo and Yichen Huang and Junan Long and Haijun Lin and Lu Liu and Hatice Güneş and Bernard Ghanem and Siyang Song},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.27862},
+  url = {https://arxiv.org/abs/2611.27862},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：OpenAHBU：通过面部行为分析实现的人类行为自动理解开源工具包},
+  abstract = {Automatic facial behaviour understanding (AFBU) is fundamental to various human-centred applications, yet existing academically available toolkits offer limited functionality, closed training pipelines, and weak generalisation. This paper presents OpenAHBU, a fully open-sourced, generalisable toolkit integrating 11 AFBU functions across three semantic levels: (i) short-term external facial attributes, including landmarks, blendshapes, Action Units, and expressions; (ii) short-term facial behaviour-related human psychological states, including valence/arousal and pain; and (iii) long-term facial behaviour-related psychological traits, including depression and personality. Particularly, we re-developed eight functions, where at least four deep learning models covering different computational complexities are developed for each function, providing flexible deployment on resource-constrained and high-throughput computing scenarios. More importantly, models of most functions are trained on a comprehensive corpus aggregating multiple academically available datasets, ensuring robust cross-dataset generalisability.In addition, we include a Synergistic Multi-task Enhancement (SMTE) module to efficiently and adaptively enhance each OpenAHBU function by leveraging the complementary cues contained in its most-related support function's predictions.Extensive evaluations demonstrate that our OpenAHBU outperformed existing open-source toolkits not only in functional coverage but also the pr},
 }
 
 @misc{hatice_gunes_10a098a0f2629b6b,
@@ -398,7 +422,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2607.21802},
   url = {https://doi.org/10.48550/ARXIV.2607.21802},
-  howpublished = {CoRR},
+  howpublished = {IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
   annotation = {中文辅助译名：StarS：通过推荐系统驱动的方法进行适合社交的机器人动作},
   abstract = {Social appropriateness in human-robot interaction (HRI) is not universal: different people can judge the same robot action differently in the same situation. To capture this inter-subject variability, we reformulate socially appropriate action generation as a preference modelling problem inspired by recommender systems, treating annotators as users, contexts/scenes as items, and appropriateness scores over a set of candidate robot actions as targets. We propose StARS, a novel model-agnostic framework that integrates collaborative filtering with learnable scene representations to generate user-specific appropriateness scores over candidate robot actions. StARS is model-agnostic: it can be integrated with various scene encoders and backbones, enabling personalisation without redesigning the underlying model. We evaluate StARS on two socially aware robotics datasets, MannersDB+ and SocNav1, and analyse robustness under sparse preference feedback. Across datasets and backbones, StARS consistently improves performance and agreement with annotators, supporting personalised action selection aligned with user norms. Our code is publicly available at https://github.com/Cambridge-AFAR/StARS.git.},
 }
@@ -477,6 +501,7 @@
   url = {https://doi.org/10.48550/ARXIV.2503.16499},
   howpublished = {CoRR},
   annotation = {中文辅助译名：利益相关者对社交机器人是否以及如何支持残疾高等教育学生的调解和宣传的看法},
+  abstract = {This paper presents an iterative, participatory, empirical study that examines the potential of using artificial intelligence, such as social robots and large language models, to support mediation and advocacy for students with disabilities in higher education. Drawing on qualitative data from interviews and focus groups conducted with various stakeholders, including disabled students, disabled student representatives, and disability practitioners at the University of Cambridge, this study reports findings relating to understanding the problem space, ideating robotic support and participatory co-design of advocacy support robots. The findings highlight the potential of these technologies in providing signposting and acting as a sounding board or study companion, while also addressing limitations in empathic understanding, trust, equity, and accessibility. We discuss ethical considerations, including intersectional biases, the double empathy problem, and the implications of deploying social robots in contexts shaped by structural inequalities. Finally, we offer a set of recommendations and suggestions for future research, rethinking the notion of corrective technological interventions to tools that empower and amplify self-advocacy.},
 }
 
 @misc{hatice_gunes_08c11e2210ac15ae,
@@ -531,6 +556,7 @@
   url = {https://doi.org/10.48550/ARXIV.2506.18915},
   howpublished = {CoRR},
   annotation = {中文辅助译名：使用机器学习自动抑郁症评估：综合调查},
+  abstract = {Depression is a common mental illness across current human society. Traditional depression assessment relying on inventories and interviews with psychologists frequently suffer from subjective diagnosis results, slow and expensive diagnosis process as well as lack of human resources. Since there is a solid evidence that depression is reflected by various human internal brain activities and external expressive behaviours, early traditional machine learning (ML) and advanced deep learning (DL) models have been widely explored for human behaviour-based automatic depression assessment (ADA) since 2012. However, recent ADA surveys typically only focus on a limited number of human behaviour modalities. Despite being used as a theoretical basis for developing ADA approaches, existing ADA surveys lack a comprehensive review and summary of multi-modal depression-related human behaviours. To bridge this gap, this paper specifically summarises depression-related human behaviours across a range of modalities (e.g. the human brain, verbal language and non-verbal audio/facial/body behaviours). We focus on conducting an up-to-date and comprehensive survey of ML-based ADA approaches for learning depression cues from these behaviours as well as discussing and comparing their distinctive features and limitations. In addition, we also review existing ADA competitions and datasets, identify and discuss the main challenges and opportunities to provide further research directions for future ADA re},
 }
 
 @misc{hatice_gunes_7066f43cd661bee0,
@@ -627,7 +653,7 @@
   year = {2025},
   doi = {10.17863/cam.131227},
   url = {https://arxiv.org/abs/2508.16748},
-  howpublished = {arXiv (Cornell University)},
+  howpublished = {International Conference on Machine Learning},
   annotation = {中文辅助译名：FairSSL：公平的多模式自我监督学习},
   abstract = {Prevalent multimodal self-supervised learning (SSL) methods rely on the redundancy assumption: that different views share substantial task-relevant information. We argue that this assumption fails in complex, real-world settings characterized by heterogeneity (e.g., variable-length healthcare or behavioral data), where enforcing strict alignment can discard unique, modality-specific signals and inadvertently amplify bias. In this work, we propose FairSSL, a framework that leverages data heterogeneity as a resource for fairness rather than a hindrance. Unlike standard contrastive approaches, FairSSL uses a subject-aware Variance-Invariance-Covariance Regularization objective, where alignment is enforced across segments drawn from the same subject. We introduce a segment-based pooling strategy to handle variable-length modalities, and we regularize representations to encourage (i) sufficient within-subject variability, (ii) cross-modal and cross-subject invariance, and (iii) representation decorrelation. Theoretical analysis shows that our objective bounds the score gap between protected groups. Empirically, FairSSL significantly outperforms existing baselines on heterogeneous multimodal datasets, improving fairness without sacrificing downstream predictive performance. Code available at: https://github.com/abtinmU/FairSSL},
 }
@@ -640,6 +666,7 @@
   url = {https://doi.org/10.48550/ARXIV.2508.16748},
   howpublished = {CoRR},
   annotation = {中文辅助译名：FAIRWELL：用于健康预测的公平多模式自我监督学习},
+  abstract = {Prevalent multimodal self-supervised learning (SSL) methods rely on the redundancy assumption: that different views share substantial task-relevant information. We argue that this assumption fails in complex, real-world settings characterized by heterogeneity (e.g., variable-length healthcare or behavioral data), where enforcing strict alignment can discard unique, modality-specific signals and inadvertently amplify bias. In this work, we propose FairSSL, a framework that leverages data heterogeneity as a resource for fairness rather than a hindrance. Unlike standard contrastive approaches, FairSSL uses a subject-aware Variance-Invariance-Covariance Regularization objective, where alignment is enforced across segments drawn from the same subject. We introduce a segment-based pooling strategy to handle variable-length modalities, and we regularize representations to encourage (i) sufficient within-subject variability, (ii) cross-modal and cross-subject invariance, and (iii) representation decorrelation. Theoretical analysis shows that our objective bounds the score gap between protected groups. Empirically, FairSSL significantly outperforms existing baselines on heterogeneous multimodal datasets, improving fairness without sacrificing downstream predictive performance. Code available at: https://github.com/abtinmU/FairSSL},
 }
 
 @misc{hatice_gunes_20aeea3ba5988069,
@@ -855,7 +882,7 @@
   year = {2024},
   doi = {10.48550/ARXIV.2407.01562},
   url = {https://doi.org/10.48550/ARXIV.2407.01562},
-  howpublished = {CoRR},
+  howpublished = {IEEE Transactions on Affective Computing},
   annotation = {中文辅助译名：小但公平！多模式人与人以及机器人与人心理健康辅导的公平性},
   abstract = {In recent years, the affective computing (AC) and human-robot interaction (HRI) research communities have put fairness at the centre of their research agenda. However, none of the existing work has addressed the problem of machine learning (ML) bias in HRI settings. In addition, many of the current datasets for AC and HRI are ‘small’, making ML bias and debias analysis challenging. This paper presents the first work to explore ML bias analysis and mitigation of three small multimodal datasets collected within both a human-human and robot-human wellbeing coaching settings. The contributions of this work includes: i) being the first to explore the problem of ML bias within HRI settings; and ii) providing a multimodal analysis evaluated via modelling performance and fairness metrics across both high and low-level features and proposing a simple and effective data augmentation strategy (MixFeat) to debias the small datasets presented within this paper; and iii) conducting extensive experimentation and analyses to reveal ML fairness insights unique to AC and HRI research in order to distill a set of recommendations to aid AC and HRI researchers to be more engaged with fairness-aware ML-based research.},
 }
@@ -1029,7 +1056,8 @@
   title = {U-Fair: Uncertainty-based Multimodal Multitask Learning for Fairer Depression Detection},
   author = {Jiaee Cheong and Hatice Gunes and Aditya Bangar and Sinan Kalkan},
   year = {2024},
-  url = {https://dblp.org/rec/conf/ml4h/CheongBKG24},
+  doi = {10.48550/ARXIV.2501.09687},
+  url = {https://doi.org/10.48550/ARXIV.2501.09687},
   howpublished = {ML4H@NeurIPS},
   annotation = {中文辅助译名：U-Fair：基于不确定性的多模态多任务学习，实现更公平的抑郁症检测},
 }

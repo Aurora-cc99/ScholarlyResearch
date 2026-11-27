@@ -17,6 +17,7 @@
   url = {https://doi.org/10.48550/ARXIV.2605.24344},
   howpublished = {CoRR},
   annotation = {中文辅助译名：辩论中辨是非：中国有害表情包的归因分析},
+  abstract = {Research on harmful meme detection has garnered significant attention, resulting in the development of numerous datasets and methods. However, progress in detecting Chinese harmful memes lags considerably, primarily due to two challenges: first, accurately assessing a meme's harmfulness depends heavily on understanding deep cultural context; second, many memes are semantically ambiguous, making harmfulness highly subjective. To address these issues, we focus on the interpretable detection of Chinese harmful memes by constructing the first Chinese harmful meme explanation dataset, Ex-ToxiCN-MM. This dataset offers opposing interpretations, categorized as "harmful" and "non-harmful", for each meme, aiming to rigorously evaluate a model's ability to discern and comprehend ambiguous, culturally grounded content. We built a specialized knowledge base of Chinese cultural concepts and offensive vocabulary to supply models with essential prior knowledge (C-HarmKB). To address the ambiguity and lack of background knowledge in meme attribution, we have developed a comprehensive attribution analysis framework, RIKE, which includes an Attribution Knowledge Enhancement module (AKE) and a Relative Intent Reasoning module (RIR). Extensive quantitative and qualitative experiments demonstrate that our method outperforms mainstream baseline models across multiple metrics in the task of attributing harmful memes in Chinese. The code, Ex-ToxiCN-MM dataset, and Chinese Harmful Semantic Knowledge },
 }
 
 @misc{hongfei_lin_b7389ed754ca4e17,
@@ -27,6 +28,7 @@
   url = {https://doi.org/10.48550/ARXIV.2601.19198},
   howpublished = {CoRR},
   annotation = {中文辅助译名：传播相似性，减轻不确定性：多模态推荐的相似性传播增强不确定性},
+  abstract = {Multimodal Recommendation (MMR) systems are crucial for modern platforms but are often hampered by inherent noise and uncertainty in modal features, such as blurry images, diverse visual appearances, or ambiguous text. Existing methods often overlook this modality-specific uncertainty, leading to ineffective feature fusion. Furthermore, they fail to leverage rich similarity patterns among users and items to refine representations and their corresponding uncertainty estimates. To address these challenges, we propose a novel framework, Similarity Propagation-enhanced Uncertainty for Multimodal Recommendation (SPUMR). SPUMR explicitly models and mitigates uncertainty by first constructing the Modality Similarity Graph and the Collaborative Similarity Graph to refine representations from both content and behavioral perspectives. The Uncertainty-aware Preference Aggregation module then adaptively fuses the refined multimodal features, assigning greater weight to more reliable modalities. Extensive experiments on three benchmark datasets demonstrate that SPUMR achieves significant improvements over existing leading methods.},
 }
 
 @misc{hongfei_lin_5fb46665d1bf695d,
@@ -48,6 +50,7 @@
   url = {https://doi.org/10.48550/ARXIV.2608.22230},
   howpublished = {CoRR},
   annotation = {中文辅助译名：粉饰仇恨、抹黑无害内容：对大语言模型审核的注释者式反驳攻击},
+  abstract = {Large language models (LLMs) are increasingly used for hate speech moderation, often within human--AI workflows in which reviewers provide feedback before a final decision. Such feedback introduces two manipulation directions: whitewashing hateful content as normal and smearing normal content as hateful. This study examines the susceptibility of initially correct model judgments to annotator-style rebuttals and analyzes whether attack effectiveness differs across manipulation directions. We introduce a rejudge protocol that extends direct contradiction with decision-boundary perturbations and adversarial rationales. Experiments with multiple LLMs on two hate speech datasets show that annotator-style rebuttals substantially degrade moderation performance, with stronger effects in multi-turn settings. The results further reveal stable, model-specific asymmetries between whitewashing and smearing across attack configurations, indicating distinct directional vulnerability patterns. Explicit reasoning prompts and defensive instructions reduce these effects but do not eliminate them. These findings highlight the need for direction-aware safeguards and dedicated feedback-robustness evaluation in human--AI moderation workflows.},
 }
 
 @misc{hongfei_lin_1c619cbc18b8b128,
@@ -128,9 +131,20 @@
   year = {2026},
   doi = {10.48550/ARXIV.2601.10307},
   url = {https://doi.org/10.48550/ARXIV.2601.10307},
-  howpublished = {CoRR},
+  howpublished = {Conference on Empirical Methods in Natural Language Processing (EMNLP)},
   annotation = {中文辅助译名：直截了当：大语言模型有内在的道德道路吗？},
   abstract = {Enhancing the moral alignment of Large Language Models (LLMs) is a critical challenge, yet current techniques like RLHF often function as superficial behavioral guardrails, leaving the model's internal moral representations untouched and susceptible to complex jailbreaks.In this paper, we propose a shift from behavioral intervention to latent space steering by leveraging Moral Foundations Theory (MFT).To ensure these internal representations capture moral concepts shared across different languages rather than superficial linguistic patterns, we first conduct a cross-lingual linear probing analysis, validating a shared yet culturally nuanced moral subspace between Chinese and English.Establishing this robust semantic foundation allows us to extract steerable Moral Vectors with high causal efficacy at both internal and behavioral levels.Finally, we introduce Adaptive Moral Fusion (AMF), a dynamic inference-time intervention that balances the safety-helpfulness trade-off.Empirical results demonstrate that AMF serves as a targeted intrinsic defense, significantly reducing jailbreak success rates on HarmBench while minimizing incorrect refusals on XSTest compared to standard baselines.},
+}
+
+@misc{hongfei_lin_7a66374d4d1b4452,
+  title = {Intergroup Harm Modeling in Chinese Hate Speech: Mechanism-Based Resources, Coded Structure Analysis, and a Micro-to-Macro Framework},
+  author = {Zewen Bai and Shengdi Yin and Junyu Lu and Changrong Min and Yuanyuan Sun and Liang Yang and Hongfei Lin},
+  year = {2026},
+  doi = {10.1109/taslpro.2026.3757101},
+  url = {https://doi.org/10.1109/taslpro.2026.3757101},
+  howpublished = {IEEE Transactions on Audio Speech and Language Processing},
+  annotation = {中文辅助译名：中文仇恨言论中的群体间伤害建模：基于机制的资源、编码结构分析与微观到宏观框架},
+  abstract = {Existing hate speech detection methods predominantly focus on surface-level classification, often overlooking the underlying mechanisms through which language enacts intergroup harm. In this work, we frame hate speech as a problem of intergroup harm modeling, and propose a multi-granular framework tailored to Chinese contexts. Specifically: (i) At the macro level, we build CHIM, a mechanism-based dataset containing 9,533 span-level Target-Argument pairs from 8,029 posts, enabling analysis of key harm strategies such as dehumanization and stereotyping; (ii) At the micro level, we label 3,083 coded hate term instances, including phono-graphemic and semantic types, to assess how large language models detect implicit aggression; (iii) We propose a Micro-to-Macro (M2M) framework combining lexical and mechanism-level modeling, improving in-domain and cross-domain generalization. By modeling how harm is linguistically enacted rather than simply labeling toxicity, this work contributes to the computing and information science community by advancing language-based harm detection, knowledge representation, and social media content analysis.},
 }
 
 @misc{hongfei_lin_30d215b0ae2c3e9a,
@@ -141,6 +155,7 @@
   url = {https://doi.org/10.1016/J.PATCOG.2025.111924},
   howpublished = {Pattern Recognit.},
   annotation = {中文辅助译名：重新思考基于会话的推荐中的对比学习},
+  abstract = {Session-based recommendation aims to predict intents of anonymous users based on limited behaviors. With the ability in alleviating data sparsity, contrastive learning is prevailing in the task. However, we spot that existing contrastive learning based methods still suffer from three obstacles: (1) they overlook item-level sparsity and primarily focus on session-level sparsity; (2) they typically augment sessions using item IDs like crop, mask and reorder, failing to ensure the semantic consistency of augmented views; (3) they treat all positive-negative signals equally, without considering their varying utility. To this end, we propose a novel multi-modal adaptive contrastive learning framework called MACL for session-based recommendation. In MACL, a multi-modal augmentation is devised to generate semantically consistent views at both item and session levels by leveraging item multi-modal features. Besides, we present an adaptive contrastive loss that distinguishes varying contributions of positive-negative signals to improve self-supervised learning. Extensive experiments on three real-world datasets demonstrate the superiority of MACL over state-of-the-art methods.},
 }
 
 @misc{hongfei_lin_61fe1b42ac00a57d,
@@ -204,6 +219,17 @@
   howpublished = {ACL (Findings)},
   annotation = {中文辅助译名：GLA：为化学理解奠定分子层次结构中的大型语言模型},
   abstract = {Conventional Euclidean geometries lead to structural distortion and entangle core pharmacophoric identities with peripheral groups.Existing molecule-language models, relying on linear or uniform encodings, often obscure the hierarchical organization of chemical semantics.To address this, we propose Geometric-Language Alignment (GLA), a framework integrating intrinsic molecular topology into large language models.GLA employs a mixedcurvature encoder that adaptively learns geometric representations through a gating mechanism.These representations are aligned with text via a dual-view contrastive objective and injected into a frozen language model.Experiments on cross-modal retrieval, captioning, and property prediction benchmarks show GLA consistently improves performance over baselines, suggesting that modeling geometric heterogeneity enhances the grounding between molecular structure and chemical language.},
+}
+
+@misc{liang_yang_dlut_d143c2fe2c78df9e,
+  title = {KALDE: A Knowledge-Aligned Legal Dual-Enhancement Framework for Judgment Prediction},
+  author = {C. He and Liang Yang and Zewen Bai and Yaqing Hou and Qiang Zhang},
+  year = {2026},
+  doi = {10.1109/taslpro.2026.3757111},
+  url = {https://doi.org/10.1109/taslpro.2026.3757111},
+  howpublished = {IEEE Transactions on Audio Speech and Language Processing},
+  annotation = {中文辅助译名：KALDE：用于判决预测的知识对齐法律双重增强框架},
+  abstract = {Legal Judgment Prediction (LJP) is a pivotal task in legal artificial intelligence for automatically predicting law articles, charges, and terms of penalty. However, legal documents are inherently lengthy with sparsely distributed key elements. Existing methods that compress entire texts into single vectors inevitably dilute discriminative features, impairing the fine-grained legal logic essential for accurate judgments. To address this, we propose KALDE, a Knowledge-Aligned Legal Dual-Enhancement framework. Specifically, KALDE adopts an end-to-end fine-tuned Lawformer encoder to focus on legally discriminative content for downstream tasks. Subsequently, a Graph-based Dual Enhancement (GDE) module jointly models similar case correlations and structural feature roles in decisions, effectively mitigating semantic dilution and enhancing representations with structural awareness. Finally, serving as a semantic calibrator, the Knowledge-Guided Representation Alignment (KGRA) explicitly aligns structurally enhanced representations with legal knowledge. By mining intrinsic text-label correlations, KGRA alleviates the semantic insufficiency of discrete labels, providing stronger decision grounding. Extensive experiments on two benchmark datasets demonstrate that KALDE achieves competitive performance across all three subtasks, validating its effectiveness and interpretability in LJP.},
 }
 
 @misc{hongfei_lin_227d050ed2478f47,
@@ -278,6 +304,7 @@
   url = {https://doi.org/10.1007/978-981-95-5761-5_29},
   howpublished = {PRCV (12)},
   annotation = {中文辅助译名：VisualQuest：MLLM 中抽象视觉推理的基准},
+  abstract = {We introduce VisualQuest, a novel dataset designed to rigorously evaluate multimodal large language models (MLLMs) on abstract visual reasoning tasks that require the integration of symbolic, cultural, and linguistic knowledge. Unlike existing benchmarks that focus on direct image captioning or classification of realistic images, VisualQuest comprises 3,551 non-photographic, stylized images spanning four categories: Public Figures, Popular Culture, Linguistic Expressions, and Literary Works. Each image is paired with targeted questions to probe complex reasoning. We benchmark ten state-of-the-art MLLMs and find that only Gemini-2.5-flash and GPT-4o achieve strong overall performance, while 3.7 percent of the images remain unrecognized by any model, underscoring persistent challenges in multimodal understanding. Fine-grained analysis shows that Gemini excels at recognizing stylized public figures, whereas GPT-4o leads in linguistic reasoning tasks such as visual puns and emoji combinations. VisualQuest provides a comprehensive and challenging resource for advancing research in abstract visual reasoning and highlights key areas for future model improvement. The dataset is available at https://github.com/xkt88/VISUALQUEST.},
 }
 
 @misc{hongfei_lin_2787d1f7751369b6,
@@ -288,6 +315,7 @@
   url = {https://doi.org/10.1007/978-981-97-9440-9_18},
   howpublished = {NLPCC (4)},
   annotation = {中文辅助译名：不要点击诱饵：通过跨领域对比学习进行标题去偏见新闻推荐},
+  abstract = {News recommendation emerges as a primary means for users to access content of interest from the vast amount of news. The title clickbait extensively exists in news domain and increases the difficulty for news recommendation to offer satisfactory services for users. Fortunately, we find that news abstract, as a critical field of news, aligns cohesively with the news authenticity. To this end, we propose a Title Debiasing News Recommendation with Cross-field Contrastive learning (TDNR-C2) to overcome the title bias by incorporating news abstract. Specifically, a multi-field knowledge extraction module is devised to extract multi-view knowledge about news from various fields. Afterwards, we present a cross-field contrastive learning module to conduct bias removal via contrasting learned knowledge from title and abstract fileds. Experimental results on a real-world dataset demonstrate the superiority of the proposed TDNR-C2 over existing state-of-the-art methods. Further analysis also indicates the significance of news abstract for title debiasing.},
 }
 
 @misc{hongfei_lin_c8229872f812e379,
@@ -307,7 +335,7 @@
   url = {https://doi.org/10.18653/V1/2025.NAACL-LONG.385},
   howpublished = {NAACL (Long Papers)},
   annotation = {中文辅助译名：共性与个性！将幽默共性与说话者个性相结合以进行幽默识别},
-  abstract = {Haohao Zhu, Junyu Lu, Zeyuan Zeng, Zewen Bai, Xiaokun Zhang, Liang Yang, Hongfei Lin. Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers). 2025.},
+  abstract = {Humor recognition aims to identify whether a specific speaker’s text is humorous. Current methods for humor recognition mainly suffer from two limitations: (1) they solely focus on one aspect of humor commonalities, ignoring the multifaceted nature of humor; and (2) they typically overlook the critical role of speaker individuality, which is essential for a comprehensive understanding of humor expressions. To bridge these gaps, we introduce the Commonality and Individuality Incorporated Network for Humor Recognition (CIHR), a novel model designed to enhance humor recognition by integrating multifaceted humor commonalities with the distinctive individuality of speakers. The CIHR features a Humor Commonality Analysis module that explores various perspectives of multifaceted humor commonality within user texts, and a Speaker Individuality Extraction module that captures both static and dynamic aspects of a speaker’s profile to accurately model their distinctive individuality. Additionally, Static and Dynamic Fusion modules are introduced to effectively incorporate the humor commonality with speaker’s individuality in the humor recognition process. Extensive experiments demonstrate the effectiveness of CIHR, underscoring the importance of concurrently addressing both multifaceted humor commonality and distinctive speaker individuality in humor recognition.},
 }
 
 @misc{hongfei_lin_01ec85e387b5bd20,
@@ -339,6 +367,7 @@
   url = {https://doi.org/10.1007/978-981-97-9440-9_28},
   howpublished = {NLPCC (4)},
   annotation = {中文辅助译名：集成多视图分析：用于文本个性检测的多视图混合专家},
+  abstract = {Textual personality detection aims to identify personality traits by analyzing user-generated content. To achieve this effectively, it is essential to thoroughly examine user-generated content from various perspectives. However, previous studies have struggled with automatically extracting and effectively integrating information from multiple perspectives, thereby limiting their performance on personality detection. To address these challenges, we propose the Multi-view Mixture-of-Experts Model for Textual Personality Detection (MvP). MvP introduces a Multi-view Mixture-of-Experts (MoE) network to automatically analyze user posts from various perspectives. Additionally, it employs User Consistency Regularization to mitigate conflicts among different perspectives and learn a multi-view generic user representation. The model's training is optimized via a multi-task joint learning strategy that balances supervised personality detection with self-supervised user consistency constraints. Experimental results on two widely-used personality detection datasets demonstrate the effectiveness of the MvP model and the benefits of automatically analyzing user posts from diverse perspectives for textual personality detection.},
 }
 
 @misc{hongfei_lin_1ac7440783bdc261,
@@ -349,6 +378,7 @@
   url = {https://doi.org/10.48550/ARXIV.2502.06207},
   howpublished = {CoRR},
   annotation = {中文辅助译名：揭示大型语言模型检测带有注释不一致的攻击性语言的能力},
+  abstract = {Large Language Models (LLMs) have become essential for offensive language detection, yet their ability to handle annotation disagreement remains underexplored. Disagreement samples, which arise from subjective interpretations, pose a unique challenge due to their ambiguous nature. Understanding how LLMs process these cases, particularly their confidence levels, can offer insight into their alignment with human annotators. This study systematically evaluates the performance of multiple LLMs in detecting offensive language at varying levels of annotation agreement. We analyze binary classification accuracy, examine the relationship between model confidence and human disagreement, and explore how disagreement samples influence model decision-making during few-shot learning and instruction fine-tuning. Our findings reveal that LLMs struggle with low-agreement samples, often exhibiting overconfidence in these ambiguous cases. However, utilizing disagreement samples in training improves both detection accuracy and model alignment with human judgment. These insights provide a foundation for enhancing LLM-based offensive language detection in real-world moderation tasks.},
 }
 
 @misc{hongfei_lin_e79d51018bd511fa,
@@ -422,6 +452,7 @@
   url = {https://doi.org/10.48550/ARXIV.2507.11292},
   howpublished = {CoRR},
   annotation = {中文辅助译名：细粒度中文仇恨言论理解：跨度资源、编码术语词典和增强检测框架},
+  abstract = {The proliferation of hate speech has inflicted significant societal harm, with its intensity and directionality closely tied to specific targets and arguments. In recent years, numerous machine learning-based methods have been developed to detect hateful comments on online platforms automatically. However, research on Chinese hate speech detection lags behind, and interpretability studies face two major challenges: first, the scarcity of span-level fine-grained annotated datasets limits models' deep semantic understanding of hate speech; second, insufficient research on identifying and interpreting coded hate speech restricts model explainability in complex real-world scenarios. To address these, we make the following contributions: (1) We introduce the Span-level Target-Aware Toxicity Extraction dataset (STATE ToxiCN), the first span-level Chinese hate speech dataset, and evaluate the hate semantic understanding of existing models using it. (2) We conduct the first comprehensive study on Chinese coded hate terms, LLMs' ability to interpret hate semantics. (3) We propose a method to integrate an annotated lexicon into models, significantly enhancing hate speech detection performance. Our work provides valuable resources and insights to advance the interpretability of Chinese hate speech detection research.},
 }
 
 @misc{hongfei_lin_43e399ca44511169,
@@ -563,6 +594,7 @@
   url = {https://doi.org/10.48550/ARXIV.2503.19936},
   howpublished = {CoRR},
   annotation = {中文辅助译名：VisualQuest：用于评估大语言模型视觉识别的多样化图像数据集},
+  abstract = {We introduce VisualQuest, a novel dataset designed to rigorously evaluate multimodal large language models (MLLMs) on abstract visual reasoning tasks that require the integration of symbolic, cultural, and linguistic knowledge. Unlike existing benchmarks that focus on direct image captioning or classification of realistic images, VisualQuest comprises 3,551 non-photographic, stylized images spanning four categories: Public Figures, Popular Culture, Linguistic Expressions, and Literary Works. Each image is paired with targeted questions to probe complex reasoning. We benchmark ten state-of-the-art MLLMs and find that only Gemini-2.5-flash and GPT-4o achieve strong overall performance, while 3.7 percent of the images remain unrecognized by any model, underscoring persistent challenges in multimodal understanding. Fine-grained analysis shows that Gemini excels at recognizing stylized public figures, whereas GPT-4o leads in linguistic reasoning tasks such as visual puns and emoji combinations. VisualQuest provides a comprehensive and challenging resource for advancing research in abstract visual reasoning and highlights key areas for future model improvement. The dataset is available at https://github.com/xkt88/VISUALQUEST.},
 }
 
 @misc{hongfei_lin_3f90fb1492d69f8a,
@@ -722,7 +754,7 @@
   year = {2024},
   doi = {10.48550/ARXIV.2404.15067},
   url = {https://doi.org/10.48550/ARXIV.2404.15067},
-  howpublished = {CoRR},
+  howpublished = {IEEE Transactions on Audio Speech and Language Processing},
   annotation = {中文辅助译名：增强社交媒体的文本个性检测：整合长期和短期视角},
   abstract = {Textual personality detection aims to identify personality characteristics by analyzing user-generated content on social media platforms. Extensive psychological literature high lights that personality encompasses both long-term stable traits and short-term dynamic states. However, existing studies often concentrate only on either long-term or short-term personality representations, neglecting the integration of both aspects. This limitation hinders a comprehensive understanding of individuals' personalities, as both stable traits and dynamic states are vital. To bridge this gap, we propose a Dual Enhanced Network (DEN) to jointly model users' long-term and short-term personality traits. In DEN, the Long-term Personality Encoding module models stable long-term personality traits by analyzing consistent patterns in the usage of psychological entities. The Short-term Personality Encoding module captures dynamic short-term personality states by modeling the contextual information of individual posts in real-time. The Bi-directional Interaction module integrates both aspects of personality, creating a cohesive and comprehensive representation of the user's personality. Experimental results on two personality detection datasets demonstrate the effectiveness of the DEN model and underscore the importance of considering both stable and dynamic aspects of personality in textual personality detection.},
 }
@@ -753,7 +785,7 @@
   year = {2024},
   doi = {10.48550/ARXIV.2406.12386},
   url = {https://doi.org/10.48550/ARXIV.2406.12386},
-  howpublished = {CoRR},
+  howpublished = {Journal of Artificial Intelligence Research},
   annotation = {中文辅助译名：IPEval：大语言模型双语知识产权代理咨询评估基准},
   abstract = {With the rapid development of Large Language Models (LLMs) in vertical domains, attempts have been made to the field of intellectual property (IP). However, there is currently no evaluation benchmark specifically for assessing the understanding, application, and reasoning abilities of LLMs in the IP domain. To address this issue, we introduce IPEval, the first capability evaluation benchmark designed for IP agency and consulting tasks. IPEval consists of 2657 multiple-choice questions, divided into four major capability dimensions: creation, application, protection, and management. These questions cover eight areas: patent rights which including inventions, utility models, and designs, trademarks, copyrights, trade secrets, integrated circuit layout design rights, geographical indications, and related laws. We designed three evaluation methods: zero-shot, 5-few-shot, and Chain of Thought (CoT) for seven kinds of LLMs with varying parameters, primarily using either English or Chinese. The study results indicate that the GPT series and Qwen series models demonstrate stronger performance in English tests, while Chinese-major LLMs, such as the Qwen series, outperform GPT-4 in Chinese tests. Specialized legal domain LLMs, such as the fuzi-mingcha and MoZi, still significantly lag behind general-purpose LLMs of comparable parameter sizes in IP performance. This highlights the necessity and substantial potential for developing more specialized LLMs with stronger IP abilities. We als},
 }

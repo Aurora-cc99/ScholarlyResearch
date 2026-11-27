@@ -67,9 +67,11 @@
   title = {KeySync: A Robust Approach for Leakage-free Lip Synchronization in High Resolution},
   author = {Konstantinos Vougioukas and Stavros Petridis and Antoni Bigata Casademunt and Stella Bounareli and Michal Stypulkowski and Rodrigo Mira and Maja Pantic},
   year = {2026},
-  url = {https://dblp.org/rec/journals/tmlr/CasademuntMBSVPP26},
+  doi = {10.48550/ARXIV.2505.00497},
+  url = {https://doi.org/10.48550/ARXIV.2505.00497},
   howpublished = {Trans. Mach. Learn. Res.},
   annotation = {中文辅助译名：KeySync：一种可靠的高分辨率无泄漏唇形同步方法},
+  abstract = {Lip synchronization, known as the task of aligning lip movements in an existing video with new input audio, is typically framed as a simpler variant of audio-driven facial animation. However, as well as suffering from the usual issues in talking head generation (e.g., temporal consistency), lip synchronization presents significant new challenges such as expression leakage from the input video and facial occlusions, which can severely impact real-world applications like automated dubbing, but are often neglected in existing works. To address these shortcomings, we present KeySync, a two-stage framework that succeeds in solving the issue of temporal consistency, while also incorporating solutions for leakage and occlusions using a carefully designed masking strategy. We show that KeySync achieves state-of-the-art results in lip reconstruction and cross-synchronization, improving visual quality and reducing expression leakage according to LipLeak, our novel leakage metric. Furthermore, we demonstrate the effectiveness of our new masking approach in handling occlusions and validate our architectural choices through several ablation studies. Code and model weights can be found at https://antonibigata.github.io/KeySync.},
 }
 
 @misc{maja_pantic_79b3820fd93e5291,
@@ -80,7 +82,7 @@
   url = {https://doi.org/10.21437/INTERSPEECH.2026-417},
   howpublished = {INTERSPEECH},
   annotation = {中文辅助译名：SHAP-AV 博士：通过视听语音识别中的 Shapley 归因解码相对模态贡献},
-  abstract = {Audio-Visual Speech Recognition (AVSR) leverages both acoustic and visual information for robust recognition under noise.However, how models balance these modalities remains unclear.We present Dr. SHAP-AV, a framework using Shapley values to analyze modality contributions in AVSR.Through experiments on six models across two benchmarks and varying SNR levels, we introduce three analyses: Global SHAP for overall modality balance, Generative SHAP for contribution dynamics during decoding, and Temporal Alignment SHAP for input-output correspondence.Our findings reveal that models shift toward visual reliance under noise yet maintain high audio contributions even under severe degradation.Modality balance evolves during generation, temporal alignment holds under noise, and SNR is the dominant factor driving modality weighting.These findings expose a persistent audio bias, motivating ad-hoc modality-weighting mechanisms and Shapley-based attribution as a standard AVSR diagnostic.},
+  abstract = {Audio-Visual Speech Recognition (AVSR) leverages both acoustic and visual information for robust recognition under noise. However, how models balance these modalities remains unclear. We present Dr. SHAP-AV, a framework using Shapley values to analyze modality contributions in AVSR. Through experiments on six models across two benchmarks and varying SNR levels, we introduce three analyses: Global SHAP for overall modality balance, Generative SHAP for contribution dynamics during decoding, and Temporal Alignment SHAP for input-output correspondence. Our findings reveal that models shift toward visual reliance under noise yet maintain high audio contributions even under severe degradation. Modality balance evolves during generation, temporal alignment holds under noise, and SNR is the dominant factor driving modality weighting. These findings expose a persistent audio bias, motivating ad-hoc modality-weighting mechanisms and Shapley-based attribution as a standard AVSR diagnostic. Project website: https://umbertocappellazzo.github.io/Dr-SHAP-AV},
 }
 
 @misc{maja_pantic_2506d60a2bacb2a6,
@@ -143,7 +145,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2510.22603},
   url = {https://doi.org/10.48550/ARXIV.2510.22603},
-  howpublished = {CoRR},
+  howpublished = {IEEE International Conference on Acoustics Speech and Signal Processing},
   annotation = {中文辅助译名：使用 LLMS 减轻视听语音识别中的注意力集中和大量激活},
   abstract = {Large language models (LLMs) have recently advanced auditory speech recognition (ASR), visual speech recognition (VSR), and audio-visual speech recognition (AVSR). However, understanding of their internal dynamics under fine-tuning remains limited. In natural language processing, recent work has revealed attention sinks, tokens that attract disproportionately high attention, and associated massive activations in which some features of sink tokens exhibit huge activation in LLMs. In this work, we are the first to study these phenomena in multimodal speech recognition. Through a detailed analysis of audio-visual LLMs, we identify attention sinks and massive activations not only at the BOS token but also at intermediate low-semantic tokens across ASR, VSR, and AVSR. We show that massive activations originate in the MLP layers and correspond to fixed feature indices across all sink tokens. We further show that intermediate sink tokens exhibit high cosine similarity to the BOS token, thereby amplifying attention and activation. Building on these insights, we introduce a simple decorrelation loss that reduces cosine similarity between BOS and other tokens, effectively mitigating intermediate sinks and massive activations. Furthermore, our method improves word error rate (WER) under high audio-visual feature downsampling while remaining stable at lower downsampling rates.},
 }
@@ -209,7 +211,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2511.07253},
   url = {https://doi.org/10.48550/ARXIV.2511.07253},
-  howpublished = {CoRR},
+  howpublished = {IEEE International Conference on Acoustics Speech and Signal Processing},
   annotation = {中文辅助译名：Omni-AVSR：利用大型语言模型实现统一多模态语音识别},
   abstract = {Large language models (LLMs) have recently achieved impressive results in speech recognition across multiple modalities, including Auditory Speech Recognition (ASR), Visual Speech Recognition (VSR), and Audio-Visual Speech Recognition (AVSR). Despite this progress, current LLM-based approaches typically address each task independently, training separate models that raise computational and deployment resource use while missing potential cross-task synergies. They also rely on fixed-rate token compression, which restricts flexibility in balancing accuracy with efficiency. These limitations highlight the need for a unified framework that can support ASR, VSR, and AVSR while enabling elastic inference. To this end, we present Omni-AVSR, a unified audio-visual LLM that combines efficient multi-granularity training with parameter-efficient adaptation. Specifically, we adapt the matryoshka representation learning paradigm to efficiently train across multiple audio and visual granularities, reducing its inherent training resource use. Furthermore, we explore three LoRA-based strategies for adapting the backbone LLM, balancing shared and task-specific specialization. Experiments on LRS2 and LRS3 show that Omni-AVSR achieves comparable or superior accuracy to state-of-the-art baselines while training a single model at substantially lower training and deployment resource use. The model also remains robust under acoustic noise, and we analyze its scaling behavior as LLM size increases, p},
 }

@@ -42,8 +42,12 @@
     "source_record_ids": [
       "klaus_robert_muller_2746486e59d0e4a2"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_0a0431642307"
+    ],
+    "code_urls": [
+      "https://github.com/general-molecular-simulations/so3lr"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -59,7 +63,7 @@
     "primary_categories_by_scholar": [
       "Klaus-Robert Müller：生理情感数据库、基准与综述"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "eeg_affect_bench",
     "primary_category": "生理情感数据库、基准与综述"
@@ -69,7 +73,7 @@
     "title_en": "Normalized Relevance Measure as a Unifying Framework to Explain Neural Network Latent Structures",
     "title_zh": "标准化相关性度量作为解释神经网络潜在结构的统一框架",
     "year": 2026,
-    "venue": "CoRR",
+    "venue": "SSRN Electronic Journal",
     "authors": [
       "Ping Xiong",
       "Thomas Schnake",
@@ -82,13 +86,13 @@
     "paper_url": "https://doi.org/10.48550/ARXIV.2606.00557",
     "pdf_url": "https://doi.org/10.2139/ssrn.7128580",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2606-00557",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "To understand how a neural network (NN) functions and makes predictions, it has become increasingly clear that analyzing only the input domain is insufficient -- one must also examine its internal inference mechanisms to capture the complete picture. To explain the internal inference mechanisms of such models, it is essential to analyze the importance of latent representations for a given task. In this paper, we propose the \\emph{normalized relevance measure} (NRM) framework -- a novel general explanation procedure that attributes relevance to \\emph{arbitrary sets of neurons across layers of arbitrary architectures}. In the NRM framework, relevance of selected neurons is explicitly defined as a normalized signed measure, constructed using simple operations -- marginalization and conditioning based on additive and multiplicative laws -- in analogy to the probability measures. The normalization property further guarantees comparability across layers. The NRM framework subsumes existing propagation-based explanation algorithms by explicitly identifying the underlying quantity being computed. We demonstrate the utility of the framework in computer vision applications, where joint relevance analysis across multiple layers reveals key information flows in VGG16 networks. Overall, the NRM framework provides a general, mathematically grounded approach to understanding how modern NNs propagate information, offering a versatile and broadly applicable foundation for explainable artificial intelligence.",
+    "abstract_zh": "要理解神经网络（NN）如何运作并进行预测，越来越明显的是，仅分析输入域是不够的——还必须审视其内部推理机制以捕捉完整图景。要解释此类模型的内部推断机制，必须分析潜在表示在特定任务中的重要性。在本文中，我们提出了 \\emph{归一化相关度量}（NRM）框架——一种新的通用解释程序，将相关性赋予跨任意结构层的任意神经元集合。在NRM框架中，选定神经元的相关性被明确定义为一个归一化的带符号度量，该测度是通过s...构建的。",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
-    "status": "预印本（arXiv/CoRR）",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
     "record_id": "klaus_robert_muller_85529140793bc060",
     "global_record_id": "85529140793bc060",
@@ -412,11 +416,11 @@
     "doi": "10.48550/ARXIV.2610.00895",
     "dblp_key": "journals/corr/abs-2610-00895",
     "paper_url": "https://doi.org/10.48550/ARXIV.2610.00895",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2610.00895",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2610-00895",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Foundation models remain vulnerable to spurious correlations and ``Clever Hans'' strategies. Explainable machine learning can find and remove such strategies for classifiers without metadata. For foundation models, no such option exists yet. We propose Disentangled Diffusion Autoencoders (DiDAE). DiDAE wraps a frozen foundation model in a conditional diffusion decoder. A counterfactual is one closed-form edit along a direction of a disentangled dictionary, followed by decoding. The dictionary can be supervised (Procrustes) or unsupervised (Singular Value Decomposition, Sparse Autoencoders). No gradients are needed, so DiDAE is up to 2000 times faster than the state of the art. We evaluate on six datasets, two synthetic and four real-world. In a desiderata-driven benchmark on three of them, its counterfactuals are on par with or better than the state of the art, and they repair downstream classifiers through Counterfactual Knowledge Distillation (CFKD), where they beat metadata-based correction. The same machinery can rank a pretrained dictionary against a trained classifier. It returns the few directions the classifier actually reads, each causally verified by a counterfactual that flips the decision, and repairs the classifier along those a teacher marks spurious. The workflow is plug-and-play in our open-source Peal library we publish alongside the paper. With a public dictionary and a pretrained decoder, all that remains is a cheap linear distillation of the classifier and its own fine-tuning.",
+    "abstract_zh": "基础模型仍然容易受到虚假相关性和“聪明的汉斯”策略的影响。可解释的机器学习可以为没有元数据的分类器发现并移除这些策略。对于基础模型，目前还没有这样的选项。我们提出了解卷积扩散自编码器（DiDAE）。DiDAE 将一个冻结的基础模型封装在条件扩散解码器中。反事实是沿着解卷积字典的一个方向进行闭式编辑，然后进行解码。字典可以是监督的（Procrustes）或者无监督的（奇异值分解，稀疏自编码器）。不需要梯度，因此 DiDAE 的速度比目前最先进方法快多达 2000 倍。我们在六个数据集上进行了评估，其中两个是合成数据集，四个是实际数据集。...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
@@ -473,11 +477,11 @@
     "doi": "10.48550/ARXIV.2606.06458",
     "dblp_key": "journals/corr/abs-2606-06458",
     "paper_url": "https://doi.org/10.48550/ARXIV.2606.06458",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2606.06458",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2606-06458",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Multiple Instance Learning (MIL) addresses problems where supervision is available at the level of bags of instances and has been successfully applied in fields ranging from computational pathology to satellite imagery. Nevertheless, existing algorithms struggle in the low-label regime that characterizes many real-world applications. Flexible models overfit and rigid ones fail to adapt to the task at hand. We show that pretraining an in-context learner with a Perceiver-style architecture on synthetic data yields a model that can solve new tasks from a handful of labeled bags. At inference time, classification happens in a single forward pass and requires no gradient updates. We propose and investigate different synthetic data generators for bag-structured data and find that they capture complementary inductive biases. A model pretrained on a mixture of these generators inherits their per-task strengths and achieves the best average performance across twelve MIL benchmarks, outperforming supervised baselines that require task-specific training.",
+    "abstract_zh": "多实例学习（MIL）解决了在实例袋层面可进行监督的问题，并已成功应用于从计算病理学到卫星图像等多个领域。然而，现有算法在许多现实应用中所特有的低标签模式中仍显困难。灵活模型过拟合和僵化模型无法适应当前任务。我们展示了，在合成数据上对上下文学习器采用感知者式架构预训练，可以得到一个能够从少数标记袋中解决新任务的模型。在推理阶段，分类仅完成一次前向处理，无需梯度更新。我们提出并研究不同的合成数据生成器......",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
@@ -538,11 +542,11 @@
     "doi": "10.48550/ARXIV.2604.13883",
     "dblp_key": "journals/corr/abs-2604-13883",
     "paper_url": "https://doi.org/10.48550/ARXIV.2604.13883",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2604.13883",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2604-13883",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Modern machine learning models typically represent inputs as fixed points in a high-dimensional embedding space. While this approach has been proven powerful for a wide range of downstream tasks, it fundamentally differs from the way humans process information. Because humans are constantly adapting to their environment, they represent objects and their relationships in a highly context-sensitive manner. To address this gap, we propose a method for context-sensitive similarity computation from neural network embeddings, applied to modeling a triplet odd-one-out task with an anchor image serving as simultaneous context. Modeling context enables us to achieve up to a 15% improvement in odd-one-out accuracy over a context-insensitive model. We find that this improvement is consistent across both original and \"human-aligned\" vision foundation models.",
+    "abstract_zh": "现代机器学习模型通常将输入表示为高维嵌入空间中的不动点。虽然这种方法已被证明在多种后续任务中非常有效，但它与人类处理信息的方式从根本上有所不同。由于人类不断适应环境，他们以高度上下文敏感的方式表示对象及其关系。为弥补这一空白，我们提出了一种基于神经网络嵌入的上下文相关相似度计算方法，应用于建模一个以锚图为同时上下文的三重奇异任务。对上下文建模使我们能在奇异一出准确度上，比上下文不敏感模型提升多达15%。我们......",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
@@ -599,11 +603,11 @@
     "doi": "10.48550/ARXIV.2610.06726",
     "dblp_key": "journals/corr/abs-2610-06726",
     "paper_url": "https://doi.org/10.48550/ARXIV.2610.06726",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2610.06726",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2610-06726",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Electroencephalography (EEG) offers millisecond temporal resolution, but inferring underlying neural sources is a severely ill-posed spatial inverse problem. While deep learning has advanced spatial reconstruction, current architectures face a critical dilemma: frame-by-frame models discard vital temporal context, whereas full 4D spatiotemporal networks introduce an architectural trade-off between reconstruction accuracy and inference cost. We propose a novel two-stream framework that explicitly decouples global temporal representation learning from per-time-point spatial refinement. A Transformer-based Temporal Condition Encoder processes the entire EEG sequence via factorized spatiotemporal attention, retaining sensor-resolved features. A fixed inverse then maps these features into source-indexed conditioning for a per-timestep Source-Space Transformer or volumetric convolutional refiner. Extensive evaluations on realistic synthetic data demonstrate that this temporal prior dramatically improves spatial localization, outperforming classical and spatiotemporal baselines, particularly in high-noise and multi-source regimes. Training across diverse leadfields and explicit operator mismatches improves transfer to unseen head geometries and brings template-based reconstruction closer to subject-specific inversion. Furthermore, we apply the model trained only on synthetic EEG data to real-world EEG. A logistic regressor fit on source power differences in eyes-open, eyes-closed conditions successfully decodes age groups.",
+    "abstract_zh": "脑电图（EEG）提供毫秒级的时间分辨率，但推断潜在的神经源是一个严重病态的空间逆问题。虽然深度学习推动了空间重建的发展，但现有架构面临一个关键困境：逐帧模型会丢失重要的时间上下文，而完整的四维时空网络则在重建精度和推理成本之间引入了架构权衡。我们提出了一种新颖的双流框架，明确地将全局时间表示学习与每时间点的空间细化解耦。基于Transformer的时间条件编码器通过分解的时空注意力处理整个EEG序列，保留传感器分辨的特征。一个...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
@@ -661,11 +665,11 @@
     "doi": "10.48550/ARXIV.2610.10301",
     "dblp_key": "journals/corr/abs-2610-10301",
     "paper_url": "https://doi.org/10.48550/ARXIV.2610.10301",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2610.10301",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2610-10301",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Modern applications of AI rely on increasingly complex models. Explainable AI (XAI) has emerged as a set of techniques aimed at improving model transparency. However, existing XAI methods typically assume input features to be inherently interpretable, or they rely on intermediate internal abstractions that are difficult to characterize and highly architecture-specific, hindering consistent use across models. To address these limitations, we propose DictXAI, a method that defines concepts directly in the input domain via a dictionary---a large, potentially overcomplete set of predefined elements, each carrying an interpretable meaning. Technically, DictXAI first computes a sparse code of the input and then attributes the model's prediction to the associated dictionary elements. We demonstrate the actionable nature of DictXAI explanations, showing that they can attribute AI malfunctions (e.g., Clever Hans effects) directly to identifiable artifact patterns in the data, while fostering human-AI alignment on intricate biomedical signals. We further demonstrate our method's ability to operate across a wide variety of dictionaries, including learned image bases, analytically defined waveforms for electrocardiography, and experimentally acquired dictionary elements. Overall, our results show that DictXAI provides more interpretable, actionable, and architecture-agnostic insights than classical XAI or existing concept-based approaches.",
+    "abstract_zh": "现代人工智能应用依赖于日益复杂的模型。可解释人工智能（XAI）已经成为一系列旨在提高模型透明度的技术。然而，现有的XAI方法通常假设输入特征自身是可解释的，或者依赖于难以刻画且高度依赖架构的中间内部抽象，这阻碍了跨模型的一致使用。为了解决这些限制，我们提出了DictXAI，这是一种通过字典在输入域中直接定义概念的方法——字典是一个大型、潜在的过完备预定义元素集合，每个元素都具有可解释的意义。从技术上讲，DictXAI首先计算输入的稀疏编码，然后将模型的预测归因于这些编码所代表的元素。",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
@@ -723,11 +727,11 @@
     "doi": "10.48550/ARXIV.2603.22254",
     "dblp_key": "journals/corr/abs-2603-22254",
     "paper_url": "https://doi.org/10.48550/ARXIV.2603.22254",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2603.22254",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2603-22254",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Sodium-ion batteries require anodes that combine high capacity, low operating voltage, fast Na-ion transport, and mechanical stability, which conventional anodes struggle to deliver. Here, we use the SpookyNet machine-learning force field (MLFF) together with all-electron density-functional theory calculations to characterize Na storage in aminobenzene-functionalized Janus graphene (Na$_x$AB) at room-temperature. Simulations across state of charge reveal a three-stage storage mechanism-site-specific adsorption at aminobenzene groups and Na$_n$@AB$_m$ structure formation, followed by interlayer gallery filling-contrasting the multi-stage pore-, graphite-interlayer-, and defect-controlled behavior in hard carbon. This leads to an OCV profile with an extended low-voltage plateau of 0.15 V vs. Na/Na$^{+}$, an estimated gravimetric capacity of $\\sim$400 mAh g$^{-1}$, negligible volume change, and Na diffusivities of $\\sim10^{-6}$ cm$^{2}$ s$^{-1}$, two to three orders of magnitude higher than in hard carbon. Our results establish Janus aminobenzene-graphene as a promising, structurally defined high-capacity Na-ion anode and illustrate the power of MLFF-based simulations for characterizing electrode materials.",
+    "abstract_zh": "钠离子电池需要阳极材料具备高容量、低工作电压、快速钠离子传输以及机械稳定性，而传统阳极很难同时实现这些性能。在这里，我们使用SpookyNet机器学习力场（MLFF）结合全电子密度泛函理论计算，来表征胺苯基功能化Janus石墨烯（Na$_x$AB）在室温下的钠存储行为。通过对不同充电状态的模拟，我们揭示了三阶段存储机制——胺苯基上的位点特异性吸附以及Na$_n$@AB$_m$结构的形成，随后是层间空间的填充——与硬碳中由孔隙、石墨层间及缺陷控制的多阶段行为形成对比。这导致了开路电压（OCV）曲线...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
@@ -785,11 +789,11 @@
     "doi": "10.48550/ARXIV.2604.24563",
     "dblp_key": "journals/corr/abs-2604-24563",
     "paper_url": "https://doi.org/10.48550/ARXIV.2604.24563",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2604.24563",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2604-24563",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Machine-learning interatomic potentials (MLIPs) have enabled molecular dynamics at near ab initio accuracy, yet remain limited to energies and forces by construction, leaving electronic observables such as dipole moments and polarizabilities inaccessible. We introduce DenSNet, a density-first approach to machine-learned electronic structure that learns the Hohenberg--Kohn map from nuclear configurations to the ground-state electron density. Our approach employs an SE(3)-equivariant neural network to predict density coefficients of a flexible atom-centered Gaussian basis, combined with a $Δ$-learning strategy that uses superposed atomic densities as a prior to accelerate training. A second equivariant network then maps the predicted density to the total energy, providing a unified framework for molecular dynamics and electronic structure. We validate DenSNet on ethanol, ethanethiol, and resorcinol, where infrared spectra from machine-learned trajectories show excellent agreement with experimental gas-phase measurements. To test scalability, we train on polythiophene oligomers with 1--6 monomers and extrapolate to chains of up to 12 monomers, generating stable long-time trajectories whose infrared spectra agree with reference density functional theory calculations. Here, we show that reinstating the electron density as the central learned quantity opens a practical route to transferable prediction of spectroscopic and electronic observables in large-scale molecular simulations.",
+    "abstract_zh": "机器学习的原子间势（MLIPs）已经实现了接近从头算精度的分子动力学模拟，但由于其构造上的限制，仍仅限于能量和力计算，使得诸如偶极矩和极化率等电子可观测量无法获得。我们提出了DenSNet，这是一种以密度为先的机器学习电子结构方法，可以学习从核构型到基态电子密度的Hohenberg--Kohn映射。我们的方法采用SE(3)等变神经网络来预测灵活原子中心高斯基底的密度系数，并结合Δ学习策略，使用叠加的原子密度作为先验加速训练。第二个等变网络随后将预测的密度映射为...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
@@ -913,7 +917,7 @@
     "abstract_en": "Deep learning models remain vulnerable to spurious correlations , leading to so-called Clever Hans predictors that undermine robustness even in large-scale foundation and self-supervised models. Group distributional robustness methods, such as Deep Feature Reweighting (DFR) rely on explicit group labels to upweight underrepresented subgroups, but face key limitations: (1) group labels are often unavailable, (2) low within-group sample sizes hinder coverage of the subgroup distribution, and (3) performance degrades sharply when multiple spurious correlations fragment the data into even smaller groups. We propose Counterfactual Knowledge Distillation (CFKD), a framework that sidesteps these issues by generating diverse counterfactuals, enabling a human annotator to efficiently explore and correct the model’s decision boundaries through a knowledge distillation step. Unlike DFR, our method not only reweights the undersampled groups, but it also enriches them with new data points. Our method does not require any confounder labels, achieves effective scaling to multiple confounders, and yields balanced generalization across groups. We demonstrate CFKD’s efficacy across five datasets, spanning synthetic tasks to an industrial application, with particularly strong gains in low-data regimes with pronounced spurious correlations. Additionally, we provide an ablation study on the effect of the chosen counterfactual explainer and teacher model, highlighting their impact on robustness.",
     "abstract_zh": "深度学习模型仍然容易受到虚假相关性的影响，导致所谓的聪明汉斯预测器即使在大规模基础和自我监督模型中也会破坏稳健性。组分布鲁棒性方法，例如深度特征重新加权 (DFR)，依赖于显式组标签来增加代表性不足的子组的权重，但面临关键限制：(1) 组标签通常不可用，(2) 组内样本量较小阻碍子组分布的覆盖范围，(3) 当多个虚假相关性将数据分割成更小的组时，性能会急剧下降。我们提出反事实知识蒸馏（CFKD），这是一个通过生成不同的反事实来回避这些问题的框架，使...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 8,
+    "cited_by_count": 9,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
     "status": "已索引出版/会议记录",
@@ -968,11 +972,11 @@
     "doi": "10.48550/ARXIV.2601.05913",
     "dblp_key": "journals/corr/abs-2601-05913",
     "paper_url": "https://doi.org/10.48550/ARXIV.2601.05913",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2601.05913",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2601-05913",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Knowledge distillation involves transferring the predictive capabilities of large, high-performing AI models (teachers) to smaller models (students) that can operate in environments with limited computing power. In this paper, we address the scenario in which only a few classes and their associated intermediate concepts are relevant to distill. This scenario is common in practice, yet few existing distillation methods explicitly focus on the relevant subtask. To address this gap, we introduce 'SubDistill', a new distillation algorithm with improved numerical properties that only distills the relevant components of the teacher model at each layer. Experiments on CIFAR-100 and ImageNet with Convolutional and Transformer models demonstrate that SubDistill outperforms existing layer-wise distillation techniques on a representative set of subtasks. Our benchmark evaluations are complemented by Explainable AI analyses showing that our distilled student models more closely match the decision structure of the original teacher model.",
+    "abstract_zh": "知识蒸馏涉及将大型、高性能AI模型（教师）的预测能力转移到可以在计算能力有限的环境中运行的较小模型（学生）。在本文中，我们讨论了仅有少数类别及其相关的中间概念需要被蒸馏的情景。这种情景在实际中很常见，但现有的大多数蒸馏方法很少明确关注相关的子任务。为了解决这一空白，我们提出了“SubDistill”，一种具有改进数值特性的全新蒸馏算法，它在每一层只蒸馏教师模型的相关组件。在CIFAR-100和ImageNet上的卷积和Transformer模型实验表明…",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
@@ -1093,11 +1097,11 @@
     "doi": "10.48550/ARXIV.2606.27201",
     "dblp_key": "journals/corr/abs-2606-27201",
     "paper_url": "https://doi.org/10.48550/ARXIV.2606.27201",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2606.27201",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2606-27201",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Event-based Temporal Graph Neural Networks (ETGNNs) have demonstrated strong performance across a wide range of applications, including social network analysis, epidemic tracing, recommender systems, and political event forecasting. However, their increasing complexity poses significant challenges for explainability. Existing explanation methods focus only on a subset of the information flow within ETGNNs, typically tracing contributions from the event-related embeddings to the output. Consequently, they overlook the important pathways through event-induced variables, which mediate interactions between nodes and thereby play a central role in capturing long-range temporal dependencies. To overcome this limitation, we propose a novel attribution method that analyzes the entire information flow through all event-associated variables. Our method is built upon the recent Normalized Relevance Measure (NRM) framework, which enables explicit quantification of information flow originating from event embeddings as well as information flow passing through event-induced variables. It also ensures comparability of latent variables across layers, and supports higher-order analysis of interactions between events. To handle the architectural complexity of ETGNNs, we extend the NRM framework with a modular decomposition procedure that facilitates the systematic construction of relevance structure for complex neural architectures. We evaluate our approach on two synthetic datasets for epidemic tracing and social dynamics, as well as a real-world dataset of political event networks. Our qualitative and quantitative experiments show that our method consistently outperforms existing explanation approaches while producing more human-interpretable explanations.",
+    "abstract_zh": "基于事件的时序图神经网络（ETGNNs）在包括社交网络分析、疫情追踪、推荐系统和政治事件预测在内的广泛应用中表现出强大的性能。然而，它们日益复杂的结构对可解释性提出了重大挑战。现有的解释方法仅关注ETGNNs中信息流的一部分，通常追踪事件相关嵌入到输出的贡献。因此，它们忽略了通过事件引起的变量的重要路径，这些变量调节节点之间的交互，从而在捕捉远程时序依赖关系中起核心作用。为了克服这一局限性，我们提出了一种新颖的归因方法……",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
@@ -1153,11 +1157,11 @@
     "doi": "10.48550/ARXIV.2605.04965",
     "dblp_key": "journals/corr/abs-2605-04965",
     "paper_url": "https://doi.org/10.48550/ARXIV.2605.04965",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2605.04965",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2605-04965",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Optimal transport (OT) is a central framework for modeling distribution shifts. Because OT compares distributions directly in input space, a well-designed ground metric between observations is essential to ensure that the optimizer does not violate the true geometry of change. We propose Displacement-Reshaped Optimal Transport (ReshapeOT), a method that reshapes the ground metric by integrating observed sample displacements as an additional source of knowledge. Technically, ReshapeOT replaces the Euclidean metric with a Mahalanobis distance estimated from displacement second moments. This effectively carves expressways through the input space, inviting transport solutions that better align with observed displacements. Our method is computationally lightweight, integrates seamlessly into any OT solver that operates on a cost matrix, and can be kernelized for further flexibility. Experiments on synthetic and real-world data show that ReshapeOT achieves substantial gains in transport reliability. We further demonstrate our method's usefulness in two practical use cases.",
+    "abstract_zh": "最优传输（OT）是建模分布变化的核心框架。由于OT直接在输入空间比较分布，因此在观测之间设计良好的基础度量对于确保优化器不违背真实变化几何结构至关重要。我们提出了位移重塑最优传输（ReshapeOT）方法，该方法通过将观测到的样本位移整合作为额外的知识来源来重塑基础度量。从技术上讲，ReshapeOT用从位移二阶矩估计的马氏距离替代欧氏度量。这有效地在输入空间中开辟了高速通道，促使传输解更好地与观测到的位移对齐。我们的方法在计算上是…",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
@@ -1275,11 +1279,11 @@
     "doi": "10.48550/ARXIV.2605.22385",
     "dblp_key": "journals/corr/abs-2605-22385",
     "paper_url": "https://doi.org/10.48550/ARXIV.2605.22385",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2605.22385",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2605-22385",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Explaining graph neural networks (GNNs) has become more and more important recently. Higher-order interpretation schemes, such as GNN-LRP (layer-wise relevance propagation for GNN), emerged as powerful tools for unraveling how different features interact thereby contributing to explaining GNNs. GNN-LRP gives a relevance attribution of walks between nodes at each layer, and the subgraph attribution is expressed as a sum over exponentially many such walks. In this work, we demonstrate that such exponential complexity can be avoided. In particular, we propose novel algorithms that enable to attribute subgraphs with GNN-LRP in linear-time (w.r.t. the network depth). Our algorithms are derived via message passing techniques that make use of the distributive property, thereby directly computing quantities for higher-order explanations. We further adapt our efficient algorithms to compute a generalization of subgraph attributions that also takes into account the neighboring graph features. Experimental results show the significant acceleration of the proposed algorithms and demonstrate the high usefulness and scalability of our novel generalized subgraph attribution method.",
+    "abstract_zh": "解释图神经网络（GNNs）在最近变得越来越重要。更高阶的解释方案，例如 GNN-LRP（用于 GNN 的分层相关传播），成为揭示不同特征如何相互作用从而有助于解释 GNN 的强大工具。GNN-LRP 给出了每一层节点之间路径的相关性归因，并且子图归因被表示为这些路径指数级数量的求和。在这项工作中，我们证明了这种指数复杂度是可以避免的。特别地，我们提出了新颖的算法，使得可以在线性时间内（相对于网络深度）使用 GNN-LRP 对子图进行归因。我们的算法是通过消息传递技术推导出来的，这些技术利用了...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
@@ -1405,11 +1409,11 @@
     "doi": "10.48550/ARXIV.2610.06344",
     "dblp_key": "journals/corr/abs-2610-06344",
     "paper_url": "https://doi.org/10.48550/ARXIV.2610.06344",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2610.06344",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2610-06344",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "In deep graph neural networks, increasing depth enlarges the receptive field but often leads to over-smoothing, where node representations tend to align. We develop a unified, mode-wise stability framework for deep GNN propagation that provides a principled characterization of over-smoothing. By interpreting layer depth as time and layer updates as graph-coupled dynamics, over-smoothing can be understood as an undesirable dynamical synchronization of features, for which the master stability curve provides a theoretical tool to assess the stability of synchrony. Guided by this theory, we further propose Stability-Shaped Deep Graph Learning (SDGL) to mitigate over-smoothing in deep GNNs. SDGL has two complementary instantiations: one induces controlled Turing instability to replace synchronization with spatial pattern formation, and the other maintains stable near-critical propagation. Experiments on diverse node- and graph-level benchmarks demonstrate the improved depth scaling and consistent accuracy gains over strong baselines, including graphs exhibiting long-range dependencies.",
+    "abstract_zh": "在深层图神经网络中，增加深度会扩大感受野，但通常会导致过度平滑，即节点表示趋于一致。我们开发了一个统一的、按模式划分的深层GNN传播稳定性框架，为过度平滑提供了一个原则性的刻画。通过将层深度解释为时间，将层更新解释为图耦合动力学，过度平滑可以被理解为特征的不良动力学同步，而主稳定性曲线为评估同步稳定性提供了理论工具。在这一理论的指导下，我们进一步提出了稳定性塑形深图学习（SDGL），以缓解深层GNN中的过度平滑。SDGL有两个互补的实现形式：一个会诱导...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
@@ -1469,11 +1473,11 @@
     "doi": "10.48550/ARXIV.2601.22123",
     "dblp_key": "journals/corr/abs-2601-22123",
     "paper_url": "https://doi.org/10.48550/ARXIV.2601.22123",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2601.22123",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2601-22123",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Simulating the long-time evolution of Hamiltonian systems is limited by the small timesteps required for stable numerical integration. To overcome this constraint, we introduce a framework to learn Hamiltonian Flow Maps by predicting the mean phase-space evolution over a chosen time span, enabling stable large-timestep updates far beyond the stability limits of classical integrators. To this end, we impose a Mean Flow consistency condition for time-averaged Hamiltonian dynamics. Unlike prior approaches, this allows training on independent phase-space samples without access to future states, avoiding expensive trajectory generation. Validated across diverse Hamiltonian systems, our method in particular improves upon molecular dynamics simulations using machine-learned force fields (MLFF). Our models maintain comparable training and inference cost, but support significantly larger integration timesteps while trained directly on widely-available trajectory-free MLFF datasets.",
+    "abstract_zh": "模拟哈密顿系统的长期演化受到稳定数值积分所需的小时间步的限制。为克服这一限制，我们引入了一个框架，通过预测选定时间跨度内的平均相空间演化来学习哈密顿流映射，从而实现远超经典积分器稳定性极限的大时间步更新。为此，我们对时间平均哈密顿动力学施加了平均流一致性条件。与以往方法不同，这允许在不访问未来状态的情况下对独立相空间样本进行训练，从而避免昂贵的轨迹生成。在各种哈密顿系统上的验证显示，我们的方法特别在分子动力学模拟中有所改进...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
@@ -1592,11 +1596,11 @@
     "doi": "10.48550/ARXIV.2607.29158",
     "dblp_key": "journals/corr/abs-2607-29158",
     "paper_url": "https://doi.org/10.48550/ARXIV.2607.29158",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2607.29158",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2607-29158",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "We introduce implicit machine learning force fields (I-MLFFs), which replace explicit stacks of neural network layers with self-consistent fixed-point equations. In molecular simulations, this formulation enables intermediate representations to be reused across successive timesteps, thereby warm-starting force evaluation. The resulting models effectively combine the computational footprint of a shallow, single-layer MLFF with the representational capacity and accuracy of a deep neural network. Our approach unlocks architecture-agnostic efficiency gains that are inaccessible when force prediction and trajectory integration are considered separately. We demonstrate this across three major classes of graph neural networks: invariant, equivariant Cartesian tensor, and SO(3)-equivariant spherical-tensor architectures. Each yields a two- to five-fold reduction in compute and memory footprint. Crucially, these gains are achieved while retaining full atomistic resolution and the original integration timestep, avoiding spatial or temporal coarse graining. Our contribution therefore advances the scaling frontier of quantum-mechanically faithful molecular simulation, enabling longer trajectories and larger atomistic systems within fixed GPU memory and compute budgets, and thereby opening access to new insights across biomolecular and material systems.",
+    "abstract_zh": "我们引入了隐式机器学习力场（I-MLFF），用自洽的不动点方程取代了显式的神经网络层叠加。在分子模拟中，这种表述使中间表示能够在连续时间步间重复使用，从而实现启动力的热启。最终模型有效结合了浅层单层MLFF的计算占用与深度神经网络的表征能力和准确性。我们的方法释放了在单独考虑力预测和轨迹积分时无法实现的架构无关效率提升。我们在三大类图神经网络中展示了这一点：不变量、等变......",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
@@ -1716,11 +1720,11 @@
     "doi": "10.48550/ARXIV.2605.19050",
     "dblp_key": "journals/corr/abs-2605-19050",
     "paper_url": "https://doi.org/10.48550/ARXIV.2605.19050",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2605.19050",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2605-19050",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Generating stable molecular conformations typically forces a tradeoff between the physical realism of energy-based relaxation and the sampling efficiency of data-driven generative models. While machine learning force fields (MLFFs) can sample stable conformations by relaxing molecular geometries according to physical forces, they require costly ab-initio training data. Conversely, diffusion models (DMs) learn from equilibrium data alone but are dependent on noise schedules and time-step conditioning. In this work, we propose generative pseudo-force fields (GPFFs) to bridge these paradigms by training an MLFF on a quadratic pseudo-potential energy surface relative to reference equilibrium structures. Because no ab-initio calculations are required for the perturbed geometries, non-equilibrium training data can be generated on the fly by perturbing the equilibria with Gaussian noise. We show that GPFFs constitute a time-step-agnostic variant of variance exploding DMs: the score comes from the predicted pseudo-forces but because force magnitudes implicitly encode the noise level, no time-step conditioning is needed. Our GPFF can hence be used as a drop-in replacement in standard diffusion sampling (ancestral, Heun) but also facilitates more efficient, adaptive variants and an MLFF inspired direct denoising scheme. Our proposed sampling algorithms support arbitrary structural priors and geometric constraints. On QM9, GPFF has 100 % validity at 256 neural function evaluations (NFE) and over 50 % at just 6 NFE, outperforming diffusion baselines across all samplers. Combined with custom priors, we showcase the fast and accurate generation process of our method in a molecular editor for a drug design setting, where a molecule is generated in real time.",
+    "abstract_zh": "生成稳定的分子构象通常需要在基于能量的物理现实性和数据驱动生成模型的采样效率之间做出权衡。虽然机器学习力场（MLFFs）可以通过根据物理力放松分子几何结构来采样稳定的构象，但它们需要昂贵的从头算（ab-initio）训练数据。相反，扩散模型（DMs）仅从平衡数据中学习，但依赖于噪声计划和时间步条件。在本工作中，我们提出生成伪力场（GPFFs）来桥接这些范式，通过在相对于参考平衡结构的二次伪势能表面上训练 MLFF。由于不需要从头算计算...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
@@ -1821,11 +1825,11 @@
     "doi": "10.48550/ARXIV.2609.39090",
     "dblp_key": "journals/corr/abs-2609-39090",
     "paper_url": "https://doi.org/10.48550/ARXIV.2609.39090",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2609.39090",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2609-39090",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Data-driven machine learning (ML) techniques have become an essential tool in many domains of science. Their application to atomistic simulations of matter is particularly widespread and impactful. This success is due largely to the existence of a well-developed and established physics-based modeling framework, ranging from first-principles electronic-structure calculations to molecular dynamics and statistical sampling, into which ML was integrated naturally to reshape long-standing trade-offs between accuracy, efficiency, and scale. Nevertheless, this integration raises both conceptual and practical challenges, from choosing between data-centric and physics-based modeling approaches to adapting established software stacks to modern hardware accelerators and ML libraries. As the field evolves rapidly, fueled in part by widespread enthusiasm but also by tangible impact, it seems appropriate to take a moment to consider the current state of the art and open challenges, and reflect on what can be done to better coordinate efforts across the community. With this goal in mind, several members of this community met in Lausanne in January 2026 at CECAM to discuss algorithms, models, software and hardware infrastructure, and the most promising scientific applications that have become possible thanks to the use of artificial intelligence in atomic-scale simulations. This strategic roadmap paper summarizes the outcomes of these discussions, suggesting some long-term goals, and some concrete actions, to establish a healthy, sustainable and impactful atomistic ML ecosystem.",
+    "abstract_zh": "基于数据的机器学习（ML）技术已成为许多科学领域的重要工具。它们在物质原子模拟中的应用尤为广泛且具有深远影响。这一成功很大程度上归功于已建立完善的基于物理的建模框架，从第一性原理的电子结构计算到分子动力学和统计采样，机器学习自然地融入其中，重新塑造了长期存在的准确性、效率和规模之间的权衡。然而，这种整合也带来了概念和实践上的挑战，从在以数据为中心和以物理为基础的建模方法之间做出选择，到将已有的软件堆栈适应现代硬件环境...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
@@ -1964,11 +1968,11 @@
     "doi": "10.48550/ARXIV.2601.05148",
     "dblp_key": "journals/corr/abs-2601-05148",
     "paper_url": "https://doi.org/10.48550/ARXIV.2601.05148",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2601.05148",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2601-05148",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Pathology foundation models substantially advanced the possibilities in computational pathology --- yet tradeoffs in terms of performance, robustness, and computational requirements remained, which limited their clinical deployment. In this report, we present Atlas 2, Atlas 2-B, and Atlas 2-S, three pathology vision foundation models which bridge these shortcomings by showing state-of-the-art prediction performance, robustness, and resource efficiency in a comprehensive evaluation across eighty public benchmarks. Our models were trained on the largest pathology foundation model dataset to date comprising 5.5 million histopathology whole slide images, collected from three medical institutions Charité - Universitätsmedizin Berlin, LMU Munich, and Mayo Clinic.",
+    "abstract_zh": "病理学基础模型大大推动了计算病理学的可能性——然而在性能、稳健性和计算需求方面存在权衡，这限制了它们的临床应用。在本报告中，我们介绍了Atlas 2、Atlas 2-B和Atlas 2-S三个病理视觉基础模型，它们通过在八十个公共基准上的综合评估中展示一流的预测性能、稳健性和资源效率，从而弥补了这些不足。我们的模型是在迄今为止最大的病理基础模型数据集上训练的，该数据集包含来自三家医疗机构——柏林夏里特医学院（Charité - Universitätsmedizin Berlin）、慕尼黑路德维希马克西米连大学（LMU Munich）——收集的550万张组织病理学全切片图像，...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [
       "医学影像与脑疾病诊断"
@@ -2052,13 +2056,15 @@
     "doi": "10.48550/ARXIV.2606.12346",
     "dblp_key": "journals/corr/abs-2606-12346",
     "paper_url": "https://doi.org/10.48550/ARXIV.2606.12346",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2606.12346",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2606-12346",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Hematoxylin and eosin (H&E) staining is the cornerstone of histopathology, yet scalable, quantitative analysis of H&E whole-slide images (WSIs) remains a central challenge in computational pathology. We present Atlas H&E-TME, an AI-based system built on the Atlas family of pathology foundation models that predicts tissue quality, tissue region, and cell type labels across multiple cancer types, yielding over 4,500 quantitative readouts per slide at cell-level resolution. A key challenge to validating such systems is overcoming morphological ambiguity inherent to H&E-only ground truth and the limited scalability of more informed references drawing on modalities such as immunohistochemistry (IHC). We address this with a dual validation framework combining biologically grounded depth with technical and morphological breadth. For depth, we propose an IHC-informed multi-pathologist consensus protocol that substantially improves inter-rater agreement over conventional H&E-only annotation. This yields a molecularly grounded reference against which we compare Atlas H&E-TME and pathologists working from H&E alone. For breadth, we benchmark Atlas H&E-TME on over 200,000 high-confidence H&E-only pathologist annotations across 1,500+ cases spanning eight cancer types and their most common metastatic sites, with subtypes covering >90% of clinical cases per cancer type, drawn from 25+ sources and 8+ scanner models. Benchmarked against the IHC-informed consensus, Atlas H&E-TME matches or exceeds pathologist H&E-only performance and generalizes consistently and robustly across this broad morphological and technical scope. In doing so, Atlas H&E-TME turns the H&E slide -- the most ubiquitous data in pathology -- into a scalable, quantitative window into the tumor and its microenvironment, laying a foundation for the next generation of tissue-based biomarkers in translational and clinical research.",
+    "abstract_zh": "苏木精和伊红（H&E）染色是组织病理学的基石，但对H&E全片影像（WSIs）进行可扩展、定量分析仍是计算病理学中的核心挑战。我们介绍Atlas H&E-TME，这是一套基于Atlas病理基础模型的AI系统，能够预测多种癌症类型的组织质量、组织区域和细胞类型标记，每片切片在细胞级分辨率下可获得超过4500个定量读数。验证此类系统的一个关键挑战是克服仅H&E基础信息固有的形态学模糊性，以及利用免疫组织化学（IHC）等方法提供更专业参考文献有限的扩展性。我们通过双重验证框架来应对这一问题......",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "医学影像与脑疾病诊断"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
     "status": "预印本（arXiv/CoRR）",
     "source_kind": "dblp_sparql_verified",
@@ -2141,14 +2147,15 @@
     "doi": "10.48550/ARXIV.2608.23803",
     "dblp_key": "journals/corr/abs-2608-23803",
     "paper_url": "https://doi.org/10.48550/ARXIV.2608.23803",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2608.23803",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2608-23803",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Lung cancer tissue diagnostics is complex, as therapy decisions in precision oncology rely on the integration of histomorphological, immunohistochemical, and molecular features. Yet pathological assessment remains largely visual and semi-quantitative and shows interobserver variability, while existing artificial intelligence (AI) tools cover only selected tasks, rarely reach generalizable expert-level performance, and lack prospective clinical validation. To address these challenges, we developed and clinically validated LUCAID, an agentic AI system for precision lung cancer pathology. An integrative agent couples diagnostic reasoning with nine modules that cover the full routine workflow, from quality control, tumor detection and segmentation, histological subtyping, tumor microenvironment profiling, tumor cellularity quantification, and predictive biomarker scoring (PD-L1, MET, TROP-2) to automated structured report generation. LUCAID enables users to interactively query the module outputs and generate reports that contextualize the results. Against large-scale expert ground-truth annotations, the analysis modules achieved F1 scores of 0.82-0.95. In prospective clinical validation, LUCAID reached 93.0% concordance with an expert-panel adjudicated reference standard across clinically actionable decisions, compared with 68.3-81.1% for five experienced thoracic pathologists.",
+    "abstract_zh": "肺癌组织诊断非常复杂，因为精准肿瘤学中的治疗决策依赖于组织形态学、免疫组织化学和分子特征的整合。然而，病理评估仍主要是视觉和半定量的，并且存在观察者间的差异，而现有的人工智能（AI）工具仅涵盖部分任务，难以达到可推广的专家水平表现，并且缺乏前瞻性临床验证。为应对这些挑战，我们开发并临床验证了LUCAID，一种用于精准肺癌病理的智能AI系统。该集成智能体将诊断推理与九个模块结合在一起，覆盖完整的常规工作流程，从质量控制、肿瘤检测和分割...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [
-      "多模态与大语言模型"
+      "多模态与大语言模型",
+      "医学影像与脑疾病诊断"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
     "status": "预印本（arXiv/CoRR）",
@@ -2289,13 +2296,15 @@
     "doi": "10.48550/ARXIV.2604.12075",
     "dblp_key": "journals/corr/abs-2604-12075",
     "paper_url": "https://doi.org/10.48550/ARXIV.2604.12075",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2604.12075",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2604-12075",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "The tumor microenvironment (TME) plays a central role in cancer progression, treatment response, and patient outcomes, yet large-scale, consistent, and quantitative TME characterization from routine hematoxylin and eosin (H&E)-stained histopathology remains scarce. We introduce OpenTME, an open-access dataset of pre-computed TME profiles derived from 5,268 H&E-stained whole-slide images across ten cancer types (bladder, breast, colorectal, head and neck, liver, lung, ovarian, pancreatic, prostate, and stomach cancer) from The Cancer Genome Atlas (TCGA). All outputs were generated using HETA (H&E Tissue Analysis), an AI-powered application built on the Atlas family of pathology foundation models, which performs tissue quality control, tissue segmentation, cell detection and classification, tumor zone and tertiary lymphoid structure (TLS) detection, and spatial neighborhood analysis, yielding over 20,000 quantitative readouts per slide at cell-level resolution, including curated features such as tumor-infiltrating lymphocytes, tumor mitotic index, or mature TLS counts. OpenTME is available for non-commercial academic research on Hugging Face. We will continue to expand OpenTME over time and anticipate it will serve as a resource for biomarker discovery, spatial biology research, and the development of computational methods for TME analysis.",
+    "abstract_zh": "肿瘤微环境（TME）在癌症进展、治疗反应和患者预后中起着核心作用，但来自常规苏木精-伊红（H&E）染色组织病理学的大规模、一致性和定量的TME表征仍然稀缺。我们介绍了OpenTME，这是一个开放访问的数据集，包含来自癌症基因组图谱（TCGA）的10种癌症类型（膀胱癌、乳腺癌、结直肠癌、头颈癌、肝癌、肺癌、卵巢癌、胰腺癌、前列腺癌和胃癌）的5,268张H&E染色全切片图像预计算的TME特征。所有输出均使用HETA（H&E组织分析）生成，这是一款基于Atlas系列病理基础模型构建的AI驱动应用，能够进行组织质量控制、组织...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "医学影像与脑疾病诊断"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
     "status": "预印本（arXiv/CoRR）",
     "source_kind": "dblp_sparql_verified",
@@ -2349,11 +2358,11 @@
     "doi": "10.48550/ARXIV.2606.30778",
     "dblp_key": "journals/corr/abs-2606-30778",
     "paper_url": "https://doi.org/10.48550/ARXIV.2606.30778",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2606.30778",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2606-30778",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Mapping a chemical reaction network, the graph of minima and transition states (TS) and the elementary reactions connecting them, is the natural language of chemistry, from catalysis to combustion to the origin of life. Constructing such a reaction network for a given chemistry has been impractical: it requires finding and characterizing tens of thousands of TS, a task for which traditional methods such as density functional theory (DFT) are typically prohibitively slow and require reactant and product as input. We introduce ReactionAtlas, which builds a reaction network $\\textit{ab origine}$ from a handful of seed molecules and without hand-crafted rules. Specifically, our machine-learned generative model proposes reactions from kinetically sampled candidate compounds and a DFT-trained machine learned force field (MLFF) filters them to valid TS, the resulting products of which enter the search as new seeds. Starting from eight pre-biotic seeds (CH$_2$O, H$_2$O, OH$^-$, H$_3$O$^+$, CO$_2$, H$_2$CO$_3$, HCO$_3^-$, H), ReactionAtlas discovers $\\sim$47,000 reactions among $\\sim$12,000 compounds. The MLFF TSs match the PBE0 references within 0.5 Å RMSD in 85% of the cases and can be easily brought to the PBE0 level. Thus, ReactionAtlas maps small carbohydrate chemistry up to C$_4$H$_8$O$_4$ at unprecedented scale and accuracy, including charge and stereo information. It enables novel insights into many well-studied reaction paths, including the formose cycle, which we highlight for its centrality to the chemical origins of life. Notably, our framework also allows establishing alternative reaction pathways for formose chemistry.",
+    "abstract_zh": "绘制化学反应网络——极小态和过渡态（TS）图以及连接它们的基本反应——是化学的自然语言，从催化到燃烧再到生命的起源。为特定化学构建这样的反应网络并不切实际：这需要寻找并表征数万个TS，而传统方法如密度泛函理论（DFT）通常极其缓慢，且需要反应物和产物作为输入。我们介绍ReactionAtlas，它从少数种子分子构建反应网络，无需手工规则。具体来说，我们的机器学习生成模型提出了来自动力学的反应......",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
@@ -2432,9 +2441,15 @@
     "source_record_ids": [
       "klaus_robert_muller_d6af7683afd56471"
     ],
-    "resource_ids": [],
-    "code_urls": [],
-    "data_urls": [],
+    "resource_ids": [
+      "res_gh_2b066bcc1715"
+    ],
+    "code_urls": [
+      "https://github.com/mx-e/reaction-atlas"
+    ],
+    "data_urls": [
+      "https://github.com/mx-e/reaction-atlas"
+    ],
     "model_urls": [],
     "scholar_categories": {
       "klaus_robert_muller": {
@@ -2449,7 +2464,7 @@
     "primary_categories_by_scholar": [
       "Klaus-Robert Müller：生理情感数据库、基准与综述"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "eeg_affect_bench",
     "primary_category": "生理情感数据库、基准与综述"
@@ -2472,13 +2487,15 @@
     "doi": "10.48550/ARXIV.2606.06224",
     "dblp_key": "journals/corr/abs-2606-06224",
     "paper_url": "https://doi.org/10.48550/ARXIV.2606.06224",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2606.06224",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2606-06224",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Explanations of multiple instance learning (MIL) models are widely used for validation and discovery in digital histopathology. Existing methods primarily rely on heatmaps that highlight influential regions but do not explain how evidence from different tissue regions is combined to produce a prediction. This limits interpretability, especially when decisions depend on interactions between tissue features. We introduce Symbolic explainable MIL (Symb-xMIL), a post-hoc explanation framework that quantifies how a MIL model's behavior aligns with human-readable decision rules, expressed as logical relationships (e.g., AND, OR, NOT) between input features. These alignment scores reveal semantic patterns underlying the model's predictions. We evaluate Symb-xMIL on synthetic and real-world histopathology datasets. On synthetic MIL data, Symb-xMIL reliably recovers ground-truth logical rules. In a clinical tumor detection task, the best-aligned rules uncover heterogeneous decision patterns and expose hidden model errors. On an HPV-prediction task on TCGA-HNSCC, a cohort of head and neck cancer, our framework refines patient survival stratification beyond HPV status with potential clinical relevance. Overall, Symb-xMIL extends MIL explainability beyond visual attribution toward structured, rule-based reasoning, enabling more transparent and semantically grounded interpretation of model predictions.",
+    "abstract_zh": "多实例学习（MIL）模型的解释在数字组织病理学中被广泛用于验证和发现。现有方法主要依赖热图来突出重要区域，但并未解释来自不同组织区域的证据如何组合以生成预测。这限制了可解释性，尤其当决策依赖于组织特征之间的相互作用时。我们引入了符号可解释多实例学习（Symb-xMIL），这是一种后置解释框架，用于量化MIL模型的行为与人类可读决策规则的一致性，这些规则以输入特征之间的逻辑关系（例如 AND、OR、NOT）表示。这些一致性评分揭示了模型预测背后的语义模式。我们评估了...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "医学影像与脑疾病诊断"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
     "status": "预印本（arXiv/CoRR）",
     "source_kind": "dblp_sparql_verified",
@@ -2536,7 +2553,7 @@
     "abstract_en": "In recent years, Explainable AI (XAI) methods have facilitated profound validation and knowledge extraction from ML models. While extensively studied for classification, few XAI solutions have addressed the challenges specific to regression models. In regression, explanations need to be precisely formulated to address specific user queries (e.g. distinguishing between ‘ why is the output above 0? ’ and ‘ why is the output above 50? ’). They should furthermore reflect the model’s behaviour on the relevant data sub-manifold. In this paper, we introduce XpertAI , a framework that disentangles the prediction strategy into multiple output range-specific sub-strategies and allows the formulation of precise queries about the model as a linear combination of those sub-strategies. XpertAI is formulated generally to work alongside popular XAI attribution techniques, based on occlusion, gradient integration, or reverse propagation. Qualitative and quantitative results demonstrate the benefits of our approach.",
     "abstract_zh": "近年来，可解释的人工智能（XAI）方法促进了机器学习模型的深入验证和知识提取。虽然对分类进行了广泛的研究，但很少有 XAI 解决方案能够解决回归模型特有的挑战。在回归中，需要精确地制定解释来解决特定的用户查询（例如区分“为什么输出高于 0？”和“为什么输出高于 50？”）。它们还应该反映模型在相关数据子流形上的行为。在本文中，我们介绍了 XpertAI，这是一个框架，它将预测策略分解为多个特定于输出范围的子策略，并允许将模型的精确查询制定为线性梳......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
     "status": "已索引出版/会议记录",
@@ -2790,7 +2807,7 @@
     "abstract_en": "While machine learning (ML) models have been able to achieve unprecedented accuracies across various prediction tasks in quantum chemistry, it is now apparent that accuracy on a test set alone is not a guarantee for robust chemical modeling such as stable molecular dynamics (MD). To go beyond accuracy, we use explainable artificial intelligence (XAI) techniques to develop a general analysis framework for atomic interactions and apply it to the SchNet and PaiNN neural network models. We compare these interactions with a set of fundamental chemical principles to understand how well the models have learned the underlying physicochemical concepts from the data. We focus on the strength of the interactions for different atomic species, how predictions for intensive and extensive quantum molecular properties are made, and analyze the decay and many-body nature of the interactions with interatomic distance. Models that deviate too far from known physical principles produce unstable MD trajectories, even when they have very high energy and force prediction accuracy. We also suggest further improvements to the ML architectures to better account for the polynomial decay of atomic interactions.",
     "abstract_zh": "虽然机器学习 (ML) 模型已经能够在量子化学的各种预测任务中实现前所未有的准确性，但现在很明显，仅测试集的准确性并不能保证稳定分子动力学 (MD) 等稳健的化学模型。为了超越准确性，我们使用可解释的人工智能 (XAI) 技术来开发原子相互作用的通用分析框架，并将其应用于 SchNet 和 PaiNN 神经网络模型。我们将这些相互作用与一组基本化学原理进行比较，以了解模型从数据中学习基本物理化学概念的程度。我们关注不同原子种类相互作用的强度，如何预测......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 33,
+    "cited_by_count": 36,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5112005638）",
     "status": "已索引出版记录",
@@ -2951,10 +2968,10 @@
     "paper_url": "https://doi.org/10.1039/d4sc06529h",
     "pdf_url": "https://pubs.rsc.org/en/content/articlepdf/2025/sc/d4sc06529h",
     "source_url": "https://openalex.org/W4407320154",
-    "abstract_en": "Assessing the performance of modern machine learning force fields across diverse chemical systems to identify their strengths and limitations within the TEA Challenge 2023.",
+    "abstract_en": "Atomistic simulations are routinely employed in academia and industry to study the behavior of molecules, materials, and their interfaces. Central to these simulations are force fields (FFs), whose development is challenged by intricate interatomic interactions at different spatio-temporal scales and the vast expanse of chemical space. Machine learning (ML) FFs, trained on quantum-mechanical energies and forces, have shown the capacity to achieve sub-kcal (mol-1 Å-1) accuracy while maintaining computational efficiency. The TEA Challenge 2023 rigorously evaluated commonly used MLFFs across diverse applications, highlighting their strengths and weaknesses. Participants trained their models using provided datasets, and the results were systematically analyzed to assess the ability of MLFFs to reproduce potential energy surfaces, handle incomplete reference data, manage multi-component systems, and model complex periodic structures. This publication describes the datasets, outlines the proposed challenges, and presents a detailed analysis of the accuracy, stability, and efficiency of the MACE, SO3krates, sGDML, SOAP/GAP, and FCHL19* architectures in molecular dynamics simulations. The models represent the MLFF developers who participated in the TEA Challenge 2023. All results presented correspond to the state of the ML architectures as of October 2023. A comprehensive analysis of the molecular dynamics results obtained with different MLFFs will be presented in the second part of this manuscript.",
     "abstract_zh": "评估现代机器学习力场在不同化学系统中的表现，以确定它们在 2023 年 TEA 挑战赛中的优势和局限性。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 39,
+    "cited_by_count": 41,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5107838719）",
     "status": "已索引出版记录",
@@ -2999,7 +3016,7 @@
     "title_en": "Towards Robust Foundation Models for Digital Pathology",
     "title_zh": "建立稳健的数字病理学基础模型",
     "year": 2025,
-    "venue": "CoRR",
+    "venue": "Nature Communications",
     "authors": [
       "Jonas Teuwen",
       "Lukas Ruff",
@@ -3022,13 +3039,13 @@
     "abstract_en": "Biomedical Foundation Models (FMs) are transforming AI-enabled healthcare research and entering clinical validation. However, their susceptibility to learning non-biological features — including variations in laboratory procedures and scanner hardware — poses risks for clinical deployment. We introduce PathoROB, a public benchmark quantifying FM robustness to non-biological features. Representation-level robustness is assessed using the robustness index, while output-level robustness is evaluated across clinically relevant settings, including patch- and slide-level prediction, case retrieval, and clustering tasks. Our experiments reveal robustness deficits across all 20 evaluated FMs, with substantial differences between them. We find that non-robust FM representations can cause major diagnostic downstream errors preventing safe clinical adoption. Using more robust FMs, vision-language alignment, and post-hoc robustification reduces (but does not yet eliminate) the risk of such errors. This work establishes that robustness evaluation is essential for validating pathology FMs before clinical adoption and provides a blueprint for assessing and improving robustness across biomedical domains. Biomedical Foundation Models (FMs) can be susceptible to learning non-biological features that pose risk for clinical deployment. Here, the authors introduce PathoROB, a public benchmark framework to quantify robustness to non-biological features across 20 FMs and the corresponding impact on downstream clinical errors.",
     "abstract_zh": "生物医学基础模型 (FM) 正在改变人工智能支持的医疗保健研究并进入临床验证。然而，它们对学习非生物特征的敏感性——包括实验室程序和扫描仪硬件的变化——给临床部署带来了风险。我们引入 PathoROB，这是一个量化 FM 对非生物特征的鲁棒性的公共基准。使用稳健性指数评估表示级稳健性，而在临床相关设置中评估输出级稳健性，包括补丁和幻灯片级预测、病例检索和聚类任务。我们的实验揭示了所有 20 个评估的 FM 的鲁棒性缺陷，并且它们之间存在显着差异。我们发现...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 58,
+    "cited_by_count": 64,
     "topics": [
       "多模态与大语言模型",
       "医学影像与脑疾病诊断"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
-    "status": "预印本（arXiv/CoRR）",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
     "record_id": "klaus_robert_muller_6b3f44ddd3fd8de3",
     "global_record_id": "6b3f44ddd3fd8de3",
@@ -3091,7 +3108,7 @@
     "abstract_en": "To advance the transparency of learning machines such as Deep Neural Networks (DNNs), the field of Explainable AI (XAI) was established to provide interpretations of DNNs' predictions. While different explanation techniques exist, a popular approach is given in the form of attribution maps, which illustrate, given a particular data point, the relevant patterns the model has used for making its prediction. Although Bayesian models such as Bayesian Neural Networks (BNNs) have a limited form of transparency built-in through their prior weight distribution, they lack explanations of their predictions for given instances. In this work, we take a step toward combining these two perspectives by examining how local attributions can be extended to BNNs. Within the Bayesian framework, network weights follow a probability distribution; hence, the standard point explanation extends naturally to an explanation distribution. Viewing explanations probabilistically, we aggregate and analyze multiple local attributions drawn from an approximate posterior to explore variability in explanation patterns. The diversity of explanations offers a way to further explore how predictive rationales may vary across posterior samples. Quantitative and qualitative experiments on toy and benchmark data, as well as on a real-world pathology dataset, illustrate that our framework enriches standard explanations with uncertainty information and may support the visualization of explanation stability.",
     "abstract_zh": "为了提高深度神经网络 (DNN) 等学习机器的透明度，建立了可解释人工智能 (XAI) 领域，以提供对 DNN 预测的解释。虽然存在不同的解释技术，但一种流行的方法是以归因图的形式给出的，它说明了给定特定数据点的模型用于进行预测的相关模式。尽管贝叶斯神经网络 (BNN) 等贝叶斯模型通过其先验权重分布内置了有限形式的透明度，但它们缺乏对给定实例的预测的解释。在这项工作中，我们通过研究如何将本地归因扩展到 B...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 37,
+    "cited_by_count": 38,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
     "status": "已索引出版/会议记录",
@@ -3153,7 +3170,7 @@
     "abstract_en": "Unsupervised learning has become an essential building block of artifical intelligence systems. The representations it produces, for example, in foundation models, are critical to a wide variety of downstream applications. It is therefore important to carefully examine unsupervised models to ensure not only that they produce accurate predictions on the available data but also that these accurate predictions do not arise from a Clever Hans (CH) effect. Here, using specially developed explainable artifical intelligence techniques and applying them to popular representation learning and anomaly detection models for image data, we show that CH effects are widespread in unsupervised learning. In particular, through use cases on medical and industrial inspection data, we demonstrate that CH effects systematically lead to significant performance loss of downstream models under plausible dataset shifts or reweighting of different data subgroups. Our empirical findings are enriched by theoretical insights, which point to inductive biases in the unsupervised learning machine as a primary source of CH effects. Overall, our work sheds light on unexplored risks associated with practical applications of unsupervised learning and suggests ways to systematically mitigate CH effects, thereby making unsupervised learning more robust.",
     "abstract_zh": "无监督学习已成为人工智能系统的重要组成部分。例如，它在基础模型中生成的表示对于各种下游应用程序至关重要。因此，仔细检查无监督模型非常重要，不仅要确保它们对可用数据产生准确的预测，而且要确保这些准确的预测不是由聪明的汉斯 (CH) 效应产生的。在这里，我们使用专门开发的可解释人工智能技术并将其应用于流行的表示学习和图像数据异常检测模型，我们表明 CH 效应在无监督学习中广泛存在。特别是，通过医疗和工业领域的用例...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 83,
+    "cited_by_count": 89,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
     "status": "已索引出版/会议记录",
@@ -3359,7 +3376,7 @@
     "abstract_en": "Deep neural networks have achieved success across a wide range of applications, including as models of human behaviour and neural representations in vision tasks 1,2 . However, neural network training and human learning differ in fundamental ways, and neural networks often fail to generalize as robustly as humans do 3,4 , raising questions regarding the similarity of their underlying representations. We need to determine what is missing for modern learning systems to exhibit more human-aligned behaviour. Here we highlight a key misalignment between vision models and humans: whereas human conceptual knowledge is hierarchically organized from fine- to coarse-scale distinctions (for example, ref. 5 ), model representations do not accurately capture all these levels of abstraction. To address this misalignment, we first train a teacher model to imitate human judgements, then transfer human-aligned structure from its representations to refine the representations of pretrained state-of-the-art vision foundation models via fine-tuning. These human-aligned models more accurately approximate human behaviour and uncertainty across a wide range of similarity tasks, including a dataset of human judgements spanning multiple levels of semantic abstractions. They also perform better on a diverse set of machine learning tasks, increasing generalization and out-of-distribution robustness. Thus, infusing neural networks with additional human knowledge yields a best-of-both-worlds representation that is both more consistent with human cognitive judgements and more practically useful, paving the way towards more robust, interpretable and human-aligned artificial intelligence systems.",
     "abstract_zh": "深度神经网络在广泛的应用中取得了成功，包括作为人类行为模型和视觉任务中的神经表示 1,2 。然而，神经网络训练和人类学习在根本上有所不同，并且神经网络通常无法像人类一样稳健地进行泛化 3,4 ，从而引发了关于其底层表示的相似性的问题。我们需要确定现代学习系统缺少什么才能表现出更加人性化的行为。在这里，我们强调视觉模型和人类之间的一个关键的不一致：虽然人类概念知识是从精细到粗略的区别分层组织的（例如，参考文献 5），但模型表示并不能准确地...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 93,
+    "cited_by_count": 99,
     "topics": [
       "脑电基础大模型"
     ],
@@ -3420,11 +3437,11 @@
     "doi": "10.48550/ARXIV.2512.20003",
     "dblp_key": "journals/corr/abs-2512-20003",
     "paper_url": "https://doi.org/10.48550/ARXIV.2512.20003",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2512.20003",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2512-20003",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Sampling from unnormalized probability densities is a pervasive challenge across the computational and physical sciences. Diffusion models provide a powerful generative framework for this task, but their success relies on accurately estimating the score of the perturbed target distribution. Current approaches face a dichotomy between two standard estimation methods: the Denoising Score Identity (DSI) requires data samples and exhibits high variance at low noise levels, whereas the Target Score Identity (TSI) relies on the energy function and suffers from diverging variance at high noise levels. In this work, we reconcile both approaches by introducing the Control Variate Score Identity (CVSI), an unbiased estimator with an analytically optimal, state- and time-dependent control coefficient that theoretically minimizes variance over the entire diffusion process. CVSI serves as a robust plug-in estimator that significantly enhances performance and efficiency in data-free sampler learning and training-free diffusion sampling. These gains scale to complex, high-dimensional energy-based models.",
+    "abstract_zh": "从未归一化的概率密度中进行采样是计算科学和物理科学中普遍存在的挑战。扩散模型为这一任务提供了强大的生成框架，但它们的成功依赖于对扰动目标分布的得分进行准确估计。当前的方法在两种标准估计方法之间面临两难：去噪得分恒等式（DSI）需要数据样本，并且在低噪声水平下具有高方差，而目标得分恒等式（TSI）依赖于能量函数，并且在高噪声水平下方差会发散。在本工作中，我们通过引入控制变量得分恒等式（CVSI）来调和这两种方法，这是一种无偏估计器，具有解析最优性...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
@@ -3534,7 +3551,7 @@
     "title_en": "How simple can you go? An off-the-shelf transformer approach to molecular dynamics",
     "title_zh": "你能有多简单？一种现成的分子动力学Transformer方法",
     "year": 2025,
-    "venue": "CoRR",
+    "venue": "The Journal of Chemical Physics",
     "authors": [
       "Stefan Ganscha",
       "Oliver T. Unke",
@@ -3551,12 +3568,12 @@
     "abstract_en": "Most current neural networks for molecular dynamics (MD) include physical inductive biases, resulting in specialized and complex architectures. This is in contrast to most other machine learning domains, where specialist approaches are increasingly replaced by general-purpose architectures trained on vast datasets. In line with this trend, several recent studies have questioned the necessity of architectural features commonly found in MD models, such as built-in rotational equivariance or energy conservation. In this study, we contribute to the ongoing discussion by evaluating the performance of an MD model with as few specialized architectural features as possible. We present a recipe for MD using an edge transformer (ET), an \"off-the-shelf\" transformer architecture that has been minimally modified for the MD domain, termed MD-ET. Our model implements neither built-in equivariance nor energy conservation. We use a simple supervised pretraining scheme on ∼30 × 106 molecular structures from the QCML database. Using this \"off-the-shelf\" approach, we show state-of-the-art results on several benchmarks after fine-tuning for a small number of steps. Using MD-ET as a simple and expressive testbed, we examine the effects of being only approximately equivariant and energy conserving for MD simulations and thereby try to evaluate the practical usefulness of unconstrained MD models. While our model exhibits runaway energy increases on larger structures, we show approximately energy-conserving NVE simulations for a range of small structures.",
     "abstract_zh": "当前大多数分子动力学 (MD) 神经网络都包含物理归纳偏差，从而产生专门且复杂的架构。这与大多数其他机器学习领域形成鲜明对比，在这些领域，专业方法越来越多地被在大量数据集上训练的通用架构所取代。与这一趋势相一致，最近的几项研究质疑 MD 模型中常见的架构特征的必要性，例如内置旋转等方差或能量守恒。在这项研究中，我们通过评估具有尽可能少的专门架构特征的 MD 模型的性能，为正在进行的讨论做出了贡献。我们提出了一种使用边缘Transformer (ET) 的 MD 方法，这是一种“现成的...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 18,
+    "cited_by_count": 20,
     "topics": [
       "脑电基础大模型"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
-    "status": "预印本（arXiv/CoRR）",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
     "record_id": "klaus_robert_muller_95c824db8e4f374e",
     "global_record_id": "95c824db8e4f374e",
@@ -3842,7 +3859,7 @@
     "abstract_en": "Despite advances in precision oncology, clinical decision-making still relies on limited variables and expert knowledge. To address this limitation, we combined multimodal real-world data and explainable artificial intelligence (xAI) to introduce AI-derived (AID) markers for clinical decision support. We used xAI to decode the outcome of 15,726 patients across 38 solid cancer entities based on 350 markers, including clinical records, image-derived body compositions, and mutational tumor profiles. xAI determined the prognostic contribution of each clinical marker at the patient level and identified 114 key markers that accounted for 90% of the neural network's decision process. Moreover, xAI enabled us to uncover 1,373 prognostic interactions between markers. Our approach was validated in an independent cohort of 3,288 patients with lung cancer from a US nationwide electronic health record-derived database. These results show the potential of xAI to transform the assessment of clinical variables and enable personalized, data-driven cancer care.",
     "abstract_zh": "尽管精准肿瘤学取得了进步，但临床决策仍然依赖于有限的变量和专家知识。为了解决这一限制，我们结合了多模式现实世界数据和可解释的人工智能 (xAI)，引入人工智能衍生 (AID) 标记物用于临床决策支持。我们使用 xAI 根据 350 个标记物（包括临床记录、图像衍生的身体成分和突变肿瘤概况）解码 38 个实体癌症实体的 15,726 名患者的结果。 xAI 确定了每个临床标志物在患者层面的预后贡献，并确定了 114 个关键标志物，这些标志物占神经网络决策过程的 90%。此外，xAI 使我们能够发现 1,373 个预后相互作用......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 97,
+    "cited_by_count": 104,
     "topics": [
       "多模态与大语言模型",
       "医学影像与脑疾病诊断"
@@ -3974,7 +3991,7 @@
     "abstract_en": "Diffusion Transformers (DiTs) have demonstrated strong performance in generative modeling, particularly in image synthesis, making them a compelling choice for molecular conformer generation. However, applying DiTs to molecules introduces novel challenges, such as integrating discrete molecular graph information with continuous 3D geometry, handling Euclidean symmetries, and designing conditioning mechanisms that generalize across molecules of varying sizes and structures. We propose DiTMC, a framework that adapts DiTs to address these challenges through a modular architecture that separates the processing of 3D coordinates from conditioning on atomic connectivity. To this end, we introduce two complementary graph-based conditioning strategies that integrate seamlessly with the DiT architecture. These are combined with different attention mechanisms, including both standard non-equivariant and SO(3)-equivariant formulations, enabling flexible control over the trade-off between between accuracy and computational efficiency. Experiments on standard conformer generation benchmarks (GEOM-QM9, -DRUGS, -XL) demonstrate that DiTMC achieves state-of-the-art precision and physical validity. Our results highlight how architectural choices and symmetry priors affect sample quality and efficiency, suggesting promising directions for large-scale generative modeling of molecular structures. Code is available at https://github.com/ML4MolSim/dit_mc.",
     "abstract_zh": "扩散Transformer (DiT) 在生成建模中表现出强大的性能，特别是在图像合成中，使其成为分子构象异构体生成的令人信服的选择。然而，将 DiT 应用于分子会带来新的挑战，例如将离散分子图信息与连续 3D 几何结构集成、处理欧几里得对称性以及设计可推广到不同大小和结构的分子的调节机制。我们提出了 DiTMC，这是一个通过模块化架构调整 DiT 来应对这些挑战的框架，该架构将 3D 坐标的处理与原子连接性的调节分开。为此，我们引入了两种互补的基于图的调节策略......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 10,
+    "cited_by_count": 11,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
     "status": "已索引出版/会议记录",
@@ -3992,8 +4009,12 @@
     "source_record_ids": [
       "klaus_robert_muller_846203cbe4c433b1"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_0b3d4b94f1e9"
+    ],
+    "code_urls": [
+      "https://github.com/ML4MolSim/dit_mc"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -4009,7 +4030,7 @@
     "primary_categories_by_scholar": [
       "Klaus-Robert Müller：生理情感数据库、基准与综述"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "eeg_affect_bench",
     "primary_category": "生理情感数据库、基准与综述"
@@ -4039,7 +4060,7 @@
     "abstract_en": "High Resolution Image Download MS PowerPoint Slide Machine Learning Force Fields (MLFFs) promise to enable general molecular simulations that can simultaneously achieve efficiency, accuracy, transferability, and scalability for diverse molecules, materials, and hybrid interfaces. A key step toward this goal has been made with the GEMS approach to biomolecular dynamics [Unke et al., Sci. Adv. 2024, 10, eadn4397]. This work introduces the SO3LR method that integrates the fast and stable SO3krates neural network for semilocal interactions with universal pairwise force fields designed for short-range repulsion, long-range electrostatics, and dispersion interactions. SO3LR is trained on a diverse set of 4 million neutral and charged molecular complexes computed at the PBE0+MBD level of quantum mechanics, ensuring broad coverage of covalent and noncovalent interactions. Our approach is characterized by computational and data efficiency, scalability to 200 thousand atoms on a single GPU, and reasonable to high accuracy across the chemical space of organic (bio)molecules. SO3LR is applied to study units of four major biomolecule types, polypeptide folding, and nanosecond dynamics of larger systems such as a protein, a glycoprotein, and a lipid bilayer, all in explicit solvent. Finally, we discuss future challenges toward truly general molecular simulations by combining MLFFs with traditional atomistic models.",
     "abstract_zh": "High Resolution Image Download MS PowerPoint Slide Machine Learning Force Fields (MLFFs) promise to enable general molecular simulations that can simultaneously achieve efficiency, accuracy, transferability, and scalability for diverse molecules, materials, and hybrid interfaces.利用 GEMS 生物分子动力学方法，我们向这一目标迈出了关键一步 [Unke et al., Sci.副词。 2024, 10, eadn4397]。 This work introduces the SO3LR method that integrates the fast and stable SO3krates neural network for semilocal interactions with universal pairwise force fields designed for short-range repulsion, long-range electrostatics, and dispersion interactions. SO3LR 经过 400 万个中性和带电分子组合的多样化训练...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 174,
+    "cited_by_count": 182,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5107838719）",
     "status": "已索引出版记录",
@@ -4363,11 +4384,11 @@
     "doi": "10.48550/ARXIV.2502.08598",
     "dblp_key": "journals/corr/abs-2502-08598",
     "paper_url": "https://doi.org/10.48550/ARXIV.2502.08598",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2502.08598",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2502-08598",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Diffusion models have been widely adopted as a powerful generative framework across numerous scientific domains, yet their inherently iterative sampling process remains a significant computational bottleneck. While this is typically mitigated by reducing the number of reverse diffusion steps, sample quality becomes highly sensitive to the chosen noise schedule, i.e. the manner in which noise is introduced and the signal is reduced at each step. Although prior work has improved on the original variance-preserving and variance-exploding schedules, these approaches passively adjust the total variance, without direct independent control over it. In this work, we propose a novel total-variance/signal-to-noise-ratio disentangled (TV/SNR) framework, where TV and SNR can be controlled independently. Our approach reveals that schedules with exponentially exploding TV can be consistently improved by adopting a constant TV schedule while preserving the underlying SNR schedule. Furthermore, we demonstrate that generalizing the SNR schedule of optimal transport flow matching significantly enhances generation efficiency. Crucially, these gains remain consistent across various reverse diffusion solvers and reduce the search space to two independent and interpretable parameters, enabling fast and robust sampling for complex scientific applications, such as molecular structure generation.",
+    "abstract_zh": "扩散模型作为一种强大的生成框架，已被广泛应用于众多科学领域，然而其固有的迭代采样过程仍然是一个重要的计算瓶颈。虽然通常通过减少逆扩散步骤的数量来缓解这一问题，但样本质量会对所选择的噪声计划高度敏感，即噪声引入和信号在每一步减少的方式。尽管先前的工作已经改进了原始的方差保持（variance-preserving）和方差爆炸（variance-exploding）计划，这些方法是被动地调整总方差，而没有对其进行直接的独立控制。在本工作中，我们提出了一种新颖的总方差/信噪比解耦（TV/SNR）框架…",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
@@ -4429,7 +4450,7 @@
     "abstract_en": "Data augmentation has shown to be effective for improving generalization performance of deep neural networks , especially in the regime of high noise and scarce data. However, this approach has not been applied to industrial aging processes (IAP) forecasting, where observed data are multimodal time-series, and therefore existing augmentation methods are not suitable for data generation. In this paper, we propose Seq-MVAE, a generative architecture that can generate complex time-series data consisting of multiple heterogeneous modalities. Seq-MVAE is capable of conditional generation, i.e., Seq-MVAE learns the joint distribution across the modalities, and allows users to generate a part of the modalities that are coherent with the other (given) modalities. This enables not only missing value imputation but also conditional generation, which is known to be crucial for data augmentation. We evaluate the generative performance and other aspects of Seq-MVAE on an artificial dataset generated based designed to simulate an industrial aging process, and show the effectiveness of data augmentation by Seq-MVAE on a real-world dataset acquired from an industrial plant.",
     "abstract_zh": "数据增强已被证明可以有效提高深度神经网络的泛化性能，特别是在高噪声和稀缺数据的情况下。然而，这种方法尚未应用于工业老化过程（IAP）预测，其中观测到的数据是多模态时间序列，因此现有的增强方法不适合数据生成。在本文中，我们提出了 Seq-MVAE，这是一种生成架构，可以生成由多种异构模态组成的复杂时间序列数据。 Seq-MVAE 能够进行条件生成，即 Seq-MVAE 学习跨模态的联合分布，并允许用户生成与其他模态一致的一部分（给定...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -4496,7 +4517,7 @@
     "abstract_en": "Machine learned potentials based on artificial neural networks are becoming a popular tool to define an effective energy model for complex systems, either incorporating electronic structure effects at the atomistic resolution, or effectively renormalizing part of the atomistic degrees of freedom at a coarse-grained resolution. One main criticism regarding neural network potentials is that their inferred energy is less interpretable than in traditional approaches, which use simpler and more transparent functional forms. Here we address this problem by extending tools recently proposed in the nascent field of explainable artificial intelligence to coarse-grained potentials based on graph neural networks. With these tools, neural network potentials can be practically decomposed into n-body interactions, providing a human understandable interpretation without compromising predictive power. We demonstrate the approach on three different coarse-grained systems including two fluids (methane and water) and the protein NTL9. The obtained interpretations suggest that well-trained neural network potentials learn physical interactions, which are consistent with fundamental principles.",
     "abstract_zh": "基于人工神经网络的机器学习势正在成为一种流行的工具，用于定义复杂系统的有效能量模型，要么以原子分辨率结合电子结构效应，要么以粗粒度分辨率有效地重新规范部分原子自由度。关于神经网络势的一个主要批评是，与使用更简单和更透明的函数形式的传统方法相比，它们推断的能量更难解释。在这里，我们通过将可解释人工智能新兴领域中最近提出的工具扩展到基于图神经网络的粗粒度潜力来解决这个问题。借助这些工具，神经网络可以...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 21,
+    "cited_by_count": 23,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5107838719）",
     "status": "已索引出版记录",
@@ -4585,7 +4606,7 @@
     "abstract_en": "Biological and artificial information processing systems form representations of the world that they can use to categorize, reason, plan, navigate, and make decisions. How can we measure the similarity between the representations formed by these diverse systems? Do similarities in representations then translate into similar behavior? If so, then how can a system's representations be modified to better match those of another system? These questions pertaining to the study of representational alignment are at the heart of some of the most promising research areas in contemporary cognitive science, neuroscience, and machine learning. In this Perspective, we survey the exciting recent developments in representational alignment research in the fields of cognitive science, neuroscience, and machine learning. Despite their overlapping interests, there is limited knowledge transfer between these fields, so work in one field ends up duplicated in another, and useful innovations are not shared effectively. To improve communication, we propose a unifying framework that can serve as a common language for research on representational alignment, and map several streams of existing work across fields within our framework. We also lay out open problems in representational alignment where progress can benefit all three of these fields. We hope that this paper will catalyze cross-disciplinary collaboration and accelerate progress for all communities studying and developing information processing systems.",
     "abstract_zh": "生物和人工信息处理系统形成了世界的表征，可用于分类、推理、计划、导航和决策。我们如何衡量这些不同系统形成的表征之间的相似性？表征的相似性是否会转化为相似的行为？如果是这样，那么如何修改一个系统的表示以更好地匹配另一个系统的表示？这些与表征对齐研究相关的问题是当代认知科学、神经科学和机器学习中一些最有前途的研究领域的核心。在这个视角中，我们调查了代表性对齐研究的令人兴奋的最新进展......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 232,
+    "cited_by_count": 258,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
     "status": "已索引出版/会议记录",
@@ -4638,13 +4659,15 @@
     "doi": "10.48550/ARXIV.2511.07233",
     "dblp_key": "journals/corr/abs-2511-07233",
     "paper_url": "https://doi.org/10.48550/ARXIV.2511.07233",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2511.07233",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2511-07233",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Anomaly detection plays a pivotal role in automated industrial inspection, aiming to identify subtle or rare defects in otherwise uniform visual patterns. As collecting representative examples of all possible anomalies is infeasible, we tackle structural anomaly detection using a self-supervised autoencoder that learns to repair corrupted inputs. To this end, we introduce a corruption model that injects artificial disruptions into training images to mimic structural defects. While reminiscent of denoising autoencoders, our approach differs in two key aspects. First, instead of unstructured i.i.d.\\ noise, we apply structured, spatially coherent perturbations that make the task a hybrid of segmentation and inpainting. Second, and counterintuitively, we add and preserve Gaussian noise on top of the occlusions, which acts as a Tikhonov regularizer anchoring the Jacobian of the reconstruction function toward identity. This identity-anchored regularization stabilizes reconstruction and further improves both detection and segmentation accuracy. On the MVTec AD benchmark, our method achieves state-of-the-art results (I/P-AUROC: 99.9/99.4), supporting our theoretical framework and demonstrating its practical relevance for automatic inspection.",
+    "abstract_zh": "异常检测在自动化工业检测中起着关键作用，其目标是识别在其他视觉模式中均匀存在的情况下的微小或罕见缺陷。由于收集所有可能异常的代表性样本是不可行的，我们使用自监督自编码器来处理结构异常检测，该自编码器学习修复损坏的输入。为此，我们引入了一种破坏模型，在训练图像中注入人工干扰，以模拟结构性缺陷。虽然这种方法让人联想到去噪自编码器，但我们的方法在两个关键方面有所不同。首先，不是应用无结构的独立同分布噪声，而是施加结构化的、空间上连贯的扰动，使该任务成为分割和修复的混合任务。第二个方面是出乎意料的...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "医学影像与脑疾病诊断"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
     "status": "预印本（arXiv/CoRR）",
     "source_kind": "dblp_sparql_verified",
@@ -4788,7 +4811,7 @@
     "abstract_en": "Machine learning (ML) methods enable prediction of the properties of chemical structures without computationally expensive ab initio calculations. The quality of such predictions depends on the reference data that was used to train the model. In this work, we introduce the QCML dataset: A comprehensive dataset for training ML models for quantum chemistry. The QCML dataset systematically covers chemical space with small molecules consisting of up to 8 heavy atoms and includes elements from a large fraction of the periodic table, as well as different electronic states. Starting from chemical graphs, conformer search and normal mode sampling are used to generate both equilibrium and off-equilibrium 3D structures, for which various properties are calculated with semi-empirical methods (14.7 billion entries) and density functional theory (33.5 million entries). The covered properties include energies, forces, multipole moments, and other quantities, e.g., Kohn-Sham matrices. We provide a first demonstration of the utility of our dataset by training ML-based force fields on the data and applying them to run molecular dynamics simulations.",
     "abstract_zh": "机器学习 (ML) 方法可以预测化学结构的特性，而无需计算成本高昂的从头计算。此类预测的质量取决于用于训练模型的参考数据。在这项工作中，我们介绍了 QCML 数据集：用于训练量子化学 ML 模型的综合数据集。 QCML 数据集系统地涵盖了由最多 8 个重原子组成的小分子的化学空间，并包括周期表中大部分元素以及不同的电子态。从化学图开始，构象异构体搜索和正态模式采样用于生成平衡和非平衡 3D 结构，其各种属性......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 61,
+    "cited_by_count": 64,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5107838719）",
     "status": "已索引出版记录",
@@ -7846,7 +7869,7 @@
       "Klaus-Robert Müller",
       "Grégoire Montavon"
     ],
-    "doi": "",
+    "doi": "10.48550/ARXIV.2605.23673",
     "dblp_key": "conf/icml/XiongSGMMN23",
     "paper_url": "",
     "pdf_url": "",
@@ -11882,7 +11905,7 @@
     "title_en": "Software for Dataset-wide XAI: From Local Explanations to Global Insights with Zennit, CoRelAy, and ViRelAy",
     "title_zh": "适用于数据集范围 XAI 的软件：使用 Zennit、CoRelAy 和 ViRelAy 从局部解释到全局洞察",
     "year": 2021,
-    "venue": "CoRR",
+    "venue": "PLoS ONE",
     "authors": [
       "Sebastian Lapuschkin",
       "David Neumann",
@@ -11901,7 +11924,7 @@
     "cited_by_count": 78,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/KRMuller）",
-    "status": "预印本（arXiv/CoRR）",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
     "record_id": "klaus_robert_muller_0bbb3e677f370918",
     "global_record_id": "0bbb3e677f370918",
@@ -32795,7 +32818,7 @@
   {
     "title": "B 17 Maschinelles Lernen, Mustererkennung in der Bildverarbeitung",
     "title_en": "B 17 Maschinelles Lernen, Mustererkennung in der Bildverarbeitung",
-    "title_zh": "B 17 Maschinelles Lernen, Mustererkennung in der Bildverarbeitung",
+    "title_zh": "B 17 机器学习，图像处理中的模式识别",
     "year": 2013,
     "venue": "Saur eBooks",
     "authors": [
@@ -32850,7 +32873,8 @@
     ],
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "category_id": "general_ml_biomed",
-    "primary_category": "通用模式识别、临床脑科学与跨领域应用"
+    "primary_category": "通用模式识别、临床脑科学与跨领域应用",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
   },
   {
     "title": "Zero Training for BCI – Reality for BCI Systems Based on Event-Related Potentials",
@@ -33697,6 +33721,69 @@
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "eeg_affect_rec",
     "primary_category": "脑电情感识别与多模态生理计算"
+  },
+  {
+    "title": "EEG-basierte Brain-Computer Interfaces zur Echtzeit-Dekodierung mentaler Zustände",
+    "title_en": "EEG-basierte Brain-Computer Interfaces zur Echtzeit-Dekodierung mentaler Zustände",
+    "title_zh": "基于EEG的脑机接口，用于实时解码心理状态",
+    "year": 2012,
+    "venue": "Klinische Neurophysiologie",
+    "authors": [
+      "Gabriel Curio",
+      "Benjamin Blankertz",
+      "K. Robert Müller"
+    ],
+    "doi": "10.1055/s-0032-1316304",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1055/s-0032-1316304",
+    "pdf_url": "",
+    "source_url": "https://openalex.org/W2524970260",
+    "abstract_en": "Brain-Computer Interfaces (BCI) setzen algorithmische Verfahren des maschinellen Lernens ein, um für jeden Benutzer spezifische Muster hochdimensionaler EEG-Merkmale zu extrahieren. Diese sind dafür optimiert, Intentions-bezogene Hirnzustände in Echtzeit zu dekodieren. Klassische BCI-Anwendungen für gelähmte Patienten sind Steuerungen von aktiven Prothesen oder Texteingabeprogrammen. Um motorische Intentionen des Benutzers zu erkennen, nutzt das BCI individuelle Aktivierungsindizes des Oberflächen-EEGs, wie das Bereitschaftspotenzial oder die Modulation regionaler Eigenrhythmen. Auch jenseits der Rehabilitation gibt es eine wachsende Bandbreite neuer Anwendungen dieser Neurotechnologie; beispielsweise kann das BCI als optimiertes Feedback-Instrument zur Stabilisierung mentaler Zustände wie Vigilanz oder Aufmerksamkeit eingesetzt werden.",
+    "abstract_zh": "脑机接口 (BCI) 设置算法是机器学习的通用算法，是一种特殊的 Benutzer 技术，它具有较高的维度 EEG-Merkmale zu extrahieren。 Diese sind dafür optimiert, Intentions-bezogene Hirnzustände in Echtzeit zu dekodieren.经典 BCI-Anwendungen for gelähmte Patienten sind Steuerungen von aktiven Prothesen oder Texteingabeprogrammen。 Um motorische Intentionen des Benutzers zu erkennen, nutzt das BCI individuelle Aktivierungsindizes des Oberflächen-EEGs, wie das Bereitschaftspotenzial order die Modulation Regionaler Eigenrhythmen. Auch jenseits der Rehabilitation gibt es eine wachsende Bandbreite neuer Anwendungen dieser Neurotechnologie； beispielsweise kann das BCI als optimiertes Feedback-I...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "脑机接口与神经解码"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5112005638）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "klaus_robert_muller_e547962412c07a9a",
+    "global_record_id": "e547962412c07a9a",
+    "scholar_id": "klaus_robert_muller",
+    "scholar_name": "Klaus-Robert Müller",
+    "scholar_ids": [
+      "klaus_robert_muller"
+    ],
+    "scholar_names": [
+      "Klaus-Robert Müller"
+    ],
+    "source_record_ids": [
+      "klaus_robert_muller_e547962412c07a9a"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "klaus_robert_muller": {
+        "category_id": "eeg_affect_rec",
+        "label": "脑电情感识别与多模态生理计算",
+        "scholar_name": "Klaus-Robert Müller",
+        "secondary_tags": [
+          "脑机接口与神经解码"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "Klaus-Robert Müller：脑电情感识别与多模态生理计算"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "eeg_affect_rec",
+    "primary_category": "脑电情感识别与多模态生理计算",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
   },
   {
     "title": "Speeding Learning",
@@ -35303,68 +35390,6 @@
     "primary_category": "生理情感数据库、基准与综述"
   },
   {
-    "title": "EEG-basierte Brain-Computer Interfaces zur Echtzeit-Dekodierung mentaler Zustände",
-    "title_en": "EEG-basierte Brain-Computer Interfaces zur Echtzeit-Dekodierung mentaler Zustände",
-    "title_zh": "EEG-basierte Brain-Computer Interfaces zur Echtzeit-Dekodierung mentaler Zustände",
-    "year": 2012,
-    "venue": "Klinische Neurophysiologie",
-    "authors": [
-      "Gabriel Curio",
-      "Benjamin Blankertz",
-      "K. Robert Müller"
-    ],
-    "doi": "10.1055/s-0032-1316304",
-    "dblp_key": "",
-    "paper_url": "https://doi.org/10.1055/s-0032-1316304",
-    "pdf_url": "",
-    "source_url": "https://openalex.org/W2524970260",
-    "abstract_en": "Brain-Computer Interfaces (BCI) setzen algorithmische Verfahren des maschinellen Lernens ein, um für jeden Benutzer spezifische Muster hochdimensionaler EEG-Merkmale zu extrahieren. Diese sind dafür optimiert, Intentions-bezogene Hirnzustände in Echtzeit zu dekodieren. Klassische BCI-Anwendungen für gelähmte Patienten sind Steuerungen von aktiven Prothesen oder Texteingabeprogrammen. Um motorische Intentionen des Benutzers zu erkennen, nutzt das BCI individuelle Aktivierungsindizes des Oberflächen-EEGs, wie das Bereitschaftspotenzial oder die Modulation regionaler Eigenrhythmen. Auch jenseits der Rehabilitation gibt es eine wachsende Bandbreite neuer Anwendungen dieser Neurotechnologie; beispielsweise kann das BCI als optimiertes Feedback-Instrument zur Stabilisierung mentaler Zustände wie Vigilanz oder Aufmerksamkeit eingesetzt werden.",
-    "abstract_zh": "脑机接口 (BCI) 设置算法是机器学习的通用算法，是一种特殊的 Benutzer 技术，它具有较高的维度 EEG-Merkmale zu extrahieren。 Diese sind dafür optimiert, Intentions-bezogene Hirnzustände in Echtzeit zu dekodieren.经典 BCI-Anwendungen for gelähmte Patienten sind Steuerungen von aktiven Prothesen oder Texteingabeprogrammen。 Um motorische Intentionen des Benutzers zu erkennen, nutzt das BCI individuelle Aktivierungsindizes des Oberflächen-EEGs, wie das Bereitschaftspotenzial order die Modulation Regionaler Eigenrhythmen. Auch jenseits der Rehabilitation gibt es eine wachsende Bandbreite neuer Anwendungen dieser Neurotechnologie； beispielsweise kann das BCI als optimiertes Feedback-I...",
-    "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
-    "topics": [
-      "脑机接口与神经解码"
-    ],
-    "verification": "OpenAlex作者实体与机构消歧核验（A5112005638）",
-    "status": "已索引出版记录",
-    "source_kind": "openalex_verified",
-    "record_id": "klaus_robert_muller_e547962412c07a9a",
-    "global_record_id": "e547962412c07a9a",
-    "scholar_id": "klaus_robert_muller",
-    "scholar_name": "Klaus-Robert Müller",
-    "scholar_ids": [
-      "klaus_robert_muller"
-    ],
-    "scholar_names": [
-      "Klaus-Robert Müller"
-    ],
-    "source_record_ids": [
-      "klaus_robert_muller_e547962412c07a9a"
-    ],
-    "resource_ids": [],
-    "code_urls": [],
-    "data_urls": [],
-    "model_urls": [],
-    "scholar_categories": {
-      "klaus_robert_muller": {
-        "category_id": "eeg_affect_rec",
-        "label": "脑电情感识别与多模态生理计算",
-        "scholar_name": "Klaus-Robert Müller",
-        "secondary_tags": [
-          "脑机接口与神经解码"
-        ],
-        "confidence": "medium",
-        "note": ""
-      }
-    },
-    "primary_categories_by_scholar": [
-      "Klaus-Robert Müller：脑电情感识别与多模态生理计算"
-    ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
-    "category_id": "eeg_affect_rec",
-    "primary_category": "脑电情感识别与多模态生理计算"
-  },
-  {
     "title": "Analysis of Multimodal Neuroimaging Data",
     "title_en": "Analysis of Multimodal Neuroimaging Data",
     "title_zh": "多模态神经影像数据分析",
@@ -35553,6 +35578,162 @@
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_ml_biomed",
     "primary_category": "通用模式识别、临床脑科学与跨领域应用"
+  },
+  {
+    "title": "Zur Einführung der Berufsordnung der Öffentlich bestellten Vermessungsingenieure in Österreich 1940",
+    "title_en": "Zur Einführung der Berufsordnung der Öffentlich bestellten Vermessungsingenieure in Österreich 1940",
+    "title_zh": "关于1940年奥地利公开任命测量工程师职业规章的介绍",
+    "year": 2011,
+    "venue": "学术期刊/预印本",
+    "authors": [
+      "André Brall",
+      "Clemens Strauß",
+      "Norbert Höggerl",
+      "Georg Gärtner",
+      "Manfred Buchroithner",
+      "Harald Schuh",
+      "Oliver Baur",
+      "Michael Kühn",
+      "Will E. Featherstone",
+      "Peter Dorninger",
+      "Balázs Székely",
+      "András Zámolyi",
+      "Andreas Roncat",
+      "Claudia Fösleitner",
+      "Driton Kuçi",
+      "Bernhard Hofmann-Wellenhof",
+      "Hans-Peter Ranner",
+      "Rainer Prüller",
+      "Klaus Aichhorn",
+      "Helmut Goiginger",
+      "Daniel Rieser",
+      "Torsten Mayer-Gürr",
+      "Eduard Höck",
+      "Petra Hafner",
+      "Manfred Wieser",
+      "Norbert Kühtreiber",
+      "Florian Heuberger",
+      "Fabian Hinterberger",
+      "Franz Blauensteiner",
+      "Andreas Eichhorn",
+      "Robert Weber",
+      "Katrin Huber",
+      "Philipp Berglez",
+      "Markus Troger",
+      "María Karbon",
+      "Dudy Darmawan Wijaya",
+      "Michael Schindelegger",
+      "Johannes Böhm",
+      "Sandro Krauß",
+      "Andrea Maier",
+      "Günter Stangl",
+      "Gregor Möller",
+      "Ewald Brückl",
+      "Vahab Nafisi",
+      "Matthias Madzak",
+      "Alireza Azmoudeh Ardalan",
+      "D. Ruess",
+      "Christian Ullrich",
+      "Stefan Schenk",
+      "Klaus Hanke",
+      "Gottfried Thaler",
+      "Ana Karabatić",
+      "Andreas Wieser",
+      "Roland Aschauer",
+      "Helmut Woschitz",
+      "Fritz K. Brunner",
+      "Vivienne Rentenberger",
+      "Gerhard Navratil",
+      "Christoph Twaroch",
+      "Heinz König",
+      "Gottfried Otepka",
+      "Christian Briese A",
+      "Erich Imrek",
+      "Jürgen Otter",
+      "Daniel Leps",
+      "Paweł Hanus",
+      "Ryszard Hycner",
+      "C. C. Tscherning",
+      "Helmut Titz",
+      "Thilo Schmalz",
+      "Ewald Tentschert",
+      "Alexander Preh",
+      "Kurt Mair am Tinkhof",
+      "Christian Zangerl",
+      "Mathias Schardt",
+      "Мichael Moser",
+      "Kristóf Kovács",
+      "Klaus Macheiner",
+      "Tatjana Koukal",
+      "Christoph Adelmann",
+      "Christoph Bauerhansl",
+      "Werner Schneider",
+      "Georg Kirchner",
+      "Franz Koidl",
+      "D. Kucharski",
+      "Wilfried Karel",
+      "Stefan Niedermayr",
+      "Sigrid Böhm",
+      "D Kollenprat",
+      "Henning Elmstrom",
+      "Michael Zurhorst",
+      "Thomas A. Wunderlich",
+      "Franz W. Leberl",
+      "Walter Schwenk",
+      "Hans-Urs Ackermann",
+      "Christian Holzner",
+      "Rudolf Köller",
+      "Elmar Wasle",
+      "Albert Kemetinger",
+      "Werner Mücke"
+    ],
+    "doi": "",
+    "dblp_key": "",
+    "paper_url": "http://www.ovg.at/index.php?id=2528&L=0%252C%27",
+    "pdf_url": "",
+    "source_url": "https://openalex.org/W2263551883",
+    "abstract_en": "After the annexation of Austria into the German Reich the “Berufsordnung der Offentlich bestellen Vermessungsingenieure“ (ObVI) was introduced in 1940. By analysis of documents in the German Federal Archives (Berlin) statements about the political orientation of the profession and the licensing procedure are possible. Within the group of ObVI the former “Ingenieurkonsulenten fur Vermessungswesen“ were the third largest group. The surveyors had to take the licensing procedure or they had to close their offices. The number of finally approved ObVI's is significantly lower than the number of independent surveyors in Austria in 1938. The result of the approval process was like in German Empire since 1938 a market adjustment. As part of the process, the political reliability and the ancestry of the candidates has been verified. In some cases, the authorization was denied for political reasons. In most cases, the rejection was based on age or lack of skills.",
+    "abstract_zh": "奥地利并入德意志帝国后，1940 年引入了“Berufsordnung der Offentlich bestellen Vermessungsingenieure”（ObVI）。通过分析德国联邦档案馆（柏林）中的文件，可以得出有关该职业的政治倾向和许可程序的陈述。在 ObVI 集团中，前“Ingenieurkonsulenten Fur Vermessungswesen”是第三大集团。测量师必须办理许可手续，否则就必须关闭办公室。最终批准的ObVI的数量明显低于1938年奥地利独立测量员的数量。批准过程的结果就像德意志帝国自1938年以来的一次市场调整。作为该过程的一部分...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 1,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5112005638）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "klaus_robert_muller_77b848495e409495",
+    "global_record_id": "77b848495e409495",
+    "scholar_id": "klaus_robert_muller",
+    "scholar_name": "Klaus-Robert Müller",
+    "scholar_ids": [
+      "klaus_robert_muller"
+    ],
+    "scholar_names": [
+      "Klaus-Robert Müller"
+    ],
+    "source_record_ids": [
+      "klaus_robert_muller_77b848495e409495"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "klaus_robert_muller": {
+        "category_id": "general_ml_biomed",
+        "label": "通用模式识别、临床脑科学与跨领域应用",
+        "scholar_name": "Klaus-Robert Müller",
+        "secondary_tags": [],
+        "confidence": "low",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "Klaus-Robert Müller：通用模式识别、临床脑科学与跨领域应用"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "general_ml_biomed",
+    "primary_category": "通用模式识别、临床脑科学与跨领域应用",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
   },
   {
     "title": "Uniqueness of Non-Gaussianity-Based Dimension Reduction",
@@ -36869,161 +37050,6 @@
     ],
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
-    "category_id": "general_ml_biomed",
-    "primary_category": "通用模式识别、临床脑科学与跨领域应用"
-  },
-  {
-    "title": "Zur Einführung der Berufsordnung der Öffentlich bestellten Vermessungsingenieure in Österreich 1940",
-    "title_en": "Zur Einführung der Berufsordnung der Öffentlich bestellten Vermessungsingenieure in Österreich 1940",
-    "title_zh": "Zur Einführung der Berufsordnung der Öffentlich bestellten Vermessungsingenieure in Österreich 1940",
-    "year": 2011,
-    "venue": "学术期刊/预印本",
-    "authors": [
-      "André Brall",
-      "Clemens Strauß",
-      "Norbert Höggerl",
-      "Georg Gärtner",
-      "Manfred Buchroithner",
-      "Harald Schuh",
-      "Oliver Baur",
-      "Michael Kühn",
-      "Will E. Featherstone",
-      "Peter Dorninger",
-      "Balázs Székely",
-      "András Zámolyi",
-      "Andreas Roncat",
-      "Claudia Fösleitner",
-      "Driton Kuçi",
-      "Bernhard Hofmann-Wellenhof",
-      "Hans-Peter Ranner",
-      "Rainer Prüller",
-      "Klaus Aichhorn",
-      "Helmut Goiginger",
-      "Daniel Rieser",
-      "Torsten Mayer-Gürr",
-      "Eduard Höck",
-      "Petra Hafner",
-      "Manfred Wieser",
-      "Norbert Kühtreiber",
-      "Florian Heuberger",
-      "Fabian Hinterberger",
-      "Franz Blauensteiner",
-      "Andreas Eichhorn",
-      "Robert Weber",
-      "Katrin Huber",
-      "Philipp Berglez",
-      "Markus Troger",
-      "María Karbon",
-      "Dudy Darmawan Wijaya",
-      "Michael Schindelegger",
-      "Johannes Böhm",
-      "Sandro Krauß",
-      "Andrea Maier",
-      "Günter Stangl",
-      "Gregor Möller",
-      "Ewald Brückl",
-      "Vahab Nafisi",
-      "Matthias Madzak",
-      "Alireza Azmoudeh Ardalan",
-      "D. Ruess",
-      "Christian Ullrich",
-      "Stefan Schenk",
-      "Klaus Hanke",
-      "Gottfried Thaler",
-      "Ana Karabatić",
-      "Andreas Wieser",
-      "Roland Aschauer",
-      "Helmut Woschitz",
-      "Fritz K. Brunner",
-      "Vivienne Rentenberger",
-      "Gerhard Navratil",
-      "Christoph Twaroch",
-      "Heinz König",
-      "Gottfried Otepka",
-      "Christian Briese A",
-      "Erich Imrek",
-      "Jürgen Otter",
-      "Daniel Leps",
-      "Paweł Hanus",
-      "Ryszard Hycner",
-      "C. C. Tscherning",
-      "Helmut Titz",
-      "Thilo Schmalz",
-      "Ewald Tentschert",
-      "Alexander Preh",
-      "Kurt Mair am Tinkhof",
-      "Christian Zangerl",
-      "Mathias Schardt",
-      "Мichael Moser",
-      "Kristóf Kovács",
-      "Klaus Macheiner",
-      "Tatjana Koukal",
-      "Christoph Adelmann",
-      "Christoph Bauerhansl",
-      "Werner Schneider",
-      "Georg Kirchner",
-      "Franz Koidl",
-      "D. Kucharski",
-      "Wilfried Karel",
-      "Stefan Niedermayr",
-      "Sigrid Böhm",
-      "D Kollenprat",
-      "Henning Elmstrom",
-      "Michael Zurhorst",
-      "Thomas A. Wunderlich",
-      "Franz W. Leberl",
-      "Walter Schwenk",
-      "Hans-Urs Ackermann",
-      "Christian Holzner",
-      "Rudolf Köller",
-      "Elmar Wasle",
-      "Albert Kemetinger",
-      "Werner Mücke"
-    ],
-    "doi": "",
-    "dblp_key": "",
-    "paper_url": "http://www.ovg.at/index.php?id=2528&L=0%252C%27",
-    "pdf_url": "",
-    "source_url": "https://openalex.org/W2263551883",
-    "abstract_en": "After the annexation of Austria into the German Reich the “Berufsordnung der Offentlich bestellen Vermessungsingenieure“ (ObVI) was introduced in 1940. By analysis of documents in the German Federal Archives (Berlin) statements about the political orientation of the profession and the licensing procedure are possible. Within the group of ObVI the former “Ingenieurkonsulenten fur Vermessungswesen“ were the third largest group. The surveyors had to take the licensing procedure or they had to close their offices. The number of finally approved ObVI's is significantly lower than the number of independent surveyors in Austria in 1938. The result of the approval process was like in German Empire since 1938 a market adjustment. As part of the process, the political reliability and the ancestry of the candidates has been verified. In some cases, the authorization was denied for political reasons. In most cases, the rejection was based on age or lack of skills.",
-    "abstract_zh": "奥地利并入德意志帝国后，1940 年引入了“Berufsordnung der Offentlich bestellen Vermessungsingenieure”（ObVI）。通过分析德国联邦档案馆（柏林）中的文件，可以得出有关该职业的政治倾向和许可程序的陈述。在 ObVI 集团中，前“Ingenieurkonsulenten Fur Vermessungswesen”是第三大集团。测量师必须办理许可手续，否则就必须关闭办公室。最终批准的ObVI的数量明显低于1938年奥地利独立测量员的数量。批准过程的结果就像德意志帝国自1938年以来的一次市场调整。作为该过程的一部分...",
-    "abstract_source": "openalex_verified",
-    "cited_by_count": 1,
-    "topics": [],
-    "verification": "OpenAlex作者实体与机构消歧核验（A5112005638）",
-    "status": "已索引出版记录",
-    "source_kind": "openalex_verified",
-    "record_id": "klaus_robert_muller_77b848495e409495",
-    "global_record_id": "77b848495e409495",
-    "scholar_id": "klaus_robert_muller",
-    "scholar_name": "Klaus-Robert Müller",
-    "scholar_ids": [
-      "klaus_robert_muller"
-    ],
-    "scholar_names": [
-      "Klaus-Robert Müller"
-    ],
-    "source_record_ids": [
-      "klaus_robert_muller_77b848495e409495"
-    ],
-    "resource_ids": [],
-    "code_urls": [],
-    "data_urls": [],
-    "model_urls": [],
-    "scholar_categories": {
-      "klaus_robert_muller": {
-        "category_id": "general_ml_biomed",
-        "label": "通用模式识别、临床脑科学与跨领域应用",
-        "scholar_name": "Klaus-Robert Müller",
-        "secondary_tags": [],
-        "confidence": "low",
-        "note": ""
-      }
-    },
-    "primary_categories_by_scholar": [
-      "Klaus-Robert Müller：通用模式识别、临床脑科学与跨领域应用"
-    ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "category_id": "general_ml_biomed",
     "primary_category": "通用模式识别、临床脑科学与跨领域应用"
   },
@@ -43761,6 +43787,63 @@
     "primary_category": "脑电情感识别与多模态生理计算"
   },
   {
+    "title": "Pflanzenbezeichnungen in Siedlungsnamen des altpolabischen Sprachgebietes Brandenburgs: Ein Beitrag zu einem altpolabischen Lexikon",
+    "title_en": "Pflanzenbezeichnungen in Siedlungsnamen des altpolabischen Sprachgebietes Brandenburgs: Ein Beitrag zu einem altpolabischen Lexikon",
+    "title_zh": "勃兰登堡古波拉比语地区定居点名称中的植物名称：对古波拉比词典的一项贡献",
+    "year": 2006,
+    "venue": "Namenkundliche Informationen",
+    "authors": [
+      "K. Robert Müller"
+    ],
+    "doi": "10.58938/ni388",
+    "dblp_key": "",
+    "paper_url": "http://dx.doi.org/10.58938/ni388",
+    "pdf_url": "https://www.namenkundliche-informationen.de/ni/article/download/388/377",
+    "source_url": "https://openalex.org/W4378982903",
+    "abstract_en": "The article deals with the explanation of toponyms in the territory of Brandenburg, which was populated by Slavs approximately from the 6th to the 14th century. The place-names of Polabian origin in this territory could be derived also from appellatives denoting plants as there are trees (Buckow/beech-tree; Damme/oak- tree; Jabel/apple), bushs and shrubs (Leest/hazel; Kallinchen/elder; Friesack/heath), some kind of grasses (Ziethen/rush; Weisen/reed), berries (Preußnitz/cranberry), flowers (Wust/thistle; Löcknitz/water-lily) and last but not least mushrooms (Feldgrieben/mushroom; Schmarsow/morel). Approximatly 50 toponyms are derived in this way. This article can also give a contribution to the description of the flora of the territory of Brandenburg in earlier times.",
+    "abstract_zh": "本文介绍了勃兰登堡地区的地名解释，该地区大约从 6 世纪到 14 世纪期间居住着斯拉夫人。该地区波拉比亚起源的地名也可以源自表示植物的称谓，因为这里有乔木（Buckow/山毛榉树；Damme/橡树；Jabel/苹果）、灌木和灌木（Leest/榛树；Kallinchen/接骨木；Friesack/石南）、某种草类（Ziethen/灯心草；Weisen/芦苇）、浆果（Preußnitz/蔓越莓）、花（Wust/蓟；Löcknitz/睡莲）和最后但并非最不重要的蘑菇（Feldgrieben/蘑菇；Schmarsow/羊肚菌）。大约 50 个地名就是通过这种方式衍生出来的。这篇文章也可以为B领土植物区系的描述做出贡献......",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 1,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5112005638）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "klaus_robert_muller_9584cede4871f04a",
+    "global_record_id": "9584cede4871f04a",
+    "scholar_id": "klaus_robert_muller",
+    "scholar_name": "Klaus-Robert Müller",
+    "scholar_ids": [
+      "klaus_robert_muller"
+    ],
+    "scholar_names": [
+      "Klaus-Robert Müller"
+    ],
+    "source_record_ids": [
+      "klaus_robert_muller_9584cede4871f04a"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "klaus_robert_muller": {
+        "category_id": "general_ml_biomed",
+        "label": "通用模式识别、临床脑科学与跨领域应用",
+        "scholar_name": "Klaus-Robert Müller",
+        "secondary_tags": [],
+        "confidence": "low",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "Klaus-Robert Müller：通用模式识别、临床脑科学与跨领域应用"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "general_ml_biomed",
+    "primary_category": "通用模式识别、临床脑科学与跨领域应用",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
+  },
+  {
     "title": "From outliers to prototypes: Ordering data",
     "title_en": "From outliers to prototypes: Ordering data",
     "title_zh": "从异常值到原型：排序数据",
@@ -45449,62 +45532,6 @@
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "eeg_affect_rec",
     "primary_category": "脑电情感识别与多模态生理计算"
-  },
-  {
-    "title": "Pflanzenbezeichnungen in Siedlungsnamen des altpolabischen Sprachgebietes Brandenburgs: Ein Beitrag zu einem altpolabischen Lexikon",
-    "title_en": "Pflanzenbezeichnungen in Siedlungsnamen des altpolabischen Sprachgebietes Brandenburgs: Ein Beitrag zu einem altpolabischen Lexikon",
-    "title_zh": "Pflanzenbezeichnungen in Siedlungsnamen des altpolabischen Sprachgebietes Brandenburgs: Ein Beitrag zu einem altpolabischen Lexikon",
-    "year": 2006,
-    "venue": "Namenkundliche Informationen",
-    "authors": [
-      "K. Robert Müller"
-    ],
-    "doi": "10.58938/ni388",
-    "dblp_key": "",
-    "paper_url": "http://dx.doi.org/10.58938/ni388",
-    "pdf_url": "https://www.namenkundliche-informationen.de/ni/article/download/388/377",
-    "source_url": "https://openalex.org/W4378982903",
-    "abstract_en": "The article deals with the explanation of toponyms in the territory of Brandenburg, which was populated by Slavs approximately from the 6th to the 14th century. The place-names of Polabian origin in this territory could be derived also from appellatives denoting plants as there are trees (Buckow/beech-tree; Damme/oak- tree; Jabel/apple), bushs and shrubs (Leest/hazel; Kallinchen/elder; Friesack/heath), some kind of grasses (Ziethen/rush; Weisen/reed), berries (Preußnitz/cranberry), flowers (Wust/thistle; Löcknitz/water-lily) and last but not least mushrooms (Feldgrieben/mushroom; Schmarsow/morel). Approximatly 50 toponyms are derived in this way. This article can also give a contribution to the description of the flora of the territory of Brandenburg in earlier times.",
-    "abstract_zh": "本文介绍了勃兰登堡地区的地名解释，该地区大约从 6 世纪到 14 世纪期间居住着斯拉夫人。该地区波拉比亚起源的地名也可以源自表示植物的称谓，因为这里有乔木（Buckow/山毛榉树；Damme/橡树；Jabel/苹果）、灌木和灌木（Leest/榛树；Kallinchen/接骨木；Friesack/石南）、某种草类（Ziethen/灯心草；Weisen/芦苇）、浆果（Preußnitz/蔓越莓）、花（Wust/蓟；Löcknitz/睡莲）和最后但并非最不重要的蘑菇（Feldgrieben/蘑菇；Schmarsow/羊肚菌）。大约 50 个地名就是通过这种方式衍生出来的。这篇文章也可以为B领土植物区系的描述做出贡献......",
-    "abstract_source": "openalex_verified",
-    "cited_by_count": 1,
-    "topics": [],
-    "verification": "OpenAlex作者实体与机构消歧核验（A5112005638）",
-    "status": "已索引出版记录",
-    "source_kind": "openalex_verified",
-    "record_id": "klaus_robert_muller_9584cede4871f04a",
-    "global_record_id": "9584cede4871f04a",
-    "scholar_id": "klaus_robert_muller",
-    "scholar_name": "Klaus-Robert Müller",
-    "scholar_ids": [
-      "klaus_robert_muller"
-    ],
-    "scholar_names": [
-      "Klaus-Robert Müller"
-    ],
-    "source_record_ids": [
-      "klaus_robert_muller_9584cede4871f04a"
-    ],
-    "resource_ids": [],
-    "code_urls": [],
-    "data_urls": [],
-    "model_urls": [],
-    "scholar_categories": {
-      "klaus_robert_muller": {
-        "category_id": "general_ml_biomed",
-        "label": "通用模式识别、临床脑科学与跨领域应用",
-        "scholar_name": "Klaus-Robert Müller",
-        "secondary_tags": [],
-        "confidence": "low",
-        "note": ""
-      }
-    },
-    "primary_categories_by_scholar": [
-      "Klaus-Robert Müller：通用模式识别、临床脑科学与跨领域应用"
-    ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
-    "category_id": "general_ml_biomed",
-    "primary_category": "通用模式识别、临床脑科学与跨领域应用"
   },
   {
     "title": "The Berlin Brain-Computer Interface: Report from the Feedback Sessions",
@@ -47635,7 +47662,7 @@
     "pdf_url": "",
     "source_url": "https://openalex.org/W608846975",
     "abstract_en": "Dieselpartikelfilter werden mit zunehmender Verschaerfung der Emissionsgrenzwerte zum wesentlichen Bestandteil der dieselmotorischen Abgasanlage werden. Der bei Bosch in der Entwicklung befindliche Sintermetallfilter besteht im Gegensatz zu keramischen Systemen nur aus metallischen Komponenten. Das Konzept baut auf einem Grundelement, der so genannten Tasche, auf, die zu verschiedenen geometrischen Aussenformen angeordnet werden kann. Der Aufbau aehnelt dem eines Luftfilters und fuehrt zu einer guten Durchstroemung. Die Russpartikel werden dabei gleichmaessig auf den Wandflaechen der Taschen abgelagert. Thermografische Untersuchungen zeigen, dass dies zu einem sehr gleichmaessigen Abbrand waehrend der Regeneration fuehrt, wodurch die Gefahr der Bildung von hot spots verringert wird. Die im Lauf eines Fahrzeuglebens anfallenden Aschen koennen in den Zwischenraeumen der Taschen abgelagert werden, sodass selbst bei Verwendung von Kraftstoffadditiven (fuel borne catalysts) zur Regenerationsunterstuetzung ein lebensdauertaugliches System dargestellt werden kann. Die Entwicklungsarbeiten auf dem Gebiet der katalytischen Beschichtung zur Verbesserung des Regenerationsverhaltens zeigen, dass es auch fuer den Sintermetallfilter Beschichtungen gibt, die sich bezueglich Druckverlust und Wirksamkeit auf dem Niveau heutiger Beschichtungen auf keramischen Filtern befinden. Dabei zeigen die Versuche ein deutliches Potenzial zur Verringerung des Edelmetallgehaltes der Beschichtung. (A) ABSTRACT IN ENGLISH: With more stringent emission regulations, the particulate filter will become a mandatory part of the diesel exhaust system in the future. The sintered metal filter (SMF), currently under development at Bosch, consists only of metal components. The concept is based on the use of individual elements, the so called sleeves, which can be arranged very flexible. This allows to create various outer shapes without major difficulties. The design is similar to that of an air filter, resulting in a good flow pattern. The particulates are deposited homogeneously on the surface of the sleeves. Thermographic investigations show, that this leads to a uniform burning throughout regeneration, reducing the risk of hot spots significantly. The filter has a high ash storage capacity so that a lifetime system can be realised even using fuel borne catalysts as an additive to support the regeneration. The development of catalytically coated filters shows, that the sintered metal filter can be coated such, that the performance of respective state of the art ceramic filters with regard to pressure drop and regeneration efficiency can be achieved. The potential of reducing PGM loading is promising. (A) Beitrag zum Themenbereich Potenziale und Grenzen neuer Abgasnachbehandlungssysteme der 20. Internationalen VDI-VW-Gemeinschaftstagung Kraftstoffe und Antriebe der Zukunft - Synergien fuer eine nachhaltige Zukunft? in Wolfsburg, 3. bis 5. Dezember 2003. Siehe auch Gesamtaufnahme der Tagung, ITRD-Nummer D354585.",
-    "abstract_zh": "",
+    "abstract_zh": "随着排放限值日益严格，柴油机颗粒滤清器成为柴油发动机排气系统的主要组成部分。在博世正在开发的烧结金属滤清器与陶瓷系统不同，仅由金属组件构成。该设计基于一个基本单元，即所谓的“袋”，可以排列成不同的几何外形。其结构类似于空气滤清器，使气流通畅。煤烟颗粒会均匀沉积在袋的内壁上。热成像研究表明，这在再生过程中会导致非常均匀的燃烧，从而降低了...",
     "abstract_source": "openalex_verified",
     "cited_by_count": 0,
     "topics": [],
@@ -49147,6 +49174,63 @@
     "primary_category": "脑电情感识别与多模态生理计算"
   },
   {
+    "title": "Ein klientenzentriertes Hilfsangebot im sozialpsychiatrischen Setting oder eine Möglichkeit für das Arbeiten im multiprofessionellen Kontext",
+    "title_en": "Ein klientenzentriertes Hilfsangebot im sozialpsychiatrischen Setting oder eine Möglichkeit für das Arbeiten im multiprofessionellen Kontext",
+    "title_zh": "社会精神病学环境中的以客户为中心的援助服务，或在多专业环境中工作的可能性",
+    "year": 2002,
+    "venue": "PPH",
+    "authors": [
+      "K. Robert Müller"
+    ],
+    "doi": "10.1055/s-2002-36138",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1055/s-2002-36138",
+    "pdf_url": "",
+    "source_url": "https://openalex.org/W2321496018",
+    "abstract_en": "In den vergangenen Jahren wurden die finanziellen Mittel für die Pflege und Betreuung kranker Menschen immer knapper. Da Not bekanntermaßen erfinderisch macht, entdeckten Kostenträger in der ambulanten psychiatrischen Versorgung neben Sozialarbeitern/-pädagogen auch die Krankenpflege für die Arbeit mit psychisch kranken Menschen. Dies ist aber auch eine logische Konsequenz einer berufspolitischen Entwicklung. In der Krankenpflege gibt es seit einigen Jahren das Bestreben, sich weg vom ärztlichen Befehlsempfänger hin zum Arbeiten in einem eigenverantwortlichen Tätigkeitsfeld zu entwickeln. Somit entwickelte sich die knappe finanzielle Ressource in der sozialen Landschaft zu einer Tugend für die Kostenträger. Aber sie ist auch für die Berufsgruppe der Krankenpflege eine Chance, sich in einem neuen Tätigkeitsfeld zu etablieren.",
+    "abstract_zh": "在今年的财务年度中，财务和财务方面的支出都在不断增加。并不是要找到权力，而是要在流动精神病学研究中找到社会问题/-pädagogen auch die Krankenpflege für die Arbeit mit psychisch kranken Menschen。这是政治政治发展过程中的逻辑后果。在 der Krankenpflege gibt es seit einigen das Bestreben, sich weg vom ärztlichen Befehlsempfänger hin zum Arbeiten in einem eigenverantwortlichen Tätigkeitsfeld zu entwickeln. Somit entwickelte sich die knappe finanzielle Ressource in der sozialen Landschaft zu einer Tugend für die Kostenträger。 Aber sie ist auch für die Berufsg...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 1,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5112005638）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "klaus_robert_muller_f9e9a26263549fdf",
+    "global_record_id": "f9e9a26263549fdf",
+    "scholar_id": "klaus_robert_muller",
+    "scholar_name": "Klaus-Robert Müller",
+    "scholar_ids": [
+      "klaus_robert_muller"
+    ],
+    "scholar_names": [
+      "Klaus-Robert Müller"
+    ],
+    "source_record_ids": [
+      "klaus_robert_muller_f9e9a26263549fdf"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "klaus_robert_muller": {
+        "category_id": "general_ml_biomed",
+        "label": "通用模式识别、临床脑科学与跨领域应用",
+        "scholar_name": "Klaus-Robert Müller",
+        "secondary_tags": [],
+        "confidence": "low",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "Klaus-Robert Müller：通用模式识别、临床脑科学与跨领域应用"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "general_ml_biomed",
+    "primary_category": "通用模式识别、临床脑科学与跨领域应用",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
+  },
+  {
     "title": "The Subspace Information Criterion for Infinite Dimensional Hypothesis Spaces",
     "title_en": "The Subspace Information Criterion for Infinite Dimensional Hypothesis Spaces",
     "title_zh": "无限维假设空间的子空间信息判据",
@@ -49440,62 +49524,6 @@
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "eeg_affect_rec",
     "primary_category": "脑电情感识别与多模态生理计算"
-  },
-  {
-    "title": "Ein klientenzentriertes Hilfsangebot im sozialpsychiatrischen Setting oder eine Möglichkeit für das Arbeiten im multiprofessionellen Kontext",
-    "title_en": "Ein klientenzentriertes Hilfsangebot im sozialpsychiatrischen Setting oder eine Möglichkeit für das Arbeiten im multiprofessionellen Kontext",
-    "title_zh": "Ein klientenzentriertes Hilfsangebot im sozialpsychiatrischen Setting oder eine Möglichkeit für das Arbeiten im multiprofessionellen Kontext",
-    "year": 2002,
-    "venue": "PPH",
-    "authors": [
-      "K. Robert Müller"
-    ],
-    "doi": "10.1055/s-2002-36138",
-    "dblp_key": "",
-    "paper_url": "https://doi.org/10.1055/s-2002-36138",
-    "pdf_url": "",
-    "source_url": "https://openalex.org/W2321496018",
-    "abstract_en": "In den vergangenen Jahren wurden die finanziellen Mittel für die Pflege und Betreuung kranker Menschen immer knapper. Da Not bekanntermaßen erfinderisch macht, entdeckten Kostenträger in der ambulanten psychiatrischen Versorgung neben Sozialarbeitern/-pädagogen auch die Krankenpflege für die Arbeit mit psychisch kranken Menschen. Dies ist aber auch eine logische Konsequenz einer berufspolitischen Entwicklung. In der Krankenpflege gibt es seit einigen Jahren das Bestreben, sich weg vom ärztlichen Befehlsempfänger hin zum Arbeiten in einem eigenverantwortlichen Tätigkeitsfeld zu entwickeln. Somit entwickelte sich die knappe finanzielle Ressource in der sozialen Landschaft zu einer Tugend für die Kostenträger. Aber sie ist auch für die Berufsgruppe der Krankenpflege eine Chance, sich in einem neuen Tätigkeitsfeld zu etablieren.",
-    "abstract_zh": "在今年的财务年度中，财务和财务方面的支出都在不断增加。并不是要找到权力，而是要在流动精神病学研究中找到社会问题/-pädagogen auch die Krankenpflege für die Arbeit mit psychisch kranken Menschen。这是政治政治发展过程中的逻辑后果。在 der Krankenpflege gibt es seit einigen das Bestreben, sich weg vom ärztlichen Befehlsempfänger hin zum Arbeiten in einem eigenverantwortlichen Tätigkeitsfeld zu entwickeln. Somit entwickelte sich die knappe finanzielle Ressource in der sozialen Landschaft zu einer Tugend für die Kostenträger。 Aber sie ist auch für die Berufsg...",
-    "abstract_source": "openalex_verified",
-    "cited_by_count": 1,
-    "topics": [],
-    "verification": "OpenAlex作者实体与机构消歧核验（A5112005638）",
-    "status": "已索引出版记录",
-    "source_kind": "openalex_verified",
-    "record_id": "klaus_robert_muller_f9e9a26263549fdf",
-    "global_record_id": "f9e9a26263549fdf",
-    "scholar_id": "klaus_robert_muller",
-    "scholar_name": "Klaus-Robert Müller",
-    "scholar_ids": [
-      "klaus_robert_muller"
-    ],
-    "scholar_names": [
-      "Klaus-Robert Müller"
-    ],
-    "source_record_ids": [
-      "klaus_robert_muller_f9e9a26263549fdf"
-    ],
-    "resource_ids": [],
-    "code_urls": [],
-    "data_urls": [],
-    "model_urls": [],
-    "scholar_categories": {
-      "klaus_robert_muller": {
-        "category_id": "general_ml_biomed",
-        "label": "通用模式识别、临床脑科学与跨领域应用",
-        "scholar_name": "Klaus-Robert Müller",
-        "secondary_tags": [],
-        "confidence": "low",
-        "note": ""
-      }
-    },
-    "primary_categories_by_scholar": [
-      "Klaus-Robert Müller：通用模式识别、临床脑科学与跨领域应用"
-    ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
-    "category_id": "general_ml_biomed",
-    "primary_category": "通用模式识别、临床脑科学与跨领域应用"
   },
   {
     "title": "Classifying Single Trial EEG: Towards Brain Computer Interfacing",
@@ -50361,7 +50389,7 @@
     "pdf_url": "http://publica.fraunhofer.de/documents/B-73301.html",
     "source_url": "https://dblp.org/rec/journals/tbe/ZieheMNMC00",
     "abstract_en": "Artifacts in magnetoneurography data due to endogenous biological noise sources, like the cardiac signal, can be four orders of magnitude higher than the signal of interest. Therefore, it is important to establish effective artifact reduction methods. We propose a blind source separation algorithm using only second-order temporal correlations for cleaning biomagnetic measurements of evoked responses in the peripheral nervous system. The algorithm showed its efficiency by eliminating disturbances originating from biological and technical noise sources and successfully extracting the signal of interest. This yields a significant improvement of the neuro-magnetic source analysis.",
-    "abstract_zh": "",
+    "abstract_zh": "由于内源性生物噪声来源（如心脏信号），磁神经图数据中的伪影可能比感兴趣的信号高出四个数量级。因此，建立有效的伪影消除方法非常重要。我们提出了一种盲源分离算法，仅使用二阶时间相关性来清理外周神经系统诱发反应的生物磁测量。该算法通过消除来自生物和技术噪声源的干扰，并成功提取感兴趣的信号，显示了其高效性。这显著提高了神经磁源分析的效果。",
     "abstract_source": "openalex_verified",
     "cited_by_count": 153,
     "topics": [],
@@ -56413,6 +56441,63 @@
     "primary_category": "通用模式识别、临床脑科学与跨领域应用"
   },
   {
+    "title": "Hochpolymere Werkstoffe. Aufbau – Eigenschaftsbild – Anwendung",
+    "title_en": "Hochpolymere Werkstoffe. Aufbau – Eigenschaftsbild – Anwendung",
+    "title_zh": "高分子材料。结构 - 性能特征 - 应用",
+    "year": 1971,
+    "venue": "Materialwissenschaft und Werkstofftechnik",
+    "authors": [
+      "K. Robert Müller"
+    ],
+    "doi": "10.1002/mawe.19710020203",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1002/mawe.19710020203",
+    "pdf_url": "",
+    "source_url": "https://openalex.org/W2046777489",
+    "abstract_en": "Es wurde gezeigt, wie durch die enge sachbezogene Bindung zwischen dêm Institut für Werkstoffkunde und der Staatlichen Materialprüfungsanstalt eine zwanglose und stete Wechselwirkung zwischen Werkstofforschung, Werkstoffprüfung und ‐lehre — hier speziell bezogen auf das Gebiet der Hochpolymeren — erreicht wurde. Aus den Forschungsschwerpunkten der letzten fünf Jahre wurden einige kennzeichnende Beispiele herausgegriffen und — pars pro toto — Themenentwicklung, Aufgabenstellung, Themenverflechtung und Ergebnisse skizziert. Hierbei handelt es sich vornehmlich um Untersuchungen der Zusammenhänge zwischen Aufbau und Eigenschaftsbild duroplastischer Mehrstoffsysteme, die Abhängigkeit der molekularen Orientierung und elektrostatischen Aufladung thermoplastischer Kunststoffe von den Verarbeitungsbedingungen sowie um Fragen des Verhaltens von Bauteilen aus Duro‐ und Thermoplasten. Begonnene und geplante Forschungsarbeiten konzentrieren sich wie bisher auf die anwendungsbezogene, ingenieurmäßige Bearbeitung des zwischen Rohstoff und Fertigerzeugnis liegenden Feldes. Es ist jedoch bereits erkennbar, daß die interdisziplinäre Zusammenarbeit bei diesen Aufgaben wesentlich intensiviert werden wird.",
+    "abstract_zh": "Es wurde gezeigt, wie durch die enge sachbezogene Bindung zwischen dêm Institut für Werkstoffkunde und der Staatlichen Materialprüfungsanstalt eine zwanglose und stete Wechselwirkung zwischen Werkstofforschung, Werkstoffprüfung und ‐lehre — hier speziell bezogen auf das Gebiet der Hochpolymeren — erreicht wurde。我们的研究项目包括一个赛季的研究和研究，以及所有主题、改进、主题和解决方案。 Hierbei handelt es sich vornehmlich um Untersuchungen der Zusammenhänge zwischen Aufbau und Eigenschaftsbild duroplastischer Mehrstoffsysteme, die Abhängigkeit der molecular Orientierung und elektrostatischen Aufladung t...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5112005638）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "klaus_robert_muller_815a844eac149f55",
+    "global_record_id": "815a844eac149f55",
+    "scholar_id": "klaus_robert_muller",
+    "scholar_name": "Klaus-Robert Müller",
+    "scholar_ids": [
+      "klaus_robert_muller"
+    ],
+    "scholar_names": [
+      "Klaus-Robert Müller"
+    ],
+    "source_record_ids": [
+      "klaus_robert_muller_815a844eac149f55"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "klaus_robert_muller": {
+        "category_id": "general_ml_biomed",
+        "label": "通用模式识别、临床脑科学与跨领域应用",
+        "scholar_name": "Klaus-Robert Müller",
+        "secondary_tags": [],
+        "confidence": "low",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "Klaus-Robert Müller：通用模式识别、临床脑科学与跨领域应用"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "general_ml_biomed",
+    "primary_category": "通用模式识别、临床脑科学与跨领域应用",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
+  },
+  {
     "title": "Bestimmung von trijodthyronin und thyroxin im blutserum durch aktivierungsanalyse",
     "title_en": "Bestimmung von trijodthyronin und thyroxin im blutserum durch aktivierungsanalyse",
     "title_zh": "在活动分析中最佳化三甲状腺素和甲状腺素",
@@ -56467,62 +56552,6 @@
     ],
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
-    "category_id": "general_ml_biomed",
-    "primary_category": "通用模式识别、临床脑科学与跨领域应用"
-  },
-  {
-    "title": "Hochpolymere Werkstoffe. Aufbau – Eigenschaftsbild – Anwendung",
-    "title_en": "Hochpolymere Werkstoffe. Aufbau – Eigenschaftsbild – Anwendung",
-    "title_zh": "Hochpolymere Werkstoffe. Aufbau – Eigenschaftsbild – Anwendung",
-    "year": 1971,
-    "venue": "Materialwissenschaft und Werkstofftechnik",
-    "authors": [
-      "K. Robert Müller"
-    ],
-    "doi": "10.1002/mawe.19710020203",
-    "dblp_key": "",
-    "paper_url": "https://doi.org/10.1002/mawe.19710020203",
-    "pdf_url": "",
-    "source_url": "https://openalex.org/W2046777489",
-    "abstract_en": "Es wurde gezeigt, wie durch die enge sachbezogene Bindung zwischen dêm Institut für Werkstoffkunde und der Staatlichen Materialprüfungsanstalt eine zwanglose und stete Wechselwirkung zwischen Werkstofforschung, Werkstoffprüfung und ‐lehre — hier speziell bezogen auf das Gebiet der Hochpolymeren — erreicht wurde. Aus den Forschungsschwerpunkten der letzten fünf Jahre wurden einige kennzeichnende Beispiele herausgegriffen und — pars pro toto — Themenentwicklung, Aufgabenstellung, Themenverflechtung und Ergebnisse skizziert. Hierbei handelt es sich vornehmlich um Untersuchungen der Zusammenhänge zwischen Aufbau und Eigenschaftsbild duroplastischer Mehrstoffsysteme, die Abhängigkeit der molekularen Orientierung und elektrostatischen Aufladung thermoplastischer Kunststoffe von den Verarbeitungsbedingungen sowie um Fragen des Verhaltens von Bauteilen aus Duro‐ und Thermoplasten. Begonnene und geplante Forschungsarbeiten konzentrieren sich wie bisher auf die anwendungsbezogene, ingenieurmäßige Bearbeitung des zwischen Rohstoff und Fertigerzeugnis liegenden Feldes. Es ist jedoch bereits erkennbar, daß die interdisziplinäre Zusammenarbeit bei diesen Aufgaben wesentlich intensiviert werden wird.",
-    "abstract_zh": "Es wurde gezeigt, wie durch die enge sachbezogene Bindung zwischen dêm Institut für Werkstoffkunde und der Staatlichen Materialprüfungsanstalt eine zwanglose und stete Wechselwirkung zwischen Werkstofforschung, Werkstoffprüfung und ‐lehre — hier speziell bezogen auf das Gebiet der Hochpolymeren — erreicht wurde。我们的研究项目包括一个赛季的研究和研究，以及所有主题、改进、主题和解决方案。 Hierbei handelt es sich vornehmlich um Untersuchungen der Zusammenhänge zwischen Aufbau und Eigenschaftsbild duroplastischer Mehrstoffsysteme, die Abhängigkeit der molecular Orientierung und elektrostatischen Aufladung t...",
-    "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
-    "topics": [],
-    "verification": "OpenAlex作者实体与机构消歧核验（A5112005638）",
-    "status": "已索引出版记录",
-    "source_kind": "openalex_verified",
-    "record_id": "klaus_robert_muller_815a844eac149f55",
-    "global_record_id": "815a844eac149f55",
-    "scholar_id": "klaus_robert_muller",
-    "scholar_name": "Klaus-Robert Müller",
-    "scholar_ids": [
-      "klaus_robert_muller"
-    ],
-    "scholar_names": [
-      "Klaus-Robert Müller"
-    ],
-    "source_record_ids": [
-      "klaus_robert_muller_815a844eac149f55"
-    ],
-    "resource_ids": [],
-    "code_urls": [],
-    "data_urls": [],
-    "model_urls": [],
-    "scholar_categories": {
-      "klaus_robert_muller": {
-        "category_id": "general_ml_biomed",
-        "label": "通用模式识别、临床脑科学与跨领域应用",
-        "scholar_name": "Klaus-Robert Müller",
-        "secondary_tags": [],
-        "confidence": "low",
-        "note": ""
-      }
-    },
-    "primary_categories_by_scholar": [
-      "Klaus-Robert Müller：通用模式识别、临床脑科学与跨领域应用"
-    ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "category_id": "general_ml_biomed",
     "primary_category": "通用模式识别、临床脑科学与跨领域应用"
   },
@@ -57128,6 +57157,64 @@
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_ml_biomed",
     "primary_category": "通用模式识别、临床脑科学与跨领域应用"
+  },
+  {
+    "title": "Zur Kenntnis hydroaromatischer Verbindungen: Über einen Kohlenwasserstoff C9H12 der Semibenzol‐Reihe",
+    "title_en": "Zur Kenntnis hydroaromatischer Verbindungen: Über einen Kohlenwasserstoff C9H12 der Semibenzol‐Reihe",
+    "title_zh": "关于Kenntnis水香剂加工：关于半苯醇产品C9H12的化学设计",
+    "year": null,
+    "venue": "Berichte der deutschen chemischen Gesellschaft",
+    "authors": [
+      "Karl v. Auwers",
+      "K. Robert Müller"
+    ],
+    "doi": "10.1002/cber.19110440256",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1002/cber.19110440256",
+    "pdf_url": "https://zenodo.org/record/1965417",
+    "source_url": "https://openalex.org/W2093955149",
+    "abstract_en": "",
+    "abstract_zh": "",
+    "abstract_source": "",
+    "cited_by_count": 16,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5112005638）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "klaus_robert_muller_e63f1e8e82904206",
+    "global_record_id": "e63f1e8e82904206",
+    "scholar_id": "klaus_robert_muller",
+    "scholar_name": "Klaus-Robert Müller",
+    "scholar_ids": [
+      "klaus_robert_muller"
+    ],
+    "scholar_names": [
+      "Klaus-Robert Müller"
+    ],
+    "source_record_ids": [
+      "klaus_robert_muller_e63f1e8e82904206"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "klaus_robert_muller": {
+        "category_id": "general_ml_biomed",
+        "label": "通用模式识别、临床脑科学与跨领域应用",
+        "scholar_name": "Klaus-Robert Müller",
+        "secondary_tags": [],
+        "confidence": "low",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "Klaus-Robert Müller：通用模式识别、临床脑科学与跨领域应用"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "general_ml_biomed",
+    "primary_category": "通用模式识别、临床脑科学与跨领域应用",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
   },
   {
     "title": "Dielectric correlation to shallow impurity ground state in silicon",
@@ -58616,63 +58703,6 @@
     ],
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
-    "category_id": "general_ml_biomed",
-    "primary_category": "通用模式识别、临床脑科学与跨领域应用"
-  },
-  {
-    "title": "Zur Kenntnis hydroaromatischer Verbindungen: Über einen Kohlenwasserstoff C9H12 der Semibenzol‐Reihe",
-    "title_en": "Zur Kenntnis hydroaromatischer Verbindungen: Über einen Kohlenwasserstoff C9H12 der Semibenzol‐Reihe",
-    "title_zh": "Zur Kenntnis hydroaromatischer Verbindungen: Über einen Kohlenwasserstoff C9H12 der Semibenzol‐Reihe",
-    "year": null,
-    "venue": "Berichte der deutschen chemischen Gesellschaft",
-    "authors": [
-      "Karl v. Auwers",
-      "K. Robert Müller"
-    ],
-    "doi": "10.1002/cber.19110440256",
-    "dblp_key": "",
-    "paper_url": "https://doi.org/10.1002/cber.19110440256",
-    "pdf_url": "https://zenodo.org/record/1965417",
-    "source_url": "https://openalex.org/W2093955149",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "cited_by_count": 16,
-    "topics": [],
-    "verification": "OpenAlex作者实体与机构消歧核验（A5112005638）",
-    "status": "已索引出版记录",
-    "source_kind": "openalex_verified",
-    "record_id": "klaus_robert_muller_e63f1e8e82904206",
-    "global_record_id": "e63f1e8e82904206",
-    "scholar_id": "klaus_robert_muller",
-    "scholar_name": "Klaus-Robert Müller",
-    "scholar_ids": [
-      "klaus_robert_muller"
-    ],
-    "scholar_names": [
-      "Klaus-Robert Müller"
-    ],
-    "source_record_ids": [
-      "klaus_robert_muller_e63f1e8e82904206"
-    ],
-    "resource_ids": [],
-    "code_urls": [],
-    "data_urls": [],
-    "model_urls": [],
-    "scholar_categories": {
-      "klaus_robert_muller": {
-        "category_id": "general_ml_biomed",
-        "label": "通用模式识别、临床脑科学与跨领域应用",
-        "scholar_name": "Klaus-Robert Müller",
-        "secondary_tags": [],
-        "confidence": "low",
-        "note": ""
-      }
-    },
-    "primary_categories_by_scholar": [
-      "Klaus-Robert Müller：通用模式识别、临床脑科学与跨领域应用"
-    ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "category_id": "general_ml_biomed",
     "primary_category": "通用模式识别、临床脑科学与跨领域应用"
   },

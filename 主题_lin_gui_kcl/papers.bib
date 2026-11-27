@@ -6,6 +6,7 @@
   url = {https://doi.org/10.48550/ARXIV.2602.02007},
   howpublished = {CoRR},
   annotation = {中文辅助译名：超越代理内存的 RAG：通过解耦和聚合进行检索},
+  abstract = {Standard Retrieval Augmented Generation (RAG) is poorly matched to agent memory. Unlike large heterogeneous corpora, agent memory forms a bounded and coherent interaction stream in which many spans are highly correlated or near duplicates. As a result, flat top-$k$ similarity retrieval often returns redundant context, while summary-centric hierarchies can blur the subtle details that distinguish one candidate from another. We argue that agent memory should follow the principle of decoupling before aggregation: the system should first isolate reusable facts, updates, and distinguishing details from similar histories, and only then organise them for efficient retrieval. Based on this principle, we propose xMemory, which constructs a revisable hierarchical memory structure from original messages to segments, memory components, and groups. xMemory segments interaction history into local events, decouples each segment into memory components, aggregates related components into high-level groups using a sparsity--semantic faithfulness objective, and maintains this structure incrementally as memory evolves. At inference time, xMemory retrieves top-down, first selecting a compact backbone of complementary groups and components, and then expanding to segments and raw messages only when additional evidence reduces the reader's uncertainty. Experiments on LoCoMo and PerLTQA across diverse open source and closed source LLMs show consistent gains in answer quality and inference token effic},
 }
 
 @misc{lin_gui_kcl_b22ae37a67a331ac,
@@ -16,6 +17,7 @@
   url = {https://doi.org/10.48550/ARXIV.2602.04304},
   howpublished = {CoRR},
   annotation = {中文辅助译名：超越静态裁剪：层自适应视觉定位和解码增强},
+  abstract = {Large Vision-Language Models (LVLMs) have advanced rapidly by aligning visual patches with the text embedding space, but a fixed visual-token budget forces images to be resized to a uniform pretraining resolution, often erasing fine-grained details and causing hallucinations via over-reliance on language priors. Recent attention-guided enhancement (e.g., cropping or region-focused attention allocation) alleviates this, yet it commonly hinges on a static "magic layer" empirically chosen on simple recognition benchmarks and thus may not transfer to complex reasoning tasks. In contrast to this static assumption, we propose a dynamic perspective on visual grounding. Through a layer-wise sensitivity analysis, we demonstrate that visual grounding is a dynamic process: while simple object recognition tasks rely on middle layers, complex visual search and reasoning tasks require visual information to be reactivated at deeper layers. Based on this observation, we introduce Visual Activation by Query (VAQ), a metric that identifies the layer whose attention map is most relevant to query-specific visual grounding by measuring attention sensitivity to the input query. Building on VAQ, we further propose LASER (Layer-adaptive Attention-guided Selective visual and decoding Enhancement for Reasoning), a training-free inference procedure that adaptively selects task-appropriate layers for visual localization and question answering. Experiments across diverse VQA benchmarks show that LASER si},
 }
 
 @misc{lin_gui_kcl_d4558f87db287aa2,
@@ -36,7 +38,7 @@
   url = {https://doi.org/10.18653/V1/2026.ACL-DEMO.4},
   howpublished = {ACL (3)},
   annotation = {中文辅助译名：符号思想：整合语言模型和符号推理以实现一致且可解释的人际关系理解},
-  abstract = {Understanding character relationships is essential for interpreting complex narratives and conducting socially grounded AI research.However, manual annotation is time-consuming and low in coverage, while large language models (LLMs) often produce hallucinated or logically inconsistent outputs.We present Sym-bolicThought, a human-in-the-loop framework that combines LLM-based extraction with symbolic reasoning.The system constructs editable character relationship graphs, refines them using seven types of logical constraints, and enables real-time validation and conflict resolution through an interactive interface.To support logical supervision and explainable social analysis, we release a dataset of 160 interpersonal relationships with corresponding logical structures.Experiments show that SymbolicThought improves annotation accuracy and consistency while significantly reducing time cost, offering a practical tool for narrative understanding, explainable AI, and LLM evaluation.The source code and dataset are publicly available on GitHub 1 .},
+  abstract = {Understanding character relationships is essential for interpreting complex narratives and conducting socially grounded AI research. However, manual annotation is time-consuming and low in coverage, while large language models (LLMs) often produce hallucinated or logically inconsistent outputs. We present SymbolicThought, a human-in-the-loop framework that combines LLM-based extraction with symbolic reasoning. The system constructs editable character relationship graphs, refines them using seven types of logical constraints, and enables real-time validation and conflict resolution through an interactive interface. To support logical supervision and explainable social analysis, we release a dataset of 160 interpersonal relationships with corresponding logical structures. Experiments show that SymbolicThought improves annotation accuracy and consistency while significantly reducing time cost, offering a practical tool for narrative understanding, explainable AI, and LLM evaluation. The source code and dataset are publicly available on GitHub (https://github.com/BLPXSPG/SymbolicThought).},
 }
 
 @misc{lin_gui_kcl_f0413216334b22bf,
@@ -47,6 +49,7 @@
   url = {https://doi.org/10.48550/ARXIV.2602.07457},
   howpublished = {CoRR},
   annotation = {中文辅助译名：拉取请求作为回购级代码编辑的训练信号},
+  abstract = {Repository-level code editing requires models to understand complex dependencies and execute precise multi-file modifications across a large codebase. While recent gains on SWE-bench rely heavily on complex agent scaffolding, it remains unclear how much of this capability can be internalised via high-quality training signals. To address this, we propose Clean Pull Request (Clean-PR), a mid-training paradigm that leverages real-world GitHub pull requests as a training signal for repository-level editing. We introduce a scalable pipeline that converts noisy pull request diffs into Search/Replace edit blocks through reconstruction and validation, resulting in the largest publicly available corpus of 2 million pull requests spanning 12 programming languages. Using this training signal, we perform a mid-training stage followed by an agentless-aligned supervised fine-tuning process with error-driven data augmentation. On SWE-bench, our model significantly outperforms the instruction-tuned baseline, achieving absolute improvements of 13.6% on SWE-bench Lite and 12.3% on SWE-bench Verified. These results demonstrate that repository-level code understanding and editing capabilities can be effectively internalised into model weights under a simplified, agentless protocol, without relying on heavy inference-time scaffolding.},
 }
 
 @misc{lin_gui_kcl_3de921afbc95fa8f,
@@ -57,6 +60,7 @@
   url = {https://doi.org/10.48550/ARXIV.2602.18145},
   howpublished = {CoRR},
   annotation = {中文辅助译名：利用频率感知注意力检测大语言模型的情境幻觉},
+  abstract = {Hallucination detection is critical for ensuring the reliability of large language models (LLMs) in context-based generation. Prior work has explored intrinsic signals available during generation, among which attention offers a direct view of grounding behavior. However, existing approaches typically rely on coarse summaries that fail to capture fine-grained instabilities in attention. Inspired by signal processing, we introduce a frequency-aware perspective on attention by analyzing its variation during generation. We model attention distributions as discrete signals and extract high-frequency components that reflect rapid local changes in attention. Our analysis reveals that hallucinated tokens are associated with high-frequency attention energy, reflecting fragmented and unstable grounding behavior. Based on this insight, we develop a lightweight hallucination detector using high-frequency attention features. Experiments on the RAGTruth and HalluRAG benchmarks show that our approach achieves performance gains over verification-based, internal-representation-based, and attention-based methods across models and tasks.},
 }
 
 @misc{lin_gui_kcl_1fe4891dae2c703f,
@@ -67,6 +71,18 @@
   url = {https://doi.org/10.48550/ARXIV.2602.06161},
   howpublished = {CoRR},
   annotation = {中文辅助译名：停止触发器：快速可撤销扩散解码的上下文保留验证},
+  abstract = {Parallel diffusion decoding can accelerate diffusion language model inference by unmasking multiple tokens per step, but aggressive parallelism often harms quality. Revocable decoding mitigates this by rechecking earlier tokens, yet we observe that existing verification schemes frequently trigger flip-flop oscillations, where tokens are remasked and later restored unchanged. This behaviour slows inference in two ways: remasking verified positions weakens the conditioning context for parallel drafting, and repeated remask cycles consume the revision budget with little net progress. We propose COVER (Cache Override Verification for Efficient Revision), which performs leave-one-out verification and stable drafting within a single forward pass. COVER constructs two attention views via KV cache override: selected seeds are masked for verification, while their cached key value states are injected for all other queries to preserve contextual information, with a closed form diagonal correction preventing self leakage at the seed positions. COVER further prioritises seeds using a stability aware score that balances uncertainty, downstream influence, and cache drift, and it adapts the number of verified seeds per step. Across benchmarks, COVER markedly reduces unnecessary revisions and yields faster decoding while preserving output quality.},
+}
+
+@misc{lin_gui_kcl_7610fc7292681bdf,
+  title = {One Assistant, Many Memories: Benchmarking Real-World Group Assistance When Recall Is Not Enough},
+  author = {Zhanghao Hu and Linhai Zhang and Qian Zhao and Qi Zhu and Yuan Hua and Di Liang and Jiasheng Si and Xin Zhao and Yulan He and Zhumin Chen and Lin Gui},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.04867},
+  url = {https://arxiv.org/abs/2611.04867},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：一个助手，许多记忆：在回忆不足时对现实世界团体协助的基准测试},
+  abstract = {The value of memory lies not only in recall but in using it to provide appropriate assistance. Recent benchmarks test memory use in personalisation and agentic tasks, but seldom evaluate assistance without fixed answers or integration across multiple participants. Group chats make both challenges more acute: an assistant must integrate information from multiple members, track revisions and conflicts over time, and produce one response for the group. Yet existing group memory benchmarks rely on synthetic conversations and inherit constrained evaluation from general memory benchmarks, focusing on recall against fixed answers or decisions over a closed set. We introduce GroupAssistBench, the first memory benchmark from real-world group conversations with a deployed group assistant, covering 80,299 messages in 50 groups and costing over $53K. Over the same histories, GroupAssistBench evaluates memory recall (L1) with reference answers and memory use (L2) with service requests without fixed answers across single, distributed, and conflicting memories (M1--M3). Requests are verified to require group history, memories are anchored to their sources, and L2 uses tailored rubrics with penalties derived from real user feedback. Across evaluations of frontier models with full context, retrieval methods, and memory systems, the strongest memory system rivals full context on recall but falls far behind on use, especially for distributed and conflicting memories. Together, two additions tha},
 }
 
 @misc{lin_gui_kcl_fc782137f6ec4c66,
@@ -77,6 +93,7 @@
   url = {https://doi.org/10.48550/ARXIV.2610.16354},
   howpublished = {CoRR},
   annotation = {中文辅助译名：语言正则化的自蒸馏},
+  abstract = {On-policy self-distillation (OPSD) trains a large language model using supervision from a teacher instantiated from the same model as the student. The teacher is conditioned on privileged information (PI), such as verified solutions. The student, which does not observe PI, learns from the teacher's next-token distributions along its own sampled responses. However, PI can bias supervision toward shortcut reasoning with limited verification or reconsideration, accompanied by a sharp drop in the entropy of the output distribution. To address this challenge, we introduce self-distillation with verbal regularization (VRSD), which uses system prompts to regulate how the teacher uses PI, thereby encouraging rethinking and exploration to counteract premature commitment. Theoretically, we model prompting as attenuating the influence of PI on the teacher distribution and derive conditions for entropy preservation. Across three models and four tasks, VRSD improves Pass@1 over OPSD in 11 of 12 model-task settings, by 3.9 percentage points on average, while generally maintaining higher token entropy.},
 }
 
 @misc{lin_gui_kcl_edff4732639339e1,
@@ -87,6 +104,7 @@
   url = {https://doi.org/10.48550/ARXIV.2606.16847},
   howpublished = {CoRR},
   annotation = {中文辅助译名：遵循潜在路线图：使用锚定Token导航扩散 LLM 的可撤销解码},
+  abstract = {Diffusion Large Language Models (dLLMs) offer a promising avenue for parallel generation but face a trade-off between decoding speed and quality. While revocable decoding strategies attempt to mitigate errors by verifying and remasking tokens, they typically operate within a mixed-quality context. This leads to two critical failures: \textitError Propagation, where new tokens absorb toxic information from erroneous context, and \textitLocal Error Reinforcement, where errors mutually reinforce each other to evade detection. To alleviate these challenges, we propose ASRD (Anchor Supervised Revocable Decoding), a training-free framework that operates within the embedding space. ASRD explicitly decouples the decoding context into trusted \textitAnchor Tokens, which are identified via temporal consistency, and uncertain candidates. Leveraging a dynamic Anchor Tokens Cache, we introduce two complementary mechanisms: (1) Anchor-Guided Generation, which injects entropy-weighted anchor signals into masked positions to implicitly rectify attention toward the reliable global skeleton; and (2) Anchor-Perturbed Verification, which applies orthogonal perturbations to uncertain candidate tokens, destabilizing and remasking errors driven by fragile local consensus. Extensive experiments on math and coding benchmarks demonstrate that ASRD outperforms recent remasking baselines, achieving accuracy improvements of up to 6.4\% while accelerating inference throughput by up to 7.2$\times$.Th},
 }
 
 @misc{lin_gui_kcl_98192c1dbdda2936,
@@ -205,6 +223,7 @@
   url = {https://doi.org/10.48550/ARXIV.2508.05909},
   howpublished = {CoRR},
   annotation = {中文辅助译名：谱投影分数：将检索到的摘要与检索增强生成中的读者模型对齐},
+  abstract = {Large Language Models (LLMs) have shown improved generation performance through retrieval-augmented generation (RAG) following the retriever-reader paradigm, which supplements model inputs with externally retrieved knowledge. However, prior work often evaluates RAG holistically, assessing the retriever and reader jointly, making it difficult to isolate the true contribution of retrieval, particularly given the prompt sensitivity of LLMs used as readers. We move beyond perplexity and introduce Spectrum Projection Score (SPS), a lightweight and supervision-free metric that allows the reader to gauge the semantic alignment of a retrieved summary with its hidden representation by comparing the area formed by generated tokens from the summary, and the principal directions of subspace in the reader and to measure the relevance. Building on SPS we present xCompress, an inference-time controller framework that dynamically samples, ranks, and compresses retrieval summary candidates. Extensive experiments on five QA benchmarks with four open-sourced LLMs show that SPS not only enhances performance across a range of tasks but also provides a principled perspective on the interaction between retrieval and generation.},
 }
 
 @misc{bin_liang_cuhk_c7f57ea0de2dc678,
@@ -215,6 +234,7 @@
   url = {https://doi.org/10.48550/ARXIV.2510.11052},
   howpublished = {CoRR},
   annotation = {中文辅助译名：潜在细化解码：通过细化信念状态来增强基于扩散的语言模型},
+  abstract = {Autoregressive (AR) models remain the dominant paradigm for natural language generation, but their strictly sequential decoding process leads to high inference latency. Recent diffusion-inspired language models, such as LLaDA and Dream, alleviate this issue through parallel generation, yet they still face two key limitations: information loss, since predictive distributions over non-finalised tokens are discarded at each step, and unstable commitment dynamics, where local token decisions are not sufficiently coordinated at the global level. We propose Latent Refinement Decoding (LRD), a two-stage decoding framework consisting of Latent Refinement and a Predictive Feedback Loop. In the first stage, LRD keeps masked positions as distributional mixtures of predicted tokens and the mask embedding, enabling the model to form more globally consistent beliefs before committing tokens. In the second stage, LRD progressively finalises confident tokens while preserving uncertain ones for further iterative refinement, with KL-divergence dynamics serving as a stable criterion for convergence and early stopping. Experiments show that LRD improves performance on both coding tasks, including HumanEval by 6.3 and MBPP by 2.6, and reasoning tasks, including GSM8K by 2.9 and MATH500 by 3.8, while achieving up to 10.6x overall speedup. Moreover, LRD is compatible with single-token decoding, multi-token threshold commitment, and system-level accelerators; when combined with Fast-dLLM, it reaches},
 }
 
 @misc{lin_gui_kcl_b5b16e2ba001505a,
@@ -247,7 +267,7 @@
   url = {https://aclanthology.org/2025.naacl-long.362/},
   howpublished = {ACL Anthology author bibliography},
   annotation = {中文辅助译名：通过反事实增强校准减轻姿态检测中大型语言模型的偏差},
-  abstract = {Ang Li, Jingqian Zhao, Bin Liang, Lin Gui, Hui Wang, Xi Zeng, Xingwei Liang, Kam-Fai Wong, Ruifeng Xu. Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers). 2025.},
+  abstract = {Stance detection is critical for understanding the underlying position or attitude expressed toward a topic. Large language models (LLMs) have demonstrated significant advancements across various natural language processing tasks including stance detection, however, their performance in stance detection is limited by biases and spurious correlations inherent due to their data-driven nature. Our statistical experiment reveals that LLMs are prone to generate biased stances due to sentiment-stance spurious correlations and preference towards certain individuals and topics. Furthermore, the results demonstrate a strong negative correlation between stance bias and stance detection performance, underscoring the importance of mitigating bias to enhance the utility of LLMs in stance detection. Therefore, in this paper, we propose a Counterfactual Augmented Calibration Network (FACTUAL), which a novel calibration network is devised to calibrate potential bias in the stance prediction of LLMs. Further, to address the challenge of effectively learning bias representations and the difficulty in the generalizability of debiasing, we construct counterfactual augmented data. This approach enhances the calibration network, facilitating the debiasing and out-of-domain generalization. Experimental results on in-target and zero-shot stance detection tasks show that the proposed FACTUAL can effectively mitigate biases of LLMs, achieving state-of-the-art results.},
 }
 
 @misc{xu_ruifeng_0c291d10a15d45b7,
@@ -269,7 +289,7 @@
   url = {https://aclanthology.org/2025.emnlp-main.1069/},
   howpublished = {ACL Anthology author bibliography},
   annotation = {中文辅助译名：通过Fragment-then-Compose 框架},
-  abstract = {Cai Ke, Yiming Du, Bin Liang, Yifan Xiang, Lin Gui, Zhongyang Li, Baojun Wang, Yue Yu, Hui Wang, Kam-Fai Wong, Ruifeng Xu. Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing. 2025.},
+  abstract = {Large language models (LLMs) have made significant breakthroughs in extracting useful information from conversation history to enhance the response in long-term conversations. Summarizing useful information from historical conversations has achieved remarkable performance, which, however, may introduce irrelevant or redundant information, making it difficult to flexibly choose and integrate key information from different sessions during memory retrieval. To address this issue, we propose a Fragment-then-Compose framework, a novel memory utilization approach for long-term open-domain conversation, called *FraCom*. To be specific, inspired by the concept of proposition representation from Cognitive Psychology, we first represent the conversation history as a series of predicates plus arguments for propositional representation to preserve key information useful for memory ("**Fragment**”). Then, we compose propositional graphs for the conversation history based on the connection between shared arguments ("**Compose**”). During retrieval, we retrieve relevant propositions from the graph based on arguments from the current query. This essentially allows for flexible and effective utilization of related information in long-term memory for better response generation towards a query. Experimental results on four long-term open-domain conversation datasets demonstrate the effectiveness of our *FraCom* in memory utilization and its ability to enhance response generation for LLMs.},
 }
 
 @misc{xu_ruifeng_3844514471b1,
@@ -291,7 +311,18 @@
   url = {https://doi.org/10.18653/v1/2025.emnlp-main.1407},
   howpublished = {Conference on Empirical Methods in Natural Language Processing (EMNLP)},
   annotation = {中文辅助译名：语言神经元重叠模式促进低资源语言的跨语言迁移},
-  abstract = {The current Large Language Models (LLMs) face significant challenges in improving their performance on low-resource languages and urgently need data-efficient methods without costly fine-tuning.From the perspective of language-bridge, we propose a simple yet effective method, namely BridgeX-ICL, to improve the zero-shot Cross-lingual In-Context Learning (X-ICL) for low-resource languages.Unlike existing works focusing on language-specific neurons, BridgeX-ICL explores whether sharing neurons can improve cross-lingual performance in LLMs.We construct neuron probe data from the groundtruth MUSE bilingual dictionaries, and define a subset of language overlap neurons accordingly to ensure full activation of these anchored neurons.Subsequently, we propose an HSIC-based metric to quantify LLMs' internal linguistic spectrum based on overlapping neurons, guiding optimal bridge selection.The experiments conducted on 4 crosslingual tasks and 15 language pairs from 7 diverse families, covering both high-low and moderate-low pairs, validate the effectiveness of BridgeX-ICL and offer empirical insights into the underlying multilingual mechanisms of LLMs.},
+  abstract = {The current Large Language Models (LLMs) face significant challenges in improving their performance on low-resource languagesand urgently need data-efficient methods without costly fine-tuning.From the perspective of language-bridge,we propose a simple yet effective method, namely BridgeX-ICL, to improve the zero-shot Cross-lingual In-Context Learning (X-ICL) for low-resource languages. Unlike existing works focusing on language-specific neurons,BridgeX-ICL explores whether sharingneurons can improve cross-lingual performance in LLMs.We construct neuron probe data from the ground-truth MUSE bilingual dictionaries, and define a subset of language overlap neurons accordingly to ensure full activation of these anchored neurons.Subsequently, we propose an HSIC-based metric to quantify LLMs’ internal linguistic spectrumbased on overlapping neurons, guiding optimal bridge selection.The experiments conducted on 4 cross-lingual tasks and 15 language pairs from 7diverse families, covering both high-low and moderate-low pairs, validate the effectiveness of BridgeX-ICL and offer empirical insights into the underlying multilingual mechanisms of LLMs. The code is publicly available at https://github.com/xuyuemei/BridgeX-ICL.},
+}
+
+@misc{lin_gui_kcl_3f2889f5f5f83cb2,
+  title = {Abstract PS8-02: A Phase 1 study Evaluating the Safety, Efficacy and Pharmacokinetics of TL938 in HER2-Positive Patients with Advance Solid Tumors},
+  author = {Yuankai Shi and Lin Gui and Xinrui Chen and Hongming Pan and Wei Jin and Jiping Sun and Liqun Zou and Yongsheng Wang and Yuyao Yi and Chang Tan},
+  year = {2025},
+  doi = {10.1158/1557-3265.sabcs24-ps8-02},
+  url = {https://doi.org/10.1158/1557-3265.sabcs24-ps8-02},
+  howpublished = {Clinical Cancer Research},
+  annotation = {中文辅助译名：摘要 PS8-02：一项评估TL938在HER2阳性晚期实体瘤患者中安全性、有效性和药代动力学的I期研究},
+  abstract = {Background: Patients with human epidermal growth factor receptor 2 positive (HER2+) breast cancer (BC) who develop brain metastasis (BM) often have a poor prognosis. The treatment options for HER2+ BCBM is limited due to the presence of the blood–brain barrier (BBB). TL938 is an oral HER2 inhibitor capable of crossing the BBB, demonstrated by a brain-to-plasma partition coefficient (Kp, uu,brain) of over 400% in rat. This suggests TL938 has significant potential for the treatment of HER2+ BCBM. Methods: Cancer patients with advanced HER2+ solid tumors (overexpression, amplification, or mutation) confirmed by histology or cytology were treated with TL938. Seven dose levels of TL938 were investigated: 50 mg, 100 mg, 150 mg, 200 mg, 250 mg, 300 mg, and 350 mg. TL938 was administered orally once daily. The study followed a 3 + 3 design. The primary endpoints were the maximum tolerated dose (MTD), recommended phase 2 dose (PR2D) and safety of TL938. Secondary endpoints included Investigator-assessed (RECIST v1.1) objective response rate (ORR), duration of response (DoR), disease control rate (DCR), progression free survival (PFS), and pharmacokinetics. Results: As of the cutoff date of May 17, 2024, TL938 has been administered to 44 patients. No dose-limiting toxicities (DLTs) were observed, and the MTD was not reached. The most common treatment related adverse events (TRAEs) (>20%) were diarrhea (75.0%), followed by increased blood creatine phosphokinase (38.6%), increased aspart},
 }
 
 @misc{xu_ruifeng_af9a0e939fe84ce6,
@@ -373,6 +404,7 @@
   url = {https://doi.org/10.48550/ARXIV.2504.00255},
   howpublished = {CoRR},
   annotation = {中文辅助译名：SciReplicate-Bench：在代理驱动的研究论文算法复制中对大语言模型进行基准测试},
+  abstract = {This study evaluates large language models (LLMs) in generating code from algorithm descriptions in recent NLP papers. The task requires two key competencies: (1) algorithm comprehension: synthesizing information from papers and academic literature to understand implementation logic, and (2) coding expertise: identifying dependencies and correctly implementing necessary APIs. To facilitate rigorous evaluation, we introduce SciReplicate-Bench, a benchmark of 100 tasks from 36 NLP papers published in 2024, featuring detailed annotations and comprehensive test cases. Building on SciReplicate-Bench, we propose Sci-Reproducer, a dual-agent framework consisting of a Paper Agent that interprets algorithmic concepts from literature and a Code Agent that retrieves dependencies from repositories and implements solutions. To assess algorithm understanding, we introduce reasoning graph accuracy, which quantifies similarity between generated and reference reasoning graphs derived from code comments and structure. For evaluating implementation quality, we employ execution accuracy, CodeBLEU, and repository dependency/API recall metrics. In our experiments, we evaluate various powerful non-reasoning and reasoning LLMs as foundational models. The best-performing LLM using \ModelName~achieves only 39% execution accuracy, highlighting the benchmark's difficulty. Our analysis identifies missing or inconsistent algorithm descriptions as key barriers to successful reproduction. We make available },
 }
 
 @misc{lin_gui_kcl_5d759909d749a770,
@@ -383,6 +415,7 @@
   url = {https://doi.org/10.48550/ARXIV.2511.20102},
   howpublished = {CoRR},
   annotation = {中文辅助译名：SSA：通过在特征空间中对齐完整和稀疏注意力输出来实现稀疏注意力},
+  abstract = {Sparse attention reduces the quadratic complexity of full self-attention but faces two challenges: (1) an attention gap, where applying sparse attention to full-attention-trained models causes performance degradation due to train-inference distribution mismatch, and (2) a capability gap, where models trained purely with sparse attention lack complete gradient flow, preventing them from matching full-attention performance. We propose SSA (Sparse Sparse Attention), a training framework that integrates both sparse and full attention with bidirectional attention-output alignment. We prove that the approximation error scales linearly with the attention mass dropped under sparse attention, and show that SSA's alignment objective substantially reduces this quantity compared to baselines. Experiments demonstrate that SSA achieves state-of-the-art performance under both inference modes, adapts smoothly to varying sparsity budgets, and demonstrates superior long-context capabilities.},
 }
 
 @misc{lin_gui_kcl_cee56a9889d063c1,
@@ -422,7 +455,8 @@
   title = {Bounded and Uniform Energy-based Out-of-distribution Detection for Graphs},
   author = {Xiaofang Zhang and Lin Gui and Xingkai Yao and Shenzhi Yang and An Liu and Bin Liang},
   year = {2024},
-  url = {https://dblp.org/rec/conf/icml/YangLLGYZ24},
+  doi = {10.48550/ARXIV.2504.13429},
+  url = {https://doi.org/10.48550/ARXIV.2504.13429},
   howpublished = {ICML},
   annotation = {中文辅助译名：基于有界和均匀能量的图分布外检测},
 }

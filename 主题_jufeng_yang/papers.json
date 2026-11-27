@@ -17,11 +17,11 @@
     "doi": "10.48550/ARXIV.2610.12060",
     "dblp_key": "journals/corr/abs-2610-12060",
     "paper_url": "https://doi.org/10.48550/ARXIV.2610.12060",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2610.12060",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2610-12060",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Processing long visual token sequences from high-resolution images makes multi-step reasoning computationally expensive for multimodal Large Language Models (MLLMs). Existing one-shot pruning and aggregation methods compress visual tokens into a fixed context before decoding. However, visual evidence needs can shift as reasoning unfolds, making it difficult for a fixed compressed context to retain all the details needed across stages. To address this challenge, we propose ViMoD, a lightweight framework that maintains a compact visual context while preserving access to original fine-grained evidence as reasoning needs evolve. Deformable Aggregation of Region-wise Tokens (DART) learns content-adaptive groups and aggregation capacities, constructing compact Coarse representations linked to recoverable original Fine tokens. Temporal Routing for Adaptive Contextual Evidence (TRACE) integrates decoding history to anticipate upcoming evidence needs and select, retain, or replace active Fine-token groups. Selected Fine tokens augment the persistent Coarse context in the frozen backbone, enabling stage-specific evidence access without continuously attending to all visual tokens. On Qwen3-VL-4B, ViMoD outperforms all evaluated baselines on all eight reasoning benchmarks at a 20% target visual token budget, improving the mean normalized score by 39.0% over the strongest evaluated one-shot baseline. These gains are achieved with only 0.0546% additional trainable parameters relative to the frozen backbone.",
+    "abstract_zh": "处理高分辨率图像中长视觉令牌序列会使多模态大型语言模型（MLLMs）的多步骤推理在计算上非常昂贵。现有的一次性剪枝和聚合方法在解码前将视觉令牌压缩为固定上下文。然而，随着推理的展开，视觉证据的需求可能会发生变化，这使得固定压缩上下文难以保留各阶段所需的所有细节。为了解决这一挑战，我们提出了ViMoD，一个轻量级框架，可以在保持紧凑视觉上下文的同时，根据推理需求的变化保留访问原始细粒度证据的能力。区域令牌的可变形聚合（DART）学习内容自适应的分组和聚合能力，构建...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [
       "多模态与大语言模型"
@@ -204,7 +204,7 @@
       "Jufeng Yang"
     ],
     "doi": "10.1109/tmm.2026.3712893",
-    "dblp_key": "",
+    "dblp_key": "journals/tmm/ZhangBWVY26",
     "paper_url": "https://doi.org/10.1109/tmm.2026.3712893",
     "pdf_url": "https://doi.org/10.1109/tmm.2026.3712893",
     "source_url": "https://openalex.org/W7168140716",
@@ -272,16 +272,18 @@
       "Jiahong Wu",
       "Jufeng Yang"
     ],
-    "doi": "",
+    "doi": "10.48550/ARXIV.2604.18168",
     "dblp_key": "conf/cvpr/ZhaoZFHZLWCY26",
     "paper_url": "",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2604.18168",
     "source_url": "https://dblp.org/rec/conf/cvpr/ZhaoZFHZLWCY26",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Few-step generation has been a long-standing goal, with recent one-step generation methods exemplified by MeanFlow achieving remarkable results. Existing research on MeanFlow primarily focuses on class-to-image generation. However, an intuitive yet unexplored direction is to extend the condition from fixed class labels to flexible text inputs, enabling richer content creation. Compared to the limited class labels, text conditions pose greater challenges to the model's understanding capability, necessitating the effective integration of powerful text encoders into the MeanFlow framework. Surprisingly, although incorporating text conditions appears straightforward, we find that integrating powerful LLM-based text encoders using conventional training strategies results in unsatisfactory performance. To uncover the underlying cause, we conduct detailed analyses and reveal that, due to the extremely limited number of refinement steps in the MeanFlow generation, such as only one step, the text feature representations are required to possess sufficiently high discriminability. This also explains why discrete and easily distinguishable class features perform well within the MeanFlow framework. Guided by these insights, we leverage a powerful LLM-based text encoder validated to possess the required semantic properties and adapt the MeanFlow generation process to this framework, resulting in efficient text-conditioned synthesis for the first time. Furthermore, we validate our approach on the widely used diffusion model, demonstrating significant generation performance improvements. We hope this work provides a general and practical reference for future research on text-conditioned MeanFlow generation. The code is available at https://github.com/AMAP-ML/EMF.",
+    "abstract_zh": "少步骤生成一直是一个长期以来的目标，近期以MeanFlow为代表的一步生成方法取得了显著成果。现有关于MeanFlow的研究主要集中在类到图像的生成。然而，一个直观但尚未探索的方向是将条件从固定的类别标签扩展到灵活的文本输入，从而实现更丰富的内容创作。与有限的类别标签相比，文本条件对模型的理解能力提出了更大的挑战，这需要将强大的文本编码器有效地整合到MeanFlow框架中。令人惊讶的是，尽管引入文本条件看似简单，但我们发现使用传统方法整合基于强大LLM的文本编码器...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "多模态与大语言模型"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（71/6229）",
     "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
@@ -298,8 +300,12 @@
     "source_record_ids": [
       "jufeng_yang_2b6ba8c5637d0eda"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_9c8c9e434417"
+    ],
+    "code_urls": [
+      "https://github.com/AMAP-ML/EMF"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -315,7 +321,7 @@
     "primary_categories_by_scholar": [
       "杨巨峰：视觉感知、语音信号与通用人工智能"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_vision_ai",
     "primary_category": "视觉感知、语音信号与通用人工智能"
@@ -593,14 +599,14 @@
       "Jie Liang",
       "Jufeng Yang"
     ],
-    "doi": "",
+    "doi": "10.48550/ARXIV.2603.22794",
     "dblp_key": "conf/cvpr/QuZLZZY26",
     "paper_url": "",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2603.22794",
     "source_url": "https://dblp.org/rec/conf/cvpr/QuZLZZY26",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Flicker artifacts, arising from unstable illumination and row-wise exposure inconsistencies, pose a significant challenge in short-exposure photography, severely degrading image quality. Unlike typical artifacts, e.g., noise and low-light, flicker is a structured degradation with specific spatial-temporal patterns, which are not accounted for in current generic restoration frameworks, leading to suboptimal flicker suppression and ghosting artifacts. In this work, we reveal that flicker artifacts exhibit two intrinsic characteristics, periodicity and directionality, and propose Flickerformer, a transformer-based architecture that effectively removes flicker without introducing ghosting. Specifically, Flickerformer comprises three key components: a phase-based fusion module (PFM), an autocorrelation feed-forward network (AFFN), and a wavelet-based directional attention module (WDAM). Based on the periodicity, PFM performs inter-frame phase correlation to adaptively aggregate burst features, while AFFN exploits intra-frame structural regularities through autocorrelation, jointly enhancing the network's ability to perceive spatially recurring patterns. Moreover, motivated by the directionality of flicker artifacts, WDAM leverages high-frequency variations in the wavelet domain to guide the restoration of low-frequency dark regions, yielding precise localization of flicker artifacts. Extensive experiments demonstrate that Flickerformer outperforms state-of-the-art approaches in both quantitative metrics and visual quality. The source code is available at https://github.com/qulishen/Flickerformer.",
+    "abstract_zh": "闪烁伪影，由不稳定的照明和逐行曝光不一致引起，是短曝光摄影中的一大挑战，会严重降低图像质量。与典型的伪影（如噪声和低光）不同，闪烁是一种具有特定时空模式的结构化退化，而现有的通用恢复框架并未考虑这些模式，导致闪烁抑制效果不佳，并产生重影。在本工作中，我们揭示了闪烁伪影具有两个内在特征：周期性和方向性，并提出了Flickerformer，这是一种基于Transformer的架构，能够在不引入重影的情况下有效去除闪烁。具体而言，Flickerformer 包含三个关键组件……",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（71/6229）",
@@ -619,8 +625,12 @@
     "source_record_ids": [
       "jufeng_yang_617a36b852dd0736"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_e44f52fcf1f3"
+    ],
+    "code_urls": [
+      "https://github.com/qulishen/Flickerformer"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -636,7 +646,7 @@
     "primary_categories_by_scholar": [
       "杨巨峰：视觉感知、语音信号与通用人工智能"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_vision_ai",
     "primary_category": "视觉感知、语音信号与通用人工智能"
@@ -665,7 +675,7 @@
     "abstract_en": "Deep learning is developing rapidly and handling common computer vision tasks well. It is time to pay attention to more complex vision tasks, as model size, knowledge, and reasoning capabilities continue to improve. In this article, we introduce and review a family of complex tasks, termed Concealed Dense Prediction (CDP), which has great value in agriculture, industry, etc. CDP’s intrinsic trait is that the targets are concealed in their surroundings, thus fully perceiving them requires fine-grained representations, prior knowledge, auxiliary reasoning, etc. The contributions of this review are three-fold: (i) We introduce the scope, characteristics, and challenges specific to CDP tasks and emphasize their essential differences from generic vision tasks. (ii) We develop a taxonomy based on concealment counteracting to summarize deep learning efforts in CDP through experiments on three tasks. We compare 25 state-of-the-art methods across 12 widely used concealed datasets. (iii) We discuss the potential applications of CDP in the large model era and summarize 6 potential research directions. We offer perspectives for the future development of CDP by constructing a large-scale multimodal instruction fine-tuning dataset, CvpINST , and a concealed visual perception agent, CvpAgent . Our traceable resource links are https://github.com/PanchengZhao/Concealed-Dense-Prediction .",
     "abstract_zh": "深度学习正在迅速发展，并能很好地处理常见的计算机视觉任务。随着模型大小、知识和推理能力的不断提高，是时候关注更复杂的视觉任务了。在本文中，我们介绍并回顾了一系列复杂的任务，称为隐藏密集预测（CDP），它在农业、工业等方面具有很大的价值。CDP的本质特征是目标隐藏在周围环境中，因此充分感知它们需要细粒度的表示、先验知识、辅助推理等。这篇综述的贡献有三个方面：（i）我们介绍了CDP任务特有的范围、特征和挑战，并强调了它们与传统任务的本质区别。通用...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -871,9 +881,9 @@
     "paper_url": "https://doi.org/10.1007/978-3-032-37314-4_23",
     "pdf_url": "https://arxiv.org/pdf/2607.03110",
     "source_url": "https://dblp.org/rec/conf/eccv/LiuQZLZPLZY26",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Multi-Exposure Fusion (MEF) effectively extends dynamic range, but practical deployment is hindered by motion-induced ghosting and the scarcity of high-quality dynamic benchmarks. Current benchmarks largely neglect dynamic scenes and lack reliable ground truth, making it difficult to handle the complexity of real-world motions. In response, we introduce ExpoMotion, a large-scale benchmark designed to evaluate deghosting capabilities. Comprising 1,738 sequences and 10,909 images across diverse environments, it covers a wide range of motions and provides high-fidelity GTs constructed through an expert-guided acquisition pipeline. To tackle the complex dynamics and extreme conditions captured in this benchmark, we propose the Householder Orthogonal Projection network (HOP), which revisits MEF deghosting from a mathematical perspective via Householder transformation, decoupling multi-frame alignment into exposure pre-alignment and ghost filtering. Specifically, the Global Priors Illumination Alignment (GPIA) module first rectifies drastic dynamic range discrepancies by utilizing global statistics for exposure harmonization. Regarding ghost removal, our Householder Orthogonal Attention (HOA) models artifacts as orthogonal perturbations. By employing a dynamic Householder reflector, HOA effectively projects ghosts out of the feature manifold while preserving high-frequency details. Experiments demonstrate that our ExpoMotion dataset enables superior generalization and artifact-free detail restoration, while also validating the effectiveness and efficiency of the HOP method. The dataset and code are available at https://github.com/Leo-LiuYao/ExpoMotion.",
+    "abstract_zh": "多曝光融合（MEF）有效地扩展了动态范围，但实际应用受限于运动引起的重影以及高质量动态基准的稀缺。现有基准在很大程度上忽略了动态场景，并且缺乏可靠的真实值（ground truth），使得处理现实世界复杂运动变得困难。为此，我们引入了ExpoMotion，一个旨在评估去重影能力的大规模基准。该基准包含1,738个序列和10,909张覆盖多种环境的图像，涵盖广泛的运动，并通过专家指导的采集流程提供高保真真实值。为了应对该基准捕捉的复杂动态和极端条件，我们提出了Householder Ortho...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（71/6229）",
@@ -892,9 +902,15 @@
     "source_record_ids": [
       "jufeng_yang_f2d08ea5bd75f9de"
     ],
-    "resource_ids": [],
-    "code_urls": [],
-    "data_urls": [],
+    "resource_ids": [
+      "res_gh_f966a9190933"
+    ],
+    "code_urls": [
+      "https://github.com/Leo-LiuYao/ExpoMotion"
+    ],
+    "data_urls": [
+      "https://github.com/Leo-LiuYao/ExpoMotion"
+    ],
     "model_urls": [],
     "scholar_categories": {
       "jufeng_yang": {
@@ -909,7 +925,7 @@
     "primary_categories_by_scholar": [
       "杨巨峰：情感理解数据集、评测基准与综述"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "affect_dataset_eval",
     "primary_category": "情感理解数据集、评测基准与综述"
@@ -934,11 +950,11 @@
     "doi": "10.48550/ARXIV.2604.17021",
     "dblp_key": "journals/corr/abs-2604-17021",
     "paper_url": "https://doi.org/10.48550/ARXIV.2604.17021",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2604.17021",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2604-17021",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Video editing aims to modify input videos according to user intent. Recently, end-to-end training methods have garnered widespread attention, constructing paired video editing data through video generation or editing models. However, compared to image editing, the high annotation costs of video data severely constrain the scale, quality, and task diversity of video editing datasets when relying on video generative models or manual annotation. To bridge this gap, we propose LIVE, a joint training framework that leverages large-scale, high-quality image editing data alongside video datasets to bolster editing capabilities. To mitigate the domain discrepancy between static images and dynamic videos, we introduce a frame-wise token noise strategy, which treats the latents of specific frames as reasoning tokens, leveraging large pretrained video generative models to create plausible temporal transformations. Moreover, through cleaning public datasets and constructing an automated data pipeline, we adopt a two-stage training strategy to anneal video editing capabilities. Furthermore, we curate a comprehensive evaluation benchmark encompassing over 60 challenging tasks that are prevalent in image editing but scarce in existing video datasets. Extensive comparative and ablation experiments demonstrate that our method achieves state-of-the-art performance. The source code will be publicly available.",
+    "abstract_zh": "视频编辑旨在根据用户意图修改输入视频。近年来，端到端的训练方法受到了广泛关注，它们通过视频生成或编辑模型构建配对的视频编辑数据。然而，与图像编辑相比，视频数据的高标注成本严重限制了依赖视频生成模型或人工标注的视频编辑数据集的规模、质量和任务多样性。为了弥补这一差距，我们提出了 LIVE，一种联合训练框架，它利用大规模、高质量的图像编辑数据以及视频数据集来增强编辑能力。为了缓解静态图像与动态视频之间的领域差异，我们引入了一种逐帧令牌噪声策略...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（71/6229）",
@@ -1095,11 +1111,11 @@
     "doi": "10.48550/ARXIV.2604.09030",
     "dblp_key": "journals/corr/abs-2604-09030",
     "paper_url": "https://doi.org/10.48550/ARXIV.2604.09030",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2604.09030",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2604-09030",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "This paper presents NTIRE 2026, the 3rd Restore Any Image Model (RAIM) challenge on multi-exposure image fusion in dynamic scenes. We introduce a benchmark that targets a practical yet difficult HDR imaging setting, where exposure bracketing must be fused under scene motion, illumination variation, and handheld camera jitter. The challenge data contains 100 training sequences with 7 exposure levels and 100 test sequences with 5 exposure levels, reflecting real-world scenarios that frequently cause misalignment and ghosting artefacts. We evaluate submissions with a leaderboard score derived from PSNR, SSIM, and LPIPS, while also considering perceptual quality, efficiency, and reproducibility during the final review. This track attracted 114 participating teams and received 987 submissions. The winning methods significantly improved the ability to remove artifacts from multi-exposure fusion and recover fine details. The dataset and the code of each team can be found at the repository: https://github.com/qulishen/RAIM-HDR.",
+    "abstract_zh": "本文介绍了 NTIRE 2026，即第三届“恢复任意图像模型（RAIM）”动态场景多曝光图像融合挑战赛。我们提出了一个基准，针对实际但具有挑战性的 HDR 成像环境，在该环境中需要在场景运动、光照变化和手持相机抖动下融合曝光包围。挑战数据包含 100 个训练序列，每个序列具有 7 个曝光等级，以及 100 个测试序列，每个序列具有 5 个曝光等级，反映了现实场景中经常导致错位和重影伪影的情况。我们通过基于 PSNR、SSIM 和 LPIPS 的排行榜得分来评估提交，同时在最终评审中还会考虑感知质量、效率和可复现性。该赛道吸引了 114 ...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（71/6229）",
@@ -1118,8 +1134,12 @@
     "source_record_ids": [
       "jufeng_yang_430be1109cc0f9ec"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_86d3a6d74439"
+    ],
+    "code_urls": [
+      "https://github.com/qulishen/RAIM-HDR"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -1135,7 +1155,7 @@
     "primary_categories_by_scholar": [
       "杨巨峰：视觉感知、语音信号与通用人工智能"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_vision_ai",
     "primary_category": "视觉感知、语音信号与通用人工智能"
@@ -1159,13 +1179,16 @@
     "doi": "10.48550/ARXIV.2604.24191",
     "dblp_key": "journals/corr/abs-2604-24191",
     "paper_url": "https://doi.org/10.48550/ARXIV.2604.24191",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2604.24191",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2604-24191",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Omnimodal understanding entails a massive, highly redundant search space of cross-modal interactions, demanding focused and deliberative reasoning. Current reasoning paradigms rely on either sequential step-by-step generation or parallel sample-by-sample rollouts, leading to isolated reasoning trajectories. This inability to share promising intermediate paths severely limits exploration efficiency and causes compounding errors in complex audio-visual tasks. To break this bottleneck, we introduce Omni-o3, a novel framework driven by a deep nested deduction policy. By formulating reasoning as a dynamic recursive search, Omni-o3 inherently shares reasoning prefixes across branches, enabling the iterative execution of four atomic cognitive actions: expansion, selection, simulation, and backpropagation. To empower this framework, we propose a robust two-stage training paradigm: (1) cold-start supervised fine-tuning on 101K high-quality, long-chain trajectories distilled from 3.5M diverse omnimodal samples, enabling necessary recursive search patterns; and (2) nested group rollout-driven exploratory reinforcement learning on 18K complex multi-turn samples, explicitly guided by a novel multi-step reward model to stimulate deep nested reasoning. Extensive experiments demonstrate that Omni-o3 achieves competitive performance across 11 benchmarks, unlocking advanced capabilities in comprehensive audio-visual, visual-centric, and audio-centric reasoning tasks.",
+    "abstract_zh": "全模态理解涉及跨模态交互的庞大且高度冗余的搜索空间，这需要专注且深思熟虑的推理。当前的推理范式依赖于逐步顺序生成或逐个样本并行展开，这导致了孤立的推理路径。这种无法共享有前景的中间路径的能力严重限制了探索效率，并在复杂的视听任务中导致累积错误。为打破这一瓶颈，我们提出了 Omni-o3，这是一种由深度嵌套演绎策略驱动的新型框架。通过将推理形式化为动态递归搜索，Omni-o3 天生就能在各分支间共享推理前缀，从而实现四种基础认知行为的迭代执行...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "多模态与大语言模型",
+      "强化学习与决策优化"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（71/6229）",
     "status": "预印本（arXiv/CoRR）",
     "source_kind": "dblp_sparql_verified",
@@ -1356,11 +1379,11 @@
     "doi": "10.48550/ARXIV.2608.07088",
     "dblp_key": "journals/corr/abs-2608-07088",
     "paper_url": "https://doi.org/10.48550/ARXIV.2608.07088",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2608.07088",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2608-07088",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Multimodal large language models (MLLMs) encode images as long visual token sequences, making prefilling and KV-cache storage expensive. Existing training-free pruning methods select tokens by importance, diversity, or spatial coverage, but treat retained tokens as interchangeable and do not explicitly track which object-related regions are already covered. We present RoRA, a training-free framework that casts visual token pruning as role-oriented regional evidence allocation. Given a fixed budget, RoRA partitions tokens into a protected semantic core, complementary context, and fine-grained detail. It first calibrates text-conditioned attention with a positional prior and a prompt-calibrated object prior, then builds Attention-Anchored Regions (AARs) from high-confidence anchors as lightweight proxies for covered object support. Context is explored mainly outside AARs, while a small AAR-guided budget restores local detail; pairwise similarity is used only for context-stage redundancy filtering. Under matched budgets, RoRA consistently outperforms strong training-free baselines across LLaVA and Qwen-VL families, retaining most of the unpruned accuracy even at aggressive pruning ratios, e.g., 96.5% of full performance at 88.9% pruning on LLaVA-1.5, and improving over D2Pruner by about 5% on Qwen3-VL at 75-90% pruning. At a 66.7% pruning ratio, RoRA requires only 0.7 ms for token selection and reduces end-to-end inference time by 24.6%, corresponding to a 1.33x speedup over unpruned inference on an NVIDIA H800.",
+    "abstract_zh": "多模态大语言模型（MLLMs）将图像编码为长视觉标记序列，使得预填充和KV缓存存储变得昂贵。现有的无训练剪枝方法通过重要性、多样性或空间覆盖度选择标记，但将保留的标记视为可互换，并未明确跟踪哪些与对象相关的区域已经覆盖。我们提出了RoRA，一个无训练框架，将视觉标记剪枝视为面向角色的区域证据分配。在给定固定预算的情况下，RoRA将标记划分为受保护的语义核心、补充上下文和细粒度细节。它首先使用位置先验和提示校准的对象先验来校准文本条件注意力，然后建立注意力锚定区域证据分配……",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [
       "多模态与大语言模型"
@@ -1381,8 +1404,12 @@
     "source_record_ids": [
       "jufeng_yang_3da285d279a1f962"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_627289628952"
+    ],
+    "code_urls": [
+      "https://github.com/LukieLuu/RoRA"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -1400,7 +1427,7 @@
     "primary_categories_by_scholar": [
       "杨巨峰：视觉感知、语音信号与通用人工智能"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_vision_ai",
     "primary_category": "视觉感知、语音信号与通用人工智能"
@@ -1493,9 +1520,9 @@
     "paper_url": "https://doi.org/10.1007/978-3-031-72640-8_14",
     "pdf_url": "https://arxiv.org/pdf/2404.00288",
     "source_url": "https://dblp.org/rec/conf/eccv/ZhouPSCQY24",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "How to explore useful features from images as prompts to guide the deep image restoration models is an effective way to solve image restoration. In contrast to mining spatial relations within images as prompt, which leads to characteristics of different frequencies being neglected and further remaining subtle or undetectable artifacts in the restored image, we develop a Frequency Prompting image restoration method, dubbed FPro, which can effectively provide prompt components from a frequency perspective to guild the restoration model address these differences. Specifically, we first decompose input features into separate frequency parts via dynamically learned filters, where we introduce a gating mechanism for suppressing the less informative elements within the kernels. To propagate useful frequency information as prompt, we then propose a dual prompt block, consisting of a low-frequency prompt modulator (LPM) and a high-frequency prompt modulator (HPM), to handle signals from different bands respectively. Each modulator contains a generation process to incorporate prompting components into the extracted frequency maps, and a modulation part that modifies the prompt feature with the guidance of the decoder features. Experimental results on commonly used benchmarks have demonstrated the favorable performance of our pipeline against SOTA methods on 5 image restoration tasks, including deraining, deraindrop, demoiréing, deblurring, and dehazing. The source code and pre-trained models will be available at https://github.com/joshyZhou/FPro.",
+    "abstract_zh": "如何从图像中探索有用的特征作为提示来指导深度图像修复模型，是解决图像修复的有效方法。与在图像内部挖掘空间关系作为提示不同，这种方法会导致不同频率的特征被忽略，并进一步使恢复图像中微小或难以检测的伪影残留，我们提出了一种基于频率提示的图像修复方法，称为FPro，该方法能够从频率角度有效地提供提示组件，引导修复模型处理这些差异。具体而言，我们首先通过动态学习的滤波器将输入特征分解为不同的频率部分，同时我们引入了门控机制以抑制信息量较少的部分...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 68,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（71/6229）",
@@ -1514,8 +1541,12 @@
     "source_record_ids": [
       "jufeng_yang_77d4ecf5925695a7"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_22a659af4b62"
+    ],
+    "code_urls": [
+      "https://github.com/joshyZhou/FPro"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -1531,7 +1562,7 @@
     "primary_categories_by_scholar": [
       "杨巨峰：视觉感知、语音信号与通用人工智能"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_vision_ai",
     "primary_category": "视觉感知、语音信号与通用人工智能"
@@ -1841,7 +1872,7 @@
     "doi": "10.52202/085713-3892",
     "dblp_key": "conf/nips/WangJLLY25",
     "paper_url": "https://doi.org/10.52202/085713-3892",
-    "pdf_url": "",
+    "pdf_url": "https://doi.org/10.52202/085713-3892",
     "source_url": "https://dblp.org/rec/conf/nips/WangJLLY25",
     "abstract_en": "",
     "abstract_zh": "",
@@ -1968,7 +1999,7 @@
     "abstract_en": "Over the last decade, significant efforts have been dedicated to designing efficient models for the challenge of ultra-high resolution (UHR) semantic segmentation. These models mainly follow the dual-stream architecture and generally fall into three subcategories according to the improvement objectives, i.e., dual-stream ensemble, selective zoom, and complementary learning. However, most of them overly concentrate on crafting complex pipelines to pursue one of the above objectives separately, limiting the model performance in both accuracy and inference consumption. In this paper, we suggest simultaneously achieving these objectives by estimating resolution-biased uncertainties in low resolution stream. Here, the resolution-biased uncertainty refers to the degree of prediction unreliability primarily caused by resolution loss from down-sampling operations. Specifically, we propose a dual-stream UHR segmentation framework, where an estimator is used to assess resolution-biased uncertainties through the entropy map and high-frequency feature residual. The framework also includes a selector, an ensembler, and a complementer to boost the model with obtained estimations. They share the uncertainty estimations as the weights to choose difficult regions as the inputs for UHR stream, perform weighted fusion between distinct streams, and enhance the learning for important pixels, respectively. Experiment results demonstrate that our method achieves a satisfactory balance between accuracy and inference consumption against other state-of-the-art (SOTA) methods. The code is available in the https://github.com/Qinrong-NKU/RUE.",
     "abstract_zh": "在过去的十年中，人们致力于设计有效的模型来应对超高分辨率（UHR）语义分割的挑战。这些模型主要遵循双流架构，根据改进目标一般分为三个子类，即双流集成、选择性缩放和互补学习。然而，他们中的大多数人过于专注于构建复杂的管道来分别实现上述目标之一，从而限制了模型在准确性和推理消耗方面的性能。在本文中，我们建议通过估计低分辨率流中分辨率偏向的不确定性来同时实现这些目标。在这里，分辨率偏向不确定......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 10,
+    "cited_by_count": 12,
     "topics": [
       "医学影像与脑疾病诊断"
     ],
@@ -2046,7 +2077,7 @@
     "abstract_en": "The rapid advancement of artificial intelligence (AI) has catalyzed a profound transformation within the field of bioimaging. Currently, there are two prevailing strategies in developing AI-based bioimage analysis methods: the model-centric and data-centric strategies (Fig. 1 ). In general, many endeavors align with the model-centric paradigm, where researchers iterate on models and algorithms against fixed benchmark datasets (Fig. 1a ), such as the Cell Segmentation benchmark 1 , the Light My Cell challenge ( https://lightmycells.grand-challenge.org/ ) and the CellMap challenge ( https://cellmapchallenge.janelia.org/ ), to achieve higher evaluation scores over the state-of-the-art. These researches have undeniably played a pivotal role in motivating the development of cutting-edge AI methods, propelling progress from AlexNet to ResNet and the subsequent evolution into Vision Transformers, as well as nnUNet 2 . In contrast, the data-centric paradigm 3 focuses on systematic data engineering, i.e., carefully preparing and refining datasets (e.g., data cleaning, de-biasing, etc.), usually with a fixed model architecture, to achieve the desired performance.",
     "abstract_zh": "人工智能（AI）的快速发展促进了生物成像领域的深刻变革。目前，开发基于人工智能的生物图像分析方法有两种流行的策略：以模型为中心和以数据为中心的策略（图1）。一般来说，许多努力都符合以模型为中心的范式，即研究人员针对固定基准数据集（图 1a）迭代模型和算法，例如 Cell Segmentation 基准 1、Light My Cell 挑战 (https://lightmycells.grand-challenge.org/) 和 CellMap 挑战 (https://cellmapchallenge.janelia.org/)，以获得比现有技术更高的评估分数。不可否认，这些研究在……中发挥了关键作用。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 13,
+    "cited_by_count": 14,
     "topics": [
       "医学影像与脑疾病诊断"
     ],
@@ -2112,7 +2143,7 @@
     "abstract_en": "Effectively leveraging motion information is crucial for the image deblurring task. Existing methods typically build deep-learning models to restore a clean image by estimating blur patterns over the entire movement. This suggests that the blur caused by rotational motion components is processed together with the translational one. Exploring the movement without separation leads to limited performance for complex motion deblurring, especially rotational motion. In this paper, we propose Motion Decomposition Transformer (MDT), a transformer-based architecture augmented with polarized modules for deblurring via motion vector decomposition. MDT consists of a Motion Decomposition Module (MDM) for extracting hybrid rotation and translation features and a Radial Stripe Attention Solver (RSAS) for sharp image reconstruction with enhanced rotational information. Specifically, the MDM uses a deformable Cartesian convolutional branch to capture translational motion, complemented by a polar-system branch to capture rotational motion. The RSAS employs radial stripe windows and angular relative positional encoding in the polar system to enhance rotational information. This design preserves translational details while keeping computational costs lower than dual-coordinate design. Experimental results on 6 image deblurring datasets show that MDT outperforms state-of-the-art methods, particularly in handling blur caused by complex motions with significant rotational components. The code and pre-trained models are available at https://github.com/Calvin11311/MDT.",
     "abstract_zh": "有效利用运动信息对于图像去模糊任务至关重要。现有方法通常构建深度学习模型，通过估计整个运动的模糊模式来恢复干净的图像。这表明由旋转运动分量引起的模糊是与平移运动分量一起处理的。在没有分离的情况下探索运动会导致复杂运动去模糊的性能受到限制，尤其是旋转运动。在本文中，我们提出了运动分解Transformer（MDT），这是一种基于Transformer的架构，增强了偏振模块，可通过运动矢量分解进行去模糊。 MDT 由运动分解模块 (MDM) 组成，用于提取混合旋转和平移特征...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 21,
+    "cited_by_count": 22,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（71/6229）",
     "status": "已索引出版/会议记录",
@@ -2175,7 +2206,7 @@
     "abstract_en": "Transformer-based approaches have shown promising performance in image restoration tasks due to their ability to model long-range dependencies, which are essential for recovering clear images. Although various efficient attention mechanisms have been proposed to address the intensive computational loads of transformers, they often suffer from redundant information and noisy interactions from irrelevant regions, as they consider all available tokens. In this work, we propose an Adaptive Sparse Transformer (AST-v2) to mitigate these issues by reducing noisy interactions in irrelevant areas and removing feature redundancy along channel dimension. AST-v2 incorporates two core components: an Adaptive Sparse Self-Attention (ASSA) block and a Feature Refinement Feed-forward Network (FRFN). ASSA adopts a dual-branch design, where the sparse branch guides the modulation of standard dense attention weights. This paradigm reduces the negative impact of irrelevant token interactions while preserving the important ones. Meanwhile, FRFN utilizes an enhance-and-ease scheme to eliminate feature redundancy across channels, enhancing the restoration of clear images. Experimental results on commonly used benchmarks show the competitive performance of our method for 6 restoration tasks, including rain streak removal, haze removal, shadow removal, snow removal, blur removal, and low-light enhancement. The code is available in the supplementary materials.",
     "abstract_zh": "基于 Transformer 的方法在图像恢复任务中表现出了良好的性能，因为它们能够对远程依赖性进行建模，这对于恢复清晰图像至关重要。尽管已经提出了各种有效的注意力机制来解决 Transformer 的密集计算负载，但它们经常受到来自不相关区域的冗余信息和噪声交互的影响，因为它们考虑了所有可用的标记。在这项工作中，我们提出了一种自适应稀疏变换器（AST-v2），通过减少不相关区域中的噪声交互并消除沿通道维度的特征冗余来缓解这些问题。 AST-v2 包含两个核心组件：自适应稀疏自注意力（ASSA）块和 Feat...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 29,
+    "cited_by_count": 32,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（71/6229）",
     "status": "已索引出版/会议记录",
@@ -2413,9 +2444,9 @@
     "paper_url": "https://doi.org/10.1145/3746252.3761180",
     "pdf_url": "https://doi.org/10.1145/3746252.3761180",
     "source_url": "https://dblp.org/rec/conf/cikm/LeeLCYP25",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Visual emotion analysis is a promising field that aims to predict emotional responses elicited by visual stimuli. While recent advances in deep learning have significantly improved emotion detection capabilities, existing methods often fall short because of their exclusive focus on either holistic visual features or semantic content, thereby neglecting their interplay. To address this limitation, we introduce BOVIS, a Bias-Mitigated Object-Enhanced Visual Emotion Analysis framework. To capture the subtle relationships between visual and semantic features and enrich the understanding of emotional contexts, BOVIS leverages pre-trained models to extract comprehensive image features, integrate object-level semantics, and enhance contextual information. Moreover, BOVIS incorporates a bias mitigation strategy that involves an adjusted Mean Absolute Error loss function alongside an Inverse Probability Weighting method to address dataset imbalances and enhance fairness in emotion prediction. Comprehensive evaluations across various benchmark datasets demonstrate the effectiveness of the BOVIS framework in enhancing visual emotion analysis. The results reveal that the synergy between object-specific features and holistic visual representations improves the accuracy and interpretability of emotion analysis, while optimizing bias mitigation enhances fairness and increases reliability. The code is available at https://github.com/leeyubin10/BOVIS.git.",
+    "abstract_zh": "视觉情绪分析是一个有前途的领域，旨在预测视觉刺激所引发的情绪反应。尽管深度学习的最新进展显著提升了情绪检测能力，但现有方法往往存在不足，因为它们只专注于整体视觉特征或语义内容，从而忽略了二者的相互作用。为了解决这一限制，我们提出了BOVIS，一种偏差缓解的对象增强视觉情绪分析框架。为了捕捉视觉特征与语义特征之间的微妙关系并丰富对情绪背景的理解，BOVIS利用预训练模型提取全面的图像特征、整合对象级语义，并增强上下文信息……",
+    "abstract_source": "openalex_verified",
     "cited_by_count": 3,
     "topics": [
       "情感理解"
@@ -2436,8 +2467,12 @@
     "source_record_ids": [
       "jufeng_yang_18eaa516bbcce20d"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_459223e56809"
+    ],
+    "code_urls": [
+      "https://github.com/leeyubin10/BOVIS"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -2455,7 +2490,7 @@
     "primary_categories_by_scholar": [
       "杨巨峰：视觉感知、语音信号与通用人工智能"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_vision_ai",
     "primary_category": "视觉感知、语音信号与通用人工智能"
@@ -2479,12 +2514,12 @@
     "doi": "10.52202/085713-1821",
     "dblp_key": "conf/nips/QuLZLLZZY25",
     "paper_url": "https://doi.org/10.52202/085713-1821",
-    "pdf_url": "",
+    "pdf_url": "https://doi.org/10.52202/085713-1821",
     "source_url": "https://dblp.org/rec/conf/nips/QuLZLLZZY25",
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 0,
+    "cited_by_count": 4,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（71/6229）",
     "status": "已索引出版/会议记录",
@@ -2737,7 +2772,7 @@
       "Zhicheng Zhang",
       "Di Zhang"
     ],
-    "doi": "",
+    "doi": "10.48550/ARXIV.2507.04635",
     "dblp_key": "conf/icml/ZhangX0YLZQWZY25",
     "paper_url": "http://arxiv.org/abs/2507.04635",
     "pdf_url": "https://arxiv.org/pdf/2507.04635",
@@ -2944,7 +2979,7 @@
     "abstract_en": "Understanding and predicting emotion from videos has gathered significant attention in recent studies, driven by advancements in video large language models (VideoLLMs). While advanced methods have made progress in video emotion analysis, the intrinsic nature of emotions poses significant challenges. Emotions are characterized by dynamic and cues-dependent properties, making it difficult to understand complex and evolving emotional states with reasonable rationale. To tackle these challenges, we propose a novel affective cues-guided reasoning framework that unifies fundamental attribute perception, expression analysis, and high-level emotional understanding in a stage-wise manner. At the core of our approach is a family of video emotion foundation models (VidEmo), specifically designed for emotion reasoning and instruction-following. These models undergo a two-stage tuning process: first, curriculum emotion learning for injecting emotion knowledge, followed by affective-tree reinforcement learning for emotion reasoning. Moreover, we establish a foundational data infrastructure and introduce a emotion-centric fine-grained dataset (Emo-CFG) consisting of 2.1M diverse instruction-based samples. Emo-CFG includes explainable emotional question-answering, fine-grained captions, and associated rationales, providing essential resources for advancing emotion understanding tasks. Experimental results demonstrate that our approach achieves competitive performance, setting a new milestone across 15 face perception tasks.",
     "abstract_zh": "在视频大语言模型（VideoLLM）进步的推动下，理解和预测视频中的情感在最近的研究中引起了广泛的关注。虽然先进的方法在视频情感分析方面取得了进展，但情感的内在本质提出了重大挑战。情绪具有动态和依赖线索的特性，因此很难用合理的理由来理解复杂且不断变化的情绪状态。为了应对这些挑战，我们提出了一种新颖的情感线索引导推理框架，以分阶段的方式统一基本属性感知、表达分析和高级情感理解。我们方法的核心是一系列视频情感...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 13,
+    "cited_by_count": 15,
     "topics": [
       "强化学习与决策优化"
     ],
@@ -9623,7 +9658,7 @@
     "pdf_url": "",
     "source_url": "https://dblp.org/rec/conf/internetware/JiYXFL12",
     "abstract_en": "In this paper, we present a new tool, RL_Detector, which performs static analysis to detect resource leaks for C programs. The algorithm is inter-procedural and path-sensitive, and it is based on an underlying resource management property: the data flow from resource allocation point must reach resource deallocation point, otherwise the resource is leaked. For each resource, it symbolically executes the program to collect the constraints of all the paths and recorded as some sets. Then the data flow condition can be computed through these sets of all the paths. Finally, the resource leak detection is reduced to the satisfiability of DFC (the Data Flow Condition). It has been effective at detecting resource leak in the SPEC2000 benchmarks and in an open source software project, the actual test results show that the tool keeps the false positive rate below 10% and works on millions of lines of code in a matter of minutes.",
-    "abstract_zh": "",
+    "abstract_zh": "在本文中，我们提出了一种新工具 RL_Detector，它执行静态分析以检测 C 程序的资源泄漏。该算法是跨过程和路径敏感的，并且基于一个基本的资源管理属性：从资源分配点的数据流必须到达资源释放点，否则资源会泄漏。对于每个资源，它以符号方式执行程序以收集所有路径的约束，并记录为一些集合。然后，可以通过这些所有路径的集合计算数据流条件。最后，资源泄漏检测被归结为 DFC（数据流条件）的可满足性。它在检测 SPEC2000 基准测试中的资源泄漏方面已被证明有效，并且...",
     "abstract_source": "openalex_verified",
     "cited_by_count": 8,
     "topics": [],

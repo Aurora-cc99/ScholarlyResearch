@@ -15,11 +15,11 @@
     "doi": "10.48550/ARXIV.2602.02007",
     "dblp_key": "journals/corr/abs-2602-02007",
     "paper_url": "https://doi.org/10.48550/ARXIV.2602.02007",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2602.02007",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2602-02007",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Standard Retrieval Augmented Generation (RAG) is poorly matched to agent memory. Unlike large heterogeneous corpora, agent memory forms a bounded and coherent interaction stream in which many spans are highly correlated or near duplicates. As a result, flat top-$k$ similarity retrieval often returns redundant context, while summary-centric hierarchies can blur the subtle details that distinguish one candidate from another. We argue that agent memory should follow the principle of decoupling before aggregation: the system should first isolate reusable facts, updates, and distinguishing details from similar histories, and only then organise them for efficient retrieval. Based on this principle, we propose xMemory, which constructs a revisable hierarchical memory structure from original messages to segments, memory components, and groups. xMemory segments interaction history into local events, decouples each segment into memory components, aggregates related components into high-level groups using a sparsity--semantic faithfulness objective, and maintains this structure incrementally as memory evolves. At inference time, xMemory retrieves top-down, first selecting a compact backbone of complementary groups and components, and then expanding to segments and raw messages only when additional evidence reduces the reader's uncertainty. Experiments on LoCoMo and PerLTQA across diverse open source and closed source LLMs show consistent gains in answer quality and inference token efficiency, supported by analyses of redundancy, evidence density, and coverage.",
+    "abstract_zh": "标准检索增强生成（RAG）与代理记忆的匹配度较低。与大型异质语料库不同，代理记忆形成了一个有界且连贯的交互流，其中许多片段高度相关或几乎重复。因此，平面化的前$k$相似度检索常常返回冗余的上下文，而以摘要为中心的层次结构可能会模糊区分候选项的微妙细节。我们认为代理记忆应遵循先分离后聚合的原则：系统应首先从相似历史中隔离可重复使用的事实、更新和区分性细节，然后再对其进行组织以实现高效检索。基于这一原则，我们提出了xMemory，它构建了一个可修订的...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（34/8605-3）",
@@ -38,8 +38,12 @@
     "source_record_ids": [
       "lin_gui_kcl_2a7682030ea95bf3"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_7f2830435f17"
+    ],
+    "code_urls": [
+      "https://github.com/HU-xiaobai/xMemory"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -55,7 +59,7 @@
     "primary_categories_by_scholar": [
       "桂林：情感与大模型评测基准、数据集及综述"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "llm_benchmark_data",
     "primary_category": "情感与大模型评测基准、数据集及综述"
@@ -79,13 +83,15 @@
     "doi": "10.48550/ARXIV.2602.04304",
     "dblp_key": "journals/corr/abs-2602-04304",
     "paper_url": "https://doi.org/10.48550/ARXIV.2602.04304",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2602.04304",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2602-04304",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Large Vision-Language Models (LVLMs) have advanced rapidly by aligning visual patches with the text embedding space, but a fixed visual-token budget forces images to be resized to a uniform pretraining resolution, often erasing fine-grained details and causing hallucinations via over-reliance on language priors. Recent attention-guided enhancement (e.g., cropping or region-focused attention allocation) alleviates this, yet it commonly hinges on a static \"magic layer\" empirically chosen on simple recognition benchmarks and thus may not transfer to complex reasoning tasks. In contrast to this static assumption, we propose a dynamic perspective on visual grounding. Through a layer-wise sensitivity analysis, we demonstrate that visual grounding is a dynamic process: while simple object recognition tasks rely on middle layers, complex visual search and reasoning tasks require visual information to be reactivated at deeper layers. Based on this observation, we introduce Visual Activation by Query (VAQ), a metric that identifies the layer whose attention map is most relevant to query-specific visual grounding by measuring attention sensitivity to the input query. Building on VAQ, we further propose LASER (Layer-adaptive Attention-guided Selective visual and decoding Enhancement for Reasoning), a training-free inference procedure that adaptively selects task-appropriate layers for visual localization and question answering. Experiments across diverse VQA benchmarks show that LASER significantly improves VQA accuracy across tasks with varying levels of complexity.",
+    "abstract_zh": "大型视觉-语言模型（LVLMs）通过将视觉补丁与文本嵌入空间对齐而迅速发展，但固定的视觉令牌预算迫使图像调整为统一的预训练分辨率，这通常会抹去细粒度细节，并通过对语言先验的过度依赖导致幻觉。近期的注意力引导增强（如裁剪或区域聚焦注意力分配）缓解了这一问题，但它通常依赖于经验上在简单识别基准上选定的静态“魔法层”，因此可能无法迁移到复杂推理任务。与这种静态假设相反，我们提出了一种关于视觉定位的动态视角。通过逐层敏感性分析，我们展示了视觉定位...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "多模态与大语言模型"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（34/8605-3）",
     "status": "预印本（arXiv/CoRR）",
     "source_kind": "dblp_sparql_verified",
@@ -205,7 +211,7 @@
     "paper_url": "https://doi.org/10.18653/V1/2026.ACL-DEMO.4",
     "pdf_url": "https://aclanthology.org/2026.acl-demo.4.pdf",
     "source_url": "https://dblp.org/rec/conf/acl/ZhaoZXLGH26",
-    "abstract_en": "Understanding character relationships is essential for interpreting complex narratives and conducting socially grounded AI research.However, manual annotation is time-consuming and low in coverage, while large language models (LLMs) often produce hallucinated or logically inconsistent outputs.We present Sym-bolicThought, a human-in-the-loop framework that combines LLM-based extraction with symbolic reasoning.The system constructs editable character relationship graphs, refines them using seven types of logical constraints, and enables real-time validation and conflict resolution through an interactive interface.To support logical supervision and explainable social analysis, we release a dataset of 160 interpersonal relationships with corresponding logical structures.Experiments show that SymbolicThought improves annotation accuracy and consistency while significantly reducing time cost, offering a practical tool for narrative understanding, explainable AI, and LLM evaluation.The source code and dataset are publicly available on GitHub 1 .",
+    "abstract_en": "Understanding character relationships is essential for interpreting complex narratives and conducting socially grounded AI research. However, manual annotation is time-consuming and low in coverage, while large language models (LLMs) often produce hallucinated or logically inconsistent outputs. We present SymbolicThought, a human-in-the-loop framework that combines LLM-based extraction with symbolic reasoning. The system constructs editable character relationship graphs, refines them using seven types of logical constraints, and enables real-time validation and conflict resolution through an interactive interface. To support logical supervision and explainable social analysis, we release a dataset of 160 interpersonal relationships with corresponding logical structures. Experiments show that SymbolicThought improves annotation accuracy and consistency while significantly reducing time cost, offering a practical tool for narrative understanding, explainable AI, and LLM evaluation. The source code and dataset are publicly available on GitHub (https://github.com/BLPXSPG/SymbolicThought).",
     "abstract_zh": "理解人物关系对于解释复杂的叙述和进行基于社会的人工智能研究至关重要。然而，手动注释非常耗时且覆盖率低，而大型语言模型（LLM）经常产生幻觉或逻辑不一致的输出。我们提出了 Sym-bolicThought，一个将基于 LLM 的提取与符号推理相结合的人机循环框架。该系统构建可编辑的人物关系图，使用七种类型的逻辑约束对其进行细化，并通过交互式界面。为了支持逻辑监督和可解释的社会分析，我们发布了包含 160 个人际关系的数据集，并附有相应的...",
     "abstract_source": "openalex_verified",
     "cited_by_count": 1,
@@ -230,8 +236,12 @@
     "source_record_ids": [
       "bin_liang_cuhk_7efbef76b229e8b3"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_27dcdedd3bdf"
+    ],
+    "code_urls": [
+      "https://github.com/BLPXSPG/SymbolicThought"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -260,7 +270,7 @@
       "梁斌：通用预训练大模型、视听生成与基础方法",
       "桂林：通用预训练大模型、视听生成与基础方法"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_foundation",
     "primary_category": "通用预训练大模型、视听生成与基础方法"
@@ -287,13 +297,15 @@
     "doi": "10.48550/ARXIV.2602.07457",
     "dblp_key": "journals/corr/abs-2602-07457",
     "paper_url": "https://doi.org/10.48550/ARXIV.2602.07457",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2602.07457",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2602-07457",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Repository-level code editing requires models to understand complex dependencies and execute precise multi-file modifications across a large codebase. While recent gains on SWE-bench rely heavily on complex agent scaffolding, it remains unclear how much of this capability can be internalised via high-quality training signals. To address this, we propose Clean Pull Request (Clean-PR), a mid-training paradigm that leverages real-world GitHub pull requests as a training signal for repository-level editing. We introduce a scalable pipeline that converts noisy pull request diffs into Search/Replace edit blocks through reconstruction and validation, resulting in the largest publicly available corpus of 2 million pull requests spanning 12 programming languages. Using this training signal, we perform a mid-training stage followed by an agentless-aligned supervised fine-tuning process with error-driven data augmentation. On SWE-bench, our model significantly outperforms the instruction-tuned baseline, achieving absolute improvements of 13.6% on SWE-bench Lite and 12.3% on SWE-bench Verified. These results demonstrate that repository-level code understanding and editing capabilities can be effectively internalised into model weights under a simplified, agentless protocol, without relying on heavy inference-time scaffolding.",
+    "abstract_zh": "仓库级别的代码编辑要求模型理解复杂的依赖关系，并在大型代码库中执行精确的多文件修改。虽然近期在SWE-bench上的进展在很大程度上依赖于复杂的代理结构，但尚不清楚这种能力在多大程度上可以通过高质量的训练信号内化。为了解决这一问题，我们提出了Clean Pull Request（Clean-PR），一种中期训练范式，它利用现实世界的GitHub pull request作为仓库级编辑的训练信号。我们引入了一个可扩展的流水线，通过重建和验证，将噪声较大的pull request差异转换为搜索/替换编辑块，从而生成了最大规模的公开可用语料库，包含跨12种编程语言的200万条pull request...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "多模态与大语言模型"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（34/8605-3）",
     "status": "预印本（arXiv/CoRR）",
     "source_kind": "dblp_sparql_verified",
@@ -352,11 +364,11 @@
     "doi": "10.48550/ARXIV.2602.18145",
     "dblp_key": "journals/corr/abs-2602-18145",
     "paper_url": "https://doi.org/10.48550/ARXIV.2602.18145",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2602.18145",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2602-18145",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Hallucination detection is critical for ensuring the reliability of large language models (LLMs) in context-based generation. Prior work has explored intrinsic signals available during generation, among which attention offers a direct view of grounding behavior. However, existing approaches typically rely on coarse summaries that fail to capture fine-grained instabilities in attention. Inspired by signal processing, we introduce a frequency-aware perspective on attention by analyzing its variation during generation. We model attention distributions as discrete signals and extract high-frequency components that reflect rapid local changes in attention. Our analysis reveals that hallucinated tokens are associated with high-frequency attention energy, reflecting fragmented and unstable grounding behavior. Based on this insight, we develop a lightweight hallucination detector using high-frequency attention features. Experiments on the RAGTruth and HalluRAG benchmarks show that our approach achieves performance gains over verification-based, internal-representation-based, and attention-based methods across models and tasks.",
+    "abstract_zh": "幻觉检测对于确保大型语言模型（LLMs）在基于上下文生成中的可靠性至关重要。以往的研究探索了生成过程中可用的内在信号，其中注意力提供了对基础行为的直接观察。然而，现有方法通常依赖于无法捕捉注意力精细不稳定性的粗略摘要。受到信号处理的启发，我们通过分析生成过程中的变化引入了对注意力的频率感知视角。我们将注意力分布建模为离散信号，并提取反映注意力快速局部变化的高频分量。我们的分析显示，出现幻觉的词元与高频注意力相关……",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [
       "多模态与大语言模型"
@@ -423,11 +435,11 @@
     "doi": "10.48550/ARXIV.2602.06161",
     "dblp_key": "journals/corr/abs-2602-06161",
     "paper_url": "https://doi.org/10.48550/ARXIV.2602.06161",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2602.06161",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2602-06161",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Parallel diffusion decoding can accelerate diffusion language model inference by unmasking multiple tokens per step, but aggressive parallelism often harms quality. Revocable decoding mitigates this by rechecking earlier tokens, yet we observe that existing verification schemes frequently trigger flip-flop oscillations, where tokens are remasked and later restored unchanged. This behaviour slows inference in two ways: remasking verified positions weakens the conditioning context for parallel drafting, and repeated remask cycles consume the revision budget with little net progress. We propose COVER (Cache Override Verification for Efficient Revision), which performs leave-one-out verification and stable drafting within a single forward pass. COVER constructs two attention views via KV cache override: selected seeds are masked for verification, while their cached key value states are injected for all other queries to preserve contextual information, with a closed form diagonal correction preventing self leakage at the seed positions. COVER further prioritises seeds using a stability aware score that balances uncertainty, downstream influence, and cache drift, and it adapts the number of verified seeds per step. Across benchmarks, COVER markedly reduces unnecessary revisions and yields faster decoding while preserving output quality.",
+    "abstract_zh": "并行扩散解码可以通过每步揭示多个标记来加速扩散语言模型的推理，但过度的并行性往往会损害质量。可撤销解码通过重新检查早期标记来缓解这一问题，但我们观察到现有的验证方案经常触发“反复振荡”现象，即标记被重新掩码后又恢复而保持不变。这种行为会以两种方式减慢推理速度：重新掩码已验证的位置会削弱并行起草的条件上下文，而反复的重新掩码循环会消耗修订预算却几乎没有净进展。我们提出了COVER（高效修订的缓存覆盖验证），其在一次前向传播中执行留一验证和稳定起草。",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（34/8605-3）",
@@ -469,6 +481,73 @@
     "primary_category": "通用预训练大模型、视听生成与基础方法"
   },
   {
+    "title": "One Assistant, Many Memories: Benchmarking Real-World Group Assistance When Recall Is Not Enough",
+    "title_en": "One Assistant, Many Memories: Benchmarking Real-World Group Assistance When Recall Is Not Enough",
+    "title_zh": "一个助手，许多记忆：在回忆不足时对现实世界团体协助的基准测试",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": [
+      "Zhanghao Hu",
+      "Linhai Zhang",
+      "Qian Zhao",
+      "Qi Zhu",
+      "Yuan Hua",
+      "Di Liang",
+      "Jiasheng Si",
+      "Xin Zhao",
+      "Yulan He",
+      "Zhumin Chen",
+      "Lin Gui"
+    ],
+    "doi": "10.48550/arxiv.2611.04867",
+    "dblp_key": "",
+    "paper_url": "https://arxiv.org/abs/2611.04867",
+    "pdf_url": "https://arxiv.org/pdf/2611.04867",
+    "source_url": "https://openalex.org/W7225263453",
+    "abstract_en": "The value of memory lies not only in recall but in using it to provide appropriate assistance. Recent benchmarks test memory use in personalisation and agentic tasks, but seldom evaluate assistance without fixed answers or integration across multiple participants. Group chats make both challenges more acute: an assistant must integrate information from multiple members, track revisions and conflicts over time, and produce one response for the group. Yet existing group memory benchmarks rely on synthetic conversations and inherit constrained evaluation from general memory benchmarks, focusing on recall against fixed answers or decisions over a closed set. We introduce GroupAssistBench, the first memory benchmark from real-world group conversations with a deployed group assistant, covering 80,299 messages in 50 groups and costing over $53K. Over the same histories, GroupAssistBench evaluates memory recall (L1) with reference answers and memory use (L2) with service requests without fixed answers across single, distributed, and conflicting memories (M1--M3). Requests are verified to require group history, memories are anchored to their sources, and L2 uses tailored rubrics with penalties derived from real user feedback. Across evaluations of frontier models with full context, retrieval methods, and memory systems, the strongest memory system rivals full context on recall but falls far behind on use, especially for distributed and conflicting memories. Together, two additions that relate retrieved memories and bind remembered facts as response constraints bring consistent gains, showing that group memory systems must improve use, not recall alone.",
+    "abstract_zh": "记忆的价值不仅在于回忆，还在于利用记忆提供适当的帮助。最近的基准测试评估了记忆在个性化和自主任务中的使用，但很少评估在没有固定答案或在多个参与者之间整合情况下的帮助。群聊使这两个挑战更加突出：助手必须整合来自多个成员的信息，跟踪随时间变化的修订和冲突，并为整个群体生成一个回应。然而，现有的群体记忆基准依赖于合成对话，并继承了通用记忆基准的受限评估，侧重于针对固定答案或封闭集合上的决策进行回忆。我们推出了 GroupAssistBench，这是第一个基于真实群体对话的记忆基准...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5062168574，2026-11-27更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "lin_gui_kcl_7610fc7292681bdf",
+    "global_record_id": "7610fc7292681bdf",
+    "scholar_id": "lin_gui_kcl",
+    "scholar_name": "桂林",
+    "scholar_ids": [
+      "lin_gui_kcl"
+    ],
+    "scholar_names": [
+      "桂林"
+    ],
+    "source_record_ids": [
+      "lin_gui_kcl_7610fc7292681bdf"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "lin_gui_kcl": {
+        "category_id": "llm_benchmark_data",
+        "label": "情感与大模型评测基准、数据集及综述",
+        "scholar_name": "桂林",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "桂林：情感与大模型评测基准、数据集及综述"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "llm_benchmark_data",
+    "primary_category": "情感与大模型评测基准、数据集及综述",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
+  },
+  {
     "title": "Self-Distillation with Verbal Regularization",
     "title_en": "Self-Distillation with Verbal Regularization",
     "title_zh": "语言正则化的自蒸馏",
@@ -489,13 +568,15 @@
     "doi": "10.48550/ARXIV.2610.16354",
     "dblp_key": "journals/corr/abs-2610-16354",
     "paper_url": "https://doi.org/10.48550/ARXIV.2610.16354",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2610.16354",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2610-16354",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "On-policy self-distillation (OPSD) trains a large language model using supervision from a teacher instantiated from the same model as the student. The teacher is conditioned on privileged information (PI), such as verified solutions. The student, which does not observe PI, learns from the teacher's next-token distributions along its own sampled responses. However, PI can bias supervision toward shortcut reasoning with limited verification or reconsideration, accompanied by a sharp drop in the entropy of the output distribution. To address this challenge, we introduce self-distillation with verbal regularization (VRSD), which uses system prompts to regulate how the teacher uses PI, thereby encouraging rethinking and exploration to counteract premature commitment. Theoretically, we model prompting as attenuating the influence of PI on the teacher distribution and derive conditions for entropy preservation. Across three models and four tasks, VRSD improves Pass@1 over OPSD in 11 of 12 model-task settings, by 3.9 percentage points on average, while generally maintaining higher token entropy.",
+    "abstract_zh": "在策略内自蒸馏（OPSD）中，大型语言模型通过来自与学生相同模型实例化的教师的监督进行训练。教师会基于特权信息（PI），例如已验证的解决方案进行条件化。学生不观察PI，而是从教师沿自身采样响应的下一词分布中学习。然而，PI可能会使监督偏向捷径推理，验证或重新考虑有限，同时输出分布的熵会显著下降。为了解决这一挑战，我们引入了带有语言正则化的自蒸馏（VRSD），它使用系统提示来调节教师如何使用PI，从而鼓励重新思考和探索，以对抗...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "多模态与大语言模型"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（34/8605-3）",
     "status": "预印本（arXiv/CoRR）",
     "source_kind": "dblp_sparql_verified",
@@ -552,11 +633,11 @@
     "doi": "10.48550/ARXIV.2606.16847",
     "dblp_key": "journals/corr/abs-2606-16847",
     "paper_url": "https://doi.org/10.48550/ARXIV.2606.16847",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2606.16847",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2606-16847",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Diffusion Large Language Models (dLLMs) offer a promising avenue for parallel generation but face a trade-off between decoding speed and quality. While revocable decoding strategies attempt to mitigate errors by verifying and remasking tokens, they typically operate within a mixed-quality context. This leads to two critical failures: \\textit{Error Propagation}, where new tokens absorb toxic information from erroneous context, and \\textit{Local Error Reinforcement}, where errors mutually reinforce each other to evade detection. To alleviate these challenges, we propose ASRD (Anchor Supervised Revocable Decoding), a training-free framework that operates within the embedding space. ASRD explicitly decouples the decoding context into trusted \\textit{Anchor Tokens}, which are identified via temporal consistency, and uncertain candidates. Leveraging a dynamic Anchor Tokens Cache, we introduce two complementary mechanisms: (1) Anchor-Guided Generation, which injects entropy-weighted anchor signals into masked positions to implicitly rectify attention toward the reliable global skeleton; and (2) Anchor-Perturbed Verification, which applies orthogonal perturbations to uncertain candidate tokens, destabilizing and remasking errors driven by fragile local consensus. Extensive experiments on math and coding benchmarks demonstrate that ASRD outperforms recent remasking baselines, achieving accuracy improvements of up to 6.4\\% while accelerating inference throughput by up to 7.2$\\times$.The code is available at https://github.com/preordinary/ASRD.",
+    "abstract_zh": "扩散大型语言模型（dLLMs）为并行生成提供了一个有前景的途径，但在解码速度和质量之间存在权衡。虽然可撤销解码策略试图通过验证和重新掩盖标记来减轻错误，但它们通常在混合质量的上下文中运行。这导致两个关键失败：\\textit{错误传播}，即新标记从错误的上下文中吸收有害信息，以及\\textit{局部错误增强}，即错误相互强化以逃避检测。为了缓解这些挑战，我们提出了 ASRD（锚点监督可撤销解码），这是一个无需训练的框架，在嵌入空间中运行。ASRD 明确地将解码上下文解耦为可信和…",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [
       "多模态与大语言模型"
@@ -577,8 +658,12 @@
     "source_record_ids": [
       "lin_gui_kcl_edff4732639339e1"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_76fd976ecdbe"
+    ],
+    "code_urls": [
+      "https://github.com/preordinary/ASRD"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -596,7 +681,7 @@
     "primary_categories_by_scholar": [
       "桂林：情感大模型、多模态指令微调与共情生成"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "affective_llm_mllm",
     "primary_category": "情感大模型、多模态指令微调与共情生成"
@@ -1168,7 +1253,7 @@
     "abstract_en": "Although preference optimization methods have improved reasoning performance in Large Language Models (LLMs), they often lack transparency regarding why one reasoning outcome is preferred over another.This limitation is especially critical in Automated Student Answer Scoring (ASAS), where explainability is essential to justify assessment outcomes.Verbal reinforcement learning offers the potential to generate explicit reflection, but it tends to produce superficial critiques that can harm assessment performance.Existing LLMs also struggle to reliably detect subtle reasoning errors in ASAS tasks.Moreover, manually identifying intermediate reasoning errors is expensive and difficult to scale.To address these challenges, we introduce a contrastive reflection synthesis pipeline that generates precise verbal feedback by identifying discrepancies in structure reasoning graph paths.Leveraging these synthetic reflection data, we propose DARS, a Dual-model Reflective Scoring framework featuring a dedicated Critic model trained for effective reflection.DARS achieves strong performance and consistently outperforms existing ASAS baselines across all evaluation metrics.Extensive experiments further provide novel insights into the value of reflection data, framework design, and the scaling behavior of DARS. 1 * Now at Google DeepMind. 1 We release the DARS code at https://github.com/ lijiazheng99/DARS.Student Answer: the mRNA, Is met by tRNA with anticodons, that link to the mRNA's codons.This tRNA carries an amino acid that goes with the mRNA's codon.This is done multiple times until there is a stranhd of amino acids.Ribosomes attach these amino acids together.Reasoner: The student's answer scored 3 points according to the marking rubric, which awards 3 points for addressing four key elements.The student successfully described mRNA exiting the nucleus, tRNA carrying complementary anticodons recognizing the mRNA codons, the corresponding amino acids on tRNA being bonded, and the continuation of amino acid linkage until a stop codon is reached, as indicated by '...tRNA with anticodons, that link to the mRNA's codons.' and '...until there is a strand of amino acids.... Critic: It appears there was a misunderstanding in your assessment of the student's answer.You credited the student for mentioning that the'corresponding amino acids on tRNA are bonded to adjacent tRNA's amino acids' and that 'amino acids continue to be linked until a STOP codon is read on the mRNA.'However, upon reviewing the student's response, these elements were not explicitly covered.The student's description primarily focused on the interaction between mRNA and tRNA and the eventual formation of a peptide bond, but did not detail the process of amino acids being bonded to adjacent tRNA's amino acids nor the specific mechanism of elongation ... Reasoner: The student's answer scored 2 points for achieving three key answer elements.The student accurately described the roles of mRNA and tRNA in protein synthesis, mentioning that 'the mRNA, Is met by tRNA with anticodons, that link to the mRNA's codons' which covers the key elements of mRNA bases being read in triplets and tRNA carrying the complementary anticodon recognizing the complementary codon of the mRNA.Additionally, the student implied the bonding of amino acids by stating 'Ribosomes attach these amino acids together.'However, the answer did not explicitly mention the exit of mRNA from the nucleus, or the elongation and termination at a STOP codon which resulted in losing points for these key elements. Critic: Rationale Looks Good! [STOP]",
     "abstract_zh": "尽管偏好优化方法提高了大型语言模型 (LLM) 中的推理性能，但它们通常缺乏关于为什么一种推理结果优于另一种推理结果的透明度。这种限制在自动学生答案评分 (ASAS) 中尤其重要，其中可解释性对于证明评估结果的合理性至关重要。言语强化学习提供了产生明确反思的潜力，但它往往会产生可能损害评估性能的肤浅批评。现有的 LLM 也很难可靠地检测 ASAS 任务中的微妙推理错误。识别中间推理错误的成本高昂且难以扩展。为了应对这些挑战，我们引入了对比......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 10,
+    "cited_by_count": 14,
     "topics": [
       "强化学习与决策优化"
     ],
@@ -1188,8 +1273,12 @@
     "source_record_ids": [
       "lin_gui_kcl_26db0268d37f274d"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_49a65ebe5f09"
+    ],
+    "code_urls": [
+      "https://github.com/lijiazheng99/DARS"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -1207,7 +1296,7 @@
     "primary_categories_by_scholar": [
       "桂林：情感与大模型评测基准、数据集及综述"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "llm_benchmark_data",
     "primary_category": "情感与大模型评测基准、数据集及综述"
@@ -1327,11 +1416,11 @@
     "doi": "10.48550/ARXIV.2508.05909",
     "dblp_key": "journals/corr/abs-2508-05909",
     "paper_url": "https://doi.org/10.48550/ARXIV.2508.05909",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2508.05909",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2508-05909",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Large Language Models (LLMs) have shown improved generation performance through retrieval-augmented generation (RAG) following the retriever-reader paradigm, which supplements model inputs with externally retrieved knowledge. However, prior work often evaluates RAG holistically, assessing the retriever and reader jointly, making it difficult to isolate the true contribution of retrieval, particularly given the prompt sensitivity of LLMs used as readers. We move beyond perplexity and introduce Spectrum Projection Score (SPS), a lightweight and supervision-free metric that allows the reader to gauge the semantic alignment of a retrieved summary with its hidden representation by comparing the area formed by generated tokens from the summary, and the principal directions of subspace in the reader and to measure the relevance. Building on SPS we present xCompress, an inference-time controller framework that dynamically samples, ranks, and compresses retrieval summary candidates. Extensive experiments on five QA benchmarks with four open-sourced LLMs show that SPS not only enhances performance across a range of tasks but also provides a principled perspective on the interaction between retrieval and generation.",
+    "abstract_zh": "大型语言模型（LLMs）通过遵循检索器-阅读器范式的检索增强生成（RAG）展示了改进的生成性能，该方法通过外部检索的知识补充模型输入。然而，以往的工作通常对RAG进行整体评估，联合评估检索器和阅读器，这使得难以单独评估检索的真实贡献，特别是考虑到用作阅读器的LLMs对提示的敏感性。我们超越了困惑度，并引入光谱投影得分（SPS），这是一种轻量且无监督的度量方法，它允许阅读器通过比较从摘要生成的标记所形成的区域与其隐藏表示来衡量检索摘要的语义一致性...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（34/8605-3）",
@@ -1393,11 +1482,11 @@
     "doi": "10.48550/ARXIV.2510.11052",
     "dblp_key": "journals/corr/abs-2510-11052",
     "paper_url": "https://doi.org/10.48550/ARXIV.2510.11052",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2510.11052",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2510-11052",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Autoregressive (AR) models remain the dominant paradigm for natural language generation, but their strictly sequential decoding process leads to high inference latency. Recent diffusion-inspired language models, such as LLaDA and Dream, alleviate this issue through parallel generation, yet they still face two key limitations: information loss, since predictive distributions over non-finalised tokens are discarded at each step, and unstable commitment dynamics, where local token decisions are not sufficiently coordinated at the global level. We propose Latent Refinement Decoding (LRD), a two-stage decoding framework consisting of Latent Refinement and a Predictive Feedback Loop. In the first stage, LRD keeps masked positions as distributional mixtures of predicted tokens and the mask embedding, enabling the model to form more globally consistent beliefs before committing tokens. In the second stage, LRD progressively finalises confident tokens while preserving uncertain ones for further iterative refinement, with KL-divergence dynamics serving as a stable criterion for convergence and early stopping. Experiments show that LRD improves performance on both coding tasks, including HumanEval by 6.3 and MBPP by 2.6, and reasoning tasks, including GSM8K by 2.9 and MATH500 by 3.8, while achieving up to 10.6x overall speedup. Moreover, LRD is compatible with single-token decoding, multi-token threshold commitment, and system-level accelerators; when combined with Fast-dLLM, it reaches up to 18.4x speedup over vanilla decoding while further improving accuracy.",
+    "abstract_zh": "自回归（AR）模型仍然是自然语言生成的主导范式，但它们严格的顺序解码过程导致推理延迟较高。最近受扩散启发的语言模型，如 LLaDA 和 Dream，通过并行生成缓解了这个问题，但仍然面临两个关键限制：信息丢失，因为对非最终令牌的预测分布在每一步都会被丢弃；以及不稳定的承诺动态，即局部令牌决策在全局层面上未得到充分协调。我们提出了潜在精炼解码（LRD），这是一个由潜在精炼和预测反馈循环组成的两阶段解码框架。在第一阶段，LRD 将被掩码的位置保持为分布状态...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（71/6053-4）",
@@ -1471,7 +1560,7 @@
     "abstract_en": "Large Language Models (LLMs) struggle with complex reasoning due to limited diversity and inefficient search. We propose Soft Reasoning, an embedding-based search framework that optimises the embedding of the first token to guide generation. It combines (1) embedding perturbation for controlled exploration and (2) Bayesian optimisation to refine embeddings via a verifier-guided objective, balancing exploration and exploitation. This approach improves reasoning accuracy and coherence while avoiding reliance on heuristic search. Experiments demonstrate superior correctness with minimal computation, making it a scalable, model-agnostic solution. The code is released at https://github.com/alickzhu/Soft-Reasoning.",
     "abstract_zh": "由于多样性有限和搜索效率低下，大型语言模型 (LLM) 很难进行复杂的推理。我们提出了 Soft Reasoning，这是一种基于嵌入的搜索框架，可以优化第一个标记的嵌入以指导生成。它结合了（1）用于受控探索的嵌入扰动和（2）贝叶斯优化，通过验证者引导的目标来细化嵌入，平衡探索和利用。这种方法提高了推理的准确性和连贯性，同时避免了对启发式搜索的依赖。实验证明以最少的计算具有卓越的正确性，使其成为可扩展的、与模型无关的解决方案。代码发布于https://github.com/alickzhu/Soft-Reasoning。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 14,
+    "cited_by_count": 18,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（34/8605-3）",
     "status": "已索引出版/会议记录",
@@ -1723,8 +1812,8 @@
       "桂林：通用预训练大模型、视听生成与基础方法"
     ],
     "dblp_key": "conf/naacl/LiZLGWZLWX25",
-    "abstract_en": "Ang Li, Jingqian Zhao, Bin Liang, Lin Gui, Hui Wang, Xi Zeng, Xingwei Liang, Kam-Fai Wong, Ruifeng Xu. Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers). 2025.",
-    "abstract_source": "openalex_doi",
+    "abstract_en": "Stance detection is critical for understanding the underlying position or attitude expressed toward a topic. Large language models (LLMs) have demonstrated significant advancements across various natural language processing tasks including stance detection, however, their performance in stance detection is limited by biases and spurious correlations inherent due to their data-driven nature. Our statistical experiment reveals that LLMs are prone to generate biased stances due to sentiment-stance spurious correlations and preference towards certain individuals and topics. Furthermore, the results demonstrate a strong negative correlation between stance bias and stance detection performance, underscoring the importance of mitigating bias to enhance the utility of LLMs in stance detection. Therefore, in this paper, we propose a Counterfactual Augmented Calibration Network (FACTUAL), which a novel calibration network is devised to calibrate potential bias in the stance prediction of LLMs. Further, to address the challenge of effectively learning bias representations and the difficulty in the generalizability of debiasing, we construct counterfactual augmented data. This approach enhances the calibration network, facilitating the debiasing and out-of-domain generalization. Experimental results on in-target and zero-shot stance detection tasks show that the proposed FACTUAL can effectively mitigate biases of LLMs, achieving state-of-the-art results.",
+    "abstract_source": "openalex_verified",
     "pdf_url": "https://aclanthology.org/2025.naacl-long.362.pdf",
     "abstract_zh": "李安，赵景干，梁斌，桂林，王辉，曾曦，梁兴伟，黄锦辉，徐瑞峰。计算语言学协会美洲国家分会 2025 年会议论文集：人类语言技术（第一卷：长论文）。 2025 年。"
   },
@@ -1867,7 +1956,7 @@
     "openalex_author_id": "",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 21,
+    "cited_by_count": 24,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "official author publication page",
@@ -1957,8 +2046,8 @@
       "桂林：情感与大模型评测基准、数据集及综述"
     ],
     "dblp_key": "conf/emnlp/KeDLXGLWYWWX25",
-    "abstract_en": "Cai Ke, Yiming Du, Bin Liang, Yifan Xiang, Lin Gui, Zhongyang Li, Baojun Wang, Yue Yu, Hui Wang, Kam-Fai Wong, Ruifeng Xu. Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing. 2025.",
-    "abstract_source": "openalex_doi",
+    "abstract_en": "Large language models (LLMs) have made significant breakthroughs in extracting useful information from conversation history to enhance the response in long-term conversations. Summarizing useful information from historical conversations has achieved remarkable performance, which, however, may introduce irrelevant or redundant information, making it difficult to flexibly choose and integrate key information from different sessions during memory retrieval. To address this issue, we propose a Fragment-then-Compose framework, a novel memory utilization approach for long-term open-domain conversation, called *FraCom*. To be specific, inspired by the concept of proposition representation from Cognitive Psychology, we first represent the conversation history as a series of predicates plus arguments for propositional representation to preserve key information useful for memory (\"**Fragment**”). Then, we compose propositional graphs for the conversation history based on the connection between shared arguments (\"**Compose**”). During retrieval, we retrieve relevant propositions from the graph based on arguments from the current query. This essentially allows for flexible and effective utilization of related information in long-term memory for better response generation towards a query. Experimental results on four long-term open-domain conversation datasets demonstrate the effectiveness of our *FraCom* in memory utilization and its ability to enhance response generation for LLMs.",
+    "abstract_source": "openalex_verified",
     "pdf_url": "https://aclanthology.org/2025.emnlp-main.1069.pdf",
     "abstract_zh": "蔡科、杜一鸣、梁斌、项一帆、桂林、李中阳、王宝军、于悦、王辉、黄锦辉、徐瑞峰。 2025 年自然语言处理经验方法会议论文集。 2025 年。"
   },
@@ -1999,7 +2088,7 @@
     "openalex_author_id": "",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "official author publication page",
@@ -2094,7 +2183,7 @@
     "paper_url": "https://doi.org/10.18653/v1/2025.emnlp-main.1407",
     "pdf_url": "https://aclanthology.org/2025.emnlp-main.1407.pdf",
     "source_url": "https://openalex.org/W4416035658",
-    "abstract_en": "The current Large Language Models (LLMs) face significant challenges in improving their performance on low-resource languages and urgently need data-efficient methods without costly fine-tuning.From the perspective of language-bridge, we propose a simple yet effective method, namely BridgeX-ICL, to improve the zero-shot Cross-lingual In-Context Learning (X-ICL) for low-resource languages.Unlike existing works focusing on language-specific neurons, BridgeX-ICL explores whether sharing neurons can improve cross-lingual performance in LLMs.We construct neuron probe data from the groundtruth MUSE bilingual dictionaries, and define a subset of language overlap neurons accordingly to ensure full activation of these anchored neurons.Subsequently, we propose an HSIC-based metric to quantify LLMs' internal linguistic spectrum based on overlapping neurons, guiding optimal bridge selection.The experiments conducted on 4 crosslingual tasks and 15 language pairs from 7 diverse families, covering both high-low and moderate-low pairs, validate the effectiveness of BridgeX-ICL and offer empirical insights into the underlying multilingual mechanisms of LLMs.",
+    "abstract_en": "The current Large Language Models (LLMs) face significant challenges in improving their performance on low-resource languagesand urgently need data-efficient methods without costly fine-tuning.From the perspective of language-bridge,we propose a simple yet effective method, namely BridgeX-ICL, to improve the zero-shot Cross-lingual In-Context Learning (X-ICL) for low-resource languages. Unlike existing works focusing on language-specific neurons,BridgeX-ICL explores whether sharingneurons can improve cross-lingual performance in LLMs.We construct neuron probe data from the ground-truth MUSE bilingual dictionaries, and define a subset of language overlap neurons accordingly to ensure full activation of these anchored neurons.Subsequently, we propose an HSIC-based metric to quantify LLMs’ internal linguistic spectrumbased on overlapping neurons, guiding optimal bridge selection.The experiments conducted on 4 cross-lingual tasks and 15 language pairs from 7diverse families, covering both high-low and moderate-low pairs, validate the effectiveness of BridgeX-ICL and offer empirical insights into the underlying multilingual mechanisms of LLMs. The code is publicly available at https://github.com/xuyuemei/BridgeX-ICL.",
     "abstract_zh": "当前的大型语言模型（LLM）在提高低资源语言的性能方面面临着重大挑战，迫切需要数据有效的方法，而无需昂贵的微调。从语言桥的角度来看，我们提出了一种简单而有效的方法，即 BridgeX-ICL，来改进低资源语言的零样本跨语言上下文学习（X-ICL）。与现有专注于语言特定神经元的工作不同，BridgeX-ICL 探索共享神经元是否可以提高跨语言性能大语言模型。我们从真实 MUSE 双语词典构建神经元探针数据，并相应地定义语言重叠神经元的子集，以确保这些锚定神经元的完全激活。随后，...",
     "abstract_source": "openalex_verified",
     "cited_by_count": 7,
@@ -2115,8 +2204,12 @@
     "source_record_ids": [
       "lin_gui_kcl_46c3a4a88af1658c"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_c642309ddc10"
+    ],
+    "code_urls": [
+      "https://github.com/xuyuemei/BridgeX-ICL"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -2132,10 +2225,80 @@
     "primary_categories_by_scholar": [
       "桂林：通用预训练大模型、视听生成与基础方法"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_foundation",
     "primary_category": "通用预训练大模型、视听生成与基础方法"
+  },
+  {
+    "title": "Abstract PS8-02: A Phase 1 study Evaluating the Safety, Efficacy and Pharmacokinetics of TL938 in HER2-Positive Patients with Advance Solid Tumors",
+    "title_en": "Abstract PS8-02: A Phase 1 study Evaluating the Safety, Efficacy and Pharmacokinetics of TL938 in HER2-Positive Patients with Advance Solid Tumors",
+    "title_zh": "摘要 PS8-02：一项评估TL938在HER2阳性晚期实体瘤患者中安全性、有效性和药代动力学的I期研究",
+    "year": 2025,
+    "venue": "Clinical Cancer Research",
+    "authors": [
+      "Yuankai Shi",
+      "Lin Gui",
+      "Xinrui Chen",
+      "Hongming Pan",
+      "Wei Jin",
+      "Jiping Sun",
+      "Liqun Zou",
+      "Yongsheng Wang",
+      "Yuyao Yi",
+      "Chang Tan"
+    ],
+    "doi": "10.1158/1557-3265.sabcs24-ps8-02",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1158/1557-3265.sabcs24-ps8-02",
+    "pdf_url": "",
+    "source_url": "https://openalex.org/W4411287753",
+    "abstract_en": "Background: Patients with human epidermal growth factor receptor 2 positive (HER2+) breast cancer (BC) who develop brain metastasis (BM) often have a poor prognosis. The treatment options for HER2+ BCBM is limited due to the presence of the blood–brain barrier (BBB). TL938 is an oral HER2 inhibitor capable of crossing the BBB, demonstrated by a brain-to-plasma partition coefficient (Kp, uu,brain) of over 400% in rat. This suggests TL938 has significant potential for the treatment of HER2+ BCBM. Methods: Cancer patients with advanced HER2+ solid tumors (overexpression, amplification, or mutation) confirmed by histology or cytology were treated with TL938. Seven dose levels of TL938 were investigated: 50 mg, 100 mg, 150 mg, 200 mg, 250 mg, 300 mg, and 350 mg. TL938 was administered orally once daily. The study followed a 3 + 3 design. The primary endpoints were the maximum tolerated dose (MTD), recommended phase 2 dose (PR2D) and safety of TL938. Secondary endpoints included Investigator-assessed (RECIST v1.1) objective response rate (ORR), duration of response (DoR), disease control rate (DCR), progression free survival (PFS), and pharmacokinetics. Results: As of the cutoff date of May 17, 2024, TL938 has been administered to 44 patients. No dose-limiting toxicities (DLTs) were observed, and the MTD was not reached. The most common treatment related adverse events (TRAEs) (>20%) were diarrhea (75.0%), followed by increased blood creatine phosphokinase (38.6%), increased aspartate aminotransferase (36.4%), increased blood creatinine (31.8%), increased α-hydroxybutyrate dehydrogenase (27.3%), increased alanine aminotransferase (22.7%), proteinuria (22.7%), decreased lymphocyte count (22.7%), vomiting (22.7%), and increased blood creatine phosphokinase MB (20.5%). Grade 3 or higher TRAEs included diarrhea (18.2%), increased blood creatine phosphokinase (11.4%), and upper abdominal pain (2.3%). Three subjects (6.8%) experienced dose reduction due to TRAEs, including diarrhea (2.3%) and increased blood creatine phosphokinase (4.5%), and three subjects (6.8%) had dose interruption due to TRAEs, increased blood creatine phosphokinase (4.5%), vomiting (2.3%), gastritis (2.3%), upper abdominal pain (2.3%), and gastroesophageal reflux disease (2.3%). Among the 41 patients with tumor assessments, a total of 7 cancer types were represented, with the most common being BC (44%), lung cancer (22%), and salivary gland cancer (12%). Of the 18 BC patients who had tumor assessments at least once, a 50.0% overall response rate (ORR) and an 83.3% disease control rate (DCR) were observed. Notably, for the BC patients treated at a dose of 200 mg (N=10), an ORR of 70.0% and a DCR of 100.0% were achieved, including 1 patient who achieved a complete response. TL938 demonstrated intracranial disease control in five (including one with BC) patients with brain metastasis, who had previously undergone surgery, chemotherapy, and HER2-antibody-drug conjugate therapy. Among these patients, two achieved significant regressions in intracranial target lesions with reductions of 60% and 41%, respectively. After a single oral dose of TL938, the maximum plasma concentration (Cmax) was reached at a median time (Tmax) of 6-8 hours in most dosage groups. After 15 consecutive once-daily oral doses, minimal fluctuation of plasma concentrations around the average levels was observed across all dose cohorts, with fluctuation percentages below 30% for doses ranging from 100 to 250 mg. This indicates relatively stable exposure with repeated dosing. Conclusions: TL938 has demonstrated preliminary efficacy as a single agent therapy in HER2+ metastatic breast cancer patients with good tolerance. The most common TRAE observed was diarrhea, which is consistent with other similar tyrosine kinase inhibitors. Citation Format: Yuankai Shi, Lin Gui, Xinrui Chen, Hongming Pan, Wei Jin, Jiping Sun, Liqun Zou, Yongsheng Wang, Yuyao Yi, Chang Tan. A Phase 1 study Evaluating the Safety, Efficacy and Pharmacokinetics of TL938 in HER2-Positive Patients with Advance Solid Tumors [abstract]. In: Proceedings of the San Antonio Breast Cancer Symposium 2024; 2024 Dec 10-13; San Antonio, TX. Philadelphia (PA): AACR; Clin Cancer Res 2025;31(12 Suppl):Abstract nr PS8-02.",
+    "abstract_zh": "背景：患有人表皮生长因子受体2阳性（HER2）乳腺癌（BC）并出现脑转移（BM）的患者通常预后不良。由于血脑屏障（BBB）的存在，HER2 BCBM的治疗选择有限。TL938是一种口服HER2抑制剂，能够穿过BBB，在大鼠中表现出脑与血浆分布系数（Kp, uu, brain）超过400%。这表明TL938在HER2 BCBM的治疗中具有显著潜力。方法：对经组织学或细胞学确认的晚期HER2阳性实体瘤（过度表达、扩增或突变）患者进行TL938治疗。研究了TL938的七个剂量水平：50 mg、100 mg、150 mg、200 mg、250 mg、30...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "医学影像与脑疾病诊断"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5062168574，2026-11-27更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "lin_gui_kcl_3f2889f5f5f83cb2",
+    "global_record_id": "3f2889f5f5f83cb2",
+    "scholar_id": "lin_gui_kcl",
+    "scholar_name": "桂林",
+    "scholar_ids": [
+      "lin_gui_kcl"
+    ],
+    "scholar_names": [
+      "桂林"
+    ],
+    "source_record_ids": [
+      "lin_gui_kcl_3f2889f5f5f83cb2"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "lin_gui_kcl": {
+        "category_id": "affective_llm_mllm",
+        "label": "情感大模型、多模态指令微调与共情生成",
+        "scholar_name": "桂林",
+        "secondary_tags": [
+          "医学影像与脑疾病诊断"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "桂林：情感大模型、多模态指令微调与共情生成"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "affective_llm_mllm",
+    "primary_category": "情感大模型、多模态指令微调与共情生成",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
   },
   {
     "title": "Centrality-guided Pre-training for Graph",
@@ -2739,11 +2902,11 @@
     "doi": "10.48550/ARXIV.2504.00255",
     "dblp_key": "journals/corr/abs-2504-00255",
     "paper_url": "https://doi.org/10.48550/ARXIV.2504.00255",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2504.00255",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2504-00255",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "This study evaluates large language models (LLMs) in generating code from algorithm descriptions in recent NLP papers. The task requires two key competencies: (1) algorithm comprehension: synthesizing information from papers and academic literature to understand implementation logic, and (2) coding expertise: identifying dependencies and correctly implementing necessary APIs. To facilitate rigorous evaluation, we introduce SciReplicate-Bench, a benchmark of 100 tasks from 36 NLP papers published in 2024, featuring detailed annotations and comprehensive test cases. Building on SciReplicate-Bench, we propose Sci-Reproducer, a dual-agent framework consisting of a Paper Agent that interprets algorithmic concepts from literature and a Code Agent that retrieves dependencies from repositories and implements solutions. To assess algorithm understanding, we introduce reasoning graph accuracy, which quantifies similarity between generated and reference reasoning graphs derived from code comments and structure. For evaluating implementation quality, we employ execution accuracy, CodeBLEU, and repository dependency/API recall metrics. In our experiments, we evaluate various powerful non-reasoning and reasoning LLMs as foundational models. The best-performing LLM using \\ModelName~achieves only 39% execution accuracy, highlighting the benchmark's difficulty. Our analysis identifies missing or inconsistent algorithm descriptions as key barriers to successful reproduction. We make available our benchmark and code at https://github.com/xyzCS/SciReplicate-Bench and project homepage at https://xyzcs.github.io/scireplicate.github.io/.",
+    "abstract_zh": "本研究评估了大型语言模型（LLMs）在根据近期自然语言处理（NLP）论文中的算法描述生成代码的能力。该任务需要两个关键能力：(1) 算法理解：从论文和学术文献中综合信息以理解实现逻辑；(2) 编码专业知识：识别依赖关系并正确实现所需的 API。为了便于严格评估，我们引入了 SciReplicate-Bench，这是一个由 2024 年发布的 36 篇 NLP 论文中的 100 个任务组成的基准，包含详细注释和全面测试用例。在 SciReplicate-Bench 的基础上，我们提出了 Sci-Reproducer，一个双智能体框架，由 Paper Agent（解读文献中的算法概念）和 Code Agent 组成...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [
       "多模态与大语言模型"
@@ -2764,8 +2927,12 @@
     "source_record_ids": [
       "lin_gui_kcl_c6ae10b178cb6c59"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_580018c616cd"
+    ],
+    "code_urls": [
+      "https://github.com/xyzCS/SciReplicate-Bench"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -2783,7 +2950,7 @@
     "primary_categories_by_scholar": [
       "桂林：情感与大模型评测基准、数据集及综述"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "llm_benchmark_data",
     "primary_category": "情感与大模型评测基准、数据集及综述"
@@ -2806,11 +2973,11 @@
     "doi": "10.48550/ARXIV.2511.20102",
     "dblp_key": "journals/corr/abs-2511-20102",
     "paper_url": "https://doi.org/10.48550/ARXIV.2511.20102",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2511.20102",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2511-20102",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Sparse attention reduces the quadratic complexity of full self-attention but faces two challenges: (1) an attention gap, where applying sparse attention to full-attention-trained models causes performance degradation due to train-inference distribution mismatch, and (2) a capability gap, where models trained purely with sparse attention lack complete gradient flow, preventing them from matching full-attention performance. We propose SSA (Sparse Sparse Attention), a training framework that integrates both sparse and full attention with bidirectional attention-output alignment. We prove that the approximation error scales linearly with the attention mass dropped under sparse attention, and show that SSA's alignment objective substantially reduces this quantity compared to baselines. Experiments demonstrate that SSA achieves state-of-the-art performance under both inference modes, adapts smoothly to varying sparsity budgets, and demonstrates superior long-context capabilities.",
+    "abstract_zh": "稀疏注意力减少了全自注意力的二次复杂度，但面临两个挑战：（1）注意力缺口，即将稀疏注意力应用于经过全注意力训练的模型会导致性能下降，这是由于训练与推理分布不匹配；（2）能力缺口，即仅使用稀疏注意力训练的模型缺乏完整的梯度流，无法达到全注意力的性能。我们提出了 SSA（稀疏稀疏注意力），这是一种将稀疏注意力与全注意力结合，并实现双向注意力-输出对齐的训练框架。我们证明了在稀疏注意力下，近似误差与被丢弃的注意力质量呈线性关系，并显示 SSA 的对齐目标显著减少了...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（34/8605-3）",
@@ -3124,7 +3291,7 @@
       "An Liu",
       "Bin Liang"
     ],
-    "doi": "",
+    "doi": "10.48550/ARXIV.2504.13429",
     "dblp_key": "conf/icml/YangLLGYZ24",
     "paper_url": "",
     "pdf_url": "",

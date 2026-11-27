@@ -435,7 +435,7 @@
     "abstract_en": "We present an overview of PSYDEFDE-TECT, the shared task on detecting levels of psychological defense mechanisms in emotional support dialogues, co-located with BioNLP@ACL 2026.Grounded in the clinically validated Defense Mechanism Rating Scales (DMRS) framework, the task asks systems to classify a target seeker utterance, given its preceding dialogue context, into one of nine categories: seven hierarchical DMRS levels plus two auxiliary labels.Participants worked on PSYDEFCONV, a newly released corpus of 200 dialogues and 2,336 help-seeker utterances annotated under DMRS with substantial interannotator agreement.The task attracted 172 participants on CodaBench who produced 563 submissions, with 21 teams officially registering their results for the final ranking.The best system achieved a macro F1-score of 0.420, surpassing the strongest fine-tuned baseline reported in the dataset paper by a notable margin, yet leaving clear headroom.Our analysis highlights (i) a persistent tendency to overpredict the majority High-Adaptive class, (ii) a widening gap between accuracy and macro-F1 that reveals class-imbalance sensitivity, and (iii) the value of theory-aware and LLM-based approaches for fine-grained defensive-function classification.We release all task materials and invite the community to continue work on this novel intersection of clinical psychology and NLP. 1 * Co-leads of the shared task organization.",
     "abstract_zh": "我们概述了 PSYDEFDE-TECT，这是一项检测情感支持对话中心理防御机制水平的共享任务，与 BioNLP@ACL 2026 位于同一地点。该任务以经过临床验证的防御机制评级量表 (DMRS) 框架为基础，要求系统根据其之前的对话上下文将目标搜索者的话语分类为九个类别之一：七个分层 DMRS 级别加上两个辅助标签。参与者致力于PSYDEFCONV，一个新发布的语料库，包含 200 个对话和 2,336 个寻求帮助者的话语，在 DMRS 下进行注释，并具有大量注释者间协议。该任务吸引了 CodaBench 上的 172 名参与者，他们提交了 563 份意见书，有 21 个团队正式注册了他们的结果......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 4,
+    "cited_by_count": 8,
     "topics": [
       "情感大模型",
       "情感智能",
@@ -604,14 +604,15 @@
     "doi": "10.48550/ARXIV.2604.09037",
     "dblp_key": "journals/corr/abs-2604-09037",
     "paper_url": "https://doi.org/10.48550/ARXIV.2604.09037",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2604.09037",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2604-09037",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Current video benchmarks for multimodal large language models (MLLMs) focus on event recognition, temporal ordering, and long-context recall, but overlook a harder capability required for expert procedural judgment: tracking how ongoing interactions update the procedural state and thereby determine the correctness of later actions. We introduce SiMing-Bench, the first benchmark for evaluating this capability from full-length clinical skill videos. It targets rubric-grounded process-level judgment of whether interaction-driven state updates preserve procedural correctness across an entire workflow. SiMing-Bench is instantiated with SiMing-Score, a physician-annotated dataset of real clinical skill examination videos spanning cardiopulmonary resuscitation, automated external defibrillator operation, and bag-mask ventilation, each paired with a standardized step-wise rubric and dual-expert labels. Across diverse open- and closed-source MLLMs, we observe consistently weak agreement with physician judgments. Moreover, weak performance on rubric-defined intermediate steps persists even when overall procedure-level correlation appears acceptable, suggesting that coarse global assessment substantially overestimates current models' procedural judgment ability. Additional analyses with binary step judgment and step-aligned clips indicate that the bottleneck is not merely fine-grained scoring or temporal localization, but modeling how continuous interactions update procedural state over time.",
+    "abstract_zh": "当前多模态大语言模型（MLLMs）的视频基准主要关注事件识别、时间顺序以及长上下文回忆，但忽略了一项专家程序判断所需的更难能力：跟踪正在进行的交互如何更新程序状态，从而决定后续动作的正确性。我们介绍了 SiMing-Bench，这是首个用于评估该能力的全长临床技能视频基准。它针对基于评分标准的流程级判断，即交互驱动的状态更新是否在整个工作流程中保持程序正确性。SiMing-Bench 通过 SiMing-Score 实现，该数据集由医生注释，涵盖心肺等真实临床技能考试视频...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [
-      "医学影像与脑疾病诊断"
+      "医学影像与脑疾病诊断",
+      "多模态与大语言模型"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（47/4142）",
     "status": "预印本（arXiv/CoRR）",
@@ -665,6 +666,71 @@
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "llm_benchmark_data",
     "primary_category": "情感与大模型评测基准、数据集及综述"
+  },
+  {
+    "title": "Mental Health Analysis in the Era of Large Language Models",
+    "title_en": "Mental Health Analysis in the Era of Large Language Models",
+    "title_zh": "大型语言模型时代的心理健康分析",
+    "year": 2025,
+    "venue": "Research Explorer (The University of Manchester)",
+    "authors": [
+      "Kailai Yang"
+    ],
+    "doi": "",
+    "dblp_key": "",
+    "paper_url": "https://research.manchester.ac.uk/en/studentTheses/8f18d295-600d-485a-bff4-de5d00050538",
+    "pdf_url": "",
+    "source_url": "https://openalex.org/W7128107216",
+    "abstract_en": "Mental health-related issues are becoming an increasingly pressing global threat to public health. In recent years, researchers have turned to AI techniques to explore automated mental health analysis. However, current approaches face two critical limitations: poor generalization across different mental health tasks and a lack of interpretability in their diagnosis. This thesis investigates the potential of Large Language Models (LLMs) to overcome these challenges and serve as a foundation for more robust, transparent, and adaptable mental health analysis. LLMs demonstrate remarkable capabilities in instruction-following and in-context learning abilities. They also support chain-of-thought reasoning, which enables them to generate interpretable explanations for their decisions. These capabilities suggest strong potential for addressing the generalization and interpretability gaps in AI for mental health. Recent work also highlights the critical role of emotional dynamics in mental health. However, emotion-enhanced methods have yet to be fully investigated in LLM-based frameworks, driving this research to explore how affective computing can be used to improve LLMs' effectiveness in mental health analysis. To systematically study these questions, this research addresses three core objectives: (1) integrating emotion-related signals from affective computing into LLMs for mental health; (2) leveraging LLMs to assess and improve the generalizability and interpretability of mental health analysis; (3) developing advanced post-training techniques to further refine LLM performance across both mental health and general domains. Key contributions in this thesis include: (1) two novel affective computing methods based on Variational Autoencoder-based representation learning and commonsense knowledge graphs for emotional reasoning; (2) comprehensive benchmarking of existing LLMs and prompting strategies on a broad range of mental health analysis tasks, and the creation of the first large-scale, multi-task, multi-source training and evaluation suite for interpretable mental health analysis; (3) three novel works on LLM post-training, including MentaLLaMA, the first open-source LLM series for interpretable mental health analysis; MetaAligner, the first policy-agnostic and generalizable method for multi-objective alignment; and SePO, a novel selective alignment strategy that centers on efficient key token selection. These methods improve LLM performance on both mental health and general-domain tasks in a generalizable and efficient manner. Through these contributions, this thesis demonstrates that with affective computing and targeted post-training strategies, LLMs hold great promise for improving the quality, transparency, and accessibility of automated mental health analysis systems. Date of Award 21 Oct 2025 Original language English Awarding Institution The University of Manchester Supervisor Sophia Ananiadou (Main Supervisor) & Junichi Tsujii (Co Supervisor)",
+    "abstract_zh": "与心理健康相关的问题正日益成为全球公共卫生的紧迫威胁。近年来，研究人员开始利用人工智能技术探索自动化心理健康分析。然而，目前的方法存在两个关键限制：在不同心理健康任务之间的泛化能力差，以及诊断结果缺乏可解释性。本论文研究了大型语言模型（LLMs）克服这些挑战的潜力，并探讨其作为更稳健、透明和可适应的心理健康分析基础的可能性。大型语言模型在遵循指令和上下文学习能力方面表现出显著能力。它们还支持链式思维推理，使其能够生成可解释的...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "情感大模型",
+      "情感智能",
+      "多模态与大语言模型"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5066983614，2026-11-27更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "kailai_yang_a122dbb742794f57",
+    "global_record_id": "a122dbb742794f57",
+    "scholar_id": "kailai_yang",
+    "scholar_name": "杨凯莱",
+    "scholar_ids": [
+      "kailai_yang"
+    ],
+    "scholar_names": [
+      "杨凯莱"
+    ],
+    "source_record_ids": [
+      "kailai_yang_a122dbb742794f57"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "kailai_yang": {
+        "category_id": "affective_llm_mllm",
+        "label": "情感大模型、多模态指令微调与共情生成",
+        "scholar_name": "杨凯莱",
+        "secondary_tags": [
+          "情感大模型",
+          "情感智能",
+          "多模态与大语言模型"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "杨凯莱：情感大模型、多模态指令微调与共情生成"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "affective_llm_mllm",
+    "primary_category": "情感大模型、多模态指令微调与共情生成",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
   },
   {
     "title": "Rumor Detection by Multi-task Suffix Learning based on Time-series Dual Sentiments",
@@ -873,7 +939,7 @@
     "abstract_en": "Recent advancements in LLM alignment leverage token-level supervisions to perform finegrained preference optimization.However, existing token-level alignment methods either optimize on all available tokens, which can be noisy and inefficient, or perform selective training with complex and expensive key token selection strategies.In this work, we propose Selective Preference Optimization (SePO), a novel selective alignment strategy that centers on efficient key token selection without requiring strong, fine-grained supervision signals.We prove the feasibility of Direct Preference Optimization (DPO) as token-level reward function estimators, which applies to any existing alignment datasets and enables costefficient token selection with small-scale model sizes and training data.We then train an oracle model with DPO on the target data and utilize the estimated reward function to score all tokens within the target dataset, where only the key tokens are selected to supervise the target policy model with a contrastive objective function.Extensive experiments on three public evaluation benchmarks show that SePO significantly outperforms competitive baseline methods by only optimizing on 30% key tokens with up to 60% reduction in GPU training hours.We also explore SePO as a new paradigm for weakto-strong generalization, showing that weak oracle models effectively supervise strong policy models with up to 16.8× more parameters.SePO also selects useful supervision signals from out-of-distribution data, alleviating the over-optimization problem.The project is open-sourced here.",
     "abstract_zh": "LLM对齐的最新进展利用令牌级监督来执行细粒度的偏好优化。然而，现有的令牌级对齐方法要么对所有可用令牌进行优化，这可能是嘈杂且低效的，要么使用复杂且昂贵的关键令牌选择策略进行选择性训练。在这项工作中，我们提出选择性偏好优化（SePO），这是一种新颖的选择性对齐策略，以高效的关键令牌选择为中心，而不需要强大的、细粒度的监督信号。我们证明了直接偏好优化（DPO）作为令牌级的可行性奖励函数估计器，适用于任何现有的对齐数据集，并能够以小...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 27,
+    "cited_by_count": 32,
     "topics": [
       "多模态与大语言模型",
       "强化学习与决策优化"
@@ -1331,7 +1397,7 @@
     "abstract_en": "Mental-health reasoning with large language models (LLMs) is an evidence-constrained judgment problem: models must transform limited, subjective, and often ambiguous evidence into interpretations, decisions, or claims whose specificity, certainty, severity, and actionability remain warranted. Existing benchmarks mainly evaluate specific clinical roles or final answers, leaving the reliability of explicit reasoning trajectories under-specified. We introduce MiraMind, a unified benchmark spanning six task families and 13 datasets across appraisal, diagnosis, intervention, abstraction, and verification. MiraMind evaluates both task outcomes and the trajectories connecting evidence to judgment through usability, logical structure, and informational contribution. Evaluating 20 LLMs reveals a restraint gap, in which the specificity or certainty of model judgments exceeds what limited evidence supports. We further train Mindora, an 8B model that targets evidence-to-judgment transitions through hard-case supervision, structured trajectory rewriting, and consistency-aware optimization. Mindora achieves the best average rank on MiraMind, improves over its backbone across all six task families, and produces more balanced reasoning trajectories. These results show that MiraMind can expose shared restraint failures and evaluate whether targeted post-training improves evidence-constrained mental-health reasoning.",
     "abstract_zh": "使用大型语言模型 (LLM) 进行心理健康推理是一个证据受限的判断问题：模型必须将有限的、主观的且常常模糊的证据转化为解释、决策或主张，其特异性、确定性、严重性和可操作性仍然得到保证。现有的基准主要评估特定的临床作用或最终答案，而未明确明确推理轨迹的可靠性。我们推出了 MiraMind，这是一个涵盖 6 个任务系列和 13 个数据集的统一基准，涉及评估、诊断、干预、抽象和验证。 MiraMind 通过可用性、逻辑结构和信息来评估任务结果以及将证据与判断联系起来的轨迹。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 10,
+    "cited_by_count": 11,
     "topics": [
       "情感智能",
       "医学影像与脑疾病诊断"
@@ -1432,7 +1498,7 @@
     "abstract_en": "A unified foundation model for medical time series -- pretrained on open access and ethics board-approved medical corpora -- offers the potential to reduce annotation burdens, minimize model customization, and enable robust transfer across clinical institutions, modalities, and tasks, particularly in data-scarce or privacy-constrained environments. However, existing generalist time series foundation models struggle to handle medical time series data due to their inherent challenges, including irregular intervals, heterogeneous sampling rates, and frequent missing values. To address these challenges, we introduce MIRA, a unified foundation model specifically designed for medical time series forecasting. MIRA incorporates a Continuous-Time Rotary Positional Encoding that enables fine-grained modeling of variable time intervals, a frequency-specific mixture-of-experts layer that routes computation across latent frequency regimes to further promote temporal specialization, and a Continuous Dynamics Extrapolation Block based on Neural ODE that models the continuous trajectory of latent states, enabling accurate forecasting at arbitrary target timestamps. Pretrained on a large-scale and diverse medical corpus comprising over 454 billion time points collect from publicly available datasets, MIRA achieves reductions in forecasting errors by an average of 10% and 7% in out-of-distribution and in-distribution scenarios, respectively, when compared to other zero-shot and fine-tuned baselines. We also introduce a comprehensive benchmark spanning multiple downstream clinical tasks, establishing a foundation for future research in medical time series modeling.",
     "abstract_zh": "医疗时间序列的统一基础模型——在开放获取和伦理委员会批准的医学语料库上进行预训练——提供了减少注释负担、最大限度地减少模型定制并实现跨临床机构、模式和任务的稳健传输的潜力，特别是在数据稀缺或隐私受限的环境中。然而，现有的通用时间序列基础模型由于其固有的挑战（包括不规则间隔、异构采样率和频繁缺失值）而难以处理医疗时间序列数据。为了应对这些挑战，我们引入了 MIRA，这是一个专为医疗时间序列预测而设计的统一基础模型。 MIRA 采用连续时间旋转...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 35,
+    "cited_by_count": 51,
     "topics": [
       "脑电基础大模型",
       "医学影像与脑疾病诊断"
@@ -1500,7 +1566,7 @@
     "abstract_en": "Large language models and vision-language models (which we jointly call LMs) have transformed NLP and CV, demonstrating remarkable potential across various fields. However, their capabilities in affective analysis (i.e. sentiment analysis and emotion detection) remain underexplored. This gap is largely due to the absence of comprehensive evaluation benchmarks, and the inherent complexity of affective analysis tasks. In this paper, we introduce MMAFFBen, the first extensive open-source benchmark for multilingual multimodal affective analysis. MMAFFBen encompasses text, image, and video modalities across 35 languages, covering four key affective analysis tasks: sentiment polarity, sentiment intensity, emotion classification, and emotion intensity. Moreover, we construct the MMAFFIn dataset for fine-tuning LMs on affective analysis tasks, and further develop MMAFFLM-3b and MMAFFLM-7b based on it. We evaluate various representative LMs, including GPT-4o-mini, providing a systematic comparison of their affective understanding capabilities. This project is available at https://github.com/lzw108/MMAFFBen.",
     "abstract_zh": "大型语言模型和视觉语言模型（我们统称为 LM）已经改变了 NLP 和 CV，在各个领域展示了巨大的潜力。然而，它们在情感分析（即情感分析和情绪检测）方面的能力仍未得到充分开发。这种差距很大程度上是由于缺乏全面的评估基准以及情感分析任务固有的复杂性造成的。在本文中，我们介绍了 MMAFFBen，这是第一个用于多语言多模态情感分析的广泛开源基准。 MMAFFBen 涵盖 35 种语言的文本、图像和视频模式，涵盖四个关键的情感分析任务：情感极性、情感强度、情感分类和情感意图……",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "topics": [
       "情感大模型",
       "情感理解",
@@ -1606,7 +1672,7 @@
     "abstract_en": "Misinformation is prevalent in various fields such as education, politics, health, etc., causing significant harm to society.However, current methods for cross-domain misinformation detection rely on effort-and resourceintensive fine-tuning and complex model structures.With the outstanding performance of LLMs, many studies have employed them for misinformation detection.Unfortunately, they focus on in-domain tasks and do not incorporate significant sentiment and emotion features (which we jointly call affect).In this paper, we propose RAEmoLLM, the first retrieval augmented (RAG) LLMs framework to address cross-domain misinformation detection using in-context learning based on affective information.RAEmoLLM includes three modules.(1) In the index construction module, we apply an emotional LLM to obtain affective embeddings from all domains to construct a retrieval database.(2) The retrieval module uses the database to recommend top K examples (text-label pairs) from source domain data for target domain contents.(3) These examples are adopted as few-shot demonstrations for the inference module to process the target domain content.The RAEmoLLM can effectively enhance the general performance of LLMs in cross-domain misinformation detection tasks through affect-based retrieval, without fine-tuning.We evaluate our framework on three misinformation benchmarks.Results show that RAEmoLLM achieves significant improvements compared to the other few-shot methods on three datasets, with the highest increases of 15.64%, 31.18%, and 15.73% respectively.This project is available at https://github.com/lzw108/RAEmoLLM.",
     "abstract_zh": "错误信息普遍存在于教育、政治、健康等各个领域，对社会造成重大危害。然而，目前跨领域错误信息检测的方法依赖于大量精力和资源的微调以及复杂的模型结构。由于LLM的出色表现，许多研究都将其用于错误信息检测。不幸的是，它们专注于域内任务，没有纳入显着的情感和情感特征（我们统称为情感）。在本文中，我们提出了RAEmoLLM，第一个检索增强 (RAG) LLM 框架，使用基于情感信息的上下文学习来解决跨域错误信息检测。RAEmoLLM 包括三个模块。(1) 在...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 37,
+    "cited_by_count": 38,
     "topics": [
       "情感大模型",
       "多模态与大语言模型"
@@ -1734,7 +1800,7 @@
     "abstract_en": "We introduce Sigma, an efficient large language model specialized for the system domain, empowered by a novel architecture including DiffQKV attention, and pre-trained on our meticulously collected system domain data. DiffQKV attention significantly enhances the inference efficiency of Sigma by optimizing the Query (Q), Key (K), and Value (V) components in the attention mechanism differentially, based on their varying impacts on the model performance and efficiency indicators. Specifically, we (1) conduct extensive experiments that demonstrate the model's varying sensitivity to the compression of K and V components, leading to the development of differentially compressed KV, and (2) propose augmented Q to expand the Q head dimension, which enhances the model's representation capacity with minimal impacts on the inference speed. Rigorous theoretical and empirical analyses reveal that DiffQKV attention significantly enhances efficiency, achieving up to a 33.36% improvement in inference speed over the conventional grouped-query attention (GQA) in long-context scenarios. We pre-train Sigma on 6T tokens from various sources, including 19.5B system domain data that we carefully collect and 1T tokens of synthesized and rewritten data. In general domains, Sigma achieves comparable performance to other state-of-arts models. In the system domain, we introduce the first comprehensive benchmark AIMicius, where Sigma demonstrates remarkable performance across all tasks, significantly outperforming GPT-4 with an absolute improvement up to 52.5%.",
     "abstract_zh": "我们介绍 Sigma，一种专门针对系统领域的高效大型语言模型，由包括 DiffQKV 注意力在内的新颖架构提供支持，并根据我们精心收集的系统领域数据进行预训练。 DiffQKV注意力机制通过对注意力机制中的Query（Q）、Key（K）和Value（V）组件根据其对模型性能和效率指标的不同影响进行差异化优化，显着提高了Sigma的推理效率。具体来说，我们（1）进行了大量的实验，证明模型对 K 和 V 分量压缩的不同敏感性，从而导致了差异压缩 KV 的发展，并且（2）提出了增强 Q 来扩展 Q 头维度，这......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 8,
+    "cited_by_count": 9,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -1867,7 +1933,7 @@
     "title_en": "Large Language Models in Mental Health Care: a Scoping Review",
     "title_zh": "精神卫生保健中的大型语言模型：范围界定审查",
     "year": 2024,
-    "venue": "CoRR",
+    "venue": "Current Treatment Options in Psychiatry",
     "authors": [
       "Fenglin Liu",
       "Peilin Zhou",
@@ -1887,13 +1953,13 @@
     "abstract_en": "Objective This review aims to deliver a comprehensive analysis of Large Language Models (LLMs) utilization in mental health care, evaluating their effectiveness, identifying challenges, and exploring their potential for future application. Materials and Methods A systematic search was performed across multiple databases including PubMed, Web of Science, Google Scholar, arXiv, medRxiv, and PsyArXiv in November 2023. The review includes all types of original research, regardless of peer-review status, published or disseminated between October 1, 2019, and December 2, 2023. Studies were included without language restrictions if they employed LLMs developed after T5 and directly investigated research questions within mental health care settings. Results Out of an initial 313 articles, 34 were selected based on their relevance to LLMs applications in mental health care and the rigor of their reported outcomes. The review identified various LLMs applications in mental health care, including diagnostics, therapy, and enhancing patient engagement. Key challenges highlighted were related to data availability and reliability, the nuanced handling of mental states, and effective evaluation methods. While LLMs showed promise in improving accuracy and accessibility, significant gaps in clinical applicability and ethical considerations were noted. Conclusion LLMs hold substantial promise for enhancing mental health care. For their full potential to be realized, emphasis must be placed on developing robust datasets, development and evaluation frameworks, ethical guidelines, and interdisciplinary collaborations to address current limitations.",
     "abstract_zh": "目的 本次综述旨在对大型语言模型（LLM）在精神卫生保健中的应用进行全面分析，评估其有效性，识别挑战，并探索其未来应用的潜力。材料和方法于2023年11月在包括PubMed、Web of Science、Google Scholar、arXiv、medRxiv和PsyArXiv在内的多个数据库中进行了系统检索。审查包括2019年10月1日至2023年12月2日期间发表或传播的所有类型的原创研究，无论同行评审状态如何。如果研究采用T5后开发的大语言模型并直接调查研究问题，则研究不受语言限制。在精神卫生保健机构内...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 256,
+    "cited_by_count": 260,
     "topics": [
       "情感智能",
       "医学影像与脑疾病诊断"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（47/4142）",
-    "status": "预印本（arXiv/CoRR）",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
     "record_id": "sophia_ananiadou_5433a2d7c46807b8",
     "global_record_id": "5433a2d7c46807b8",

@@ -101,6 +101,7 @@
   url = {https://doi.org/10.1016/J.NEUNET.2026.108668},
   howpublished = {Neural Networks},
   annotation = {中文辅助译名：通过具有判别性和分布对齐过滤的 LLM 生成来增强差异化私有数据},
+  abstract = {As sufficient data are not always publically accessible for model training, researchers exploit limited data with advanced learning algorithms or expand the dataset via data augmentation (DA). Conducting DA in private domain requires private protection approaches (i.e. anonymization and perturbation), but those methods cannot provide protection guarantees. Differential privacy (DP) learning methods theoretically bound the protection but are not skilled at generating pseudo text samples with large models. In this paper, we transfer DP-based pseudo sample generation task to DP-based generated samples discrimination task, where we propose a DP-based DA method with a LLM and a DP-based discriminator for text classification on private domains. We construct a knowledge distillation model as the DP-based discriminator: teacher models, accessing private data, teaches students how to select private samples with calibrated noise to achieve DP. To constrain the distribution of DA's generation, we propose a DP-based tutor that models the noised private distribution and controls samples' generation with a low privacy cost. We theoretically analyze our model's privacy protection and empirically verify our model.},
 }
 
 @misc{minlie_huang_11055eee0bdb,
@@ -122,7 +123,7 @@
   url = {https://coai.cs.tsinghua.edu.cn/hml#publication-tab},
   howpublished = {ACL 2026},
   annotation = {中文辅助译名：我们应该如何增强大型推理模型的安全性：实证研究},
-  abstract = {Zhexin Zhang, Xian Qi Loye, Victor Shea-Jay Huang, Junxiao Yang, Qi Zhu, Shiyao Cui, Fei Mi, Lifeng Shang, Yingkang Wang, Hongning Wang, Minlie Huang. Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2026.},
+  abstract = {Large Reasoning Models (LRMs) have achieved remarkable success on reasoning-intensive tasks such as mathematics and programming. However, their enhanced reasoning capabilities do not necessarily translate to improved safety performance—and in some cases, may even degrade it. This raises an important research question: how should we enhance the safety of LRMs? In this paper, we present a comprehensive empirical study on how to enhance the safety of LRMs through Supervised Fine-Tuning (SFT). Our investigation begins with an unexpected observation: directly distilling safe responses from DeepSeek-R1 fails to significantly enhance safety. We analyze this phenomenon and identify five key risky patterns that contribute to it. We then demonstrate that explicitly addressing these issues during the data distillation process can lead to substantial safety improvements. Next, we explore whether a long and complex reasoning process is necessary for achieving safety. Interestingly, we find that simply using short or template-based reasoning process can attain comparable safety performance. These findings prompt a deeper reflection on the role of reasoning in ensuring safety. Finally, we conduct a comprehensive ablation study to reveal the impact of different training configurations. Overall, we hope our empirical study could provide a more holistic picture on enhancing the safety of LRMs.},
 }
 
 @misc{minlie_huang_313fe8acf76e,
@@ -197,7 +198,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2605.14750},
   url = {https://doi.org/10.48550/ARXIV.2605.14750},
-  howpublished = {CoRR},
+  howpublished = {IEEE Trans. Pattern Anal. Mach. Intell.},
   annotation = {中文辅助译名：EVA：针对越狱进行多功能调整的编辑},
   abstract = {Large Language Models (LLMs) and Vision Language Models (VLMs) have demonstrated impressive capabilities but remain vulnerable to jailbreaking attacks, where adversaries exploit textual or visual triggers to bypass safety guardrails. Recent defenses typically rely on safety fine-tuning or external filters to reduce the model's likelihood of producing harmful content. While effective to some extent, these methods often incur significant computational overheads and suffer from the safety utility trade-off, degrading the model's performance on benign tasks. To address these challenges, we propose EVA (Editing for Versatile Alignment against Jailbreaks), a novel framework that pioneers the application of direct model editing for safety alignment. EVA reframes safety alignment as a precise knowledge correction task. Instead of retraining massive parameters, EVA identifies and surgically edits specific neurons responsible for the model's susceptibility to harmful instructions, while leaving the vast majority of the model unchanged. By localizing the updates, EVA effectively neutralizes harmful behaviors without compromising the model's general reasoning capabilities. Extensive experiments demonstrate that EVA outperforms baselines in mitigating jailbreaks across both LLMs and VLMs, offering a precise and efficient solution for post-deployment safety alignment.},
 }
@@ -210,7 +211,7 @@
   url = {https://doi.org/10.18653/V1/2026.ACL-LONG.1722},
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：Glyph：通过视觉文本压缩缩放上下文窗口},
-  abstract = {Jiale Cheng, Yusen Liu, Xinyu Zhang, Yulin Fei, Wenyi Hong, Ruiliang Lyu, Weihan Wang, Zhe Su, Xiaotao Gu, Xiao Liu, Yushi Bai, Jie Tang, Hongning Wang, Minlie Huang. Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2026.},
+  abstract = {Large language models (LLMs) conventionally represent text as sequences of discrete tokens, making long-context scaling largely a matter of processing more tokens more efficiently.We instead explore a complementary direction: increasing how much original context each token represents.To this end, we introduce Glyph, a framework that renders long texts into compact visual pages and processes them with a vision-language model (VLM), allowing a fixed context window to cover substantially more text.To make visual compression practical, Glyph combines continual pre-training on rendered long-text data, an LLM-driven genetic search to identify rendering configurations that balance compression and task performance, and post-training with supervised fine-tuning and reinforcement learning.Across multiple long-context benchmarks, Glyph achieves 3–4× token compression while maintaining performance comparable to strong text-only LLMs such as Qwen3-8B, with over 4× faster prefilling and decoding and 2× faster supervised fine-tuning.Under more aggressive compression, a VLM with a 128K context window can handle tasks that would otherwise require up to 1M input tokens.Our code and model are released at https://github.com/thu-coai/Glyph.},
 }
 
 @misc{minlie_huang_d76d6df4f946,
@@ -303,9 +304,11 @@
   title = {PatientHub: A Unified Framework for Patient Simulation},
   author = {Sahand Sabour and NG Tsz Yam and Minlie Huang},
   year = {2026},
+  doi = {10.18653/2026.emnlp-demos.76},
   url = {https://coai.cs.tsinghua.edu.cn/hml#publication-tab},
   howpublished = {Findings of EMNLP 2026},
   annotation = {中文辅助译名：PatientHub：患者模拟的统一框架},
+  abstract = {As Large Language Models increasingly power role-playing applications, simulating patients has become a valuable tool for training counselors and scaling therapeutic assessment. However, prior work remains fragmented: existing approaches rely on incompatible, non-standardized profiles, prompts, and evaluation metrics, hindering reproducibility, fair comparison, and reuse. We introduce PatientHub, a unified and modular framework that standardizes the creation, simulation, and evaluation of LLM-based patients. Our framework provides 16 patient simulators, a graph-based orchestrator for multi-turn, multi-session interactions, and a configurable LLM-as-a-judge evaluator that supports multiple rubric types. Via our command-line interface, users can generate patient profiles, run simulations, and apply rubric-driven evaluation at the turn and session level. To demonstrate PatientHub’s utility, we compare several supported simulators under a shared interaction protocol and showcase its extensibility by prototyping a new simulator variant with minimal additional code. By consolidating existing work into a single reproducible pipeline, our framework eliminates much of the infrastructure overhead that currently fragments this research and accelerates the development of new methods. Our code and data are publicly available via https://github.com/Sahandfer/PatientHub.},
 }
 
 @misc{minlie_huang_56b4ba4d92b0657f,
@@ -448,6 +451,7 @@
   url = {https://coai.cs.tsinghua.edu.cn/hml#publication-tab},
   howpublished = {SCIENCE CHINA Information Sciences},
   annotation = {中文辅助译名：超人智能与大型语言模型的超对齐},
+  abstract = {We have witnessed superhuman intelligence thanks to the fast development of large language models and multimodal language models. As the application of such superhuman models becomes more and more popular, a critical question arises here: how can we ensure superhuman models are still safe, reliable and aligned well to human values? In this position paper, we discuss the concept of superalignment from the learning perspective to answer this question by outlining the learning paradigm shift from large-scale pretraining, supervised fine-tuning, to alignment training. We define superalignment as designing effective and efficient alignment algorithms to learn from noisy-labeled data (point-wise samples or pair-wise preference data) in a scalable way when the task becomes very complex for human experts to annotate and the model is stronger than human experts. We highlight some key research problems in superalignment, namely, weak-to-strong generalization, scalable oversight, and evaluation. We then present a conceptual framework for superalignment, which consists of three modules: an attacker which generates adversary queries trying to expose the weaknesses of a learner model; a learner which will refine itself by learning from scalable feedbacks generated by a critic model along with minimal human experts; and a critic which generates critics or explanations for a given query-response pair, with a target of improving the learner by criticizing. We discuss some important research p},
 }
 
 @misc{minlie_huang_56af524f97069901,
@@ -469,7 +473,7 @@
   url = {https://doi.org/10.18653/V1/2025.ACL-LONG.140},
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：大型语言模型训练后扩展的调查},
-  abstract = {Hanyu Lai, Xiao Liu, Junjie Gao, Jiale Cheng, Zehan Qi, Yifan Xu, Shuntian Yao, Dan Zhang, Jinhua Du, Zhenyu Hou, Xin Lv, Minlie Huang, Yuxiao Dong, Jie Tang. Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2025.},
+  abstract = {Large language models (LLMs) have achieved remarkable proficiency in understanding and generating human natural languages, mainly owing to the “scaling law” that optimizes relationships among language modeling loss, model parameters, and pre-trained tokens. However, with the exhaustion of high-quality internet corpora and increasing computational demands, the sustainability of pre-training scaling needs to be addressed. This paper presents a comprehensive survey of post-training scaling, an emergent paradigm aiming to relieve the limitations of traditional pre-training by focusing on the alignment phase, which traditionally accounts for a minor fraction of the total training computation. Our survey categorizes post-training scaling into three key methodologies: Supervised Fine-tuning (SFT), Reinforcement Learning from Feedback (RLxF), and Test-time Compute (TTC). We provide an in-depth analysis of the motivation behind post-training scaling, the scalable variants of these methodologies, and a comparative discussion against traditional approaches. By examining the latest advancements, identifying promising application scenarios, and highlighting unresolved issues, we seek a coherent understanding and map future research trajectories in the landscape of post-training scaling for LLMs.},
 }
 
 @misc{minlie_huang_593fae161363b075,
@@ -489,7 +493,7 @@
   year = {2025},
   doi = {10.48550/arxiv.2509.11141},
   url = {http://arxiv.org/abs/2509.11141},
-  howpublished = {arXiv (Cornell University)},
+  howpublished = {AAAI},
   annotation = {中文辅助译名：当笑脸变得敌对时：解释表情符号如何触发大语言模型毒性},
   abstract = {Emojis are globally used non-verbal cues in digital communication, and extensive research has examined how large language models (LLMs) understand and utilize emojis across contexts. While usually associated with friendliness or playfulness, it is observed that emojis may trigger toxic content generation in LLMs. Motivated by such a observation, we aim to investigate: (1) whether emojis can clearly enhance the toxicity generation in LLMs and (2) how to interpret this phenomenon. We begin with a comprehensive exploration of emoji-triggered LLM toxicity generation by automating the construction of prompts with emojis to subtly express toxic intent. Experiments across 5 mainstream languages on 7 famous LLMs along with jailbreak tasks demonstrate that prompts with emojis could easily induce toxicity generation. To understand this phenomenon, we conduct model-level interpretations spanning semantic cognition, sequence generation and tokenization, suggesting that emojis can act as a heterogeneous semantic channel to bypass the safety mechanisms. To pursue deeper insights, we further probe the pre-training corpus and uncover potential correlation between the emoji-related data polution with the toxicity generation behaviors. Supplementary materials provide our implementation code and data. (Warning: This paper contains potentially sensitive contents)},
 }
@@ -500,7 +504,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2502.11455},
   url = {https://doi.org/10.48550/ARXIV.2502.11455},
-  howpublished = {CoRR},
+  howpublished = {EMNLP (Findings)},
   annotation = {中文辅助译名：对手感知 DPO：通过对抗训练增强视觉语言模型的安全一致性},
   abstract = {Safety alignment is critical in pre-trained large language models (LLMs) to generate responses aligned with human values and refuse harmful queries.Unlike LLM, the current safety alignment of VLMs is often achieved with post-hoc safety fine-tuning.However, these methods are less effective to white-box attacks.To address this, we propose Adversary-aware DPO (ADPO), a novel training framework that explicitly considers adversary.Adversaryaware DPO (ADPO) integrates adversarial training into DPO to enhance the safety alignment of VLMs under worst-case adversarial perturbations.ADPO introduces two key components: (1) an adversarial-trained reference model that generates human-preferred responses under worst-case perturbations, and (2) an adversary-aware DPO loss that generates winner-loser pairs accounting for adversarial distortions.By combining these innovations, ADPO ensures that VLMs remain robust and reliable even in the presence of sophisticated jailbreak attacks.Extensive experiments demonstrate that ADPO outperforms baselines in terms of both safety alignment and general utility of VLMs.The resource is available at https://github.com/thunxxx/Adversary- aware-DPO.},
 }
@@ -591,6 +595,16 @@
   abstract = {Detecting toxic content using language models is important but challenging. While large language models (LLMs) have demonstrated strong performance in understanding Chinese, recent studies show that simple character substitutions in toxic Chinese text can easily confuse the state-of-the-art (SOTA) LLMs. In this paper, we highlight the multimodal nature of Chinese language as a key challenge for deploying LLMs in toxic Chinese detection. First, we propose a taxonomy of 3 perturbation strategies and 8 specific approaches in toxic Chinese content. Then, we curate a dataset based on this taxonomy, and benchmark 9 SOTA LLMs (from both the US and China) to assess if they can detect perturbed toxic Chinese text. Additionally, we explore cost-effective enhancement solutions like in-context learning (ICL) and supervised fine-tuning (SFT). Our results reveal two important findings. (1) LLMs are less capable of detecting perturbed multimodal Chinese toxic contents. (2) ICL or SFT with a small number of perturbed examples may cause the LLMs "overcorrect'': misidentify many normal Chinese contents as toxic.},
 }
 
+@misc{minlie_huang_8d3bfd1fb6e347ca,
+  title = {Exploring the Scaling Properties of RLHF on Data, Model, and Method},
+  author = {Zhenyu Hou and Pengfan Du and Yilin Niu and Zhengxiao Du and Aohan Zeng and Xiao Liu and Nan Xiong and Wei Liu and Minlie Huang and Hongning Wang and Jie Tang and Yuxiao Dong},
+  year = {2025},
+  doi = {10.2139/ssrn.5819183},
+  url = {https://doi.org/10.2139/ssrn.5819183},
+  howpublished = {SSRN Electronic Journal},
+  annotation = {中文辅助译名：探索RLHF在数据、模型与方法上的扩展特性},
+}
+
 @misc{minlie_huang_bd1bfb31cb757b39,
   title = {Advancing Collaborative Debates with Role Differentiation through Multi-Agent Reinforcement Learning},
   author = {Haoran Li and Ziyi Su and Yun Xue and Zhiliang Tian and Yiping Song and Minlie Huang},
@@ -673,7 +687,7 @@
   url = {https://coai.cs.tsinghua.edu.cn/hml#publication-tab},
   howpublished = {Findings of ACL 2025},
   annotation = {中文辅助译名：训练语言模型以批评更好的细化},
-  abstract = {Tianshu Yu, Chao Xiang, Mingchuan Yang, Pei Ke, Bosi Wen, Cunxiang Wang, Jiale Cheng, Li Zhang, Xinyu Mu, Chuxiong Sun, Minlie Huang. Findings of the Association for Computational Linguistics: ACL 2025. 2025.},
+  abstract = {Large language models (LLMs) have demonstrated remarkable evaluation and critique capabilities, providing insightful feedback and identifying flaws in various tasks. However, limited research has explored which types of critiques are most effective for improving model responses or how to generate such critiques. To address this gap, we introduce Refinement-oriented Critique Optimization (RCO), a novel framework designed to train critic models using refinement signals. RCO uses a feedback loop where critiques, generated by the critic model, guide the actor model in refining its responses. The critique utility (CU) quantifies the effectiveness of these refinements, serving as the reward signal for training the critic model. By focusing on critiques that lead to better refinements, RCO eliminates the need for direct critique preference assessment, ensuring that critiques driving meaningful improvements are rewarded. We evaluate RCO across five tasks—dialog generation, summarization, question answering, mathematical reasoning, and code generation—and show that it significantly outperforms traditional methods and open-source models in terms of critique quality and refinement outcomes. Our contributions include the introduction of RCO, a novel supervision scheme based on refined response preferences, and comprehensive experimental results that highlight the method’s effectiveness in enhancing LLM critique-refinement loops. Code and data will be publicly available upon acceptance of},
 }
 
 @misc{minlie_huang_2064e3aa7f08d9b3,
@@ -684,7 +698,7 @@
   url = {https://doi.org/10.18653/V1/2025.ACL-LONG.184},
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：与强硬的抵抗者作战：非协作对话的对抗性博弈策略规划},
-  abstract = {Haiyang Wang, Zhiliang Tian, Yuchen Pan, Xin Song, Xin Niu, Minlie Huang, Bin Zhou. Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2025.},
+  abstract = {Non-collaborative dialogue involves two participants with conflicting interests engaging in a multi-round dialogue to achieve their own goals. Strategy planning is the key to guiding both participants towards a consensus. Most LLMs-based methods use stimulus prompts or external strategy planners for strategy planning. However, stimulus prompts fail to teach LLMs to plan dialogue strategies explicitly. Moreover, training external strategy planners doesn’t fully account for adversarial interactions, thereby limiting their effectiveness against tough resisters. In this paper, to mitigate the above issues, we propose GAIA , a G ame-based A dversarial self-play I nter A ctive training paradigm, which constructs an adversarial two-player (a persuader and a resister) zero-sum game and guides the game to approximate Nash Equilibrium (NE) via reinforcement learning (RL) for the non-collaborative dialogues. First, we design a Chain-of-Mind prompt to reason the resister’s dialogue act step-by-step to plan the persuasive strategies. Secondly, to adversarially improve the persuader, we construct diverse resistant planners and theoretically improve the persuader’s optimal lower bound. Finally, we iteratively optimise their policies via adversarial self-play interactive RL and design an 𝜖 -NE verification algorithm to approximate the game’s NE. Experiments on three datasets show that our model obtains state-of-the-art performance.},
 }
 
 @misc{minlie_huang_3d7ad7005a3e,
@@ -739,7 +753,7 @@
   url = {https://doi.org/10.18653/V1/2025.ACL-LONG.851},
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：AGD：大型语言模型中针对越狱攻击的对抗性游戏防御},
-  abstract = {Shilong Pan, Zhiliang Tian, Zhen Huang, Wanlong Yu, Zhihua Wen, Xinwang Liu, Kai Lu, Minlie Huang, Dongsheng Li. Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2025.},
+  abstract = {LLMs demonstrate remarkable utility but remain vulnerable to jailbreak attacks that aim to elicit harmful responses. Existing defenses, including post-training alignment and prompt engineering, rely on training on safety-annotated datasets and safe prompt templates, struggling with adaptability to out-of-distribution (OOD) attacks. Steering internal representations of LLMs provides real-time adjustments to defend against OOD attacks. However, it struggles with maintaining model utility, since modifying the representation disrupts the forward pass of inference. It barely considers the competitive objectives of helpfulness and harmlessness in LLMs. We argue that adversarial game-based approaches promise a solution for conflicts between the two objectives. In this paper, we propose **A**dversarial **G**ame **D**efense (AGD), an adversarial game-based defense method that dynamically adjusts LLMs’ internal representations to achieve a balanced trade-off between helpfulness and harmlessness. AGD first proposes an interquartile range (IQR) method to detect abnormal attention weights and correct the abnormal weights via adversarial training. AGD adopts a bi-level optimization to play a two-player variable-sum game to approach Nash Equilibrium (NE), where the two players adversarially refine head activations for helpfulness and harmlessness respectively. Furthermore, AGD applies an expert model to next-token sampling to generate safer responses. Experiments show that AGD significantly},
 }
 
 @misc{minlie_huang_664ff24f577a8292,
@@ -836,7 +850,7 @@
   url = {https://doi.org/10.18653/V1/2025.FINDINGS-ACL.1038},
   howpublished = {ACL (Findings)},
   annotation = {中文辅助译名：DYNTEXT：用于保护隐私的 LLM 推理的语义感知动态文本清理},
-  abstract = {Juhua Zhang, Zhiliang Tian, Minghang Zhu, Yiping Song, Taishu Sheng, Siyi Yang, Qiunan Du, Xinwang Liu, Minlie Huang, Dongsheng Li. Findings of the Association for Computational Linguistics: ACL 2025. 2025.},
+  abstract = {LLMs face privacy risks when handling sensitive data. To ensure privacy, researchers use differential privacy (DP) to provide protection by adding noise during LLM training. However, users may be hesitant to share complete data with LLMs. Researchers follow local DP to sanitize the text on the user side and feed non-sensitive text to LLMs. The sanitization usually uses a fixed non-sensitive token list or a fixed noise distribution, which induces the risk of being attacked or semantic distortion. We argue that the token’s protection level should be adaptively adjusted according to its semantic-based information to balance the privacy-utility trade-off. In this paper, we propose DYNTEXT, an LDP-based Dynamic Text sanitization for privacy-preserving LLM inference, which dynamically constructs semantic-aware adjacency lists of sensitive tokens to sample non-sensitive tokens for perturbation. Specifically, DYNTEXT first develops a semantic-based density modeling under DP to extract each token’s density information. We propose token-level smoothing sensitivity by combining the idea of global sensitivity (GS) and local sensitivity (LS), which dynamically adjusts the noise scale to avoid excessive noise in GS and privacy leakage in LS. Then, we dynamically construct an adjacency list for each sensitive token based on its semantic density information. Finally, we apply the replacement mechanism to sample non-sensitive, semantically similar tokens from the adjacency list to replace sen},
 }
 
 @misc{minlie_huang_5ace35ff89c55de6,
@@ -848,6 +862,17 @@
   howpublished = {CoRR},
   annotation = {中文辅助译名：GLM-4.1V-Thinking：通过可扩展的强化学习实现多功能多模态推理},
   abstract = {We present GLM-4.1V-Thinking, GLM-4.5V, and GLM-4.6V, a family of vision-language models (VLMs) designed to advance general-purpose multimodal understanding and reasoning. In this report, we share our key findings in the development of the reasoning-centric training framework. We first develop a capable vision foundation model with significant potential through large-scale pre-training, which arguably sets the upper bound for the final performance. We then propose Reinforcement Learning with Curriculum Sampling (RLCS) to unlock the full potential of the model, leading to comprehensive capability enhancement across a diverse range of tasks, including STEM problem solving, video understanding, content recognition, coding, grounding, GUI-based agents, and long document interpretation. In a comprehensive evaluation across 42 public benchmarks, GLM-4.5V achieves state-of-the-art performance on nearly all tasks among open-source models of similar size, and demonstrates competitive or even superior results compared to closed-source models such as Gemini-2.5-Flash on challenging tasks including Coding and GUI Agents. Meanwhile, the smaller GLM-4.1V-9B-Thinking remains highly competitive-achieving superior results to the much larger Qwen2.5-VL-72B on 29 benchmarks. We open-source both GLM-4.1V-9B-Thinking and GLM-4.5V. We further introduce the GLM-4.6V series, open-source multimodal models with native tool use and a 128K context window. A brief overview is available at https://z.ai/bl},
+}
+
+@misc{minlie_huang_6bcf2e706b5e9711,
+  title = {GLM-4.5: Agentic, Reasoning, and Coding (ARC) Foundation Models},
+  author = {Team and Aohan Zeng and Lv, Xin and Qinkai Zheng and Zhenyu Hou and Chen, Bin and Chengxing Xie and Cunxiang Wang and Yin, Da and Zeng, Hao and Jiajie Zhang and Kedong Wang and Lucen Zhong and M. Liu and Rui Lü and Cao, Shulin and Xiaohan Zhang and Huang, Xuancheng and Wei, Yao and Yean Cheng and An, Yifan and Yilin Niu and Wen, Yuanhao and Bai, Yushi and Zhengxiao Du and Zihan Wang and Zhu, Zilin and Zhang, Bohan and Bosi Wen and Bowen Wu and Xu, Bowen and Can Huang and Zhao, Casey and Changpeng Cai and Yu, Chao and Chen Li and Ge, Chendi and Huang, Chenghua and Chenhui Zhang and Xu, Chenxi and Chenzheng Zhu and Li, Chuang and Yin, Congfeng and Lin, Daoyan and Dayong Yang and Dazhi Jiang and Ai, Ding and Erle Zhu and Fei Wang and Pan, Gengzheng and Wang Guo and Hailong Sun and Haitao Li and Haiyang Li and Hu, Haiyi and Hanyu Zhang and Hao Peng and Tai, Hao and Zhang, Haoke and Haoran Wang and Haoyu Yang and Liu, He and Zhao, He and Liu, Hongwei and H.H. Yan and Huan Liu and Huilong Chen and Li Ji and Jiajing Zhao and Ren, Jiamin and Jiao, Jian and Jiani Zhao and Yan, Jianyang and Jiaqi Wang and Jiayi Gui and Zhao, Jiayue and Jie Liu and Li, Jijie and Jing Li and Lu, Jing and Jingsen Wang and Jingwei Yuan and Li, Jingxuan and Du, Jingzhao and Du, Jinhua and Jinxin Liu and Zhi, Junkai and Junli Gao and Wang, Ke and Yang, Lekang and Xu, Liang and Fan, Lin and Lindong Wu and Lintao Ding and Lu Wang and Zhang, Man and Minghao Li and Minrui Xu and Mingming Zhao and Mingshu Zhai},
+  year = {2025},
+  doi = {10.48550/arxiv.2508.06471},
+  url = {http://arxiv.org/abs/2508.06471},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：GLM-4.5：代理、推理与编码（ARC）基础模型},
+  abstract = {We present GLM-4.5, an open-source Mixture-of-Experts (MoE) large language model with 355B total parameters and 32B activated parameters, featuring a hybrid reasoning method that supports both thinking and direct response modes. Through multi-stage training on 23T tokens and comprehensive post-training with expert model iteration and reinforcement learning, GLM-4.5 achieves strong performance across agentic, reasoning, and coding (ARC) tasks, scoring 70.1% on TAU-Bench, 91.0% on AIME 24, and 64.2% on SWE-bench Verified. With much fewer parameters than several competitors, GLM-4.5 ranks 3rd overall among all evaluated models and 2nd on agentic benchmarks. We release both GLM-4.5 (355B parameters) and a compact version, GLM-4.5-Air (106B parameters), to advance research in reasoning and agentic AI systems. Code, models, and more information are available at https://github.com/zai-org/GLM-4.5.},
 }
 
 @misc{minlie_huang_262d3572f0e3ba23,
@@ -878,7 +903,7 @@
   url = {https://coai.cs.tsinghua.edu.cn/hw-ai/publications.html},
   howpublished = {ACL 2025},
   annotation = {中文辅助译名：HPSS：LLM评估者的启发式提示策略搜索},
-  abstract = {Since the adoption of large language models (LLMs) for text evaluation has become increasingly prevalent in the field of natural language processing (NLP), a series of existing works attempt to optimize the prompts for LLM evaluators to improve their alignment with human judgment.However, their efforts are limited to optimizing individual factors of evaluation prompts, such as evaluation criteria or output formats, neglecting the combinatorial impact of multiple factors, which leads to insufficient optimization of the evaluation pipeline.Nevertheless, identifying wellbehaved prompting strategies for adjusting multiple factors requires extensive enumeration.To this end, we comprehensively integrate 8 key factors for evaluation prompts and propose a novel automatic prompting strategy optimization method called Heuristic Prompting Strategy Search (HPSS).Inspired by the genetic algorithm, HPSS conducts an iterative search to find well-behaved prompting strategies for LLM evaluators.A heuristic function is employed to guide the search process, enhancing the performance of our algorithm.Extensive experiments across four evaluation tasks demonstrate the effectiveness of HPSS, consistently outperforming both human-designed evaluation prompts and existing automatic prompt optimization methods.},
+  abstract = {Since the adoption of large language models (LLMs) for text evaluation has become increasingly prevalent in the field of natural language processing (NLP), a series of existing works attempt to optimize the prompts for LLM evaluators to improve their alignment with human judgment. However, their efforts are limited to optimizing individual factors of evaluation prompts, such as evaluation criteria or output formats, neglecting the combinatorial impact of multiple factors, which leads to insufficient optimization of the evaluation pipeline. Nevertheless, identifying well-behaved prompting strategies for adjusting multiple factors requires extensive enumeration. To this end, we comprehensively integrate 8 key factors for evaluation prompts and propose a novel automatic prompting strategy optimization method called Heuristic Prompting Strategy Search (HPSS). Inspired by the genetic algorithm, HPSS conducts an iterative search to find well-behaved prompting strategies for LLM evaluators. A heuristic function is employed to guide the search process, enhancing the performance of our algorithm. Extensive experiments across four evaluation tasks demonstrate the effectiveness of HPSS, consistently outperforming both human-designed evaluation prompts and existing automatic prompt optimization methods. Our code is available athttps://github.com/thu-coai/HPSS.},
 }
 
 @misc{minlie_huang_5c3d3f1a5d6d,
@@ -900,7 +925,7 @@
   url = {https://doi.org/10.18653/V1/2025.ACL-LONG.116},
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：LegalAgentBench：评估法律领域的LLM智能体人},
-  abstract = {Haitao Li, Junjie Chen, Jingli Yang, Qingyao Ai, Wei Jia, Youfeng Liu, Kai Lin, Yueyue Wu, Guozhi Yuan, Yiran Hu, Wuyue Wang, Yiqun Liu, Minlie Huang. Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2025.},
+  abstract = {With the increasing intelligence and autonomy of LLM Agents, their potential applications in the legal domain are becoming increasingly apparent. However, existing general-domain benchmarks are unable to fully capture the complexity and subtle nuances inherent in real-world judicial cognition and decision-making. Therefore, we propose LegalAgentBench, a comprehensive benchmark specifically designed to evaluate LLM Agents in the Chinese legal domain. LegalAgentBench includes 17 corpora from real-world legal scenarios and provides 37 tools for interacting with external knowledge. To cover tasks of varying difficulty and types, we designed a scalable task construction process that enables a more precise evaluation of performance in both tool utilization and reasoning. Moreover, Beyond assessing performance through the success rate of final outcomes, LegalAgentBench incorporates keyword analysis during intermediate processes to calculate progress rates, facilitating a more fine-grained evaluation. We evaluated eight popular LLMs, highlighting the strengths, limitations, and potential areas for improvement of existing models and methods. LegalAgentBench sets a new benchmark for the practical application of LLMs in the legal domain, with its code and data available at https://github.com/CSHaitao/LegalAgentBench.},
 }
 
 @misc{minlie_huang_e54380b19b7c,
@@ -922,7 +947,7 @@
   url = {https://coai.cs.tsinghua.edu.cn/hw-ai/publications.html},
   howpublished = {ACL 2025},
   annotation = {中文辅助译名：LongSafety：评估大型语言模型的长上下文安全性},
-  abstract = {Yida Lu, Jiale Cheng, Zhexin Zhang, Shiyao Cui, Cunxiang Wang, Xiaotao Gu, Yuxiao Dong, Jie Tang, Hongning Wang, Minlie Huang. Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2025.},
+  abstract = {As Large Language Models (LLMs) continue to advance in understanding and generating long sequences, new safety concerns have been introduced through the long context. However, the safety of LLMs in long-context tasks remains under-explored, leaving a significant gap in both evaluation and improvement of their safety. To address this, we introduce LongSafety, the first comprehensive benchmark specifically designed to evaluate LLM safety in open-ended long-context tasks. LongSafety encompasses 7 categories of safety issues and 6 user-oriented long-context tasks, with a total of 1,543 test cases, averaging 5,424 words per context. Our evaluation towards 16 representative LLMs reveals significant safety vulnerabilities, with most models achieving safety rates below 55%. Our findings also indicate that strong safety performance in short-context scenarios does not necessarily correlate with safety in long-context tasks, emphasizing the unique challenges and urgency of improving long-context safety. Moreover, through extensive analysis, we identify challenging safety issues and task types for long-context models. Furthermore, we find that relevant context and extended input sequences can exacerbate safety risks in long-context scenarios, highlighting the critical need for ongoing attention to long-context safety challenges. Our code and data will be publicly available.},
 }
 
 @misc{minlie_huang_9d6cb0bd4679,
@@ -1030,7 +1055,7 @@
   url = {https://coai.cs.tsinghua.edu.cn/hw-ai/publications.html},
   howpublished = {ACL 2025},
   annotation = {中文辅助译名：SocialEval：评估大型语言模型的社交智能},
-  abstract = {Jinfeng Zhou, Yuxuan Chen, Yihan Shi, Xuanming Zhang, Leqi Lei, Yi Feng, Zexuan Xiong, Miao Yan, Xunzhi Wang, Yaru Cao, Jianing Yin, Shuai Wang, Quanyu Dai, Zhenhua Dong, Hongning Wang, Minlie Huang. Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2025.},
+  abstract = {LLMs exhibit promising Social Intelligence (SI) in modeling human behavior, raising the need to evaluate LLMs’ SI and their discrepancy with humans. SI equips humans with interpersonal abilities to behave wisely in navigating social interactions to achieve social goals. This presents an operational evaluation paradigm: outcome-oriented goal achievement evaluation and process-oriented interpersonal ability evaluation, which existing work fails to address. To this end, we propose SocialEval, a script-based bilingual SI benchmark, integrating outcome- and process-oriented evaluation by manually crafting narrative scripts. Each script is structured as a world tree that contains plot lines driven by interpersonal ability, providing a comprehensive view of how LLMs navigate social interactions. Experiments show that LLMs fall behind humans on both SI evaluations, exhibit prosociality, and prefer more positive social behaviors, even if they lead to goal failure. Analysis of LLMs’ formed representation space and neuronal activations reveals that LLMs have developed ability-specific functional partitions akin to the human brain.},
 }
 
 @misc{minlie_huang_8df0860a7b28,
@@ -1508,7 +1533,7 @@
   year = {2024},
   doi = {10.48550/ARXIV.2409.12452},
   url = {https://doi.org/10.48550/ARXIV.2409.12452},
-  howpublished = {CoRR},
+  howpublished = {International Conference on Learning Representations},
   annotation = {中文辅助译名：CodePlan：通过扩展代码形式规划来释放大型语言模型的推理潜力},
   abstract = {Despite the remarkable success of large language models (LLMs) on traditional natural language processing tasks, their planning ability remains a critical bottleneck in tackling complex multi-step reasoning tasks. Existing approaches mainly rely on prompting or task-specific fine-tuning, often suffering from poor robustness and cross-task generalization. To address the limitation, we introduce CodePlan, a scalable framework that empowers LLMs to generate and follow \textitcode-form plans -- pseudocode that outlines high-level, structured reasoning processes. By leveraging the structured and versatile nature of code, CodePlan effectively captures the rich semantics and control flows inherent to sophisticated reasoning tasks. Importantly, CodePlan allows automatic extraction of code-form plans from massive, wide-ranging text corpora without the need for curated, task-specific datasets. This enables it to scale up efficiently and improve LLM's reasoning capabilities across diverse scenarios. To train CodePlan, we construct a large-scale dataset of 2M examples that integrate code-form plans with standard prompt-response pairs from existing corpora. With minimal computation overhead during both training and inference, CodePlan achieves a 25.1\% relative improvement compared with directly generating responses, averaged across 13 challenging multi-step reasoning benchmarks, spanning mathematical reasoning, symbolic reasoning, instruction-following, multi-hop QA, and decision-makin},
 }

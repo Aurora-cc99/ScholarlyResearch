@@ -71,6 +71,17 @@
   abstract = {Multimodal Emotion Recognition (MER) aims to infer emotions from multimodal data. Existing studies have leveraged attention mechanisms and modal fusion strategies with significant success in emotional understanding. However, these methods struggle with inadequate intra-modal interaction and modal asynchrony. This study introduces an innovative Hierarchical Structure Consistency Learning method for Multimodal Emotion Recognition (HSCL) to tackle these issues. As for inadequate intra-modal interaction, HSCL designs a semantic consistency algorithm with a margin constraint to enhance modal aggregation. This approach focuses on strengthening intra-modal interactions and addressing the inadequacies in emotional context comprehension, thereby deepening the understanding within each modality. For modal asynchrony, HSCL optimizes representation consistency at the modality level and geometric consistency at the sample level, addressing modal asynchrony and improving model performance. In addition to applying our structure consistency on the original multimodal features, our HSCL computes reconstructed features from decoupled representations and performs hierarchical consistency calculations on these reconstructed features. This dual application mitigates the potential negative impact of the training process on consistency, thereby enhancing adaptability and performance. Code is available athttps://github.com/HKstetman/HSCL.},
 }
 
+@misc{mang_ye_176c33afd4a11b24,
+  title = {Radioactive Feedback: Tracing Models Trained by Label-Only LLM Supervision},
+  author = {Mang Ye and Ke He and Yuejia Li and JunHeng Li and Hao Wu},
+  year = {2026},
+  doi = {10.48550/ARXIV.2610.15685},
+  url = {https://doi.org/10.48550/ARXIV.2610.15685},
+  howpublished = {CoRR},
+  annotation = {中文辅助译名：放射性反馈：追踪由仅标签大语言模型监督训练的模型},
+  abstract = {Conventional distillation transfers capability through teacher-generated demonstrations. LLM-as-a-Judge knowledge distillation offers a distinct and increasingly practical alternative. In the label-only variant studied here, the student generates every response and improves from scalar scores alone. Prior work shows that this non-demonstrative feedback can improve student capability, but it creates a fundamentally different provenance problem. No teacher-generated answer enters the student's training set, so any evaluator-specific trace must pass through a low-bandwidth reward signal rather than copied text. Existing watermarks and distillation detectors do not cover this score-only channel. We introduce Radioactive Feedback, which encodes a registered pattern of behavioral preferences in the rewards themselves. The evaluator applies bounded pointwise adjustments to quality-qualified responses, allowing repeated optimization to transfer the pattern to a student trained by another party. Experiments on code and mathematics show that the registered preferences transfer through scores alone and across datasets, enabling black-box detection against a fixed reference pool.},
+}
+
 @misc{mang_ye_52293ae5e21d,
   title = {Divide, Conquer and Unite: Hierarchical Style-Recalibrated Prototype Alignment for Federated Medical Segmentation},
   author = {Xingyue Zhao and Wenke Huang and Xingguang Wang and Haoyu Zhao and Linghao Zhuang and Anwen Jiang and Guancheng Wan and Mang Ye},
@@ -91,6 +102,28 @@
   howpublished = {IEEE Trans. Inf. Forensics Secur.},
   annotation = {中文辅助译名：共识标签：弱监督的基于文本的人员重新识别的提示引导聚类细化},
   abstract = {Weakly supervised text-based person re-identification aims to retrieve specific pedestrians based on textual descriptions without identity labels available during training. This task remains challenging due to the inherent cross-modal heterogeneity and lack of identity annotations. There is a common issue of modality gap in vision language models, which in turn affects the performance of downstream tasks such as cross-modal retrieval and multimodal clustering. Specifically, in our research and experiments, we found that there is a problem of inter-modal misalignment between image and text modalities. However, existing methods rely on mutual enhancement strategies between image and text clustering, leading to the accumulation of clustering noise and affecting the final retrieval performance. To address this issue, we propose a Consensus Labelling: Prompt-guided Clustering refinement (CLPC) framework for weakly supervised text-based person re-identification. Specifically, we introduce a textual inversion network to learn a pseudo token that captures visual context, which is then integrated into natural language sentences as personalized textual prompt. To further improve clustering quality, we introduce a Nearest Neighbor-Guided Pseudo Label Mining (NGPM) method, which uses the clusters derived from personalized textual prompts to refine the clustering of image features. Additionally, we design a Dynamic Margin Triplet (DMT) loss, where the margin is adaptively adjusted using a},
+}
+
+@misc{mang_ye_b9956b45f83eb1f9,
+  title = {Spectral Resilience: Defending Against Modality Inconsistencies in Visible-Infrared Person Re-Identification},
+  author = {Mang Ye and Ziqiang Lin and Qiaoqiao Xia and Dingwen Wang and Yujin Zheng and Qinglin Zhang},
+  year = {2026},
+  doi = {10.1109/TMM.2026.3710108},
+  url = {https://doi.org/10.1109/TMM.2026.3710108},
+  howpublished = {IEEE Trans. Multim.},
+  annotation = {中文辅助译名：光谱韧性：防御可见光-红外人员再识别中的模态不一致性},
+  abstract = {Visible-infrared person re-identification (VI-ReID) aims to match the same identity across heterogeneous modalities, which is particularly challenging due to substantial intra-modal variations and distribution discrepancies between visible and infrared imaging. Existing methods often focus on spatial information while overlooking spectral distribution differences and semantic misalignment across modalities. To address these limitations, we propose the Multi-Modal Spectrum Resilience Network (MMSRNet), which introduces two key modules: Spectral Disturbance and Defense (SDD) and Disentanglement and Semantic Alignment (DSA). SDD mitigates cross-modal spectral distribution gaps by generating aliasing noise in the frequency domain and suppressing it with adaptive filters, enabling the extraction of robust and invariant features. DSA further improves cross-modal coherence by decomposing features into multi-scale frequency components and aligning them semantically via learnable prototypes. Extensive experiments on the SYSU-MM01 and RegDB benchmarks demonstrate that MMSRNet achieves new state-of-the-art performance, with Rank-1 accuracy of 77.3% on SYSU-MM01 and 91.7% on RegDB, and mAP of 78.6% on SYSU-MM01 and 91.8% on RegDB. These results highlight the effectiveness of explicitly addressing spectral distribution disparities and semantic misalignment in VI-ReID.},
+}
+
+@misc{mang_ye_55fe68a185bfb295,
+  title = {Camera-Incremental Person Re-Identification Via Geometric Representation Evolution},
+  author = {Mang Ye and Shipeng Zhang and Wuxuan Shi and Zhijie Lu and Xingyu Gao and Li He},
+  year = {2026},
+  doi = {10.1109/tpami.2026.3742620},
+  url = {https://doi.org/10.1109/tpami.2026.3742620},
+  howpublished = {IEEE Transactions on Pattern Analysis and Machine Intelligence},
+  annotation = {中文辅助译名：基于几何表示演化的摄像头增量式行人重识别},
+  abstract = {Person re-identification (ReID) is a core technology in large-scale intelligent surveillance systems. In practical deployments, surveillance networks evolve continuously as new cameras are incrementally integrated. As the network expands, the system not only encounters new identities but also captures previously known identities from novel camera views. However, existing LReID studies typically assume disjoint identity spaces across stages, failing to model the cumulative evolution of features induced by such expansion. To bridge this gap, we introduce Camera-Incremental Person Re-Identification (CIReID), a challenging setting that requires continuously updating representations from newly added cameras without access to historical raw data. Unlike traditional closed-set forgetting, the primary challenge in CI-ReID lies in feature space distortion and representation fragmentation across domain shifts. To address this, we propose Camera-Incremental Geometric Representation Evolution (CIGRE). First, we introduce a Dynamic Geometric Alignment (DGA) mechanism, which flexibly expands an Equiangular Tight Frame (ETF) classifier to provide a stable and scalable discriminative geometric skeleton for the evergrowing identity set. Building upon this stable structure, we propose a Cross-Camera Identity Consolidation (CCIC) strategy. By maintaining momentum-updated global prototypes, CCIC progressively aggregates the fragmented identity features revealed under novel views. Furthermore, we},
 }
 
 @misc{mang_ye_f43291824946,
@@ -147,6 +180,17 @@
   abstract = {Text-Attributed Graphs (TAGs) are graphs where both nodes and edges are associated with text attributes. To leverage their semantic richness, recent efforts have integrated large language models (LLMs) with graph neural networks, leading to the development of GraphLLMs. However, many real-world datasets remain inaccessible, and processing text-attributed graphs while ensuring privacy and efficiency remains a challenge. To address this, we place TAGs within a federated environment, referred to as TAG-FGL. Despite its potential, TAG-FGL remains largely underexplored in the face of adversarial threats. In this work, we introduce GTAE, a novel attack framework that cascades influence-guided topological perturbations and embedding-level text refinements to generate transferable, modality-agnostic adversarial inputs. To defend against these threats, we propose STRUM, a defense strategy that combines local adversarial training with robustness-aware aggregation, enhancing resilience at both the node and system levels. Extensive experiments on five real-world datasets with diverse model backbones demonstrate that GTAE significantly degrades model performance, while STRUM consistently improves robustness.},
 }
 
+@misc{mang_ye_2b6c8bd8f5cb0e7f,
+  title = {Vision-Grounded Semantic Learning and Alignment for Scalable Multilingual Text-Based Person Retrieval},
+  author = {Xinyu Zhou and Fan Li and Shasha Chen and Min Cao and Ahtamjan Ahmat and Qiaoming Zhu and Mang Ye},
+  year = {2026},
+  doi = {10.1145/3767308.3836472},
+  url = {https://doi.org/10.1145/3767308.3836472},
+  howpublished = {ACM International Conference on Multimedia (ACM MM)},
+  annotation = {中文辅助译名：面向可扩展多语言文本的视觉语义学习与对齐的行人检索},
+  abstract = {Multilingual Text-Based Person Retrieval (TBPR) aims to retrieve individuals with texts in multiple languages. Despite its practical importance, it has been overlooked by existing research, which mainly focuses on English-only retrieval. The only prior attempt at multilingual TBPR suffers from (1) the absence of a large-scale, multilingual pretraining dataset and (2) a suboptimal model architecture for multilingual text encoding and cross-modal alignment, which employs a shared encoder that overlooks linguistic heterogeneity and relies on English as a pivot for cross-modal alignment, introducing English-centric bias. For this, we contribute MultiPedes, the first large-scale, pedestrian-centric multilingual pretraining dataset. It contains 10 million image–text pairs across four languages, constructed by a multilingual quality-aware data construction pipeline. We also propose ViSeLA (Vision-grounded Semantic Learning and Alignment), a novel framework featuring: (1) a semantic-aware multilingual learning module that extends the mixture-of-experts architecture by routing language-invariant semantics to specialized experts for improved multilingual feature learning; and (2) a vision-grounded cross-modal alignment module that employs a semantic probe to capture fine-grained semantics across modalities, enabling direct cross-modal alignment without relying on a pivot language. Extensive experiments on both multilingual and English-only TBPR datasets demonstrate the effectiveness of},
+}
+
 @misc{mang_ye_c41323c1d93f14ca,
   title = {Blurring Modal Boundaries: A Unified Survey from Single- to Multi-modal Person Re-ldentification},
   author = {Xiao Wang and Bing Wang and Bin Yang and Cuiqun Chen and Xin Xu and Mang Ye},
@@ -155,6 +199,7 @@
   url = {https://doi.org/10.1007/S11263-026-03069-7},
   howpublished = {Int. J. Comput. Vis.},
   annotation = {中文辅助译名：模糊模态边界：从单模态到多模态人员重新识别的统一调查},
+  abstract = {Person re-identification (ReID) serves as a critical component in intelligent surveillance systems, aiming to match identities across disjoint camera networks. While traditional methods primarily rely on single-modal RGB imagery, they are often constrained by environmental challenges such as low illumination and occlusion. To overcome these limitations, the field is rapidly evolving toward cross-modal and multi-modal paradigms. This survey presents a comprehensive overview of this transition, systematically reviewing key cross-modal tasks including visible-infrared (VI-ReID), text-image (TI-ReID), sketch-based (Sketch-ReID), and the emerging Non-Line-of-Sight (NLOS) ReID, which extends perception beyond direct visibility. Furthermore, we examine tri-spectral and multi-modal fusion ReID, discussing how complementary information from diverse sensors enhances robustness. Beyond summarizing datasets, challenges, and methodologies, we propose a Transformer-based baseline framework for visible-infrared ReID, designed to effectively capture modality-invariant features. Finally, based on the current landscape, we outline several promising directions for future research.},
 }
 
 @misc{mang_ye_1d0833bd6bea13fc,
@@ -217,6 +262,7 @@
   url = {https://doi.org/10.1109/tpami.2026.3682079},
   howpublished = {IEEE Transactions on Pattern Analysis and Machine Intelligence},
   annotation = {中文辅助译名：通过几何一致的预训练进行可扩展和可概括的对应修剪},
+  abstract = {Two-view correspondence pruning aims to identify reliable correspondences for camera pose estimation, serving as a fundamental step in many 3D vision tasks. Existing methods rely on geometric consistency to seek true correspondences (inliers) from numerous false correspondences (outliers). In this learning paradigm, outliers severely affect the representation learning of inliers, resulting in models that are neither robust nor generalizable. To address this issue, we propose a geometry-consistent pre-training paradigm that sculpts scalable and generalizable representations free from outlier interference. The paradigm features two appealing properties. 1) Implementation of geometry-consistent pre-training. We introduce masked inlier reconstruction as a pretext task and develop a simple yet effective pre-training framework based on a masked autoencoder. Specifically, due to the irregular and unordered nature of correspondences, which lack explicit positional information, we adopt a dual-branch structure that separately reconstructs the keypoints of two images. This enables indirect reconstruction of 4D correspondences, where keypoints from the paired image provide positional prompts. 2) Unified correspondence encoder. We propose a simple dual-stream encoder with built-in consensus interaction, providing a unified, extensible architecture that enhances representation learning. Extensive experiments demonstrate that our method, GeneralPruner, consistently outperforms state-of-the},
 }
 
 @misc{mang_ye_cbb6c37d9647e0be,
@@ -227,6 +273,7 @@
   url = {https://doi.org/10.1007/978-3-032-37592-6_29},
   howpublished = {ECCV (23)},
   annotation = {中文辅助译名：通过语义一致性学习进行跨物种动物重新识别},
+  abstract = {Generalizable animal Re-Identification (ReID) aims to recognize individual animals across species with diverse morphologies and ecological contexts. Unlike person ReID, where different domains share similar body structures, animal species often exhibit drastically different anatomical structures and visual patterns, making it difficult to establish shared visual correspondences. As a result, representations learned across species tend to form fragmented embedding spaces, which severely limits cross-species generalization. To address this challenge, we propose Semantic Consistency Learning (SCL), a framework designed to learn representations that remain stable across appearance variations while preserving semantic structures shared across species. SCL consists of two complementary components. Foreground-Background Decoupled Spectral Normalization (FDSNorm) stabilizes feature statistics by suppressing environment-induced style variations in a region-aware manner, while Cross-species Neighborhood Modeling (CNM) captures transferable relational structures across species through dynamic feature neighborhoods. Extensive experiments on 11 public animal ReID datasets demonstrate that SCL consistently outperforms state-of-the-art methods under multiple cross-species evaluation protocols and generalizes effectively to previously unseen species and ecological domains. Code is available at https://github.com/Kemalau/ECCV-26-SCL.},
 }
 
 @misc{mang_ye_a136c931136b9be2,
@@ -251,13 +298,24 @@
   abstract = {Unsupervised visible-infrared person reidentification (US-VI-ReID) seeks to learn a cross-modality retrieval model without relying on manual annotations, thereby reducing the high cost associated with labeling. Recent large-scale vision-language pre-training models, such as CLIP, have shown significant potential in enhancing pure-vision-based person re-identification. However, existing CLIP-based US-VI-ReID methods focus on independently learning semantic information within the visible and infrared modalities. These methods overlook the mismatch between the pre-training data of CLIP and the downstream cross-modality data, resulting in substantial cross-modal semantic differences. Such inconsistent semantic information, which exhibits modality discrepancies, cannot ensure the accuracy of cross-modality associations and thus hampers the performance of cross-modality learning. To address these challenges and further explore the generalizable semantic representation across modalities in CLIP, we propose a novel framework named Mining Cross-Modality Implicit Semantic Association (MCSA), which focuses on learning a modality-invariant implicit semantic space to enhance cross-modality associations and feature learning. The proposed method comprises two key modules: Modality-invariant Prompt Learning and GCNs-Driven Collaboration Alignment. Specifically, to enable CLIP to learn modality-invariant semantics, we integrate a random color augmentation branch into the visible stream for jo},
 }
 
+@misc{mang_ye_42693c89b74289d5,
+  title = {Did I Know You? Person De-reidentification from Data-constrained Perspective},
+  author = {Mang Ye and Qianxiang Meng and Min Cao and Li He},
+  year = {2026},
+  doi = {10.1109/tpami.2026.3756945},
+  url = {https://doi.org/10.1109/tpami.2026.3756945},
+  howpublished = {IEEE Transactions on Pattern Analysis and Machine Intelligence},
+  annotation = {中文辅助译名：我认识你吗？从数据受限视角进行的行人去识别},
+  abstract = {Person Re-identification (Re-ID) aims to match individuals across non-overlapping cameras. Its strong retrieval capability raises privacy concerns stemming from potential model misuse and reinforced by data regulations, such as EU GDPR's "the Right to be Forgotten." Accordingly, Person De-reidentification (De-ReID) has been proposed to erase specific identities while maintaining accuracy for remaining ones. However, existing methods rely on unrealistic access to both large-scale unlearning data and homogeneous training set for knowledge retention. In this paper, we revisit De-ReID from a more practical data-constrained perspective, assuming access to only a small-scale unlearning dataset and a heterogeneous proxy dataset. To mitigate data scarcity, we introduce Adaptive Self-Feature Dispersion (ASFD), which enriches diverse variations and compels feature dispersion for same-ID augmented samples with additional penalties to the "hardest-to-forget" pairs. To overcome the domain gap and prevent feature distortion, we propose Unlearning-Guided Proxy Selection (UGPS) and Geometric Consistency Regularization (GCR) to construct a reliable retaining dataset and preserve feature topology. Extensive experiments validate that our method achieves stable target unlearning and robust knowledge retention under this realistic and challenging setting.},
+}
+
 @misc{mang_ye_e9008cc0bb910bf4,
   title = {Generative Retrieval for Unsupervised Text-Based Person Search},
   author = {Mang Ye and Yucheng Ji and Yang Bai and Min Cao and Siyuan Chai and Bo Du and Min Zhang},
   year = {2026},
   doi = {10.48550/ARXIV.2609.12965},
   url = {https://doi.org/10.48550/ARXIV.2609.12965},
-  howpublished = {CoRR},
+  howpublished = {IEEE Trans. Pattern Anal. Mach. Intell.},
   annotation = {中文辅助译名：无监督基于文本的人物搜索的生成检索},
   abstract = {Text-based person search (TBPS) aims to retrieve images of a target person from a large image gallery based on a given natural language description. Most existing methods rely on supervised learning with manually annotated image-text pairs. In this paper, we explore unsupervised TBPS, with only unlabeled images. We propose GTR+, a two-stage generation-then-retrieval framework. In the generation stage, we introduce a tiered description generation framework designed to produce fine-grained and stylistically diverse textual descriptions through a three-tier sequential process. The base tier leverages an automated question-and-answer mechanism to generate basic visual attribute descriptions; the intermediate tier enhances fine-grained detail using an inter-sample contrastive mechanism; the advanced tier further enriches textual diversity via a stylized expansion mechanism. In the retrieval stage, to mitigate the impact of noisy pseudo texts, we develop an adaptive confidence-weighted retrieval learning framework. We model image-text pairs as clean or noisy using a Gaussian Mixture Model, calibrated by real-time image-text similarity and static text generation probability from the prior stage, yielding adaptive sample weights during training. Beyond that, we also contribute LargeFine-Person, a large-scale TBPS dataset with high-quality, fine-grained, and diverse textual annotations, enabling a practical and generalizable TBPS pre-training benchmark under unsupervised setting. Expe},
 }
@@ -310,7 +368,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2606.08687},
   url = {https://doi.org/10.48550/ARXIV.2606.08687},
-  howpublished = {CoRR},
+  howpublished = {International Conference on Machine Learning},
   annotation = {中文辅助译名：依赖于平移的不对称性：联合医疗分割的正交逆低秩适应},
   abstract = {Low-Rank Adaptation (LoRA) enables efficient federated fine-tuning of segmentation foundation models for medical imaging. However, most federated LoRA methods adopt a uniform aggregation rule, which breaks under the encoder-decoder asymmetry in medical segmentation: the encoder is dominated by appearance shifts, while the decoder is dominated by supervision variations. This mismatch entangles shared anatomy with site-specific biases and harms generalization. To address this, we propose Inverse Asymmetric Tuning (IAT). IAT aligns adaptation with heterogeneity sources by personalizing module-specific components in the encoder to absorb appearance shifts and in the decoder to accommodate site-dependent supervision, while retaining a shared pathway for transferable consensus. However, structural separation alone is insufficient under LoRA's bilinear parameterization, where multiplicative coupling can still cause site-specific updates to leak into the shared direction. We therefore introduce a Subspace Orthogonality Regularizer that penalizes shared-local collinearity in the effective update space, mitigating leakage without extra communication. Experiments show consistent improvements over strong federated LoRA and parameter-efficient FL baselines.},
 }
@@ -324,6 +382,17 @@
   howpublished = {IEEE Transactions on Circuits and Systems for Video Technology},
   annotation = {中文辅助译名：用于换衣服的人重新识别的因果服装不变特征学习},
   abstract = {In cloth-changing person re-identification (CC-ReID), it is critical to learn clothes-invariant feature, which can provide discriminative ID features that remain robust against clothing changes. However, a spurious correlation currently limits existing ReID methods from effectively extracting these clothing-invariant features. This spurious correlation arises from clothing ownership: clothing is rarely shared across different identities, so models tend to memorize clothing cues for identity recognition, and this strategy generalizes poorly to unseen clothing. In this paper, we propose Causal Clothes-Invariant Learning (CCIL), which explicitly shifts CC-ReID from likelihood learningP(Y |X)to causal intervention learningP(Y |do(X)) to block the clothing shortcut. CCIL realizes this intervention through three modules: a Confounder Dictionary, an Intervention Module, and Disentangle Regularization. The causality-based modeling makes the entire model naturally clothes-invariant, effectively preventing the capture of spurious correlations in feature learning. Extensive experiments validate the effectiveness of CCIL. On PRCC and DeepChange datasets, CCIL achieves Rank-1 accuracies of 66.4% and 59.2%, outperforming state-of-the-art methods by 1.4 and 4.1 percentage points, respectively.},
+}
+
+@misc{mang_ye_7be16c4ae212698a,
+  title = {Micro Motion Aware for Deception Detection},
+  author = {Dongliang Zhu and Chi Zhang and Ruimin Hu and Mei Wang and Liang Liao and Mang Ye},
+  year = {2026},
+  doi = {10.1109/tifs.2026.3746871},
+  url = {https://doi.org/10.1109/tifs.2026.3746871},
+  howpublished = {IEEE Transactions on Information Forensics and Security},
+  annotation = {中文辅助译名：用于欺骗检测的微动作感知},
+  abstract = {Automated deception detection is important for information integrity and public safety, yet remains challenging because deception-related facial cues are often subtle and difficult to discern. Existing methods remain limited in effectively capturing and modeling these fine-grained facial micro-motion cues. To address this limitation, we propose a Micro-Motion-Aware Automated Deception Detection framework (MMA-ADD), a unified framework that jointly accounts for three key characteristics of deception-related facial micro-motions: localized subtle variations, heterogeneous spatial extents and temporal durations, and structured interactions among facial action units (AUs). First, a Spatio-Temporal Multiscale Embedding (S-TME) employs multiscale 3D convolutions to capture facial micro-motions across heterogeneous spatial extents and temporal durations, establishing a unified representation space for subsequent modeling. Second, a lightweight Micro-Motion Localization Guidance Module (MLGM) accumulates inter-frame differences to guide backbone attention toward facial regions exhibiting subtle motion variations, without introducing an independent motion stream. Third, an Intra-Inter AU Interaction (IIAI) module models both temporal dynamics within individual AU regions and coordinated interactions across different AUs, yielding structured AU-level representations that complement the holistic backbone features. Experimental results on three public datasets, namely DOLOS, Bag-of-Lies,},
 }
 
 @misc{mang_ye_76af2d361d5823c1,
@@ -345,6 +414,28 @@
   url = {https://doi.org/10.1007/978-3-032-37035-8_32},
   howpublished = {ECCV (9)},
   annotation = {中文辅助译名：用于通用人员重新识别的可靠性感知 3D 几何注入},
+  abstract = {Universal person re-identification (ReID) aims to retrieve pedestrian identities across diverse real-world scenarios, including severe occlusions, clothing changes, and cross-modality shifts, within a unified model. However, existing 2D representations fundamentally struggle with spatial ambiguities due to a lack of depth and topological awareness, while naively introducing monocular 3D priors often causes severe negative transfer due to geometric estimation noise under extreme visual degradation. To safely harness the clothing-invariant and canonical structural properties of 3D geometry, we propose UniGeo, a Universal Monocular 3D-Enhanced ReID framework driven by a Consistency-Aware Reliability Gate and Dual-Stream Residual Fusion. Specifically, the processing of 3D information is strategically decoupled into geometric extraction and dynamic utilization. To provide pure structural compensation, we project monocular 3D parameters into kinematic joint representations, explicitly capturing instance-level geometric topology to resolve appearance-based ambiguities. To robustly incorporate these cues without perturbing the reliable 2D feature space, we isolate the 3D prior as a late-stage structural residual; modulated by the consistency-aware gate, this mechanism adaptively filters geometric noise and enables controlled fallback to the pure 2D baseline. Extensive experiments show that our method improves challenging, structure-sensitive scenarios while preserving competitive per},
+}
+
+@misc{mang_ye_eeb0429527638c44,
+  title = {Decoupled Low-Rank Adaptation for Robust Federated Fine-Tuning},
+  author = {Xiuwen Fang and Xuliang Yang and Mang Ye},
+  year = {2026},
+  url = {https://proceedings.mlr.press/v306/fang26v.html},
+  howpublished = {International Conference on Machine Learning},
+  annotation = {中文辅助译名：用于稳健联邦微调的解耦低秩适配},
+  abstract = {Federated Learning (FL) enables collaborative training across distributed clients while preserving data privacy. However, fine-tuning large-scale pre-trained models in FL is hindered by resource constraints and communication costs. Although introducing parameter-efficient fine-tuning strategies such as Low-Rank Adaptation (LoRA) effectively reduces trainable parameters, this low-rank constraint exacerbates noise sensitivity, leading to overfitting and aggregation bias. Existing robust federated fine-tuning methods rely on additional proxy data and treat low-rank adapters as generic weight vectors. In this paper, we investigate the structural properties of LoRA and reveal a robustness asymmetry. The down-projection matrix $A$ extracts stable general features, whereas the up-projection matrix $B$ is highly susceptible to fitting noise patterns. Based on this finding, we propose Federated Decoupled Robust LoRA (FedDR-LoRA), which employs a dual-branch mechanism to decouple robust feature learning from noise modeling and mitigates noise interference through noisy branch negative learning. During federated aggregation, we establish global consensus through aggregating $B$ while preserving local feature alignment in $A$. Extensive experiments demonstrate that FedDR-LoRA outperforms existing state-of-the-art methods across various noisy federated scenarios. Our code is available at: https://github.com/FangXiuwen/FedDR-LoRA.},
+}
+
+@misc{mang_ye_ad84f34ae154c4b5,
+  title = {Latent Modality Recovery and Topological Consistency for Robust Missing-Modality Person Re-identification},
+  author = {Tingfeng Wang and Bin Yang and Yang Bai and Shuai You and Mang Ye and Kehua Su},
+  year = {2026},
+  doi = {10.1145/3767308.3835293},
+  url = {https://doi.org/10.1145/3767308.3835293},
+  howpublished = {ACM International Conference on Multimedia (ACM MM)},
+  annotation = {中文辅助译名：用于稳健缺失模态行人重识别的潜在模态恢复与拓扑一致性},
+  abstract = {Person re-identification (ReID) has evolved toward unified multimodal retrieval, learning a shared embedding space for flexible retrieval under arbitrary modality combinations. However, existing unified multimodal ReID methods assume modality completeness during training. In practice, sensor failures, communication interruptions, or constrained acquisition conditions often lead to identity-level missing-modality in training data, where some identities fail to be captured in certain modalities, preventing complete cross-modal supervision. Such missing-modality training data introduce two key challenges: I) insufficient cross-modal correspondences weaken alignment supervision, leading to unstable semantic representations and multi-modal alignment drift; II) identity-level missing-modality makes discriminative identity relations across modality latent spaces limited and inconsistent, reducing per-modality discriminability and causing identity discriminability relation disorder. To address these issues, we propose RobReID, a robust unified multimodal person re-identification framework for training-time missing-modality scenarios. Specifically, we design a Modality-Aware Feature Imputation method that leverages the observed source modality to infer missing-modality features and restore cross-modal supervision. Furthermore, we introduce a Topology-Guided Consistency Alignment strategy that builds a stable topology and preserves identity neighborhood structures across modalities, en},
 }
 
 @misc{mang_ye_c1a5087fb79c,
@@ -364,7 +455,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2602.18752},
   url = {https://doi.org/10.48550/ARXIV.2602.18752},
-  howpublished = {CoRR},
+  howpublished = {ICLR},
   annotation = {中文辅助译名：优化多模态大型模型中的 ID 一致性：通过对齐、纠缠和解缠进行面部恢复},
   abstract = {Multimodal editing large models have demonstrated powerful editing capabilities across diverse tasks. However, a persistent and long-standing limitation is the decline in facial identity (ID) consistency during realistic portrait editing. Due to the human eye's high sensitivity to facial features, such inconsistency significantly hinders the practical deployment of these models. Current facial ID preservation methods struggle to achieve consistent restoration of both facial identity and edited element IP due to Cross-source Distribution Bias and Cross-source Feature Contamination. To address these issues, we propose EditedID, an Alignment-Disentanglement-Entanglement framework for robust identity-specific facial restoration. By systematically analyzing diffusion trajectories, sampler behaviors, and attention properties, we introduce three key components: 1) Adaptive mixing strategy that aligns cross-source latent representations throughout the diffusion process. 2) Hybrid solver that disentangles source-specific identity attributes and details. 3) Attentional gating mechanism that selectively entangles visual elements. Extensive experiments show that EditedID achieves state-of-the-art performance in preserving original facial ID and edited element IP consistency. As a training-free and plug-and-play solution, it establishes a new benchmark for practical and reliable single/multi-person facial identity restoration in open-world settings, paving the way for the deployment of mu},
 }
@@ -387,6 +478,17 @@
   url = {https://doi.org/10.1007/978-3-032-37447-9_28},
   howpublished = {ECCV (38)},
   annotation = {中文辅助译名：CGCC：迈向可推广的换衣者重新识别},
+}
+
+@misc{mang_ye_4fa6d2fba4ed2fbf,
+  title = {ChemArgus: Automated Scientific Diagnostics for Lab-Grade Multimodal Chemistry Reasoning: A Frontier Benchmark},
+  author = {Zhihao Yu and Yichen Fan and Zihan Tan and Yao Jiang and Mang Ye and Qijun Wang and Zui Chen and Guancheng Wan and Hanyao Guo and Qianyi Zhu and Guojun Zhu and Jiande Chen and Yinan Shen and Yichun Wang and Wenzhe Gao and Jia Jiang and Xiaorui Pan and Pinhan Wang and Erhao Chen and Yetian Zhu and Leixin Sun and Chuhang Pei and Yang Liu and Mo Cui},
+  year = {2026},
+  doi = {10.48550/ARXIV.2610.20012},
+  url = {https://doi.org/10.48550/ARXIV.2610.20012},
+  howpublished = {CoRR},
+  annotation = {中文辅助译名：ChemArgus：用于实验室级多模态化学推理的自动化科学诊断：前沿基准},
+  abstract = {Chemistry evaluation has moved past multiple-choice probes toward open-ended expert problems, yet the benchmarks that define the current frontier still score answer endpoints alone. Such scoring conflates memorized facts with stepwise derivation, treats visual and textual inputs as interchangeable, and confounds long-horizon planning with stepwise execution. These blind spots prevent any diagnosis of where the reasoning chain breaks in a model. We present ChemArgus, a competition-level chemistry benchmark drawn from chemistry competition material, textbooks, and research papers, whose scoring replaces the answer endpoint with three measurement properties. Fine-grained scoring grades every subquestion point by point with partial credit, so a score lands at the level of the step rather than the outcome. Multimodal capability is priced on every problem containing a real image, paired with a controlled text description, so visual understanding is measured against text on identical tasks. Diagnostic attribution reads paired metrics that share one scoring unit and differ only in context construction, so a gap between two scores isolates a single cause, namely integration, propagation, or local reasoning. GPT-5.6-Sol scores 23.2% on unassisted whole-problem solving against 28.8% and 30.4% under the two sequential metrics, a gap measuring the integration burden. Through rubric partial credit and these cause-isolating score gaps, ChemArgus shows not only whether a model answers chemis},
 }
 
 @misc{mang_ye_572f5ce312080232,
@@ -422,6 +524,17 @@
   abstract = {Multimodal Large Language Models (MLLMs) have shown remarkable progress in visual reasoning and understanding tasks but still struggle to capture the complexity and subjectivity of human emotions. Existing approaches based on supervised fine-tuning often suffer from limited generalization and poor interpretability, while reinforcement learning methods such as Group Relative Policy Optimization fail to align with the intrinsic characteristics of emotional cognition. To address these challenges, we propose Reflective Reinforcement Learning for Emotional Reasoning (EMO-R3), a framework designed to enhance the emotional reasoning ability of MLLMs. Specifically, we introduce Structured Emotional Thinking to guide the model to perform step-by-step emotional reasoning in a structured and interpretable manner, and design a Reflective Emotional Reward that enables the model to re-evaluate its reasoning based on visual-text consistency and emotional coherence. Extensive experiments demonstrate that EMO-R3 significantly improves both the interpretability and emotional intelligence of MLLMs, achieving superior performance across multiple visual emotional understanding benchmarks.},
 }
 
+@misc{mang_ye_6141b162dcbc517b,
+  title = {EmoICL: Enhancing Visual Emotion Recognition With Emotion-Aware In-Context Learning},
+  author = {Xiyang Li and Qu Yang and Yuwendong Yin and Li He and Mang Ye},
+  year = {2026},
+  doi = {10.1109/tip.2026.3740270},
+  url = {https://doi.org/10.1109/tip.2026.3740270},
+  howpublished = {IEEE Transactions on Image Processing},
+  annotation = {中文辅助译名：EmoICL：通过情感感知的上下文学习增强视觉情感识别},
+  abstract = {Visual emotion recognition aims to infer human emotional states from visual cues. Adapting pretrained Vision-Language Models (VLMs) to this task remains challenging. In-Context Learning (ICL) enables a frozen model to condition its predictions on a few labeled demonstrations without task-specific fine-tuning. Here, demonstrations are retrieved from an existing labeled support pool; the small prompt size does not imply a small total annotation budget. Despite this potential, how to effectively leverage ICL for visual emotion recognition remains underexplored. In this paper, we propose EmoICL, a hybrid retrieval framework that leverages VLMs to enhance emotion recognition. To this end, we first introduce Emotion-Aware Dual Retrieval (EDR), which generates emotion-sensitive descriptions using guided prompts and refines retrieved samples based on visual similarity and cross-modal relevance. Then, we design Category-Aware Diversity Optimization (CDO), which combines category-aware filtering with Maximum Marginal Relevance to reduce label-level interference and improve visual diversity. Experiments on three benchmark datasets show that EmoICL achieves the best average performance across different VLM backbones, with a mean absolute gain of approximately 1.96 percentage points over the strongest baseline by average accuracy for each backbone. Code is available at: https://github.com/Atlantic4Li/EmoICL.},
+}
+
 @misc{mang_ye_bac32224c852d8b2,
   title = {FedFST: Mitigating Spectral Catastrophic Forgetting in Federated Graph Continual Learning},
   author = {Hanyao Guo and Zihan Tan and Wenke Huang and Bin Yang and Mang Ye},
@@ -441,6 +554,16 @@
   url = {https://doi.org/10.1007/978-3-032-37464-6_34},
   howpublished = {ECCV (35)},
   annotation = {中文辅助译名：FedMental：用于多态多模式精神病学的拓扑感知联合原型学习},
+}
+
+@misc{mang_ye_40ad66352ea5e488,
+  title = {FedPissa: Towards Federated Personalized Adaptation of Foundation Models via LoRA Subspace Mapping},
+  author = {Wenwen He and Wenke Huang and Yi Liu and Jian Liang and Xirui Li and Guansong Pang and Mang Ye},
+  year = {2026},
+  url = {https://proceedings.mlr.press/v306/he26p.html},
+  howpublished = {International Conference on Machine Learning},
+  annotation = {中文辅助译名：FedPissa：通过 LoRA 子空间映射实现基础模型的联邦个性化适应},
+  abstract = {LoRA efficiently adapts large pre-trained models via low-rank updates, making it a strong parameter-efficient fine-tuning (PEFT) method. When integrated with Federated Learning (FL), it enables collaborative fine-tuning across distributed clients, leveraging rich downstream data without exposing private information. However, this strategy is hindered by data heterogeneity and limits personalization performance. To address this, personalized FedLoRA approaches have been proposed and employ a dual-LoRA architecture, e.g., one branch for global knowledge and another for client-specific adaptation. Nevertheless, this dual-LoRA design introduces additional computational overhead and structural redundancy. To address this limitation, we propose FedPissa, the first framework that rethinks single-LoRA via selective aggregation and subspace decorrelation. We selectively aggregate LoRA components based on their aggregation dynamics, and further apply a decorrelated subspace projection to mitigate heterogeneous update conflicts, reducing cross-client interference and improving personalized adaptation. Experiments on texual and visual scenario show that FedPissa not only achieves up to 35% lower communication and computation cost, but also improves superior compared to counterparts.},
 }
 
 @misc{mang_ye_6d40bc004d4da586,
@@ -518,6 +641,28 @@
   abstract = {One-shot Text-to-Image Person Re-Identification (One-shot TIReID) aims to construct a TIReID model using only a single labeled image-text pair per identity, along with a large pool of unlabeled person images. While supervised learning in text-to-image person re-identification has demonstrated high effectiveness, the requirement for extensive annotated data, both in terms of identities and corresponding textual descriptions, makes it impractical for large-scale camera networks. One-shot TIReID presents a promising approach to reduce the annotation burden. The primary challenge in one-shot TIReID lies in establishing consistent visual-textual correspondences across diverse viewing conditions, particularly in the absence of cross-view paired data. To address this challenge, we propose a novel progressive discrepancy learning framework, termed P-CLIP, which aims to establish a shared embedding space that is robust to view-specific biases. To achieve this goal, we dynamically construct multi-view image-text pairs based on a single labeled pair and simultaneously project the multi-view data into a unified embedding space. Specifically, we propose a Progressive Multi-View Generation method (MVG) to generate multiple noisy views from a single labeled instance for training. To mitigate cross-view ambiguities, we introduce a Cross-View Discrepancy Learning module (CDL) that leverages the discrepancies among different views to guide the learning of cross-view visual-textual corresponden},
 }
 
+@misc{mang_ye_48f38dead448c1f6,
+  title = {PASTE-D2Net: Prior-Aware Spatio-Temporal Evolutionary Distillation Dual-Stream Network for Medical Single-Domain Generalization},
+  author = {Chaoxin Zheng and Bin Yang and Mang Ye and Qingxiong Tan},
+  year = {2026},
+  doi = {10.1145/3767308.3836044},
+  url = {https://doi.org/10.1145/3767308.3836044},
+  howpublished = {ACM International Conference on Multimedia (ACM MM)},
+  annotation = {中文辅助译名：PASTE-D2Net：用于医疗单域泛化的先验感知时空进化蒸馏双流网络},
+  abstract = {Due to the scarcity of annotated data and strict privacy regulations in cross-center deployment, single-domain generalization (SDG) has become imperative for high-precision medical image analysis under resource constraints. Most existing methods rely heavily on static isolated 2D image textures for feature extractions. However, these methods often fail to break the accuracy ceiling as they ignore longitudinal context and inherent structural correlations, causing early perception bottleneck and weak structural robustness. To address these issues, we propose a novel Prior-Aware Spatio-Temporal Evolutionary Distillation Dual-Stream Network (PASTE-D2Net) for accurate medical single-domain generalization, while providing meaningful interpretation on the results. In particular, a new spatio-temporal evolutionary distillation strategy is designed to capture the longitudinal and cross-sectional patterns of diseases, endowing PASTE-D2Net with dynamic evolutionary inference to effectively enhance the prominence of early lesions. Furthermore, a novel structure-texture dual-stream integration mechanism is introduced to compensate for the impacts of missing modalities, promoting the capacity of PASTE-D2Net in anchoring on anatomical structure to enhance its robustness towards complex clinical scenarios. Extensive experimental results on multiple datasets indicate that PASTE-D2Net outperforms the state-of-the-art methods and provides meaningful interpretations, offering a new data-efficien},
+}
+
+@misc{mang_ye_22e08a1ccfcc0a8e,
+  title = {Pose-Star++: Semantic–Visual Understanding for Fine-Grained Fashion Image Editing},
+  author = {Yuran Dong and Bo Du and Mang Ye},
+  year = {2026},
+  doi = {10.1109/tpami.2026.3728835},
+  url = {https://doi.org/10.1109/tpami.2026.3728835},
+  howpublished = {IEEE Transactions on Pattern Analysis and Machine Intelligence},
+  annotation = {中文辅助译名：Pose-Star：用于精细时尚图像编辑的语义–视觉理解},
+  abstract = {Fashion image editing demands high-dimensional, fine-grained control to follow personalized, unpredictable natural-language instructions. Yet current methods are limited by a fundamental trade-off: fashion-specific approaches offer structural accuracy but lack semantic flexibility, while general text-driven editors are semantically flexible but structurally inaccurate. To bridge this gap, we propose Pose-Star++, a training-free, plug-and-play framework that introduces two core innovations: an LVLM-based Understanding Module that shifts from word- to sentence-level semantic-visual comprehension, eliminating cumbersome instruction pre-parsing and enabling robust understanding of complex natural language; a Bidirectional Calibration Module that co-optimizes semantic and structural constraints through forward pose-guided and backward attention-guided refinement, achieving precise, whole-body-reachable region calibration even under challenging in-the-wild poses. We further contribute the first real-world-oriented fashion-editing benchmark with diverse data, instructions, and tasks, exposing long-overlooked practical challenges. Extensive experiments demonstrate that Pose-Star++ significantly outperforms existing methods in semantic alignment, pose robustness, and in-the-wild generalization across complex scenarios, advancing toward practical, user-guided fashion creation.},
+}
+
 @misc{mang_ye_df2c6615096c9751,
   title = {PRISM: Self-Pruning Intrinsic Selection Method for Training-Free Multimodal Data Selection},
   author = {Jinhe Bi and Aniri and Zengjie Jin and Yifan Wang and Danqi Yan and Wenke Huang and Xiaowen Ma and Sikuan Yan and Artur Hecker and Mang Ye and Xun Xiao and Hinrich Schütze and Volker Tresp and Yunpu Ma},
@@ -533,7 +678,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2601.12936},
   url = {https://doi.org/10.48550/ARXIV.2601.12936},
-  howpublished = {CoRR},
+  howpublished = {ECCV (25)},
   annotation = {中文辅助译名：QASA：用于无监督以对象为中心的学习的质量引导 K 自适应时隙注意},
   abstract = {Slot Attention, an approach that binds different objects in a scene to a set of "slots", has become a leading method in unsupervised object-centric learning. Most methods assume a fixed slot count K, and to better accommodate the dynamic nature of object cardinality, a few works have explored K-adaptive variants. However, existing K-adaptive methods still suffer from two limitations. First, they do not explicitly constrain slot-binding quality, so low-quality slots lead to ambiguous feature attribution. Second, adding a slot-count penalty to the reconstruction objective creates conflicting optimization goals between reducing the number of active slots and maintaining reconstruction fidelity. As a result, they still lag significantly behind strong K-fixed baselines. To address these challenges, we propose Quality-Guided K-Adaptive Slot Attention (QASA). First, we decouple slot selection from reconstruction, eliminating the mutual constraints between the two objectives. Then, we propose an unsupervised Slot-Quality metric to assess per-slot quality, providing a principled signal for fine-grained slot--object binding. Based on this metric, we design a Quality-Guided Slot Selection scheme that dynamically selects a subset of high-quality slots and feeds them into our newly designed gated decoder for reconstruction during training. At inference, token-wise competition on slot attention yields a K-adaptive outcome. Experiments show that QASA substantially outperforms existing K-ada},
 }
@@ -578,6 +723,17 @@
   howpublished = {IEEE Trans. Pattern Anal. Mach. Intell.},
   annotation = {中文辅助译名：SLeak：针对分裂学习的多目标隐私窃取攻击},
   abstract = {Split Learning (SL) is a distributed learning framework that has gained popularity for its privacy-preserving nature and low computational demands. However, recent studies have the potential that a server adversary to carry out inference attacks, compromising the privacy of victim clients. Nevertheless, upon re-evaluating prior studies, we found that existing methods rely on overly strong assumptions to enhance their performance, resulting in a significant decline in effectiveness under more realistic scenarios. In this work, we provide new insights into the inherent vulnerabilities of SL. Specifically, we discover that both the smashed data and the server model contain the client's representation preference, which the server adversary can exploit to build a substitute client that approximates the target client's unique feature extraction behavior. With a well-trained substitute client, the server can perfectly steal the target client's functionality, training data, and labels. Building on this observation, we introduce Split Leakage (SLeak), a new threat that targets multiple privacy stealing objectives against SL. Notably, SLeak does not depend on strong privacy priors and only requires partial same-domain auxiliary public data to conduct the attacks. Experimental results on diverse datasets and target models show that SLeak surpasses the state-of-the-art method across multiple metrics. Moreover, ablation studies further confirm its robustness and applicability under variou},
+}
+
+@misc{mang_ye_b4881c6d93768284,
+  title = {SSNet: Spectral Supplementation Network for Multispectral Pedestrian Detection},
+  author = {Xin Xu and Qian Bie and Xiao Wang and Bin Yang and Zheng Wang and Mang Ye and Chia‐Wen Lin},
+  year = {2026},
+  doi = {10.1109/tifs.2026.3750747},
+  url = {https://doi.org/10.1109/tifs.2026.3750747},
+  howpublished = {IEEE Transactions on Information Forensics and Security},
+  annotation = {中文辅助译名：SSNet：用于多光谱行人检测的光谱补充网络},
+  abstract = {Multispectral pedestrian detection has garnered significant attention due to its capability to amalgamate complementary information from aligned pairs of color and thermal images. Existing methods are effective in situations when both images are present simultaneously. However, the absence of color or thermal image is a common dilemma in the real world caused by equipment and imaging conditions. This leads to a drastic performance degradation of existing multispectral pedestrian detection methods, making it difficult to meet the demands of practical applications. To overcome this limitation, we propose a Spectral Supplementation Network (SSNet). First, we design an Abnormal-Normal Simulating (ANS) strategy. The ANS generates corrupted and absent abnormal data by introducing variable-size and variable-intensity noises to the available modal data. Second, we construct a Mono-Multi Spectral Supplement Mechanism (MSM). The MSM utilizes the accessible information to enhance feature representation by supplementing the absent feature maps with complementary pedestrian-related information, effectively transforming them into useful data for available modality. Finally, we introduce a Mono–Multi Spectral Supplementation Loss (MS Loss) to guide the MSM, enforcing the features generated by it to align with real features in terms of numerical values, textures, and global semantic pedestrian distributions. The experimental data demonstrate that SSNet enhances detection performance. When em},
 }
 
 @misc{mang_ye_8a07fed2aa5c8be7,
@@ -966,7 +1122,7 @@
   year = {2025},
   doi = {10.48550/arxiv.2505.23024},
   url = {http://arxiv.org/abs/2505.23024},
-  howpublished = {arXiv (Cornell University)},
+  howpublished = {IJCAI},
   annotation = {中文辅助译名：视觉语言模型联合提示学习的实证研究},
   abstract = {The Vision Language Model (VLM) excels in aligning vision and language representations, and prompt learning has emerged as a key technique for adapting such models to downstream tasks. However, the application of prompt learning with VLM in federated learning (FL) scenarios remains underexplored. This paper systematically investigates the behavioral differences between language prompt learning (LPT) and vision prompt learning (VPT) under data heterogeneity challenges, including label skew and domain shift. We conduct extensive experiments to evaluate the impact of various FL and prompt configurations, such as client scale, aggregation strategies, and prompt length, to assess the robustness of Federated Prompt Learning (FPL). Furthermore, we explore strategies for enhancing prompt learning in complex scenarios where label skew and domain shift coexist, including leveraging both prompt types when computational resources allow. Our findings offer practical insights into optimizing prompt learning in federated settings, contributing to the broader deployment of VLMs in privacy-preserving environments.},
 }
@@ -1474,7 +1630,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2507.02409},
   url = {https://doi.org/10.48550/ARXIV.2507.02409},
-  howpublished = {CoRR},
+  howpublished = {ICML},
   annotation = {中文辅助译名：S2FGL：空间谱联合图学习},
   abstract = {Federated Graph Learning (FGL) combines the privacy-preserving capabilities of federated learning (FL) with the strong graph modeling capability of Graph Neural Networks (GNNs). Current research addresses subgraph-FL from the structural perspective, neglecting the propagation of graph signals on spatial and spectral domains of the structure. From a spatial perspective, subgraph-FL introduces edge disconnections between clients, leading to disruptions in label signals and a degradation in the semantic knowledge of the global GNN. From a spectral perspective, spectral heterogeneity causes inconsistencies in signal frequencies across subgraphs, which makes local GNNs overfit the local signal propagation schemes. As a result, spectral client drift occurs, undermining global generalizability. To tackle the challenges, we propose a global knowledge repository to mitigate the challenge of poor semantic knowledge caused by label signal disruption. Furthermore, we design a frequency alignment to address spectral client drift. The combination of Spatial and Spectral strategies forms our framework S2FGL. Extensive experiments on multiple datasets demonstrate the superiority of S2FGL. The code is available at https://github.com/Wonder7racer/S2FGL.git.},
 }
@@ -1485,7 +1641,7 @@
   year = {2025},
   doi = {10.48550/arxiv.2511.12982},
   url = {http://arxiv.org/abs/2511.12982},
-  howpublished = {arXiv (Cornell University)},
+  howpublished = {CVPR},
   annotation = {中文辅助译名：SafeGRPO：通过规则管理策略优化进行自我奖励多模态安全调整},
   abstract = {Multimodal large language models (MLLMs) have demonstrated impressive reasoning and instruction-following capabilities, yet their expanded modality space introduces new compositional safety risks that emerge from complex text-image interactions. Such cross-modal couplings can produce unsafe semantics even when individual inputs are benign, exposing the fragile safety awareness of current MLLMs. While recent works enhance safety by guiding models to reason about potential risks, unregulated reasoning traces may compromise alignment; although Group Relative Policy Optimization (GRPO) offers self-rewarded refinement without human supervision, it lacks verifiable signals for reasoning safety. To address this, we propose SafeGRPO a self-rewarded multimodal safety alignment framework that integrates rule-governed reward construction into GRPO, enabling interpretable and verifiable optimization of reasoning safety. Built upon the constructed SafeTag-VL-3K dataset with explicit visual, textual, and combined safety tags, SafeGRPO performs step-guided safety thinking to enforce structured reasoning and behavior alignment, substantially improving multimodal safety awareness, compositional robustness, and reasoning stability across diverse benchmarks without sacrificing general capabilities.},
 }

@@ -6,6 +6,7 @@
   url = {https://doi.org/10.48550/ARXIV.2610.12060},
   howpublished = {CoRR},
   annotation = {中文辅助译名：回顾过去，思考未来：高效多模态推理所需的视觉记忆},
+  abstract = {Processing long visual token sequences from high-resolution images makes multi-step reasoning computationally expensive for multimodal Large Language Models (MLLMs). Existing one-shot pruning and aggregation methods compress visual tokens into a fixed context before decoding. However, visual evidence needs can shift as reasoning unfolds, making it difficult for a fixed compressed context to retain all the details needed across stages. To address this challenge, we propose ViMoD, a lightweight framework that maintains a compact visual context while preserving access to original fine-grained evidence as reasoning needs evolve. Deformable Aggregation of Region-wise Tokens (DART) learns content-adaptive groups and aggregation capacities, constructing compact Coarse representations linked to recoverable original Fine tokens. Temporal Routing for Adaptive Contextual Evidence (TRACE) integrates decoding history to anticipate upcoming evidence needs and select, retain, or replace active Fine-token groups. Selected Fine tokens augment the persistent Coarse context in the frozen backbone, enabling stage-specific evidence access without continuously attending to all visual tokens. On Qwen3-VL-4B, ViMoD outperforms all evaluated baselines on all eight reasoning benchmarks at a 20% target visual token budget, improving the mean normalized score by 39.0% over the strongest evaluated one-shot baseline. These gains are achieved with only 0.0546% additional trainable parameters relative to th},
 }
 
 @misc{jufeng_yang_f0506e34690a7b4f,
@@ -44,9 +45,11 @@
   title = {Extending One-Step Image Generation from Class Labels to Text via Discriminative Text Representation},
   author = {Xiangxiang Chu and Chenxi Zhao and Aiming Hao and Jiashu Zhu and Jiachen Lei and Xiaokun Feng and Chen Zhu and Jiahong Wu and Jufeng Yang},
   year = {2026},
-  url = {https://dblp.org/rec/conf/cvpr/ZhaoZFHZLWCY26},
+  doi = {10.48550/ARXIV.2604.18168},
+  url = {https://doi.org/10.48550/ARXIV.2604.18168},
   howpublished = {CVPR},
   annotation = {中文辅助译名：通过判别性文本表示将一步图像生成从类标签扩展到文本},
+  abstract = {Few-step generation has been a long-standing goal, with recent one-step generation methods exemplified by MeanFlow achieving remarkable results. Existing research on MeanFlow primarily focuses on class-to-image generation. However, an intuitive yet unexplored direction is to extend the condition from fixed class labels to flexible text inputs, enabling richer content creation. Compared to the limited class labels, text conditions pose greater challenges to the model's understanding capability, necessitating the effective integration of powerful text encoders into the MeanFlow framework. Surprisingly, although incorporating text conditions appears straightforward, we find that integrating powerful LLM-based text encoders using conventional training strategies results in unsatisfactory performance. To uncover the underlying cause, we conduct detailed analyses and reveal that, due to the extremely limited number of refinement steps in the MeanFlow generation, such as only one step, the text feature representations are required to possess sufficiently high discriminability. This also explains why discrete and easily distinguishable class features perform well within the MeanFlow framework. Guided by these insights, we leverage a powerful LLM-based text encoder validated to possess the required semantic properties and adapt the MeanFlow generation process to this framework, resulting in efficient text-conditioned synthesis for the first time. Furthermore, we validate our approach },
 }
 
 @misc{jufeng_yang_332643325054274c,
@@ -96,9 +99,11 @@
   title = {It Takes Two: A Duet of Periodicity and Directionality for Burst Flicker Removal},
   author = {Hui Zeng and Shihao Zhou and Lishen Qu and Lei Zhang and Jie Liang and Jufeng Yang},
   year = {2026},
-  url = {https://dblp.org/rec/conf/cvpr/QuZLZZY26},
+  doi = {10.48550/ARXIV.2603.22794},
+  url = {https://doi.org/10.48550/ARXIV.2603.22794},
   howpublished = {CVPR},
   annotation = {中文辅助译名：需要两个：消除突发闪烁的周期性和方向性的二重奏},
+  abstract = {Flicker artifacts, arising from unstable illumination and row-wise exposure inconsistencies, pose a significant challenge in short-exposure photography, severely degrading image quality. Unlike typical artifacts, e.g., noise and low-light, flicker is a structured degradation with specific spatial-temporal patterns, which are not accounted for in current generic restoration frameworks, leading to suboptimal flicker suppression and ghosting artifacts. In this work, we reveal that flicker artifacts exhibit two intrinsic characteristics, periodicity and directionality, and propose Flickerformer, a transformer-based architecture that effectively removes flicker without introducing ghosting. Specifically, Flickerformer comprises three key components: a phase-based fusion module (PFM), an autocorrelation feed-forward network (AFFN), and a wavelet-based directional attention module (WDAM). Based on the periodicity, PFM performs inter-frame phase correlation to adaptively aggregate burst features, while AFFN exploits intra-frame structural regularities through autocorrelation, jointly enhancing the network's ability to perceive spatially recurring patterns. Moreover, motivated by the directionality of flicker artifacts, WDAM leverages high-frequency variations in the wavelet domain to guide the restoration of low-frequency dark regions, yielding precise localization of flicker artifacts. Extensive experiments demonstrate that Flickerformer outperforms state-of-the-art approaches in bo},
 }
 
 @misc{jufeng_yang_cfd53799a6855f40,
@@ -141,6 +146,7 @@
   url = {https://doi.org/10.1007/978-3-032-37314-4_23},
   howpublished = {ECCV (47)},
   annotation = {中文辅助译名：ExpoMotion：用于多重曝光融合的大型基准和家庭投影网络},
+  abstract = {Multi-Exposure Fusion (MEF) effectively extends dynamic range, but practical deployment is hindered by motion-induced ghosting and the scarcity of high-quality dynamic benchmarks. Current benchmarks largely neglect dynamic scenes and lack reliable ground truth, making it difficult to handle the complexity of real-world motions. In response, we introduce ExpoMotion, a large-scale benchmark designed to evaluate deghosting capabilities. Comprising 1,738 sequences and 10,909 images across diverse environments, it covers a wide range of motions and provides high-fidelity GTs constructed through an expert-guided acquisition pipeline. To tackle the complex dynamics and extreme conditions captured in this benchmark, we propose the Householder Orthogonal Projection network (HOP), which revisits MEF deghosting from a mathematical perspective via Householder transformation, decoupling multi-frame alignment into exposure pre-alignment and ghost filtering. Specifically, the Global Priors Illumination Alignment (GPIA) module first rectifies drastic dynamic range discrepancies by utilizing global statistics for exposure harmonization. Regarding ghost removal, our Householder Orthogonal Attention (HOA) models artifacts as orthogonal perturbations. By employing a dynamic Householder reflector, HOA effectively projects ghosts out of the feature manifold while preserving high-frequency details. Experiments demonstrate that our ExpoMotion dataset enables superior generalization and artifact-free},
 }
 
 @misc{jufeng_yang_01acbf3075d00636,
@@ -151,6 +157,7 @@
   url = {https://doi.org/10.48550/ARXIV.2604.17021},
   howpublished = {CoRR},
   annotation = {中文辅助译名：LIVE：利用图像处理先验进行基于指令的视频编辑},
+  abstract = {Video editing aims to modify input videos according to user intent. Recently, end-to-end training methods have garnered widespread attention, constructing paired video editing data through video generation or editing models. However, compared to image editing, the high annotation costs of video data severely constrain the scale, quality, and task diversity of video editing datasets when relying on video generative models or manual annotation. To bridge this gap, we propose LIVE, a joint training framework that leverages large-scale, high-quality image editing data alongside video datasets to bolster editing capabilities. To mitigate the domain discrepancy between static images and dynamic videos, we introduce a frame-wise token noise strategy, which treats the latents of specific frames as reasoning tokens, leveraging large pretrained video generative models to create plausible temporal transformations. Moreover, through cleaning public datasets and constructing an automated data pipeline, we adopt a two-stage training strategy to anneal video editing capabilities. Furthermore, we curate a comprehensive evaluation benchmark encompassing over 60 challenging tasks that are prevalent in image editing but scarce in existing video datasets. Extensive comparative and ablation experiments demonstrate that our method achieves state-of-the-art performance. The source code will be publicly available.},
 }
 
 @misc{jufeng_yang_8b2d28fdd90dce6f,
@@ -171,6 +178,7 @@
   url = {https://doi.org/10.48550/ARXIV.2604.09030},
   howpublished = {CoRR},
   annotation = {中文辅助译名：NTIRE 2026 第三届恢复任意图像模型 (RAIM) 挑战赛：动态场景中的多重曝光图像融合（赛道 2）},
+  abstract = {This paper presents NTIRE 2026, the 3rd Restore Any Image Model (RAIM) challenge on multi-exposure image fusion in dynamic scenes. We introduce a benchmark that targets a practical yet difficult HDR imaging setting, where exposure bracketing must be fused under scene motion, illumination variation, and handheld camera jitter. The challenge data contains 100 training sequences with 7 exposure levels and 100 test sequences with 5 exposure levels, reflecting real-world scenarios that frequently cause misalignment and ghosting artefacts. We evaluate submissions with a leaderboard score derived from PSNR, SSIM, and LPIPS, while also considering perceptual quality, efficiency, and reproducibility during the final review. This track attracted 114 participating teams and received 987 submissions. The winning methods significantly improved the ability to remove artifacts from multi-exposure fusion and recover fine details. The dataset and the code of each team can be found at the repository: https://github.com/qulishen/RAIM-HDR.},
 }
 
 @misc{jufeng_yang_42a6ecfd5b48ee67,
@@ -181,6 +189,7 @@
   url = {https://doi.org/10.48550/ARXIV.2604.24191},
   howpublished = {CoRR},
   annotation = {中文辅助译名：Omni-o3：用于深思熟虑的视听推理的深度嵌套全模态推论},
+  abstract = {Omnimodal understanding entails a massive, highly redundant search space of cross-modal interactions, demanding focused and deliberative reasoning. Current reasoning paradigms rely on either sequential step-by-step generation or parallel sample-by-sample rollouts, leading to isolated reasoning trajectories. This inability to share promising intermediate paths severely limits exploration efficiency and causes compounding errors in complex audio-visual tasks. To break this bottleneck, we introduce Omni-o3, a novel framework driven by a deep nested deduction policy. By formulating reasoning as a dynamic recursive search, Omni-o3 inherently shares reasoning prefixes across branches, enabling the iterative execution of four atomic cognitive actions: expansion, selection, simulation, and backpropagation. To empower this framework, we propose a robust two-stage training paradigm: (1) cold-start supervised fine-tuning on 101K high-quality, long-chain trajectories distilled from 3.5M diverse omnimodal samples, enabling necessary recursive search patterns; and (2) nested group rollout-driven exploratory reinforcement learning on 18K complex multi-turn samples, explicitly guided by a novel multi-step reward model to stimulate deep nested reasoning. Extensive experiments demonstrate that Omni-o3 achieves competitive performance across 11 benchmarks, unlocking advanced capabilities in comprehensive audio-visual, visual-centric, and audio-centric reasoning tasks.},
 }
 
 @misc{jufeng_yang_c35f7353879447a8,
@@ -212,6 +221,7 @@
   url = {https://doi.org/10.48550/ARXIV.2608.07088},
   howpublished = {CoRR},
   annotation = {中文辅助译名：RoRA：MLLM 中视觉令牌修剪的面向角色的区域分配},
+  abstract = {Multimodal large language models (MLLMs) encode images as long visual token sequences, making prefilling and KV-cache storage expensive. Existing training-free pruning methods select tokens by importance, diversity, or spatial coverage, but treat retained tokens as interchangeable and do not explicitly track which object-related regions are already covered. We present RoRA, a training-free framework that casts visual token pruning as role-oriented regional evidence allocation. Given a fixed budget, RoRA partitions tokens into a protected semantic core, complementary context, and fine-grained detail. It first calibrates text-conditioned attention with a positional prior and a prompt-calibrated object prior, then builds Attention-Anchored Regions (AARs) from high-confidence anchors as lightweight proxies for covered object support. Context is explored mainly outside AARs, while a small AAR-guided budget restores local detail; pairwise similarity is used only for context-stage redundancy filtering. Under matched budgets, RoRA consistently outperforms strong training-free baselines across LLaVA and Qwen-VL families, retaining most of the unpruned accuracy even at aggressive pruning ratios, e.g., 96.5% of full performance at 88.9% pruning on LLaVA-1.5, and improving over D2Pruner by about 5% on Qwen3-VL at 75-90% pruning. At a 66.7% pruning ratio, RoRA requires only 0.7 ms for token selection and reduces end-to-end inference time by 24.6%, corresponding to a 1.33x speedup over unp},
 }
 
 @misc{jufeng_yang_d76960dc3086c70a,
@@ -233,6 +243,7 @@
   url = {https://doi.org/10.1007/978-3-031-72640-8_14},
   howpublished = {ECCV (16)},
   annotation = {中文辅助译名：看到看不见的东西：用于图像恢复的频率提示引导Transformer},
+  abstract = {How to explore useful features from images as prompts to guide the deep image restoration models is an effective way to solve image restoration. In contrast to mining spatial relations within images as prompt, which leads to characteristics of different frequencies being neglected and further remaining subtle or undetectable artifacts in the restored image, we develop a Frequency Prompting image restoration method, dubbed FPro, which can effectively provide prompt components from a frequency perspective to guild the restoration model address these differences. Specifically, we first decompose input features into separate frequency parts via dynamically learned filters, where we introduce a gating mechanism for suppressing the less informative elements within the kernels. To propagate useful frequency information as prompt, we then propose a dual prompt block, consisting of a low-frequency prompt modulator (LPM) and a high-frequency prompt modulator (HPM), to handle signals from different bands respectively. Each modulator contains a generation process to incorporate prompting components into the extracted frequency maps, and a modulation part that modifies the prompt feature with the guidance of the decoder features. Experimental results on commonly used benchmarks have demonstrated the favorable performance of our pipeline against SOTA methods on 5 image restoration tasks, including deraining, deraindrop, demoiréing, deblurring, and dehazing. The source code and pre-trained },
 }
 
 @misc{jufeng_yang_25ce3e2335d5260c,
@@ -373,6 +384,7 @@
   url = {https://doi.org/10.1145/3746252.3761180},
   howpublished = {CIKM},
   annotation = {中文辅助译名：BOVIS：减轻偏差的对象增强视觉情感分析},
+  abstract = {Visual emotion analysis is a promising field that aims to predict emotional responses elicited by visual stimuli. While recent advances in deep learning have significantly improved emotion detection capabilities, existing methods often fall short because of their exclusive focus on either holistic visual features or semantic content, thereby neglecting their interplay. To address this limitation, we introduce BOVIS, a Bias-Mitigated Object-Enhanced Visual Emotion Analysis framework. To capture the subtle relationships between visual and semantic features and enrich the understanding of emotional contexts, BOVIS leverages pre-trained models to extract comprehensive image features, integrate object-level semantics, and enhance contextual information. Moreover, BOVIS incorporates a bias mitigation strategy that involves an adjusted Mean Absolute Error loss function alongside an Inverse Probability Weighting method to address dataset imbalances and enhance fairness in emotion prediction. Comprehensive evaluations across various benchmark datasets demonstrate the effectiveness of the BOVIS framework in enhancing visual emotion analysis. The results reveal that the synergy between object-specific features and holistic visual representations improves the accuracy and interpretability of emotion analysis, while optimizing bias mitigation enhances fairness and increases reliability. The code is available at https://github.com/leeyubin10/BOVIS.git.},
 }
 
 @misc{jufeng_yang_200848f0cd1caf6a,
@@ -421,6 +433,7 @@
   title = {MODA: MOdular Duplex Attention for Multimodal Perception, Cognition, and Emotion Understanding},
   author = {Pengfei Wan and Wenyu Qin and Yongjie Zhu and Chenxi Zhao and Xiaoqiang Liu and Wuyou Xia and Zhou Yan and Jufeng Yang and Zhicheng Zhang and Di Zhang},
   year = {2025},
+  doi = {10.48550/ARXIV.2507.04635},
   url = {http://arxiv.org/abs/2507.04635},
   howpublished = {ICML},
   annotation = {中文辅助译名：MODA：用于多模态感知、认知和情感理解的模块化双工注意力},

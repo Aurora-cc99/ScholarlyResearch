@@ -1,6 +1,6 @@
 # 郝飞（Hao Fei）论文与开源资源
 
-检索更新截至 2026-11-18，按全历史生涯已核实身份范围收集。
+检索更新截至 2026-11-27，按全历史生涯已核实身份范围收集。
 
 - **身份/单位**：University of Oxford, Department of Computer Science / Big Data Institute / OATML; previously National University of Singapore
 - **英文姓名**：Hao Fei · **ORCID**：[0000-0003-3026-6347](https://orcid.org/0000-0003-3026-6347) · **DBLP**：[81/3569-1](https://dblp.org/pid/81/3569-1.html)

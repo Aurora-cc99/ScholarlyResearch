@@ -6,7 +6,7 @@
   url = {https://doi.org/10.5281/zenodo.23022179},
   howpublished = {Zenodo (CERN European Organization for Nuclear Research)},
   annotation = {中文辅助译名：“根据临床访谈评估用于结构化抑郁症评估的开放权重大型语言模型”的补充材料},
-  abstract = {Browse the analysis reports online at https://jmgirard.github.io/llm-depression-assessment/. This record is the archived, citable copy. Analysis code (Quarto source files) and rendered analysis reports supporting the article "Evaluating Open-Weight Large Language Models for Structured Depression Assessment from Clinical Interviews" (Journal of Psychopathology and Clinical Science). Reports cover model benchmarking, a psychometric fairness audit, a prompt ablation study, and a cross-model ensemble comparison. Source code is licensed under the MIT License; rendered reports and other non-code content are licensed under CC BY 4.0 (see LICENSE and LICENSE-CC-BY.md in the archive). The interview recordings and transcripts analyzed in the study contain protected health information and are not included.},
+  abstract = {Browse the analysis reports online at https://jmgirard.github.io/llm-depression-assessment/. This record is the archived, citable copy. Model predictions, analysis code (Quarto source files), and rendered analysis reports supporting the article "Evaluating Open-Weight Large Language Models for Structured Depression Assessment from Clinical Interviews" (Journal of Psychopathology and Clinical Science). The data/ folder contains the predictions of 25 open-weight large language models for Montgomery-Åsberg Depression Rating Scale items and total scores, keyed by NIMH Data Archive (NDA) subject identifiers, with a codebook. Reports cover model benchmarking, a psychometric fairness audit, a prompt ablation study, a cross-model ensemble comparison, and sample descriptives. The interview transcripts, human ratings, and participant characteristics needed to reproduce the analyses are available to qualified researchers through NDA collection 3860 under an NDA Data Use Certification (how to request access). The interview recordings contain protected health information and are not included. Data and rendered reports are licensed under CC BY 4.0; source code is licensed under the MIT License (see LICENSE and LICENSE-CC-BY.md in the archive).},
 }
 
 @misc{louis_philippe_morency_797a8be827f88ee4,
@@ -26,7 +26,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2602.16784},
   url = {https://doi.org/10.48550/ARXIV.2602.16784},
-  howpublished = {CoRR},
+  howpublished = {International Conference on Machine Learning},
   annotation = {中文辅助译名：分布转移下语言模型中遗漏的变量偏差},
   abstract = {Despite their impressive performance on a wide variety of tasks, modern language models remain susceptible to distribution shifts, exhibiting brittle behavior when evaluated on data that differs in distribution from their training data. In this paper, we describe how distribution shifts in language models can be separated into observable and unobservable components, and we discuss how established approaches for dealing with distribution shift address only the former. Importantly, we identify that the resulting omitted variable bias from unobserved variables can compromise both evaluation and optimization in language models. To address this challenge, we introduce a framework that maps the strength of the omitted variables to bounds on the worst-case generalization performance of language models under distribution shift. In empirical experiments, we show that using these bounds directly in language model evaluation and optimization provides more principled measures of out-of-distribution performance, improves true out-of-distribution performance relative to standard distribution shift adjustment methods, and further enables inference about the strength of the omitted variables when target distribution labels are available.},
 }
@@ -70,7 +70,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2601.14569},
   url = {https://doi.org/10.48550/ARXIV.2601.14569},
-  howpublished = {CoRR},
+  howpublished = {Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)},
   annotation = {中文辅助译名：社交标题：评估多模态模型中的社交理解},
   abstract = {Social understanding abilities are crucial for multimodal large language models (MLLMs) to interpret human social interactions.We introduce SOCIAL CAPTION, a framework grounded in interaction theory to evaluate social understanding abilities of MLLMs along three dimensions: Social Inference (SI), the ability to make accurate inferences about interactions; Holistic Social Analysis (HSA), the ability to generate comprehensive descriptions of interactions; Directed Social Analysis (DSA), the ability to generate relevant information from interactions.We analyze factors influencing model performance in social understanding, such as scale, architectural design, and spoken context.Experiments with MLLM judges demonstrate a path towards scaling automated evaluation of multimodal social understanding.},
 }
@@ -117,6 +117,17 @@
   howpublished = {arXiv (Cornell University)},
   annotation = {中文辅助译名：选择还是解决？ Best-of-N 验证在视频推理中提供什么},
   abstract = {Answering a complex question about a long video is a grounding problem: the answer turns on a few seconds of evidence, and vision-language models remain well below human accuracy at finding them. The standard way to spend extra test-time compute on this kind of video reasoning is best-of-N selection: sample several chain-of-thought answers from a fixed model, then let a second model re-watch the video and pick one. Such pipelines are reported by a single headline number, their margin over a majority vote. That number conflates two effects with opposite deployment consequences: the benefit the second model adds by selecting among candidates, and the benefit it would have supplied by solving the question itself. We separate them, measuring the Selection Increment (SI) -- selection accuracy minus the same verifier's accuracy with the candidates withheld -- alongside the margin over self-consistency, across five long-video benchmarks. The Selection Increment is largest for the weakest verifiers: a verifier that solves poorly on its own leaves the candidates the most room to help. Beating the majority vote follows the opposite profile: where the vote already sits near its ceiling no verifier we test improves on it; below that ceiling only the strongest do. On Video-Holmes, the two come apart on a single pool of candidates -- a weak verifier gains +19.3 points from the candidates yet lands 7.1 points below the vote, while the frontier verifier gains the least and beats the vote. Th},
+}
+
+@misc{louis_philippe_morency_bd98b8d4ccd1991c,
+  title = {Improving and Expanding Video Editing Capabilities Without Videos},
+  author = {Ji Xie and Yanhao Jia and Xiangpeng Yang and Martin Q. Ma and Sihan Xu and Erik Cambria and Louis‐Philippe Morency},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.34941},
+  url = {https://doi.org/10.48550/arxiv.2611.34941},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：在没有视频的情况下改进和扩展视频编辑功能},
+  abstract = {Image editing models can follow a wide range of instructions, but video editing models still lag behind, limited in part by the difficulty of collecting paired source and edited videos. Is it possible to transfer advanced image editing capabilities to video editors without new paired videos? We introduce Image-to-Video Transfer (I2VT), which improves pretrained video editors and expands them to new editing tasks using an image editor. It enables efficient post-training with no architectural changes and no new videos, using only individual images. Our key idea is to let the video editor role-play as an image editor: it edits an image as a one-frame video, with the image editor guiding the video editor's predictions at each denoising step. Although the video editor sees only single images during training, at test time it applies the improved and expanded capabilities to whole video clips while preserving temporal consistency. To push the boundaries of video editing, we introduce OpenVE++, an extension of OpenVE-Bench that adds four new editing tasks useful for video production, including action changes, expression changes, body movements, and scene relighting. Our experiments across three different video editors show that I2VT improves existing editing capabilities and expands them to new tasks, and our models achieve state-of-the-art (SOTA) performance on both OpenVE-Bench and OpenVE++.},
 }
 
 @misc{louis_philippe_morency_09cb1db7dd25b0ed,
@@ -182,6 +193,7 @@
   url = {https://doi.org/10.48550/ARXIV.2504.13898},
   howpublished = {CoRR},
   annotation = {中文辅助译名：人类机器人社交互动 (HSRI) 数据集：基础模型社交推理基准测试},
+  abstract = {Our work focuses on the social reasoning capabilities of foundation models for real-world human-robot interactions. We introduce the Social Human Robot Embodied Conversation (SHREC) Dataset, a benchmark of $\sim$400 real-world human-robot interaction videos and over 10K annotations, capturing robot social errors, competencies, underlying rationales, and corrections. Unlike prior datasets focused on human-human interactions, the SHREC Dataset uniquely highlights the social challenges faced by real-world social robots such as emotion understanding, intention tracking, and conversational mechanics. Moreover, current foundation models struggle to recognize these deficits, which manifest as subtle, socially situated failures. To evaluate AI models' capacity for social reasoning, we define eight benchmark tasks targeting critical areas such as (1) detection of social errors and competencies, (2) identification of underlying social attributes, (3) comprehension of interaction flow, and (4) providing rationale and alternative correct actions. Experiments with state-of-the-art foundation models, alongside human evaluations, reveal substantial performance gaps -- underscoring the difficulty and providing directions in developing socially intelligent AI.},
 }
 
 @misc{louis_philippe_morency_75eccb623eeaad8e,
@@ -221,7 +233,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2512.18160},
   url = {https://doi.org/10.48550/ARXIV.2512.18160},
-  howpublished = {CoRR},
+  howpublished = {International Conference on Machine Learning},
   annotation = {中文辅助译名：提出、解决、验证：通过形式验证进行自我博弈},
   abstract = {Training models through self-play alone (without any human data) has been a longstanding goal in AI, but its effectiveness for training large language models remains unclear, particularly in code generation where rewards based on unit tests are brittle and prone to error propagation. We study self-play in the verified code generation setting, where formal verification provides reliable correctness signals. We introduce Propose, Solve, Verify (PSV) a simple self-play framework where formal verification signals are used to create a proposer capable of generating challenging synthetic problems and a solver trained via expert iteration. We use PSV to train PSV-Verus, which across three benchmarks improves pass@1 by up to 9.6x over inference-only and expert-iteration baselines. We show that performance scales with the number of generated questions and training iterations, and through ablations identify formal verification and difficulty-aware proposal as essential ingredients for successful self-play.},
 }
@@ -234,6 +246,7 @@
   url = {https://doi.org/10.48550/ARXIV.2505.15922},
   howpublished = {CoRR},
   annotation = {中文辅助译名：通过大型语言模型奖励分解使对话智能体与全局反馈保持一致},
+  abstract = {We propose a large language model based reward decomposition framework for aligning dialogue agents using only a single session-level feedback signal. We leverage the reasoning capabilities of a frozen, pretrained large language model (LLM) to infer fine-grained local implicit rewards by decomposing global, session-level feedback. Our first \emphtext-only variant prompts the LLM to perform reward decomposition using only the dialogue transcript. The second \emphmultimodal variant incorporates additional behavioral cues, such as pitch, gaze, and facial affect, expressed as natural language descriptions. These inferred turn-level rewards are distilled into a lightweight reward model, which we utilize for RL-based fine-tuning for dialogue generation. We evaluate both text-only and multimodal variants against state-of-the-art reward decomposition methods and demonstrate notable improvements in human evaluations of conversation quality, suggesting that LLMs are strong reward decomposers that obviate the need for manual reward shaping and granular human feedback.},
 }
 
 @misc{louis_philippe_morency_10c77b5c7502c38b,
@@ -277,6 +290,7 @@
   url = {https://doi.org/10.48550/ARXIV.2506.22554},
   howpublished = {CoRR},
   annotation = {中文辅助译名：无缝交互：二元视听运动建模和大规模数据集},
+  abstract = {Human communication involves a complex interplay of verbal and nonverbal signals, essential for conveying meaning and achieving interpersonal goals. To develop socially intelligent AI technologies, it is crucial to develop models that can both comprehend and generate dyadic behavioral dynamics. To this end, we introduce the Seamless Interaction Dataset, a large-scale collection of over 4,000 hours of face-to-face interaction footage from over 4,000 participants in diverse contexts. This dataset enables the development of AI technologies that understand dyadic embodied dynamics, unlocking breakthroughs in virtual agents, telepresence experiences, and multimodal content analysis tools. We also develop a suite of models that utilize the dataset to generate dyadic motion gestures and facial expressions aligned with human speech. These models can take as input both the speech and visual behavior of their interlocutors. We present a variant with speech from an LLM model and integrations with 2D and 3D rendering methods, bringing us closer to interactive virtual agents. Additionally, we describe controllable variants of our motion models that can adapt emotional responses and expressivity levels, as well as generating more semantically-relevant gestures. Finally, we discuss methods for assessing the quality of these dyadic motion models, which are demonstrating the potential for more intuitive and responsive human-AI interactions.},
 }
 
 @misc{louis_philippe_morency_42f0013f672f0712,
@@ -331,6 +345,7 @@
   url = {https://doi.org/10.48550/ARXIV.2501.03624},
   howpublished = {CoRR},
   annotation = {中文辅助译名：LlaMADRS：促进大型语言模型进行基于访谈的抑郁症评估},
+  abstract = {Large language models (LLMs) excel on many NLP benchmarks, but their behavior on real-world, semi-structured prediction remains underexplored. We present LlaMADRS, a benchmark for structured clinical assessment from dialogue built on the CAMI corpus of psychiatric interviews, comprising 5,804 expert annotations across 541 sessions. We evaluate 25 open-source models (standard and reasoning-augmented; 0.6B--400B parameters) and generate over 400,000 predictions. Our results demonstrate that strong open-source LLMs achieve item-level accuracy with residual error below clinically substantial thresholds. Additionally, an Item-then-Sum (ItS) strategy, assessing symptoms individually through discrete LLM calls before synthesizing final scores, significantly reduces error relative to Direct Total Score (DTS) prediction across most model architectures and scales, despite reasoning models attempting similar decomposition in the reasoning traces of their DTS predictions. In fact, we find that performance gains attributed to "reasoning" depend fundamentally on prompt design: standard models equipped with structured task definitions and examples match reasoning-augmented counterparts. Among the latter, longer reasoning traces correlate with reduced error; while higher model scale does across both architectures. Our results clarify when and why reasoning helps and offer actionable guidance for deploying LLMs in semi-structured clinical assessment.},
 }
 
 @misc{louis_philippe_morency_aac12870c3137b88,
