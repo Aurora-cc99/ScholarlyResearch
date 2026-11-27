@@ -1,6 +1,6 @@
 # Sree Bhattacharyya（Sree Bhattacharyya）论文与开源资源
 
-检索更新截至 2026-11-18，按全历史生涯已核实身份范围收集。
+检索更新截至 2026-11-27，按全历史生涯已核实身份范围收集。
 
 - **身份/单位**：Evaluating Vision-Language Models for Emotion Recognition第一作者
 - **英文姓名**：Sree Bhattacharyya · **ORCID**：[0009-0003-0185-6185](https://orcid.org/0009-0003-0185-6185)

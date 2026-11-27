@@ -40,9 +40,11 @@
   title = {Modeling Latent Background Information in Multiturn Dialogues Using Diffusion Model},
   author = {Xiao Sun},
   year = {2026},
+  doi = {10.1109/tai.2026.3671250},
   url = {https://sxhfut.github.io/publications/},
   howpublished = {IEEE Transactions on Artificial Intelligence},
   annotation = {中文辅助译名：使用扩散模型对多轮对话中的潜在背景信息进行建模},
+  abstract = {Open-domain dialog response generation has been an important research topic in natural language processing. One of its main challenges is to generate relevant and diverse responses. When training a dialog model, the training data contains rich and unknown background information, such as personality, scene, and atmosphere factors. Effectively modeling this latent background information helps to generate more reasonable responses. In this paper, we propose a Diffusion-Enhanced Dialog Model (DEDM) to explicitly capture latent background information. In the training phase, we design an optimized recognition network to model latent variable distribution between conversational context and target responses. We subsequently utilize the latent variables extracted from these recognition networks in conjunction with the dialog context to train the conditional diffusion model. When the target responses are unknown in the inference phase, we use a context-guided conditional diffusion model to gradually denoise randomly sampled noise from a Gaussian distribution to generate latent variables. In both phases, the latent variables are fed into the decoder and used to fuse and guide the response decoder to generate relevant and diverse responses. We compared DEDM with currently popular hierarchical models on several datasets, and our experiments show that our model achieves superior results on all of these datasets.},
 }
 
 @misc{sun_xiao_f234649ab321,
@@ -85,10 +87,23 @@
   annotation = {中文辅助译名：CausalSymptom：学习转录临床访谈中抑郁严重程度估计的因果解开表示},
 }
 
+@misc{sun_xiao_2f2f3eca44267ea7,
+  title = {CoCR-RAG: Enhancing Retrieval-Augmented Generation in Web Q&A via Concept-oriented Context Reconstruction},
+  author = {Kaize Shi and Xueyao Sun and Qika Lin and Firoj Alam and Qing Li and Xiaohui Tao and Guandong Xu},
+  year = {2026},
+  doi = {10.48550/arxiv.2603.23989},
+  url = {http://arxiv.org/abs/2603.23989},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：CoCR-RAG：通过概念导向上下文重构增强Web问答中的检索增强生成},
+  abstract = {Retrieval-augmented generation (RAG) has shown promising results in enhancing Q&A by incorporating information from the web and other external sources. However, the supporting documents retrieved from the heterogeneous web often originate from multiple sources with diverse writing styles, varying formats, and inconsistent granularity. Fusing such multi-source documents into a coherent and knowledge-intensive context remains a significant challenge, as the presence of irrelevant and redundant information can compromise the factual consistency of the inferred answers. This paper proposes the Concept-oriented Context Reconstruction RAG (CoCR-RAG), a framework that addresses the multi-source information fusion problem in RAG through linguistically grounded concept-level integration. Specifically, we introduce a concept distillation algorithm that extracts essential concepts from Abstract Meaning Representation (AMR), a stable semantic representation that structures the meaning of texts as logical graphs. The distilled concepts from multiple retrieved documents are then fused and reconstructed into a unified, information-intensive context by Large Language Models, which supplement only the necessary sentence elements to highlight the core knowledge. Experiments on the PopQA and EntityQuestions datasets demonstrate that CoCR-RAG significantly outperforms existing context-reconstruction methods across these Web Q&A benchmarks. Furthermore, CoCR-RAG shows robustness across various ba},
+}
+
 @misc{sun_xiao_08510e4311bb,
   title = {DEGAIT: A Hierarchical and Disentangled Framework for Gait Emotion Recognition},
   author = {Xiao Sun},
   year = {2026},
+  doi = {10.1109/IJCNN69854.2026.11728554},
+  url = {https://doi.org/10.1109/IJCNN69854.2026.11728554},
   howpublished = {2026 International Joint Conference on Neural Networks (IJCNN)},
   annotation = {中文辅助译名：DEGAIT：步态情绪识别的分层且解缠结的框架},
 }
@@ -116,6 +131,8 @@
   title = {ProgAttn-DAG: Progressive Attention-Based Modality Fusion in Directed Acyclic Graphs for Multimodal Conversational Emotion Recognition},
   author = {Xiao Sun},
   year = {2026},
+  doi = {10.1109/IJCNN69854.2026.11728418},
+  url = {https://doi.org/10.1109/IJCNN69854.2026.11728418},
   howpublished = {2026 International Joint Conference on Neural Networks (IJCNN)},
   annotation = {中文辅助译名：ProgAttn-DAG：有向无环图中基于渐进式注意力的模态融合，用于多模态会话情感识别},
 }
@@ -150,6 +167,7 @@
   url = {https://doi.org/10.1007/S11128-025-04823-5},
   howpublished = {Quantum Inf. Process.},
   annotation = {中文辅助译名：广义量子 α-z-保真度：量子通道动力学中的极值分析和几何解释},
+  abstract = {Fidelity is crucial for characterizing transformations of quantum states under various quantum channels, which can be served as a fundamental tool in resource theories. Firstly, we define an $α$-$z$-fidelity as a significant quantity in quantum information theory and give the properties of the fidelity with orders $α$ and $z$. Secondly, by analyzing the $α$-$z$-fidelity under the evolution of different types of quantum channels (single orbit, all quantum channels, unitary quantum channels, and mixed unitary quantum channels), we propose a limit formula for the maximum and the minimum of the $α$-$z$-fidelity. In addition, we have extended the $α$-$z$-Rényi relative entropy, providing new insights into its relevance for resource quantification. Finally, we offer a geometric interpretation for measuring the distance between quantum states, contributing to the broader understanding of the operational and transformative power of dynamical quantum resources across various physical settings.},
 }
 
 @misc{sun_xiao_c44d41453c29,
@@ -180,6 +198,17 @@
   howpublished = {IEEE Transactions on Computational Social Systems},
   annotation = {中文辅助译名：基于相机的生理传感的时间门控面部对齐网络},
   abstract = {The remote photoplethysmography (rPPG) technique estimates vital signs, such as heart rate (HR), by analyzing subtle skin color variation in facial videos induced by the pulse. However, it remains a critical challenge to robustly acquire cardiac pulse information in scenarios with head motion (e.g., rotation and swing), as it inevitably introduces interfering noise, such as facial geometric deformation and displacement. Most existing methods primarily focus on how to extract subtle pulse signals while neglecting the detrimental effects of noise, especially out-of-distribution motion patterns. In response to this, we propose a temporal gated face alignment network (TGFAN) to adaptively counteract motion noise in long-term video sequences. Specifically, the bidirectional temporal face alignment (BFA) block first captures interframe motion discrepancies to align the displaced face feature and then extracts motion-robust pulse features. Furthermore, we propose a learnable temporal gating mechanism that disentangles the features and dynamically guides motion-disturbed segments for feature alignment, thereby alleviating local head motion interference. Experimental evaluations on four benchmark datasets demonstrate our superior performance on both intradataset and cross-dataset tests.},
+}
+
+@misc{sun_xiao_155ffbc81acf8a21,
+  title = {Educating Language Models as Promoters: Multi-Aspect Instruction Alignment With Self-Augmentation},
+  author = {Xueyao Sun and Kaize Shi and Haoran Tang and Dingxian Wang and Guandong Xu and Qing Li},
+  year = {2025},
+  doi = {10.1109/tkde.2025.3569585},
+  url = {https://doi.org/10.1109/tkde.2025.3569585},
+  howpublished = {IEEE Transactions on Knowledge and Data Engineering},
+  annotation = {中文辅助译名：将语言模型作为推广者进行教育：通过自我增强实现多方面指令对齐},
+  abstract = {E-commerce content generation necessitates creating engaging and customer-centric material to endorse products and enhance user satisfaction. Existing methods depend on task-specific feature design, which requires a fine-tailored model for each task with complex data collection and pre-processing, and their generation capabilities are limited. Meanwhile, large language models have demonstrated their capabilities in diverse natural language processing tasks, solving multiple tasks in a unified process. To address the concerns in e-commerce content generation, we leverage the impressive generation performance of large language models and propose a framework to educate them as proficient promoters in various e-commerce-related tasks. Our framework involves two modules:self-educatingproliferates task instructions and data by instructing the unaligned model, andmulti-aspect instruction alignmenteducates the language model by embedding all e-commerce tasks in a unified framework. The proposed model, Promoter, can perform a batch of prediction and generation tasks, working as a smart and creative promoter that only requires a quick view of the customer profile. Extensive experiments from automatic and human perspectives indicate that Promoter achieves state-of-the-art performances in various generation tasks, bringing the productivity of large language models to e-commerce in an integrated pipeline.},
 }
 
 @misc{sun_xiao_26efc10fd306edab,
@@ -250,9 +279,11 @@
   title = {Social-Psychological Dual-Dimensional Clustering Modeling: Heterogeneity Analysis of Smoking Cessation Success Based on Machine Learning},
   author = {Xiao Sun},
   year = {2025},
+  doi = {10.1145/3759928.3759953},
   url = {https://sxhfut.github.io/publications/},
   howpublished = {IPMLP 2025},
   annotation = {中文辅助译名：社会心理二维聚类模型：基于机器学习的戒烟成功异质性分析},
+  abstract = {Smoking poses a serious threat to public health worldwide, with significant differences in smoking behavior and quit success rates among different occupational groups. We propose an "Occupational Clustering - Dynamic Modeling" framework, which involves finely classifying occupations into seven major categories and analyzing them from both the "social-psychological" dimensions to construct a differentiated intervention model. From a methodological standpoint, we apply Principal Component Analysis (PCA) to perform dimensionality reduction and extract the most informative features. K-Means clustering is employed to reveal latent socio-psychological groupings within each occupational category, thereby enabling a stratified examination of populations. Random Forest classifier is built and assessed across multiple combinations of input variables: the configuration yielding the highest validation performance is chosen, and its feature‐importance metrics pinpoint the principal drivers of quitting success. To rectify the imbalance between cessation outcomes, the Borderline-SMOTE oversampling approach is used, which enhances the model's ability to detect and correctly classify minority‐class instances. We find significant differences in quit success rates and feature influences among different occupational groups, with the group model performing better in specific occupational groups and the Random Forest model accurately identifying key influencing factors. The use of grouping-based s},
 }
 
 @misc{sun_xiao_aba31a80c41a,
@@ -396,13 +427,23 @@
   abstract = {Facial expression recognition (FER) datasets are plagued by fuzzy label uncertainty due to interclass similarities, compound emotions, and annotation subjectivity. Moreover, the complexity of recognition differs across various expression categories, making an undifferentiated method inequitable for each expression. In this work, we propose adaptive sample mining (ASM), a fuzzy membership-driven framework with two innovations: it constructs a category-specific dynamic threshold set as the average probabilities of samples that are correctly predicted, through which it explicitly separates clean and noisy subsets while leaving ambiguous samples as the intermediate fuzzy region between them. In addition, it introduces a rule based on multilocal region prediction consistency to reclassify samples from the clean subset into the ambiguous subset when local predictions conflict. Finally, the triregularization module implements tailored training approaches for these three subsets: the clean subset is trained using a supervised learning strategy to maximize the utility of high-quality annotations, the ambiguous subset adopts a mutual learning strategy to enhance discrimination capability, and the noisy subset employs an unsupervised learning technique so that it can minimize the influence from noisy labels. We performed comprehensive experiments on the RAF-DB, FERPlus, and AffectNet. The proposed ASM achieved 90.94% accuracy on RAF-DB and 86.81% on its synthetic noisy version. The abla},
 }
 
+@misc{sun_xiao_430d897a2b777ff3,
+  title = {Expert-Guided Toxicity Filtration for Debiased Generation},
+  author = {Xueyao Sun and Kaize Shi and Haoran Tang and Guandong Xu and Qing Li},
+  year = {2025},
+  doi = {10.1007/978-981-96-8183-9_10},
+  url = {https://doi.org/10.1007/978-981-96-8183-9_10},
+  howpublished = {Lecture notes in computer science},
+  annotation = {中文辅助译名：专家指导的毒性过滤以实现去偏生成},
+}
+
 @misc{sun_xiao_b2705b35c1f9,
   title = {AMMSM: Adaptive Motion Magnification and Sparse Mamba for Micro-Expression Recognition},
   author = {Xuxiong Liu and Tengteng Dong and Fei Wang and Weijie Feng and Xiao Sun},
   year = {2025},
   doi = {10.48550/ARXIV.2503.24057},
   url = {https://doi.org/10.48550/ARXIV.2503.24057},
-  howpublished = {arXiv preprint},
+  howpublished = {ICME},
   annotation = {中文辅助译名：AMMSM：用于微表情识别的自适应运动放大和稀疏曼巴},
   abstract = {Micro-expressions are typically regarded as unconscious manifestations of a person's genuine emotions. However, their short duration and subtle signals pose significant challenges for downstream recognition. We propose a multi-task learning framework named the Adaptive Motion Magnification and Sparse Mamba (AMMSM) to address this. This framework aims to enhance the accurate capture of micro-expressions through self-supervised subtle motion magnification, while the sparse spatial selection Mamba architecture combines sparse activation with the advanced Visual Mamba model to model key motion regions and their valuable representations more effectively. Additionally, we employ evolutionary search to optimize the magnification factor and the sparsity ratios of spatial selection, followed by fine-tuning to improve performance further. Extensive experiments on two standard datasets demonstrate that the proposed AMMSM achieves state-of-the-art (SOTA) accuracy and robustness.},
 }
@@ -434,6 +475,16 @@
   howpublished = {ICASSP 2025},
   annotation = {中文辅助译名：DEFormer：用于低光图像和暗视觉的 DCT 驱动增强Transformer},
   abstract = {Low-light image enhancement restores the colors and details of a single image and improves high-level visual tasks. However, restoring the lost details in the dark area is still a challenge relying only on the RGB domain. In this paper, we delve into frequency as a new clue into the model and propose a DCT-driven enhancement transformer (DEFormer) framework. First, we propose a learnable frequency branch (LFB) for frequency enhancement contains DCT processing and curvature-based frequency enhancement (CFE) to represent frequency features. Additionally, we propose a cross domain fusion (CDF) to reduce the differences between the RGB domain and the frequency domain. Our DEFormer has achieved superior results on the LOL and MIT-Adobe FiveK datasets, improving the dark detection performance.},
+}
+
+@misc{sun_xiao_2681fbe07e4fb244,
+  title = {DyBooster: Leveraging large language model as booster for dynamic recommendation},
+  author = {Haoran Tang and Xueyao Sun and Shiqing Wu and Zhihong Cui and Guandong Xu and Qing Li},
+  year = {2025},
+  doi = {10.1016/j.eswa.2025.128080},
+  url = {https://doi.org/10.1016/j.eswa.2025.128080},
+  howpublished = {Expert Systems with Applications},
+  annotation = {中文辅助译名：DyBooster：利用大语言模型作为动态推荐的助推器},
 }
 
 @misc{sun_xiao_d3e6548fcb75,
@@ -513,8 +564,11 @@
   title = {WELD: The First Naturalistic Long-Period Small-Team Workplace Emotion Dataset for Ubiquitous Affective Computing},
   author = {Xiao Sun},
   year = {2025},
+  doi = {10.48550/arxiv.2510.15221},
+  url = {https://arxiv.org/abs/2510.15221},
   howpublished = {arXiv preprint},
   annotation = {中文辅助译名：WELD：第一个自然主义长周期小团队工作场所情绪数据集，用于无处不在的情感计算},
+  abstract = {Affective computing has matured rapidly in laboratory settings, yet no prior dataset combines (i) months-to-years of duration, (ii) a naturalistic workplace context, (iii) a stable small-team social structure, and (iv) a fully passive sensing protocol that survives institutional review. We introduce WELD, the first dataset to satisfy all four. WELD comprises 733,780 per-frame seven-class facial-expression probability vectors from 49 employees of a Chinese software company over 30.1 months (Nov 2021 - May 2024) -- the longest naturalistic in-the-wild emotion corpus and the only multi-year corpus supporting both within-individual longitudinal and within-team relational analyses on the same subjects. Data are released under a four-tier access model with only aggregated probabilities publicly downloadable. We validate the corpus by replicating three established phenomena (+43.1% weekend valence boost; 13:00-trough diurnal cycle; Shanghai 2022 lockdown effect d=-0.40), and report four novel findings: (1) variance decomposition attributes 19.3% of daily-valence variance to between-person differences and 29.8% to month seasonality -- a quantitative ceiling for future predictive models; (2) Hidden Markov decomposition reveals six emotional regimes with asymmetric negative-state dwell times (16-18 d vs 3 d); (3) leave-one-person-out turnover prediction reaches AUC=0.79 yet a Cox concordance index of only 0.52, exposing a metric-trap when AUC is reported without survival-aware baseline},
 }
 
 @misc{sun_xiao_58ec9a245c37,

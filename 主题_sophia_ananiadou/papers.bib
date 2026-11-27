@@ -8,6 +8,28 @@
   annotation = {中文辅助译名：从记忆到信念：大语言模型决策主体的状态维持和信念修正调查},
 }
 
+@misc{sophia_ananiadou_4fc67123b51e4676,
+  title = {LLMs Don't Know What They Know: Benchmarking Temporal Self-Knowledge for Financial Backtesting},
+  author = {Lingfei Qian and Yan Wang and Xueqing Peng and Yupeng Cao and Yuechen Jiang and Zhuohan Xie and Anke Xu and Wenbo Cao and Jiarui Chen and Zehan Li and Jimin Huang and Alejandro Lopez-Lira and Yuehua Tang and Sophia Ananiadou and Jian‐Yun Nie},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.06808},
+  url = {https://arxiv.org/abs/2611.06808},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：大型语言模型不知道它们所知道的：金融回测的时间自我认知基准测试},
+  abstract = {Financial backtests of large language models (LLMs) are meaningful only if the model did not already know the outcomes it is asked to predict. Practitioners guard against this by trusting a vendor's stated knowledge cutoff, by asking the model what it knows, or by instructing it to answer as of a past date. To verify whether any of these safeguards can be trusted, we introduce FinDendro, a benchmark of 2,226 dated U.S. facts from 1999 to 2026, covering monthly macroeconomic series, month-end stock prices and Federal Reserve decisions. Each fact yields four prompts: a value question, Recall and Predict questions that pair each candidate value with a claim of knowing or guessing without a declared date, and a Predict question with a historical declared date. Controls for persistence and dominant outcomes keep chance accuracy near 0.27. Results show that for most frontier models, self-reports understate knowledge. GPT-5 answers 76% of controlled facts correctly but claims to know 38%, and answers 61% of the facts it says it does not know. Knowledge claims can persist beyond the measured knowledge boundary, by up to seven quarters, and a declared date removes most of the claims of prior knowledge while leaving accuracy unchanged. Backtests inside a model's training window therefore cannot be certified leak-free by self-report, instruction or stated cutoff. These findings motivate behavioral measurement of temporal knowledge boundaries, and FinDendro provides a benchmark and proce},
+}
+
+@misc{sophia_ananiadou_9456f1d8d3241cb4,
+  title = {Can LLMs Understand What They Predict? Evaluating Latent Causal Structure Inference in Financial Markets},
+  author = {Yixiang Zheng and Yuechen Jiang and Zhiwei Liu and Jimin Huang and Yuyan Wang and Sophia Ananiadou},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.23533},
+  url = {https://arxiv.org/abs/2611.23533},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：大型语言模型能理解它们的预测吗？金融市场中潜在因果结构推断评估},
+  abstract = {Large language models (LLMs) are increasingly evaluated through their ability to predict future outcomes, implicitly assuming that predictive success reflects an understanding of the underlying system. However, accurate predictions can often be achieved without recovering the latent mechanisms that generate observable outcomes. To examine this assumption, we introduce LUCID, a benchmark that evaluates whether models can infer latent market structures from event descriptions and historical financial observations. Models generate event-induced causal graphs representing inferred market structure and are evaluated through a reconstruction-based framework. Our evaluation of 6 open-weight and proprietary LLMs shows that adding their generated graphs generally reduces reconstruction quality compared with using historical observations alone, although a few metrics improve. These findings suggest that inferring informative, event-specific market structures from observable evidence remains challenging for the evaluated LLMs.},
+}
+
 @misc{sophia_ananiadou_b08cdd4d4fe1eb3a,
   title = {Can LLMs Write Reliable Rubrics? A Meta-Evaluation for Experiment Reproduction},
   author = {Yizhi Li and Chenghua Lin and Hanhua Hong and Luu Gia Huy and Sophia Ananiadou and Jung-Jae Kim and Jiaoyan Chen},
@@ -16,6 +38,7 @@
   url = {https://doi.org/10.48550/ARXIV.2607.12835},
   howpublished = {CoRR},
   annotation = {中文辅助译名：大语言模型可以写出可靠的评分标准吗？实验再现的元评估},
+  abstract = {Rubric-based evaluation is a promising approach for assessing open-ended outputs from LLM-based research agents, particularly in paper reproduction, where direct paper-to-repository comparison is prone to hallucination. However, constructing paper-specific rubrics requires substantial expert effort, limiting the scalability of benchmarks such as PaperBench. In this work, we present, to our knowledge, the first systematic meta-evaluation of LLM-generated rubrics for paper reproduction. We reformulate rubrics into a checklist-style format and evaluate four generation settings across two backbone models. We meta-evaluate generated rubrics intrinsically by semantic similarity and extrinsically by score alignment with ground-truth rubrics. Our results show that the augmented settings substantially improves downstream evaluation alignment, with the strongest setting approaching the human baseline, while intrinsic gains are more modest. Further analyses reveal that LLM-generated rubrics are often overly fine-grained, biased toward high scores, and less adaptive to paper domains, highlighting both the affordances and limitations.},
 }
 
 @misc{sophia_ananiadou_e61fb78b063f6362,
@@ -82,6 +105,16 @@
   abstract = {Cochrane systematic reviews evaluate the effectiveness and safety of medical interventions.Patients can benefit from clinicians' integration of outcomes of these reviews into their daily practices.However, systematic reviews are usually long documents; even their abstracts can extend to 1000 words, making rapid appraisal challenging for busy health professionals.Large language models (LLMs) offer potential to further distil these abstracts.Nevertheless, generating high-quality, clinician-oriented summaries in this context is non-trivial.They must comprehensively cover the original abstract, while remaining accurate and professionally acceptable, i.e., retaining all clinically important details.To address this challenge, we have developed a novel dataset, PsycSumEval, comprising summaries generated by four different LLMs for 115 Cochrane abstracts concerning mental health.Psychiatrists evaluated each summary across nine content dimensions, assigning scores and providing free-text justifications that highlight inaccuracies and missing details.The corpus provides fine-grained insight into how psychiatrists assess professional acceptability of compressed medical evidence.Rather than treating agreement as a merely statistical endpoint, we capture structured expert judgments alongside their rationales, enabling transparent analysis of where professional norms are stable and where interpretive latitude persists.We contribute both a rigorous evaluation dataset and an explicit model o},
 }
 
+@misc{sophia_ananiadou_8d6aeed73599cfe9,
+  title = {Recognition Is Not Grounding: Benchmarking Multilingual Financial Evidence Extraction},
+  author = {Yanguang Liu and Yan Wang and Sophia Ananiadou and Polydoros Giannouris and Víctor Gutiérrez-Basulto and Nadhem Zmandar and Xueqing Peng and Yi Han and Lingfei Qian},
+  year = {2026},
+  doi = {10.48550/ARXIV.2610.19432},
+  url = {https://doi.org/10.48550/ARXIV.2610.19432},
+  howpublished = {CoRR},
+  annotation = {中文辅助译名：认知不是落地：多语言金融证据提取基准测试},
+}
+
 @misc{sophia_ananiadou_f4131b1881e27946,
   title = {All That Glisters Is Not Gold: A Benchmark for Reference-Free Counterfactual Financial Misinformation Detection},
   author = {Jimin Huang and Ziyang Xu and Xi Chen and Yupeng Cao and Prayag Tiwari and Yuechen Jiang and Zhiyang Deng and Sophia Ananiadou and Alejandro Lopez-Lira and Yueru He and Chen Xu and Jun'ichi Tsujii and Zhiwei Liu},
@@ -91,6 +124,17 @@
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：闪闪发光的并非黄金：无参考反事实金融错误信息检测的基准},
   abstract = {We introduce RFC-Bench, a benchmark for evaluating large language models on financial misinformation under realistic news. RFC-Bench operates at the paragraph level and captures the contextual complexity of financial news where meaning emerges from dispersed cues. The benchmark defines two complementary tasks: reference-free misinformation detection and comparison-based diagnosis using paired original–perturbed inputs. Experiments reveal a consistent pattern: performance is substantially stronger when comparative context is available, while reference-free settings expose significant weaknesses, including unstable predictions and elevated invalid outputs. These results indicate that current models struggle to maintain coherent belief states without external grounding. By highlighting this gap, RFC-Bench provides a structured testbed for studying reference-free reasoning and advancing more reliable financial misinformation detection in real-world settings.},
+}
+
+@misc{sophia_ananiadou_c7e33d500a7937b6,
+  title = {The Market Is the Reward: Design Markets, Not Just Traders for Human-AI Collective Intelligence},
+  author = {Yankai Chen and Xueqing Peng and Alejandro Lopez-Lira and Yuehua Tang and Michał Dzieliński and Yijia Zhao and Jimin Huang and Xue Liu and Sophia Ananiadou},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.14564},
+  url = {https://arxiv.org/abs/2611.14564},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：市场就是回报：设计市场，而不仅仅是交易者，以实现人机集体智能},
+  abstract = {Learning agents are becoming market participants, yet machine learning still treats the market as a fixed environment, although its payoff rule is the reward agents learn from. This position paper argues that financial AI should build HyperMarkets for human-AI collective intelligence, and not only the agents that trade in them: markets whose liquidity provision, information production, outcome determination, and trading rule are performed or adapted by learning agents and designed jointly toward explicit market-level objectives. In a pre-registered simulation with Claude agents trading for principals, joint design raises a market-level objective by 79% over separately tuned functions, through a trading rule that helps only when slow traders are present, and how evidence is paid for decides whether a stronger agent earns more for its principal. We state when fixed rules or non-market aggregation should be preferred and what findings would refute the case.},
 }
 
 @misc{sophia_ananiadou_b441994d2ccf7b61,
@@ -132,7 +176,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2608.30311},
   url = {https://doi.org/10.48550/ARXIV.2608.30311},
-  howpublished = {CoRR},
+  howpublished = {ACM Conference on Human-AI Complementarity and Alignment},
   annotation = {中文辅助译名：一个人工智能信号，多种人类判断：在线信息传播中基于人工智能的可信度指标的贝叶斯级联分析},
   abstract = {Social media platforms increasingly use AI-based credibility indicators to help users judge misinformation. Unlike individual human-AI decision-making, these indicators are embedded in information spread: users see both an AI prediction and earlier judgments shaped by the same AI, and their own judgments may then enter the public history. Yet how to analytically characterize this process remains under-explored. We therefore introduce a social-learning lens for this setting by extending the classical Bayesian cascade model with the AI indicator as a shared public signal. The resulting Gateway condition compares the evidence from the AI prediction with users’ private impressions. Through this view, we show that AI changes what public history means. Crowd agreement may reflect accumulated independent human evidence, or repeated dependence on the same AI prediction. This creates a preservation–correction trade-off: stronger reliance on AI can preserve correct predictions, but can also lock in incorrect ones by blocking corrective private impressions. We calibrate the model using human-subject data on news veracity judgments. Although the AI outperforms human users, the average user weights it below her own impression but above several peer judgments, while individual users vary from discounting the AI to relying on it enough to cascade. Simulations show that over-reliance on a weak AI is especially harmful, and that diversifying AI signals across users can better keep the crowd i},
 }
@@ -178,6 +222,7 @@
   url = {https://doi.org/10.1007/S00146-025-02721-Z},
   howpublished = {AI Soc.},
   annotation = {中文辅助译名：语言和文本到图像模型中的宗教偏见景观：分析、检测和消除偏见策略},
+  abstract = {Note: This paper includes examples of potentially offensive content related to religious bias, presented solely for academic purposes. The widespread adoption of language models highlights the need for critical examinations of their inherent biases, particularly concerning religion. This study systematically investigates religious bias in both language models and text-to-image generation models, analyzing both open-source and closed-source systems. We construct approximately 400 unique, naturally occurring prompts to probe language models for religious bias across diverse tasks, including mask filling, prompt completion, and image generation. Our experiments reveal concerning instances of underlying stereotypes and biases associated disproportionately with certain religions. Additionally, we explore cross-domain biases, examining how religious bias intersects with demographic factors such as gender, age, and nationality. This study further evaluates the effectiveness of targeted debiasing techniques by employing corrective prompts designed to mitigate the identified biases. Our findings demonstrate that language models continue to exhibit significant biases in both text and image generation tasks, emphasizing the urgent need to develop fairer language models to achieve global acceptability.},
 }
 
 @misc{sophia_ananiadou_8914ce24b33c27e5,
@@ -188,6 +233,7 @@
   url = {https://doi.org/10.48550/ARXIV.2604.07338},
   howpublished = {CoRR},
   annotation = {中文辅助译名：Appear2Meaning：从图像进行结构化文化元数据推断的跨文化基准},
+  abstract = {A cultural object is a trace of the people who made it, and knowing who made it, where, and when shapes how it is catalogued, valued, and returned. Vision-language models now describe such objects for museum collections, yet whether they can recover this knowledge from an image has not been tested. We introduce Pothen, a benchmark of 750 objects from the Metropolitan Museum of Art and the Getty in which a model predicts an object's title, culture, period, origin, and creator from its image alone, scored against curator-written catalogue records by an LLM judge calibrated on human annotation. Across nine models, mean field scores are 36.16% to 49.82%, but all five fields match for only 2.13% to 7.87% of objects. Images raise culture, period, and origin scores by 12.6 to 32.2 points for two models tested without them, and 83.52% of creator matches occur alongside an incorrect field. Models read visual evidence and hold facts about objects but do not bind them into one attribution, and in our error analysis their attributions follow the style an object resembles rather than the record of its making.},
 }
 
 @misc{sophia_ananiadou_c4b7e791db42f950,
@@ -289,6 +335,17 @@
   abstract = {Multi-step symbolic reasoning is essential for robust financial analysis; yet, current benchmarks largely overlook this capability. Existing datasets such as FinQA and ConvFinQA emphasize final numerical answers while neglecting the intermediate reasoning steps required for transparency and verification. To address this gap, we introduce FinChain, the first benchmark specifically designed for verifiable Chain-of-Thought evaluation in finance. FinChain spans 58 topics across 12 financial domains, each represented by parameterized symbolic templates with executable Python code that enable fully machine-verifiable reasoning and scalable, contamination-free data generation. To assess reasoning capacity, we propose ChainEval, a dynamic alignment measure that jointly evaluates both the final-answer correctness and the step-level reasoning consistency. Our evaluation of 26 leading LLMs reveals that even frontier LLMs exhibit clear limitations in symbolic financial reasoning, while domain-adapted and math-enhanced fine-tuned models can substantially narrow this gap. Overall, FinChain exposes persistent weaknesses in multi-step financial reasoning and provides a foundation for developing trustworthy, interpretable, and verifiable financial AI. This project is available at https://github.com/mbzuai-nlp/finchain.git.},
 }
 
+@misc{sophia_ananiadou_adf7f00a58124e17,
+  title = {FINCOSMOS: An Open-World Evaluation Paradigm for Agents in Finance},
+  author = {Yupeng Cao and Xueqing Peng and Lingfei Qian and Haohang Li and Yangyang Yu and Anke Xu and Wenbo Cao and Yan Wang and Yuechen Jiang and Yuyan Wang and Zhuohan Xie and Yankai Chen and Zehan Li and Jimin Huang and Xue Liu and Jian‐Yun Nie and Sophia Ananiadou},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.07464},
+  url = {https://arxiv.org/abs/2611.07464},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：FINCOSMOS：金融代理的开放世界评估范式},
+  abstract = {Language agents increasingly work for users on the open Web, and finance is where trusting them is hardest. The data must come from the Web, the strategy lives in the user's head, and correctness depends on time, so an agent can fail silently: a strategy the user never asked for, unverified data, or a backtest that uses the future yields a report as convincing as a correct one. Existing benchmarks close the world somewhere, fixing the task, the data, or the timeline, and thereby remove these failures instead of measuring them. We introduce FINCOSMOS, an open-world evaluation paradigm for agents doing financial work. A simulated user holds a hidden strategy sampled from a compositional grammar and reveals it only when asked. The agent receives no data, so it must acquire data from the Web, build its own backtest under a data cutoff, and deliver verifiable results. Grading needs no reference answer. Programs verify point-in-time correctness and recompute every reported metric, the delivered strategy is checked against the hidden specification, and a run is accepted only when the user is satisfied and none of 15 veto checks fails. Across four coding agents and a model without tools in 150 sessions, no session is accepted: every session that the simulated user signed off fails a program check, and agents raise only 54--64\% of the details they were not told. Human experts attribute 88.33\% of failures to the agents. With FINCOSMOS feedback, an agent with persistent memory learned},
+}
+
 @misc{sophia_ananiadou_1534f32d708f6938,
   title = {Herculean: An Agentic Benchmark for Financial Intelligence},
   author = {Yuehua Tang and Kaleb E. Smith and Arman Cohan and Zhuohan Xie and Xiao-Yang Liu and Yupeng Cao and Shuyao Wang and Linhai Ma and Xi Chen and Jimin Huang and Lingfei Qian and Wenbo Cao and Weijin Liu and Qiyuan Zhang and Prayag Tiwari and Fan Zhang and Yijia Zhao and Yuyan Wang and Jiahuan Pei and Mingquan Lin and Zichen Zhao and Nuo Chen and Mohsinul Kabir and Ayesha Gull and Yonghan Yang and Xuguang Ai and Yankai Chen and Yuechen Jiang and Anke Xu and Yilun Zhao and Víctor Gutiérrez-Basulto and Muhammad Usman Safder and Vincent Jim Zhang and Yi Han and Alejandro Lopez-Lira and Tianshi Cai and Fuyuan Lyu and Rania Elbadry and Yuyang Dai and Haolun Wu and Fengbin Zhu and Jerry Huang and Polydoros Giannouris and Xueqing Peng and Zimu Wang and Yueru He and Haohang Li and Ye Yuan and Ruoyu Xiang and Yixiang Zheng and Youzhong Dong and Yangyang Yu and Huan He and Jian-Yun Nie and Xue (Steve) Liu and Xiaoyu Wang and Jun'ichi Tsujii and Sophia Ananiadou and Zhiwei Liu and Mingyang Jiang and Yuqing Guo and Peng Lu and Yan Wang},
@@ -360,7 +417,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2604.18272},
   url = {https://doi.org/10.48550/ARXIV.2604.18272},
-  howpublished = {CoRR},
+  howpublished = {Workshop on Multilinguality in the Era of Large Language Models (MeLLM)},
   annotation = {中文辅助译名：MFMDQwen：基于大语言模型的多语言金融错误信息检测},
   abstract = {Financial misinformation poses significant threats to financial market stability and individuals’ investment decisions. The multilingual environment and the inherent complexity of financial information present substantial challenges for Multilingual Financial Misinformation Detection (MFMD). Existing LLM-based approaches for financial misinformation detection primarily focus on English and a single financial misinformation detection task, which limits their ability to capture multilingual contexts and complex features. In this paper, we propose MFMDQwen, the first open-source LLM designed for MFMD tasks. Furthermore, we introduce MFMD4Instruction, the first instruction dataset supporting MFMD with LLMs, covering English, Chinese, Greek, and Bengali. We also construct MFMDBench, a benchmark dataset for evaluating the MFMD capabilities of LLMs. Experimental results on MFMDBench demonstrate that our model outperforms existing open-source LLMs.},
 }
@@ -450,6 +507,7 @@
   url = {https://doi.org/10.48550/ARXIV.2604.09037},
   howpublished = {CoRR},
   annotation = {中文辅助译名：SiMing-Bench：通过临床技能视频中的连续交互评估程序的正确性},
+  abstract = {Current video benchmarks for multimodal large language models (MLLMs) focus on event recognition, temporal ordering, and long-context recall, but overlook a harder capability required for expert procedural judgment: tracking how ongoing interactions update the procedural state and thereby determine the correctness of later actions. We introduce SiMing-Bench, the first benchmark for evaluating this capability from full-length clinical skill videos. It targets rubric-grounded process-level judgment of whether interaction-driven state updates preserve procedural correctness across an entire workflow. SiMing-Bench is instantiated with SiMing-Score, a physician-annotated dataset of real clinical skill examination videos spanning cardiopulmonary resuscitation, automated external defibrillator operation, and bag-mask ventilation, each paired with a standardized step-wise rubric and dual-expert labels. Across diverse open- and closed-source MLLMs, we observe consistently weak agreement with physician judgments. Moreover, weak performance on rubric-defined intermediate steps persists even when overall procedure-level correlation appears acceptable, suggesting that coarse global assessment substantially overestimates current models' procedural judgment ability. Additional analyses with binary step judgment and step-aligned clips indicate that the bottleneck is not merely fine-grained scoring or temporal localization, but modeling how continuous interactions update procedural state over},
 }
 
 @misc{sophia_ananiadou_75593a479e1a47d3,
@@ -471,6 +529,7 @@
   url = {https://doi.org/10.48550/ARXIV.2601.14063},
   howpublished = {CoRR},
   annotation = {中文辅助译名：XCR-Bench：评估大语言模型文化推理的多任务基准},
+  abstract = {Cross-cultural competence in large language models (LLMs) requires understanding and adapting Culture-Specific Items (CSIs) across varying cultural contexts. However, progress in evaluating this capability remains limited by the lack of high-quality CSI-annotated corpora with parallel cross-cultural sentence pairs. We introduce XCR-Bench, a Cross(X)-Cultural Reasoning Benchmark containing 4.1k parallel sentences and 1,098 CSIs across three reasoning tasks. XCR-Bench integrates Newmark's CSI framework with Hall's Triad of Culture, enabling evaluation across levels of cultural visibility -- from observable practices to implicit social norms and values. Experiments on eight multilingual LLMs show that state-of-the-art models exhibit consistent weaknesses in identifying and adapting specific categories of CSIs, revealing a gap between surface-level recall and explicit cultural reasoning. Performance declines significantly on culturally sensitive categories and deeper cultural levels (p<0.005, 8/8 models), and adaptation quality varies systematically across target cultures and Bengali regional variants, indicating encoded regional and ethno-religious biases even within a single linguistic setting. We publicly release the corpus and code to support future research on cross-cultural NLP.},
 }
 
 @misc{sophia_ananiadou_4b35e33cafb98d07,
@@ -514,6 +573,7 @@
   url = {https://doi.org/10.48550/ARXIV.2510.11695},
   howpublished = {CoRR},
   annotation = {中文辅助译名：当智能体交易时：LLM智能体的实时多市场交易基准},
+  abstract = {Although Large Language Model (LLM)-based agents are increasingly used in financial trading, it remains unclear whether they can reason and adapt in live markets, as most studies test models instead of agents, cover limited periods and assets, and rely on unverified data. To address these gaps, we introduce Agent Market Arena (AMA), the first lifelong, real-time benchmark for evaluating LLM-based trading agents across multiple markets. AMA integrates verified trading data, expert-checked news, and diverse agent architectures within a unified trading framework, enabling fair and continuous comparison under real conditions. It implements four agents, including InvestorAgent as a single-agent baseline, TradeAgent and HedgeFundAgent with different risk styles, and DeepFundAgent with memory-based reasoning, and evaluates them across GPT-4o, GPT-4.1, Claude-3.5-haiku, Claude-sonnet-4, and Gemini-2.0-flash. Live experiments on both cryptocurrency and stock markets demonstrate that agent frameworks display markedly distinct behavioral patterns, spanning from aggressive risk-taking to conservative decision-making, whereas model backbones contribute less to outcome variation. AMA thus establishes a foundation for rigorous, reproducible, and continuously evolving evaluation of financial reasoning and trading intelligence in LLM-based agents.},
 }
 
 @misc{sophia_ananiadou_bd33507fe5086e45,
@@ -554,7 +614,7 @@
   url = {https://doi.org/10.18653/V1/2025.EMNLP-MAIN.567},
   howpublished = {EMNLP},
   annotation = {中文辅助译名：反向注意力：理解和增强大型语言模型中的多跳推理},
-  abstract = {We investigate how large language models (LLMs) perform latent multi-hop reasoning in prompts like "Wolfgang Amadeus Mozart's mother's spouse is". To analyze this process, we introduce logit flow, an interpretability method that traces how logits propagate across layers and positions toward the final prediction. Using logit flow, we identify four distinct stages in single-hop knowledge prediction: (A) entity subject enrichment, (B) entity attribute extraction, (C) relation subject enrichment, and (D) relation attribute extraction. Extending this analysis to multi-hop reasoning, we find that failures often stem from the relation attribute extraction stage, where conflicting logits reduce prediction accuracy. To address this, we propose back attention, a novel mechanism that enables lower layers to leverage higher-layer hidden states from different positions during attention computation. With back attention, a 1-layer transformer achieves the performance of a 2-layer transformer. Applied to five LLMs, back attention improves accuracy on five reasoning datasets, demonstrating its effectiveness in enhancing latent multi-hop reasoning ability.},
+  abstract = {We investigate how large language models (LLMs) perform latent multi-hop reasoning in prompts like “Wolfgang Amadeus Mozart’s mother’s spouse is”. To analyze this process, we introduce logit flow, an interpretability method that traces how logits propagate across layers and positions toward the final prediction. Using logit flow, we identify four distinct stages in single-hop knowledge prediction: (A) entity subject enrichment, (B) entity attribute extraction, (C) relation subject enrichment, and (D) relation attribute extraction. Extending this analysis to multi-hop reasoning, we find that failures often stem from the relation attribute extraction stage, where conflicting logits reduce prediction accuracy. To address this, we propose back attention, a novel mechanism that enables lower layers to leverage higher-layer hidden states from different positions during attention computation. With back attention, a 1-layer transformer achieves the performance of a 2-layer transformer. Applied to five LLMs, back attention improves accuracy on five reasoning datasets, demonstrating its effectiveness in enhancing latent multi-hop reasoning ability. Code and data is available at https://github.com/zepingyu0512/back-attention.},
 }
 
 @misc{sophia_ananiadou_15be88112c026311,
@@ -574,7 +634,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2510.25967},
   url = {https://doi.org/10.48550/ARXIV.2510.25967},
-  howpublished = {CoRR},
+  howpublished = {Language Resources and Evaluation Conference (LREC)},
   annotation = {中文辅助译名：跨文化翻译中的语义标签漂移},
   abstract = {Machine Translation (MT) is widely employed to address resource scarcity in low-resource languages by translating data from high-resource languages.While sentiment preservation in translation has long been studied, a critical but underexplored factor is the role of cultural alignment between source and target languages.In this paper, we hypothesize that semantic labels drift or are altered during MT due to cultural divergence.Through a series of experiments across culturally sensitive and neutral domains, we establish three key findings: (1) MT systems, including modern Large Language Models (LLMs), induce label drift during translation, particularly in culturally sensitive domains; (2) unlike earlier statistical MT tools, LLMs encode cultural knowledge, and leveraging this knowledge can amplify label drift; and (3) cultural similarity or dissimilarity between source and target languages is a crucial determinant of label preservation.Our findings highlight that neglecting cultural factors in MT not only undermines label fidelity but also risks misinterpretation and cultural conflict in downstream applications.We release our codebase to facilitate future research in cross-cultural translation: https://github.com/mohsinulkabir14/label_drift.This paper includes examples that may contain offensive or sensitive language, presented solely for research and demonstration purposes.},
 }
@@ -792,6 +852,7 @@
   url = {https://doi.org/10.48550/ARXIV.2506.14028},
   howpublished = {CoRR},
   annotation = {中文辅助译名：MultiFinBen：金融 LLM 评估的多语言、多模式和难度感知基准},
+  abstract = {Real-world financial analysis involves information across multiple languages and modalities, from reports and news to scanned filings and meeting recordings. Yet most existing evaluations of LLMs in finance remain text-only, monolingual, and largely saturated by current models. To bridge these gaps, we present MultiFinBen, the first expert-annotated multilingual (five languages) and multimodal (text, vision, audio) benchmark for evaluating LLMs in realistic financial contexts. MultiFinBen introduces two new task families: multilingual financial reasoning, which tests cross-lingual evidence integration from filings and news, and financial OCR, which extracts structured text from scanned documents containing tables and charts. Rather than aggregating all available datasets, we apply a structured, difficulty-aware selection based on advanced model performance, ensuring balanced challenge and removing redundant tasks. Evaluating 21 leading LLMs shows that even frontier multimodal models like GPT-4o achieve only 46.01% overall, stronger on vision and audio but dropping sharply in multilingual settings. These findings expose persistent limitations in multilingual, multimodal, and expert-level financial reasoning. All datasets, evaluation scripts, and leaderboards are publicly released.},
 }
 
 @misc{sophia_ananiadou_ddb2d02cf70bef6b,
@@ -800,7 +861,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2511.22409},
   url = {https://doi.org/10.48550/ARXIV.2511.22409},
-  howpublished = {CoRR},
+  howpublished = {MODELSWARD},
   annotation = {中文辅助译名：NOMAD：根据自然语言需求生成 UML 类图的多智能体 LLM 系统},
   abstract = {Large Language Models (LLMs) are increasingly utilised in software engineering, yet their ability to generate structured artefacts such as UML diagrams remains underexplored. In this work we present NOMAD, a cognitively inspired, modular multi-agent framework that decomposes UML generation into a series of role-specialised subtasks. Each agent handles a distinct modelling activity, such as entity extraction, relationship classification, and diagram synthesis, mirroring the goal-directed reasoning processes of an engineer. This decomposition improves interpretability and allows for targeted verification strategies. We evaluate NOMAD through a mixed design: a large case study (Northwind) for in-depth probing and error analysis, and human-authored UML exercises for breadth and realism. NOMAD outperforms all selected baselines, while revealing persistent challenges in fine-grained attribute extraction. Building on these observations, we introduce the first systematic taxonomy of errors in LLM-generated UML diagrams, categorising structural, relationship, and semantic/logical. Finally, we examine verification as a design probe, showing its mixed effects and outlining adaptive strategies as promising directions. Together, these contributions position NOMAD as both an effective framework for UML class diagram generation and a lens onto the broader research challenges of reliable language-to-model workflows.},
 }
@@ -953,7 +1014,7 @@
   year = {2024},
   doi = {10.48550/ARXIV.2401.02984},
   url = {https://doi.org/10.48550/ARXIV.2401.02984},
-  howpublished = {CoRR},
+  howpublished = {Current Treatment Options in Psychiatry},
   annotation = {中文辅助译名：精神卫生保健中的大型语言模型：范围界定审查},
   abstract = {Objective This review aims to deliver a comprehensive analysis of Large Language Models (LLMs) utilization in mental health care, evaluating their effectiveness, identifying challenges, and exploring their potential for future application. Materials and Methods A systematic search was performed across multiple databases including PubMed, Web of Science, Google Scholar, arXiv, medRxiv, and PsyArXiv in November 2023. The review includes all types of original research, regardless of peer-review status, published or disseminated between October 1, 2019, and December 2, 2023. Studies were included without language restrictions if they employed LLMs developed after T5 and directly investigated research questions within mental health care settings. Results Out of an initial 313 articles, 34 were selected based on their relevance to LLMs applications in mental health care and the rigor of their reported outcomes. The review identified various LLMs applications in mental health care, including diagnostics, therapy, and enhancing patient engagement. Key challenges highlighted were related to data availability and reliability, the nuanced handling of mental states, and effective evaluation methods. While LLMs showed promise in improving accuracy and accessibility, significant gaps in clinical applicability and ethical considerations were noted. Conclusion LLMs hold substantial promise for enhancing mental health care. For their full potential to be realized, emphasis must be placed on d},
 }
@@ -3162,7 +3223,7 @@
   url = {https://doi.org/10.18653/v1/2025.bionlp-1.31},
   howpublished = {BioNLP@ACL},
   annotation = {中文辅助译名：BioLaySumm 2025 生物医学研究文章和放射学报告的非专业总结共享任务概述},
-  abstract = {Chenghao Xiao, Kun Zhao, Xiao Wang, Siwei Wu, Sixing Yan, Tomas Goldsack, Sophia Ananiadou, Noura Al Moubayed, Liang Zhan, William K. Cheung, Chenghua Lin. Proceedings of the 24th Workshop on Biomedical Language Processing. 2025.},
+  abstract = {This paper presents the setup and results of the third edition of the BioLaySumm shared task on Lay Summarization of Biomedical Research Articles and Radiology Reports, hosted at the BioNLP Workshop at ACL 2025. In this task edition, we aim to build on the first two editions’ successes by further increasing research interest in this important task and encouraging participants to explore novel approaches that will help advance the state-of-the-art. Specifically, we introduce the new task of Radiology Report Generation with Layman’s terms, which is parallel to the task of lay summarization of biomedical articles in the first two editions. Overall, our results show that a broad range of innovative approaches were adopted by task participants, including inspiring explorations of latest RL techniques adopted in the training of general-domain large reasoning models.},
 }
 
 @misc{sophia_ananiadou_5ed03acb742f34e1,

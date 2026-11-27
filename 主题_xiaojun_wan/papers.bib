@@ -44,9 +44,10 @@
   title = {PROS: Towards Compute-Efficient RLVR via Rollout Prefix Reuse},
   author = {Xiaojun Wan and Baizhou Huang},
   year = {2026},
-  url = {https://dblp.org/rec/conf/iclr/HuangW26},
+  url = {https://proceedings.iclr.cc/paper_files/paper/2026/hash/4badb55ba9c18bccb9d4146be328a948-Abstract-Conference.html},
   howpublished = {ICLR},
   annotation = {中文辅助译名：优点：通过 Rollout 前缀重用实现计算高效的 RLVR},
+  abstract = {Large reasoning models (LRMs) trained with Reinforcement Learning with Verifiable Rewards (RLVR) have achieved remarkable progress on complex reasoning tasks. However, RLVR heavily relies on on-policy rollout generation, whose cost grows rapidly with rollout length and model size, eventually becoming the training bottleneck. Our empirical analysis reveals that independent rollouts for the same query often share similar early steps, indicating substantial redundancy. To address this, we propose Pros ( P refix R euse for O n-policy S ampling), a paradigm that reuses promising prefixes of historical rollouts in RLVR training. Pros appends these self-generated partial rollouts to the original queries to form Augmented Queries , which are then used as regular training inputs in subsequent iterations, thereby reducing redundant computation. To select training batch from augmented queries, Pros adopts a hierarchical Bayesian model to estimate their pass rates and prioritize those with the highest reward uncertainty. Experiments across diverse settings show that Pros consistently improves training efficiency and achieves higher accuracy than strong baselines. These results highlight Pros as a practical path toward scalable and compute-efficient RLVR.},
 }
 
 @misc{xiaojun_wan_30beb5e12d3af40d,
@@ -67,6 +68,7 @@
   url = {https://doi.org/10.48550/ARXIV.2603.14410},
   howpublished = {CoRR},
   annotation = {中文辅助译名：BiT-MCTS：一种基于主题的双向 MCTS 方法来生成中国小说},
+  abstract = {Generating long-form linear fiction from open-ended themes remains a major challenge for large language models, which frequently fail to guarantee global structure and narrative diversity when using premise-based or linear outlining approaches. We present BiT-MCTS, a theme-driven framework that operationalizes a "climax-first, bidirectional expansion" strategy motivated by Freytag's Pyramid. Given a theme, our method extracts a core dramatic conflict and generates an explicit climax, then employs a bidirectional Monte Carlo Tree Search (MCTS) to expand the plot backward (rising action, exposition) and forward (falling action, resolution) to produce a structured outline. A final generation stage realizes a complete narrative from the refined outline. We construct a Chinese theme corpus for evaluation and conduct extensive experiments across three contemporary LLM backbones. Results show that BiT-MCTS improves narrative coherence, plot structure, and thematic depth relative to strong baselines, while enabling substantially longer, more coherent stories according to automatic metrics and human judgments.},
 }
 
 @misc{xiaojun_wan_21bf23de0f20ec91,
@@ -97,6 +99,7 @@
   url = {https://doi.org/10.48550/ARXIV.2605.29339},
   howpublished = {CoRR},
   annotation = {中文辅助译名：DMC-CF：因果推理的动态多模态 CounterFactual QA 基准},
+  abstract = {With the rapid advancement of multimodal large language models (MLLMs), models have demonstrated increasingly powerful multimodal capabilities. However, whether MLLMs trained through statistical learning can truly understand the causal relationships underlying the real world remains a key research question. In recent years, numerous multimodal causal reasoning datasets have been proposed. Nevertheless, these datasets are either limited in scale or constructed from synthetic images and videos, cartoon-based content, or other non-realistic multimodal sources. To address these limitations, we collect real-world videos and construct DMC-CF-Static, a large-scale benchmark for multimodal causal counterfactual reasoning. Furthermore, to mitigate issues such as data contamination in traditional static evaluation, we represent causal events using causal graphs and propose the Dynamic Graph Intervention (DGI) framework to build the dynamic evaluation benchmark DMC-CF-Dynamic from DMC-CF-Static. Experimental results on the overall DMC-CF, which includes both static and dynamic evaluation benchmarks, demonstrate that the multimodal causal reasoning capabilities of current multimodal large language models in real-world scenarios still require substantial improvement.},
 }
 
 @misc{xiaojun_wan_d25fd4d2870acc2b,
@@ -128,7 +131,7 @@
   url = {https://doi.org/10.18653/V1/2026.ACL-INDUSTRY.11},
   howpublished = {ACL (6)},
   annotation = {中文辅助译名：HAD：基于综合幻觉分类法的幻觉检测语言模型},
-  abstract = {Fan Xu, Xinyu Hu, Zhenghan Yu, Li Lin, Xu Zhang, Yang Zhang, Wei Zhou, Jinjie Gu, Xiaojun Wan. Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 6: Industry Track). 2026.},
+  abstract = {The increasing reliance on natural language generation (NLG) models, particularly large language models, has raised concerns about the reliability and accuracy of their outputs. A key challenge is hallucination, where models produce plausible but incorrect information. As a result, hallucination detection has become a critical task. In this work, we introduce a comprehensive hallucination taxonomy with 11 categories across various NLG tasks and propose the HAllucination Detection (HAD) models, which integrate hallucination detection, span-level identification, and correction into a single inference process. Trained on an elaborate synthetic dataset of about 90K samples, our HAD models are versatile and can be applied to various NLG tasks. We also carefully annotate a test set for hallucination detection, called HADTest, which contains 2,248 samples. Evaluations on in-domain and out-of-domain test sets show that our HAD models generally outperform the existing baselines, achieving state-of-the-art results on HaluEval, FactCHD, and FaithBench, confirming their robustness and versatility.},
 }
 
 @misc{xiaojun_wan_6a54d26743a96083,
@@ -191,6 +194,7 @@
   url = {https://doi.org/10.48550/ARXIV.2606.07618},
   howpublished = {CoRR},
   annotation = {中文辅助译名：ScaleSweep：通过块级初始化对 LLM 进行准确的 NVFP4 训练后量化},
+  abstract = {NVFP4 is a recently introduced hardware-supported FP4 format that improves the fidelity of 4-bit quantization through fine-grained block scales. However, existing NVFP4 scale initialization methods still primarily rely on AbsMax initialization, which leaves a noticeable gap to the optimal solution. To address this, we propose ScaleSweep, a simple and efficient scale optimization method that sweeps over feasible block scale candidates and selects the candidate that minimizes a target objective. We further provide a theoretical analysis of NVFP4 quantization and derive both lower and upper bounds for the required sweep range under mean square error (MSE) and weighted mean square error (WMSE) between the original tensor and the quantized reconstructed tensor. The proposed bounds substantially reduce the sweep space while preserving the optimal candidate, enabling negligible overhead compared with the baseline quantization operators. Experiments on Llama and Qwen models demonstrate that ScaleSweep consistently improves quantization performance over existing initialization methods and further narrows the gap to full precision. In particular, under aggressive end-to-end quantization of weights, activations, KV cache, and query states, ScaleSweep preserves more than 93% of the full-precision performance.},
 }
 
 @misc{xiaojun_wan_b5e4ed856abf5e23,
@@ -201,6 +205,7 @@
   url = {https://doi.org/10.48550/ARXIV.2605.04496},
   howpublished = {CoRR},
   annotation = {中文辅助译名：SCOUT：通过解耦认知状态进行长文本理解的主动信息搜寻},
+  abstract = {Long-Text Understanding (LTU) at million-token scale requires balancing reasoning fidelity with computational efficiency. Frontier long-context LLMs can process millions of token contexts end-to-end, but they suffer from high token consumption and attention dilution. In parallel, specialized LTU agents often sacrifice fidelity through task-agnostic abstractions like graph construction or indexing. We identify a key insight for LTU: query-relevant information is typically sparse relative to the full document, so effective reasoning should rely on a query-sufficient subset rather than the entire context. To address this, we propose SCOUT, a new paradigm for LTU that shifts from passive processing to active information foraging. It treats the document as an explorable environment and answers from a compact, provenance-grounded epistemic state. Guided by state-level gap diagnosis, SCOUT adaptively alternates between coarse-to-fine exploration and anchored state updates that progressively contract its epistemic state toward query sufficiency. Experiments show that SCOUT matches state-of-the-art proprietary models while reducing token consumption by up to 8x. Moreover, SCOUT remains stable as context length scales, substantially alleviating the practical cost-performance trade-off.},
 }
 
 @misc{xiaojun_wan_6385a99632a96939,
@@ -211,6 +216,7 @@
   url = {https://doi.org/10.48550/ARXIV.2605.17311},
   howpublished = {CoRR},
   annotation = {中文辅助译名：SpecSem-Net：集成光谱和语义特征以实现强大的人工智能生成视频检测},
+  abstract = {The remarkable visual fidelity of recent commercial video generative models, such as Sora and Veo, renders robust AI-generated video detection increasingly essential to prevent synthetic content from being indistinguishable from real videos and exploited for disinformation. However, existing detectors often fail due to an over-reliance on increasingly realistic semantic features, neglecting subtle spectral artifacts. In this paper, we propose SpecSem-Net, the first framework to introduce a semantic-guided spectral denoising mechanism specifically for high-fidelity AI-generated video detection. Specifically, we design a spectral module to extract high-frequency features via Fourier-Transform based filtering. Furthermore, to reduce misjudgments arising from spectral noise, we employ a Gated Merging Mechanism to adaptively fuse semantic context, effectively mitigating spectral noise. Additionally, to evaluate detector performance on the latest top-tier generative models, we construct a comprehensive benchmark comprising 5 SOTA commercial generators. Extensive experiments demonstrate that SpecSem-Net outperforms existing methods, achieving accuracies of 87.25% and 95.59% on our benchmark and public datasets, respectively.},
 }
 
 @misc{xiaojun_wan_fdd85b8f115b4dd5,
@@ -242,7 +248,7 @@
   url = {https://doi.org/10.18653/V1/2025.NAACL-LONG.111},
   howpublished = {NAACL (Long Papers)},
   annotation = {中文辅助译名：分析和评估 NLG 元评估中的相关性度量},
-  abstract = {Mingqi Gao, Xinyu Hu, Li Lin, Xiaojun Wan. Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers). 2025.},
+  abstract = {The correlation between NLG automatic evaluation metrics and human evaluation is often regarded as a critical criterion for assessing the capability of an evaluation metric. However, different grouping methods and correlation coefficients result in various types of correlation measures used in meta-evaluation. In specific evaluation scenarios, prior work often directly follows conventional measure settings, but the characteristics and differences between these measures have not gotten sufficient attention. Therefore, this paper analyzes 12 common correlation measures using a large amount of real-world data from six widely-used NLG evaluation datasets and 32 evaluation metrics, revealing that different measures indeed impact the meta-evaluation results. Furthermore, we propose three perspectives that reflect the capability of meta-evaluation: discriminative power, ranking consistency, and sensitivity to score granularity. We find that the measure using global grouping and Pearson correlation coefficient exhibits the best performance in both discriminative power and ranking consistency. Besides, the measures using system-level grouping or Kendall correlation are the least sensitive to score granularity.},
 }
 
 @misc{xiaojun_wan_c491c053fa586907,
@@ -275,6 +281,7 @@
   url = {https://doi.org/10.48550/ARXIV.2508.18780},
   howpublished = {CoRR},
   annotation = {中文辅助译名：利用基于规则的强化学习来增强语法错误纠正},
+  abstract = {Grammatical error correction is a significant task in NLP. Traditional methods based on encoder-decoder models have achieved certain success, but the application of LLMs in this field is still underexplored. Current research predominantly relies on supervised fine-tuning to train LLMs to directly generate the corrected sentence, which limits the model's powerful reasoning ability. To address this limitation, we propose a novel framework based on Rule-Based RL. Through experiments on the Chinese datasets, our Rule-Based RL framework achieves \textbfstate-of-the-art performance, with a notable increase in \textbfrecall. This result clearly highlights the advantages of using RL to steer LLMs, offering a more controllable and reliable paradigm for future development in GEC.},
 }
 
 @misc{xiaojun_wan_a51ddd39cd14c13e,
@@ -416,6 +423,7 @@
   url = {https://doi.org/10.48550/ARXIV.2502.12510},
   howpublished = {CoRR},
   annotation = {中文辅助译名：自动同行评审中大型语言模型的方面引导多级扰动分析},
+  abstract = {We propose an aspect-guided, multi-level perturbation framework to evaluate the robustness of Large Language Models (LLMs) in automated peer review. Our framework explores perturbations in three key components of the peer review process-papers, reviews, and rebuttals-across several quality aspects, including contribution, soundness, presentation, tone, and completeness. By applying targeted perturbations and examining their effects on both LLM-as-Reviewer and LLM-as-Meta-Reviewer, we investigate how aspect-based manipulations, such as omitting methodological details from papers or altering reviewer conclusions, can introduce significant biases in the review process. We identify several potential vulnerabilities: review conclusions that recommend a strong reject may significantly influence meta-reviews, negative or misleading reviews may be wrongly interpreted as thorough, and incomplete or hostile rebuttals can unexpectedly lead to higher acceptance rates. Statistical tests show that these biases persist under various Chain-of-Thought prompting strategies, highlighting the lack of robust critical evaluation in current LLMs. Our framework offers a practical methodology for diagnosing these vulnerabilities, thereby contributing to the development of more reliable and robust automated reviewing systems.},
 }
 
 @misc{xiaojun_wan_46f11ece8fe5bece,
@@ -437,7 +445,7 @@
   url = {https://doi.org/10.18653/V1/2025.NAACL-LONG.460},
   howpublished = {NAACL (Long Papers)},
   annotation = {中文辅助译名：B⁴：对 LLM 水印的黑盒擦除攻击},
-  abstract = {Baizhou Huang, Xiao Pu, Xiaojun Wan. Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers). 2025.},
+  abstract = {Watermarking has emerged as a prominent technique for LLM-generated content detection by embedding imperceptible patterns. Despite supreme performance, its robustness against adversarial attacks remains underexplored. Previous work typically considers a grey-box attack setting, where the specific type of watermark is already known. Some even necessitates knowledge about hyperparameters of the watermarking method. Such prerequisites are unattainable in real-world scenarios. Targeting at a more realistic black-box threat model with fewer assumptions, we here propose B 4 , a black-box scrubbing attack on watermarks. Specifically, we formulate the watermark scrubbing attack as a constrained optimization problem by capturing its objectives with two distributions, a Watermark Distribution and a Fidelity Distribution. This optimization problem can be approximately solved using two proxy distributions. Experimental results across 12 different settings demonstrate the superior performance of B 4 compared with other baselines.},
 }
 
 @misc{xiaojun_wan_7b1b05dd43908213,
@@ -503,6 +511,7 @@
   url = {https://doi.org/10.48550/ARXIV.2510.21182},
   howpublished = {CoRR},
   annotation = {中文辅助译名：KBE-DME：通过知识增强基准演化进行动态多模态评估},
+  abstract = {The rapid progress of multimodal large language models (MLLMs) calls for more reliable evaluation protocols. Existing static benchmarks suffer from the potential risk of data contamination and saturation, leading to inflated or misleading performance evaluations. To address these issues, we first apply Graph formulation to represent a static or dynamic VQA sample. With the formulation, we propose Knowledge-enhanced Benchmark Evolution(KBE), a dynamic multimodal evaluation framework. KBE first analyzes the original static benchmark, then expands it by integrating multimodal knowledge, transforming the static benchmark into a controllable, dynamic evolving version. Crucially, KBE can both reconstruct questions by Re-selecting visual information in the original image and expand existing questions with external textual knowledge. It enables difficulty-controllable evaluation by adjusting the degree of question exploration. Extensive experiments demonstrate that KBE alleviates the risk of data contamination, data saturation, and provides a more comprehensive assessment of MLLM capabilities.},
 }
 
 @misc{xiaojun_wan_8bfecc0af31c4fb3,
@@ -513,6 +522,7 @@
   url = {https://doi.org/10.48550/ARXIV.2507.01335},
   howpublished = {CoRR},
   annotation = {中文辅助译名：LEDOM：开放且基本的反向语言模型},
+  abstract = {Autoregressive language models are trained exclusively left-to-right. We explore the complementary factorization, training right-to-left at scale, and ask what reasoning patterns emerge when a model conditions on future context to predict the past. We train LEDOM, an open-source purely reverse autoregressive language model (2B/7B parameters, 435B tokens), and find it develops capabilities distinct from forward models, including abductive inference, question synthesis, and natural resolution of the reversal curse. We then explore one application of the reverse model: combining forward likelihood $P(y \mid x)$ with reverse posterior $P(x \mid y)$ through noisy channel duality. We propose Reverse Reward, which reranks forward outputs using reverse posterior estimates, and prove that bidirectional scoring penalizes hallucinated reasoning chains whose backward reconstruction degrades. Reverse Reward yields gains of up to 6.6\% on AIME 2024 and 15\% on AMC 2023 across multiple strong baselines. We release all models, code, and data here: https://github.com/Arvid-pku/LEDOM.},
 }
 
 @misc{xiaojun_wan_da70065760f14712,
@@ -545,6 +555,7 @@
   url = {https://doi.org/10.48550/ARXIV.2510.23020},
   howpublished = {CoRR},
   annotation = {中文辅助译名：M3T2IBench：大规模多类别、多实例、多关系文本到图像基准测试},
+  abstract = {Text-to-image models are known to struggle with generating images that perfectly align with textual prompts. Several previous studies have focused on evaluating image-text alignment in text-to-image generation. However, these evaluations either address overly simple scenarios, especially overlooking the difficulty of prompts with multiple different instances belonging to the same category, or they introduce metrics that do not correlate well with human evaluation. In this study, we introduce M$^3$T2IBench, a large-scale, multi-category, multi-instance, multi-relation along with an object-detection-based evaluation metric, $AlignScore$, which aligns closely with human evaluation. Our findings reveal that current open-source text-to-image models perform poorly on this challenging benchmark. Additionally, we propose the Revise-Then-Enforce approach to enhance image-text alignment. This training-free post-editing method demonstrates improvements in image-text alignment across a broad range of diffusion models. \footnoteOur code and data has been released in supplementary material and will be made publicly available after the paper is accepted.},
 }
 
 @misc{xiaojun_wan_f6ac5327be37eed9,
@@ -564,7 +575,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2505.17595},
   url = {https://doi.org/10.48550/ARXIV.2505.17595},
-  howpublished = {CoRR},
+  howpublished = {International Conference on Machine Learning},
   annotation = {中文辅助译名：NeUQI：近最优均匀量化参数初始化},
   abstract = {Large language models (LLMs) achieve impressive performance across domains but face significant challenges when deployed on consumer-grade GPUs or personal devices such as laptops, due to high memory consumption and inference costs. Post-training quantization (PTQ) of LLMs offers a promising solution that reduces their memory footprint and decoding latency. In practice, PTQ with uniform quantization representation is favored due to its efficiency and ease of deployment, as uniform quantization is widely supported by mainstream hardware and software libraries. Recent studies on low-bit uniform quantization have led to noticeable improvements in post-quantization model performance; however, they mainly focus on quantization methodologies, while the initialization of quantization parameters remains underexplored and still relies on the conventional Min-Max formula. In this work, we identify the limitations of the Min-Max formula, move beyond its constraints, and propose NeUQI, a method that efficiently determines near-optimal initialization for uniform quantization. Our NeUQI simplifies the joint optimization of the scale and zero-point by deriving the zero-point for a given scale, thereby reducing the problem to a scale-only optimization. Benefiting from the improved quantization parameters, our NeUQI consistently outperforms existing methods in the experiments with the LLaMA and Qwen families on various settings and tasks. Furthermore, when combined with a lightweight distilla},
 }
@@ -577,6 +588,7 @@
   url = {https://doi.org/10.18653/V1/2025.EMNLP-MAIN.349},
   howpublished = {EMNLP},
   annotation = {中文辅助译名：R-Bind：文本到图像扩散模型中属性和关系绑定的统一增强},
+  abstract = {Text-to-image models frequently fail to achieve perfect alignment with textual prompts, particularly in maintaining proper semantic binding between semantic elements in the given prompt. Existing approaches typically require costly retraining or focus on only correctly generating the attributes of entities (entity-attribute binding), ignoring the cruciality of correctly generating the relations between entities (entity-relation-entity binding), resulting in unsatisfactory semantic binding performance. In this work, we propose a novel training-free method R-Bind that simultaneously improves both entity-attribute and entity-relation-entity binding. Our method introduces three inference-time optimization losses that adjust attention maps during generation. Comprehensive evaluations across multiple datasets demonstrate our approach’s effectiveness, validity, and flexibility in enhancing semantic binding without additional training.},
 }
 
 @misc{xiaojun_wan_4ef1d7ce33f132f6,
@@ -598,6 +610,7 @@
   url = {https://doi.org/10.48550/ARXIV.2510.23023},
   howpublished = {CoRR},
   annotation = {中文辅助译名：UniAIDet：人工智能生成的图像内容检测和定位的统一通用基准},
+  abstract = {With the rapid proliferation of image generative models, the authenticity of digital images has become a significant concern. While existing studies have proposed various methods for detecting AI-generated content, current benchmarks are limited in their coverage of diverse generative models and image categories, often overlooking end-to-end image editing and artistic images. To address these limitations, we introduce UniAIDet, a unified and comprehensive benchmark that includes both photographic and artistic images. UniAIDet covers a wide range of generative models, including text-to-image, image-to-image, image inpainting, image editing, and deepfake models. Using UniAIDet, we conduct a comprehensive evaluation of various detection methods and answer three key research questions regarding generalization capability and the relation between detection and localization. Our benchmark and analysis provide a robust foundation for future research.},
 }
 
 @misc{xiaojun_wan_9a51a91ec81c7b10,
@@ -608,7 +621,7 @@
   url = {https://doi.org/10.18653/V1/2025.NAACL-LONG.209},
   howpublished = {NAACL (Long Papers)},
   annotation = {中文辅助译名：WaterPool：一种语言模型水印，减轻不可察觉性、有效性和鲁棒性之间的权衡},
-  abstract = {Baizhou Huang, Xiaojun Wan. Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers). 2025.},
+  abstract = {Watermarking is a prominent technique to trace the usage of specific large language models (LLMs) by injecting patterns into model-generated content. An ideal watermark should be imperceptible, easily detectable, and robust to text alterations, yet existing methods typically face trade-offs among these properties. This paper utilizes a key-centered scheme to unify existing methods by decomposing a watermark into two components: a key module and a mark module. We show that the trade-off issue is the reflection of the conflict between the scale of the key sampling space during generation and the complexity of key restoration during detection within the key module. To this end, we introduce WaterPool, a simple yet effective key module that preserves a complete key sampling space for imperceptibility while utilizing semantics-based search to improve the key restoration process. WaterPool can integrate seamlessly with existing watermarking techniques, significantly enhancing their performance, achieving near-optimal imperceptibility, and markedly improving their detection efficacy and robustness (+12.73% for KGW, +20.27% for EXP, +7.27% for ITS).},
 }
 
 @misc{xiaojun_wan_4275943bb7ee8449,
@@ -669,7 +682,7 @@
   year = {2024},
   doi = {10.48550/ARXIV.2402.01383},
   url = {https://doi.org/10.48550/ARXIV.2402.01383},
-  howpublished = {CoRR},
+  howpublished = {Computational Linguistics},
   annotation = {中文辅助译名：基于LLM的NLG评估：现状和挑战},
   abstract = {Evaluating natural language generation (NLG) is a vital but challenging problem in natural language processing. Traditional evaluation metrics mainly capturing content (e.g., n-gram) overlap between system outputs and references are far from satisfactory, and large language models (LLMs) such as ChatGPT have demonstrated great potential in NLG evaluation in recent years. Various automatic evaluation methods based on LLMs have been proposed, including metrics derived from LLMs, prompting LLMs, fine-tuning LLMs, and human–LLM collaborative evaluation. In this survey, we first give a taxonomy of LLM-based NLG evaluation methods, and discuss their pros and cons, respectively. Lastly, we discuss several open problems in this area and point out future research directions.},
 }

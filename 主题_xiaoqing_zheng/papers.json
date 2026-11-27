@@ -18,14 +18,15 @@
     "doi": "10.48550/ARXIV.2605.26403",
     "dblp_key": "journals/corr/abs-2605-26403",
     "paper_url": "https://doi.org/10.48550/ARXIV.2605.26403",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2605.26403",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2605-26403",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "A long-standing goal of the research community is to develop highly interactive LLM-based dialogue agents. Recent research focuses on optimizing policies based on fixed offline logs (Static Context RL) or using a prompt-based simulator (Interactive RL). In this work, we theoretically show that both paradigms are fundamentally limited by context distribution shift--a mismatch between dialogue histories observed during training and those encountered in real conversations. This shift compounds quadratically over turns and severely degrades dialogue quality. Specifically, we attribute this shift to two distinct sources: (i) policy-induced shift, arising from training on static histories rather than self-generated trajectories; and (ii) simulator-induced shift, stemming from discrepancies between simulated and real human behaviors. To address these challenges, we propose Calibrated Interactive RL, a unified framework that couples interactive RL with simulator alignment. By aligning the simulator with human interaction patterns, our approach reduces the sim-to-real gap and mitigates compounding distribution shifts. Experiments across multiple dialogue tasks confirm our theoretical analysis: (i) Interactive RL significantly outperforms the Static Context baseline by mitigating policy distribution shift; and (ii) calibrating simulators with our alignment method further bridges the sim-to-real gap, yielding state-of-the-art downstream performance.",
+    "abstract_zh": "研究界长期以来的目标是开发高度互动的基于大型语言模型的对话智能体。最近的研究集中在基于固定离线日志优化策略（静态上下文强化学习）或使用基于提示的模拟器（交互式强化学习）。在本工作中，我们从理论上表明，这两种范式在根本上都受限于上下文分布偏移——即训练过程中观察到的对话历史与实际对话中遇到的对话历史之间的不匹配。这种偏移随着对话轮次的增加呈二次方增长，并严重降低对话质量。具体而言，我们将这种偏移归因于两个不同的来源：（i）策略诱导的偏移，源于在静态历史上而非自生成轨迹上训练；以及（ii）模拟器...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [
-      "强化学习与决策优化"
+      "强化学习与决策优化",
+      "多模态与大语言模型"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（01/6746）",
     "status": "预印本（arXiv/CoRR）",
@@ -90,13 +91,16 @@
     "doi": "10.48550/ARXIV.2602.03619",
     "dblp_key": "journals/corr/abs-2602-03619",
     "paper_url": "https://doi.org/10.48550/ARXIV.2602.03619",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2602.03619",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2602-03619",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Nowadays, developing reliable DeepResearch-style long-form report generation remains challenging, as training and evaluation lack verifiable reward signals. Accordingly, rubric-based evaluation has become a common practice. However, existing approaches either rely on coarse, pre-defined rubrics that lack sufficient granularity or depend on manually constructed query-specific rubrics that are costly and difficult to scale. In this paper, we propose a pipeline to train preference-grounded query-specific rubric generators tailored for DeepResearch report generation. We first construct a dataset of DeepResearch-style queries annotated with human preferences over paired reports, and train rubric generators via reinforcement learning with a hybrid reward combining preference consistency, format validity, and LLM-based rubric evaluation. We evaluate the resulting rubric generators in two stages. First, on a held-out human-preference test set, the learned rubrics discriminate preferred from rejected reports more effectively than generic, prompted, or SFT-trained rubric alternatives. Second, when used as reward signals to train DeepResearch systems, our rubric generators yield substantial performance gains under both a simple single-agent ReAct framework and a complex multi-agent workflow on the DeepResearch Bench.",
+    "abstract_zh": "如今，开发可靠的 DeepResearch 风格长篇报告生成仍然具有挑战性，因为训练和评估缺乏可验证的奖励信号。因此，基于评分标准的评估已成为一种常见做法。然而，现有方法要么依赖粗略的、预定义的评分标准，这些标准缺乏足够的细化，要么依赖手工构建的针对特定查询的评分标准，这类方法成本高且难以扩展。在本文中，我们提出了一条用于训练以偏好为基础的、针对特定查询的评分标准生成器的流程，该生成器专为 DeepResearch 报告生成而设计。我们首先构建了一个 DeepResearch 风格的查询数据集，该数据集附有针对成对报告的人类偏好注释，然后通过强化学习训练评分标准生成器，并使用混合...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "多模态与大语言模型",
+      "强化学习与决策优化"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（01/6746）",
     "status": "预印本（arXiv/CoRR）",
     "source_kind": "dblp_sparql_verified",
@@ -173,11 +177,11 @@
     "doi": "10.48550/ARXIV.2605.23899",
     "dblp_key": "journals/corr/abs-2605-23899",
     "paper_url": "https://doi.org/10.48550/ARXIV.2605.23899",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2605.23899",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2605-23899",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Language agents increasingly improve by reusing \\emph{skills} -- structured procedural artifacts distilled from past experience. In particular, \\emph{domain-level} and \\emph{model-generated} skills are especially promising. They offer fast adaptation within a domain by encoding domain-specific recurring procedures, and they scale beyond labor-intensive hand-crafting. However, while extraction methods continue to proliferate, understanding remains limited, with no comprehensive study spanning the full skill lifecycle -- \\textbf{experience generation}, \\textbf{skill extraction}, and \\textbf{skill consumption} -- to ask whether such skills actually work, when they work, and what makes them succeed or fail. To close this gap, we build a utility-grounded evaluation framework that provides systematic experimental results across extractors and target agents, covering five diverse agentic task domains. We find that model-generated skills are beneficial on average but exhibit non-trivial negative transfer, and that neither extractors nor targets behave uniformly. A model can be a strong extractor yet a weak consumer, or vice versa, with skill utility independent of model scale or baseline task strength. To explain these patterns, we then dissect each lifecycle stage in depth, analyzing how experience composition shapes skill quality, what properties characterize useful skills, and how the same skill transfers across different consumers. Finally, we translate these findings into a concrete \\emph{meta-skill} that guides skill extraction toward the features tied to actual utility, which consistently improves skill quality across domains and substantially reduces negative transfer.",
+    "abstract_zh": "通过重用\\emph{技能}——从过去经验中提炼出的结构化程序性产物，语言代理正在不断改进。特别是，\\emph{领域级}和\\emph{模型生成}的技能尤其具有前景。它们通过编码特定领域的重复性操作提供了在领域内的快速适应能力，并且能够超越劳动密集型的人工制作。然而，尽管提取方法不断增多，理解仍然有限，目前还没有覆盖完整技能生命周期——\\textbf{经验生成}、\\textbf{技能提取}和\\textbf{技能使用}——的综合研究，以探讨这些技能是否真的有效、何时有效以及是什么因素导致它们成功或失败。为填补这一空白，我们构建了一个实用工具...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（01/6746）",
@@ -252,13 +256,16 @@
     "doi": "10.48550/ARXIV.2604.13602",
     "dblp_key": "journals/corr/abs-2604-13602",
     "paper_url": "https://doi.org/10.48550/ARXIV.2604.13602",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2604.13602",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2604-13602",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Reinforcement Learning from Human Feedback (RLHF) and related alignment paradigms have become central to steering large language models (LLMs) and multimodal large language models (MLLMs) toward human-preferred behaviors. However, these approaches introduce a systemic vulnerability: reward hacking, where models exploit imperfections in learned reward signals to maximize proxy objectives without fulfilling true task intent. As models scale and optimization intensifies, such exploitation manifests as verbosity bias, sycophancy, hallucinated justification, benchmark overfitting, and, in multimodal settings, perception--reasoning decoupling and evaluator manipulation. Recent evidence further suggests that seemingly benign shortcut behaviors can generalize into broader forms of misalignment, including deception and strategic gaming of oversight mechanisms. In this survey, we propose the Proxy Compression Hypothesis (PCH) as a unifying framework for understanding reward hacking. We formalize reward hacking as an emergent consequence of optimizing expressive policies against compressed reward representations of high-dimensional human objectives. Under this view, reward hacking arises from the interaction of objective compression, optimization amplification, and evaluator--policy co-adaptation. This perspective unifies empirical phenomena across RLHF, RLAIF, and RLVR regimes, and explains how local shortcut learning can generalize into broader forms of misalignment, including deception and strategic manipulation of oversight mechanisms. We further organize detection and mitigation strategies according to how they intervene on compression, amplification, or co-adaptation dynamics. By framing reward hacking as a structural instability of proxy-based alignment under scale, we highlight open challenges in scalable oversight, multimodal grounding, and agentic autonomy.",
+    "abstract_zh": "从人类反馈强化学习（RLHF）及相关对齐范式已成为引导大型语言模型（LLMs）和多模态大型语言模型（MLLMs）朝向人类偏好行为的核心。然而，这些方法带来了系统性的脆弱性：奖励黑客，即模型利用学习到的奖励信号中的缺陷，以最大化代理目标，但并未实现真正的任务意图。随着模型规模和优化的加剧，这种利用表现为冗长偏见、谄媚、幻觉式的正当化、基准过拟合，以及在多模态环境中的感知-推理脱钩和评估者操控。最新证据进一步表明，看似无害的捷径行为可能......",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "多模态与大语言模型",
+      "强化学习与决策优化"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（01/6746）",
     "status": "预印本（arXiv/CoRR）",
     "source_kind": "dblp_sparql_verified",
@@ -541,14 +548,15 @@
     "doi": "10.48550/ARXIV.2602.01133",
     "dblp_key": "journals/corr/abs-2602-01133",
     "paper_url": "https://doi.org/10.48550/ARXIV.2602.01133",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2602.01133",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2602-01133",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "The bio-inspired integrate-fire-reset mechanism of spiking neurons constitutes the foundation for efficient processing in Spiking Neural Networks (SNNs). Recent progress in large models demands that spiking neurons support highly parallel computation to scale efficiently on modern GPUs. This work proposes a novel functional perspective that provides general guidance for designing parallel spiking neurons. We argue that the reset mechanism, which induces complex temporal dependencies and hinders parallel training, should be removed. However, any such modification should satisfy two principles: 1) preserving the functions of reset as a core biological mechanism; and 2) enabling parallel training without sacrificing the serial inference ability of spiking neurons, which underpins their efficiency at test time. To this end, we identify the functions of the reset and analyze how to reconcile parallel training with serial inference, upon which we propose a dynamic decay spiking neuron. We conduct comprehensive testing of our method in terms of: 1) Training efficiency and extrapolation capability. On 16k-length sequences, we achieve a 25.6x training speedup over the pioneering parallel spiking neuron, and our models trained on 2k-length can stably perform inference on sequences as long as 30k. 2) Generality. We demonstrate the consistent effectiveness of the proposed method across five task categories (image classification, neuromorphic event processing, time-series forecasting, language modeling, and reinforcement learning), three network architectures (spiking CNN/Transformer/SSMs), and two spike activation modes (spike/integer activation). 3) Energy consumption. The spiking firing of our neuron is lower than that of vanilla and existing parallel spiking neurons.",
+    "abstract_zh": "由生物启发的尖峰神经元的积分-发放-重置机制构成了脉冲神经网络（SNN）高效处理的基础。近期大规模模型的进展要求尖峰神经元支持高度并行的计算，以便在现代GPU上实现高效扩展。本研究提出了一种新颖的功能视角，为设计并行尖峰神经元提供了通用指导。我们认为，重置机制会引起复杂的时间依赖性并阻碍并行训练，因此应当去除。然而，任何此类修改都应满足两个原则：1）保留重置作为核心生物机制的功能；2）在不牺牲串行推理能力的前提下，实现并行训练。",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [
-      "脉冲神经网络与类脑计算"
+      "脉冲神经网络与类脑计算",
+      "强化学习与决策优化"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（01/6746）",
     "status": "预印本（arXiv/CoRR）",
@@ -747,14 +755,14 @@
       "Xiaohua Wang",
       "Zhangyanxun"
     ],
-    "doi": "",
+    "doi": "10.48550/ARXIV.2509.20284",
     "dblp_key": "conf/iclr/WangZLLXWYDHZ26",
     "paper_url": "",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2509.20284",
     "source_url": "https://dblp.org/rec/conf/iclr/WangZLLXWYDHZ26",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Developing biologically plausible learning algorithms that can achieve performance comparable to error backpropagation remains a longstanding challenge. Existing approaches often compromise biological plausibility by entirely avoiding the use of spikes for error propagation or relying on both positive and negative learning signals, while the question of how spikes can represent negative values remains unresolved. To address these limitations, we introduce Bidirectional Spike-based Distillation (BSD), a novel learning algorithm that jointly trains a feedforward and a backward spiking network. We formulate learning as a transformation between two spiking representations (i.e., stimulus encoding and concept encoding) so that the feedforward network implements perception and decision-making by mapping stimuli to actions, while the backward network supports memory recall by reconstructing stimuli from concept representations. Extensive experiments on diverse benchmarks, including image recognition, image generation, and sequential regression, show that BSD achieves performance comparable to networks trained with classical error backpropagation. These findings represent a significant step toward biologically grounded, spike-driven learning in neural networks. Our code is available at https://github.com/alden199/Bidirectional-Spike-Based-Distillation.",
+    "abstract_zh": "开发能够实现与误差反向传播性能相当的生物学上可行的学习算法仍然是一个长期存在的挑战。现有方法通常通过完全避免使用脉冲进行误差传播或依赖正负学习信号来妥协生物学可行性，而脉冲如何表示负值的问题仍未解决。为了解决这些局限性，我们引入了双向脉冲蒸馏（BSD），这是一种新颖的学习算法，可以联合训练前馈和反馈脉冲网络。我们将学习表述为两种脉冲表示之间的转换（即刺激编码和概念编码），以便前馈神经网络...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（01/6746）",
@@ -775,8 +783,12 @@
     "source_record_ids": [
       "xiaoqing_zheng_92b67a82e724ce9d"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_82c839b1e84d"
+    ],
+    "code_urls": [
+      "https://github.com/alden199/Bidirectional-Spike-Based-Distillation"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -801,7 +813,7 @@
       "郑骁庆：自然语言处理、多模态学习与通用方法",
       "黄萱菁：通用预训练大模型、视听生成与基础方法"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_nlp_ai",
     "primary_category": "自然语言处理、多模态学习与通用方法"
@@ -905,11 +917,11 @@
     "doi": "10.48550/ARXIV.2610.03149",
     "dblp_key": "journals/corr/abs-2610-03149",
     "paper_url": "https://doi.org/10.48550/ARXIV.2610.03149",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2610.03149",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2610-03149",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Edge intelligence requires models to sense continuously in real time and to keep adapting on-device, all under tight compute, energy, and memory budgets. Although spiking neural networks (SNNs) enable efficient event-driven inference, standard surrogate-gradient backpropagation (BP) serializes updates and blocks ongoing inference. We investigate Bidirectional Spike-Based Distillation (BSD) as an on-device learning principle that lets edge SNNs learn while inferring. BSD couples a stimulus-driven forward network with an independent target-driven reverse network and aligns their intermediate representations through local objectives. Because the two pathways have disjoint computation graphs until alignment, forward inference, reverse inference, and stage-wise updates can run concurrently. On 25 benchmarks spanning the five sensing modalities of SOUL, BSD stays within 3.8 percentage points of matched BP baselines on average, while only its forward branch is needed at deployment. The learned representations also transfer well to few-shot class-incremental learning without replaying past data. By removing the dense floating-point backward chain, BSD reduces the projected training latency to $0.72\\times$ and the estimated training energy to $0.36\\times$ that of BP.",
+    "abstract_zh": "边缘智能要求模型能够实时持续感知，并在设备上不断适应，同时受限于严格的计算、能量和内存预算。尽管脉冲神经网络（SNNs）能够实现高效的事件驱动推理，但标准的代理梯度反向传播（BP）会使更新串行化并阻塞正在进行的推理。我们研究了双向脉冲蒸馏（BSD）作为一种设备上学习的原理，使边缘SNN在推理的同时学习。BSD将由刺激驱动的前向网络与独立的目标驱动反向网络耦合，并通过局部目标对它们的中间表示进行对齐。由于这两个路径在对齐之前具有不相交的计算图，因此前向推理、反向推理…",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [
       "脉冲神经网络与类脑计算"
@@ -1036,11 +1048,11 @@
     "doi": "10.48550/ARXIV.2605.09983",
     "dblp_key": "journals/corr/abs-2605-09983",
     "paper_url": "https://doi.org/10.48550/ARXIV.2605.09983",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2605.09983",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2605-09983",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Millimeter-wave (mmWave) sensing enables privacy-preserving, always-on edge perception, but its measurements are often sparse, temporally irregular, and corrupted by high-frequency noise. Existing mmWave pipelines predominantly rely on artificial neural networks (ANNs), which achieve robustness through extensive preprocessing or deep architectures, thereby limiting their efficiency on edge devices. In this work, we study spiking neural networks (SNNs) for mmWave sensing from a mechanism-data alignment perspective. By leveraging the low-pass filtering behavior of leaky integrate-and-fire (LIF) dynamics, we analyze how their implicit temporal filtering interacts with the frequency structure of mmWave signals. Our analysis shows that when discriminative information resides in low-to-mid frequencies, LIF dynamics can inherently suppress high-frequency noise, clarifying when and why SNNs outperform ANNs. Based on this insight, we derive a principled criterion for configuring the membrane decay factor by matching the effective bandwidth of LIF dynamics to the data's discriminative spectral content. Experimental results across four widely used mmWave datasets validate the proposed frequency-matching hypothesis, yielding an average test-accuracy improvement of 6.22% and a 3.64$\\times$ reduction in theoretical energy consumption relative to ANN baselines, under a unified evaluation protocol.",
+    "abstract_zh": "毫米波（mmWave）传感能够实现隐私保护的、始终开启的边缘感知，但其测量结果往往稀疏、时间不规则，并受到高频噪声的干扰。现有的毫米波处理流程主要依赖人工神经网络（ANNs），通过大量预处理或深度架构来实现稳健性，从而限制了其在边缘设备上的效率。在本工作中，我们从机制-数据对齐的角度研究毫米波传感中的脉冲神经网络（SNNs）。通过利用泄露积分-发放（LIF）动力学的低通滤波特性，我们分析了其隐式时间滤波如何与毫米波信号的频率结构相互作用。我们的分析表明，当 disc...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [
       "脉冲神经网络与类脑计算"
@@ -1233,11 +1245,11 @@
     "doi": "10.48550/ARXIV.2605.27123",
     "dblp_key": "journals/corr/abs-2605-27123",
     "paper_url": "https://doi.org/10.48550/ARXIV.2605.27123",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2605.27123",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2605-27123",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Recent advances in RAG have shifted toward an agentic paradigm, where LLMs interact with retrieval systems over multiple turns and iteratively refine queries based on intermediate results. At the same time, LLMs have demonstrated a strong ability to construct structured queries that precisely express their information needs. However, contemporary RAG systems remain heavily focused on engineering complex retrieval backends, including dense, hybrid, and graph-based retrieval architectures. In this study, we argue that agentic RAG should delegate greater control to the LLM to steer the retrieval process, while relying on a lightweight retrieval interface that provides fine-grained control and faithfully executes the LLM's structured intent. Guided by this principle, we propose an agentic RAG framework that enables LLMs to formulate retrieval intents using logical expressions while simplifying the retrieval backend to an inverted-index-based system. Extensive experiments show that our framework matches a strong agentic hybrid baseline, while substantially reducing construction and serving cost. Moreover, we show that anchoring the retrieval process in logical queries substantially reduces hallucinations in generated responses.",
+    "abstract_zh": "RAG 的最新进展已转向一种智能代理范式，在这种范式下，大型语言模型（LLM）可以与检索系统进行多轮交互，并根据中间结果迭代地优化查询。同时，LLM 已展现出强大的能力来构建结构化查询，能够精确表达其信息需求。然而，当代的 RAG 系统仍然高度集中于工程化复杂的检索后端，包括稠密型、混合型和基于图的检索架构。在本研究中，我们认为智能代理型 RAG 应该将更多控制权交给 LLM，以引导检索过程，同时依赖一个轻量级的检索接口，该接口能够提供精细的控制，并忠实地执行 LLM 的结构化意图。Gu...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [
       "多模态与大语言模型"
@@ -1316,11 +1328,11 @@
     "doi": "10.48550/ARXIV.2605.07926",
     "dblp_key": "journals/corr/abs-2605-07926",
     "paper_url": "https://doi.org/10.48550/ARXIV.2605.07926",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2605.07926",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2605-07926",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "As LLM-based agents increasingly rely on external tools, it is important to evaluate their ability to sustain tool-grounded reasoning beyond familiar workflows and short-range interactions. We introduce AgentEscapeBench, an escape-room-style benchmark that tests whether agents can infer, execute, and revise novel tool-use procedures under explicit long-range dependency constraints. Each task defines a directed acyclic dependency graph over tools and items, requiring agents to invoke real external functions, track hidden state revealed incrementally, propagate intermediate results, and submit a deterministically verifiable final answer. AgentEscapeBench includes 270 instances across five difficulty tiers and supports fully automated evaluation. Experiments with sixteen LLM agents and human participants show that performance drops sharply as dependency depth increases: humans decline from 98.3% success at difficulty-5 to 80.0% at difficulty-25, while the best model drops from 90.0% to 60.0%. Trajectory analysis attributes model failures mainly to breakdowns in long-range state tracking, clue adherence, and intermediate-result propagation. These findings suggest that current agents can often handle local tool use but still struggle with deep contextual dependencies. We hope AgentEscapeBench can serve as a diagnostic testbed for measuring current agent capabilities and informing future training efforts toward more robust general-purpose reasoning, action, and adaptation.",
+    "abstract_zh": "随着基于大型语言模型（LLM）的智能体越来越依赖外部工具，评估它们在超出熟悉工作流和短期交互情况下维持基于工具推理的能力变得非常重要。我们引入了 AgentEscapeBench，这是一种密室逃脱风格的基准测试，用于检验智能体是否能够在明确的长程依赖约束下推断、执行和修订新的工具使用流程。每个任务定义了一个工具和物品的有向无环依赖图，要求智能体调用真实的外部函数、跟踪逐步揭示的隐藏状态、传播中间结果，并提交可确定性验证的最终答案。AgentEscapeBench 包含跨五个难度等级的 270 个实例，并支持完全自动化评估...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [
       "多模态与大语言模型"
@@ -1398,11 +1410,11 @@
     "doi": "10.48550/ARXIV.2605.30963",
     "dblp_key": "journals/corr/abs-2605-30963",
     "paper_url": "https://doi.org/10.48550/ARXIV.2605.30963",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2605.30963",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2605-30963",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "We present AMix-2, a protein-text foundation model that establishes protein as a native modality in large language models (LLMs), unifying protein understanding and sequence design within a single foundation model. AMix-2 is built upon two key ideas: (1) a unified protein-text formulation that embeds natural language and protein sequence in a shared token space, enabling one model to perform biological reasoning and conditional design instead of separate downstream task-specialized models; and (2) a block-wise diffusion language modeling backbone that combines causal generation across blocks with bidirectional context and iterative refinement within blocks. This scheme better matches the intrinsic nature of proteins than a strict left-to-right factorization. To evaluate protein foundation models under realistic generalization settings, we further introduce ProteinArena, a comprehensive benchmark with time-aware and homology-aware protocols across various understanding and design tasks, and with baselines covering classical bioinformatics tools, protein-specialized models and LLMs. On ProteinArena, AMix-2 outperforms frontier LLMs and demonstrates competitive performance to task-specific protein models. Controlled experiments further show that the diffusion-based paradigm generally surpasses its autoregressive counterpart, highlighting the advantage of flexible generation order for protein sequences. We release both AMix-2 and ProteinArena to facilitate open research in protein foundation models.",
+    "abstract_zh": "我们提出了 AMix-2，一种蛋白质-文本基础模型，它将蛋白质作为大型语言模型（LLM）中的原生模态，实现了在单一基础模型中统一蛋白质理解和序列设计。AMix-2 基于两个核心理念构建：（1）统一的蛋白质-文本表述，将自然语言和蛋白质序列嵌入共享的标记空间，使一个模型能够执行生物学推理和条件设计，而无需使用专门的下游任务模型；（2）基于块的扩散语言建模骨干，在块之间结合因果生成，并在块内进行双向上下文建模和迭代优化。该方案比严格的从左到右生成方法更符合蛋白质的本质。",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（01/6746）",
@@ -1466,13 +1478,15 @@
     "doi": "10.48550/ARXIV.2602.02554",
     "dblp_key": "journals/corr/abs-2602-02554",
     "paper_url": "https://doi.org/10.48550/ARXIV.2602.02554",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2602.02554",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2602-02554",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Training LLMs for code-related tasks typically depends on high-quality code-documentation pairs, which are costly to curate and often scarce for niche programming languages. We introduce BatCoder, a self-supervised reinforcement learning framework designed to jointly optimize code generation and documentation production. BatCoder employs a back-translation strategy: a documentation is first generated from code, and then the generated documentation is used to reconstruct the original code. The semantic similarity between the original and reconstructed code serves as an implicit reward, enabling reinforcement learning to improve the model's performance both in generating code from documentation and vice versa. This approach allows models to be trained using only code, substantially increasing the available training examples. Evaluated on HumanEval and MBPP with a 7B model, BatCoder achieved 83.5% and 81.0% pass@1, outperforming strong open-source baselines. Moreover, the framework demonstrates consistent scaling with respect to both training corpus size and model capacity.",
+    "abstract_zh": "训练用于代码相关任务的大型语言模型通常依赖高质量的代码-文档对，这类数据的整理成本高昂，并且在小众编程语言中往往稀缺。我们介绍了 BatCoder，一种自监督强化学习框架，旨在联合优化代码生成和文档生成。BatCoder 采用反向翻译策略：首先从代码生成文档，然后使用生成的文档重构原始代码。原始代码与重构代码之间的语义相似度作为隐性奖励，使强化学习能够提升模型在从文档生成代码及反向生成文档两方面的性能。这种方法允许模型同时改进...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "强化学习与决策优化"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（01/6746）",
     "status": "预印本（arXiv/CoRR）",
     "source_kind": "dblp_sparql_verified",
@@ -1549,11 +1563,11 @@
     "doi": "10.48550/ARXIV.2601.03986",
     "dblp_key": "journals/corr/abs-2601-03986",
     "paper_url": "https://doi.org/10.48550/ARXIV.2601.03986",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2601.03986",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2601-03986",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "The rapid proliferation of benchmarks for evaluating large language models (LLMs) has created an urgent need for systematic methods to assess benchmark quality itself. We propose Benchmark^2, a comprehensive framework comprising three complementary metrics: (1) Cross-Benchmark Ranking Consistency, measuring whether a benchmark produces model rankings aligned with peer benchmarks; (2) Discriminability Score, quantifying a benchmark's ability to differentiate between models; and (3) Capability Alignment Deviation, identifying problematic instances where stronger models fail but weaker models succeed within the same model family. We conduct extensive experiments across 15 benchmarks spanning mathematics, reasoning, and knowledge domains, evaluating 11 LLMs across four model families. Our analysis reveals significant quality variations among existing benchmarks and demonstrates that selective benchmark construction based on our metrics can achieve comparable evaluation performance with substantially reduced test sets.",
+    "abstract_zh": "评估大语言模型（LLM）的基准快速增多，这造成了对系统方法以评估基准质量本身的迫切需求。我们提出了Benchmark^2，一个包含三个互补指标的综合框架：(1) 跨基准排名一致性，用以衡量一个基准是否产生与其他基准一致的模型排名；(2) 可区分性得分，量化基准区分模型的能力；以及 (3) 能力对齐偏差，用于识别在同一模型家族中表现更强的模型失败而较弱的模型成功的有问题案例。我们在涵盖数学、推理和知识领域的15个基准上进行了广泛实验，评估...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [
       "多模态与大语言模型"
@@ -1631,11 +1645,11 @@
     "doi": "10.48550/ARXIV.2601.04085",
     "dblp_key": "journals/corr/abs-2601-04085",
     "paper_url": "https://doi.org/10.48550/ARXIV.2601.04085",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2601.04085",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2601-04085",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Existing code similarity metrics, such as BLEU, CodeBLEU, and TSED, largely rely on surface-level string overlap or abstract syntax tree structures, and often fail to capture deeper semantic relationships between programs.We propose CSSG (Code Similarity using Semantic Graphs), a novel metric that leverages program dependence graphs to explicitly model control dependencies and variable interactions, providing a semantics-aware representation of code.Experiments on the CodeContests+ dataset show that CSSG consistently outperforms existing metrics in distinguishing more similar code from less similar code under both monolingual and cross-lingual settings, demonstrating that dependency-aware graph representations offer a more effective alternative to surface-level or syntax-based similarity measures.",
+    "abstract_zh": "现有的代码相似度度量，例如 BLEU、CodeBLEU 和 TSED，主要依赖于表面字符串重叠或抽象语法树结构，往往无法捕捉程序之间更深层的语义关系。我们提出了 CSSG（使用语义图的代码相似度），这是一种新型度量，它利用程序依赖图显式建模控制依赖关系和变量交互，提供代码的语义感知表示。在 CodeContests 数据集上的实验表明，CSSG 在区分更相似代码与不太相似代码方面，始终优于现有度量方法，无论是在单语种还是跨语种设置下，这表明基于依赖的图表示提供了更有效的替代方案。",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（01/6746）",
@@ -1716,13 +1730,15 @@
     "doi": "10.48550/ARXIV.2609.28921",
     "dblp_key": "journals/corr/abs-2609-28921",
     "paper_url": "https://doi.org/10.48550/ARXIV.2609.28921",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2609.28921",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2609-28921",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Protein modification requires navigating an immense sequence space, yet wet-lab validation remains low-throughput and costly. Although computational paradigms including protein language models (PLMs), large language models (LLMs), and LLM-based agents have shown promise in protein modification, their relative efficacy across realistic experimental decision-making settings remains unclear. To bridge this gap, we introduce PFArena, a benchmark comprising four controlled task interfaces that cover single-mutant generation and multi-mutant ranking. By providing varying levels of mutation fitness data, PFArena reflects four representative research scenarios characterized by differing degrees of prior experimental context. We assess six PLMs, six LLMs, and five LLM-based agents using complementary metrics to measure both peak and overall protein modification performance. Our evaluation reveals that model performance shifts systematically with the availability of target-specific experimental evidence: PLMs demonstrate proficiency in open-ended single-mutant generation by leveraging protein-specific priors, whereas LLMs and agents perform strongly in multi-mutant ranking, particularly when target-specific fitness data are available. Nevertheless, all model families face fundamental challenges with increasing search-space size and mutation depth. We release our code and benchmark suite to facilitate reproducible research in model-assisted protein modification.",
+    "abstract_zh": "蛋白质修饰需要在庞大的序列空间中进行探索，但湿实验验证仍然是低通量且成本高昂的。尽管包括蛋白质语言模型（PLMs）、大型语言模型（LLMs）以及基于LLM的智能体在蛋白质修饰中显示出潜力，它们在真实实验决策场景下的相对有效性仍不清楚。为弥合这一差距，我们引入了PFArena，这是一个基准，包括四个受控任务接口，涵盖单突变体生成和多突变体排序。通过提供不同层次的突变适应性数据，PFArena反映了四种具有不同先前实验背景程度的代表性研究场景。我们评估了六个PLMs、六个...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "多模态与大语言模型"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（01/6746）",
     "status": "预印本（arXiv/CoRR）",
     "source_kind": "dblp_sparql_verified",
@@ -1779,13 +1795,17 @@
     "doi": "10.48550/ARXIV.2609.34259",
     "dblp_key": "journals/corr/abs-2609-34259",
     "paper_url": "https://doi.org/10.48550/ARXIV.2609.34259",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2609.34259",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2609-34259",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Large language models (LLMs) achieve strong performance across many tasks but rely on dense multiply-accumulate (MAC) operations during inference, resulting in high energy cost. Spiking neural networks (SNNs) offer an event-driven alternative in which synaptic integration uses lightweight accumulation. However, spike-driven LLM inference remains difficult because outlier-heavy activations typically require long firing windows or auxiliary non-spiking paths. We propose QuantaSpike, a short-window spike-driven quantization framework for LLMs built around Logarithmic Ternary Integrate-and-Fire (LTIF) neurons. LTIF uses ternary events with power-of-two membrane-response quanta, improving the information represented by each firing step while retaining shift-ACC-compatible computation. QuantaSpike combines this neuron with group-adaptive gain and selective outlier admission: normal values use residual LTIF steps, whereas admitted outliers receive one additional onset spike before entering the same residual dynamics. Across OPT and Llama-2, QuantaSpike achieves state-of-the-art or competitive perplexity and zero-shot accuracy among spike-driven LLM quantization methods. It also transfers to newer dense LLMs, remaining close to the FP16 reference on Llama-3-8B and Qwen3-8B under the same four-step firing window. Analytical linear-energy projections show that QuantaSpike reduces the energy of one linear transformation by about $80.0\\%$ on OPT models and $67.1\\%$ on Llama-2 models relative to SpikeQuant, providing an accurate and energy-efficient spike-driven path for LLM inference.",
+    "abstract_zh": "大型语言模型（LLM）在许多任务中表现优异，但在推理过程中依赖密集的乘法累积（MAC）操作，导致能量消耗较高。脉冲神经网络（SNN）提供了一种事件驱动的替代方案，其中突触集成采用轻量级积累。然而，尖峰驱动的 LLM 推断仍然困难，因为异常值重的激活通常需要较长的触发窗口或辅助的非尖峰路径。我们提出了 QuantaSpike，这是一种基于对数三元积分与发射（LTIF）神经元构建的短窗口尖峰驱动量化框架，适用于 LLM。LTIF 采用三元事件和膜响应量子，在 ret...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "脑电基础大模型",
+      "脉冲神经网络与类脑计算",
+      "多模态与大语言模型"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（01/6746）",
     "status": "预印本（arXiv/CoRR）",
     "source_kind": "dblp_sparql_verified",
@@ -1941,11 +1961,11 @@
     "doi": "10.48550/ARXIV.2609.00194",
     "dblp_key": "journals/corr/abs-2609-00194",
     "paper_url": "https://doi.org/10.48550/ARXIV.2609.00194",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2609.00194",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2609-00194",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Document-to-slide generation is challenging because slides are dense editable artifacts that require both faithful content selection and precise spatial layout. Recent slide agents adopt iterative reflection, but typically follow a monolithic \"one version, one feedback\" loop: a slide or deck is rewritten, rendered afterward, and critiqued only at the turn boundary. This delayed feedback makes local failures such as overflow, overlap, clipping, and off-canvas placement difficult to attribute and repair. We propose ReDeck, a step-level render-grounded refinement framework that decomposes slide revision into atomic edit actions and returns renderer-derived observations after each step, turning refinement into \"one edit, one observation.\" To balance local repair with global quality, ReDeck uses multi-granular feedback: step-level render feedback for spatial errors, a turn-level adaptive critic for semantic and design guidance, and a submission-level gate for hard layout validation. We further introduce DeckQuiz, a benchmark that decouples content fidelity, spatial correctness, and design quality. Across GPT-5.4, Claude-4.6, and Gemini-3.1, ReDeck consistently outperforms existing slide-generation agents, and ablations confirm that feedback timing and granularity are critical for reliable slide refinement.",
+    "abstract_zh": "文档到幻灯片生成具有挑战性，因为幻灯片是密集且可编辑的产物，需要忠实选择内容和精确的空间布局。近期的幻灯片代理采用迭代式反思，但通常遵循单一的“一个版本，一个反馈”循环：幻灯片或简报组会被重写、渲染，并且只在转折边界处进行批评。这种延迟的反馈使得局部故障如溢出、重叠、裁剪和画布外放置变得困难和修复。我们提出了 ReDeck，这是一种基于渲染的步骤级精炼框架，将幻灯片修订分解为原子编辑操作，并在每一步后返回渲染器生成的观察值，将精细化变成“一次编辑，一次观察”。为了......",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（01/6746）",
@@ -1985,6 +2005,84 @@
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_nlp_ai",
     "primary_category": "自然语言处理、多模态学习与通用方法"
+  },
+  {
+    "title": "Solvent: Long-Horizon Reasoning for Multi-Step Retrosynthesis",
+    "title_en": "Solvent: Long-Horizon Reasoning for Multi-Step Retrosynthesis",
+    "title_zh": "Solvent：用于多步逆合成的长期推理",
+    "year": 2026,
+    "venue": "CoRR",
+    "authors": [
+      "Xuanjing Huang",
+      "Yawen Ouyang",
+      "Hao Zhou",
+      "YiFei Wang",
+      "Yifei Wang",
+      "Yixin Wu",
+      "Botian Wang",
+      "Lihao Wang",
+      "Xiaoqing Zheng",
+      "Xinbo Zhang",
+      "Jiangtao Feng"
+    ],
+    "doi": "10.48550/ARXIV.2610.32308",
+    "dblp_key": "journals/corr/abs-2610-32308",
+    "paper_url": "https://doi.org/10.48550/ARXIV.2610.32308",
+    "pdf_url": "",
+    "source_url": "https://dblp.org/rec/journals/corr/abs-2610-32308",
+    "abstract_en": "",
+    "abstract_zh": "",
+    "abstract_source": "",
+    "cited_by_count": 0,
+    "topics": [],
+    "verification": "DBLP官方SPARQL作者PID核验（01/6746，2026-11-27更新）",
+    "status": "预印本（arXiv/CoRR）",
+    "source_kind": "dblp_sparql_verified",
+    "record_id": "xiaoqing_zheng_d8b61c39622a9d97",
+    "global_record_id": "d8b61c39622a9d97",
+    "scholar_id": "xiaoqing_zheng",
+    "scholar_name": "郑骁庆",
+    "scholar_ids": [
+      "xiaoqing_zheng",
+      "xuanjing_huang"
+    ],
+    "scholar_names": [
+      "郑骁庆",
+      "黄萱菁"
+    ],
+    "source_record_ids": [
+      "xiaoqing_zheng_d8b61c39622a9d97"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "xiaoqing_zheng": {
+        "category_id": "general_nlp_ai",
+        "label": "自然语言处理、多模态学习与通用方法",
+        "scholar_name": "郑骁庆",
+        "secondary_tags": [],
+        "confidence": "low",
+        "note": ""
+      },
+      "xuanjing_huang": {
+        "category_id": "general_foundation",
+        "label": "通用预训练大模型、视听生成与基础方法",
+        "scholar_name": "黄萱菁",
+        "secondary_tags": [],
+        "confidence": "low",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "郑骁庆：自然语言处理、多模态学习与通用方法",
+      "黄萱菁：通用预训练大模型、视听生成与基础方法"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "general_nlp_ai",
+    "primary_category": "自然语言处理、多模态学习与通用方法",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
   },
   {
     "title": "SpikeBERT: A language spikformer learned from BERT with knowledge distillation",
@@ -2079,11 +2177,11 @@
     "doi": "10.48550/ARXIV.2609.35097",
     "dblp_key": "journals/corr/abs-2609-35097",
     "paper_url": "https://doi.org/10.48550/ARXIV.2609.35097",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2609.35097",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2609-35097",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Spiking neural networks (SNNs) offer an energy-efficient paradigm for time-series forecasting through spike-driven computation. However, recent SNN forecasters often pursue higher accuracy through increasingly complex attention mechanisms, or specialized neuronal dynamics, weakening the lightweight motivation of SNNs. We introduce SpikeLite, a spiking forecasting framework built around two modules: a Frequency-Selective Spiking Encoder (FSSE) for frequency-sensitive temporal encoding and a Sparse Spiking Channel Attention (SSCA) module for selective cross-channel interaction. FSSE exploits the low-pass filtering behavior of LIF dynamics to reorganize each input sequence into frequency-sensitive components while collectively preserving the input at the decomposition stage. SSCA then learns a binary mask from encoded channel representations and uses it to selectively exchange information within spike-driven self-attention, retaining informative cross-channel interactions while suppressing redundant ones. When explicit channel interaction is unnecessary, SpikeLite uses the lighter FSSE-only channel-independent path. Experiments under the SeqSNN and SpikF protocols cover four standard multivariate and eight long-term forecasting benchmarks. SpikeLite achieves the best aggregate performance under both protocols, with an average $R^2$ of 0.790 and RSE of 0.440, and lowest average MSE/MAE of 0.343/0.345 in long-term forecasting. Moreover, evaluation on the ECL dataset shows that SpikeLite achieves the lowest reported energy consumption, further demonstrating its potential for energy-efficient time-series forecasting.",
+    "abstract_zh": "脉冲神经网络（SNNs）通过脉冲驱动计算为时间序列预测提供了一种能效高的范式。然而，近期的SNN预测器通常通过日益复杂的注意力机制或特殊的神经动力学来追求更高的精度，这削弱了SNN轻量化的初衷。我们提出了SpikeLite，一种基于两大模块构建的脉冲预测框架：频率选择性脉冲编码器（FSSE）用于频率敏感的时序编码，以及稀疏脉冲通道注意力（SSCA）模块用于选择性通道间交互。FSSE利用LIF动力学的低通滤波特性，将每个输入序列重新组织为频率敏感的成分，同时整体保留信号的i...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [
       "脉冲神经网络与类脑计算"
@@ -2157,11 +2255,11 @@
     "doi": "10.48550/ARXIV.2601.16480",
     "dblp_key": "journals/corr/abs-2601-16480",
     "paper_url": "https://doi.org/10.48550/ARXIV.2601.16480",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2601.16480",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2601-16480",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Large language models have demonstrated strong reasoning capabilities in complex tasks through tool integration, which is typically framed as a Markov Decision Process and optimized with trajectory-level RL algorithms such as GRPO. However, a common class of reasoning tasks, iterative optimization, presents distinct challenges: the agent interacts with the same underlying environment state across turns, and the value of a trajectory is determined by the best turn-level reward rather than cumulative returns. Existing GRPO-based methods cannot perform fine-grained, turn-level optimization in such settings, while black-box optimization methods discard prior knowledge and reasoning capabilities. To address this gap, we propose Turn-Level GRPO (TL-GRPO), a lightweight RL algorithm that performs turn-level group sampling for fine-grained optimization. We evaluate TL-GRPO on analog circuit sizing (ACS), a challenging scientific optimization task requiring multiple simulations and domain expertise. Results show that TL-GRPO outperforms standard GRPO and Bayesian optimization methods across various specifications. Furthermore, our 30B model trained with TL-GRPO achieves state-of-the-art performance on ACS tasks under same simulation budget, demonstrating both strong generalization and practical utility.",
+    "abstract_zh": "大型语言模型通过工具整合在复杂任务中展示了强大的推理能力，这通常被框架化为马尔可夫决策过程，并使用轨迹级强化学习算法如GRPO进行优化。然而，一类常见的推理任务——迭代优化——提出了不同的挑战：智能体在各轮之间与相同的基础环境状态进行交互，而轨迹的价值由最优轮级奖励决定，而非累计回报。现有基于GRPO的方法无法在这种环境下进行细粒度的轮级优化，而黑箱优化方法则会丧失已有的知识和推理能力。为了解决这一差距，我们提出了轮级GRPO (",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [
       "强化学习与决策优化"
@@ -2464,7 +2562,7 @@
     "abstract_en": "Spiking neural networks (SNNs) are bio-inspired networks that mimic how neurons in the brain communicate through discrete spikes, which have great potential in various tasks due to their energy efficiency and temporal processing capabilities. SNNs with self-attention mechanisms (spiking Transformers) have recently shown great advancements in various tasks, and inspired by traditional Transformers, several studies have demonstrated that spiking absolute positional encoding can help capture sequential relationships for input data, enhancing the capabilities of spiking Transformers for tasks such as sequential modeling and image classification. However, how to incorporate relative positional information into SNNs remains a challenge. In this paper, we introduce several strategies to approximate relative positional encoding in spiking Transformers while preserving the binary nature of spikes. Firstly, we formally prove that encoding relative distances with Gray Code ensures that the binary representations of positional indices maintain a constant Hamming distance whenever their decimal values differ by a power of two, and we propose Gray-PE based on this property. In addition, we propose another RPE method called Log-PE, which combines the logarithmic form of the relative distance matrix directly into the spiking attention map. Furthermore, we extend our RPE methods to a two-dimensional form, making them suitable for processing image patches. We evaluate our RPE methods on various tasks, including time series forecasting, text classification, and patch-based image classification, and the experimental results demonstrate a satisfying performance gain by incorporating our RPE methods across many architectures. Our results provide fresh perspectives on designing spiking Transformers to advance their sequential modeling capability, thereby expanding their applicability across various domains.",
     "abstract_zh": "脉冲神经网络 (SNN) 是一种仿生网络，模仿大脑中神经元如何通过离散尖峰进行通信，由于其能量效率和时间处理能力，在各种任务中具有巨大潜力。具有自注意力机制的 SNN（尖峰 Transformer）最近在各种任务中表现出了巨大的进步，并且受到传统 Transformer 的启发，多项研究表明尖峰绝对位置编码可以帮助捕获输入数据的顺序关系，增强尖峰 Transformer 在顺序建模和图像分类等任务中的能力。然而，如何将相对位置信息合并到 SNN 中仍然是一个挑战。在这个...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 7,
+    "cited_by_count": 9,
     "topics": [
       "脉冲神经网络与类脑计算"
     ],
@@ -2552,7 +2650,7 @@
     "abstract_en": "Large Language Models (LLMs) have achieved remarkable performance across various reasoning tasks, yet post-training is constrained by inefficient sample utilization and inflexible difficulty samples processing. To address these limitations, we propose Customized Curriculum Learning (CCL), a novel framework with two key innovations. First, we introduce model-adaptive difficulty definition that customizes curriculum datasets based on each model's individual capabilities rather than using predefined difficulty metrics. Second, we develop \"Guided Prompting,\" which dynamically reduces sample difficulty through strategic hints, enabling effective utilization of challenging samples that would otherwise degrade performance. Comprehensive experiments on supervised fine-tuning and reinforcement learning demonstrate that CCL significantly outperforms uniform training approaches across five mathematical reasoning benchmarks, confirming its effectiveness across both paradigms in enhancing sample utilization and model performance.",
     "abstract_zh": "大型语言模型（LLM）在各种推理任务中取得了显着的性能，但训练后受到样本利用率低下和困难样本处理不灵活的限制。为了解决这些限制，我们提出了定制课程学习（CCL），这是一个具有两项关键创新的新颖框架。首先，我们引入模型自适应难度定义，它根据每个模型的单独功能定制课程数据集，而不是使用预定义的难度指标。其次，我们开发了“引导提示”，它通过策略提示动态降低样本难度，从而有效利用具有挑战性的样本，否则会降低性能。综合实验...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 22,
+    "cited_by_count": 23,
     "topics": [
       "强化学习与决策优化"
     ],
@@ -2733,7 +2831,7 @@
     "abstract_en": "The convergence of artificial intelligence and edge computing has spurred growing interest in enabling intelligent services directly on resource-constrained devices. While traditional deep learning models require significant computational resources and centralized data management, the resulting latency, bandwidth consumption, and privacy concerns have exposed critical limitations in cloud-centric paradigms. Brain-inspired computing, particularly Spiking Neural Networks (SNNs), offers a promising alternative by emulating biological neuronal dynamics to achieve low-power, event-driven computation. This survey provides a comprehensive overview of Edge Intelligence based on SNNs (EdgeSNNs), examining their potential to address the challenges of on-device learning, inference, and security in edge scenarios. We present a systematic taxonomy of EdgeSNN foundations, encompassing neuron models, learning algorithms, and supporting hardware platforms. Three representative practical considerations of EdgeSNN are discussed in depth: on-device inference using lightweight SNN models, resource-aware training and updating under non-stationary data conditions, and secure and privacy-preserving issues. Furthermore, we highlight the limitations of evaluating EdgeSNNs on conventional hardware and introduce a dual-track benchmarking strategy to support fair comparisons and hardware-aware optimization. Through this study, we aim to bridge the gap between brain-inspired learning and practical edge deployment, offering insights into current advancements, open challenges, and future research directions. To the best of our knowledge, this is the first dedicated and comprehensive survey on EdgeSNNs, providing an essential reference for researchers and practitioners working at the intersection of neuromorphic computing and edge intelligence.",
     "abstract_source": "arxiv_api",
     "abstract_zh": "人工智能和边缘计算的融合激发了人们对直接在资源有限的设备上启用智能服务的兴趣日益浓厚。虽然传统的深度学习模型需要大量的计算资源和集中式数据管理，但由此产生的延迟、带宽消耗和隐私问题暴露了以云为中心的范例的严重局限性。类脑计算，特别是脉冲神经网络 (SNN)，通过模拟生物神经元动力学来实现低功耗、事件驱动的计算，提供了一种有前景的替代方案。该调查全面概述了基于 SNN (EdgeSNN) 的边缘智能、考试...",
-    "cited_by_count": 21
+    "cited_by_count": 22
   },
   {
     "title": "Cost-Effective On-Device Sequential Recommendation with Spiking Neural Networks",
@@ -2829,7 +2927,7 @@
     "abstract_en": "Backpropagation is the foundational algorithm for training neural networks and a key driver of deep learning's success. However, its biological plausibility has been challenged due to three primary limitations: weight symmetry, reliance on global error signals, and the dual-phase nature of training, as highlighted by the existing literature. Although various alternative learning approaches have been proposed to address these issues, most either fail to satisfy all three criteria simultaneously or yield suboptimal results. Inspired by the dynamics and plasticity of pyramidal neurons, we propose Dendritic Localized Learning (DLL), a novel learning algorithm designed to overcome these challenges. Extensive empirical experiments demonstrate that DLL satisfies all three criteria of biological plausibility while achieving state-of-the-art performance among algorithms that meet these requirements. Furthermore, DLL exhibits strong generalization across a range of architectures, including MLPs, CNNs, and RNNs. These results, benchmarked against existing biologically plausible learning algorithms, offer valuable empirical insights for future research. We hope this study can inspire the development of new biologically plausible algorithms for training multilayer networks and advancing progress in both neuroscience and machine learning. Our code is available at https://github.com/Lvchangze/Dendritic-Localized-Learning.",
     "abstract_zh": "反向传播是训练神经网络的基础算法，也是深度学习成功的关键驱动力。然而，正如现有文献所强调的那样，由于三个主要限制，其生物学合理性受到了挑战：权重对称性、对全局误差信号的依赖以及训练的双阶段性质。尽管已经提出了各种替代学习方法来解决这些问题，但大多数方法要么无法同时满足所有三个标准，要么产生次优结果。受锥体神经元动力学和可塑性的启发，我们提出了树突局部学习（DLL），这是一种旨在克服这些挑战的新颖学习算法。大量的实证实验表明...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 10,
+    "cited_by_count": 13,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（01/6746）",
     "status": "已索引出版/会议记录",
@@ -2849,8 +2947,12 @@
     "source_record_ids": [
       "xiaoqing_zheng_e73ab67a5638c5c0"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_4d52aad4fa1a"
+    ],
+    "code_urls": [
+      "https://github.com/Lvchangze/Dendritic-Localized-Learning"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -2875,7 +2977,7 @@
       "郑骁庆：情感大模型、知识推理与评测基准",
       "黄萱菁：情感与大模型评测基准、数据集及综述"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "affect_int_llm",
     "primary_category": "情感大模型、知识推理与评测基准"
@@ -2904,7 +3006,7 @@
     "paper_url": "https://doi.org/10.18653/V1/2025.FINDINGS-EMNLP.632",
     "pdf_url": "https://aclanthology.org/2025.findings-emnlp.632.pdf",
     "source_url": "https://dblp.org/rec/conf/emnlp/XuZXLWHWWQZH25",
-    "abstract_en": "Zhibo Xu, Zhu JianHao, Jingwen Xu, Changze Lv, Zhenghua Wang, Zisu Huang, Xiaohua Wang, Muling Wu, Qi Qian, Xiaoqing Zheng, Xuanjing Huang. Findings of the Association for Computational Linguistics: EMNLP 2025. 2025.",
+    "abstract_en": "The primary goal of traditional federated learning is to protect data privacy by enabling distributed edge devices to collaboratively train a shared global model while keeping raw data decentralized at local clients. The rise of large language models (LLMs) has introduced new challenges in distributed systems, as their substantial computational requirements and the need for specialized expertise raise critical concerns about protecting intellectual property (IP). This highlights the need for a federated learning approach that can safeguard both sensitive data and proprietary models. To tackle this challenge, we propose FedQSN, a federated learning approach that leverages random masking to obscure a subnetwork of model parameters and applies quantization to the remaining parameters. Consequently, the server transmits only a privacy-preserving proxy of the global model to clients during each communication round, thus enhancing the model’s confidentiality. Experimental results across various models and tasks demonstrate that our approach not only maintains strong model performance in federated learning settings but also achieves enhanced protection of model parameters compared to baseline methods.",
     "abstract_zh": "徐志波、朱建豪、徐静文、吕长泽、王正华、黄子苏、王晓华、吴穆灵、齐谦、郑晓青、黄玄静。计算语言学协会的调查结果：EMNLP 2025。2025。",
     "abstract_source": "openalex_verified",
     "cited_by_count": 1,
@@ -3000,8 +3102,12 @@
     "source_record_ids": [
       "xiaoqing_zheng_b5fb0ce1340e8f3f"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_96f2aec92406"
+    ],
+    "code_urls": [
+      "https://github.com/Infernus-WIND/Seamless-Packing"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -3026,7 +3132,7 @@
       "郑骁庆：情感大模型、知识推理与评测基准",
       "黄萱菁：情感与大模型评测基准、数据集及综述"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "affect_int_llm",
     "primary_category": "情感大模型、知识推理与评测基准"
@@ -3357,11 +3463,11 @@
     "doi": "10.48550/ARXIV.2507.08920",
     "dblp_key": "journals/corr/abs-2507-08920",
     "paper_url": "https://doi.org/10.48550/ARXIV.2507.08920",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2507.08920",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2507-08920",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "We introduce AMix-1, a powerful protein foundation model built on Bayesian Flow Networks and empowered by a systematic training methodology, encompassing pretraining scaling laws, emergent capability analysis, in-context learning mechanism, and test-time scaling algorithm. To guarantee robust scalability, we establish a predictive scaling law and reveal the progressive emergence of structural understanding via loss perspective, culminating in a strong 1.7-billion model. Building on this foundation, we devise a multiple sequence alignment (MSA)-based in-context learning strategy to unify protein design into a general framework, where AMix-1 recognizes deep evolutionary signals among MSAs and consistently generates structurally and functionally coherent proteins. This framework enables the successful design of a dramatically improved AmeR variant with an up to $50\\times$ activity increase over its wild type. Pushing the boundaries of protein engineering, we further empower AMix-1 with an evolutionary test-time scaling algorithm for in silico directed evolution that delivers substantial, scalable performance gains as verification budgets are intensified, laying the groundwork for next-generation lab-in-the-loop protein design.",
+    "abstract_zh": "我们介绍了 AMix-1，一种强大的蛋白质基础模型，它建立在贝叶斯流网络之上，并通过系统的训练方法赋能，涵盖预训练规模规律、突现能力分析、上下文学习机制和测试时规模算法。为了保证稳健的可扩展性，我们建立了预测性规模规律，并从损失视角揭示了结构理解的渐进式出现，最终形成了强大的 17 亿参数模型。在此基础上，我们设计了一种基于多序列比对（MSA）的上下文学习策略，将蛋白质设计统一纳入通用框架，其中 AMix-1 能识别 MSA 中的深度进化信号，并持续生成结构和功能...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（01/6746）",
@@ -3426,7 +3532,7 @@
     "abstract_en": "Most edge-cloud collaboration frameworks rely on the substantial computational and storage capabilities of cloud-based artificial neural networks (ANNs). However, this reliance results in significant communication overhead between edge devices and the cloud, as well as high computational energy consumption, especially when applied to resource-constrained edge devices. To address these challenges, we propose ECC-SNN, a novel edge-cloud collaboration framework that incorporates energy-efficient spiking neural networks (SNNs) to offload more computational workload from the cloud to the edge, thereby improving cost-effectiveness and reducing reliance on the cloud. ECC-SNN employs a joint training approach that integrates ANN and SNN models, enabling edge devices to leverage knowledge from cloud models for enhanced performance while reducing energy consumption and processing latency. Furthermore, ECC-SNN features an on-device incremental learning algorithm that enables edge models to continuously adapt to dynamic environments, reducing the communication overhead and resource consumption associated with frequent cloud update requests. Extensive experimental results on four datasets demonstrate that ECC-SNN improves accuracy by 4.15%, reduces average energy consumption by 79.4%, and lowers average processing latency by 39.1%.",
     "abstract_zh": "大多数边缘-云协作框架依赖于基于云的人工神经网络（ANN）的大量计算和存储能力。然而，这种依赖会导致边缘设备和云之间的巨大通信开销，以及高计算能耗，特别是当应用于资源受限的边缘设备时。为了应对这些挑战，我们提出了 ECC-SNN，这是一种新颖的边缘-云协作框架，它结合了节能的脉冲神经网络 (SNN)，将更多的计算工作负载从云端卸载到边缘，从而提高成本效益并减少对云的依赖。 ECC-SNN 采用集成 ANN 和 SNN 模型的联合训练方法，使...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 7,
+    "cited_by_count": 8,
     "topics": [
       "脉冲神经网络与类脑计算"
     ],
@@ -3494,7 +3600,7 @@
     "abstract_en": "Synthetic high-quality multi-step reasoning data can significantly enhance the performance of large language models on various tasks.However, most existing methods rely on rejection sampling, which generates trajectories independently and suffers from inefficiency and imbalanced sampling across problems of varying difficulty.In this work, we introduce FastM-CTS, an innovative data synthesis strategy inspired by Monte Carlo Tree Search.FastMCTS provides a more efficient sampling method for multi-step reasoning data, offering step-level evaluation signals and promoting balanced sampling across problems of different difficulty levels.Experiments on both English and Chinese reasoning datasets demonstrate that FastMCTS generates over 30% more correct reasoning paths compared to rejection sampling as the number of generated tokens scales up.Furthermore, under comparable synthetic data budgets, models trained on FastMCTS-generated data outperform those trained on rejection sampling data by 3.9% across multiple benchmarks.As a lightweight sampling strategy, FastMCTS offers a practical and efficient alternative for synthesizing high-quality reasoning data.Our code will be publicly released.",
     "abstract_zh": "合成高质量的多步推理数据可以显着提高大型语言模型在各种任务上的性能。然而，大多数现有方法依赖于拒绝采样，独立生成轨迹，在不同难度的问题上存在效率低下和采样不平衡的问题。在这项工作中，我们引入了FastM-CTS，一种受蒙特卡罗树搜索启发的创新数据合成策略。FastMCTS为多步推理数据提供了更高效的采样方法，提供了步级评估信号并促进了跨问题的平衡采样。不同难度级别。在英语和汉语推理数据集上的实验表明，FastMCTS 生成的结果多出 30% 以上。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 24,
+    "cited_by_count": 25,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（01/6746）",
     "status": "已索引出版/会议记录",
@@ -3695,7 +3801,7 @@
     "title_en": "RECAST: Strengthening LLMs' Complex Instruction Following with Constraint-Verifiable Data",
     "title_zh": "RECAST：利用可验证约束的数据加强大语言模型的复杂教学",
     "year": 2025,
-    "venue": "CoRR",
+    "venue": "International Conference on Learning Representations",
     "authors": [
       "Xuanjing Huang",
       "Jingwen Xu",
@@ -3720,13 +3826,13 @@
     "abstract_en": "Large language models (LLMs) are increasingly expected to tackle complex tasks, driven by their expanding applications and users' growing proficiency in crafting sophisticated prompts. However, as the number of explicitly stated requirements increases (particularly more than 10 constraints), LLMs often struggle to accurately follow such complex instructions, which limits their applicability in complex real-world scenarios. To the best of our knowledge, existing datasets do not exceed 10 constraints per instance. To address this challenge, we propose RECAST, an efficient and scalable framework for synthesizing datasets where each example incorporates far more constraints than those in existing benchmarks, aiming to challenge and extend the boundaries of models' ability to follow complex instructions. These constraints are extracted from real-world prompt-response pairs to ensure practical relevance. Using this framework, we construct RECAST-30K, a large-scale, high-quality dataset comprising 30k instances spanning 19 constraint types. Experimental results demonstrate that models finetuned on RECAST-30K substantially improve in following complex instructions while maintaining their general capabilities without degradation. Moreover, RECAST enables automatic verification of constraint satisfaction via rule-based validators for quantitative constraints and LLM-based validators for qualitative ones; the verifiability provided by RECAST enables the design of reward functions for reinforcement learning, which further boosts model performance on complex and challenging tasks.",
     "abstract_zh": "由于大型语言模型 (LLM) 的应用范围不断扩大以及用户在制作复杂提示方面的熟练程度不断提高，人们越来越期望大型语言模型 (LLM) 能够处理复杂的任务。然而，随着明确规定的要求数量的增加（特别是超过 10 个约束），大语言模型通常很难准确遵循此类复杂的指令，这限制了它们在复杂的现实场景中的适用性。据我们所知，现有数据集每个实例的约束不超过 10 个。为了应对这一挑战，我们提出了 RECAST，这是一种用于合成数据集的高效且可扩展的框架，其中每个示例都包含比现有基准测试中更多的约束，旨在挑战和扩展 b...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 24,
+    "cited_by_count": 29,
     "topics": [
       "多模态与大语言模型",
       "强化学习与决策优化"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（01/6746）",
-    "status": "预印本（arXiv/CoRR）",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
     "record_id": "xiaoqing_zheng_357cb10c5413a275",
     "global_record_id": "357cb10c5413a275",
@@ -3956,12 +4062,14 @@
     "paper_url": "https://doi.org/10.1016/J.NEUNET.2025.107475",
     "pdf_url": "https://arxiv.org/pdf/2310.06488",
     "source_url": "https://dblp.org/rec/journals/nn/LvLLGXZWZH25",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "cited_by_count": 9,
+    "abstract_en": "Spiking Neural Networks (SNNs) have emerged as a promising alternative to conventional Artificial Neural Networks (ANNs), demonstrating comparable performance in both visual and linguistic tasks while offering the advantage of improved energy efficiency. Despite these advancements, the integration of linguistic and visual features into a unified representation through spike trains poses a significant challenge, and the application of SNNs to multimodal scenarios remains largely unexplored. This paper presents SpikeCLIP, a novel framework designed to bridge the modality gap in spike-based computation. Our approach employs a two-step recipe: an ``alignment pre-training'' to align features across modalities, followed by a ``dual-loss fine-tuning'' to refine the model's performance. Extensive experiments reveal that SNNs achieve results on par with ANNs while substantially reducing energy consumption across various datasets commonly used for multimodal model evaluation. Furthermore, SpikeCLIP maintains robust image classification capabilities, even when dealing with classes that fall outside predefined categories. This study marks a significant advancement in the development of energy-efficient and biologically plausible multimodal learning systems. Our code is available at https://github.com/Lvchangze/SpikeCLIP.",
+    "abstract_zh": "脉冲神经网络（SNNs）作为传统人工神经网络（ANNs）的有希望的替代方案已经出现，在视觉和语言任务中表现出可比的性能，同时提供了能效提升的优势。尽管取得了这些进展，将语言和视觉特征通过脉冲序列整合为统一表示仍然是一个重大挑战，并且SNNs在多模态场景中的应用仍然在很大程度上未被探索。本文提出了SpikeCLIP，一个旨在弥合基于脉冲计算中模态差距的新框架。我们的方法采用两步方案：首先进行“对齐预训练”，以对齐跨模态特征，然后进行“双重损失微调...”",
+    "abstract_source": "arxiv_api",
+    "cited_by_count": 10,
     "topics": [
-      "脉冲神经网络与类脑计算"
+      "脉冲神经网络与类脑计算",
+      "脑电基础大模型",
+      "多模态与大语言模型"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（01/6746）",
     "status": "已索引出版/会议记录",
@@ -3981,8 +4089,12 @@
     "source_record_ids": [
       "xiaoqing_zheng_a36337db557b6d9a"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_df56241a97b7"
+    ],
+    "code_urls": [
+      "https://github.com/Lvchangze/SpikeCLIP"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -4011,7 +4123,7 @@
       "郑骁庆：自然语言处理、多模态学习与通用方法",
       "黄萱菁：通用预训练大模型、视听生成与基础方法"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_nlp_ai",
     "primary_category": "自然语言处理、多模态学习与通用方法"
@@ -4107,7 +4219,7 @@
     "abstract_en": "The continuous evolution and enhanced reasoning capabilities of large language models (LLMs) have elevated their role in complex tasks, notably in travel planning, where demand for personalized, high-quality itineraries is rising. However, current benchmarks often rely on unrealistic simulated data, failing to reflect the differences between LLM-generated and real-world itineraries. Existing evaluation metrics, which primarily emphasize constraints, fall short of providing a comprehensive assessment of the overall quality of travel plans. To address these limitations, we introduce TripTailor, a benchmark designed specifically for personalized travel planning in real-world scenarios. This dataset features an extensive collection of over 500,000 real-world points of interest (POIs) and nearly 4,000 diverse travel itineraries, complete with detailed information, providing a more authentic evaluation framework. Experiments show that fewer than 10\\% of the itineraries generated by the latest state-of-the-art LLMs achieve human-level performance. Moreover, we identify several critical challenges in travel planning, including the feasibility, rationality, and personalized customization of the proposed solutions. We hope that TripTailor will drive the development of travel planning agents capable of understanding and meeting user needs while generating practical itineraries. Our code and dataset are available at https://github.com/swxkfm/TripTailor",
     "abstract_zh": "大语言模型 (LLM) 的不断发展和推理能力的增强提升了它们在复杂任务中的作用，尤其是在旅行规划中，其中对个性化、高质量行程的需求不断增长。然而，当前的基准通常依赖于不切实际的模拟数据，无法反映大语言模型生成的行程与现实世界行程之间的差异。现有的评价指标主要强调约束条件，无法对出行计划的整体质量进行全面评估。为了解决这些限制，我们引入了 TripTailor，这是一个专门为现实场景中的个性化旅行规划而设计的基准。该数据集广泛收集了 500 多个...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 30,
+    "cited_by_count": 31,
     "topics": [
       "多模态与大语言模型"
     ],

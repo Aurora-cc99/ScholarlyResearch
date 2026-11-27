@@ -179,6 +179,17 @@
   annotation = {中文辅助译名：集中媒体下多个德格鲁特个体的社会权力演变。 IEEE 计算社会系统汇刊},
 }
 
+@misc{tong_zhang_80d7da18748e3fa7,
+  title = {Local Evidence, Global Credit: Visual Evidence-Calibrated Policy Optimization for Multimodal Reasoning},
+  author = {Zijing He and Zhongyi Deng and Kankan Lan and C.L.Philip Chen and Zeyu Chen and Enlei Gong and Tong Zhang},
+  year = {2026},
+  doi = {10.18653/2026.findings-emnlp.1818},
+  url = {https://doi.org/10.18653/2026.findings-emnlp.1818},
+  howpublished = {Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)},
+  annotation = {中文辅助译名：局部证据，全局评分：用于多模态推理的视觉证据校准策略优化},
+  abstract = {Reinforcement Learning with Verifiable Rewards (RLVR) has substantially improved the reasoning capability of large vision-language models (LVLMs). Most RLVR methods for LVLMs follow an outcome-driven paradigm, using the correctness of final answer as supervision. However, in multimodal reasoning, this supervision overlooks a critical question: whether a successful reasoning trajectory is actually grounded in visual evidence. To address this limitation, we propose Visual Evidence-Calibrated Policy Optimization (VEPO), which turns visual grounding into an explicit trajectory-level credit calibration signal. VEPO first measures token-level visual responses by comparing the model’s likelihood under the original and perturbed visual inputs. It then estimates a visual background for the rollout-group and retains responses above the background as sparse visual anchors into a rollout-level evidence score. This score calibrates outcome-driven optimization and guides the policy toward successful trajectories with stronger visual support. Experiments on six multimodal reasoning benchmarks show that VEPO achieves strong overall performance against RLVR baselines without requiring additional annotations, demonstrating its scalability for multimodal policy optimization.},
+}
+
 @misc{tong_zhang_63afec8dc59b,
   title = {Social Power Evolution of Multiple DeGroot Individuals With Centralized Media},
   author = {Hong-Xiang Hu and Jianhua Cao and Jialing Zhou and Yun Chen and Tong Zhang and Guanghui Wen},
@@ -341,6 +352,7 @@
   url = {https://doi.org/10.1016/j.patcog.2026.114052},
   howpublished = {Pattern Recognition},
   annotation = {中文辅助译名：用于可靠多模态分类的测试时间自适应分层协同增强去噪网络},
+  abstract = {Reliable learning of multimodal data (e.g., multi-omics) is a widely concerning issue, especially in safety-critical applications such as medical diagnosis. However, low-quality data induced by multimodal noise poses a major challenge in this domain, causing existing methods to suffer from two key limitations. First, they struggle to handle heterogeneous data noise, hindering robust multimodal representation learning. Second, they exhibit limited adaptability and generalization when encountering previously unseen noise. To address these issues, we propose Test-time Adaptive Hierarchical Co-enhanced Denoising Network (TAHCD). On one hand, TAHCD introduces the Adaptive Stable Subspace Alignment and Sample-Adaptive Confidence Alignment to reliably remove heterogeneous noise. They account for noise at both global and instance levels and enable jointly removal of modality-specific and cross-modality noise, achieving robust learning. On the other hand, TAHCD introduces Test-Time Cooperative Enhancement, which adaptively updates the model in response to input noise in a label-free manner, thus improving generalization. This is achieved by collaboratively enhancing the joint removal process of modality-specific and cross-modality noise across global and instance levels according to sample noise. Experiments on multiple benchmarks demonstrate that the proposed method achieves superior classification performance, robustness, and generalization compared with state-of-the-art reliable mu},
 }
 
 @misc{tong_zhang_c67cfb602b87,
@@ -477,6 +489,7 @@
   url = {https://www2.scut.edu.cn/cs_en/2026/0324/c45160a621206/page.htm},
   howpublished = {Pattern Recognit.},
   annotation = {中文辅助译名：Cria：用于泛化脑电图表示的跨视图交互和实例适应预训练框架},
+  abstract = {The difficulty of extracting deep features from EEG data and effectively integrating information from multiple views presents significant challenges for developing a generalizable pretraining framework for EEG representation learning. However, most existing pre-training methods rely solely on the contextual semantics of a single view, failing to capture the complex and synergistic interactions among different perspectives, limiting the expressiveness and generalization of learned representations. To address these issues, this paper proposes CRIA, an adaptive framework that utilizes variable-length and variable-channel coding to achieve a unified representation of EEG data across different datasets. In this work, we define cross-view information as the integrated representation that emerges from the interaction among temporal, spectral, and spatial views of EEG signals. The model employs a cross-attention mechanism to fuse temporal, spectral, and spatial features effectively, and combines an attention matrix masking strategy based on the information bottleneck principle with a novel viewpoint masking pre-training scheme. Experimental results on the Temple University EEG corpus and the CHB-MIT dataset show that CRIA outperforms existing methods with the same pre-training conditions, achieving a balanced accuracy of 57.02% for multi-class event classification and 80.03% for anomaly detection, highlighting its strong generalization ability.},
 }
 
 @misc{tong_zhang_ad537de801be,
@@ -620,7 +633,7 @@
   url = {https://doi.org/10.21227/3824-WY49},
   howpublished = {IEEE Transactions on Affective Computing},
   annotation = {中文辅助译名：Memo2496：用于音乐情感识别的专家注释数据集和双视图自适应框架},
-  abstract = {"Music emotion recognition delineates and categorises the spectrum of emotions expressed within musical compositions by conducting a comprehensive analysis of fundamental attributes, including melody, rhythm, and timbre. This task is pivotal for the tailoring of music recommendations, the enhancement of music production, the facilitation of psychotherapeutic interventions, and the execution of market analyses, among other applications. The cornerstone is the establishment of a music emotion recognition dataset annotated with reliable emotional labels, furnishing machine learning algorithms with essential training and validation tools, thereby underpinning the precision and dependability of emotion detection. The Music Emotion Dataset with 2496 Songs (Memo2496) dataset, comprising 2496 instrumental musical pieces annotated with valence-arousal (VA) labels and acoustic features, is introduced to advance music emotion recognition and affective computing. The dataset is meticulously annotated by 30 music experts proficient in music theory and devoid of cognitive impairments, ensuring an unbiased perspective. The annotation methodology and experimental paradigm are grounded in previously validated studies, guaranteeing the integrity and high calibre of the data annotations."},
+  abstract = {Music Emotion Recognition (MER) is constrained by limited expert annotations and the need to establish robustness across heterogeneous corpora. Memo2496 supplies a reproducible dataset of 2,496 instrumental tracks with continuous valence-arousal labels from 30 certified music specialists, supported by interface familiarisation and duplicate-track intra-annotator calibration in a normalised circular domain. We also introduce the Dual-view Adaptive Music Emotion Recogniser (DAMER), a general framework evaluated on Memo2496 and two external datasets. DAMER integrates Dual-Stream Attention Fusion (DSAF) for token-level bidirectional interaction between Mel spectrograms and cochleagrams, Progressive Confidence Labelling (PCL) for curriculum-based pseudo-labels using temperature scheduling and Jensen-Shannon divergence, and Style-Anchored Memory Learning (SAML), whose labelled contrastive queue regularises same-emotion embeddings across acoustically varied samples. The primary evaluation follows the binary MER protocol used on PMEmo and 1000songs, while a supplementary continuous regression study demonstrates direct use of Memo2496 segment-level valence and arousal scores. Experiments on Memo2496, 1000songs, and PMEmo show that DAMER achieves the highest arousal accuracy among compared methods on Memo2496 and 1000songs and the highest valence accuracy on PMEmo, while remaining competitive for PMEmo arousal. Ablations and diagnostics validate each module. The dataset and source code},
 }
 
 @misc{tong_zhang_5ef1d6c5b3ee,
@@ -650,6 +663,7 @@
   url = {https://doi.org/10.1145/3770855.3818192},
   howpublished = {Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2},
   annotation = {中文辅助译名：Neuro-SPO：物理接地和情感对齐脑电图到关键词解码},
+  abstract = {Decoding semantic information from non-invasive EEG remains a formidable challenge in Brain-Computer Interfaces due to the low signal-to-noise ratio and the complex biophysics of neural dynamics. While large-scale pre-trained models like Whisper provide powerful generic temporal representations, they lack the domain-specific biophysical constraints essential for EEG. Conversely, pure physical operators capture topology but miss the rich semantic priors. To bridge this gap, we propose the Neural Spectral-Physical Operator (Neuro-SPO), a robust framework that reframes EEG-to-Keyword decoding as a continuous representation learning problem. Neuro-SPO synergizes two complementary paradigms: a Pre-trained Temporal Operator derived from the Whisper encoder to extract high-level temporal semantics, and a novel Neural Holistic Physics Mixer (Neuro-HPM) that injects domain-specific physical constraints via dynamic spectral graph interactions. By fusing these streams, Neuro-SPO ensures that the learned representations are both semantically rich and biophysically plausible. Furthermore, to address the ambiguity of neural signals caused by affective variance, we introduce a Structure-Regularized Optimization strategy, employing the Affective Modulation Alignment and Topology-Preserving Ranking Objective to rectify the latent decision space. Extensive experiments on the ZuCo and ChineseEEG benchmarks demonstrate that Neuro-SPO significantly outperforms state-of-the-art methods in ranking },
 }
 
 @misc{tong_zhang_5ce930b47e77483a,
@@ -658,7 +672,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2606.03376},
   url = {https://doi.org/10.48550/ARXIV.2606.03376},
-  howpublished = {CoRR},
+  howpublished = {ICLR},
   annotation = {中文辅助译名：P2-DPO：通过校准直接偏好优化在知觉处理中接地幻觉},
   abstract = {Hallucination has recently garnered significant research attention in Large Vision-Language Models (LVLMs). Direct Preference Optimization (DPO) aims to learn directly from the corrected preferences provided by humans, thereby addressing the hallucination issue. Despite its success, this paradigm has yet to specifically target the perceptual bottleneck in attended regions or address insufficient Visual Robustness against image degradation. Furthermore, existing preference pairs are often vision-agnostic and their inherently off-policy nature limits their effectiveness in guiding model learning. To address these challenges, we propose Perceptual Processing Direct Preference Optimization (P$^2$-DPO), a novel training paradigm in which the model generates and learns from its own preference pairs, thereby directly addressing the identified visual bottlenecks while inherently avoiding the issues of vision-agnostic and off-policy data. It introduces: (1) an on-policy preference pairs construction method targeting Focus-and-Enhance perception and Visual Robustness, and (2) a well-designed Calibration Loss to precisely align visual signals with the causal generation of text. Experimental results demonstrate that with a comparable amount of training data and cost, P$^2$-DPO outperforms strong baselines that rely on costly human feedback on benchmarks. Furthermore, evaluations on Attention Region Fidelity (ARF) and image degradation scenarios validate the effectiveness of P$^2$-DPO in },
 }
@@ -869,6 +883,16 @@
   howpublished = {IEEE Trans. Affect. Comput.},
   annotation = {中文辅助译名：具有大语言模型增强网络的多模态情感感知},
   abstract = {Multimodal Sentiment Analysis (MSA) plays a vital role in understanding emotional content from social media and multimedia data. However, existing methods often rely on large-scale labeled datasets, leading to high annotation costs and poor adaptability. They also suffer from modality imbalance and suboptimal feature fusion. To address these issues, we propose MapleNet—a Multimodal Affect Perception framework enhanced by Large Language Models. MapleNet integrates a prototype-guided fusion strategy and a dynamic modality balancing mechanism to improve alignment and collaboration between text and image features. Specifically, a shared-space encoder combined with prompt optimization ensures semantic consistency across modalities. Within the prototype learning framework, the model dynamically adjusts modalityspecific learning by aligning features with class prototypes, thus mitigating imbalance and uncovering complementary affective cues. In addition, MapleNet employs a similaritybased sample retrieval module to construct contextual prompts, enriching sentiment understanding in few-shot settings. Experiments on six benchmark datasets show that MapleNet consistently outperforms state-of-the-art methods, especially under few-shot conditions, achieving superior accuracy and generalization. The relevant code is available at https://github.com/YFanLuo/MapleNet.},
+}
+
+@misc{junlong_chen_623df7031790,
+  title = {EEG Emotion Recognition with Broad Learning System: A Graph Convolutional Residual Framework},
+  author = {C. L. Philip Chen},
+  year = {2025},
+  doi = {10.62678/ijics202506.10158},
+  url = {https://doi.org/10.62678/ijics202506.10158},
+  howpublished = {The International Journal of Intelligent Control and Systems},
+  annotation = {中文辅助译名：具有广泛学习系统的脑电情感识别：图卷积残差框架},
 }
 
 @misc{tong_zhang_a1e17d7e556a,
@@ -1512,7 +1536,7 @@
   year = {2025},
   doi = {10.48550/arxiv.2509.25151},
   url = {http://arxiv.org/abs/2509.25151},
-  howpublished = {arXiv (Cornell University)},
+  howpublished = {International Conference on Learning Representations},
   annotation = {中文辅助译名：VideoAnchor：强化子空间结构视觉线索，实现连贯的视觉空间推理},
   abstract = {Multimodal Large Language Models (MLLMs) have achieved impressive progress in vision-language alignment, yet they remain limited in visual-spatial reasoning. We first identify that this limitation arises from the attention mechanism: visual tokens are overshadowed by language tokens, preventing the model from consistently recognizing the same visual cues across frames. To address this challenge, we draw a novel connection between the self-expressiveness property in sparse subspace clustering and the attention mechanism in Transformers. Building on this insight, we propose VideoAnchor, a plug-and-play module that leverages subspace affinities to reinforce visual cues across frames without retraining, effectively anchoring attention to shared visual structures. Extensive experiments across benchmarks and backbone models show consistent performance gains -- $e.g.$, 3.2% and 4.6% improvements on VSI-Bench and Video-MME (spatial-related tasks) with InternVL2-8B and Qwen2.5VL-72B -- while qualitative analyses demonstrate more coherent subspace partitions and stronger visual grounding. Our codes will be made public available at https://github.com/feufhd/VideoAnchor.},
 }

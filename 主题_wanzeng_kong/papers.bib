@@ -27,6 +27,7 @@
   url = {https://doi.org/10.48550/ARXIV.2601.16020},
   howpublished = {CoRR},
   annotation = {中文辅助译名：基于关键帧的前馈视觉里程计},
+  abstract = {The emergence of visual foundation models has revolutionized visual odometry~(VO) and SLAM, enabling pose estimation and dense reconstruction within a single feed-forward network. However, unlike traditional pipelines that leverage keyframe methods to enhance efficiency and accuracy, current foundation model based methods, such as VGGT-Long, typically process raw image sequences indiscriminately. This leads to computational redundancy and degraded performance caused by low inter-frame parallax, which provides limited contextual stereo information. Integrating traditional geometric heuristics into these methods is non-trivial, as their performance depends on high-dimensional latent representations rather than explicit geometric metrics. To bridge this gap, we propose a novel keyframe-based feed-forward VO. Instead of relying on hand-crafted rules, our approach employs reinforcement learning to derive an adaptive keyframe policy in a data-driven manner, aligning selection with the intrinsic characteristics of the underlying foundation model. We train our agent on TartanAir dataset and conduct extensive evaluations across several real-world datasets. Experimental results demonstrate that the proposed method achieves consistent and substantial improvements over state-of-the-art feed-forward VO methods.},
 }
 
 @misc{wanzeng_kong_cb4ec223a04af5a4,
@@ -342,6 +343,7 @@
   url = {https://doi.org/10.48550/ARXIV.2601.12729},
   howpublished = {CoRR},
   annotation = {中文辅助译名：DC-VLAQ：用于鲁棒视觉位置识别的查询残差聚合},
+  abstract = {One of the central challenges in visual place recognition (VPR) is learning a robust global representation that remains discriminative under large viewpoint changes, illumination variations, and severe domain shifts. While visual foundation models (VFMs) provide strong local features, most existing methods rely on a single model, overlooking the complementary cues offered by different VFMs. However, exploiting such complementary information inevitably alters token distributions, which challenges the stability of existing query-based global aggregation schemes. To address these challenges, we propose DC-VLAQ, a representation-centric framework that integrates the fusion of complementary VFMs and robust global aggregation. Specifically, we first introduce a lightweight residual-guided complementary fusion that anchors representations in the DINOv2 feature space while injecting complementary semantics from CLIP through a learned residual correction. In addition, we propose the Vector of Local Aggregated Queries (VLAQ), a query--residual global aggregation scheme that encodes local tokens by their residual responses to learnable queries, resulting in improved stability and the preservation of fine-grained discriminative cues. Extensive experiments on standard VPR benchmarks, including Pitts30k, Tokyo24/7, MSLS, Nordland, SPED, and AmsterTime, demonstrate that DC-VLAQ consistently outperforms strong baselines and achieves state-of-the-art performance, particularly under challengin},
 }
 
 @misc{wanzeng_kong_3386f5ab4258be10,
@@ -394,6 +396,7 @@
   url = {https://doi.org/10.48550/ARXIV.2605.09418},
   howpublished = {CoRR},
   annotation = {中文辅助译名：MAG-VLAQ：用于跨视图地点识别的多模态空地查询聚合},
+  abstract = {Multi-modal cross-view place recognition remains a fundamental challenge in computer vision and robotics due to the severe viewpoint, modality, and spatial-structure discrepancies between ground observations and aerial references. To address this challenge, we present MAG-VLAQ, a foundation-model-enhanced query aggregation framework for multi-modal aerial-ground cross-view place recognition. Specifically, our approach leverages pre-trained foundation models to extract dense visual tokens from both ground and aerial images, as well as expressive geometric tokens from ground LiDAR observations. These heterogeneous tokens are then projected into a shared embedding space for cross-modal alignment and fusion. As our main contribution, we propose ODE-conditioned VLAQ, which tightly couples neural ordinary differential equations (ODE)-based RGB-LiDAR fusion with vectors of locally aggregated queries (VLAQ). In this design, the VLAQ query centers are dynamically adapted according to the fused multi-modal state. This mechanism allows the final global descriptor to preserve globally learned retrieval prototypes while remaining responsive to scene-specific visual and geometric evidence, significantly improving aerial-ground matching. Extensive experiments on KITTI360-AG and nuScenes-AG validate the effectiveness of our proposed MAG-VLAQ. Notably, on KITTI360-AG, our MAG-VLAQ nearly doubles the state-of-the-art performance, achieving 61.1 Recall@1 in the satellite setting, compared with },
 }
 
 @misc{wanzeng_kong_bdc38228e55bf888,
@@ -425,6 +428,7 @@
   url = {https://doi.org/10.1109/icassp55912.2026.11461551},
   howpublished = {IEEE International Conference on Acoustics Speech and Signal Processing},
   annotation = {中文辅助译名：NeuroSIFT：具有显式信噪分离的生物学框架，用于鲁棒的多模态情感识别},
+  abstract = {Multimodal emotion recognition (MER) is essential across numerous research domains, yet real-world noise significantly degrades its performance. Existing methods rely on implicit noise adaptation, failing to explicitly disentangle emotional signals from structured noise, thus limiting robustness and generalization. To address this challenge, we propose NeuroSIFT, a biologically-inspired framework for explicit signal-noise separation based on selective inhibition mechanisms in hippocampal-prefrontal circuits. NeuroSIFT employs a semantic-mimicry noise generator to synthesize realistic noise references aligned with input semantics. A neural-circuit selective inhibition module then uses these references to explicitly decompose raw inputs into clean emotional signals and structured noise. The separated streams are processed through a dual-stream adversarial training strategy, where purified signals improve classification while suppressed noise patterns enhance adversarial robustness. Extensive experiments on multiple MER benchmarks demonstrate that NeuroSIFT consistently outperforms state-of-the-art methods, achieving up to 5.44% F1 improvement on CH-SIMSv2. These results validate the effectiveness and generalizability of our biologically-inspired design for robust MER.},
 }
 
 @misc{wanzeng_kong_ae296a0e3b4f7b8d,
@@ -435,6 +439,7 @@
   url = {https://doi.org/10.48550/ARXIV.2603.12657},
   howpublished = {CoRR},
   annotation = {中文辅助译名：VFM-Recon：利用尺度对齐的基础先验解锁跨域场景级神经重建},
+  abstract = {Scene-level neural volumetric reconstruction from monocular videos remains challenging, especially under severe domain shifts. Although recent advances in vision foundation models (VFMs) provide transferable generalized priors learned from large-scale data, their scale-ambiguous predictions are incompatible with the scale consistency required by volumetric fusion. To address this gap, we present VFM-Recon, the first attempt to bridge transferable VFM priors with scale-consistent requirements in scene-level neural reconstruction. Specifically, we first introduce a lightweight scale alignment stage that restores multi-view scale coherence. We then integrate pretrained VFM features into the neural volumetric reconstruction pipeline via lightweight task-specific adapters, which are trained for reconstruction while preserving the cross-domain robustness of pretrained representations. We train our model on ScanNet train split and evaluate on both in-distribution ScanNet test split and out-of-distribution TUM RGBD and Tanks and Temples datasets. The results demonstrate that our model achieves state-of-the-art performance across all dataset domains. In particular, on the challenging outdoor Tanks and Temples dataset, our model achieves an F1 score of 73.5 in reconstructed mesh evaluation, substantially outperforming the closest neural volumetric reconstruction competitor, SimpleRecon, with an F1 score of 35.7, as well as the closest VFM competitor, $π^3$, with an F1 score of 67.0.},
 }
 
 @misc{wanzeng_kong_2817e80beefc60c1,
@@ -593,7 +598,7 @@
   year = {2025},
   doi = {10.1007/978-981-96-4512-1},
   url = {https://doi.org/10.1007/978-981-96-4512-1},
-  howpublished = {学术期刊/会议},
+  howpublished = {Brain informatics and health},
   annotation = {中文辅助译名：脑指纹识别},
   abstract = {This open access book provides a comprehensive introduction to the state-of-the-art research of brain fingerprint identification},
 }
@@ -681,6 +686,7 @@
   url = {https://doi.org/10.48550/ARXIV.2507.12417},
   howpublished = {CoRR},
   annotation = {中文辅助译名：通过非侵入性脑机接口观看以自我为中心的视频时出现自发空间认知},
+  abstract = {Humans possess a remarkable capacity for spatial cognition, allowing for self-localization even in novel or unfamiliar environments. While hippocampal neurons encoding position and orientation are well documented, the large-scale neural dynamics supporting spatial representation, particularly during naturalistic, passive experience, remain poorly understood. Here, we demonstrate for the first time that non-invasive brain-computer interfaces (BCIs) based on electroencephalography (EEG) can decode spontaneous, fine-grained egocentric 6D pose, comprising three-dimensional position and orientation, during passive viewing of egocentric video. Despite EEG's limited spatial resolution and high signal noise, we find that spatially coherent visual input (i.e., continuous and structured motion) reliably evokes decodable spatial representations, aligning with participants' subjective sense of spatial engagement. Decoding performance further improves when visual input is presented at a frame rate of 100 ms per image, suggesting alignment with intrinsic neural temporal dynamics. Using gradient-based backpropagation through a neural decoding model, we identify distinct EEG channels contributing to position -- and orientation specific -- components, revealing a distributed yet complementary neural encoding scheme. These findings indicate that the brain's spatial systems operate spontaneously and continuously, even under passive conditions, challenging traditional distinctions between active},
 }
 
 @misc{wanzeng_kong_3b7ac79f4a9575fb,
@@ -754,6 +760,7 @@
   url = {https://doi.org/10.48550/ARXIV.2502.08373},
   howpublished = {CoRR},
   annotation = {中文辅助译名：伪装物体检测中的不确定性感知人机协作},
+  abstract = {Camouflaged Object Detection (COD), the task of identifying objects concealed within their environments, has seen rapid growth due to its wide range of practical applications. A key step toward developing trustworthy COD systems is the estimation and effective utilization of uncertainty. In this work, we propose a human-machine collaboration framework for classifying the presence of camouflaged objects, leveraging the complementary strengths of computer vision (CV) models and noninvasive brain-computer interfaces (BCIs). Our approach introduces a multiview backbone to estimate uncertainty in CV model predictions, utilizes this uncertainty during training to improve efficiency, and defers low-confidence cases to human evaluation via RSVP-based BCIs during testing for more reliable decision-making. We evaluated the framework in the CAMO dataset, achieving state-of-the-art results with an average improvement of 4.56\% in balanced accuracy (BA) and 3.66\% in the F1 score compared to existing methods. For the best-performing participants, the improvements reached 7.6\% in BA and 6.66\% in the F1 score. Analysis of the training process revealed a strong correlation between our confidence measures and precision, while an ablation study confirmed the effectiveness of the proposed training policy and the human-machine collaboration strategy. In general, this work reduces human cognitive load, improves system reliability, and provides a strong foundation for advancements in real-world },
 }
 
 @misc{wanzeng_kong_b62b2559abd4e5df,
@@ -924,6 +931,7 @@
   url = {https://doi.org/10.48550/ARXIV.2502.17468},
   howpublished = {CoRR},
   annotation = {中文辅助译名：CSSSTN：用于 RSVP 任务中脑电图分类的类别敏感主题到主题语义风格传输网络},
+  abstract = {The Rapid Serial Visual Presentation (RSVP) paradigm represents a promising application of electroencephalography (EEG) in Brain-Computer Interface (BCI) systems. However, cross-subject variability remains a critical challenge, particularly for BCI-illiterate users who struggle to effectively interact with these systems. To address this issue, we propose the Class-Sensitive Subject-to-Subject Semantic Style Transfer Network (CSSSTN), which incorporates a class-sensitive approach to align feature distributions between golden subjects (BCI experts) and target (BCI-illiterate) users on a class-by-class basis. Building on the SSSTN framework, CSSSTN incorporates three key components: (1) subject-specific classifier training, (2) a unique style loss to transfer class-discriminative features while preserving semantic information through a modified content loss, and (3) an ensemble approach to integrate predictions from both source and target domains. We evaluated CSSSTN using both a publicly available dataset and a self-collected dataset. Experimental results demonstrate that CSSSTN outperforms state-of-the-art methods, achieving mean balanced accuracy improvements of 6.4\% on the Tsinghua dataset and 3.5\% on the HDU dataset, with notable benefits for BCI-illiterate users. Ablation studies confirm the effectiveness of each component, particularly the class-sensitive transfer and the use of lower-layer features, which enhance transfer performance and mitigate negative transfer. Add},
 }
 
 @misc{wanzeng_kong_84779ab05683b92f,
@@ -934,6 +942,7 @@
   url = {https://doi.org/10.48550/ARXIV.2511.17904},
   howpublished = {CoRR},
   annotation = {中文辅助译名：CUS-GS：用于多模态场景表示的紧凑统一结构化高斯泼溅框架},
+  abstract = {Recent advances in Gaussian Splatting based 3D scene representation have shown two major trends: semantics-oriented approaches that focus on high-level understanding but lack explicit 3D geometry modeling, and structure-oriented approaches that capture spatial structures yet provide limited semantic abstraction. To bridge this gap, we present CUS-GS, a compact unified structured Gaussian Splatting representation, which connects multimodal semantic features with structured 3D geometry. Specifically, we design a voxelized anchor structure that constructs a spatial scaffold, while extracting multimodal semantic features from a set of foundation models (e.g., CLIP, DINOv2, SEEM). Moreover, we introduce a multimodal latent feature allocation mechanism to unify appearance, geometry, and semantics across heterogeneous feature spaces, ensuring a consistent representation across multiple foundation models. Finally, we propose a feature-aware significance evaluation strategy to dynamically guide anchor growing and pruning, effectively removing redundant or invalid anchors while maintaining semantic integrity. Extensive experiments show that CUS-GS achieves competitive performance compared to state-of-the-art methods using as few as 6M parameters - an order of magnitude smaller than the closest rival at 35M - highlighting the excellent trade off between performance and model efficiency of the proposed framework.},
 }
 
 @misc{wanzeng_kong_e57b45437004532a,
@@ -1061,6 +1070,7 @@
   url = {https://doi.org/10.48550/ARXIV.2501.08880},
   howpublished = {CoRR},
   annotation = {中文辅助译名：SLC2-SLAM：带有 NeRF SLAM 共享潜在代码的语义引导环路闭合},
+  abstract = {Targeting the notorious cumulative drift errors in NeRF SLAM, we propose a Semantic-guided Loop Closure using Shared Latent Code, dubbed SLC$^2$-SLAM. We argue that latent codes stored in many NeRF SLAM systems are not fully exploited, as they are only used for better reconstruction. In this paper, we propose a simple yet effective way to detect potential loops using the same latent codes as local features. To further improve the loop detection performance, we use the semantic information, which are also decoded from the same latent codes to guide the aggregation of local features. Finally, with the potential loops detected, we close them with a graph optimization followed by bundle adjustment to refine both the estimated poses and the reconstructed scene. To evaluate the performance of our SLC$^2$-SLAM, we conduct extensive experiments on Replica and ScanNet datasets. Our proposed semantic-guided loop closure significantly outperforms the pre-trained NetVLAD and ORB combined with Bag-of-Words, which are used in all the other NeRF SLAM with loop closure. As a result, our SLC$^2$-SLAM also demonstrated better tracking and reconstruction performance, especially in larger scenes with more loops, like ScanNet.},
 }
 
 @misc{wanzeng_kong_6dd58f48d2f23978,
