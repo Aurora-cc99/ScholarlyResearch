@@ -1,11 +1,11 @@
 # Mohammad Soleymani（Mohammad Soleymani）论文与开源资源
 
-检索更新截至 2026-11-27，按全历史生涯已核实身份范围收集。
+检索更新截至 2026-12-03，按全历史生涯已核实身份范围收集。
 
 - **身份/单位**：南加州大学创新技术研究所（USC ICT）
 - **英文姓名**：Mohammad Soleymani · **ORCID**：[0000-0002-5873-1434](https://orcid.org/0000-0002-5873-1434) · **DBLP**：[s/MohammadSoleymani](https://dblp.org/pid/s/MohammadSoleymani.html)
 - **外部身份依据**：[身份源1](https://orcid.org/0000-0002-5873-1434) · [身份源2](https://dblp.org/pid/s/MohammadSoleymani.html) · [身份源3](https://openalex.org/A5024169758)
-- **本轮核验书目记录**：**156** 条（其中含中英文摘要 **124** 条）；**开源资源入口**：**9** 条；**已关联资源的论文**：**11** 篇。
+- **本轮核验书目记录**：**156** 条（其中含中英文摘要 **124** 条）；**开源资源入口**：**10** 条；**已关联资源的论文**：**12** 篇。
 
 [论文分类目录](论文分类目录.md) · [按年份查看全部论文](全部论文.md) · [论文CSV](papers.csv) · [BibTeX](papers.bib) · [代码与项目](代码与项目.md) · [数据集与模型](数据集与模型.md) · [资源CSV](resources.csv) · [核验与缺口](核验与缺口.md) · [返回总导航](../README_总导航.md)
 

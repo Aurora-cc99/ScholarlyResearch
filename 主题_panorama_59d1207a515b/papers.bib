@@ -29,6 +29,15 @@
   abstract = {While multi-agent systems (MAS) have demonstrated superior performance over single-agent approaches in complex reasoning tasks, they often suffer from significant computational inefficiencies. Existing frameworks typically deploy large language models (LLMs) uniformly across all agent roles, failing to account for the varying cognitive demands of different reasoning stages. We address this inefficiency by proposing OI-MAS framework, a novel multi-agent framework that implements an adaptive model-selection policy across a heterogeneous pool of multi-scale LLMs. Specifically, OI-MAS introduces a state-dependent routing mechanism that dynamically selects agent roles and model scales throughout the reasoning process. In addition, we introduce a confidence-aware mechanism that selects appropriate model scales conditioned on task complexity, thus reducing unnecessary reliance on large-scale models. Experimental results show that OI-MAS consistently outperforms baseline multi-agent systems, improving accuracy by up to 12.88\% while reducing cost by up to 79.78\%.},
 }
 
+@misc{panorama_59d1207a515b_a857103d13d6dd9f,
+  title = {Debate-aware Learning Makes LLMs Genuine Debaters},
+  author = {Bibo Cai and Yufei Zhang and Xiao Ding and Kai Xiong and Yuxiong Yan and Ting Liu and Bing Qin},
+  year = {2026},
+  url = {https://dblp.org/rec/conf/emnlp/ZhangXYCDQL26},
+  howpublished = {EMNLP},
+  annotation = {中文辅助译名：辩论感知学习使大语言模型成为真正的辩论者},
+}
+
 @misc{panorama_59d1207a515b_f759c5a2502e9a2d,
   title = {Not All Tokens See Equally: Perception-Grounded Policy Optimization for Large Vision-Language Models},
   author = {Zekai Ye and Qiming Li and Xiaocheng Feng and Ruihan Chen and Ziming Li and Haoyu Ren and Kun Chen and Dandan Tu and Bing Qin},
@@ -264,7 +273,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2608.22363},
   url = {https://doi.org/10.48550/ARXIV.2608.22363},
-  howpublished = {CoRR},
+  howpublished = {EMNLP},
   annotation = {中文辅助译名：分析和减轻多语言医学 VQA 中的跨语言退化},
   abstract = {Medical visual question answering (VQA) is a crucial task in clinical AI, yet its evaluation has so far centered almost exclusively on English, limiting its relevance to linguistically diverse patients and clinicians. Recent multilingual medical VQA benchmarks show that large vision-language models (LVLMs) degrade in non-English languages, but lack a fine-grained analysis of how cross-lingual variation affects the distinct capabilities that medical VQA requires. To this end, we construct a multilingual medical VQA benchmark over eight languages, organized into four representative scenarios that isolate the core capabilities medical VQA requires. Evaluating five open- and closed-source LVLMs, we find that cross-lingual degradation is not uniform but highly scenario-dependent. We therefore propose MedVL-XLRepE, a training-free scenario-aware representation engineering method, leveraging LVLMs' superior English medical VQA capability to steer non-English representations toward their English counterparts at inference time. Across three LVLMs and eight languages, MedVL-XLRepE consistently mitigates cross-lingual degradation, with gains of up to 6.33\%.},
 }
@@ -672,7 +681,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2608.29662},
   url = {https://doi.org/10.48550/ARXIV.2608.29662},
-  howpublished = {CoRR},
+  howpublished = {EMNLP},
   annotation = {中文辅助译名：ACTD：具有残差正则化的基于锚的交叉分词器蒸馏},
   abstract = {Knowledge distillation effectively transfers reasoning capabilities from large language models to lightweight student models. To enable knowledge transfer across disparate model families, researchers increasingly explore cross-tokenizer distillation. However, cross-tokenizer distillation remains challenging due to vocabulary and sequence misalignment, while approximate vocabulary alignment can introduce additional noise into distillation. To address these challenges, we propose Anchor-Based Cross-Tokenizer Distillation with Residual Regularization (ACTD). ACTD bridges structural heterogeneity through vocabulary and sequence alignment, while mitigating alignment noise via a novel anchor loss with residual regularization. We further extend this framework to a multi-teacher setting. Evaluated across five reasoning benchmarks with three distinct teacher models, ACTD achieves state-of-the-art performance. Moreover, its multi-teacher extension outperforms the strongest single-teacher and multi-teacher baselines, further demonstrating the robustness of our method.},
 }
@@ -697,6 +706,16 @@
   howpublished = {CoRR},
   annotation = {中文辅助译名：ArcAligner：用于 RAG 中压缩上下文嵌入的自适应递归对齐器},
   abstract = {Retrieval-Augmented Generation (RAG) helps LLMs stay accurate, but feeding long documents into a prompt makes the model slow and expensive. This has motivated context compression, ranging from token pruning and summarization to embedding-based compression. While researchers have tried ''compressing'' these documents into smaller summaries or mathematical embeddings, there is a catch: the more you compress the data, the more the LLM struggles to understand it. To address this challenge, we propose ArcAligner (Adaptive recursive context *Aligner*), a lightweight module integrated into the language model layers to help the model better utilize highly compressed context representations for downstream generation. It uses an adaptive ''gating'' system that only adds extra processing power when the information is complex, keeping the system fast. Across knowledge-intensive QA benchmarks, ArcAligner consistently beats compression baselines at comparable compression rates, especially on multi-hop and long-tail settings. The source code is publicly available.},
+}
+
+@misc{panorama_59d1207a515b_c320947a0f962574,
+  title = {AutoGraph: A Framework for Course-Oriented Knowledge Graph Construction in Education},
+  author = {Jiyuan Wang and Ming Liu and Jingqi Shi and Lei Chen and Xinyan Ma and Bing Qin},
+  year = {2026},
+  doi = {10.3724/2096-7004.DI.2025.0483},
+  url = {https://doi.org/10.3724/2096-7004.DI.2025.0483},
+  howpublished = {Data Intell.},
+  annotation = {中文辅助译名：AutoGraph：面向教育的课程导向知识图谱构建框架},
 }
 
 @misc{panorama_59d1207a515b_2c93eb24d1302a21,
@@ -1001,7 +1020,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2601.13722},
   url = {https://doi.org/10.48550/ARXIV.2601.13722},
-  howpublished = {CoRR},
+  howpublished = {EMNLP},
   annotation = {中文辅助译名：OP-Bench：记忆增强型个性化对话代理的过度个性化基准测试},
   abstract = {Memory-augmented conversational agents enable personalized interactions using long-term user memory and have gained substantial traction. However, existing benchmarks primarily focus on whether agents can recall and apply user information, while overlooking whether such personalization is used appropriately. In fact, agents may overuse personal information, producing responses that feel forced, intrusive, or socially inappropriate to users. We refer to this issue as \emphover-personalization. In this work, we formalize over-personalization into three types: Irrelevance, Repetition, and Sycophancy, and introduce \textbfOP-Bench a benchmark of 1,700 verified instances constructed from long-horizon dialogue histories. Using \textbfOP-Bench, we evaluate multiple large language models and memory-augmentation methods, and find that over-personalization is widespread when memory is introduced. Further analysis reveals that agents tend to retrieve and over-attend to user memories even when unnecessary. To address this issue, we propose \textbfSelf-ReCheck, a lightweight, model-agnostic memory filtering mechanism that mitigates over-personalization while preserving personalization performance. Our work takes an initial step toward more controllable and appropriate personalization in memory-augmented dialogue systems.},
 }

@@ -1,6 +1,6 @@
 # 许敏鹏（Minpeng Xu）论文与开源资源
 
-检索更新截至 2026-11-27，按全历史生涯已核实身份范围收集。
+检索更新截至 2026-12-03，按全历史生涯已核实身份范围收集。
 
 - **身份/单位**：Tianjin University Academy of Medical Engineering and Translational Medicine
 - **英文姓名**：Minpeng Xu · **ORCID**：[0009-0001-5013-845X](https://orcid.org/0009-0001-5013-845X)

@@ -1,5 +1,64 @@
 [
   {
+    "title": "Patient-Specific Residual-Error Modeling in Personalized Mandarin Dysarthric ASR: Distributional Fidelity and Correction Diagnostics",
+    "title_en": "Patient-Specific Residual-Error Modeling in Personalized Mandarin Dysarthric ASR: Distributional Fidelity and Correction Diagnostics",
+    "title_zh": "个体化普通话构音障碍自动语音识别中的患者特异性残差误差建模：分布保真度与修正诊断",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": [
+      "Zhongzhen Ding",
+      "Yuxuan Wu",
+      "Zhaojie Luo"
+    ],
+    "doi": "10.48550/arxiv.2611.37554",
+    "dblp_key": "",
+    "paper_url": "https://arxiv.org/abs/2611.37554",
+    "pdf_url": "https://arxiv.org/pdf/2611.37554",
+    "source_url": "https://openalex.org/W7241596349",
+    "abstract_en": "Personalized ASR can reduce errors in dysarthric speech, yet the substitutions, deletions, and insertions that remain after adaptation may still vary across patients. Recent studies have used synthetic data for ASR personalization, but mainly ask whether it improves recognition; whether it reproduces a target patient's post-adaptation error distribution remains unclear. We estimate patient-specific residual-error distributions from reference-hypothesis alignments and use them to generate corrupted text. With clean text, edit counts and locations, randomization, and generation budgets matched, we compare patient-specific and target-excluded population models using residual-error distribution fidelity (the agreement between generated and observed error distributions). Patient-specific generation better matched observed errors for seven of eight patients, showing that post-adaptation errors retain patient-specific structure useful for synthetic error design. In a matched correction diagnostic, training on patient-specific errors produced nearly five times as many exact repairs as training on population errors, but its higher edit rate introduced enough harmful changes to erase the net gain. These results support patient-specific residual-error modeling for synthetic text design while separating distributional fidelity from correction utility: net gains also require better correction candidates and selective edit acceptance.",
+    "abstract_zh": "个性化语音识别（ASR）可以减少构音障碍患者语音中的错误，但适应后仍存在的替换、删除和插入可能在不同患者之间仍有所不同。最近的研究使用合成数据进行ASR个性化，但主要关注的是它是否提高了识别率；是否能再现目标患者适应后的错误分布仍不清楚。我们从参考-假设对齐中估计患者特定的残余错误分布，并使用它们生成受损文本。在清洁文本、编辑次数和位置、随机化及生成预算相匹配的情况下，我们使用残余错误分布的保真度（生成文本与观察到的错误分布之间的一致性）比较了患者特定模型与排除目标的群体模型。",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5077713342，2026-12-03更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "panorama_7dab343da17a_29d8218939236f2b",
+    "global_record_id": "29d8218939236f2b",
+    "scholar_id": "panorama_7dab343da17a",
+    "scholar_name": "罗兆杰",
+    "scholar_ids": [
+      "panorama_7dab343da17a"
+    ],
+    "scholar_names": [
+      "罗兆杰"
+    ],
+    "source_record_ids": [
+      "panorama_7dab343da17a_29d8218939236f2b"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "panorama_7dab343da17a": {
+        "category_id": "eeg_foundation",
+        "label": "脑电基础模型与通用解码",
+        "scholar_name": "罗兆杰",
+        "secondary_tags": [],
+        "confidence": "low",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "罗兆杰：脑电基础模型与通用解码"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_foundation",
+    "primary_category": "脑电基础模型与通用解码"
+  },
+  {
     "title": "Audio-Sensitive Speech Emotion Recognition via Content- Independent Pretraining and Threshold-Based Fusion",
     "title_en": "Audio-Sensitive Speech Emotion Recognition via Content- Independent Pretraining and Threshold-Based Fusion",
     "title_zh": "通过内容无关的预训练和基于阈值的融合进行音频敏感语音情感识别",
@@ -580,7 +639,7 @@
       "Björn W. Schuller：情感大模型、知识推理与评测基准"
     ],
     "pdf_url": "https://arxiv.org/pdf/2604.04160",
-    "abstract_en": "Emotion is essential in spoken communication, yet most existing frameworks in speech emotion modeling rely on predefined categories or low-dimensional continuous attributes, which offer limited expressive capacity. Recent advances in speech emotion captioning and synthesis have shown that textual descriptions provide a more flexible and interpretable alternative for representing affective characteristics in speech. However, progress in this direction is hindered by the lack of an emotional speech dataset aligned with reliable and fine-grained natural language annotations. To tackle this, we introduce AffectSpeech, a large-scale corpus of human-recorded speech enriched with structured descriptions for fine-grained emotion analysis and generation. Each utterance is characterized across six complementary dimensions, including sentiment polarity, open-vocabulary emotion captions, intensity level, prosodic attributes, prominent segments, and semantic content, enabling multi-granular modeling of vocal expression. To balance annotation quality and scalability, we adopt a human-LLM collaborative annotation pipeline that integrates algorithmic pre-labeling, multi-LLM description generation, and human-in-the-loop verification. Furthermore, these annotations are reformulated into diverse descriptive styles to enhance linguistic diversity and reduce stylistic bias in downstream modeling. Experimental results on speech emotion captioning and synthesis demonstrate that models trained on AffectSpeech consistently achieve superior performance across multiple evaluation settings.",
+    "abstract_en": "Emotion is essential in spoken communication, yet most existing frameworks in speech emotion modeling rely on predefined categories or low-dimensional continuous attributes, which offer limited expressive capacity. Recent advances in speech emotion captioning and synthesis have shown that textual descriptions provide a more flexible and interpretable alternative for representing affective characteristics in speech. However, progress in this direction is hindered by the lack of an emotional speech dataset aligned with reliable and fine-grained natural language annotations. To tackle this, we introduce AffectSpeech, a large-scale annotated emotional speech dataset constructed by augmenting 10 existing speech corpora with fine-grained, structured textual descriptions for emotion analysis and generation. Each utterance is characterized across six complementary dimensions, including sentiment polarity, open-vocabulary emotion captions, intensity level, prosodic attributes, prominent segments, and semantic content, enabling multi-granular modeling of vocal expression. To balance annotation quality and scalability, we adopt a human-LLM collaborative annotation pipeline that integrates algorithmic pre-labeling, multi-LLM description generation, and human-in-the-loop verification. Furthermore, these annotations are reformulated into diverse descriptive styles to enhance linguistic diversity and reduce stylistic bias in downstream modeling. Experimental results on speech emotion captioning and synthesis demonstrate that models trained on AffectSpeech consistently achieve superior performance across multiple evaluation settings.",
     "abstract_source": "openalex_verified",
     "abstract_zh": "情感在口语交流中至关重要，但大多数现有的语音情感建模框架依赖于预定义的类别或低维连续属性，其表达能力有限。语音情感字幕和合成的最新进展表明，文本描述为表示语音中的情感特征提供了更灵活和可解释的替代方案。然而，由于缺乏与可靠且细粒度的自然语言注释相一致的情感语音数据集，这一方向的进展受到阻碍。为了解决这个问题，我们引入了 AffectSpeech，这是一个大规模的人工录制语音语料库，富含结构化描述..."
   },
