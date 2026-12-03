@@ -128,6 +128,17 @@
   abstract = {Majority Voting (MV) is a simple and widely used strategy which improves the reasoning accuracy of Large Language Models (LLMs) by allocating additional inference-time computation. Specifically, in MV multiple Chain-of-Thoughts (CoTs) are independently sampled and the most frequent final answer is selected. In this work, we propose Length-Conditioned Majority Voting (LCMV), a Test-Time Training approach which improves MV leveraging an empirical observation that has recently been established in several studies: longer CoTs tend to be associated with a lower probability of correctness. We formulate this inductive bias as a length-conditioned prior probability, which is modeled by a simple logistic function. Moreover, we adapt this prior at test time using only unlabeled testing data and without fine-tuning the LLM. Finally, the adapted prior is used to weight the vote of each sampled answer. Extensive experiments across multiple LLMs and reasoning benchmarks show that LCMV consistently improves over both standard MV and existing length-based and confidence-based aggregation strategies, while retaining the simplicity and model-agnostic nature of MV. Our code is available at: https://github.com/aimagelab/LCMV.},
 }
 
+@misc{panorama_ruihua_song_d8f7966813558715,
+  title = {A Physics-Constrained Neural Network for Electromagnetic Inverse Scattering Imaging},
+  author = {Yunyun Hu and Wei Yang and Qing Hua He and Rencheng Song and Yuting Zhang and Qian Huang and Meisong Tong and Qingtao Sun},
+  year = {2026},
+  doi = {10.1109/tgrs.2026.3680910},
+  url = {https://doi.org/10.1109/tgrs.2026.3680910},
+  howpublished = {IEEE Transactions on Geoscience and Remote Sensing},
+  annotation = {中文辅助译名：受物理约束的神经网络用于电磁反散射成像},
+  abstract = {To accurately and robustly solve electromagnetic inverse scattering problems, a physics-constrained neural network (PCNN) method is proposed in this work. The method adopts Born iteration framework, where a neural network is embedded in each iteration to solve the optimization problem. It combines the linearization capability of traditional inverse methods with the powerful capability of neural networks in solving complex optimization tasks. In the neural network, theL2norm of data equation is adopted as the loss function. Since the data equation directly corresponds to the target inverse problem, it provides an effective physical constraint that guides the network toward the correct solution. Furthermore, a constraint layer is incorporated in the network to restrict the solution within predefined physical bounds, thereby narrowing the feasible solution space and improving inversion stability. The synthetic and experimental results show that the proposed PCNN method consistently achieves lower RMSE and data error and higher SSIM than conventional BIM, PINN-based methods and U-Net-based supervised learning approaches, demonstrating its superior accuracy in reconstruction. These results confirm that the PCNN offers an effective and robust unsupervised learningbased approach for nonlinear electromagnetic inverse scattering problems.},
+}
+
 @misc{panorama_ruihua_song_9f5178634009da52,
   title = {Learning Text-to-Motion from Partially Observed Web Motions via Part-Aware Masked Modeling},
   author = {Boyuan Li and Sipeng Zheng and Bin Cao and Ruihua Song and Zongqing Lu},
@@ -297,9 +308,19 @@
   year = {2026},
   doi = {10.48550/arxiv.2602.22932},
   url = {http://arxiv.org/abs/2602.22932},
-  howpublished = {arXiv (Cornell University)},
+  howpublished = {IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings},
   annotation = {中文辅助译名：MSJoE：联合进化 MLLM 和采样器以实现高效的长格式视频理解},
   abstract = {Efficiently understanding long-form videos remains a fundamental challenge for multimodal large language models (MLLMs). In this paper, we present MLLM-Sampler Joint Evolution (MSJoE), a novel framework that jointly evolves the MLLM and a lightweight key-frame sampler for efficient long-form video understanding. MSJoE builds upon a key assumption that only a small subset of key-frames is truly informative for answering each question to a video. Specifically, MSJoE first reasons out several queries, which describe diverse visual perspectives relevant to the question. Then, these queries interact with a frozen CLIP model to produce a query-frame similarity matrix. Finally, a lightweight sampler predicts key-frame sampling weights from this matrix, selecting a compact set of informative frames, which are then fed into the MLLM for answer generation. Both the MLLM and sampler are jointly optimized through reinforcement learning, enabling co-adaptation of query-reasoning, frame-sampling, and key-frame understanding. A new long-video QA dataset containing 2.8K videos with 7K question-answer pairs is collected to support the training process. Extensive experiments on VideoMME, LongVideoBench, LVBench, and MLVU show that MSJoE achieves 8.0\% accuracy gain upon the base MLLM, and 1.1\% higher accuracy than strongest baseline method.},
+}
+
+@misc{panorama_ruihua_song_b73bdf8346aaa259,
+  title = {PyraMotion: Coarse-to-Fine Full-Body Motion Generation with Body–Hand Coherence},
+  author = {Chuhao Jin and Rui Zhang and Haosen Li and Ruihua Song},
+  year = {2026},
+  doi = {10.1109/icme66108.2026.11791612},
+  url = {https://doi.org/10.1109/icme66108.2026.11791612},
+  howpublished = {IEEE International Conference on Multimedia and Expo (ICME)},
+  annotation = {中文辅助译名：PyraMotion：具有身体–手部一致性的粗到细全身动作生成},
 }
 
 @misc{panorama_ruihua_song_550d1669bc2a8da2,
@@ -330,7 +351,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2604.05748},
   url = {https://doi.org/10.48550/ARXIV.2604.05748},
-  howpublished = {CoRR},
+  howpublished = {IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)},
   annotation = {中文辅助译名：SVC 2026：第二届多模态欺骗检测挑战赛和第一届领域广义远程生理测量挑战赛},
   abstract = {Subtle visual signals, although difficult to perceive with the naked eye, contain important information that can reveal hidden patterns in visual data. These signals play a key role in many applications, including biometric security, multimedia forensics, medical diagnosis, industrial inspection, and affective computing. With the rapid development of computer vision and representation learning techniques, detecting and interpreting such subtle signals has become an emerging research direction. However, existing studies often focus on specific tasks or modalities, and models still face challenges in robustness, representation ability, and generalization when handling subtle and weak signals in real-world environments. To promote research in this area, we organize the Subtle visual Challenge, which aims to learn robust representations for subtle visual signals. The challenge includes two tasks: cross-domain multimodal deception detection and remote photoplethysmography (rPPG) estimation. We hope that this challenge will encourage the development of more robust and generalizable models for subtle visual understanding, and further advance research in computer vision and multimodal learning. A total of 22 teams submitted their final results to this workshop competition, and the corresponding baseline models have been released on the \hrefhttps://sites.google.com/view/svc-cvpr26MMDD2026 platform\footnotehttps://sites.google.com/view/svc-cvpr26},
 }
@@ -664,7 +685,7 @@
   url = {https://doi.org/10.1109/iccv51701.2025.01978},
   howpublished = {IEEE/CVF International Conference on Computer Vision (ICCV)},
   annotation = {中文辅助译名：ETVA：通过细粒度问题生成和回答评估文本到视频对齐},
-  abstract = {Precisely evaluating semantic alignment between text prompts and generated videos remains a challenge in Text-to-Video (T2V) Generation. Existing text-to-video alignment metrics like CLIPScore only generate coarse-grained scores without fine-grained alignment details, failing to align with human preference. To address this limitation, we propose ETVA, a novel Evaluation method of Text-to-Video Alignment via fine-grained question generation and answering. First, a multi-agent system parses prompts into semantic scene graphs to generate atomic questions. Then we design a knowledge-augmented multi-stage reasoning framework for question answering, where an auxiliary LLM first retrieves relevant common-sense knowledge (e.g., physical laws), and then video LLM answers the generated questions through a multi-stage reasoning mechanism. Extensive experiments demonstrate that ETVA achieves a Spearman's correlation coefficient of 58.47, showing a much higher correlation with human judgment than existing metrics which attain only 31.0. We also construct a comprehensive benchmark specifically designed for text-to-video alignment evaluation, featuring 2k diverse prompts and 12k atomic questions spanning 10 categories. Through a systematic evaluation of 15 existing text-to-video models, we identify their key capabilities and limitations, paving the way for next-generation T2V generation.},
+  abstract = {Precisely evaluating semantic alignment between text prompts and generated videos remains a challenge in Text-to-Video (T2V) Generation. Existing text-to-video alignment metrics like CLIPScore only generate coarse-grained scores without fine-grained alignment details, failing to align with human preference. To address this limitation, we propose ETVA, a novel Evaluation method of Text-to-Video Alignment via fine-grained question generation and answering. First, a multi-agent system parses prompts into semantic scene graphs to generate atomic questions. Then we design a knowledge-augmented multi-stage reasoning framework for question answering, where an auxiliary LLM first retrieves relevant common-sense knowledge (e.g., physical laws), and then video LLM answer the generated questions through a multi-stage reasoning mechanism. Extensive experiments demonstrate that ETVA achieves a Spearman's correlation coefficient of 58.47, showing much higher correlation with human judgment than existing metrics which attain only 31.0. We also construct a comprehensive benchmark specifically designed for text-to-video alignment evaluation, featuring$2 k$diverse prompts and$12 k$atomic questions spanning 10 categories. Through a systematic evaluation of 15 existing text-to-video models, we identify their key capabilities and limitations, paving the way for next-generation T2V generation. All codes and datasets will be publicly available soon.},
 }
 
 @misc{panorama_ruihua_song_951182a19043a69a,
@@ -739,6 +760,7 @@
   url = {https://doi.org/10.1109/iccv51701.2025.01095},
   howpublished = {IEEE/CVF International Conference on Computer Vision (ICCV)},
   annotation = {中文辅助译名：VAFlow：具有跨模态流匹配的视频到音频生成},
+  abstract = {Video-to-audio (V2A) generation aims to synthesize temporally aligned, realistic sounds for silent videos, a critical capability for immersive multimedia applications. Current V2A methods, predominantly based on diffusion or flow models, rely on suboptimal noise-to-audio paradigms that entangle cross-modal mappings with stochastic priors, resulting in inefficient training and convoluted transport paths. We propose VAFlow, a novel flow-based framework that directly models the video-to-audio transformation, eliminating reliance on noise priors. To address modality discrepancies, we employ an alignment variational autoencoder that compresses heterogeneous video features into audio-aligned latent spaces while preserving spatiotemporal semantics. By retaining cross-attention mechanisms between video features and flow blocks, our architecture enables classifier-free guidance within video source-driven generation. Without external data or complex training tricks, VAFlow achieves state-of-the-art performance on VGGSound benchmark, surpassing even textaugmented models in audio fidelity, diversity, and distribution alignment. This work establishes a new paradigm for V2A generation with a direct and effective video-to-audio transformation via flow matching.},
 }
 
 @misc{panorama_ruihua_song_4025f6c1259e24bc,
