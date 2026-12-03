@@ -223,6 +223,7 @@
   url = {https://doi.org/10.1109/LSP.2026.3661892},
   howpublished = {IEEE Signal Process. Lett.},
   annotation = {中文辅助译名：通过跨模态注意力融合和校准去噪生成面部动作单元},
+  abstract = {The advances in diffusion models have enabled high-quality facial image generation. Facial Action Units (AUs), which systematically represent fine-grained expressions through individual facial muscle activations, have recently been incorporated to enable fine-grained face generation. However, existing AU-conditioned methods still face notable limitations: (1) interference between AU and text prompt during condition injection, and (2) absence of AU-specific supervision. To ensure precise expression control and prompt alignment, we propose two complementary modules in the training and inference phases, respectively. The Cross-modality Attention Fusion (CAF) module integrates AU and text features at the attention level during training, mitigating interference and jointly optimizing both expression control and semantic alignment objectives. The Detector-Guided Optimization (DGO) module corrects AU deviations during inference by using a pretrained AU detector to guide each denoising step. This training-free module guides the generation toward the desired AU intensities, improving expression accuracy without affecting identity. Extensive experiments show that our method achieves superior AU alignment and semantic consistency, outperforming prior works on AU MSE, CLIP-I, and FID in all settings.},
 }
 
 @misc{shiguang_shan_81db2c50697364bc,
@@ -425,9 +426,10 @@
   title = {Revisiting Visual Corruptions in LVLMs: A Shape-Texture Perspective on Model Failures},
   author = {Zhenliang He and Meina Kan and Yongbin Zhou and Xinkuan Qiu and Shiguang Shan},
   year = {2026},
-  url = {https://dblp.org/rec/conf/cvpr/QiuKHZS26},
+  url = {https://openaccess.thecvf.com/content/CVPR2026/html/Qiu_Revisiting_Visual_Corruptions_in_LVLMs_A_Shape-Texture_Perspective_on_Model_CVPR_2026_paper.html},
   howpublished = {CVPR},
   annotation = {中文辅助译名：重新审视 LVLM 中的视觉损坏：模型失败的形状纹理视角},
+  abstract = {Large vision-language models (LVLMs) are highly vulnerable to visual corruptions, substantially compromising their reliability and limiting real-world deployment. Prior work has attributed this degradation primarily to insufficient visual grounding and overreliance on language priors. However, these explanations often overlook the heterogeneous nature of corruptions, which perturb model perception in fundamentally different ways. We revisit this problem from a corruption-centric perspective and show that diverse corruptions can be organized along two complementary perceptual dimensions--shape and texture--which induce distinct failure modes. To address them, we propose Shape-Texture Dual-Path Contrastive Decoding (ST-CD), a training-free inference framework that constructs complementary contrastive views to diagnose and correct shape- and texture-induced biases through adaptive fusion. Experiments across multiple LVLMs and robustness benchmarks demonstrate that ST-CD consistently improves robustness under heterogeneous corruptions, suggesting that leveraging the complementarity between shape and texture provides a general and effective principle for building robust multimodal models.},
 }
 
 @misc{shiguang_shan_b1acb99c1b872d12,
@@ -526,6 +528,17 @@
   howpublished = {CoRR},
   annotation = {中文辅助译名：DeepBias：LVLM 中社会偏见的自适应深入探索},
   abstract = {While Large Vision-Language Models (LVLMs) demonstrate remarkable capabilities, they remain highly susceptible to embedded social biases. Existing bias evaluation protocols predominantly rely on static datasets, which provide only a superficial assessment, as their fixed test cases cannot adaptively evolve to measure the true depth and limits of model vulnerabilities. We introduce DeepBias, an adaptive framework for the in-depth probing of social biases in LVLMs with carefully designed agents. Our approach operates through a dynamic ''generation-evolution-probing'' loop. First, a generative ProposerAgent synthesizes test data and is iteratively updated via Direct Preference Optimization (DPO) based on the target LVLM's responses, exploring model-specific failure modes. Second, an autonomous skill-driven DiggerAgent rewrites each test data across multiple probing turns, adaptively selecting from a curated skill library of deepening and rewriting strategies. At each turn, this process is conditioned on the model's previous response, enabling progressively deeper biases to be exposed. Furthermore, we build a benchmark named DeepBiasBench using our framework. By employing an ensemble of five diverse state-of-the-art LVLMs as anchors, the benchmark captures vulnerabilities shared across architectures. Comprehensive experiments demonstrate the effectiveness of our framework and show that DeepBias provides a challenging benchmark for in-depth bias evaluation, establishing an evoluti},
+}
+
+@misc{shiguang_shan_1e078518de6fb715,
+  title = {DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation},
+  author = {Junbin Xie and Kaixi Zhou and Zhuo Li and Mingyue Zhou and Ruibing Hou and Hong Chang and Shiguang Shan},
+  year = {2026},
+  doi = {10.48550/arxiv.2612.01411},
+  url = {https://arxiv.org/abs/2612.01411},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：DexUnity：迈向灵巧操控的跨实体统一世界模型},
+  abstract = {Action-conditioned video world models predict future visual observations given candidate actions, offering a promising paradigm for robotic planning and learning. In dexterous manipulation, accurate prediction requires capturing fine-grained finger coordination, since subtle changes in hand kinematics can alter hand-object contacts and subsequent object motion. Collecting diverse demonstrations with dexterous robotic hands at scale remains costly. Egocentric human videos offer abundant examples of finger coordination and hand-object interactions, while robot demonstrations ground predictions in the kinematics and visual appearance of the target robot. To this end, we propose DexUnity, a framework that combines these complementary data sources for action-conditioned video prediction. Within DexUnity, UniDexLab systematically evaluates action representations and conditioning strategies, and UniDexWorld uses a shared geometric representation of human and robotic hand actions to predict future egocentric video frames conditioned on hand actions and camera trajectories. UniDexWorld consistently outperforms video prediction baselines across human and robot datasets. Experiments with Human-to-Dex demonstrate cross-embodiment transfer by synthesizing videos of dexterous robotic manipulation conditioned on hand actions extracted from human demonstrations. Code and model weights will be soon released.},
 }
 
 @misc{shiguang_shan_ecb908ce4634085f,
@@ -699,7 +712,7 @@
   url = {https://doi.org/10.1109/tifs.2026.3723144},
   howpublished = {IEEE Transactions on Information Forensics and Security},
   annotation = {中文辅助译名：Multi-PA：大视觉语言模型隐私评估的多视角基准},
-  abstract = {Large Vision-Language Models (LVLMs) exhibit impressive potential across various tasks but also face significant privacy risks, limiting their practical applications. Current researches on privacy assessment for LVLMs is limited in scope, with gaps in both assessment dimensions and privacy categories. To bridge this gap, we propose Multi-PA, a comprehensive benchmark for evaluating the privacy preservation capabilities of LVLMs in terms of privacy awareness and leakage. Privacy awareness measures the model's ability to recognize the privacy sensitivity of input data, while privacy leakage assesses the risk of the model unintentionally disclosing privacy information in its output. We design a range of sub-tasks to thoroughly evaluate the model's privacy protection offered by LVLMs. Multi-PA covers 26 categories of personal privacy, 15 categories of trade secrets, and 18 categories of state secrets, totaling 31,962 samples. Based on Multi-PA, we evaluate the privacy preservation capabilities of 21 open-source and 2 closed-source LVLMs. Our results reveal that current LVLMs generally pose a high risk of facilitating privacy breaches, with vulnerabilities varying across personal privacy, trade secret, and state secret.},
+  abstract = {Large Vision-Language Models (LVLMs) exhibit impressive potential across various tasks but also face significant privacy risks, limiting their practical applications. Current researches on privacy assessment for LVLMs are limited in scope, with gaps in both assessment dimensions and privacy categories. To bridge this gap, we propose Multi-PA, a comprehensive benchmark for evaluating the privacy preservation capabilities of LVLMs in terms of privacy awareness and leakage. Privacy awareness measures the model’s ability to recognize the privacy sensitivity of input data, while privacy leakage assesses the risk of the model unintentionally disclosing privacy information in its output. We design a range of sub-tasks to thoroughly evaluate the model’s privacy protection offered by LVLMs. Multi-PA covers 26 categories of personal privacy, 15 categories of trade secrets, and 18 categories of state secrets, totaling 31,962 samples. Based on Multi-PA, we evaluate the privacy preservation capabilities of 25 open-source and 2 closed-source LVLMs. Our results reveal that current LVLMs generally pose a high risk of privacy breaches, with vulnerabilities varying across personal privacy, trade secret, and state secret. We release our code and data at: https://github.com/Xiangkui-Cao/Multi-P2A.},
 }
 
 @misc{shiguang_shan_d78407aad0321f92,
@@ -778,6 +791,17 @@
   annotation = {中文辅助译名：SPDA：高效的在线测试时间适应，可实现及时的医疗分割},
 }
 
+@misc{shiguang_shan_12cf39efccbeb075,
+  title = {SpeedWAM: Motion-Aware Adaptive Speed Control for Robot Manipulation},
+  author = {Zihan Guan and Chaojun Ni and Zhekai Wang and Xinyu Zhou and Xiaofeng Wang and Zhenliang He and Shiji Zhou and Zheng Zhu and Shiguang Shan},
+  year = {2026},
+  doi = {10.48550/arxiv.2612.02078},
+  url = {https://arxiv.org/abs/2612.02078},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：SpeedWAM：用于机器人操控的运动感知自适应速度控制},
+  abstract = {World-action models (WAMs) jointly learn robot actions and visual dynamics for manipulation. When trained through imitation, these models can learn to complete tasks successfully but still inherit the slow pace of demonstrations, prolonging task-completion time. Humans adapt their pace to the current task state, combining rapid movements with slower, precise adjustments to complete tasks quickly and successfully. Inspired by this ability, we aim to enable robots to adjust their execution speed during a task. We present SpeedWAM, a framework for reducing task-completion time while maintaining high success rates through motion-aware adaptive speed control. We jointly train a speed-conditioned world-action model on action and video targets sampled from the same demonstrations at different time intervals. During execution, we first generate action chunks under different speed conditions, then compare their proposed motions using task context, including current robot state and execution history, to select one for execution. On RoboTwin, SpeedWAM achieves an average $1.77\times$ speedup in total task-completion time compared with unaccelerated execution of the same model. Compared with using the highest speed condition throughout the task, adaptive control improves success rate by 6.38 percentage points. On real robots, adaptive control achieves an average $1.67\times$ speedup over unaccelerated execution and improves average success rate by 21.67 percentage points compared with us},
+}
+
 @misc{shiguang_shan_2aae51509a7a5eaf,
   title = {SPIN: Image Immunization Against Diffusion Editing via Single-Step Projection in Stochastic Neighborhoods},
   author = {Qiankun Li and Zhongqi Wang and Fengming Gu and Jie Zhang and Xilin Chen and Shiguang Shan},
@@ -803,9 +827,10 @@
   title = {UniPercept: A Unified Diffusion Model for Generalizable Visual Perception},
   author = {Meina Kan and Zhenliang He and Zuyan Zhao and Xilin Chen and Shiguang Shan},
   year = {2026},
-  url = {https://dblp.org/rec/conf/cvpr/ZhaoHKSC26},
+  url = {https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_UniPercept_A_Unified_Diffusion_Model_for_Generalizable_Visual_Perception_CVPR_2026_paper.html},
   howpublished = {CVPR},
   annotation = {中文辅助译名：UniPercept：通用视觉感知的统一扩散模型},
+  abstract = {Diffusion models have shown impressive performance in generative tasks, demonstrating their ability to capture detailed structural and semantic information. Recently, these capabilities have been extended to visual understanding, with studies employing diffusion models as the backbone for various perception tasks. However, existing diffusion-based perception models are generally restricted to a single task or a fixed set of predefined tasks, lacking an efficient mechanism to generalize to novel tasks. To overcome this limitation, we propose a unified DiT-based perception framework called UniPercept, which introduces a novel foundation-adapter paradigm for general visual perception. In this framework, a shared diffusion-based foundation model is trained to capture common and generalizable visual knowledge across diverse perception tasks, with task-specific adapters integrated for each individual task. Leveraging its superior generalization ability, the foundation model can be efficiently adapted to novel domains through lightweight adapters, requiring as few as **1,000** training samples and less than **1%** of trainable parameters. Furthermore, UniPercept demonstrates strong performance across various perception tasks, outperforming state-of-the-art generalist models in most cases and achieving accuracy comparable to specialist models. Project page: https://VIPL-GENUN.github.io/Project-UniPercept.},
 }
 
 @misc{shiguang_shan_764304b51111c160,
@@ -860,6 +885,7 @@
   url = {https://doi.org/10.1109/ICCV51701.2025.00296},
   howpublished = {ICCV},
   annotation = {中文辅助译名：不仅仅是视觉：通过外围信息发展视觉语音识别},
+  abstract = {Is visual information alone sufficient for visual speech recognition (VSR) in challenging real-world scenarios? Humans do not rely solely on visual information for lipreading but also incorporate additional cues, such as speech-related context and prior knowledge about the task. However, existing methods have largely overlooked such external information in automatic VSR systems. To systematically explore the role of such information for VSR, we introduce the concept of Peripheral Information. We categorize it into three types based on the relevance to the spoken content: (1) Contextual Guidance (e.g., topic or description of speech), (2) Task Expertise (e.g., human prior experience in lip-reading), and (3) Linguistic Perturbation (irrelevant signals processed alongside meaningful information). Considering the disparity that peripheral information provides additional clues with varying significance while visual input serves as the most direct source for VSR, we propose a framework that introduces a hierarchical processing strategy to handle different modalities. With visualspecific adaptation and a dynamic routing mechanism for multi-modal information, our approach reduces the impact of modality conflicts effectively and enables selective utilization of peripheral information with varying relevance. Leveraging readily available peripheral information, our model achieves a WER of 22.03% on LRS3. Further experiments on AVSpeech demonstrate its generalization in realworld scenari},
 }
 
 @misc{shiguang_shan_54fe8b4f18f9164a,
@@ -888,9 +914,10 @@
   title = {The 4th Vision-based Remote Physiological Signal Sensing (RePSS) Challenge & Workshop},
   author = {Huiyu Yang and Antitza Dantcheva and Hu Han and Guoying Zhao and Jieyi Ge and Xiaobai Li and Yunchi Zhang and Youchen Luo and Chenhang Ying and Shiguang Shan},
   year = {2025},
-  url = {https://dblp.org/rec/conf/repss/YangZYLGDSZHL25},
+  url = {https://ceur-ws.org/Vol-4095/paper1.pdf},
   howpublished = {RePSS@IJCAI},
   annotation = {中文辅助译名：第四届基于视觉的远程生理信号传感（RePSS）挑战赛暨研讨会},
+  abstract = {Remote photoplethysmography (rPPG) is a non-contact technique for estimating physiological signals-such as heart rate-from subtle color changes in facial videos. While recent advances in rPPG have predominantly relied on RGB videos, these signals are highly susceptible to variations in environmental lighting and individual skin tones, which limits their robustness in real-world scenarios. In contrast, near-infrared (NIR) videos are less affected by illumination changes and dark skin-tones. So, to improve the accuracy and reliability of rPPG measurements, the 4th RePSS challenge is held to promote the novel multimodal fusion strategies which combines the RGB and NIR videos for heart rate (HR) prediction. It is held in conjunction with the International Joint Conference on Artificial Intelligence (IJCAI 2025). This paper provides an overview of the challenge, showing details about the track setting, the data and protocols, the proposed approaches, and the results and discussions. The top-performing solutions are analyzed to provide valuable insights and guide future research directions in the field.},
 }
 
 @misc{shiguang_shan_2216b3e24fb4acf5,
@@ -1214,6 +1241,7 @@
   url = {https://doi.org/10.1109/ICCV51701.2025.00843},
   howpublished = {ICCV},
   annotation = {中文辅助译名：针对图像损坏对多模态大型语言模型进行基准测试},
+  abstract = {Multimodal Large Language Models (MLLMs) have made significant strides in visual and language tasks. However, despite their impressive performance on standard datasets, these models encounter considerable robustness challenges when processing corrupted images, raising concerns about their reliability in safety-critical applications. To address this issue, we introduce the MLLM-IC benchmark, specifically designed to assess the performance of MLLMs under image corruption scenarios. MLLM-IC offers a more comprehensive evaluation of corruption robustness, enabling a multi-dimensional assessment of various MLLM capabilities across a broad range of corruption types. It includes 40 distinct corruption types and 34 low-level multimodal capabilities, each organized into a three-level hierarchical structure. Notably, it is the first corruption robustness benchmark designed to facilitate the evaluation of fine-grained MLLM capabilities. We further evaluate several prominent MLLMs and derive valuable insights into their characteristics. We believe the MLLM-IC benchmark will provide crucial insights into the robustness of MLLMs in handling corrupted images and contribute to the development of more resilient MLLMs. Dataset and evaluation code are available at https://github.com/EdyQiu/MLIM-IC/},
 }
 
 @misc{shiguang_shan_132b8b7a27f3eb7e,
@@ -1257,6 +1285,7 @@
   url = {https://doi.org/10.1109/ICCV51701.2025.01988},
   howpublished = {ICCV},
   annotation = {中文辅助译名：CogCM：用于视听语音增强的认知启发上下文建模},
+  abstract = {Audio-Visual Speech Enhancement (AVSE) leverages both audio and visual information to improve speech quality. Despite noisy real-world conditions, humans are generally able to perceive and interpret corrupted speech segments as clear. Researches in cognitive science have shown how the brain merges auditory and visual inputs to achieve this, which mainly manifests in four insights: (1) Humans utilize high-level semantic context to reconstruct corrupted speech signals, highlighting the importance of semantics. (2) Visual cues are shown to strongly correlate with semantic information, enabling visual cues to facilitate semantic context modeling. (3) Visual appearance and vocal information jointly benefit identification, implying that visual cues strengthen low-level signal context modeling. (4) High-level semantic knowledge and low-level auditory processing operate concurrently, allowing the semantics to guide signal-level context modeling. Motivated by these insights, we propose CogCM, a cognition-inspired hierarchical contextual modeling framework. The CogCM framework includes three core modules: (1) A semantic context modeling module (SeCM) to capture high-level semantic context from both audio and visual modalities; (2) A signal context modeling module (SiCM) to model fine-grained temporal-spectral structures under multi-modal semantic context guidance; (3) A semantic-to-signal guidance module (SSGM) to leverage semantic context in guiding signal context modeling across both},
 }
 
 @misc{shiguang_shan_5df56e20e9423a13,

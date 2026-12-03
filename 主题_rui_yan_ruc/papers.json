@@ -489,7 +489,7 @@
     "abstract_en": "Large language models exhibit impressive zero-shot capabilities across a wide range of downstream tasks. However, they struggle to function as off-the-shelf embedding models, leading to suboptimal performance on massive text embedding benchmarks. In this paper, we identify a potential cause underlying this deficiency. Our motivation stems from an unexpected observation: text embeddings tend to align with frequent but uninformative tokens when projected onto the vocabulary space. We argue that this excessive expression of high-frequency tokens suppresses the model's ability to capture nuanced semantics. To address this, we introduce EmbedFilter, a simple linear transformation designed to refine text embeddings derived from LLMs directly. Specifically, we uncover that the unembedding matrix within LLMs encodes a latent space that is actively writing these frequent tokens into embedding space. By filtering out this subspace, EmbedFilter suppress the influence of high-frequency tokens, thereby enhancing semantic representations. As a compelling byproduct, this enables an inherent dimensionality reduction, lowering index storage and speedup retrieval while fully preserving the refined embedding quality. Our experiments across multiple LLM backbones demonstrate that LLMs equipped with EmbedFilter achieve superior zero-shot downstream performance even with significantly reduced embedding dimensions. We hope our findings provide deeper insights into the mechanisms of LLM-based representations and inspire more principled designs to improve text embeddings training. Our code is available at https://github.com/CentreChen/EmbFilter.",
     "abstract_zh": "大型语言模型在广泛的下游任务中表现出令人印象深刻的零样本能力。然而，它们很难作为现成的嵌入模型发挥作用，导致在大规模文本嵌入基准测试中表现不佳。在本文中，我们确定了造成这一缺陷的潜在原因。我们的动机源于一个意想不到的观察：当投影到词汇空间时，文本嵌入往往与频繁但无信息的标记保持一致。我们认为，这种高频标记的过度表达抑制了模型捕获细微语义的能力。为了解决这个问题，我们引入了 EmbedFilter，这是一种简单的线性变换，旨在细化直接从 LLM 派生的文本嵌入。特...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -596,6 +596,73 @@
     ],
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
+    "category_id": "general_nlp_ai",
+    "primary_category": "自然语言处理、多模态学习与通用方法"
+  },
+  {
+    "title": "Trustworthy Medical LLMs via Bayesian Belief Updating",
+    "title_en": "Trustworthy Medical LLMs via Bayesian Belief Updating",
+    "title_zh": "通过贝叶斯信念更新实现可信医学大语言模型",
+    "year": 2026,
+    "venue": "EMNLP",
+    "authors": [
+      "Bo Du",
+      "Shuqi Li",
+      "Shufang Xie",
+      "Mengyao Guo",
+      "Xiuying Chen",
+      "Rui Yan",
+      "Hao Jiang"
+    ],
+    "doi": "",
+    "dblp_key": "conf/emnlp/GuoXCLJDY26",
+    "paper_url": "",
+    "pdf_url": "",
+    "source_url": "https://dblp.org/rec/conf/emnlp/GuoXCLJDY26",
+    "abstract_en": "",
+    "abstract_zh": "",
+    "abstract_source": "",
+    "cited_by_count": 0,
+    "topics": [
+      "多模态与大语言模型"
+    ],
+    "verification": "DBLP官方SPARQL作者PID核验（19/2405-1，2026-12-03更新）",
+    "status": "已索引出版/会议记录",
+    "source_kind": "dblp_sparql_verified",
+    "record_id": "rui_yan_ruc_a626c47c818f77d3",
+    "global_record_id": "a626c47c818f77d3",
+    "scholar_id": "rui_yan_ruc",
+    "scholar_name": "严睿",
+    "scholar_ids": [
+      "rui_yan_ruc"
+    ],
+    "scholar_names": [
+      "严睿"
+    ],
+    "source_record_ids": [
+      "rui_yan_ruc_a626c47c818f77d3"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "rui_yan_ruc": {
+        "category_id": "general_nlp_ai",
+        "label": "自然语言处理、多模态学习与通用方法",
+        "scholar_name": "严睿",
+        "secondary_tags": [
+          "多模态与大语言模型"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "严睿：自然语言处理、多模态学习与通用方法"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_nlp_ai",
     "primary_category": "自然语言处理、多模态学习与通用方法"
   },
@@ -1386,7 +1453,7 @@
     "abstract_en": "Transformer networks have become the preferred architecture for many tasks due to their state-of-the-art performance. However, the optimal way to implement residual connections in Transformer, which are essential for effective training, is still debated. Two widely used variants are the Post-Layer-Normalization (Post-LN) and Pre-Layer-Normalization (Pre-LN) Transformers, which apply layer normalization after each residual block's output or before each residual block's input, respectively. While both variants enjoy their advantages, they also suffer from severe limitations: Post-LN causes gradient vanishing issue that hinders training deep Transformers, and Pre-LN causes representation collapse issue that limits model capacity. In this paper, we propose ResiDual, a novel Transformer architecture with Pre-Post-LN (PPLN), which fuses the connections in Post-LN and Pre-LN together and inherits their advantages while avoids their limitations. We conduct both theoretical analyses and empirical experiments to verify the effectiveness of ResiDual. Theoretically, we prove that ResiDual has a lower bound on the gradient to avoid the vanishing issue due to the residual connection from Pre-LN. Moreover, ResiDual also has diverse model representations to avoid the collapse issue due to the residual connection from Post-LN. Empirically, ResiDual outperforms both Post-LN and Pre-LN on several machine translation benchmarks across different network depths and data sizes. Thanks to the good theoretical and empirical performance, ResiDual Transformer can serve as a foundation architecture for different AI models (e.g., large language models). Our code is available at https://github.com/microsoft/ResiDual.",
     "abstract_zh": "由于其最先进的性能，Transformer网络已成为许多任务的首选架构。然而，在Transformer中实现残差连接（对有效训练至关重要）的最佳方式仍存在争议。两种广泛使用的变体是后层归一化（Post-LN）和前层归一化（Pre-LN）Transformer，它们分别在每个残差块的输出之后或每个残差块的输入之前应用层归一化。虽然这两种变体各有优势，但它们也存在严重的局限性：Post-LN 导致梯度消失问题，从而阻碍深层Transformer的训练，而 Pre-LN 则导致表示塌缩问题，限制模型容量。在本文中...",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 58,
+    "cited_by_count": 61,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（19/2405-1）",
     "status": "已索引出版/会议记录",
@@ -2782,7 +2849,7 @@
     "source_url": "https://openalex.org/W4412945683",
     "openalex_id": "https://openalex.org/W4412945683",
     "openalex_author_id": "https://openalex.org/A5101505570",
-    "cited_by_count": 49,
+    "cited_by_count": 53,
     "abstract_en": "Continual pre-training (CPT) has been an important approach for adapting language models to specific domains or tasks.In this paper, we comprehensively study its key designs to balance the new abilities while retaining the original abilities, and present an effective CPT method that can greatly improve the Chinese language ability and scientific reasoning ability of LLMs.To achieve it, we design specific data mixture and curriculum strategies based on existing datasets and synthetic high-quality data.Concretely, we synthesize multidisciplinary scientific QA pairs based on related web pages to guarantee the data quality, and also devise the performance tracking and data mixture adjustment strategy to ensure the training stability.For the detailed designs, we conduct preliminary studies on a relatively small model, and summarize the findings to help optimize our CPT method.Extensive experiments on a number of evaluation benchmarks show that our approach can largely improve the performance of Llama-3 (8B), including both the general abilities (+8.81 on C-Eval and +6.31 on CMMLU) and the scientific reasoning abilities (+12.00 on MATH and +4.13 on SciEval).Our model, data, and codes are available at https: //github.com/RUC-GSAI/Llama-3-SynE.",
     "abstract_zh": "持续预训练（CPT）是使语言模型适应特定领域或任务的重要方法。本文全面研究了其在保留原有能力的同时平衡新能力的关键设计，提出了一种有效的CPT方法，可以极大地提高大语言模型的汉语能力和科学推理能力。为此，我们基于现有数据集和合成的高质量数据，设计了具体的数据混合和课程策略。具体来说，我们基于相关网页综合多学科科学问答对保证数据质量，同时设计性能跟踪和数据混合调整策略，保证训练稳定性。对于检测...",
     "abstract_source": "openalex_verified",
@@ -4069,7 +4136,7 @@
     "abstract_en": "Symbolic music generation aims to create musical notes, which can help users compose music, such as generating target instrument tracks based on provided source tracks. In practical scenarios where there’s a predefined ensemble of tracks and various composition needs, an efficient and effective generative model that can generate any target tracks based on the other tracks becomes crucial. However, previous efforts have fallen short in addressing this necessity due to limitations in their music representations and models. In this paper, we introduce a framework known as GETMusic, with ``GET'' standing for ``GEnerate music Tracks.'' This framework encompasses a novel music representation ``GETScore'' and a diffusion model ``GETDiff.'' GETScore represents musical notes as tokens and organizes tokens in a 2D structure, with tracks stacked vertically and progressing horizontally over time. At a training step, each track of a music piece is randomly selected as either the target or source. The training involves two processes: In the forward process, target tracks are corrupted by masking their tokens, while source tracks remain as the ground truth; in the denoising process, GETDiff is trained to predict the masked target tokens conditioning on the source tracks. Our proposed representation, coupled with the non-autoregressive generative model, empowers GETMusic to generate music with any arbitrary source-target track combinations.Our experiments demonstrate that the versatile GETMusic outperforms prior works proposed for certain specific composition tasks.",
     "abstract_zh": "符号音乐生成旨在创建音符，这可以帮助用户创作音乐，例如根据提供的源曲目生成目标乐器曲目。在存在预定义的曲目集合和各种合成需求的实际场景中，能够基于其他曲目生成任何目标曲目的高效且有效的生成模型变得至关重要。然而，由于音乐表现形式和模型的限制，之前的努力未能满足这种必要性。在本文中，我们介绍了一个称为 GETMusic 的框架，其中“GET”代表“生成音乐曲目”。该框架包含新颖的音乐表示“GETScore”和扩散模型“GETDiff”。GETScor...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 26,
+    "cited_by_count": 29,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（19/2405-1）",
     "status": "已索引出版/会议记录",
@@ -4263,7 +4330,7 @@
     "abstract_en": "Quantitative trading is a prominent field that employs time series analysis today, attracting researchers who apply machine intelligence to real-world issues like stock price movement prediction. In recent literature, various types of auxiliary data have been integrated alongside stock prices to improve prediction accuracy, such as textual news and correlational information. However, they typically rely on directly related documents or symmetric price correlations to make predictions for a particular stock (we refer to as ” self-influence”). In this paper, we propose a Memory-Aware Graph Interactive Causal Network (MagicNet) that considers both temporal and spatial dependencies in financial documents and introduces causality-based correlations between multivariate stocks in a hierarchical fashion. MagicNet involves a text memory slot for each stock to retain the most influential texts over time and contains a dynamic interaction graph based on causal relationships to aggregate interactive influences asymmetrically. We believe that MagicNet leverages influential texts across stocks and explores their interrelationships through a logical structure, improving predictions on multiple stocks (we refer to as ”interactive-influence”). The effectiveness of MagicNet is demonstrated through experiments on three real-world datasets, where MagicNet outperforms existing state-of-the-art models, offering an intuitive framework for understanding how texts and correlations affect future stock prices.",
     "abstract_zh": "定量交易是当今采用时间序列分析的一个重要领域，吸引了将机器智能应用于股票价格走势预测等现实问题的研究人员。在最近的文献中，各种类型的辅助数据已与股票价格一起集成以提高预测准确性，例如文本新闻和相关信息。然而，他们通常依赖直接相关的文件或对称的价格相关性来对特定股票进行预测（我们称之为“自我影响”）。在本文中，我们提出了一种记忆感知图交互式因果网络（MagicNet），它考虑了金融文档中的时间和空间依赖性，并引入了基于因果关系的相关性。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 28,
+    "cited_by_count": 29,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（19/2405-1）",
     "status": "已索引出版/会议记录",
@@ -4605,7 +4672,7 @@
     "abstract_en": "Mobile phone agents can assist people in automating daily tasks on their phones, which have emerged as a pivotal research spotlight. However, existing procedure-oriented agents struggle with cross-app instructions, due to the following challenges: (1) complex task relationships, (2) diverse app environment, and (3) error propagation and information loss in multi-step execution. Drawing inspiration from object-oriented programming principles, we recognize that object-oriented solutions is more suitable for cross-app instruction. To address these challenges, we propose a self-evolving multi-agent framework named MobileSteward which integrates multiple app-oriented StaffAgents coordinated by a centralized StewardAgent. We design three specialized modules in MobileSteward: (1) Dynamic Recruitment generates a scheduling graph guided by information flow to explicitly associate tasks among apps. (2) Assigned Execution assigns the task to app-oriented StaffAgents, each equipped with app-specialized expertise to address the diversity between apps. (3) Adjusted Evaluation conducts evaluation to provide reflection tips or deliver key information, which alleviates error propagation and information loss during multi-step execution. To continuously improve the performance of MobileSteward, we develop a Memory-based Self-evolution mechanism, which summarizes the experience from successful execution, to improve the performance of MobileSteward. We establish the first English Cross-APP Benchmark (CAPBench) in the real-world environment to evaluate the agents' capabilities of solving complex cross-app instructions. Experimental results demonstrate that MobileSteward achieves the best performance compared to both single-agent and multi-agent frameworks, highlighting the superiority of MobileSteward in better handling user instructions with diverse complexity.",
     "abstract_zh": "手机代理可以帮助人们在手机上自动执行日常任务，这已成为关键的研究热点。然而，由于以下挑战，现有的面向过程的代理在跨应用程序指令方面遇到了困难：（1）复杂的任务关系，（2）多样化的应用程序环境，以及（3）多步执行中的错误传播和信息丢失。从面向对象的编程原理中汲取灵感，我们认识到面向对象的解决方案更适合跨应用程序指令。为了应对这些挑战，我们提出了一个名为 MobileSteward 的自我进化多智能体框架，它集成了多个由集中式 StewardAgent 协调的面向应用程序的 StaffAgent。我们设计了三种特殊...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 32,
+    "cited_by_count": 33,
     "topics": [
       "强化学习与决策优化"
     ],

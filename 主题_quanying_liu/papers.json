@@ -21,7 +21,7 @@
     "abstract_en": "Sleep physiology arises from the coordinated dynamics of the central nervous system (CNS) and autonomic nervous system (ANS), as reflected by multimodal polysomnography signals including EEG, EOG, EMG, ECG, and respiration. However, existing sleep foundation models often fuse heterogeneous biosignals in a topology-agnostic manner, overlooking their physiological organization. We introduce Omni-Sleep, a sleep foundation model that uses the CNS/ANS partition as a physiological prior for topology-constrained representation learning. Omni-Sleep learns structured representations through three objectives: intra-system consistency, which captures shared subsystem-level factors within neural and cardio-respiratory signals; inter-system synchronization, which aligns subsystem trajectories to model brain--body dynamics; and latent-space masked temporal modeling, which captures long-horizon sleep dynamics. Pre-trained on over 100,000 hours of multi-center multimodal PSG data, Omni-Sleep is evaluated on sleep staging and multi-disease classification. Across datasets and modality-ablation settings, Omni-Sleep outperforms strong foundation-model baselines, showing improved label efficiency, cross-dataset generalization, and robustness to missing modalities. These results highlight the value of physiological hierarchy for generalizable sleep representation learning. Code is available at https://github.com/AutoBrain-sleep/OmniSleep.",
     "abstract_zh": "睡眠生理源自中枢神经系统（CNS）和自主神经系统（ANS）的协调动力学，这一点可通过包括脑电图（EEG）、眼电图（EOG）、肌电图（EMG）、心电图（ECG）和呼吸在内的多模态多导睡眠监测信号反映出来。然而，现有的睡眠基础模型通常以拓扑无关的方式融合异构生物信号，忽视了它们的生理组织结构。我们提出了Omni-Sleep，一种利用中枢神经系统/自主神经系统划分作为拓扑约束表示学习的生理先验的睡眠基础模型。Omni-Sleep通过三个目标学习结构化表示：系统内一致性，它捕捉神经信号和心肺信号中共享的子系统级因子；系统间同步性，",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 0,
+    "cited_by_count": 2,
     "topics": [
       "脑电基础大模型",
       "多模态与大语言模型"
@@ -939,7 +939,7 @@
     "abstract_en": "Increasing EEG pretraining data scale or model capacity does not consistently improve downstream performance. We identify a persistent low-frequency bias in representations learned by diverse EEG foundation models, which remains across dataset scales, model capacities, and pretraining objectives. Our analysis links this bias to the interaction between EEG's $1/f^α$-like spectral structure and neural networks' tendency to preferentially learn low-frequency components. In masked autoencoders, the $\\ell_2$ reconstruction objective further amplifies this imbalance: under comparable relative reconstruction errors, high-power low-frequency components contribute disproportionately to the loss. To address this issue, we introduce FAME, a frequency-balanced masked autoencoding framework that reconstructs time--frequency activity in predefined EEG bands from masked EEG inputs. FAME independently standardizes the reconstruction targets within each band and assigns equal weight to all band-specific losses, thereby balancing supervision across the EEG spectrum. Evaluated on 41 downstream tasks in OmniEEG-Bench, FAME learns more spectrally balanced representations and achieves state-of-the-art performance on 24 of them. These results underscore the importance of balanced spectral supervision for learning transferable EEG representations.",
     "abstract_zh": "增加脑电图预训练数据规模或模型容量并不能持续提高下游性能。我们在不同的脑电图基础模型学习到的表征中发现了持续的低频偏差，这种偏差在数据集规模、模型容量和预训练目标中仍然存在。我们的分析将这种偏差与脑电图 $1/f^α$ 式频谱结构和神经网络优先学习低频分量的倾向之间的相互作用联系起来。在掩码自动编码器中，$\\ell_2$ 重建目标进一步放大了这种不平衡：在可比较的相对重建误差下，高功率低频分量对损失的贡献不成比例。为了解决这个问题，我们引入了 FAME，一种频率...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "topics": [
       "脑电基础大模型"
     ],
@@ -2068,7 +2068,7 @@
     "abstract_en": "Whole-brain 4D fMRI generation is valuable for modeling functional brain dynamics, yet existing fMRI foundation models mainly target representation learning and downstream prediction rather than conditional predictive generation. We introduce BrainWorld, a structural-prior-conditioned generative model for whole-brain 4D fMRI dynamics. BrainWorld uses sMRI as subject-level anatomical context to guide future fMRI generation, integrating structural information into the denoising process rather than treating it as a parallel modality. Evaluated on 22 datasets spanning diverse cohorts and brain states, BrainWorld generates stable 4D fMRI trajectories up to 400 frames, improves downstream performance through generated-example augmentation, and learns transferable multimodal representations that outperform baselines. Together, these results establish BrainWorld as a condition-aware generative framework for long-horizon brain dynamics modeling and multimodal representation learning.",
     "abstract_zh": "全脑 4D fMRI 生成对于功能性大脑动力学建模很有价值，但现有的 fMRI 基础模型主要针对表征学习和下游预测，而不是条件预测生成。我们介绍 BrainWorld，一种用于全脑 4D fMRI 动力学的结构先验生成模型。 BrainWorld 使用 sMRI 作为受试者级解剖背景来指导未来的 fMRI 生成，将结构信息集成到去噪过程中，而不是将其视为并行模态。 BrainWorld 对涵盖不同群体和大脑状态的 22 个数据集进行了评估，生成多达 400 帧的稳定 4D fMRI 轨迹，通过生成示例增强来提高下游性能，并让...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 10,
+    "cited_by_count": 11,
     "topics": [
       "多模态与大语言模型",
       "医学影像与脑疾病诊断"
@@ -2376,11 +2376,13 @@
     "scholar_name": "张丹",
     "scholar_ids": [
       "dan_zhang_thu",
-      "quanying_liu"
+      "quanying_liu",
+      "xinke_shen"
     ],
     "scholar_names": [
       "张丹",
-      "刘泉影"
+      "刘泉影",
+      "沈新科"
     ],
     "source_record_ids": [
       "dan_zhang_thu_620df8f35eec4d3c"
@@ -2409,11 +2411,22 @@
         ],
         "confidence": "medium",
         "note": ""
+      },
+      "xinke_shen": {
+        "category_id": "eeg_affect",
+        "label": "情感脑电与多模态生理信号",
+        "scholar_name": "沈新科",
+        "secondary_tags": [
+          "脑电情感识别"
+        ],
+        "confidence": "medium",
+        "note": ""
       }
     },
     "primary_categories_by_scholar": [
       "张丹：脑电基础大模型与自监督预训练",
-      "刘泉影：脑电基础大模型与自监督预训练"
+      "刘泉影：脑电基础大模型与自监督预训练",
+      "沈新科：情感脑电与多模态生理信号"
     ],
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
@@ -2925,7 +2938,7 @@
     "abstract_en": "Self-supervised fMRI foundation models have shown promising transfer performance, yet most rely on predefined region-level parcellations that discard fine-grained voxel information and introduce atlas-dependent biases. We propose Omni-fMRI, an atlas-free foundation model that operates directly on voxel-level signals. To enable scalable pretraining on 49,497 fMRI sessions across nine datasets, Omni-fMRI introduces a dynamic patching mechanism that substantially reduces computational cost while preserving informative spatial structure. To support reproducibility and fair comparison, we establish a comprehensive benchmark suite spanning 11 datasets and a diverse set of resting-state and task-based fMRI tasks. Experimental results demonstrate that Omni-fMRI consistently outperforms existing foundation models, providing a scalable and reproducible framework for atlas-free brain representation learning. Code and logs are available.",
     "abstract_zh": "自监督功能磁共振成像基础模型已经显示出有希望的传输性能，但大多数依赖于预定义的区域级分割，这些分割会丢弃细粒度的体素信息并引入依赖于图谱的偏差。我们提出了 Omni-fMRI，这是一种直接对体素级信号进行操作的无图谱基础模型。为了对跨 9 个数据集的 49,497 个 fMRI 会话进行可扩展的预训练，Omni-fMRI 引入了动态修补机制，可大幅降低计算成本，同时保留信息丰富的空间结构。为了支持可重复性和公平比较，我们建立了一个全面的基准套件，涵盖 11 个数据集以及一组不同的静息状态和基于任务的 fMRI 任务。实验结果表明...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 16,
+    "cited_by_count": 17,
     "topics": [
       "医学影像与脑疾病诊断"
     ],
@@ -3590,7 +3603,7 @@
     "abstract_en": "Retrieval-Augmented Generation (RAG) has been proven to be an effective approach to address the hallucination problem in large language models (LLMs). In current RAG systems, LLMs typically need to synthesize knowledge provided by two main external sources (user prompts and an external database) to generate a final answer. When the knowledge provided by the user conflicts with that retrieved from the database, a critical question arises: Does the LLM favor one knowledge source over the other when generating the answer? In this paper, we are the first to unveil a new phenomenon, Authority Bias, where the LLMs tend to favor the knowledge provided by the user even when it deviates from the facts; this new phenomenon is rigorously evidenced via our novel and comprehensive characterization of Authority Bias in six widely used LLMs and across diverse task scenarios. We propose a novel dataset specifically designed for detecting Authority Bias, called the Authority Bias Detection Dataset (ABDD), and introduce new, detailed metrics to measure Authority Bias. To mitigate Authority bias, we finally propose the Conflict Detection Enhanced Query (CDEQ) framework. We identify the sentences and atomic information that generate conflicts, perform a credibility assessment on the conflicting paragraphs, and ultimately enhance the query to detect perturbed text, thereby reducing Authority bias. Comparative experiments with widely used mitigation methods demonstrate that CDEQ exhibits both effectiveness and advancement, significantly enhancing the robustness of RAG systems.",
     "abstract_zh": "李宇轩，郭新伟，高嘉世，陈冠华，赵翔宇，张嘉欣，刘全英，吴海燕，姚鑫，魏雪涛。计算语言学协会第 63 届年会论文集（第一卷：长论文）。 2025 年。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 24,
+    "cited_by_count": 25,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -4353,7 +4366,7 @@
     "openalex_author_id": "https://openalex.org/A5038486986",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 36,
+    "cited_by_count": 39,
     "publication_types": "article",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -4599,7 +4612,7 @@
     "abstract_en": "Transcranial temporal interference stimulation (tTIS) is a novel non-invasive neuromodulation technique with the potential to precisely target deep brain structures. This study explores the neural and behavioral effects of tTIS on the superior colliculus (SC), a region involved in eye movement control, in mice. Computational modeling revealed that tTIS delivers more focused stimulation to the SC than traditional transcranial alternating current stimulation. In vivo experiments, including Ca2+ signal recordings and eye movement tracking, showed that tTIS effectively modulates SC neural activity and induces eye movements. A significant correlation was found between stimulation frequency and saccade frequency, suggesting direct tTIS-induced modulation of SC activity. These results demonstrate the precision of tTIS in targeting deep brain regions and regulating eye movements, highlighting its potential for neuroscientific research and therapeutic applications.",
     "abstract_zh": "经颅时间干扰刺激（tTIS）是一种新型非侵入性神经调节技术，具有精确靶向深部大脑结构的潜力。本研究探讨了 tTIS 对小鼠上丘 (SC) 的神经和行为影响，上丘是参与眼球运动控制的区域。计算模型显示，与传统的经颅交流电刺激相比，tTIS 能够向 SC 提供更集中的刺激。体内实验，包括 Ca2+ 信号记录和眼球运动跟踪，表明 tTIS 有效调节 SC 神经活动并诱导眼球运动。刺激频率和眼跳频率之间发现显着相关性，表明直接 tTIS 诱导的运动...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 14,
+    "cited_by_count": 15,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5078854583）",
     "status": "已索引出版记录",
@@ -4808,7 +4821,7 @@
     "openalex_author_id": "",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 5,
+    "cited_by_count": 7,
     "publication_types": "",
     "candidate_source": true,
     "source_kind": "中国985/211高校情感计算与脑电方向全景名单（2026-11-15）",
@@ -5409,7 +5422,7 @@
     "abstract_en": "Effective connectivity (EC), indicative of the causal interactions between brain regions, is fundamental to understanding information processing in the brain. Traditional approaches, which infer EC from neural responses to stimulations, are not suited for mapping whole-brain EC in humans due to being invasive and having limited spatial coverage of stimulations. To address this gap, we present Neural Perturbational Inference (NPI), a data-driven framework designed to map EC across the entire brain. NPI employs an artificial neural network trained to learn large-scale neural dynamics as a computational surrogate of the brain. NPI maps EC by perturbing each region of the surrogate brain and observing the resulting responses in all other regions. NPI captures the directionality, strength, and excitatory/inhibitory properties of brain-wide EC. Our validation of NPI, using models having ground-truth EC, shows its superiority over Granger causality and dynamic causal modeling. Applying NPI to resting-state fMRI data from diverse datasets reveals consistent and structurally supported EC. Further validation using a cortico-cortical evoked potentials dataset reveals a significant correlation between NPI-inferred EC and real stimulation propagation pathways. By transitioning from correlational to causal understandings of brain functionality, NPI marks a stride in decoding the brain's functional architecture and facilitating both neuroscience research and clinical applications.",
     "abstract_zh": "有效连接（EC）表示大脑区域之间的因果相互作用，是理解大脑信息处理的基础。传统方法根据对刺激的神经反应推断 EC，但由于具有侵入性且刺激的空间覆盖范围有限，因此不适合绘制人类全脑 EC。为了解决这一差距，我们提出了神经扰动推理（NPI），这是一种数据驱动的框架，旨在绘制整个大脑的 EC 地图。 NPI 采用经过训练的人工神经网络来学习大规模神经动力学，作为大脑的计算替代品。 NPI 通过扰乱替代大脑的每个区域并观察所有其他区域的反应来绘制 EC 地图......",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 54,
+    "cited_by_count": 56,
     "topics": [
       "医学影像与脑疾病诊断"
     ],
@@ -5555,7 +5568,7 @@
     "openalex_author_id": "https://openalex.org/A5038486986",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 19,
+    "cited_by_count": 20,
     "publication_types": "data-paper",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -5664,7 +5677,8 @@
       "情感EEG",
       "跨域对齐损失",
       "可泛化脑电解码",
-      "脑机接口与神经解码"
+      "脑机接口与神经解码",
+      "脑电情感识别"
     ],
     "verification": "主题筛选候选；重点纳入：情感EEG预训练；批量作者作品扩展记录",
     "status": "候选条目/需按作者主页继续核验",
@@ -5738,7 +5752,10 @@
     "primary_categories_by_scholar": [
       "沈新科：情感脑电与多模态生理信号",
       "刘泉影：脑电基础大模型与自监督预训练"
-    ]
+    ],
+    "abstract_en": "Semantic decoding poses a fundamental challenge in brain-computer interfaces (BCIs) aiming for naturalistic brain-machine communication. Current approaches in EEG-based semantic decoding for dynamic visual stimuli remain limited in capturing high-level semantic representations. To address this, we propose Semantic-Guided Contrastive Learning (Semantic-CL), a specialized framework for EEG-based semantic decoding of video stimuli. The framework leverages semantic-guided soft contrastive learning to align EEG representations using stimulus semantic similarity metrics, augmented by inter-subject contrastive alignment to harmonize neural patterns across subjects. Evaluated on the SEED-DV benchmark (dynamic visual stimuli), Semantic-CL achieves state-of-the-art performance in video semantic decoding, especially in the more challenging cross-subject settings. This study establishes a robust EEG semantic decoding framework for video stimuli, paving the way for deployable BCIs in naturalistic visual environments.",
+    "abstract_source": "openalex_verified",
+    "abstract_zh": "语义解码在旨在实现自然脑机通信的脑机接口（BCI）中提出了一个根本性挑战。基于EEG的动态视觉刺激语义解码的现有方法在捕捉高层语义表示方面仍然有限。为了解决这一问题，我们提出了语义引导对比学习（Semantic-CL），这是一个用于视频刺激EEG语义解码的专门框架。该框架利用语义引导的软对比学习，通过刺激语义相似性指标对EEG表示进行对齐，并通过受试者间的对比对齐来协调不同受试者的神经模式。在SEED-DV基准（动态视觉刺激）上的评估表明，Semantic-CL实现了..."
   },
   {
     "title": "Time-Varying Low-Rank Recurrent Networks for Predicting and Interpreting Seizure Dynamics",
@@ -6078,7 +6095,7 @@
     "abstract_en": "Understanding how the brain represents visual information is a fundamental challenge in neuroscience and artificial intelligence. While AI-driven decoding of neural data has provided insights into the human visual system, integrating multimodal neuroimaging signals, such as EEG, MEG, and fMRI, remains a critical hurdle due to their inherent spatiotemporal misalignment. Current approaches often analyze these modalities in isolation, limiting a holistic view of neural representation. In this study, we introduce BrainFLORA, a unified framework for integrating cross-modal neuroimaging data to construct a shared neural representation. Our approach leverages multimodal large language models (MLLMs) augmented with modality-specific adapters and task decoders, achieving state-of-the-art performance in joint-subject visual retrieval task and has the potential to extend multitasking. Combining neuroimaging analysis methods, we further reveal how visual concept representations align across neural modalities and with real world object perception. We demonstrate that the brain's structured visual concept representations exhibit an implicit mapping to physical-world stimuli, bridging neuroscience and machine learning from different modalities of neural imaging. Beyond methodological advancements, BrainFLORA offers novel implications for cognitive neuroscience and brain-computer interfaces (BCIs). Our code is available at https://github.com/ncclab-sustech/BrainFLORA.",
     "abstract_zh": "了解大脑如何表示视觉信息是神经科学和人工智能的基本挑战。虽然人工智能驱动的神经数据解码提供了对人类视觉系统的洞察，但由于其固有的时空错位，集成多模态神经影像信号（例如脑电图、脑磁图和功能磁共振成像）仍然是一个关键障碍。当前的方法通常单独分析这些模式，限制了神经表征的整体视图。在这项研究中，我们引入了 BrainFLORA，这是一个统一的框架，用于整合跨模式神经影像数据以构建共享的神经表示。我们的方法利用多模态大语言模型（MLLM），并通过特定模态的适配器和任务进行增强...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 18,
+    "cited_by_count": 22,
     "topics": [
       "脑机接口与神经解码",
       "多模态与大语言模型",
@@ -6886,7 +6903,7 @@
     "abstract_en": "Deep learning-based methods for animal pose estimation have recently made substantial progress in improving the accuracy and efficiency of quantitative descriptions of animal behavior. However, these methods commonly suffer from tracking drifts, i.e., sudden jumps in the estimated position of a body point due to noise, thus reducing the reliability of behavioral study results. Here, we present a transformer-based animal pose estimation tool, called Anti-Drift Pose Tracker (ADPT), for eliminating tracking drifts in behavior analysis. To verify the anti-drift performance of ADPT, we conduct extensive experiments in multiple cross-species datasets, including long-term recorded mouse and monkey behavioral datasets collected by ourselves, as well as two public Drosophilas and macaques datasets. Our results show that ADPT greatly reduces the rate of tracking drifts, and significantly outperforms the existing deep-learning methods, such as DeepLabCut, SLEAP, and DeepPoseKit. Moreover, ADPT is compatible with multi-animal pose estimation, enabling animal identity recognition and social behavioral study. Specifically, ADPT provided an identification accuracy of 93.16% for 10 unmarked mice, and of 90.36% for free-social unmarked mice which can be further refined to 99.72%. Compared to other multi-stage network-based tools like multi-animal DeepLabCut, SIPEC and Social Behavior Atlas, the end-to-end structure of ADPT supports its lower computational costs and meets the needs of real-time analysis. Together, ADPT is a versatile anti-drift animal behavior analysis tool, which can greatly promote the accuracy, robustness, and reproducibility of animal behavioral studies. The code of ADPT is available at https://github.com/tangguoling/ADPT.",
     "abstract_zh": "基于深度学习的动物姿态估计方法最近在提高动物行为定量描述的准确性和效率方面取得了实质性进展。然而，这些方法通常会遇到跟踪漂移，即由于噪声而导致身体点的估计位置突然跳跃，从而降低了行为研究结果的可靠性。在这里，我们提出了一种基于Transformer的动物姿势估计工具，称为抗漂移姿势跟踪器（ADPT），用于消除行为分析中的跟踪漂移。为了验证ADPT的抗漂移性能，我们在多个跨物种数据集上进行了大量的实验，包括我们自己收集的长期记录的小鼠和猴子的行为数据集，以及...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 27,
+    "cited_by_count": 28,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5078854583）",
     "status": "已索引出版记录",

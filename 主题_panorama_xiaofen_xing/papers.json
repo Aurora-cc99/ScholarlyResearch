@@ -28,7 +28,7 @@
     "source_url": "https://dblp.org/rec/conf/iclr/SuZLLLPLXSLCYYX26.html",
     "openalex_id": "https://openalex.org/W4414819780",
     "openalex_author_id": "https://openalex.org/A5036301580",
-    "cited_by_count": 29,
+    "cited_by_count": 31,
     "abstract_en": "Multimodal large language models (MLLMs) have advanced rapidly in recent years. However, existing approaches for vision tasks often rely on indirect representations, such as generating coordinates as text for detection, which limits performance and prevents dense prediction tasks like segmentation. To overcome these challenges, we introduce Patch-as-Decodable Token (PaDT), a unified paradigm that enables MLLMs to directly generate both textual and diverse visual outputs. Central to PaDT are Visual Reference Tokens (VRTs), derived from visual patch embeddings of query images and interleaved seamlessly with LLM's output textual tokens. A lightweight decoder then transforms LLM's outputs into detection, segmentation, and grounding predictions. Unlike prior methods, PaDT processes VRTs independently at each forward pass and dynamically expands the embedding table, thus improving localization and differentiation among similar objects. We further tailor a training strategy for PaDT by randomly selecting VRTs for supervised fine-tuning and introducing a robust per-token cross-entropy loss. Our empirical studies across four visual perception and understanding tasks suggest PaDT consistently achieving state-of-the-art performance, even compared with significantly larger MLLM models. The code is available at https://github.com/Gorilla-Lab-SCUT/PaDT.",
     "abstract_zh": "多模态大语言模型（MLLM）近年来发展迅速。然而，现有的视觉任务方法通常依赖于间接表示，例如生成坐标作为检测文本，这限制了性能并阻止了分割等密集预测任务。为了克服这些挑战，我们引入了补丁可解码令牌（PaDT），这是一种统一的范例，使 MLLM 能够直接生成文本和多样化的视觉输出。 PaDT 的核心是视觉参考标记 (VRT)，源自查询图像的视觉补丁嵌入，并与 LLM 的输出文本标记无缝交错。然后，轻量级解码器将 LLM 的输出转换为检测、分割和基础预测......",
     "abstract_source": "openalex_verified",
@@ -461,6 +461,71 @@
     "primary_category": "脑电基础模型与通用解码"
   },
   {
+    "title": "Bridging the knowledge utilization gap in LLM-based professional health dialogue: Hierarchical knowledge compilation and adaptive knowledge deployment",
+    "title_en": "Bridging the knowledge utilization gap in LLM-based professional health dialogue: Hierarchical knowledge compilation and adaptive knowledge deployment",
+    "title_zh": "弥合基于大型语言模型的专业健康对话中的知识利用差距：分层知识汇编与自适应知识部署",
+    "year": 2026,
+    "venue": "Journal of Biomedical Informatics",
+    "authors": [
+      "Jingkai Lin",
+      "Liankai Huang",
+      "Mingyu Chen",
+      "Xiaofen Xing",
+      "Xiangmin Xu"
+    ],
+    "doi": "10.1016/j.jbi.2026.105131",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1016/j.jbi.2026.105131",
+    "pdf_url": "",
+    "source_url": "https://openalex.org/W7241640775",
+    "abstract_en": "",
+    "abstract_zh": "",
+    "abstract_source": "",
+    "cited_by_count": 0,
+    "topics": [
+      "多模态与大语言模型"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5036301580，2026-12-03更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "panorama_xiaofen_xing_9e23e0c586bd9042",
+    "global_record_id": "9e23e0c586bd9042",
+    "scholar_id": "panorama_xiaofen_xing",
+    "scholar_name": "邢晓芬",
+    "scholar_ids": [
+      "panorama_xiaofen_xing"
+    ],
+    "scholar_names": [
+      "邢晓芬"
+    ],
+    "source_record_ids": [
+      "panorama_xiaofen_xing_9e23e0c586bd9042"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "panorama_xiaofen_xing": {
+        "category_id": "eeg_foundation",
+        "label": "脑电基础模型与通用解码",
+        "scholar_name": "邢晓芬",
+        "secondary_tags": [
+          "多模态与大语言模型"
+        ],
+        "confidence": "low",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "邢晓芬：脑电基础模型与通用解码"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_foundation",
+    "primary_category": "脑电基础模型与通用解码"
+  },
+  {
     "title": "Profile-aided distillation framework for personalized sleep analysis with compact models using LLM-guided synthetic data",
     "title_en": "Profile-aided distillation framework for personalized sleep analysis with compact models using LLM-guided synthetic data",
     "title_zh": "使用 LLM 指导的合成数据通过紧凑模型进行个性化睡眠分析的轮廓辅助蒸馏框架",
@@ -480,7 +545,7 @@
     "source_url": "https://openalex.org/W7118159637",
     "openalex_id": "https://openalex.org/W7118159637",
     "openalex_author_id": "https://openalex.org/A5036301580",
-    "cited_by_count": 3,
+    "cited_by_count": 5,
     "abstract_en": "Introduction: Enabling personalized sleep analysis and interaction directly on edge devices is crucial for providing real-time health insights and tailored guidance. However, this goal remains challenging due to the scarcity of high-quality physiological data and the computational constraints of edge hardware. Methods: We propose a framework for personalized sleep analysis on edge devices that addresses two key obstacles: limited publicly available physiological datasets and the restricted capacity of compact models. To mitigate data scarcity, we introduce a Physiologically-Constrained Adaptive Hierarchical Copula approach, which leverages large language model-guided optimization to synthesize diverse and realistic physiological signals. To enhance personalized inference on resource-limited models, we further develop Profile-Aided Distillation of Expert Inference with MoE LoRA, which integrates user-specific profile information to improve the performance of edge-deployed models. Results: Extensive experiments on both public and in-house datasets show that the distilled models achieve performance comparable to state-of-the-art large language models, while operating efficiently within the computational and memory constraints of edge devices. Discussion: These results demonstrate that the proposed framework offers a practical and effective solution for enabling personalized sleep analysis and user interaction in resource-constrained environments, bridging the gap between high-performance modeling and real-time, on-device healthcare applications.",
     "abstract_zh": "简介：直接在边缘设备上启用个性化睡眠分析和交互对于提供实时健康见解和量身定制的指导至关重要。然而，由于高质量生理数据的稀缺和边缘硬件的计算限制，这一目标仍然具有挑战性。方法：我们提出了一个在边缘设备上进行个性化睡眠分析的框架，该框架解决了两个关键障碍：公开可用的生理数据集有限和紧凑模型的容量有限。为了缓解数据稀缺问题，我们引入了生理约束自适应分层 Copula 方法，该方法利用大型语言模型引导的优化来合成多样化且真实的生理信号。为了...",
     "abstract_source": "openalex_verified",
@@ -1499,7 +1564,7 @@
     "source_url": "https://dblp.org/rec/journals/corr/abs-2604-21164.html",
     "openalex_id": "https://openalex.org/W7155488893",
     "openalex_author_id": "https://openalex.org/A5036301580",
-    "cited_by_count": 8,
+    "cited_by_count": 9,
     "abstract_en": "Fine-grained local timing control is still absent from modern text-to-speech systems: existing approaches typically provide only utterance-level duration or global speaking-rate control, while precise token-level timing manipulation remains unavailable. To the best of our knowledge, MAGIC-TTS is the first TTS model with explicit local timing control over token-level content duration and pause. MAGIC-TTS is enabled by explicit token-level duration conditioning, carefully prepared high-confidence duration supervision, and training mechanisms that correct zero-value bias and make the model robust to missing local controls. On our timing-control benchmark, MAGIC-TTS substantially improves token-level duration and pause following over spontaneous synthesis. Even when no timing control is provided, MAGIC-TTS maintains natural high-quality synthesis. We further evaluate practical local editing with a scenario-based benchmark covering navigation guidance, guided reading, and accessibility-oriented code reading. In this setting, MAGIC-TTS realizes a reproducible uniform-timing baseline and then moves the edited regions toward the requested local targets with low mean bias. These results show that explicit fine-grained controllability can be implemented effectively in a high-quality TTS system and can support realistic local timing-editing applications.",
     "abstract_zh": "现代文本转语音系统仍然缺乏细粒度的本地时序控制：现有方法通常仅提供话语级持续时间或全局语速控制，而精确的令牌级时序操作仍然不可用。据我们所知，MAGIC-TTS 是第一个对令牌级内容持续时间和暂停进行显式本地时序控制的 TTS 模型。 MAGIC-TTS 是通过明确的令牌级持续时间条件、精心准备的高置信度持续时间监督以及纠正零值偏差并使模型对缺失的本地控制具有鲁棒性的训练机制来实现的。在我们的时间控制基准测试中，MAGIC-TTS 显着改善了令牌级持续时间和暂停跟随自发...",
     "abstract_source": "openalex_verified",
@@ -1775,7 +1840,7 @@
     "source_url": "https://dblp.org/rec/journals/corr/abs-2606-15888.html",
     "openalex_id": "https://openalex.org/W7164881634",
     "openalex_author_id": "https://openalex.org/A5036301580",
-    "cited_by_count": 1,
+    "cited_by_count": 2,
     "abstract_en": "Non-verbal vocalizations (NVs), such as laughter, sighs, and coughs, are important acoustic cues for emotion and intent. Existing speech quality assessment methods typically focus on overall naturalness, while non-verbal TTS evaluations mainly examine whether a target NV appears with the correct type and position. However, the perceptual quality of NV events themselves remains underexplored. To address this gap, we construct an NV-MOS dataset containing outputs from multiple NV-TTS systems and naturally occurring NV samples, with ratings collected from three acoustic experts on a perceptual quality scale. We further analyze audio-capable multimodal large language models such as Gemini and find clear inconsistencies between their scores and expert ratings. These results suggest that general-purpose multimodal models cannot reliably replace human judgments for NV quality assessment. We then propose NVMOS, to our knowledge the first model that can reliably predict the perceptual quality of NV events in speech. Experimental results show that, with a local NV-event focusing module, NVMOS reaches expert-level or stronger agreement with human MOS.",
     "abstract_zh": "非语言发声 (NV)，例如笑声、叹息和咳嗽，是情感和意图的重要声音线索。现有的语音质量评估方法通常侧重于整体自然度，而非语言 TTS 评估主要考察目标 NV 是否以正确的类型和位置出现。然而，NV 事件本身的感知质量仍未得到充分探索。为了解决这一差距，我们构建了一个 NV-MOS 数据集，其中包含多个 NV-TTS 系统的输出和自然发生的 NV 样本，并根据感知质量等级从三位声学专家收集了评级。我们进一步分析了具有音频功能的多模态大型语言模型（例如 Gemini），并发现它们的分数和...之间存在明显的不一致。",
     "abstract_source": "openalex_verified",
@@ -2117,7 +2182,7 @@
     "source_url": "https://dblp.org/rec/journals/tvcg/HuangZXXXQH26.html",
     "openalex_id": "https://openalex.org/W7117471270",
     "openalex_author_id": "https://openalex.org/A5036301580",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "abstract_en": "Singing-driven 3D head animation is a compelling yet underexplored task with broad applications in virtual avatars, entertainment, and education. Existing speech-driven approaches, which typically map audio directly to motion through implicit phoneme-to-viseme correspondences, often yield over-smoothed, emotionally flat, and semantically inconsistent results. These limitations render them inadequate for the unique demands of singing-driven animation. To address this challenge, we propose Think2Sing, a unified diffusion-based framework that integrates pretrained large language models to generate semantically consistent and temporally coherent 3D head animations conditioned on both lyrics and acoustics. Central to our framework is the introduction of motion subtitles, a structured, time-aligned representation generated via a Singing Chain-of-Thought process with acoustic-guided retrieval. These subtitles provide region-specific expressive cues that serve as interpretable priors for animation synthesis. We further formulate head animation as motion intensity prediction over key facial regions, enabling fine-grained control and more faithful expressive modeling. To support this paradigm, we construct the first multimodal singing dataset with synchronized 3D motion, acoustic descriptors, and aligned motion subtitles, enabling semantically grounded and expressive motion learning. Extensive experiments demonstrate that Think2Sing significantly outperforms state-of-the-art methods in realism, expressiveness, and emotional fidelity. Furthermore, our framework supports flexible subtitle-conditioned editing, enabling precise and user-controllable animation synthesis.",
     "abstract_zh": "歌唱驱动的 3D 头部动画是一项引人注目但尚未得到充分探索的任务，在虚拟化身、娱乐和教育领域有着广泛的应用。现有的语音驱动方法通常通过隐式音素到视素对应将音频直接映射到运动，通常会产生过度平滑、情感平淡和语义不一致的结果。这些限制使得它们不足以满足歌唱驱动动画的独特需求。为了应对这一挑战，我们提出了 Think2Sing，这是一个基于扩散的统一框架，集成了预训练的大型语言模型，以生成语义一致且时间连贯的 3D 头部动画（以歌词和声学为条件）。我们框架的核心是介绍...",
     "abstract_source": "openalex_verified",
@@ -2267,7 +2332,7 @@
     "source_url": "https://dblp.org/rec/journals/corr/abs-2607-06461.html",
     "openalex_id": "",
     "openalex_author_id": "",
-    "cited_by_count": 0,
+    "cited_by_count": 3,
     "abstract_en": "While recent Large Language Model (LLM)-based Text-to-Speech (TTS) systems have achieved remarkable naturalness, they predominantly rely on implicit end-to-end generation paradigms, resulting in coarse-grained control. In scenarios demanding precise stylistic interventions and strict temporal alignment, such as audiobook narration and video dubbing, the inability to explicitly manipulate word-level acoustic attributes remains a critical bottleneck. This limitation is primarily amplified by the severe scarcity of fine-grained annotated datasets and the architectural challenge of integrating multi-dimensional control signals into discrete autoregressive generation. To address this, we propose a unified framework for highly precise word-level control. First, we construct WordVoice-5A, a massive 4.7k-hour bilingual dataset featuring five-dimensional word-level annotations (duration, boundary, energy, pitch and tone) developed through a rigorous linguistically-guided pipeline. Second, we introduce WordVoice to transform the implicit generation process into an explicit, highly controllable paradigm. Specifically, we introduce a bound-token mechanism within the LLM to formulate an explicit ``acoustic planning'' process, enabling adaptive multi-task prosodic planning and flexible manual intervention. Furthermore, we augment the token-to-waveform stage with a fine-grained acoustic modulation module, bridging the resolution gap to strictly align word-level attributes between highly compressed discrete tokens and continuous waveforms. Extensive experiments demonstrate that WordVoice achieves superior, decoupled control over multiple acoustic dimensions while maintaining competitive zero-shot synthesis stability. The code and audio samples are publicly available at https://xxh333.github.io/wordvoice-demo/.",
     "abstract_zh": "虽然最近基于大型语言模型 (LLM) 的文本转语音 (TTS) 系统已经实现了显着的自然性，但它们主要依赖于隐式的端到端生成范例，导致粗粒度控制。在需要精确的文体干预和严格的时间对齐的场景中，例如有声读物旁白和视频配音，无法显式操作单词级声学属性仍然是一个关键瓶颈。这种限制主要是由于细粒度注释数据集的严重缺乏以及将多维控制信号集成到离散自回归生成中的架构挑战而放大的。为了解决这个问题，我们提出了一个高度精确的词级统一框架......",
     "abstract_source": "arxiv_api",
@@ -2631,10 +2696,12 @@
     "openalex_id": "https://openalex.org/W7160127156",
     "openalex_author_id": "https://openalex.org/A5036301580",
     "cited_by_count": 0,
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "topics": [],
+    "abstract_en": "Diffeomorphic transformation-based cortical surface reconstruction typically involves a series of deformation processes to extract the cerebral cortex from brain magnetic resonance images (MRI). While most methods are designed for adult brains using Neural Ordinary Differential Equations (NODE) with fixed step sizes, the neonatal brain, which exhibits dramatic changes in cortical folding patterns early in life, requires a more adaptive approach. To address this, we develop a dual-task framework to directly characterize the brain development trajectory through processes of cortical surface reconstruction. For white matter (inner surfaces), we employ an Age-Conditioned ODE with adaptive step sizes. It is initially trained on a limited set of longitudinal paired data to establish a coarse trajectory, which is then refined through sample training of single-point data and knowledge distillation. For the pial surfaces (outer surfaces), we position the midthickness surfaces as intermediates and employ a cycle-consistent semi-supervised training strategy to depict a coherent brain development trajectory between the inner and outer surfaces. Our approach achieves precise developmental prediction directly on triangular meshes. Furthermore, by enhancing interpretability at each stage of the deformation process, this approach improves the applicability of diffeomorphic transformation-based methods. The proposed method has demonstrated state-of-the-art performance in modeling developmental trajectories and cortical surface reconstruction within the developing Human Connectome Project dataset (dHCP). The Code will be available at https://github.com/SCUT-Xinlab/DDT-from-CSR.",
+    "abstract_zh": "基于同胚变换的皮层表面重建通常涉及一系列变形过程，以从脑部磁共振成像（MRI）中提取大脑皮层。虽然大多数方法是针对成人大脑设计的，使用固定步长的神经常微分方程（Neural Ordinary Differential Equations, NODE），但新生儿大脑在生命早期表现出皮层折叠模式的显著变化，因此需要一种更自适应的方法。为了解决这一问题，我们开发了一个双任务框架，通过皮层表面重建过程直接表征大脑发育轨迹。对于白质（内表面），我们采用具有自适应步长的年龄条件常微分方程（Age-Conditioned ODE）。该方法最初在有限的数据集上进行训练...",
+    "abstract_source": "openalex_verified",
+    "topics": [
+      "医学影像与脑疾病诊断"
+    ],
     "verification": "DBLP官方SPARQL作者身份核验记录（PID: 41/9939）",
     "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql",
@@ -2652,9 +2719,15 @@
     "source_record_ids": [
       "panorama_xiaofen_xing_599269c935a3248c"
     ],
-    "resource_ids": [],
-    "code_urls": [],
-    "data_urls": [],
+    "resource_ids": [
+      "res_gh_884050225dd5"
+    ],
+    "code_urls": [
+      "https://github.com/SCUT-Xinlab/DDT-from-CSR"
+    ],
+    "data_urls": [
+      "https://www.humanconnectome.org/study/hcp-young-adult"
+    ],
     "model_urls": [],
     "scholar_categories": {
       "panorama_xiaofen_xing": {
@@ -2669,7 +2742,7 @@
     "primary_categories_by_scholar": [
       "邢晓芬：脑电基础模型与通用解码"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "eeg_foundation",
     "primary_category": "脑电基础模型与通用解码"
   },
@@ -3524,7 +3597,7 @@
     "source_url": "https://dblp.org/rec/journals/nn/XueLWWXX25.html",
     "openalex_id": "https://openalex.org/W4408286582",
     "openalex_author_id": "https://openalex.org/A5036301580",
-    "cited_by_count": 19,
+    "cited_by_count": 20,
     "abstract_en": "Human-object interaction (HOI) detection aims to locate human-object pairs and identify their interaction categories in images. Most existing methods primarily focus on supervised learning, which relies on extensive manual HOI annotations. In this paper, we propose a novel framework, termed Knowledge Integration to HOI (KI2HOI), that effectively integrates the knowledge of visual-language model to improve zero-shot HOI detection. Specifically, the verb feature learning module is designed based on visual semantics, by employing the verb extraction decoder to convert corresponding verb queries into interaction-specific category representations. We develop an effective additive self-attention mechanism to generate more comprehensive visual representations. Moreover, the innovative interaction representation decoder effectively extracts informative regions by integrating spatial and visual feature information through a cross-attention mechanism. To deal with zero-shot learning in low-data, we leverage a priori knowledge from the CLIP text encoder to initialize the linear classifier for enhanced interaction understanding. Extensive experiments conducted on the mainstream HICO-DET and V-COCO datasets demonstrate that our model outperforms the previous methods in various zero-shot and full-supervised settings.",
     "abstract_zh": "人机交互（HOI）检测旨在定位人机对并识别图像中的交互类别。大多数现有方法主要侧重于监督学习，这依赖于大量的手动 HOI 注释。在本文中，我们提出了一种新颖的框架，称为 HOI 知识集成（KI2HOI），该框架有效地集成视觉语言模型的知识以改进零样本 HOI 检测。具体来说，动词特征学习模块是基于视觉语义设计的，通过使用动词提取解码器将相应的动词查询转换为特定于交互的类别表示。我们开发了一种有效的附加自注意力机制，以生成更全面的视觉表现...",
     "abstract_source": "openalex_verified",
@@ -4037,7 +4110,7 @@
     "source_url": "https://dblp.org/rec/conf/interspeech/MaiXCFX25.html",
     "openalex_id": "https://openalex.org/W4415432986",
     "openalex_author_id": "https://openalex.org/A5036301580",
-    "cited_by_count": 13,
+    "cited_by_count": 14,
     "abstract_en": "Recently, the rapid advancements in Speech Large Language Models (SpeechLLMs) have greatly accelerated progress in the Speech Emotion Recognition (SER) field. However, SpeechLLMs rely on powerful semantic encoders and acoustically irrelevant pre-training data, granting limited attention to acoustic information, which is closely related to the emotion in speech. In this paper, we leverage acoustic properties correlated with emotions to automatically generate acoustic descriptions. These descriptions are combined with the semantic representations as inputs to the LLM, enhancing emotion recognition capabilities. Accordingly, we propose AA-SLLM, an acoustically augmented SpeechLLM adopting instruction fine-tuning via Low-Rank Adaptation (LoRA). Experimental results indicate that AA-SLLM effectively alleviates the class imbalance problem while improving overall performance. Furthermore, AA-SLLM achieves state-of-the-art results on IEMOCAP, MELD, and LSSED datasets.",
     "abstract_zh": "最近，语音大语言模型（SpeechLLMs）的快速发展极大地加速了语音情感识别（SER）领域的进展。然而，SpeechLLMs依赖于强大的语义编码器和与声学无关的预训练数据，因此对与语音情感密切相关的声学信息关注有限。在本文中，我们利用与情感相关的声学特性自动生成声学描述。这些描述与语义表示相结合，作为LLM的输入，从而增强情感识别能力。因此，我们提出了AA-SLLM，一种通过低秩适应（LoRA）进行指令微调的声学增强语音大语言模型。",
     "abstract_source": "openalex_verified",
@@ -4668,7 +4741,7 @@
     "source_url": "https://dblp.org/rec/conf/interspeech/XingLCXX25.html",
     "openalex_id": "https://openalex.org/W4415433184",
     "openalex_author_id": "https://openalex.org/A5036301580",
-    "cited_by_count": 1,
+    "cited_by_count": 2,
     "abstract_en": "Zero-shot text-to-speech (TTS) supports diverse speech synthesis without speaker-specific data but struggles to accurately transfer emotions from reference to target text. Traditional approaches treat emotion as part of a global style, leading to inconsistent emotional expressiveness. To address this, we propose EATS-Speech, an Emotion-Adaptive Transformation Synthesis framework. EATS-Speech employs Emotion Priority Synthesis through a parallel pipeline that decomposes speech into non-emotion style, emotion, and content. It prioritizes emotion generation to enhance expressiveness. Furthermore, it introduces Emotion-Adaptive Transformation Synthesis, where an LLM-based converter learns text-emotion mapping patterns from the reference speech and transfers them to the target text. Experiments on the LibriTTS dataset demonstrate the improvements in emotional expressiveness and accurate emotion adaptation.",
     "abstract_zh": "零样本文本到语音（TTS）支持在没有特定说话人数据的情况下进行多样化语音合成，但在将情感从参考语音准确传递到目标文本方面存在困难。传统方法将情感视为整体风格的一部分，导致情感表达不一致。为了解决这一问题，我们提出了EATS-Speech，一种情感自适应转换合成框架。EATS-Speech通过并行管线采用情感优先合成，将语音分解为非情感风格、情感和内容。它优先生成情感以增强表达性。此外，它引入了情感自适应转换合成，其中基于大语言模型（LLM）的转换器从参考语音中学习文本-情感映射模式...",
     "abstract_source": "openalex_verified",
@@ -5320,7 +5393,7 @@
     "source_url": "https://dblp.org/rec/conf/acl/XieCXLX25.html",
     "openalex_id": "https://openalex.org/W4412887014",
     "openalex_author_id": "https://openalex.org/A5036301580",
-    "cited_by_count": 87,
+    "cited_by_count": 88,
     "abstract_en": "Currently, large language models (LLMs) have made significant progress in the field of psychological counseling.However, existing mental health LLMs overlook a critical issue where they do not consider the fact that different psychological counselors exhibit different personal styles, including linguistic styles and therapeutic types, etc.As a result, these LLMs fail to satisfy the individual needs of clients who seek different counseling styles.To help bridge this gap, we propose PsyDT, a novel framework using LLMs to construct the Digital Twin of Psychological counselor with personalized counseling style.Compared to the timeconsuming and costly approach of collecting a large number of real-world counseling cases to create a specific counselor's digital twin, our framework offers a faster and more costeffective solution.To construct PsyDT, we utilize dynamic one-shot learning by using GPT-4 to capture counselor's unique counseling style, mainly focusing on linguistic style and therapy technique.Subsequently, using existing singleturn long-text dialogues with client personality, GPT-4 is guided to synthesize multi-turn dialogues of specific counselor.Finally, we finetune the LLMs on the synthesized dataset, Psy-DTCorpus, to achieve the digital twin of psychological counselor with personalized counseling style.Experimental results indicate that our proposed PsyDT framework can synthesize multi-turn dialogues that closely resemble realworld counseling cases and demonstrate better performance compared to other baselines, thereby show that our framework can effectively construct the digital twin of psychological counselor with a specific counseling style. 1",
     "abstract_zh": "目前，大语言模型（LLM）在心理咨询领域取得了长足的进步。然而，现有的心理健康LLM忽略了一个关键问题，即他们没有考虑到不同的心理咨询师表现出不同的个人风格，包括语言风格和治疗类型等。因此，这些LLM无法满足寻求不同咨询风格的客户的个性化需求。为了帮助弥合这一差距，我们提出了PsyDT，一种利用LLM构建个性化咨询的心理咨询师数字孪生的新颖框架。与收集大量现实世界的咨询案例来创建特定方案的耗时且昂贵的方法相比...",
     "abstract_source": "openalex_verified",
@@ -6157,7 +6230,7 @@
     "source_url": "https://dblp.org/rec/conf/acl/TaoXCHX25.html",
     "openalex_id": "https://openalex.org/W4412888941",
     "openalex_author_id": "https://openalex.org/A5036301580",
-    "cited_by_count": 31,
+    "cited_by_count": 33,
     "abstract_en": "When confronting long document information retrieval for Query-Focused Summarization(QFS), Traditional Retrieval-Augmented Generation(RAG) frameworks struggle to retrieve all relevant chunks, and the chunking and retrieve strategies of existing frameworks may disrupt the connections between chunks and the integrity of the information.To address these issues, we propose TreeRAG, which employs Tree-Chunking for chunking and embedding in a tree-like structure , coupled with \"rootto-leaves\" and \"leaf-to-roots\" retrieve strategy named Bidirectional Traversal Retrieval.This approach effectively preserves the hierarchical structure among chunks and significantly enhances the ability to retrieve while minimizing noise inference.Our experimental results on the Finance, Law, and Medical subsets of the Dragonball dataset demonstrate that TreeRAG achieves significant enhancements in both recall quality and precision compared to traditional and popular existing methods and achieves better performance to corresponding question-answering tasks, marking a new breakthrough in long document knowledge retrieval.",
     "abstract_zh": "当面对以查询为中心的摘要（QFS）的长文档信息检索时，传统的检索增强生成（RAG）框架很难检索所有相关的块，并且现有框架的分块和检索策略可能会破坏块之间的连接和信息的完整性。为了解决这些问题，我们提出了TreeRAG，它采用Tree-Chunking在树状结构中进行分块和嵌入，并结合“rootto-leaves”和“从叶到根”的检索策略称为双向遍历检索。这种方法有效地保留了块之间的层次结构，并显着增强了检索能力，同时最大限度地减少了噪声推断。我们的实验结果...",
     "abstract_source": "openalex_verified",

@@ -212,7 +212,7 @@
     "abstract_en": "Vision-language models (VLMs) such as CLIP have demonstrated remarkable zero-shot generalization, yet remain highly vulnerable to adversarial examples (AEs). While test-time defenses are promising, existing methods fail to provide sufficient robustness against strong attacks and are often hampered by high inference latency and task-specific applicability. To address these limitations, we start by investigating the intrinsic properties of AEs, which reveals that AEs exhibit severe feature inconsistency under progressive frequency attenuation. We further attribute this to the model's inherent spectral bias. Leveraging this insight, we propose an efficient test-time defense named Contrastive Spectral Rectification (CSR). CSR optimizes a rectification perturbation to realign the input with the natural manifold under a spectral-guided contrastive objective, which is applied input-adaptively. Extensive experiments across 16 classification benchmarks demonstrate that CSR outperforms the SOTA by an average of 18.1% against strong APGD with modest inference overhead. Furthermore, CSR exhibits broad applicability across diverse visual tasks. Code is available at https://github.com/Summu77/CSR.",
     "abstract_zh": "CLIP 等视觉语言模型 (VLM) 已经表现出卓越的零样本泛化能力，但仍然极易受到对抗性示例 (AE) 的影响。虽然测试时防御很有希望，但现有方法无法提供足够的鲁棒性来抵御强攻击，并且常常受到高推理延迟和特定于任务的适用性的阻碍。为了解决这些限制，我们首先研究 AE 的内在特性，这表明 AE 在渐进频率衰减下表现出严重的特征不一致。我们进一步将此归因于模型固有的光谱偏差。利用这一见解，我们提出了一种有效的测试时防御，称为对比光谱校正（CSR）。 CSR优化整流器...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -283,7 +283,7 @@
     "abstract_en": "Multi-modal Large Language Models (MLLMs) have emerged as a powerful paradigm for integrating visual and textual information, supporting a wide range of multi-modal tasks. However, these models often suffer from hallucination, producing content that appears plausible but contradicts the input content or established world knowledge. This survey offers an in-depth review of hallucination evaluation benchmarks and detection methods across Image-to-Text (I2T) and Text-to-image (T2I) generation tasks. Specifically, we first propose a taxonomy of hallucination based on faithfulness and factuality, incorporating the common types of hallucinations observed in practice. Then we provide an overview of existing hallucination evaluation benchmarks for both T2I and I2T tasks, highlighting their construction process, evaluation objectives, and employed metrics. Furthermore, we summarize recent advances in hallucination detection methods, which aims to identify hallucinated content at the instance level and serve as a practical complement of benchmark-based evaluation. Finally, we highlight key limitations in current benchmarks and detection methods, and outline potential directions for future research.",
     "abstract_zh": "多模态大型语言模型（MLLM）已成为整合视觉与文本信息的强大范式，支持多种多模态任务。然而，这些模型常常存在幻觉问题，产生的内容看似合理，却与输入内容或既定世界知识相矛盾。本调查深入回顾了图像到文本（I2T）和文本到图像（T2I）生成任务中的幻觉评估基准和检测方法。具体来说，我们首先提出了基于真实性和事实性的幻觉分类法，纳入实践中常见的幻觉类型。随后，我们概述了现有幻觉评估基准......",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 47,
+    "cited_by_count": 49,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -1342,9 +1342,9 @@
     "openalex_id": "https://openalex.org/W7128301724",
     "openalex_author_id": "",
     "cited_by_count": 0,
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "The advances in diffusion models have enabled high-quality facial image generation. Facial Action Units (AUs), which systematically represent fine-grained expressions through individual facial muscle activations, have recently been incorporated to enable fine-grained face generation. However, existing AU-conditioned methods still face notable limitations: (1) interference between AU and text prompt during condition injection, and (2) absence of AU-specific supervision. To ensure precise expression control and prompt alignment, we propose two complementary modules in the training and inference phases, respectively. The Cross-modality Attention Fusion (CAF) module integrates AU and text features at the attention level during training, mitigating interference and jointly optimizing both expression control and semantic alignment objectives. The Detector-Guided Optimization (DGO) module corrects AU deviations during inference by using a pretrained AU detector to guide each denoising step. This training-free module guides the generation toward the desired AU intensities, improving expression accuracy without affecting identity. Extensive experiments show that our method achieves superior AU alignment and semantic consistency, outperforming prior works on AU MSE, CLIP-I, and FID in all settings.",
+    "abstract_zh": "扩散模型的进展使高质量面部图像生成成为可能。面部动作单元（AUs）通过单个面部肌肉的激活系统地表示细粒度表情，近年来已经被引入以实现细粒度的人脸生成。然而，现有的基于AU的方法仍然存在显著局限性：(1) 在条件注入过程中AU与文本提示之间存在干扰，(2) 缺乏针对AU的特定监督。为了确保精确的表情控制和提示对齐，我们在训练和推理阶段分别提出了两个互补模块。跨模态注意力融合（CAF）模块在训练期间在注意力层面整合AU和文本特征，缓解...",
+    "abstract_source": "openalex_verified",
     "topics": [],
     "verification": "DBLP官方SPARQL作者身份核验记录（PID: 47/1926）",
     "status": "已索引出版/会议记录",
@@ -1670,7 +1670,7 @@
     "abstract_en": "Recent studies have revealed that text-to-image diffusion models are vulnerable to backdoor attacks, where attackers implant stealthy textual triggers to manipulate model outputs. Previous backdoor detection methods primarily focus on the static features of backdoor samples. However, a vital property of diffusion models is their inherent dynamism. This study introduces a novel backdoor detection perspective named Dynamic Attention Analysis (DAA), showing that these dynamic characteristics serve as better indicators for backdoor detection. Specifically, by examining the dynamic evolution of cross-attention maps, we observe that backdoor samples exhibit distinct feature evolution patterns at the $< $<EOS$> $> token compared to benign samples. To quantify these dynamic anomalies, we first introduce DAA-I, which treats the tokens' attention maps as spatially independent and measures dynamic feature using the Frobenius norm. Furthermore, to better capture the interactions between attention maps and refine the feature, we propose a dynamical system-based approach, referred to as DAA-S. This model formulates the spatial correlations among attention maps using a graph-based state equation and we theoretically analyze the global asymptotic stability of this method. Extensive experiments across six representative backdoor attack scenarios demonstrate that our approach significantly surpasses existing detection methods, achieving an average F1 Score of 79.27% and an AUC of 86.27%.",
     "abstract_zh": "最近的研究表明，文本到图像的扩散模型很容易受到后门攻击，攻击者会植入隐秘的文本触发器来操纵模型输出。以往的后门检测方法主要关注后门样本的静态特征。然而，扩散模型的一个重要属性是其固有的活力。本研究引入了一种新颖的后门检测视角，称为动态注意力分析（DAA），表明这些动态特征可以作为后门检测更好的指标。具体来说，通过检查交叉注意力图的动态演化，我们观察到与良性样本相比，后门样本在 $< $<EOS$> $> 标记处表现出明显的特征演化模式......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 13,
+    "cited_by_count": 14,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（s/ShiguangShan）",
     "status": "已索引出版/会议记录",
@@ -1987,7 +1987,7 @@
     "abstract_en": "Dynamic facial expression recognition (DFER) infers emotions from the temporal evolution of expressions, unlike static facial expression recognition (SFER), which relies solely on a single snapshot. This temporal analysis provides richer information and promises greater recognition capability. However, current DFER methods often exhibit unsatisfied performance largely due to fewer training samples compared to SFER. Given the inherent correlation between static and dynamic expressions, we hypothesize that leveraging the abundant SFER data can enhance DFER. To this end, we propose Static-for-Dynamic (S4D), a unified dual-modal learning framework that integrates SFER data as a complementary resource for DFER. Specifically, S4D employs dual-modal self-supervised pre-training on facial images and videos using a shared Vision Transformer (ViT) encoder-decoder architecture, yielding improved spatiotemporal representations. The pre-trained encoder is then fine-tuned on static and dynamic expression datasets in a multi-task learning setup to facilitate emotional information interaction. Unfortunately, vanilla multi-task learning in our study results in negative transfer. To address this, we propose an innovative Mixture of Adapter Experts (MoAE) module that facilitates task-specific knowledge acquisition while effectively extracting shared knowledge from both static and dynamic expression data. Extensive experiments demonstrate that S4D achieves a deeper understanding of DFER, setting new state-of-the-art performance on FERV39K, MAFW, and DFEW benchmarks, with weighted average recall (WAR) of 53.65%, 58.44%, and 76.68%, respectively. Additionally, a systematic correlation analysis between SFER and DFER tasks is presented, which further elucidates the potential benefits of leveraging SFER.",
     "abstract_zh": "动态面部表情识别（DFER）根据表情的时间演变来推断情绪，这与仅依赖于单个快照的静态面部表情识别（SFER）不同。这种时间分析提供了更丰富的信息并有望增强识别能力。然而，当前的 DFER 方法常常表现出不令人满意的性能，这主要是由于与 SFER 相比训练样本较少。鉴于静态和动态表达式之间的内在相关性，我们假设利用丰富的 SFER 数据可以增强 DFER。为此，我们提出了 Static-for-Dynamic (S4D)，这是一个统一的双模态学习框架，它将 SFER 数据集成为 DFER 的补充资源。具体来说，S4D 采用双模...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 26,
+    "cited_by_count": 29,
     "topics": [
       "情感理解"
     ],
@@ -2510,7 +2510,7 @@
     "abstract_en": "Recent approaches employing imperceptible perturbations in input images have demonstrated promising potential to counter malicious manipulations in diffusion-based image editing systems. However, existing methods suffer from limited transferability in cross-model evaluations. To address this, we propose Transferable Defense Against Malicious Image Edits (TDAE), a novel bimodal framework that enhances image immunity against malicious edits through coordinated image-text optimization. Specifically, at the visual defense level, we introduce FlatGrad Defense Mechanism (FDM), which incorporates gradient regularization into the adversarial objective. By explicitly steering the perturbations toward flat minima, FDM amplifies immune robustness against unseen editing models. For textual enhancement protection, we propose an adversarial optimization paradigm named Dynamic Prompt Defense (DPD), which periodically refines text embeddings to align the editing outcomes of immunized images with those of the original images, then updates the images under optimized embeddings. Through iterative adversarial updates to diverse embeddings, DPD enforces the generation of immunized images that seek a broader set of immunity-enhancing features, thereby achieving cross-model transferability. Extensive experimental results demonstrate that our TDAE achieves state-of-the-art performance in mitigating malicious edits under both intra- and cross-model evaluations.",
     "abstract_zh": "最近在输入图像中采用难以察觉的扰动的方法已经证明了对抗基于扩散的图像编辑系统中的恶意操纵的巨大潜力。然而，现有方法在跨模型评估中的可移植性有限。为了解决这个问题，我们提出了可传输的恶意图像编辑防御（TDAE），这是一种新颖的双模框架，可通过协调的图像文本优化来增强图像对恶意编辑的免疫力。具体来说，在视觉防御层面，我们引入了FlatGrad防御机制（FDM），它将梯度正则化纳入对抗目标中。通过明确地将扰动转向平坦最小值，FDM 再次增强了免疫鲁棒性……",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（s/ShiguangShan）",
     "status": "已索引出版/会议记录",
@@ -2565,14 +2565,16 @@
     ],
     "doi": "",
     "dblp_key": "conf/cvpr/QiuKHZS26",
-    "paper_url": "",
-    "pdf_url": "",
+    "paper_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Qiu_Revisiting_Visual_Corruptions_in_LVLMs_A_Shape-Texture_Perspective_on_Model_CVPR_2026_paper.html",
+    "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Qiu_Revisiting_Visual_Corruptions_in_LVLMs_A_Shape-Texture_Perspective_on_Model_CVPR_2026_paper.pdf",
     "source_url": "https://dblp.org/rec/conf/cvpr/QiuKHZS26",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Large vision-language models (LVLMs) are highly vulnerable to visual corruptions, substantially compromising their reliability and limiting real-world deployment. Prior work has attributed this degradation primarily to insufficient visual grounding and overreliance on language priors. However, these explanations often overlook the heterogeneous nature of corruptions, which perturb model perception in fundamentally different ways. We revisit this problem from a corruption-centric perspective and show that diverse corruptions can be organized along two complementary perceptual dimensions--shape and texture--which induce distinct failure modes. To address them, we propose Shape-Texture Dual-Path Contrastive Decoding (ST-CD), a training-free inference framework that constructs complementary contrastive views to diagnose and correct shape- and texture-induced biases through adaptive fusion. Experiments across multiple LVLMs and robustness benchmarks demonstrate that ST-CD consistently improves robustness under heterogeneous corruptions, suggesting that leveraging the complementarity between shape and texture provides a general and effective principle for building robust multimodal models.",
+    "abstract_zh": "大型视觉-语言模型（LVLMs）对视觉污染高度敏感，这会显著影响它们的可靠性并限制其在现实世界中的部署。以前的研究主要将这种性能下降归因于视觉定位不足和对语言先验的过度依赖。然而，这些解释往往忽略了污染的异质性特征，而这些污染以根本不同的方式扰动模型的感知。我们从以污染为中心的角度重新审视这个问题，并表明不同的污染可以沿着两个互补的感知维度——形状和纹理——进行组织，这两者会引发不同的失败模式。为了解决这些问题，我们提出了形状-纹理双路径对比解码（ST-CD），一种无需训练的...",
+    "abstract_source": "openalex_verified",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "多模态与大语言模型"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（s/ShiguangShan）",
     "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
@@ -2632,7 +2634,7 @@
     "abstract_en": "Face Forgery Detection (FFD), or Deepfake detection, aims to determine whether a digital face is real or fake. Due to different face synthesis algorithms with diverse forgery patterns, FFD models often overfit specific patterns in training datasets, resulting in poor generalization to other unseen forgeries. Existing FFD methods primarily leverage pre-trained backbones with general image representation capabilities and fine-tune them to identify facial forgery cues. However, these backbones lack domain-specific facial knowledge and insufficiently capture complex facial features, thus hindering effective implicit forgery cue identification and limiting generalization. Therefore, it is essential to revisit FFD workflow across the pre-training and fine-tuning stages, achieving an elaborate integration from facial representation to forgery detection to improve generalization. Specifically, we develop an FFD-specific pre-trained backbone with superior facial representation capabilities through self-supervised pre-training on real faces. We then propose a competitive fine-tuning framework that stimulates the backbone to identify implicit forgery cues through a competitive learning mechanism. Moreover, we devise a threshold optimization mechanism that utilizes prediction confidence to improve the inference reliability. Comprehensive experiments demonstrate that our method achieves excellent performance in FFD and extra face-related tasks, i.e., presentation attack detection.",
     "abstract_zh": "人脸伪造检测（FFD）或 Deepfake 检测旨在确定数字人脸是真还是假。由于不同的人脸合成算法具有不同的伪造模式，FFD 模型通常会过度拟合训练数据集中的特定模式，导致对其他看不见的伪造的泛化能力较差。现有的 FFD 方法主要利用具有一般图像表示功能的预训练主干网，并对它们进行微调以识别面部伪造线索。然而，这些主干网络缺乏特定领域的面部知识，并且不足以捕获复杂的面部特征，从而阻碍了有效的隐式伪造线索识别并限制了泛化。因此，有必要在预训练过程中重新审视 FFD 工作流程......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（s/ShiguangShan）",
     "status": "已索引出版/会议记录",
@@ -2755,7 +2757,7 @@
     "abstract_en": "Conditional human motion generation remains a fundamental challenge in computer vision and robotics. Despite significant progress, current methods are often constrained by fixed modality configurations and task-specific architectures, leaving cross-modal interactions and the scaling laws of multimodal-conditioned synthesis largely underexplored. A key bottleneck is the scarcity of large-scale modality-aligned motion data, limiting generalization across diverse control signals. In this work, we introduce OmniHuMo, a large-scale, high-quality dataset comprising over 5,000 hours of motion and 3.2 million sequences with precisely aligned multimodal annotations (e.g., text, speech, music, and trajectory). Leveraging OmniHuMo, we propose AnyMo, a unified multimodal framework combining a Residual FSQ-based motion tokenizer with a scalable masked modeling transformer, enabling high-quality motion synthesis under arbitrary modality combinations. Extensive experiments show that AnyMo achieves high-fidelity synthesis while offering flexible control over both spatial and stylistic attributes.",
     "abstract_zh": "有条件的人体运动生成仍然是计算机视觉和机器人技术中的一个基本挑战。尽管取得了重大进展，但当前的方法通常受到固定模态配置和特定于任务的架构的限制，使得跨模态相互作用和多模态条件合成的缩放规律在很大程度上尚未得到充分探索。一个关键瓶颈是大规模模态对齐运动数据的稀缺，限制了不同控制信号的泛化。在这项工作中，我们介绍了 OmniHuMo，这是一个大规模、高质量的数据集，包含超过 5,000 小时的运动和 320 万个序列，具有精确对齐的多模态注释（例如文本、语音、音乐和轨迹）。利用 OmniHuMo，我们提出 AnyMo，一个...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -3198,6 +3200,69 @@
     "primary_category": "视觉感知、语音信号与通用人工智能"
   },
   {
+    "title": "DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation",
+    "title_en": "DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation",
+    "title_zh": "DexUnity：迈向灵巧操控的跨实体统一世界模型",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": [
+      "Junbin Xie",
+      "Kaixi Zhou",
+      "Zhuo Li",
+      "Mingyue Zhou",
+      "Ruibing Hou",
+      "Hong Chang",
+      "Shiguang Shan"
+    ],
+    "doi": "10.48550/arxiv.2612.01411",
+    "dblp_key": "",
+    "paper_url": "https://arxiv.org/abs/2612.01411",
+    "pdf_url": "https://arxiv.org/pdf/2612.01411",
+    "source_url": "https://openalex.org/W7242167372",
+    "abstract_en": "Action-conditioned video world models predict future visual observations given candidate actions, offering a promising paradigm for robotic planning and learning. In dexterous manipulation, accurate prediction requires capturing fine-grained finger coordination, since subtle changes in hand kinematics can alter hand-object contacts and subsequent object motion. Collecting diverse demonstrations with dexterous robotic hands at scale remains costly. Egocentric human videos offer abundant examples of finger coordination and hand-object interactions, while robot demonstrations ground predictions in the kinematics and visual appearance of the target robot. To this end, we propose DexUnity, a framework that combines these complementary data sources for action-conditioned video prediction. Within DexUnity, UniDexLab systematically evaluates action representations and conditioning strategies, and UniDexWorld uses a shared geometric representation of human and robotic hand actions to predict future egocentric video frames conditioned on hand actions and camera trajectories. UniDexWorld consistently outperforms video prediction baselines across human and robot datasets. Experiments with Human-to-Dex demonstrate cross-embodiment transfer by synthesizing videos of dexterous robotic manipulation conditioned on hand actions extracted from human demonstrations. Code and model weights will be soon released.",
+    "abstract_zh": "动作条件视频世界模型在给定候选动作的情况下预测未来的视觉观察，为机器人规划和学习提供了一个有前景的范式。在灵巧操作中，准确的预测需要捕捉精细的手指协调，因为手部运动学的微小变化可能改变手-物体接触以及随后的物体运动。在大规模收集灵巧机器人手的多样化示范依然成本高昂。自我视角的人类视频提供了丰富的手指协调和手-物体交互示例，而机器人的示范则将预测与目标机器人运动学和视觉外观联系起来。为此，我们提出了 DexUnity，这是一个结合这些互补数据源的框架...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5050297728，2026-12-03更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "shiguang_shan_1e078518de6fb715",
+    "global_record_id": "1e078518de6fb715",
+    "scholar_id": "shiguang_shan",
+    "scholar_name": "山世光",
+    "scholar_ids": [
+      "shiguang_shan"
+    ],
+    "scholar_names": [
+      "山世光"
+    ],
+    "source_record_ids": [
+      "shiguang_shan_1e078518de6fb715"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "shiguang_shan": {
+        "category_id": "general_vision_ai",
+        "label": "视觉感知、语音信号与通用人工智能",
+        "scholar_name": "山世光",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "山世光：视觉感知、语音信号与通用人工智能"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "general_vision_ai",
+    "primary_category": "视觉感知、语音信号与通用人工智能"
+  },
+  {
     "title": "Distillation-SAM: Knowledge Distillation-Based Auto-Prompt Embedding Learning for Surgical Image Segmentation",
     "title_en": "Distillation-SAM: Knowledge Distillation-Based Auto-Prompt Embedding Learning for Surgical Image Segmentation",
     "title_zh": "Distillation-SAM：基于知识蒸馏的手术图像分割自动提示嵌入学习",
@@ -3605,7 +3670,7 @@
       "陈熙霖"
     ],
     "doi": "10.18653/2026.emnlp-main.737",
-    "dblp_key": "",
+    "dblp_key": "conf/emnlp/LiuYSC26",
     "paper_url": "https://doi.org/10.18653/2026.emnlp-main.737",
     "pdf_url": "https://aclanthology.org/2026.emnlp-main.737.pdf",
     "source_url": "https://openalex.org/W7224488728",
@@ -3948,7 +4013,7 @@
     "abstract_en": "The dense, temporal nature of video presents a profound challenge for automated analysis. Despite the use of powerful Vision-Language Models, prevailing methods for video understanding are limited by the inherent disconnect between reasoning and perception: they rely on static, pre-processed information and cannot actively seek raw evidence from video as their understanding evolves. To address this, we introduce LensWalk, a flexible agentic framework that empowers a Large Language Model reasoner to control its own visual observation actively. LensWalk establishes a tight reason-plan-observe loop where the agent dynamically specifies, at each step, the temporal scope and sampling density of the video it observes. Using a suite of versatile, Vision-Language Model based tools parameterized by these specifications, the agent can perform broad scans for cues, focus on specific segments for fact extraction, and stitch evidence from multiple moments for holistic verification. This design allows for progressive, on-demand evidence gathering that directly serves the agent's evolving chain of thought. Without requiring any model fine-tuning, LensWalk delivers substantial, plug-and-play performance gains on multiple model recipes, boosting their accuracy by over 5\\% on challenging long-video benchmarks like LVBench and Video-MME. Our analysis reveals that enabling an agent to control how it sees is key to unlocking more accurate, robust, and interpretable video reasoning.",
     "abstract_zh": "视频的密集性和时间性对自动化分析提出了严峻的挑战。尽管使用了强大的视觉语言模型，但流行的视频理解方法受到推理和感知之间固有的脱节的限制：它们依赖于静态的、预处理的信息，并且随着理解的发展，无法主动从视频中寻找原始证据。为了解决这个问题，我们引入了 LensWalk，这是一个灵活的智能体框架，使大型语言模型推理器能够主动控制自己的视觉观察。 LensWalk 建立了一个紧密的原因-计划-观察循环，其中智能体在每一步动态指定其观察的视频的时间范围和采样密度。使用一套多功能、...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 27,
+    "cited_by_count": 34,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -4145,7 +4210,7 @@
     "abstract_en": "The rapid integration of Large Vision-Language Models (LVLMs) into critical domains necessitates comprehensive moral evaluation to ensure their alignment with human values. While extensive research has addressed moral evaluation in LLMs, text-centric assessments cannot adequately capture the complex contextual nuances and ambiguities introduced by visual modalities. To bridge this gap, we introduce MM-MoralBench, a multimodal moral evaluation benchmark grounded in Moral Foundations Theory. We construct unique multimodal scenarios by combining synthesized visual contexts with character dialogues to simulate real-world dilemmas where visual and linguistic information interact dynamically. Our benchmark assesses models across six moral foundations through moral judgment, classification, and response tasks. Extensive evaluations of over 20 LVLMs reveal that models exhibit pronounced moral alignment bias, diverging significantly from human consensus. Furthermore, our analysis indicates that general scaling or structural improvements yield diminishing returns in moral alignment, and thinking paradigm may trigger overthinking-induced failures in moral contexts, highlighting the necessity for targeted moral alignment strategies. Our benchmark is publicly available.",
     "abstract_zh": "大型视觉-语言模型（LVLMs）快速融入关键领域，迫切需要进行全面的道德评估，以确保其符合人类价值观。尽管大量研究已经针对大语言模型（LLMs）进行了道德评估，但以文本为中心的评估无法充分捕捉视觉模态所引入的复杂语境细微差别和歧义。为弥补这一空白，我们提出了MM-MoralBench，这是一个基于道德基础理论的多模态道德评估基准。我们通过将合成的视觉情境与角色对话结合，构建独特的多模态场景，以模拟视觉和语言信息动态交互的真实世界困境。我们的基准在六大道德基础上评估模型...",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 15,
+    "cited_by_count": 18,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -4207,10 +4272,10 @@
     "paper_url": "https://doi.org/10.1109/tifs.2026.3723144",
     "pdf_url": "https://arxiv.org/pdf/2412.19496",
     "source_url": "https://openalex.org/W7133589250",
-    "abstract_en": "Large Vision-Language Models (LVLMs) exhibit impressive potential across various tasks but also face significant privacy risks, limiting their practical applications. Current researches on privacy assessment for LVLMs is limited in scope, with gaps in both assessment dimensions and privacy categories. To bridge this gap, we propose Multi-PA, a comprehensive benchmark for evaluating the privacy preservation capabilities of LVLMs in terms of privacy awareness and leakage. Privacy awareness measures the model's ability to recognize the privacy sensitivity of input data, while privacy leakage assesses the risk of the model unintentionally disclosing privacy information in its output. We design a range of sub-tasks to thoroughly evaluate the model's privacy protection offered by LVLMs. Multi-PA covers 26 categories of personal privacy, 15 categories of trade secrets, and 18 categories of state secrets, totaling 31,962 samples. Based on Multi-PA, we evaluate the privacy preservation capabilities of 21 open-source and 2 closed-source LVLMs. Our results reveal that current LVLMs generally pose a high risk of facilitating privacy breaches, with vulnerabilities varying across personal privacy, trade secret, and state secret.",
+    "abstract_en": "Large Vision-Language Models (LVLMs) exhibit impressive potential across various tasks but also face significant privacy risks, limiting their practical applications. Current researches on privacy assessment for LVLMs are limited in scope, with gaps in both assessment dimensions and privacy categories. To bridge this gap, we propose Multi-PA, a comprehensive benchmark for evaluating the privacy preservation capabilities of LVLMs in terms of privacy awareness and leakage. Privacy awareness measures the model’s ability to recognize the privacy sensitivity of input data, while privacy leakage assesses the risk of the model unintentionally disclosing privacy information in its output. We design a range of sub-tasks to thoroughly evaluate the model’s privacy protection offered by LVLMs. Multi-PA covers 26 categories of personal privacy, 15 categories of trade secrets, and 18 categories of state secrets, totaling 31,962 samples. Based on Multi-PA, we evaluate the privacy preservation capabilities of 25 open-source and 2 closed-source LVLMs. Our results reveal that current LVLMs generally pose a high risk of privacy breaches, with vulnerabilities varying across personal privacy, trade secret, and state secret. We release our code and data at: https://github.com/Xiangkui-Cao/Multi-P2A.",
     "abstract_zh": "大型视觉语言模型（LVLM）在各种任务中展现出令人印象深刻的潜力，但也面临着巨大的隐私风险，限制了它们的实际应用。目前LVLM隐私评估的研究范围有限，在评估维度和隐私类别上都存在差距。为了弥补这一差距，我们提出了 Multi-PA，这是一个综合基准，用于评估 LVLM 在隐私意识和泄露方面的隐私保护能力。隐私意识衡量模型识别输入数据的隐私敏感性的能力，而隐私泄漏评估模型无意中在其输出中泄露隐私信息的风险。我们设计了一系列子任务来彻底评估模型......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 18,
+    "cited_by_count": 19,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -4230,9 +4295,15 @@
     "source_record_ids": [
       "shiguang_shan_73ebceb891a8c114"
     ],
-    "resource_ids": [],
-    "code_urls": [],
-    "data_urls": [],
+    "resource_ids": [
+      "res_gh_1b0a38d05302"
+    ],
+    "code_urls": [
+      "https://github.com/Xiangkui-Cao/Multi-P2A"
+    ],
+    "data_urls": [
+      "https://github.com/Xiangkui-Cao/Multi-P2A"
+    ],
     "model_urls": [],
     "scholar_categories": {
       "shiguang_shan": {
@@ -4249,7 +4320,7 @@
     "primary_categories_by_scholar": [
       "山世光：视觉感知、语音信号与通用人工智能"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_vision_ai",
     "primary_category": "视觉感知、语音信号与通用人工智能"
@@ -4716,6 +4787,71 @@
     "primary_category": "视觉感知、语音信号与通用人工智能"
   },
   {
+    "title": "SpeedWAM: Motion-Aware Adaptive Speed Control for Robot Manipulation",
+    "title_en": "SpeedWAM: Motion-Aware Adaptive Speed Control for Robot Manipulation",
+    "title_zh": "SpeedWAM：用于机器人操控的运动感知自适应速度控制",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": [
+      "Zihan Guan",
+      "Chaojun Ni",
+      "Zhekai Wang",
+      "Xinyu Zhou",
+      "Xiaofeng Wang",
+      "Zhenliang He",
+      "Shiji Zhou",
+      "Zheng Zhu",
+      "Shiguang Shan"
+    ],
+    "doi": "10.48550/arxiv.2612.02078",
+    "dblp_key": "",
+    "paper_url": "https://arxiv.org/abs/2612.02078",
+    "pdf_url": "https://arxiv.org/pdf/2612.02078",
+    "source_url": "https://openalex.org/W7242312413",
+    "abstract_en": "World-action models (WAMs) jointly learn robot actions and visual dynamics for manipulation. When trained through imitation, these models can learn to complete tasks successfully but still inherit the slow pace of demonstrations, prolonging task-completion time. Humans adapt their pace to the current task state, combining rapid movements with slower, precise adjustments to complete tasks quickly and successfully. Inspired by this ability, we aim to enable robots to adjust their execution speed during a task. We present SpeedWAM, a framework for reducing task-completion time while maintaining high success rates through motion-aware adaptive speed control. We jointly train a speed-conditioned world-action model on action and video targets sampled from the same demonstrations at different time intervals. During execution, we first generate action chunks under different speed conditions, then compare their proposed motions using task context, including current robot state and execution history, to select one for execution. On RoboTwin, SpeedWAM achieves an average $1.77\\times$ speedup in total task-completion time compared with unaccelerated execution of the same model. Compared with using the highest speed condition throughout the task, adaptive control improves success rate by 6.38 percentage points. On real robots, adaptive control achieves an average $1.67\\times$ speedup over unaccelerated execution and improves average success rate by 21.67 percentage points compared with using the highest speed condition throughout the task.",
+    "abstract_zh": "世界行动模型（WAMs）结合学习机器人动作和可视化动态进行操作。通过模仿训练，这些模型可以学习成功完成任务，但仍继承演示时的慢节奏，延长任务完成时间。人类根据当前任务状态调整节奏，结合快速动作与更慢、更精准的调整，以快速且成功完成任务。受这一能力启发，我们旨在使机器人在任务中能够调整执行速度。我们介绍 SpeedWAM，这是一个通过运动感知自适应速度控制，在保持高成功率的同时缩短任务完成时间的框架。我们共同训练一个针对动作和视频目标sam进行速度条件化的世界行动模型。",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5050297728，2026-12-03更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "shiguang_shan_12cf39efccbeb075",
+    "global_record_id": "12cf39efccbeb075",
+    "scholar_id": "shiguang_shan",
+    "scholar_name": "山世光",
+    "scholar_ids": [
+      "shiguang_shan"
+    ],
+    "scholar_names": [
+      "山世光"
+    ],
+    "source_record_ids": [
+      "shiguang_shan_12cf39efccbeb075"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "shiguang_shan": {
+        "category_id": "general_vision_ai",
+        "label": "视觉感知、语音信号与通用人工智能",
+        "scholar_name": "山世光",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "山世光：视觉感知、语音信号与通用人工智能"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "general_vision_ai",
+    "primary_category": "视觉感知、语音信号与通用人工智能"
+  },
+  {
     "title": "SPIN: Image Immunization Against Diffusion Editing via Single-Step Projection in Stochastic Neighborhoods",
     "title_en": "SPIN: Image Immunization Against Diffusion Editing via Single-Step Projection in Stochastic Neighborhoods",
     "title_zh": "SPIN：通过随机邻域中的单步投影对扩散编辑进行图像免疫",
@@ -4851,12 +4987,12 @@
     ],
     "doi": "",
     "dblp_key": "conf/cvpr/ZhaoHKSC26",
-    "paper_url": "",
-    "pdf_url": "",
+    "paper_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_UniPercept_A_Unified_Diffusion_Model_for_Generalizable_Visual_Perception_CVPR_2026_paper.html",
+    "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_UniPercept_A_Unified_Diffusion_Model_for_Generalizable_Visual_Perception_CVPR_2026_paper.pdf",
     "source_url": "https://dblp.org/rec/conf/cvpr/ZhaoHKSC26",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Diffusion models have shown impressive performance in generative tasks, demonstrating their ability to capture detailed structural and semantic information. Recently, these capabilities have been extended to visual understanding, with studies employing diffusion models as the backbone for various perception tasks. However, existing diffusion-based perception models are generally restricted to a single task or a fixed set of predefined tasks, lacking an efficient mechanism to generalize to novel tasks. To overcome this limitation, we propose a unified DiT-based perception framework called UniPercept, which introduces a novel foundation-adapter paradigm for general visual perception. In this framework, a shared diffusion-based foundation model is trained to capture common and generalizable visual knowledge across diverse perception tasks, with task-specific adapters integrated for each individual task. Leveraging its superior generalization ability, the foundation model can be efficiently adapted to novel domains through lightweight adapters, requiring as few as **1,000** training samples and less than **1%** of trainable parameters. Furthermore, UniPercept demonstrates strong performance across various perception tasks, outperforming state-of-the-art generalist models in most cases and achieving accuracy comparable to specialist models. Project page: https://VIPL-GENUN.github.io/Project-UniPercept.",
+    "abstract_zh": "扩散模型在生成任务中表现出令人印象深刻的性能，展示了其捕捉详细结构和语义信息的能力。最近，这些能力已被扩展至视觉理解领域，有研究将扩散模型作为各种感知任务的骨干。然而，现有基于扩散的感知模型通常仅限于单一任务或固定的一组预定义任务，缺乏将能力泛化到新任务的高效机制。为克服这一限制，我们提出了一个基于DiT的统一感知框架称为UniPercept，该框架引入了一种用于通用视觉感知的新型基础-适配器范式。在该框架中，共享的基于扩散的基础模式...",
+    "abstract_source": "openalex_verified",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（s/ShiguangShan）",
@@ -4918,7 +5054,7 @@
     "abstract_en": "Adversarial attacks have evolved from simply disrupting predictions on conventional task-specific models to the more complex goal of manipulating image semantics on Large Vision-Language Models (LVLMs). However, existing methods struggle with controllability and fail to precisely manipulate the semantics of specific concepts in the image. We attribute this limitation to semantic entanglement in the patch-token representations on which adversarial attacks typically operate: global context aggregated by self-attention in the vision encoder dominates individual patch features, making them unreliable handles for precise local semantic manipulation. Our systematic investigation reveals a key insight: value features (V) computed within the transformer attention block serve as much more precise handles for manipulation. We show that V suppresses global-context channels, allowing it to retain high-entropy, disentangled local semantic information. Building on this discovery, we propose V-Attack, a novel method designed for precise local semantic attacks. V-Attack targets the value features and introduces two core components: (1) a Self-Value Enhancement module to refine V's intrinsic semantic richness, and (2) a Text-Guided Value Manipulation module that leverages text prompts to locate source concept and optimize it toward a target concept. By bypassing the entangled patch features, V-Attack achieves highly effective semantic control. Extensive experiments across diverse LVLMs, including LLaVA, InternVL, DeepseekVL and GPT-4o, show that V-Attack improves the attack success rate by an average of 36% over state-of-the-art methods, exposing critical vulnerabilities in modern visual-language understanding. Our code and data are available https://github.com/Summu77/V-Attack.",
     "abstract_zh": "对抗性攻击已经从简单地破坏传统任务特定模型的预测发展到操纵大视觉语言模型（LVLM）上的图像语义的更复杂的目标。然而，现有的方法在可控性方面存在困难，并且无法精确操纵图像中特定概念的语义。我们将这种限制归因于对抗性攻击通常在其上运行的补丁令牌表示中的语义纠缠：视觉编码器中的自注意力聚合的全局上下文主导着各个补丁特征，使它们无法可靠地处理精确的本地语义操作。我们的系统调查揭示了一个关键的见解：在传输过程中计算的价值特征 (V)...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 15,
+    "cited_by_count": 16,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -5116,7 +5252,7 @@
     "abstract_en": "The emergence of Large Vision-Language Models (LVLMs) marks significant strides towards achieving general artificial intelligence. However, these advancements are accompanied by concerns about biased outputs, a challenge that has yet to be thoroughly explored. Existing benchmarks are not sufficiently comprehensive in evaluating biases due to their limited data scale, single questioning format and narrow sources of bias. To address this problem, we introduce VLBiasBench, a comprehensive benchmark designed to evaluate biases in LVLMs. VLBiasBench features a dataset that covers nine distinct categories of social biases, including age, disability status, gender, nationality, physical appearance, race, religion, profession, social economic status, as well as two intersectional bias categories: race × gender and race × social economic status. To build a large-scale dataset, we use Stable Diffusion XL model to generate 46,848 high-quality images, which are combined with various questions to create 128,342 samples. These questions are divided into open-ended and close-ended types, ensuring thorough consideration of bias sources and a comprehensive evaluation of LVLM biases from multiple perspectives. We conduct extensive evaluations on 15 open-source models as well as two advanced closed-source models, yielding new insights into the biases present in these models.",
     "abstract_zh": "大视觉语言模型（LVLM）的出现标志着实现通用人工智能的重大进步。然而，这些进步伴随着对产出偏差的担忧，这是一个尚未得到彻底探讨的挑战。由于数据规模有限、提问形式单一、偏差来源狭窄，现有基准在评估偏差方面不够全面。为了解决这个问题，我们引入了 VLBiasBench，这是一个旨在评估 LVLM 偏差的综合基准。 VLBiasBench 的数据集涵盖九种不同类别的社会偏见，包括年龄、残疾状况、性别、国籍、外貌、种族、宗教、职业、社会经济地位……",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 58,
+    "cited_by_count": 62,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -5177,10 +5313,10 @@
     "paper_url": "https://doi.org/10.1109/ICCV51701.2025.00296",
     "pdf_url": "",
     "source_url": "https://dblp.org/rec/conf/iccv/YuanYSC25",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "cited_by_count": 7,
+    "abstract_en": "Is visual information alone sufficient for visual speech recognition (VSR) in challenging real-world scenarios? Humans do not rely solely on visual information for lipreading but also incorporate additional cues, such as speech-related context and prior knowledge about the task. However, existing methods have largely overlooked such external information in automatic VSR systems. To systematically explore the role of such information for VSR, we introduce the concept of Peripheral Information. We categorize it into three types based on the relevance to the spoken content: (1) Contextual Guidance (e.g., topic or description of speech), (2) Task Expertise (e.g., human prior experience in lip-reading), and (3) Linguistic Perturbation (irrelevant signals processed alongside meaningful information). Considering the disparity that peripheral information provides additional clues with varying significance while visual input serves as the most direct source for VSR, we propose a framework that introduces a hierarchical processing strategy to handle different modalities. With visualspecific adaptation and a dynamic routing mechanism for multi-modal information, our approach reduces the impact of modality conflicts effectively and enables selective utilization of peripheral information with varying relevance. Leveraging readily available peripheral information, our model achieves a WER of 22.03% on LRS3. Further experiments on AVSpeech demonstrate its generalization in realworld scenarios.",
+    "abstract_zh": "仅凭视觉信息能否在具有挑战性的真实场景中实现视觉语音识别（VSR）？人类在读唇时并不仅依赖视觉信息，还会结合其他线索，如与语音相关的上下文以及对任务的先验知识。然而，现有方法在自动VSR系统中在很大程度上忽略了这些外部信息。为了系统地探索这些信息在VSR中的作用，我们提出了“外围信息”的概念。我们根据其与所说内容的相关性将其分为三类：（1）上下文指导（例如，语音的主题或描述），（2）任务专长（例如，人类在读唇方面的先验经验），以及（3）语言扰动（无关的...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 8,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（s/ShiguangShan）",
     "status": "已索引出版/会议记录",
@@ -5375,14 +5511,16 @@
     ],
     "doi": "",
     "dblp_key": "conf/repss/YangZYLGDSZHL25",
-    "paper_url": "",
-    "pdf_url": "",
+    "paper_url": "https://ceur-ws.org/Vol-4095/paper1.pdf",
+    "pdf_url": "https://ceur-ws.org/Vol-4095/paper1.pdf",
     "source_url": "https://dblp.org/rec/conf/repss/YangZYLGDSZHL25",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Remote photoplethysmography (rPPG) is a non-contact technique for estimating physiological signals-such as heart rate-from subtle color changes in facial videos. While recent advances in rPPG have predominantly relied on RGB videos, these signals are highly susceptible to variations in environmental lighting and individual skin tones, which limits their robustness in real-world scenarios. In contrast, near-infrared (NIR) videos are less affected by illumination changes and dark skin-tones. So, to improve the accuracy and reliability of rPPG measurements, the 4th RePSS challenge is held to promote the novel multimodal fusion strategies which combines the RGB and NIR videos for heart rate (HR) prediction. It is held in conjunction with the International Joint Conference on Artificial Intelligence (IJCAI 2025). This paper provides an overview of the challenge, showing details about the track setting, the data and protocols, the proposed approaches, and the results and discussions. The top-performing solutions are analyzed to provide valuable insights and guide future research directions in the field.",
+    "abstract_zh": "远程光电容积描记术（rPPG）是一种非接触式技术，通过面部视频中的细微颜色变化来估算生理信号，例如心率。尽管近期在rPPG方面的进展主要依赖于RGB视频，但这些信号对环境光照和个人肤色的变化非常敏感，这限制了它们在实际场景中的鲁棒性。相比之下，近红外（NIR）视频受光照变化和深色肤色影响较小。因此，为了提高rPPG测量的准确性和可靠性，第四届RePSS挑战赛举办，旨在推广结合RGB和NIR视频的创新多模态融合策略，用于心率（HR）预测。该挑战赛与In...共同举办。",
+    "abstract_source": "openalex_verified",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "多模态与大语言模型"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（s/ShiguangShan）",
     "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
@@ -6222,7 +6360,7 @@
     "abstract_en": "Face Forgery Video Detection (FFVD) is a critical yet challenging task in determining whether a digital facial video is authentic or forged. Existing FFVD methods typically focus on isolated spatial or coarsely fused spatiotemporal information, failing to leverage temporal forgery cues thus resulting in unsatisfactory performance. We strive to unravel these cues across three progressive levels: momentary anomaly, gradual inconsistency, and cumulative distortion. Accordingly, we design a consecutive correlate module to capture momentary anomaly cues by correlating interactions among consecutive frames. Then, we devise a future guide module to unravel inconsistency cues by iteratively aggregating historical anomaly cues and gradually propagating them into future frames. Finally, we introduce a historical review module that unravels distortion cues via momentum accumulation from future to historical frames. These three modules form our Temporal Forgery Cue Unraveling (TFCU) framework, sequentially highlighting spatial discriminative features by unraveling temporal forgery cues bidirectionally between historical and future frames. Extensive experiments and ablation studies demonstrate the effectiveness of our TFCU method, achieving state-of-the-art performance across diverse unseen datasets and manipulation methods. Code is available at https://github.com/zhenglab/TFCU.",
     "abstract_zh": "人脸伪造视频检测（FFVD）是确定数字面部视频是真实还是伪造的一项关键但具有挑战性的任务。现有的 FFVD 方法通常关注孤立的空间或粗略融合的时空信息，未能利用时间伪造线索，从而导致性能不理想。我们努力在三个渐进的层面上揭示这些线索：暂时的异常、逐渐的不一致和累积的扭曲。因此，我们设计了一个连续关联模块，通过关联连续帧之间的交互来捕获瞬时异常线索。然后，我们设计了一个未来的指南模块，通过迭代聚合历史异常线索并逐渐传播来解决不一致线索……",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 25,
+    "cited_by_count": 26,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（s/ShiguangShan）",
     "status": "已索引出版/会议记录",
@@ -6490,7 +6628,7 @@
     "abstract_en": "This paper presents a novel approach that enables autoregressive video generation with high efficiency. We propose to reformulate the video generation problem as a non-quantized autoregressive modeling of temporal frame-by-frame prediction and spatial set-by-set prediction. Unlike raster-scan prediction in prior autoregressive models or joint distribution modeling of fixed-length tokens in diffusion models, our approach maintains the causal property of GPT-style models for flexible in-context capabilities, while leveraging bidirectional modeling within individual frames for efficiency. With the proposed approach, we train a novel video autoregressive model without vector quantization, termed NOVA. Our results demonstrate that NOVA surpasses prior autoregressive video models in data efficiency, inference speed, visual fidelity, and video fluency, even with a much smaller model capacity, i.e., 0.6B parameters. NOVA also outperforms state-of-the-art image diffusion models in text-to-image generation tasks, with a significantly lower training cost. Additionally, NOVA generalizes well across extended video durations and enables diverse zero-shot applications in one unified model. Code and models are publicly available at https://github.com/baaivision/NOVA.",
     "abstract_zh": "本文提出了一种能够高效生成自回归视频的新颖方法。我们建议将视频生成问题重新表述为时间逐帧预测和空间逐集预测的非量化自回归模型。与先前自回归模型中的光栅扫描预测或扩散模型中固定长度标记的联合分布建模不同，我们的方法保留了 GPT 样式模型的因果属性，以实现灵活的上下文功能，同时利用各个帧内的双向建模来提高效率。通过所提出的方法，我们训练了一种无需矢量量化的新型视频自回归模型，称为 NOVA。我们的结果表明 NOVA 超越...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 228,
+    "cited_by_count": 233,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（s/ShiguangShan）",
     "status": "已索引出版/会议记录",
@@ -6998,7 +7136,7 @@
     "abstract_en": "Contrastive Language-Image Pre-training (CLIP) models exhibit impressive zero-shot performance across various downstream cross-modal tasks by simply computing the dot product between image and text features. CLIP is pre-trained on large-scale image-text pairs using the InfoNCE loss, which maximizes the cosine similarity of positive image-text pairs while minimizing the similarity of negative pairs. However, an objective mismatch exists between the downstream usage and the pre-training phase, as the inference phase fails to exploit information from negative samples. Intuitively, since the CLIP model has been optimized based on the InfoNCE loss, the downstream usage should also be in alignment. In this paper, we start from analyzing the InfoNCE loss and derive its upper bound. Our derivation reveals that the dot-product operation serves a zero-order approximation of this upper bound, while a centralization operation represents a first-order approximation. To address the objective mismatch problem, we propose a novel method, Inference Calibration (IC), which leverages the first-order and second-order moments of data distribution to calibrate features for zero-shot and few-shot scenarios. Experiments on various cross-modal tasks demonstrate the effectiveness of IC in both zero-shot and few-shot scenarios over dot-product operation and other comparative methods. • The downstream usage of CLIP model mismatches its pre-training objective. • Previous popular inference methods are the approximation of pre-training objective. • Proposed method mitigate objective mismatch problem under both zero-shot and few-shot settings.",
     "abstract_zh": "对比语言图像预训练（CLIP）模型通过简单地计算图像和文本特征之间的点积，在各种下游跨模态任务中表现出令人印象深刻的零样本性能。 CLIP 使用 InfoNCE 损失对大规模图像文本对进行预训练，最大化正图像文本对的余弦相似度，同时最小化负图像文本对的相似度。然而，下游使用和预训练阶段之间存在客观不匹配，因为推理阶段无法利用负样本中的信息。直观上，由于CLIP模型已经根据InfoNCE损失进行了优化，因此下游使用也应该保持一致。在本文中，我们从分析InfoN...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 4,
+    "cited_by_count": 5,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -7123,7 +7261,7 @@
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -7247,7 +7385,7 @@
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 7,
+    "cited_by_count": 9,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -7446,10 +7584,10 @@
     "paper_url": "https://doi.org/10.1109/ICCV51701.2025.00843",
     "pdf_url": "",
     "source_url": "https://dblp.org/rec/conf/iccv/QiuKZS25",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "cited_by_count": 17,
+    "abstract_en": "Multimodal Large Language Models (MLLMs) have made significant strides in visual and language tasks. However, despite their impressive performance on standard datasets, these models encounter considerable robustness challenges when processing corrupted images, raising concerns about their reliability in safety-critical applications. To address this issue, we introduce the MLLM-IC benchmark, specifically designed to assess the performance of MLLMs under image corruption scenarios. MLLM-IC offers a more comprehensive evaluation of corruption robustness, enabling a multi-dimensional assessment of various MLLM capabilities across a broad range of corruption types. It includes 40 distinct corruption types and 34 low-level multimodal capabilities, each organized into a three-level hierarchical structure. Notably, it is the first corruption robustness benchmark designed to facilitate the evaluation of fine-grained MLLM capabilities. We further evaluate several prominent MLLMs and derive valuable insights into their characteristics. We believe the MLLM-IC benchmark will provide crucial insights into the robustness of MLLMs in handling corrupted images and contribute to the development of more resilient MLLMs. Dataset and evaluation code are available at https://github.com/EdyQiu/MLIM-IC/",
+    "abstract_zh": "多模态大型语言模型（MLLMs）在视觉和语言任务中取得了显著进展。然而，尽管它们在标准数据集上表现出色，这些模型在处理损坏图像时仍面临相当大的鲁棒性挑战，这对其在安全关键应用中的可靠性带来了担忧。为了解决这一问题，我们引入了MLLM-IC基准，专门用于评估MLLM在图像损坏场景下的性能。MLLM-IC提供了对损坏鲁棒性的更全面评估，使得能够在各种损坏类型下对不同的MLLM能力进行多维度的评估。它包括40种不同的损坏类型和34种低级别多模态能力…",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 18,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -7469,8 +7607,12 @@
     "source_record_ids": [
       "shiguang_shan_585a4f4f84e89fa5"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_91f40de90fb5"
+    ],
+    "code_urls": [
+      "https://github.com/EdyQiu/MLIM-IC"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -7488,7 +7630,7 @@
     "primary_categories_by_scholar": [
       "山世光：视觉感知、语音信号与通用人工智能"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_vision_ai",
     "primary_category": "视觉感知、语音信号与通用人工智能"
@@ -7579,7 +7721,7 @@
     "abstract_en": "Out-of-distribution (OOD) detection is critical for ensuring the reliability of deep learning models in open-world applications. While post-hoc methods are favored for their efficiency and ease of deployment, existing approaches often underexploit the rich information embedded in the model's logits space. In this paper, we propose LogitGap, a novel post-hoc OOD detection method that explicitly exploits the relationship between the maximum logit and the remaining logits to enhance the separability between in-distribution (ID) and OOD samples. To further improve its effectiveness, we refine LogitGap by focusing on a more compact and informative subset of the logit space. Specifically, we introduce a training-free strategy that automatically identifies the most informative logits for scoring. We provide both theoretical analysis and empirical evidence to validate the effectiveness of our approach. Extensive experiments on both vision-language and vision-only models demonstrate that LogitGap consistently achieves state-of-the-art performance across diverse OOD detection scenarios and benchmarks. Code is available at https://github.com/GIT-LJc/LogitGap.",
     "abstract_zh": "分布外 (OOD) 检测对于确保开放世界应用中深度学习模型的可靠性至关重要。虽然事后方法因其效率和易于部署而受到青睐，但现有方法往往没有充分利用模型 Logits 空间中嵌入的丰富信息。在本文中，我们提出了 LogitGap，一种新颖的事后 OOD 检测方法，它显式地利用最大 logit 和剩余 logit 之间的关系来增强分布内 (ID) 和 OOD 样本之间的可分离性。为了进一步提高其有效性，我们通过关注 Logit 空间的更紧凑和信息丰富的子集来改进 LogitGap。具体来说，我们引入了一种免训练策略，可以自动...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 14,
+    "cited_by_count": 15,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -7655,7 +7797,7 @@
     "abstract_en": "Atypical facial expressions during interaction are among the early symptoms of autism spectrum disorder (ASD) and are included in standard diagnostic assessments. However, current methods rely on subjective human judgments, introducing bias and limiting objectivity. This paper proposes an automated framework for objective and quantitative assessment of autistic children's facial expressions during social play. Initially, we utilize four synchronized cameras to record interactions between ASD children and teachers during structured activities dominated by the teacher. To address challenges posed by head movements and occluded faces, we introduce a multi-view facial expression recognition strategy. Its effectiveness is demonstrated by experiments in real-world applications. To quantify the patterns of affect status and the dynamic complexity of facial expressions, we use the temporally accumulated distribution of the basic facial expressions and the multi-dimensional multiscale entropy of the facial expression sequence. Analysis of these features revealed significant differences between ASD and TD groups. Experimental results, derived from our quantified features, confirm conclusions drawn from previous research and experiential observations. With these facial expression features, ASD and typically developing (TD) children are accurately classified (accuracy 92.1%, precision 94.4%, 89.5% sensitivity, 94.7% specificity) in empirical experiments, suggesting the potential of our framework for improved ASD assessment.",
     "abstract_zh": "互动过程中的非典型面部表情是自闭症谱系障碍 (ASD) 的早期症状之一，并包含在标准诊断评估中。然而，当前的方法依赖于人类的主观判断，引入了偏见并限制了客观性。本文提出了一个自动化框架，用于客观和定量评估自闭症儿童在社交游戏中的面部表情。最初，我们使用四个同步摄像机来记录自闭症儿童和老师在老师主导的结构化活动中的互动。为了解决头部运动和遮挡面部带来的挑战，我们引入了多视图面部表情识别策略。其有效性已通过实验证明...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "topics": [
       "情感理解",
       "医学影像与脑疾病诊断"
@@ -7718,9 +7860,9 @@
     "paper_url": "https://doi.org/10.1109/ICCV51701.2025.01988",
     "pdf_url": "",
     "source_url": "https://dblp.org/rec/conf/iccv/WangYSC25",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Audio-Visual Speech Enhancement (AVSE) leverages both audio and visual information to improve speech quality. Despite noisy real-world conditions, humans are generally able to perceive and interpret corrupted speech segments as clear. Researches in cognitive science have shown how the brain merges auditory and visual inputs to achieve this, which mainly manifests in four insights: (1) Humans utilize high-level semantic context to reconstruct corrupted speech signals, highlighting the importance of semantics. (2) Visual cues are shown to strongly correlate with semantic information, enabling visual cues to facilitate semantic context modeling. (3) Visual appearance and vocal information jointly benefit identification, implying that visual cues strengthen low-level signal context modeling. (4) High-level semantic knowledge and low-level auditory processing operate concurrently, allowing the semantics to guide signal-level context modeling. Motivated by these insights, we propose CogCM, a cognition-inspired hierarchical contextual modeling framework. The CogCM framework includes three core modules: (1) A semantic context modeling module (SeCM) to capture high-level semantic context from both audio and visual modalities; (2) A signal context modeling module (SiCM) to model fine-grained temporal-spectral structures under multi-modal semantic context guidance; (3) A semantic-to-signal guidance module (SSGM) to leverage semantic context in guiding signal context modeling across both temporal and frequency dimensions. Extensive experiments on 7 benchmarks demonstrate CogCM's superiority, especially achieving 63.6% SDR and 58.1% PESQ improvements at$-15 d B S N R$- outperforming state-of-the-art methods across all metrics.",
+    "abstract_zh": "视听语音增强（AVSE）利用音频和视觉信息来提升语音质量。尽管现实环境噪声较大，人类通常仍能感知并解读被扭曲的语音片段为清晰的声音。认知科学研究表明，大脑如何将听觉和视觉输入融合以实现这一目标，这主要体现在四个洞见上：（1）人类利用高层次语义语境来重建被扭曲的语音信号，凸显语义的重要性。（2）视觉线索与语义信息高度相关，使视觉线索能够促进语义语境建模。（3）视觉外观和语音信息共同有利于识别，这意味着视觉语义......",
+    "abstract_source": "openalex_verified",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（s/ShiguangShan）",
@@ -7781,7 +7923,7 @@
     "abstract_en": "Recently, large-scale diffusion models have made impressive progress in text-to-image (T2I) generation. To further equip these T2I models with fine-grained spatial control, approaches like ControlNet introduce an extra network that learns to follow a condition image. However, for every single condition type, ControlNet requires independent training on millions of data pairs with hundreds of GPU hours, which is quite expensive and makes it challenging for ordinary users to explore and develop new types of conditions. To address this problem, we propose the CtrLoRA framework, which trains a Base ControlNet to learn the common knowledge of image-to-image generation from multiple base conditions, along with condition-specific LoRAs to capture distinct characteristics of each condition. Utilizing our pretrained Base ControlNet, users can easily adapt it to new conditions, requiring as few as 1,000 data pairs and less than one hour of single-GPU training to obtain satisfactory results in most scenarios. Moreover, our CtrLoRA reduces the learnable parameters by 90% compared to ControlNet, significantly lowering the threshold to distribute and deploy the model weights. Extensive experiments on various types of conditions demonstrate the efficiency and effectiveness of our method. Codes and model weights will be released at https://github.com/xyfJASON/ctrlora.",
     "abstract_zh": "最近，大规模扩散模型在文本到图像（T2I）生成方面取得了令人瞩目的进展。为了进一步为这些 T2I 模型配备细粒度的空间控制，ControlNet 等方法引入了一个额外的网络来学习遵循条件图像。然而，对于每种单一条件类型，ControlNet 都需要使用数百个 GPU 小时对数百万个数据对进行独立训练，这是相当昂贵的，并且使得普通用户探索和开发新类型的条件具有挑战性。为了解决这个问题，我们提出了 CtrLoRA 框架，该框架训练 Base ControlNet 以从多个基本条件学习图像到图像生成的常识，以及特定于条件的 LoRA 以捕获数据...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 32,
+    "cited_by_count": 33,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（s/ShiguangShan）",
     "status": "已索引出版/会议记录",
@@ -7919,7 +8061,7 @@
     "abstract_en": "The progress on generative models has led to significant advances on text-to-video (T2V) generation, yet the motion controllability of generated videos remains limited. Existing motion transfer methods explored the motion representations of reference videos to guide generation. Nevertheless, these methods typically rely on sample-specific optimization strategy, resulting in high computational burdens. In this paper, we propose EfficientMT, a novel and efficient end-to-end framework for video motion transfer. By leveraging a small set of synthetic paired motion transfer samples, EfficientMT effectively adapts a pretrained T2V model into a general motion transfer framework that can accurately capture and reproduce diverse motion patterns. Specifically, we repurpose the backbone of the T2V model to extract temporal information from reference videos, and further propose a scaler module to distill motion-related information. Subsequently, we introduce a temporal integration mechanism that seamlessly incorporates reference motion features into the video generation process. After training on our self-collected synthetic paired samples, EfficientMT enables general video motion transfer without requiring test-time optimization. Extensive experiments demonstrate that our EfficientMT outperforms existing methods in efficiency while maintaining flexible motion controllability. Our code will be available https://github.com/PrototypeNx/EfficientMT.",
     "abstract_zh": "生成模型的进步带来了文本到视频（T2V）生成的显着进步，但生成视频的运动可控性仍然有限。现有的运动传输方法探索了参考视频的运动表示以指导生成。然而，这些方法通常依赖于特定于样本的优化策略，导致较高的计算负担。在本文中，我们提出了 EfficientMT，一种新颖且高效的视频运动传输端到端框架。通过利用一小组合成的配对运动传输样本，EfficientMT 有效地将预训练的 T2V 模型调整为通用运动传输框架，该框架可以准确捕获和重现不同的运动模式。特...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（s/ShiguangShan）",
     "status": "已索引出版/会议记录",
@@ -8236,7 +8378,7 @@
     "abstract_en": "Understanding how genes influence phenotype across species is a fundamental challenge in genetic engineering, which will facilitate advances in various fields such as crop breeding, conservation biology, and personalized medicine. However, current phenotype prediction models are limited to individual species and expensive phenotype labeling process, making the genotype-to-phenotype prediction a highly domain-dependent and data-scarce problem. To this end, we suggest taking images as morphological proxies, facilitating cross-species generalization through large-scale multimodal pretraining. We propose the first genotype-to-phenotype diffusion model (G2PDiffusion) that generates morphological images from DNA considering two critical evolutionary signals, i.e., multiple sequence alignments (MSA) and environmental contexts. The model contains three novel components: 1) a MSA retrieval engine that identifies conserved and co-evolutionary patterns; 2) an environment-aware MSA conditional encoder that effectively models complex genotype-environment interactions; and 3) an adaptive phenomic alignment module to improve genotype-phenotype consistency. Extensive experiments show that integrating evolutionary signals with environmental context enriches the model's understanding of phenotype variability across species, thereby offering a valuable and promising exploration into advanced AI-assisted genomic analysis.",
     "abstract_zh": "了解基因如何影响跨物种的表型是基因工程的一个基本挑战，这将促进作物育种、保护生物学和个性化医疗等各个领域的进步。然而，当前的表型预测模型仅限于单个物种和昂贵的表型标记过程，使得基因型到表型的预测成为一个高度依赖领域且数据稀缺的问题。为此，我们建议将图像作为形态学代理，通过大规模多模态预训练促进跨物种泛化。我们提出了第一个基因型到表型扩散模型 (G2PDiffusion)，该模型考虑到两个关键的进化，从 DNA 生成形态学图像......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -8572,7 +8714,7 @@
     "abstract_en": "Large audio-language models (LALMs), built upon powerful Large Language Models (LLMs), have exhibited remarkable audio comprehension and reasoning capabilities. However, the training of LALMs demands a large corpus of audio-language pairs, which requires substantial costs in both data collection and training resources. In this paper, we propose \\textbf{MATS}, an audio-language multimodal LLM designed to handle \\textbf{M}ultiple \\textbf{A}udio task using solely \\textbf{T}ext-only \\textbf{S}upervision. By leveraging pre-trained audio-language alignment models such as CLAP, we develop a text-only training strategy that projects the shared audio-language latent space into LLM latent space, endowing the LLM with audio comprehension capabilities without relying on audio data during training. To further bridge the modality gap between audio and language embeddings within CLAP, we propose the \\textbf{S}trongly-rel\\textbf{a}ted \\textbf{n}oisy \\textbf{t}ext with \\textbf{a}udio (\\textbf{Santa}) mechanism. Santa maps audio embeddings into CLAP language embedding space while preserving essential information from the audio input. Extensive experiments demonstrate that MATS, despite being trained exclusively on text data, achieves competitive performance compared to recent LALMs trained on large-scale audio-language pairs. The code is publicly available in \\href{https://github.com/wangwen-banban/MATS}{https://github.com/wangwen-banban/MATS}.",
     "abstract_zh": "基于强大的大型语言模型 (LLM) 构建的大型音频语言模型 (LALM) 表现出了卓越的音频理解和推理能力。然而，LALM 的训练需要大量的音频语言对语料库，这需要大量的数据收集和培训资源成本。在本文中，我们提出 \\textbf{MATS}，一种音频语言多模式大语言模型，旨在仅使用 \\textbf{T}ext-only \\textbf{S} 监督来处理 \\textbf{M} 多个 \\textbf{A} 音频任务。通过利用预先训练的音频语言对齐模型（例如 CLAP），我们开发了一种纯文本训练策略，将共享的音频语言潜在空间投影到 LLM 潜在空间中，赋予 LLM 音频理解能力……",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 4,
+    "cited_by_count": 5,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -9087,7 +9229,7 @@
     "abstract_en": "As XR technology continues to advance rapidly, 3D generation and editing are increasingly crucial. Among these, stylization plays a key role in enhancing the appearance of 3D models. By utilizing stylization, users can achieve consistent artistic effects in 3D editing using a single reference style image, making it a user-friendly editing method. However, recent NeRF-based 3D stylization methods encounter efficiency issues that impact the user experience, and their implicit nature limits their ability to accurately transfer geometric pattern styles. Additionally, the ability for artists to apply flexible control over stylized scenes is considered highly desirable to foster an environment conducive to creative exploration. To address the above issues, we introduce StylizedGS, an efficient 3D neural style transfer framework with adaptable control over perceptual factors based on 3D Gaussian Splatting representation. We propose a filter-based refinement to eliminate floaters that affect the stylization effects in the scene reconstruction process. The nearest neighbor-based style loss is introduced to achieve stylization by fine-tuning the geometry and color parameters of 3DGS, while a depth preservation loss with other regularizations is proposed to prevent the tampering of geometry content. Moreover, facilitated by specially designed losses, StylizedGS enables users to control color, stylized scale, and regions during the stylization to possess customization capabilities. Our method achieves high-quality stylization results characterized by faithful brushstrokes and geometric consistency with flexible controls. Extensive experiments across various scenes and styles demonstrate the effectiveness and efficiency of our method concerning both stylization quality and inference speed.",
     "abstract_zh": "随着 XR 技术不断快速发展，3D 生成和编辑变得越来越重要。其中，风格化在增强 3D 模型的外观方面起着关键作用。通过利用风格化，用户可以使用单一参考风格图像在 3D 编辑中获得一致的艺术效果，使其成为一种用户友好的编辑方法。然而，最近基于 NeRF 的 3D 风格化方法遇到了影响用户体验的效率问题，并且它们的隐式性质限制了它们准确转移几何图案风格的能力。此外，艺术家对风格化场景进行灵活控制的能力被认为非常有利于营造有利于创造性探索的环境。为了解决...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 76,
+    "cited_by_count": 78,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（s/ShiguangShan）",
     "status": "已索引出版/会议记录",
@@ -9408,7 +9550,7 @@
     "abstract_en": "Human pose plays a crucial role in the digital age. While recent works have achieved impressive progress in understanding and generating human poses, they often support only a single modality of control signals and operate in isolation, limiting their application in real-world scenarios. This paper presents UniPose, a framework employing Large Language Models (LLMs) to comprehend, generate, and edit human poses across various modalities, including images, text, and 3D SMPL poses. Specifically, we apply a pose tokenizer to convert 3D poses into discrete pose tokens, enabling seamless integration into the LLM within a unified vocabulary. To further enhance the fine-grained pose perception capabilities, we facilitate UniPose with a mixture of visual encoders, among them a pose-specific visual encoder. Benefiting from a unified learning strategy, UniPose effectively transfers knowledge across different pose-relevant tasks, adapts to unseen tasks, and exhibits extended capabilities. This work serves as the first attempt at building a general-purpose framework for pose comprehension, generation, and editing. Extensive experiments highlight UniPose’s competitive and even superior performance across various pose-relevant tasks. Code is available at https://github.com/liyiheng23/UniPose.",
     "abstract_zh": "人体姿势在数字时代起着至关重要的作用。虽然最近的工作在理解和生成人体姿势方面取得了令人印象深刻的进展，但它们通常仅支持单一形式的控制信号并且独立运行，限制了它们在现实场景中的应用。本文介绍了 UniPose，这是一个采用大型语言模型 (LLM) 来理解、生成和编辑各种模式（包括图像、文本和 3D SMPL 姿势）的人体姿势的框架。具体来说，我们应用姿势标记器将 3D 姿势转换为离散姿势标记，从而能够在统一词汇表中无缝集成到 LLM 中。为了进一步增强细粒度的姿势感知能力，我们通过混合......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 44,
+    "cited_by_count": 46,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -13246,7 +13388,7 @@
     "abstract_en": "This paper presents a novel task of describing human facial expressions of a facial image in natural language, which captures the nuances of facial actions and emotional states beyond traditional emotion categories or facial action units (AUs). To achieve the facial expression captioning model, we propose a three-stage training framework that trains a vision-to-language model using synthesized image-text pairs and the BLIP-2 pre-training techniques. To overcome the challenge of missing training image-text pairs for facial expression captioning, we propose a strategy that involves synthesizing and combining captions using GPT-3.5 and existing annotations on either emotion categories or AUs. Experiments demonstrate the effectiveness of our method in generating captions that describe details of facial actions and emotions, as well as the inferential relationship between them, even when those emotions are not present in the training data. It is also demonstrated that the vision-to-language task enhances the performance of the intermediate visual features on both AU detection and emotion classification tasks.",
     "abstract_zh": "本文提出了一项用自然语言描述面部图像的人类面部表情的新颖任务，该任务捕获了传统情感类别或面部动作单元（AU）之外的面部动作和情绪状态的细微差别。为了实现面部表情字幕模型，我们提出了一个三阶段训练框架，该框架使用合成的图像文本对和 BLIP-2 预训练技术来训练视觉到语言模型。为了克服面部表情字幕缺少训练图像-文本对的挑战，我们提出了一种策略，涉及使用 GPT-3.5 以及情感类别或 AU 的现有注释来合成和组合字幕。实验证明了我们的方法的有效性...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 3,
+    "cited_by_count": 4,
     "topics": [
       "情感大模型",
       "情感理解"
