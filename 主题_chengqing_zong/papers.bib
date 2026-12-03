@@ -135,7 +135,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2603.15434},
   url = {https://doi.org/10.48550/ARXIV.2603.15434},
-  howpublished = {CoRR},
+  howpublished = {Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)},
   annotation = {中文辅助译名：聆听回声：通过标量-语言混合强化学习实现用户反应感知策略优化},
   abstract = {While current emotional support dialogue systems typically rely on expert-defined scalar rewards for alignment, these signals suffer from severe information sparsity. They cannot explain why a response failed or how to adapt to dynamic user states, often diverging from the actual goal of facilitating positive emotional shifts. In practice, the most direct and reliable learning signal emerges from the user's continuous reactions during ongoing interaction. We therefore propose Reaction Aware Policy Optimization (RAPO), a framework that optimizes over interaction consequences rather than rubric scores. RAPO treats dialogue as a reaction-driven process and utilizes simulated user responses to generate dense natural-language feedback through three core components: Hindsight Dialogue Selection, which isolates pivotal turns that meaningfully alter user emotional trajectories; Generative Hindsight Feedback, which transforms user reactions into contrastive ranking signals and natural-language critiques; and Scalar-Verbal Hybrid Policy Optimization, which couples scalar reward optimization for global alignment with verbal feedback distillation for fine-grained semantic refinement. Extensive experiments on ESC and Sotopia demonstrate that RAPO significantly outperforms strong reinforcement learning baselines in driving positive interaction outcomes.},
 }
@@ -254,7 +254,7 @@
   author = {Jinliang Lu and Zixuan Ren and Junhong Wu and Hua Wu and Haifeng Wang and Chengqing Zong and Dai Dai and Yang Zhao},
   year = {2026},
   doi = {10.48550/ARXIV.2607.22039},
-  url = {https://doi.org/10.48550/ARXIV.2607.22039},
+  url = {https://proceedings.iclr.cc/paper_files/paper/2026/hash/2abb64561fc02424152256eef40f220e-Abstract-Conference.html},
   howpublished = {ICLR},
   annotation = {中文辅助译名：知足常乐：强化学习如何缓解大语言模型任务冲突的综合分析},
   abstract = {Model merging plays a crucial role in consolidating multiple specialized models into a single, unified model, especially in the era of large language models (LLMs). Recent research has primarily focused on developing strategies to enhance merging performance with the trained models, while the impact of training paradigms, such as supervised fine-tuning (SFT) and reinforcement learning (RL), on the effectiveness of model merging remains underexplored. In this study, we systematically explore the merging behavior of RL-trained LLMs compared to those trained with traditional SFT. Through comprehensive evaluations across five representative tasks, we find that RL significantly reduces task conflicts and results in less performance degradation after merging, making RL-trained models particularly well-suited for this process. To unearth the reasons behind the superior suitability of RL for model merging, we conduct extensive empirical experiments and theoretical analyses. Our findings highlight three key factors: (1) On-policy training data in RL control the gradient updates in a smaller magnitude, reducing the risk of overwriting existing knowledge for other tasks in the model. (2) The RL optimization objective, which favors ``\textitenough is as good as a feast", progressively reduces the magnitude and the number of conflict parameter updates as the model converges. (3) Joint optimization of positive and negative examples in RL steers the model towards an unbiased task-specific},
@@ -517,6 +517,17 @@
   howpublished = {IEEE Trans. Pattern Anal. Mach. Intell.},
   annotation = {中文辅助译名：了解布局并翻译文本：统一特征传导端到端文档图像翻译},
   abstract = {Document Image Translation (DIT) aims to translate texts on document images from one language to another. It is a multi-modal task involving cooperation of text and layout. Current approaches either handle layout and translation as separate processes, risking accumulative errors, or use vanilla end-to-end encoder-decoder models to capture layout implicitly, often suffering inadequate layout incorporation. We argue that a favorable framework should explicitly engage layout-specific modules and properly organize them toward translation. For this, we first revisit two key layouts: the geometric layout reflecting word's spatial positions, and the logical layout depicting word's logical order. Then, a novel pipeline (understand layout $\rightarrow$→ translate text) is determined to prioritize layouts such that preceding layouts contribute to translation. Following this pipeline, we introduce Unified Document Image Translation (UniDIT), a comprehensive framework that unifies layout with translation in one network. It is devised to leverage each module's advantage, and provide an elaborate feature-conductive flow for module communication globally. A novel bridging mechanism is also introduced to adapt layout features conducive to translation. We further contribute DITransv2, a large-scale fine-grained benchmark that includes heterogeneous and complex document layouts. Extensive experiments on DITransv2 and additional established benchmarks demonstrate UniDIT outperforms previous sta},
+}
+
+@misc{chengqing_zong_2d820c4d617a04d5,
+  title = {Imitate, Reward and Introspect: Enhancing Neural Machine Translation by Utilizing Large Language Models as Environments},
+  author = {Yang Zhao and Yaping Zhang and Lu Xiang and Jiajun Zhang and Yu Zhou and Chengqing Zong},
+  year = {2025},
+  doi = {10.1109/taslpro.2025.3623904},
+  url = {https://doi.org/10.1109/taslpro.2025.3623904},
+  howpublished = {IEEE Transactions on Audio Speech and Language Processing},
+  annotation = {中文辅助译名：模仿、奖励与内省：通过将大型语言模型作为环境来增强神经机器翻译},
+  abstract = {The current neural machine translation (NMT) models face several challenges including the high cost of parallel sentence pairs and difficulties in learning from limited error examples. To address these issues, we propose a novel framework, Large Language Models as Environments (LLMaE), which leverages interactions with large language models (LLMs) to enhance NMT performance. The LLMaE framework comprises three logically sequential steps: behavior imitation, reward feedback, and introspection. The behavior imitation step facilitates the NMT model to mimic the behavioral patterns of the LLMs. The reward feedback step leverages the quality assessments provided by the LLMs to optimize the NMT model and encourage it to produce more accurate translations. Finally, the introspection step enables the NMT model to learn from limited error examples by generating introspective examples. Each stage builds on the previous one, creating a cycle of continuous improvement. Extensive experimental results demonstrate that our proposed method significantly improves the performance of NMT in various scenarios and with different LLMs.},
 }
 
 @misc{chengqing_zong_c3fd52afadd66003,

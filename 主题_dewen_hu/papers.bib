@@ -93,6 +93,7 @@
   url = {https://doi.org/10.1109/LSP.2026.3687790},
   howpublished = {IEEE Signal Process. Lett.},
   annotation = {中文辅助译名：脑电图引导的对抗性对齐仅用于仅眼电图警戒性估计},
+  abstract = {Vigilance estimation is crucial for safety-sensitive applications. While electroencephalography (EEG) provides accurate neural features, electrooculography (EOG) is more practical for long-term wearable use despite its inferior performance. This paper introduces E2O-VigNet, an EEG-guided adversarial alignment framework to enable accurate vigilance estimation using only EOG during inference. The proposed method aligns EOG representations with EEG through adversarial training, yielding EEG-aligned EOG representations. Evaluated on a public dataset, E2O-VigNet achieves a correlation of 0.984 (RMSE 0.037) in intra-subject and 0.854 (RMSE 0.122) in inter-subject testing, outperforming EOG-only baselines and rivaling multimodal methods with a lightweight inference model of only 0.6 M parameters. This work provides a practical solution for deployable and low-cost vigilance monitoring.},
 }
 
 @misc{dewen_hu_8b6efb733ed9ef4d,
@@ -125,6 +126,7 @@
   url = {https://doi.org/10.1109/TSMC.2026.3657849},
   howpublished = {IEEE Trans. Syst. Man Cybern. Syst.},
   annotation = {中文辅助译名：通过具有低认知负荷和高鲁棒性的新型脑机接口范式解码驾驶意图},
+  abstract = {In recent years, brain–computer interface (BCI) based on electroencephalography (EEG) has been increasingly applied in human–vehicle collaborative driving. In this article, we design a novel BCI paradigm, incorporating subliminal steady state visual evoked potential (SSVEP) within the friendly interaction framework of short driving videos, which ensures low cognitive load interaction for drivers while also enhancing the robustness of EEG decoding. To robustly decode these signals, we propose a novel multidomain spatial–frequency–temporal multiscale gating convolutional neural network (SFT-GCNN), which explicitly addresses EEG nonstationarity and subject variability through three key innovations: 1) a channel-wise attention mechanism to extract task-relevant spatial topologies; 2) a multiscale gating convolutional unit (GCU) that adaptively filters noise and captures temporal dynamics across diverse receptive fields; and 3) a multiview fusion strategy integrating spatial, temporal, and spectral features under the joint supervision of cross-entropy (CE) and center loss to enforce intraclass compactness. The proposed decoding method outperforms several benchmark methods, achieving accuracies of 82.91%$\pm ~4.35$% and 78.23%$\pm ~1.87$% in the subject-dependent and subject-independent experiments. Furthermore, the subjective fatigue scales and a mean theta-to-alpha ratio (TAR) of 1.13 confirm that the proposed stimulus paradigm does not induce additional visual fatigue to partici},
 }
 
 @misc{dewen_hu_599009d6ebf077c8,
@@ -307,7 +309,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2603.04989},
   url = {https://doi.org/10.48550/ARXIV.2603.04989},
-  howpublished = {CoRR},
+  howpublished = {IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings},
   annotation = {中文辅助译名：TAPFormer：通过帧和事件的瞬态异步融合实现鲁棒任意点跟踪},
   abstract = {Tracking any point (TAP) is a fundamental yet challenging task in computer vision, requiring high precision and long-term motion reasoning. Recent attempts to combine RGB frames and event streams have shown promise, yet they typically rely on synchronous or non-adaptive fusion, leading to temporal misalignment and severe degradation when one modality fails. We introduce TAPFormer, a transformer-based framework that performs asynchronous temporal-consistent fusion of frames and events for robust and high-frequency arbitrary point tracking. Our key innovation is a Transient Asynchronous Fusion (TAF) mechanism, which explicitly models the temporal evolution between discrete frames through continuous event updates, bridging the gap between low-rate frames and high-rate events. In addition, a Cross-modal Locally Weighted Fusion (CLWF) module adaptively adjusts spatial attention according to modality reliability, yielding stable and discriminative features even under blur or low light. To evaluate our approach under realistic conditions, we construct a novel real-world frame-event TAP dataset under diverse illumination and motion conditions. Our method outperforms existing point trackers, achieving a 28.2% improvement in average pixel error within threshold. Moreover, on standard point tracking benchmarks, our tracker consistently achieves the best performance. Project website: tapformer.github.io},
 }
@@ -797,6 +799,7 @@
   url = {https://doi.org/10.1109/cac67268.2025.11486891},
   howpublished = {China Automation Congress (CAC)},
   annotation = {中文辅助译名：SIFDGCN-TT：带有时间变换器的头皮颅内融合动态 GCN，用于基于脑电图的警觉性估计},
+  abstract = {Electroencephalography (EEG)-based vigilance estimation plays a crucial role in work scenarios, such as reducing fatigue-induced incidents in transportation. Graph Neural Networks (GNNs) have attracted growing interest in decoding spatial information from EEG signals, due to their ability to effectively model non-Euclidean topological structures by representing electrodes as nodes in a graph. However, contemporary GNN research predominantly restricts graph modeling to scalp electrodes, lacking holistic brain modeling paradigms. In this paper, we propose a Scalp-Intracranial Fusion Dynamic GCN with Temporal Transformer (SIFDGCN-TT) model. Within the SIFDGCN, the intracranial nodes are estimated from the scalp electrode nodes, both of which are model as an integral graph, simulating the process of brain electrical signals transmitting from the intracranial to the scalp; subsequently, learnable adjacency matrices are adopted and mapped to spectral domain via Chebyshev graph convolution theory, for further spatial dependencies extraction. Inspired by previous research findings, the joint contextual information of EEG samples contains richer vigilance-related features compared to isolated EEG samples. The TT is adopted to capture temporal dependencies among contextual samples through its self-attention mechanism. Finally, extensive experiments on the public MMV dataset confirm the capability of SIFDGCN and the TT module in effectively capturing spatial features and contextual temp},
 }
 
 @misc{dewen_hu_c5c38641cfeadd72,

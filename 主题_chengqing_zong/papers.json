@@ -85,7 +85,7 @@
     "abstract_en": "Recent reasoning-focused large language models (LLMs) (e.g., GPT-o1 and DeepSeek-R1) combine chain-of-thought prompting with reinforcement learning to generate explicit, multi-step derivations. However, their practical advantages over standard instruction-tuned models remain underexplored. In this article, we present a comprehensive empirical study to address these gaps. We compare reasoning-focused and non-reasoning LLMs across several critical dimensions: (1) their performance on mathematical and general reasoning benchmarks; (2) their generalization capabilities across 30 sub-disciplines spanning six scientific domains; (3) the qualitative and quantitative differences in their underlying solution processes; and (4) the impact of model compression via distillation on core reasoning capabilities. Crucially, to reliably conduct our in-depth process analysis, we address the critical issue of LLM-as-a-Judge reliability by proposing and validating a multi-level evaluation framework against human experts. Our experimental results demonstrate that reasoning-focused models significantly outperform non-reasoning counterparts on logic-intensive tasks such as mathematics and physics, while the latter remain competitive on factual or observational problems (e.g., biology, geography). Specifically, our validated process analysis reveals distinct styles: DeepSeek-R1 generates more elaborate reasoning processes, correlating with greater effectiveness on harder tasks, despite potential redundancy. In contrast, GPT-o1 exhibits greater conciseness and frequently presents solutions with superior clarity and efficiency, particularly on simpler problems, while struggling with complex scenarios. Additionally, reasoning capabilities can be partially preserved through distillation, with distilled reasoning models consistently outperforming their non-reasoning counterparts across all domains. These findings provide new insights into when and how explicit reasoning contributes to LLM performance, offering practical guidance for model development and deployment.",
     "abstract_zh": "最近以推理为中心的大型语言模型 (LLM)（例如 GPT-o1 和 DeepSeek-R1）将思维链提示与强化学习相结合，以生成明确的多步骤推导。然而，它们相对于标准指令调整模型的实际优势仍未得到充分探索。在本文中，我们提出了一项全面的实证研究来解决这些差距。我们在几个关键维度上比较了推理型大语言模型和非推理型大语言模型：（1）他们在数学和一般推理基准上的表现； (2) 跨越六个科学领域的 30 个子学科的泛化能力； (3)其底层求解过程的定性和定量差异； (4)模型的影响...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 1,
+    "cited_by_count": 2,
     "topics": [
       "多模态与大语言模型",
       "强化学习与决策优化"
@@ -749,7 +749,7 @@
     "title_en": "Listening to the Echo: User-Reaction Aware Policy Optimization via Scalar-Verbal Hybrid Reinforcement Learning",
     "title_zh": "聆听回声：通过标量-语言混合强化学习实现用户反应感知策略优化",
     "year": 2026,
-    "venue": "CoRR",
+    "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
     "authors": [
       "Yaping Zhang",
       "Lu Xiang",
@@ -765,13 +765,13 @@
     "abstract_en": "While current emotional support dialogue systems typically rely on expert-defined scalar rewards for alignment, these signals suffer from severe information sparsity. They cannot explain why a response failed or how to adapt to dynamic user states, often diverging from the actual goal of facilitating positive emotional shifts. In practice, the most direct and reliable learning signal emerges from the user's continuous reactions during ongoing interaction. We therefore propose Reaction Aware Policy Optimization (RAPO), a framework that optimizes over interaction consequences rather than rubric scores. RAPO treats dialogue as a reaction-driven process and utilizes simulated user responses to generate dense natural-language feedback through three core components: Hindsight Dialogue Selection, which isolates pivotal turns that meaningfully alter user emotional trajectories; Generative Hindsight Feedback, which transforms user reactions into contrastive ranking signals and natural-language critiques; and Scalar-Verbal Hybrid Policy Optimization, which couples scalar reward optimization for global alignment with verbal feedback distillation for fine-grained semantic refinement. Extensive experiments on ESC and Sotopia demonstrate that RAPO significantly outperforms strong reinforcement learning baselines in driving positive interaction outcomes.",
     "abstract_zh": "目前的情感支持对话系统通常依赖专家定义的标量奖励进行对齐，但这些信号存在严重的信息稀疏问题。它们无法解释为何一个回应失败或如何适应动态的用户状态，往往偏离了促进积极情绪转变的实际目标。在实践中，最直接且可靠的学习信号来自用户在持续交互过程中的连续反应。因此，我们提出了反应感知策略优化（Reaction Aware Policy Optimization, RAPO）框架，该框架针对交互后果进行优化，而不是基于评分标准。RAPO 将对话视为一个由反应驱动的过程，并利用模拟用户的回应，通过 th... 生成密集的自然语言反馈。",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 0,
+    "cited_by_count": 2,
     "topics": [
       "强化学习与决策优化",
       "情感智能"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（38/6093）",
-    "status": "预印本（arXiv/CoRR）",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
     "record_id": "chengqing_zong_a7debb9212323eca",
     "global_record_id": "a7debb9212323eca",
@@ -1135,7 +1135,7 @@
       "Jiajun Zhang"
     ],
     "doi": "10.18653/2026.emnlp-main.999",
-    "dblp_key": "",
+    "dblp_key": "conf/emnlp/YangWLZZ26",
     "paper_url": "https://doi.org/10.18653/2026.emnlp-main.999",
     "pdf_url": "https://aclanthology.org/2026.emnlp-main.999.pdf",
     "source_url": "https://openalex.org/W4414928219",
@@ -1280,7 +1280,7 @@
     "abstract_en": "Large language models (LLMs) increasingly exhibit human-like linguistic behaviors and internal representations that they could serve as computational simulators of language cognition. We ask whether LLMs can be systematically manipulated to reproduce language-production impairments characteristic of aphasia following focal brain lesions. Such models could provide scalable proxies for testing rehabilitation hypotheses, and offer a controlled framework for probing the functional organization of language. We introduce a clinically grounded, component-level framework that simulates aphasia by selectively perturbing functional components in LLMs, and apply it to both modular Mixture-of-Experts models and dense Transformers using a unified intervention interface. Our pipeline (i) identifies subtype-linked components for Broca's and Wernicke's aphasia, (ii) interprets these components with linguistic probing tasks, and (iii) induces graded impairments by progressively perturbing the top-k subtype-linked components, evaluating outcomes with Western Aphasia Battery (WAB) subtests summarized by Aphasia Quotient (AQ). Across architectures and lesioning strategies, subtype-targeted perturbations yield more systematic, aphasia-like regressions than size-matched random perturbations, and MoE modularity supports more localized and interpretable phenotype-to-component mappings. These findings suggest that modular LLMs, combined with clinically informed component perturbations, provide a promising platform for simulating aphasic language production and studying how distinct language functions degrade under targeted disruptions.",
     "abstract_zh": "大型语言模型（LLM）越来越多地表现出类似人类的语言行为和内部表示，它们可以作为语言认知的计算模拟器。我们询问是否可以系统地操纵大语言模型来重现局灶性脑损伤后失语症的语言产生障碍特征。这些模型可以为测试康复假设提供可扩展的代理，并为探索语言的功能组织提供受控框架。我们引入了一种以临床为基础的组件级框架，该框架通过选择性地扰动大语言模型中的功能组件来模拟失语症，并将其应用到模块化专家混合模型和使用统一干预的密集Transformer中。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（38/6093）",
     "status": "预印本（arXiv/CoRR）",
@@ -1467,13 +1467,13 @@
     ],
     "doi": "10.48550/ARXIV.2607.22039",
     "dblp_key": "conf/iclr/RenLWZDWWZ26",
-    "paper_url": "",
+    "paper_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/2abb64561fc02424152256eef40f220e-Abstract-Conference.html",
     "pdf_url": "https://arxiv.org/pdf/2607.22039",
     "source_url": "https://dblp.org/rec/conf/iclr/RenLWZDWWZ26",
     "abstract_en": "Model merging plays a crucial role in consolidating multiple specialized models into a single, unified model, especially in the era of large language models (LLMs). Recent research has primarily focused on developing strategies to enhance merging performance with the trained models, while the impact of training paradigms, such as supervised fine-tuning (SFT) and reinforcement learning (RL), on the effectiveness of model merging remains underexplored. In this study, we systematically explore the merging behavior of RL-trained LLMs compared to those trained with traditional SFT. Through comprehensive evaluations across five representative tasks, we find that RL significantly reduces task conflicts and results in less performance degradation after merging, making RL-trained models particularly well-suited for this process. To unearth the reasons behind the superior suitability of RL for model merging, we conduct extensive empirical experiments and theoretical analyses. Our findings highlight three key factors: (1) On-policy training data in RL control the gradient updates in a smaller magnitude, reducing the risk of overwriting existing knowledge for other tasks in the model. (2) The RL optimization objective, which favors ``\\textit{enough is as good as a feast}\", progressively reduces the magnitude and the number of conflict parameter updates as the model converges. (3) Joint optimization of positive and negative examples in RL steers the model towards an unbiased task-specific parameter subspace, ensuring robust performance while further preventing parameter conflicts.",
     "abstract_zh": "模型合并在将多个专业化模型整合为单一统一模型中起着关键作用，尤其是在大型语言模型（LLM）时代。近期的研究主要集中在开发策略以提高已训练模型的合并性能，而训练范式的影响，例如监督微调（SFT）和强化学习（RL）对模型合并效果的影响，仍然缺乏深入研究。在本研究中，我们系统地探索了与传统SFT训练的模型相比，RL训练的LLM的合并行为。通过在五个代表性任务上的全面评估，我们发现RL显著减少了任务冲突，并导致更少的性能下降...",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 0,
+    "cited_by_count": 4,
     "topics": [
       "多模态与大语言模型",
       "强化学习与决策优化"
@@ -2469,7 +2469,7 @@
       "Chengqing Zong"
     ],
     "doi": "10.18653/2026.emnlp-main.2184",
-    "dblp_key": "",
+    "dblp_key": "conf/emnlp/ZhangTWZCZHCZXZZZZ26",
     "paper_url": "https://doi.org/10.18653/2026.emnlp-main.2184",
     "pdf_url": "https://aclanthology.org/2026.emnlp-main.2184.pdf",
     "source_url": "https://openalex.org/W7224242309",
@@ -2794,7 +2794,7 @@
     "abstract_en": "Document Image Translation (DIT) aims to translate documents in images from one language to another. It is a multi-modal task that involves the cooperation of text, visual layout, and reading logical order. However, existing text-based or vision-based methods rely on solely textual or visual features. Layout-based methods are multi-modal but largely overlook the crucial reading logical order. To fully leverage the multi-modal information and exploit explicit modules to learn better reading logical order for DIT, this paper proposes the “reading-when-translating” guideline. It collaborates the translation process with an auxiliary “reading” process such that reading logical order directly contributes to translation. Following this guideline, we propose Document Reading and Translation Network (DocRTN), a novel unified framework that seamlessly integrates reading order into DIT, enabling the model to handle complex layouts by “reading” text in a human-like, coherent sequence. The unified framework comprises a reading flow decoder and a translation decoder. A novel feature decorator is proposed to harmonize the reading and translation channels, ensuring reading features are optimally adapted for translation. Extensive comparisons and analysis on 5 domains and 4 translation directions demonstrate DocRTN outperforms previous state-of-the-arts in all aspects.",
     "abstract_zh": "文档图像翻译 (DIT) 旨在将图像文档从一种语言翻译成另一种语言。这是一项多模式任务，涉及文本、视觉布局和阅读逻辑顺序的配合。然而，现有的基于文本或基于视觉的方法仅依赖于文本或视觉特征。基于布局的方法是多模式的，但在很大程度上忽略了关键的阅读逻辑顺序。为了充分利用多模态信息并利用显式模块来学习更好的 DIT 阅读逻辑顺序，本文提出了“边翻译边阅读”指南。它将翻译过程与辅助“阅读”过程协作，这样阅读逻辑顺序就直接有助于翻译。遵循这一指导方针，...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 4,
+    "cited_by_count": 5,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -3096,6 +3096,72 @@
     "primary_category": "视觉感知、语音信号与通用人工智能"
   },
   {
+    "title": "Imitate, Reward and Introspect: Enhancing Neural Machine Translation by Utilizing Large Language Models as Environments",
+    "title_en": "Imitate, Reward and Introspect: Enhancing Neural Machine Translation by Utilizing Large Language Models as Environments",
+    "title_zh": "模仿、奖励与内省：通过将大型语言模型作为环境来增强神经机器翻译",
+    "year": 2025,
+    "venue": "IEEE Transactions on Audio Speech and Language Processing",
+    "authors": [
+      "Yang Zhao",
+      "Yaping Zhang",
+      "Lu Xiang",
+      "Jiajun Zhang",
+      "Yu Zhou",
+      "Chengqing Zong"
+    ],
+    "doi": "10.1109/taslpro.2025.3623904",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1109/taslpro.2025.3623904",
+    "pdf_url": "",
+    "source_url": "https://openalex.org/W7103883805",
+    "abstract_en": "The current neural machine translation (NMT) models face several challenges including the high cost of parallel sentence pairs and difficulties in learning from limited error examples. To address these issues, we propose a novel framework, Large Language Models as Environments (LLMaE), which leverages interactions with large language models (LLMs) to enhance NMT performance. The LLMaE framework comprises three logically sequential steps: behavior imitation, reward feedback, and introspection. The behavior imitation step facilitates the NMT model to mimic the behavioral patterns of the LLMs. The reward feedback step leverages the quality assessments provided by the LLMs to optimize the NMT model and encourage it to produce more accurate translations. Finally, the introspection step enables the NMT model to learn from limited error examples by generating introspective examples. Each stage builds on the previous one, creating a cycle of continuous improvement. Extensive experimental results demonstrate that our proposed method significantly improves the performance of NMT in various scenarios and with different LLMs.",
+    "abstract_zh": "当前的神经机器翻译（NMT）模型面临一些挑战，包括平行句对的高成本以及从有限错误示例中学习的困难。为了解决这些问题，我们提出了一个新颖的框架——将大型语言模型作为环境（LLMaE），利用与大型语言模型（LLM）的交互来提升NMT性能。LLMaE框架包括三个逻辑顺序的步骤：行为模仿、奖励反馈和自省。行为模仿步骤使NMT模型能够模仿LLM的行为模式。奖励反馈步骤利用LLM提供的质量评估来优化NMT模型，并鼓励其产生更准确的翻译结果。",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 2,
+    "topics": [
+      "脑电基础大模型"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5015785439，2026-12-03更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "chengqing_zong_2d820c4d617a04d5",
+    "global_record_id": "2d820c4d617a04d5",
+    "scholar_id": "chengqing_zong",
+    "scholar_name": "宗成庆",
+    "scholar_ids": [
+      "chengqing_zong"
+    ],
+    "scholar_names": [
+      "宗成庆"
+    ],
+    "source_record_ids": [
+      "chengqing_zong_2d820c4d617a04d5"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "chengqing_zong": {
+        "category_id": "general_vision_ai",
+        "label": "视觉感知、语音信号与通用人工智能",
+        "scholar_name": "宗成庆",
+        "secondary_tags": [
+          "脑电基础大模型"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "宗成庆：视觉感知、语音信号与通用人工智能"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "general_vision_ai",
+    "primary_category": "视觉感知、语音信号与通用人工智能"
+  },
+  {
     "title": "A Survey of Large Language Models in Discipline-specific Research: Challenges, Methods and Opportunities",
     "title_en": "A Survey of Large Language Models in Discipline-specific Research: Challenges, Methods and Opportunities",
     "title_zh": "特定学科研究中大型语言模型的调查：挑战、方法和机遇",
@@ -3115,7 +3181,7 @@
     "abstract_en": "Large Language Models (LLMs) have demonstrated their transformative potential across numerous disciplinary studies, reshaping the existing research methodologies and fostering interdisciplinary collaboration. However, a systematic understanding of their integration into diverse disciplines remains underexplored. This survey paper provides a comprehensive overview of the application of LLMs in interdisciplinary studies, categorising research efforts from both a technical perspective and with regard to their applicability. From a technical standpoint, key methodologies such as supervised fine-tuning, retrieval-augmented generation, agent-based approaches, and tool-use integration are examined, which enhance the adaptability and effectiveness of LLMs in discipline-specific contexts. From the perspective of their applicability, this paper explores how LLMs are contributing to various disciplines including mathematics, physics, chemistry, biology, and the humanities and social sciences, demonstrating their role in discipline-specific tasks. The prevailing challenges are critically examined and the promising research directions are highlighted alongside the recent advances in LLMs. By providing a comprehensive overview of the technical developments and applications in this field, this survey aims to serve as an invaluable resource for the researchers who are navigating the complex landscape of LLMs in the context of interdisciplinary studies.",
     "abstract_zh": "大语言模型（LLM）已经在众多学科研究中展示了其变革潜力，重塑了现有的研究方法并促进了跨学科合作。然而，对它们与不同学科的整合的系统理解仍未得到充分探索。本调查报告全面概述了大语言模型在跨学科研究中的应用，从技术角度和适用性方面对研究工作进行了分类。从技术角度来看，检查了监督微调、检索增强生成、基于代理的方法和工具使用集成等关键方法，这些方法增强了适应性和有效性......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 15,
+    "cited_by_count": 17,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（38/6093）",
     "status": "已索引出版/会议记录",
@@ -3906,7 +3972,7 @@
     "abstract_en": "Empathetic interaction is a cornerstone of human-machine communication, due to the need for understanding speech enriched with paralinguistic cues and generating emotional and expressive responses. However, the most powerful empathetic LSLMs are increasingly closed off, leaving the crucial details about the architecture, data and development opaque to researchers. Given the critical need for transparent research into the LSLMs and empathetic behavior, we present OpenS2S, a fully open-source, transparent and end-to-end LSLM designed to enable empathetic speech interactions. Based on our empathetic speech-to-text model BLSP-Emo, OpenS2S further employs a streaming interleaved decoding architecture to achieve low-latency speech generation. To facilitate end-to-end training, OpenS2S incorporates an automated data construction pipeline that synthesizes diverse, high-quality empathetic speech dialogues at low cost. By leveraging large language models to generate empathetic content and controllable text-to-speech systems to introduce speaker and emotional variation, we construct a scalable training corpus with rich paralinguistic diversity and minimal human supervision. We release the fully open-source OpenS2S model, including the dataset, model weights, pre-training and fine-tuning codes, to empower the broader research community and accelerate innovation in empathetic speech systems.",
     "abstract_zh": "王晨、彭天宇、杨文、白一男、王光富、林俊、贾兰鹏、吴凌翔、王金桥、宗成庆、张家军。 2025 年自然语言处理经验方法会议论文集：系统演示。 2025 年。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 15,
+    "cited_by_count": 17,
     "topics": [
       "情感智能"
     ],
@@ -4166,7 +4232,7 @@
     "abstract_en": "Tokenization serves as a foundational step for Large Language Models (LLMs) to process text.In new domains or languages, the inefficiency of the tokenizer will slow down the training and generation of LLM.The mismatch in vocabulary also hinders deep knowledge transfer between LLMs like token-level distillation.To mitigate this gap, we propose an efficient method named TokAlign to replace the vocabulary of LLM from the token co-occurrences view, and further transfer the token-level knowledge between models.It first aligns the source vocabulary to the target one by learning a oneto-one mapping matrix for token IDs.Model parameters, including embeddings, are rearranged and progressively fine-tuned for the new vocabulary.Our method significantly improves multilingual text compression rates and vocabulary initialization for LLMs, decreasing the perplexity from 3.4e 2 of strong baseline methods to 1.2e 2 after initialization.Experimental results on models across multiple parameter scales demonstrate the effectiveness and generalization of TokAlign, which costs as few as 5k steps to restore the performance of the vanilla model.After unifying vocabularies between LLMs, token-level distillation can remarkably boost (+4.4% than sentence-level distillation) the base model, costing only 235M tokens. 1",
     "abstract_zh": "分词是大型语言模型（LLM）处理文本的基础步骤。在新的领域或语言中，分词器的低效会减慢LLM的训练和生成速度。词汇的不匹配也阻碍了LLM之间的深度知识迁移，如token级蒸馏。为了弥补这一差距，我们提出了一种名为TokAlign的有效方法，从token共现的角度替换LLM的词汇，并进一步在模型之间迁移token级知识。通过学习令牌 ID 的一对一映射矩阵，将源词汇与目标词汇对齐。模型参数（包括嵌入）会针对新词汇进行重新排列和逐步微调。我们的方法显着...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 22,
+    "cited_by_count": 23,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -4292,7 +4358,7 @@
     "abstract_en": "LLMs have achieved remarkable fluency and coherence in text generation, yet their widespread adoption has raised concerns about content reliability and accountability. In high-stakes domains, it is crucial to understand where and how the content is created. To address this, we introduce the Text pROVEnance (TROVE) challenge, designed to trace each sentence of a target text back to specific source sentences within potentially lengthy or multi-document inputs. Beyond identifying sources, TROVE annotates the fine-grained relationships (quotation, compression, inference, and others), providing a deep understanding of how each target sentence is formed.To benchmark TROVE, we construct our dataset by leveraging three public datasets covering 11 diverse scenarios (e.g., QA and summarization) in English and Chinese, spanning source texts of varying lengths (0–5k, 5–10k, 10k+), emphasizing the multi-document and long-document settings essential for provenance. To ensure high-quality data, we employ a three-stage annotation process: sentence retrieval, GPT-4o provenance, and human provenance. We evaluate 11 LLMs under direct prompting and retrieval-augmented paradigms, revealing that retrieval is essential for robust performance, larger models perform better in complex relationship classification, and closed-source models often lead, yet open-source models show significant promise, particularly with retrieval augmentation. We make our dataset available here: https://github.com/ZNLP/ZNLP-Dataset .",
     "abstract_zh": "大语言模型在文本生成方面取得了显着的流畅性和连贯性，但它们的广泛采用引起了人们对内容可靠性和问责制的担忧。在高风险领域，了解内容在何处以及如何创建至关重要。为了解决这个问题，我们引入了文本 pROVEnance (TROVE) 挑战，旨在将目标文本的每个句子追溯到可能冗长或多文档输入中的特定源句子。除了识别来源之外，TROVE 还注释了细粒度的关系（引用、压缩、推理等），提供对每个目标句子如何形成的深入理解。为了对 TROVE 进行基准测试，我们通过利用涵盖 11 个潜水员的三个公共数据集构建我们的数据集...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 12,
+    "cited_by_count": 13,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（38/6093）",
     "status": "已索引出版/会议记录",

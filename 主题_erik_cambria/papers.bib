@@ -523,6 +523,16 @@
   abstract = {As large language models (LLMs) gain millions of individual and business users, their rapid adoption has raised critical questions about economic sustainability and commercialization strategies. This paper examines monetization strategies for LLMs, providing a structured overview of existing and emerging revenue models, including subscription and pay-per-use access plans. Particular emphasis is placed on the potential of advertising-based models that leverage the unique strengths of LLMs. The paper also presents eight potential scenarios for the commercial future of LLMs, ranging from advertising-based, hybrid, and public sector funding models to the dominance of open source solutions and blockchain-based microtransactions. Drawing parallels to the evolution of search engine monetization, the authors argue that hybrid approaches (e.g., combining advertising revenue with other sources) may represent the most viable future for funding LLMs. This work contributes to a deeper understanding of the commercial forces shaping the next phase of generative artificial intelligence deployment.},
 }
 
+@misc{erik_cambria_ccd3000e3c6dcb35,
+  title = {Guest Editorial: Can AI Care? Affective LLMs for the Future of Mental Health},
+  author = {Kai He and Jialun Wu and Zeyu Gao and Yefeng Zheng and Erik Cambria},
+  year = {2026},
+  doi = {10.1109/taffc.2026.3744916},
+  url = {https://doi.org/10.1109/taffc.2026.3744916},
+  howpublished = {IEEE Transactions on Affective Computing},
+  annotation = {中文辅助译名：特邀社论：人工智能能关心吗？面向未来心理健康的情感大型语言模型},
+}
+
 @misc{panorama_xiaochu_zhang_18458bd7930ac9c0,
   title = {The Commit-Abstain Circuit: Why Language Models Hallucinate Instead of Abstaining},
   author = {Vy Nguyen and Ziqi Xu and Jeffrey Chan and Estrid He and Feng Xia and Renqiang Luo and Erik Cambria and Xiuzhen Jenny Zhang},
@@ -629,6 +639,17 @@
   howpublished = {arXiv (Cornell University)},
   annotation = {中文辅助译名：显着图可以标记新医院的胸片分类器错误吗？外部验证研究},
   abstract = {Saliency maps are offered as a safeguard for medical image classifiers, but whether they reveal individual errors at a new hospital remains largely untested. We trained a convolutional network and a vision transformer on NIH ChestX-ray14 and evaluated 303,768 decisions per model at the training hospital and at two external sites, in the USA and Vietnam, with radiologist-consensus labels. We scored each explanation by its anatomical enrichment, the area-normalized concentration of attribution in a segmented thoracic region, and tested whether it detects errors beyond the model's confidence. Grad-CAM localized findings less often than radiologists (hit rate at most 0.575 versus 0.888). Adding enrichment to a confidence-based error detector calibrated at the training hospital never raised its area under the curve by more than 0.011, and for the convolutional network the relation between enrichment and correctness reversed between hospitals, degrading the transferred detector. Model confidence, not saliency, should anchor deployment monitoring.},
+}
+
+@misc{erik_cambria_53b386591228bb2f,
+  title = {Small Models Think Better When They Reflect Polycontexturally},
+  author = {Habiba Sarhan and Simon Hegelich and Morteza Shahrezaye and Linda Schannen and Matthias Balk and Erik Cambria and Christian Montag},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.41253},
+  url = {https://arxiv.org/abs/2611.41253},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：小模型在多语境反思时表现更佳},
+  abstract = {Scaling test-time compute with longer chains or more votes within a single valuation frame shows diminishing returns: extended chains can drift or restate their premises with greater confidence. We study a different variable, the structure of reflection across irreducible standpoints. We introduce a two-layer architecture for small language models. A reflection engine recursively splits an input across three perspectives (Objective, Subjective, Conceptual) and their pairwise divergence boundaries, then integrates the outermost leaves into one summary. A router has a language model judge each completed pass from the same three standpoints, and a deterministic state machine maps the eight verdict triples onto four global values that decide whether to expand, refine, reset, or stop. On GPQA Diamond, ExploreToM, Hi-ToM, five BIG-Bench Hard tasks and MMLU-Pro across five small models, the router with a four-cycle budget beats direct answering in 19 of 27 model-task pairs, by up to x5.2 on state tracking. It loses on Hi-ToM, ExploreToM and exact word sorting for both 3B models, and on MMLU-Pro for Qwen2.5-3b.},
 }
 
 @misc{erik_cambria_9534e03fe6191e80,
@@ -746,6 +767,7 @@
   url = {https://doi.org/10.1109/mis.2026.3718547},
   howpublished = {IEEE Intelligent Systems},
   annotation = {中文辅助译名：用于具有时间错位的多模态情感分析的文本锚定双重对比对齐},
+  abstract = {We propose TCSEA, a text-anchored contrastive semantic enhanced alignment framework that leverages text as a stable semantic anchor to guide multimodal fusion. TCSEA addresses two key challenges: temporal misalignment across heterogeneous modalities and the underutilization of textual semantics. It introduces a dual contrastive learning strategy that combines intramodal contrastive learning to enhance representation discriminability and asymmetric intermodal alignment to project audio and visual features into a text-centric semantic space. To further mitigate asynchrony, a bidirectional long short-term memory backbone with temporal attention captures long-range dependencies while preserving temporal dynamics. The framework is model-agnostic and can be seamlessly integrated with existing pretrained encoders. Extensive experiments on CMU-MOSI and CMU-MOSEI demonstrate strong performance compared to existing methods, with consistent improvements in F1 score and correlation. A telehealth deployment study further validates its effectiveness in real-world scenarios. Overall, TCSEA provides a scalable solution for multimodal affect understanding through text anchoring and contrastive alignment.},
 }
 
 @misc{erik_cambria_997e9df9282c70ec,
@@ -1342,6 +1364,16 @@
   howpublished = {Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)},
   annotation = {中文辅助译名：TextNCA：通过分层局部注意力进行语言建模的神经细胞自动机},
   abstract = {Neural Cellular Automata (NCAs) generate complex spatial patterns in vision by repeatedly applying a shared local rule to persistent cell states, combining local perception, weightshared iteration, and gated in-place updates.We test this principle in language modelling with TEXTNCA, a 1D causal model in which token positions act as cells, windowed attention provides local perception, and a GRUstyle gate updates their states.Its hierarchical variant cascades increasingly wide attention windows w ∈ 8, 32, 128 and reuses each stage's parameters for T s iterations.We train roughly 30M-parameter models on SlimPajama for 60k steps and evaluate on WikiText-103.TextNCA trails a similarly sized Transformer-6L (60.3 versus 52.8 best-run PPL), so we study it as an analytical probe rather than a performance alternative.Reordering or flattening the windows raises PPL by 16.7-70.8,whereas a non-iterating sliding-window Transformer preserving the staged order performs comparably across three seeds.These results identify the narrow-to-wide schedule as the dominant factor and provide no reliable evidence that iterated weight sharing improves perplexity at this scale.Intermediate-state analyses support a preparethen-decode account in which early stages reorganise representations and the final wide stage performs most next-token loss reduction.},
+}
+
+@misc{erik_cambria_46eda1fc2dfdc6b6,
+  title = {UnCommit: Unlearning Overcommitment to Reduce Hallucinations in Large Language Models},
+  author = {Vy Nguyen and Ziqi Xu and Jeffrey Chan and Estrid He and Feng Xia and Renqiang Luo and Erik Cambria and Xiuzhen Zhang},
+  year = {2026},
+  url = {https://arxiv.org/abs/2612.03002},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：UnCommit：通过去学习过度承诺来减少大型语言模型的幻觉},
+  abstract = {Large language models often hallucinate, producing fluent yet incorrect answers rather than acknowledging uncertainty. A large body of prior work mitigates this problem by improving model capability and factual grounding, incorporating external evidence, and encouraging abstention under uncertainty. Despite these efforts, recent research suggests that, even with error-free training data and explicit abstention examples, models retain a persistent tendency to generate plausible but unsupported continuations under common training and evaluation practices. We call this tendency overcommitment. We propose Unlearning Overcommitment (UnCommit), a post-training framework that treats overcommitment as a behavioural tendency to be suppressed, thereby reducing hallucinated answers. UnCommit estimates a low-dimensional representation subspace in which overcommitment is distinguishable from legitimate answering and general instruction-following, then trains a lightweight LoRA adapter to redirect overcommitted representations toward abstention while preserving desired behaviours. Across dense and Mixture-of-Experts (MoE) models and diverse benchmarks, UnCommit reduces hallucinations through appropriate abstention, achieving a 9.6-percentage-point reduction in false commitment rate over the strongest baseline, while also reducing hallucinated responses on unseen factual benchmarks and largely preserving legitimate answering behaviour.},
 }
 
 @misc{erik_cambria_eae3455851d39f12,
