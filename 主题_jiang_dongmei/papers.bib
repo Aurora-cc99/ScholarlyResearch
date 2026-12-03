@@ -51,6 +51,16 @@
   abstract = {Large language models (LLMs) have remarkable capabilities, but adapting them to specialized domains poses a fundamental question: how should accumulated experience be represented and leveraged?Existing approaches represent experience either as explicit textual artifacts in prompts (e.g., retrieved documents or dialogues) or implicitly within model weights via fine-tuning (e.g., LoRA adapters).However, textual methods are limited by context windows and cannot internalize knowledge, while parametric fine-tuning yields one adapter per task with minimal cross-task skill reuse.We propose ReX (Reusable eXperience), an experience-centric adaptation framework that treats latent experiences -recurring reasoning patterns and skills -as fundamental units for LLM specialization.Our method learns a shared Experience Bank of foundational skill vectors and uses a VAE-based encoder to map each input to a low-dimensional experience code.An Experience Router then dynamically composes the relevant skill vectors from this bank into a lightweight adapter for that input.By reusing skills across inputs, ReX enables implicit knowledge sharing across tasks without any explicit task identifiers.Experiments on multi-task NLP benchmarks show that this approach outperforms standard task-specific fine-tuning, yielding improved generalization through flexible skill reuse.Code is available at https://github. com/iLearn-Lab/ACL26-ReX.},
 }
 
+@misc{jiang_dongmei_74a1c0592a3d9b89,
+  title = {Continuous Dynamic Facial Action Unit Intensity Estimation with Mixture of Experts},
+  author = {Ke Lu and Wei Gan and Dongmei Jiang and Yan Li and Yuxuan Li and Jian Xue},
+  year = {2026},
+  doi = {10.1109/SMC63593.2026.11789068},
+  url = {https://doi.org/10.1109/SMC63593.2026.11789068},
+  howpublished = {SMC},
+  annotation = {中文辅助译名：连续动态面部动作单元强度估计与专家混合},
+}
+
 @misc{jiang_dongmei_ed0e5e61d54688b8,
   title = {Multi-modal prompt learning for facial expression recognition: Leveraging emojis and large language models},
   author = {Ercheng Pei and He Zhao and Tingrui Zhang and Dongmei Jiang and Lang He and Haifeng Chen},
@@ -112,6 +122,7 @@
   url = {https://doi.org/10.1109/LSP.2026.3661892},
   howpublished = {IEEE Signal Process. Lett.},
   annotation = {中文辅助译名：通过跨模态注意力融合和校准去噪生成面部动作单元},
+  abstract = {The advances in diffusion models have enabled high-quality facial image generation. Facial Action Units (AUs), which systematically represent fine-grained expressions through individual facial muscle activations, have recently been incorporated to enable fine-grained face generation. However, existing AU-conditioned methods still face notable limitations: (1) interference between AU and text prompt during condition injection, and (2) absence of AU-specific supervision. To ensure precise expression control and prompt alignment, we propose two complementary modules in the training and inference phases, respectively. The Cross-modality Attention Fusion (CAF) module integrates AU and text features at the attention level during training, mitigating interference and jointly optimizing both expression control and semantic alignment objectives. The Detector-Guided Optimization (DGO) module corrects AU deviations during inference by using a pretrained AU detector to guide each denoising step. This training-free module guides the generation toward the desired AU intensities, improving expression accuracy without affecting identity. Extensive experiments show that our method achieves superior AU alignment and semantic consistency, outperforming prior works on AU MSE, CLIP-I, and FID in all settings.},
 }
 
 @misc{jiang_dongmei_5fbc6a4dd2fdd026,

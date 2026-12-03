@@ -207,6 +207,28 @@
   abstract = {Image diversity remains a fundamental challenge for text-to-image diffusion models. Low-diversity generation often leads to repetitive outputs, increasing sampling redundancy and hindering both creative exploration and downstream applications. A key factor is the tendency of diffusion models to collapse toward strong modes in the learned distribution. Existing attempts to improve diversity, such as steering-based guidance, often introduce distortions that degrade image quality. To address this issue, we propose Token-Prompt Embedding Space Optimization (TPSO), a training-free and model-agnostic module. TPSO introduces learnable parameters to explore underrepresented regions of the token embedding space, reducing the tendency to repeatedly sample from strong modes of the distribution. Meanwhile, a prompt-level semantic constraint regulates distribution shifts, preventing quality degradation while preserving semantic fidelity. Extensive experiments on MS-COCO across three representative diffusion backbones demonstrate that TPSO substantially improves diversity, boosting performance from 1.10 to 4.18, while maintaining image quality with only a modest inference-time overhead of 3.6% to 8.9%. Code is available at: https://github.com/Open-Debin/TPSO.},
 }
 
+@misc{ioannis_patras_a6d9e494c77867c0,
+  title = {Multi-Resolution Parallel Scaling for Video Question Answering at TREC 2026},
+  author = {Andreas Goulas and Ioannis Patras and Vasileios Mezaris},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.37299},
+  url = {https://arxiv.org/abs/2611.37299},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：TREC 2026视频问答的多分辨率并行缩放},
+  abstract = {Parallel inference-time scaling refers to a group of large language model (LLM) scaling techniques that increase inference-time compute via multiple parallel generations. In this paper, we present a novel parallel scaling approach for Video LLMs with reasoning, developed for the CERTH-ITI participation in the TREC 2026 Video Question Answering (VQA) track. We address both multiple-choice (MC) and open-ended answer generation (AG) video QA tasks, which require spatio-temporal reasoning and audio-visual understanding. In contrast to prior work that uses a fixed spatio-temporal resolution across all parallel generation streams, our proposed approach observes the input video under varying spatio-temporal resolutions to capture complementary aspects of the input signal. Information is shared between the $P$ parallel streams by averaging the logits at each decoding step. Motivated by self-consistency decoding, we perform up to $D$ sequential generation attempts, each conditioned on $P$ jointly processed streams, and rank the accepted answers by frequency. For the AG task, we perform training-free adaptation via few-shot prompting by independently sampling examples for each stream and generation attempt, further increasing the diversity of the parallel generations. We report and analyze the results of 4 AG and 5 MC runs submitted to TREC 2026, observing performance gains for the main two-stream parallel configurations over the single-stream Chain-of-Thought baselines. Finally, we re},
+}
+
+@misc{ioannis_patras_5b3f8f40f0ecbf2a,
+  title = {VidSum-R1: Optimizing Video-to-Video Summarization with GRPO},
+  author = {Andreas Goulas and Evlampios Apostolidis and Vasileios Mezaris and Ioannis Patras},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.41138},
+  url = {https://arxiv.org/abs/2611.41138},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：VidSum-R1：使用 GRPO 优化视频到视频摘要},
+  abstract = {Generic video-to-video summarization aims to select informative content from a video to form a video summary under a predefined duration budget. Earlier methods in this domain score frozen visual features or intermediate captions, which limits representation quality. Recent generative approaches based on large language models (LLMs) are typically trained via supervised methods, without explicitly optimizing task-specific metrics. To address these limitations, we introduce VidSum-R1, a framework, which adapts a pretrained video LLM through supervised fine-tuning (SFT) and Group Relative Policy Optimization (GRPO). In contrast to other generative methods that output or score only the selected frames, our model learns an adaptive variable-length interval representation that scores the entire video timeline in a single LLM response. This lets the model adapt the temporal granularity of its scores to each video. SFT establishes this representation from reference importance score annotations. Furthermore, in contrast to prior generative methods that typically perform supervised training only, we introduce GRPO-style training, jointly optimizing two summarization-specific rewards via reinforcement learning (reference-summary overlap and frame-score mean squared error). We evaluate our proposed approach on the large-scale VideoXum and Mr.~HiSum video summarization datasets, showing that our model achieves state-of-the-art results among all compared methods in the literature, across 3},
+}
+
 @misc{ioannis_patras_afc4e2ab6e3aea48,
   title = {ViewSAM: Learning View-aware Cross-modal Semantics for Weakly Supervised Cross-view Referring Multi-Object Tracking},
   author = {Chen Feng and Ioannis Patras and Jiawei Ge and Jiuxin Cao and Fabian Deuser and Gong Wenkang and Xintian Zhang and Wenqing Wu and Juexi Shao and Siyou Li and Bo Liu and Chang Liu},
@@ -397,6 +419,7 @@
   url = {https://doi.org/10.1109/ICCV51701.2025.01784},
   howpublished = {ICCV},
   annotation = {中文辅助译名：用于免训练文本驱动图像翻译的频率引导扩散},
+  abstract = {Current training-free text-driven image translation primarily uses diffusion features (convolution and attention) of pre-trained model as guidance to preserve the style/structure of source image in translated image. However, the coarse guidance at feature level struggles with style (e.g., visual patterns) and structure (e.g., edges) alignment with the source. Based on the observation that the low-/high-frequency components retain style/structure information of image, in this work, we propose training-free Frequency-Guided Diffusion (FGD), which tailors low/high-frequency guidance for style- and structure-guided translation, respectively. For low-frequency guidance (style-guided), we substitute the low-frequency components of diffusion latents from sampling process with those from inversion of source and normalize the obtained latent with composited spectrum to enforce color alignment. For high-frequency guidance (structure-guided), we propose high-frequency alignment and high-frequency injection that compensate each other. High-frequency alignment preserves edges and contour by adjusting the predicted noise with guidance function that aligns high-frequency image regions between sampling and source image. High-frequency injection facilitates layout preservation by injecting high-frequency components of diffusion convolution features (from inversion) to sampling process. Qualitative and quantitative results verify the superiority of our method on style-and structure-guided tran},
 }
 
 @misc{ioannis_patras_051251542070ba39,

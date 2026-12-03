@@ -296,7 +296,7 @@
     "abstract_en": "The reasoning trajectory of a Large Language Model (LLM) is often treated as a verbalized description of its internal reasoning. However, such trajectories can be unfaithful: a model may rely on shortcuts to reach an answer and then post-rationalize the decision with a seemingly coherent chain of thought. Detecting this shortcut reasoning is challenging because existing monitors and verifiers mainly inspect textual traces or final outcomes, rather than how the model's belief in its answer develops during generation. We introduce ConfLens, a framework that tracks the evolution of confidence in the final answer throughout reasoning. Across three shortcut reasoning settings, we observe a common pattern of premature confidence, where shortcut samples become highly confident in the final answer at early reasoning stages. Existing confidence estimation methods, however, show limited generalizability, reliability, or efficiency for detecting this behavior. We therefore propose the Distributional Answer Commitment Score (DACS), a distributional confidence estimator that measures the entropy of the model's probability distribution over answer commitment at each reasoning step. DACS captures how concentrated the model's answer belief is without requiring ground-truth answers or task-specific verifiers. We further convert ConfLens detection results into interpretable signals for reward models to reduce their preference for shortcut reasoning. Experiments on mathematical and code reasoning tasks show that ConfLens with DACS improves shortcut reasoning detection by over 4.3% F1 compared with strong baselines and reduces the mismatch between faithfulness and correctness in reward model preferences.",
     "abstract_zh": "大型语言模型（LLM）的推理轨迹通常被视为其内部推理的口头描述。然而，这样的轨迹可能是不忠实的：模型可能依赖捷径来得出答案，然后用看似连贯的思想链对决策进行事后合理化。检测这种捷径推理具有挑战性，因为现有的监控器和验证器主要检查文本痕迹或最终结果，而不是模型对其答案的信念在生成过程中如何发展。我们引入了 ConfLens，这是一个框架，可以跟踪整个推理过程中最终答案的置信度演变。在三种捷径推理设置中，我们观察到一种常见的过早自信模式，其中捷径...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [
       "多模态与大语言模型",
       "强化学习与决策优化"
@@ -365,7 +365,7 @@
     "abstract_en": "Current diffusion-based makeup transfer methods commonly use the makeup information encoded by off-the-shelf foundation models (e.g., CLIP) as condition to preserve the makeup style of reference image in the generation. Although effective, these works mainly have two limitations: (1) foundation models pre-trained for generic tasks struggle to capture makeup styles; (2) the makeup features of reference image are injected to the diffusion denoising model as a whole for global makeup transfer, overlooking the facial region-aware makeup features (i.e., eyes, mouth, etc) and limiting the regional controllability for region-specific makeup transfer. To address these, in this work, we propose Facial Region-Aware Makeup features (FRAM), which has two stages: (1) makeup CLIP fine-tuning; (2) identity and facial region-aware makeup injection. For makeup CLIP fine-tuning, unlike prior works using off-the-shelf CLIP, we synthesize annotated makeup style data using GPT-o3 and text-driven image editing model, and then use the data to train a makeup CLIP encoder through self-supervised and image-text contrastive learning. For identity and facial region-aware makeup injection, we construct before-and-after makeup image pairs from the edited images in stage 1 and then use them to learn to inject identity of source image and makeup of reference image to the diffusion denoising model for makeup transfer. Specifically, we use learnable tokens to query the makeup CLIP encoder to extract facial region-aware makeup features for makeup injection, which is learned via an attention loss to enable regional control. As for identity injection, we use a ControlNet Union to encode source image and its 3D mesh simultaneously. The experimental results verify the superiority of our regional controllability and our makeup transfer performance. Code is available at https://github.com/zaczgao/Facial_Region-Aware_Makeup.",
     "abstract_zh": "当前基于扩散的化妆迁移方法通常使用现成的基础模型（例如，CLIP）编码的化妆信息作为在生成中保留参考图像的化妆风格的条件。虽然有效，但这些工作主要有两个局限性：（1）针对通用任务预先训练的基础模型难以捕捉化妆风格； （2）将参考图像的妆容特征作为一个整体注入到扩散去噪模型中以进行全局妆容迁移，忽略了面部区域感知的妆容特征（即眼睛、嘴巴等）并限制了特定区域妆容迁移的区域可控性。为了解决这些问题，在这项工作中，我们提出了面部区域感知化妆功能（FRAM），它具有...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（18/1556）",
     "status": "已索引出版/会议记录",
@@ -495,7 +495,7 @@
     "abstract_en": "Autoregressive video diffusion has recently emerged as a promising paradigm for long-video generation, enabling causal synthesis beyond the temporal limits of bidirectional models. Existing forcing-based training strategies reduce exposure bias by conditioning models on their own predictions during rollout, yet minute-scale generation remains challenging due to progressive temporal degradation and constrained motion evolution. In this work, we study the role of temporal KV memory during long-horizon autoregressive inference. Our analysis shows that simply retaining more historical frames does not consistently improve generation quality; instead, both the quantity and temporal placement of memory strongly affect motion dynamics. These findings suggest that temporal memory should be treated as structured context rather than a homogeneous chronological buffer. Motivated by this observation, we introduce Relax Forcing, a training-free memory mechanism for autoregressive video diffusion. Relax Forcing decomposes temporal context into three functional components: Sink frames that provide global stability, Tail frames that preserve short-term continuity, and dynamically selected History frames that supply mid-range motion structure. History frames are selected using a relaxation-based criterion that encourages alignment with global anchors while suppressing redundancy with recent context. This role-aware sparse memory design mitigates error accumulation during long-horizon rollout while preserving motion evolution and reducing attention overhead. Experiments on VBench-Long show that Relax Forcing improves long-video generation, achieving stronger motion dynamics and higher overall scores than existing autoregressive baselines. These results indicate that structured temporal memory is an effective and complementary direction for scalable long-video generation.",
     "abstract_zh": "自回归视频扩散最近已成为长视频生成的一种有前途的范例，使因果合成超越双向模型的时间限制。现有的基于强迫的训练策略通过在推出期间根据模型自身的预测调节模型来减少暴露偏差，但由于渐进的时间退化和受限的运动演化，分钟尺度的生成仍然具有挑战性。在这项工作中，我们研究了时间 KV 记忆在长视野自回归推理中的作用。我们的分析表明，仅仅保留更多历史帧并不能持续提高生成质量；相反，记忆的数量和时间位置都会强烈影响运动动力学。这些发现...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 29,
+    "cited_by_count": 30,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（18/1556）",
     "status": "已索引出版/会议记录",
@@ -1078,7 +1078,7 @@
     "abstract_en": "Low-light imaging has become a popular topic in image processing, with the quality enhancement of low light images being as a significant challenge, due to the difficulty in retaining colors, patterns, texture and style when generating a normal light image. Our objectives are mainly to firstly better preserve texture regions in image enhancement, while, secondly, preserving colors via color histogram blocks and, finally, to enhance the quality of image through dense denoising blocks. Our proposed novel framework, namely HDD-Unet, is a double Unet based on photorealistic style transfer for low-light image enhancement. The proposed low-light image enhancement method combines color histogram-based fusion, Haar wavelet pooling, dense-denoising blocks and U-net as a backbone architecture to enhance the contrast, reduce noise, and improve the visibility of low light images. Experimental results demonstrate that our proposed method outperforms existing methods in terms of PSNR and SSIM quantitative evaluation metrics, reaching or outperforming state-of-the-art accuracy, but with less resources. We also conduct an ablation study to investigate the impact of our approach on overexposed images, and systematic analysis on the late fusion weighting parameters. Multiple experiments were conducted with artificial noise inserted to accomplish more efficient comparison. The results show that the proposed framework enhances accurately images with various gamma corrections. The proposed method represents a significant advance in the field of low light image enhancement and has the potential to address several challenges associated with low light imaging. • Low-light image enhancement based on a combination of two U-Net branches with wavelet transformations, Adaptive Instance Normalization, color histogram blocks and denoising dense blocks. • Analytic framework creation for the HDD-Unet architecture. • Evaluation of the proposed method in a qualitative and a quantitative way.",
     "abstract_zh": "低光成像已成为图像处理中的热门话题，由于生成普通光图像时难以保留颜色、图案、纹理和风格，因此低光图像的质量增强成为一个重大挑战。我们的目标主要是首先在图像增强中更好地保 留纹理区域，其次通过颜色直方图块保留颜色，最后通过密集去噪块增强图像质量。我们提出的新颖框架，即 HDD-Unet，是一种基于照片写实风格传输的双 Unet，用于低光图像增强。所提出的低光图像增强方法结合了基于颜色直方图的融合、Haar 小波池化、密集去噪...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 8,
+    "cited_by_count": 9,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（18/1556）",
     "status": "已索引出版/会议记录",
@@ -1142,7 +1142,7 @@
     "abstract_en": "The recent success of inference-time scaling in large language models has inspired similar explorations in video diffusion. In particular, motivated by the existence of \"golden noise\" that enhances video quality, prior work has attempted to improve inference by optimising or searching for better initial noise. However, these approaches have notable limitations: they either rely on priors imposed at the beginning of noise sampling or on rewards evaluated only on the denoised and decoded videos. This leads to error accumulation, delayed and sparse reward signals, and prohibitive computational cost, which prevents the use of stronger search algorithms. Crucially, stronger search algorithms are precisely what could unlock substantial gains in controllability, sample efficiency and generation quality for video diffusion, provided their computational cost can be reduced. To fill in this gap, we enable efficient inference-time scaling for video diffusion through latent reward guidance, which provides intermediate, informative and efficient feedback along the denoising trajectory. We introduce a latent reward model that scores partially denoised latents at arbitrary timesteps with respect to visual quality, motion quality, and text alignment. Building on this model, we propose LatSearch, a novel inference-time search mechanism that performs Reward-Guided Resampling and Pruning (RGRP). In the resampling stage, candidates are sampled according to reward-normalised probabilities to reduce over-reliance on the reward model. In the pruning stage, applied at the final scheduled step, only the candidate with the highest cumulative reward is retained, improving both quality and efficiency. We evaluate LatSearch on the VBench-2.0 benchmark and demonstrate that it consistently improves video generation across multiple evaluation dimensions compared to the baseline Wan2.1 model.",
     "abstract_zh": "近期在大型语言模型中推理时间尺度的成功，启发了视频扩散领域的类似探索。特别是，受“黄金噪声”的激励，这种噪声能提升视频质量，先前的研究尝试通过优化或寻找更好的初始噪声来改进推理。然而，这些方法存在显著局限：它们要么依赖噪声采样开始时施加的先验值，要么仅基于经过去噪和解码的视频来评估奖励。这导致错误累积、延迟且稀疏的奖励信号以及高昂的计算成本，阻碍了更强搜索算法的使用。关键是，更强的搜索算法正是能够在 c...",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 11,
+    "cited_by_count": 14,
     "topics": [
       "强化学习与决策优化"
     ],
@@ -1247,6 +1247,135 @@
     ],
     "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_affect_bench",
+    "primary_category": "生理情感数据库、基准与综述"
+  },
+  {
+    "title": "Multi-Resolution Parallel Scaling for Video Question Answering at TREC 2026",
+    "title_en": "Multi-Resolution Parallel Scaling for Video Question Answering at TREC 2026",
+    "title_zh": "TREC 2026视频问答的多分辨率并行缩放",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": [
+      "Andreas Goulas",
+      "Ioannis Patras",
+      "Vasileios Mezaris"
+    ],
+    "doi": "10.48550/arxiv.2611.37299",
+    "dblp_key": "",
+    "paper_url": "https://arxiv.org/abs/2611.37299",
+    "pdf_url": "https://arxiv.org/pdf/2611.37299",
+    "source_url": "https://openalex.org/W7241675219",
+    "abstract_en": "Parallel inference-time scaling refers to a group of large language model (LLM) scaling techniques that increase inference-time compute via multiple parallel generations. In this paper, we present a novel parallel scaling approach for Video LLMs with reasoning, developed for the CERTH-ITI participation in the TREC 2026 Video Question Answering (VQA) track. We address both multiple-choice (MC) and open-ended answer generation (AG) video QA tasks, which require spatio-temporal reasoning and audio-visual understanding. In contrast to prior work that uses a fixed spatio-temporal resolution across all parallel generation streams, our proposed approach observes the input video under varying spatio-temporal resolutions to capture complementary aspects of the input signal. Information is shared between the $P$ parallel streams by averaging the logits at each decoding step. Motivated by self-consistency decoding, we perform up to $D$ sequential generation attempts, each conditioned on $P$ jointly processed streams, and rank the accepted answers by frequency. For the AG task, we perform training-free adaptation via few-shot prompting by independently sampling examples for each stream and generation attempt, further increasing the diversity of the parallel generations. We report and analyze the results of 4 AG and 5 MC runs submitted to TREC 2026, observing performance gains for the main two-stream parallel configurations over the single-stream Chain-of-Thought baselines. Finally, we report approximate run durations and recorded generation times per submitted answer, observing a modest latency impact when scaling to $P=2$ parallel generations.",
+    "abstract_zh": "并行推理时间扩展是指一组大语言模型（LLM）扩展技术，通过多重并行生成在推理时增加计算量。在本文中，我们提出了一种用于视频 LLM 推理的新型并行扩展方法，该方法为 CERTH-ITI 参与 TREC 2026 视频问答（VQA）赛道而开发。我们同时处理多项选择（MC）和开放式答案生成（AG）的视频问答任务，这些任务需要时空推理和视听理解。与先前在所有并行生成流中使用固定时空分辨率的工作相比，我们提出的方法以不同的时空分辨率观察输入视频，以捕捉互补的角度...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "多模态与大语言模型"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5031205865，2026-12-03更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "ioannis_patras_a6d9e494c77867c0",
+    "global_record_id": "a6d9e494c77867c0",
+    "scholar_id": "ioannis_patras",
+    "scholar_name": "Ioannis Patras",
+    "scholar_ids": [
+      "ioannis_patras"
+    ],
+    "scholar_names": [
+      "Ioannis Patras"
+    ],
+    "source_record_ids": [
+      "ioannis_patras_a6d9e494c77867c0"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "ioannis_patras": {
+        "category_id": "general_ml_biomed",
+        "label": "通用模式识别、临床脑科学与跨领域应用",
+        "scholar_name": "Ioannis Patras",
+        "secondary_tags": [
+          "多模态与大语言模型"
+        ],
+        "confidence": "low",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "Ioannis Patras：通用模式识别、临床脑科学与跨领域应用"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "general_ml_biomed",
+    "primary_category": "通用模式识别、临床脑科学与跨领域应用"
+  },
+  {
+    "title": "VidSum-R1: Optimizing Video-to-Video Summarization with GRPO",
+    "title_en": "VidSum-R1: Optimizing Video-to-Video Summarization with GRPO",
+    "title_zh": "VidSum-R1：使用 GRPO 优化视频到视频摘要",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": [
+      "Andreas Goulas",
+      "Evlampios Apostolidis",
+      "Vasileios Mezaris",
+      "Ioannis Patras"
+    ],
+    "doi": "10.48550/arxiv.2611.41138",
+    "dblp_key": "",
+    "paper_url": "https://arxiv.org/abs/2611.41138",
+    "pdf_url": "https://arxiv.org/pdf/2611.41138",
+    "source_url": "https://openalex.org/W7241997503",
+    "abstract_en": "Generic video-to-video summarization aims to select informative content from a video to form a video summary under a predefined duration budget. Earlier methods in this domain score frozen visual features or intermediate captions, which limits representation quality. Recent generative approaches based on large language models (LLMs) are typically trained via supervised methods, without explicitly optimizing task-specific metrics. To address these limitations, we introduce VidSum-R1, a framework, which adapts a pretrained video LLM through supervised fine-tuning (SFT) and Group Relative Policy Optimization (GRPO). In contrast to other generative methods that output or score only the selected frames, our model learns an adaptive variable-length interval representation that scores the entire video timeline in a single LLM response. This lets the model adapt the temporal granularity of its scores to each video. SFT establishes this representation from reference importance score annotations. Furthermore, in contrast to prior generative methods that typically perform supervised training only, we introduce GRPO-style training, jointly optimizing two summarization-specific rewards via reinforcement learning (reference-summary overlap and frame-score mean squared error). We evaluate our proposed approach on the large-scale VideoXum and Mr.~HiSum video summarization datasets, showing that our model achieves state-of-the-art results among all compared methods in the literature, across 3 metrics on both datasets, while also studying and highlighting the limitations of the evaluation protocols with respect to the F1 metric.",
+    "abstract_zh": "通用视频到视频摘要旨在从视频中选择信息丰富的内容，以在预定义的时长限制下形成视频摘要。该领域早期的方法对固定的视觉特征或中间字幕进行评分，这限制了表示的质量。基于大型语言模型（LLM）的最新生成方法通常通过监督方式进行训练，而没有明确优化特定任务指标。为了解决这些限制，我们提出了VidSum-R1框架，通过监督微调（SFT）和群体相对策略优化（GRPO）对预训练视频LLM进行适配。与其他仅输出或评分所选帧的生成方法不同，我们的模型学习自适应可变长度的...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "多模态与大语言模型",
+      "强化学习与决策优化"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5031205865，2026-12-03更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "ioannis_patras_5b3f8f40f0ecbf2a",
+    "global_record_id": "5b3f8f40f0ecbf2a",
+    "scholar_id": "ioannis_patras",
+    "scholar_name": "Ioannis Patras",
+    "scholar_ids": [
+      "ioannis_patras"
+    ],
+    "scholar_names": [
+      "Ioannis Patras"
+    ],
+    "source_record_ids": [
+      "ioannis_patras_5b3f8f40f0ecbf2a"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "ioannis_patras": {
+        "category_id": "eeg_affect_bench",
+        "label": "生理情感数据库、基准与综述",
+        "scholar_name": "Ioannis Patras",
+        "secondary_tags": [
+          "多模态与大语言模型",
+          "强化学习与决策优化"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "Ioannis Patras：生理情感数据库、基准与综述"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
     "category_id": "eeg_affect_bench",
     "primary_category": "生理情感数据库、基准与综述"
   },
@@ -1467,7 +1596,7 @@
     "abstract_en": "Vision-Language Models (VLMs) are crucial for applications requiring integrated understanding textual and visual information. However, existing VLMs struggle with long videos due to computational inefficiency, memory limitations, and difficulties in maintaining coherent understanding across extended sequences. To address these challenges, we introduce ReWind, a novel memory-based VLM designed for efficient long video understanding while preserving temporal fidelity. ReWind operates in a two-stage framework. In the first stage, ReWind maintains a dynamic learnable memory module with a novel read-perceive-write cycle that stores and updates instruction-relevant visual information as the video unfolds. This module utilizes learnable queries and cross-attentions between memory contents and the input stream, ensuring low memory requirements by scaling linearly with the number of tokens. In the second stage, we propose an adaptive frame selection mechanism guided by the memory content to identify instruction-relevant key moments. It enriches the memory representations with detailed spatial information by selecting a few high-resolution frames, which are then combined with the memory contents and fed into a Large Language Model (LLM) to generate the final answer. We empirically demonstrate ReWind’s superior performance in visual question answering (VQA) and temporal grounding tasks, surpassing previous methods on long video benchmarks. Notably, ReWind achieves a +13% score gain and a +12% accuracy improvement on the MovieChat-1K VQA dataset and an +8% mIoU increase on Charades-STA for temporal grounding.",
     "abstract_zh": "视觉语言模型 (VLM) 对于需要综合理解文本和视觉信息的应用至关重要。然而，由于计算效率低下、内存限制以及在扩展序列之间保持连贯理解的困难，现有的 VLM 很难处理长视频。为了应对这些挑战，我们推出了 ReWind，这是一种新型的基于内存的 VLM，旨在高效理解长视频，同时保持时间保真度。 ReWind 在两阶段框架中运行。在第一阶段，ReWind 维护一个动态可学习内存模块，具有新颖的读取-感知-写入周期，可随着视频展开存储和更新与指令相关的视觉信息。该模块利用可学习的查询和...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 38,
+    "cited_by_count": 41,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -1532,7 +1661,7 @@
     "abstract_en": "Learning with Noisy Labels (LNL) reduces reliance on high-quality labeled data but often overlooks open-set noise, where noisy samples belong to unknown classes, unlike closed-set noise within known categories.This paper advances LNL by reformulating the problem to incorporate open-set noise through a complete noise transition matrix, enabling a theoretical comparison of its impact on classification error rates against closed-set noise. Our analysis reveals that open-set noise induces smaller error increases, with distinct effects from 'hard' (semantically similar to inliers) and 'easy' (dissimilar) variants. We evaluate entropy-based detection, finding it effective only for easy open-set noise, and propose solutions leveraging vision-language models and self-supervised learning to address hard noise challenges. For empirical validation, we introduce CIFAR100-O, ImageNet-O, and a WebVision open-set test set, enabling robust benchmarking of LNL methods under open-set noise conditions. Recognizing classification accuracy's limitations in capturing model robustness, we advocate out-of-distribution (OOD) detection as a complementary metric. Our theoretical and empirical results highlight the unique challenges of open-set noise, offering new tools and evaluation frameworks to enhance LNL robustness in real-world scenarios.",
     "abstract_zh": "使用噪声标签学习 (LNL) 减少了对高质量标记数据的依赖，但经常忽略开集噪声，其中噪声样本属于未知类别，这与已知类别内的闭集噪声不同。本文通过重新表述问题，通过完整的噪声转移矩阵合并开集噪声，从而从理论上比较其对分类错误率和闭集噪声的影响，从而改进了 LNL。我们的分析表明，开集噪声会导致较小的误差增加，与“硬”（语义上与内点相似）和“简单”（不相似）变体具有明显的影响。我们评估基于熵的检测，发现它仅对简单的开放集噪声有效，并提出利用视觉语言的解决方案......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 7,
+    "cited_by_count": 9,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -1846,7 +1975,7 @@
     "abstract_en": "Current facial expression recognition (FER) models are often designed in a supervised learning manner and thus are constrained by the lack of large-scale facial expression images with high-quality annotations. Consequently, these models often fail to generalize well, performing poorly on unseen images in inference. Vision-language-based zero-shot models demonstrate a promising potential for addressing such challenges. However, these models lack task-specific knowledge and therefore are not optimized for the nuances of recognizing facial expressions. To bridge this gap, this work proposes a novel method, Exp-CLIP, to enhance zero-shot FER by transferring the task knowledge from large language models (LLMs). Specifically, based on the pre-trained vision-language encoders, we incorporate a projection head designed to map the initial joint vision-language space into a space that captures representations of facial actions. To train this projection head for subsequent zero-shot predictions, we propose to align the projected visual representations with task-specific semantic meanings derived from the LLM encoder, and the text instruction-based strategy is employed to customize the LLM knowledge. Given unlabelled facial data and efficient training of the projection head, Exp-CLIP achieves superior zero-shot results to the CLIP models and several other large vision-language models (LVLMs) on seven in-the-wild FER datasets. The code is available at https://github.com/zengqunzhao/Exp-CLIP.",
     "abstract_zh": "当前的面部表情识别（FER）模型通常以监督学习的方式设计，因此受到缺乏具有高质量注释的大规模面部表情图像的限制。因此，这些模型通常无法很好地泛化，在推理中对未见过的图像表现不佳。基于视觉语言的零样本模型展示了解决此类挑战的巨大潜力。然而，这些模型缺乏特定于任务的知识，因此没有针对识别面部表情的细微差别进行优化。为了弥补这一差距，这项工作提出了一种新方法 Exp-CLIP，通过迁移大型语言模型 (LLM) 的任务知识来增强零样本 FER。具体来说，根据预...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 49,
+    "cited_by_count": 50,
     "topics": [
       "情感理解",
       "多模态与大语言模型"
@@ -2353,10 +2482,10 @@
     "paper_url": "https://doi.org/10.1109/ICCV51701.2025.01784",
     "pdf_url": "",
     "source_url": "https://dblp.org/rec/conf/iccv/GaoSZDP25",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "cited_by_count": 5,
+    "abstract_en": "Current training-free text-driven image translation primarily uses diffusion features (convolution and attention) of pre-trained model as guidance to preserve the style/structure of source image in translated image. However, the coarse guidance at feature level struggles with style (e.g., visual patterns) and structure (e.g., edges) alignment with the source. Based on the observation that the low-/high-frequency components retain style/structure information of image, in this work, we propose training-free Frequency-Guided Diffusion (FGD), which tailors low/high-frequency guidance for style- and structure-guided translation, respectively. For low-frequency guidance (style-guided), we substitute the low-frequency components of diffusion latents from sampling process with those from inversion of source and normalize the obtained latent with composited spectrum to enforce color alignment. For high-frequency guidance (structure-guided), we propose high-frequency alignment and high-frequency injection that compensate each other. High-frequency alignment preserves edges and contour by adjusting the predicted noise with guidance function that aligns high-frequency image regions between sampling and source image. High-frequency injection facilitates layout preservation by injecting high-frequency components of diffusion convolution features (from inversion) to sampling process. Qualitative and quantitative results verify the superiority of our method on style-and structure-guided translation tasks.",
+    "abstract_zh": "当前免训练的文本驱动图像翻译主要使用预训练模型的扩散特征（卷积和注意力）作为指导，以在翻译图像中保留源图像的风格/结构。然而，特征层面的粗略指导在风格（例如，视觉模式）和结构（例如，边缘）与源图像对齐方面存在困难。基于低/高频分量保留图像风格/结构信息的观察，在本工作中，我们提出了免训练的频率引导扩散（FGD），分别为风格引导和结构引导的翻译量身定制低/高频指导。对于低频指导（风格引导），我们用扩散潜在表示的低频分量替代...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 6,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（18/1556）",
     "status": "已索引出版/会议记录",
@@ -2416,7 +2545,7 @@
     "abstract_en": "This paper presents the overview of the runs related to the Ad-hoc Video Search (AVS) and Video Question Answering (VQA) tracks of TRECVID 2025 on behalf of the CERTH-ITI team. For the AVS track, we introduce a two-stage framework built on foundation models. In the first stage, multiple vision-language models (VLMs) encode both the input query, augmented through LLM-generated rephrasings, and the candidate video shots, producing weighted similarity scores for initial retrieval. In the second stage, we utilize a Multimodal-LLM(MLLM)-based reranking module that evaluates the semantic alignment between each shot among the top-N highest-ranked ones and the original query, generating updated relevance scores for reordering these shots. This MLLM-driven reranking significantly improves contextual matching and produces more accurate final rankings without requiring any model training. Regarding the VQA track, we fine-tune an audio-visual MLLM model on the provided TRECVID training dataset and we implement an inference-time scaling technique to enhance the multimodal understanding capabilities of the MLLM. For the open-ended Answer Generation (AG) task, we aggregate multiple model responses per question via a majority vote. The responses are generated with greedy sampling from different random frame subsets of the video and they are ranked based on the number of votes. For the Multiple-Choice (MC) task, instead of voting, we use mean pooling on the logits assigned by the fine-tuned model to each candidate response. Through the combination of fine-tuning and frame subset ensembling we achieve the highest score across 3 metrics in the VQA AG task and the second highest in the VQA MC task.",
     "abstract_zh": "本文代表 CERTH-ITI 团队概述了 TRECVID 2025 的临时视频搜索 (AVS) 和视频问答 (VQA) 轨道相关的运行情况。对于 AVS 赛道，我们引入了一个基于基础模型构建的两阶段框架。在第一阶段，多个视觉语言模型 (VLM) 对输入查询（通过 LLM 生成的改写进行增强）和候选视频镜头进行编码，生成用于初始检索的加权相似度分数。在第二阶段，我们利用基于 Multimodal-LLM (MLLM) 的重新排序模块，该模块评估排名最高的前 N 个镜头中的每个镜头与原始查询之间的语义对齐，生成更新的相关性分数以对这些镜头重新排序。这个MLLM...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 2,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -2615,7 +2744,7 @@
     "abstract_en": "The steady improvement of Diffusion Models for visual synthesis has given rise to many new and interesting use cases of synthetic images but also has raised concerns about their potential abuse, which poses significant societal threats. To address this, fake images need to be detected and attributed to their source model, and given the frequent release of new generators, realistic applications need to consider an Open-Set scenario where some models are unseen at training time. Existing forensic techniques are either limited to Closed-Set settings or to GAN-generated images, relying on fragile frequency-based \"fingerprint\" features. By contrast, we propose a simple yet effective framework that incorporates features from large pre-trained foundation models to perform Open-Set origin attribution of synthetic images produced by various generative models, including Diffusion Models. We show that our method leads to remarkable attribution performance, even in the low-data regime, exceeding the performance of existing methods and generalizes better on images obtained from a diverse set of architectures. We make the code publicly available at: https://github.com/ciodar/UniversalAttribution.",
     "abstract_zh": "用于视觉合成的扩散模型的稳步改进催生了许多新的有趣的合成图像应用场景，但也引发了对其潜在滥用的担忧，这对社会构成了重大威胁。为应对这一问题，需要检测假图像并将其归因于其源模型，并且鉴于新生成器的频繁发布，现实应用需要考虑一个开放集场景，其中一些模型在训练时是未见过的。现有取证技术要么仅限于封闭集设置，要么仅限于GAN生成的图像，依赖脆弱的基于频率的“指纹”特征。相比之下，我们提出了一个简单但有效的框架，结合了大型预训练模型的特征...",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 25,
+    "cited_by_count": 26,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（18/1556）",
     "status": "已索引出版/会议记录",
@@ -3280,7 +3409,7 @@
     "abstract_en": "To address computational and memory limitations of Large Multimodal Models in the Video Question-Answering task, several recent methods extract textual representations per frame (e.g., by captioning) and feed them to a Large Language Model (LLM) that processes them to produce the final response. However, in this way, the LLM does not have access to visual information and often has to process repetitive textual descriptions of nearby frames. To address those shortcomings, in this paper, we introduce VidCtx, a novel training-free VideoQA framework which integrates both modalities, i.e. both visual information from input frames and textual descriptions of others frames that give the appropriate context. More specifically, in the proposed framework a pre-trained Large Multimodal Model (LMM) is prompted to extract at regular intervals, question-aware textual descriptions (captions) of video frames. Those will be used as context when the same LMM will be prompted to answer the question at hand given as input a) a certain frame, b) the question and c) the context/caption of an appropriate frame. To avoid redundant information, we chose as context the descriptions of distant frames. Finally, a simple yet effective max pooling mechanism is used to aggregate the frame-level decisions. This methodology enables the model to focus on the relevant segments of the video and scale to a high number of frames. Experiments show that VidCtx achieves competitive performance among approaches that rely on open models on three public Video QA benchmarks, NExT-QA, IntentQA and STAR. Our code is available at https://github.com/IDT-ITI/VidCtx.",
     "abstract_zh": "为了解决视频问答任务中大型多模态模型的计算和内存限制，最近的几种方法提取每帧的文本表示（例如，通过字幕）并将它们提供给大型语言模型（LLM），由其处理它们以产生最终响应。然而，通过这种方式，大语言模型无法访问视觉信息，并且通常必须处理附近帧的重复文本描述。为了解决这些缺点，在本文中，我们引入了 VidCtx，这是一种新颖的免训练 VideoQA 框架，它集成了两种模式，即来自输入帧的视觉信息和提供适当上下文的其他帧的文本描述。更具体地说，在提议的框架中......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 4,
+    "cited_by_count": 5,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -3349,7 +3478,7 @@
     "abstract_en": "Recognising emotions in context involves identifying an individual’s apparent emotions while considering contextual cues from the surrounding scene. Previous approaches to this task have typically designed explicit scene-encoding architectures or incorporated external scene-related information, such as captions. However, these methods often utilise limited contextual information or rely on intricate training pipelines to decouple noise from relevant information. In this work, we leverage the capabilities of Vision-and-Large-Language Models (VLLMs) to enhance in-context emotion classification in a more straightforward manner. Our proposed method follows a simple yet effective two-stage approach. First, we prompt VLLMs to generate natural language descriptions of the subject’s apparent emotion in relation to the visual context. Second, the descriptions, along with the visual input, are used to train a transformer-based architecture that fuses text and visual features before the final classification task. This method not only simplifies the training process but also significantly improves performance. Experimental results demonstrate that the textual descriptions effectively guide the model to constrain the noisy visual input, allowing our fused architecture to outperform individual modalities. Our approach achieves state-of-the-art performance across three datasets, BoLD, EMOTIC, and CAER-S, without bells and whistles. Our code will be made publicly available.",
     "abstract_zh": "识别情境中的情绪涉及识别个人的明显情绪，同时考虑周围场景的情境线索。以前执行此任务的方法通常设计了显式场景编码架构或合并了外部场景相关信息，例如字幕。然而，这些方法通常利用有限的上下文信息或依赖复杂的训练管道来将噪声与相关信息分离。在这项工作中，我们利用视觉和大语言模型（VLLM）的功能以更直接的方式增强上下文情绪分类。我们提出的方法遵循简单而有效的两阶段方法。首先，我们提示 VLLM 生成自然 LAN...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 44,
+    "cited_by_count": 46,
     "topics": [
       "情感理解"
     ],

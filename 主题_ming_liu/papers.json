@@ -817,7 +817,7 @@
     "abstract_en": "Hybrid-bonding (HB)-based 3-D-stacked DRAM (3D-DRAM) processing-near-memory (PNM) architectures are emerging as a compelling solution for large language model (LLM) inference, offering high memory bandwidth (BW), low latency, and superior energy efficiency. Despite their potential, widespread adoption is limited by a lack of design-centric analytical frameworks, integration feasibility studies, and comprehensive silicon-based characterization. To address these issues, this article conducts a comprehensive PNM-based analysis of the HB and mini-TSV 3-D integration architecture, including rigorous evaluations of thermal characteristics, signal integrity, and reliability, and presents an HB-based 3-D PNM test chip featuring a novel two-DRAM-one-logic stacked configuration. Our design vertically integrates a 28-nm CMOS logic die with two 25-nm DRAM dies to achieve a 1-GB DRAM capacity while applying a DDR4-compatible interface to facilitate seamless integration into general-purpose systems. A custom 3D-DRAM memory controller, coupled with direct memory access (DMA)-assisted RISC-V accelerators (ACCs), enables high-throughput near-memory computation. The test chip achieves a BW density of 12.77 GB/s/mm2, a memory density of 99.4 Mb/mm2, and a memory energy efficiency of 0.67 pJ/bit at a 1.2-GHz logic operating frequency. Silicon measurements demonstrate energy efficiency improvements of 90.3% and 62.6% for GEMV and TS-GEMM inference workloads, respectively, relative to graphics processing unit (GPU)-based baselines, validating the efficacy of 3-D PNM for next-generation inference applications.",
     "abstract_zh": "基于混合键合（HB）的三维堆栈 DRAM（3D-DRAM）处理近内存（PNM）架构正逐渐成为大型语言模型（LLM）推理的有力解决方案，具备高内存带宽（BW）、低延迟和卓越的能效。尽管具有潜力，但由于缺乏以设计为中心的分析框架、集成可行性研究以及全面的硅基表征，广泛应用仍受限。为解决这些问题，本文对HB和mini-TSV三维集成架构进行了基于PNM的全面分析，包括对热特性、信号完整性和可靠性的严谨评估，并介绍了一款基于HB的3D PNM测试芯片，采用了一种新型双DRAM-1......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -1974,7 +1974,7 @@
     "source_url": "https://dblp.org/rec/journals/jssc/HeZZMCLZCLZL26.html",
     "openalex_id": "https://openalex.org/W4410809258",
     "openalex_author_id": "",
-    "cited_by_count": 15,
+    "cited_by_count": 18,
     "abstract_en": "Large language models (LLMs) have demonstrated exceptional performance in complex artificial intelligence (AI) tasks. However, their rapidly increasing parameter sizes lead to significant communication and computational overhead, posing challenges to the energy efficiency (EEF) and memory footprint of AI processors. Compute-in-memory (CIM) architecture has emerged as a promising solution to alleviate bandwidth constraints and improve EEF. Nonetheless, both integer (INT) and floating-point (FP) CIM implementations struggle with the trade-off between accuracy and memory requirement when applied to LLMs. Outlier-aware quantization (OAQ), which employs low-precision formats for normal values and retains FP formats for high-magnitude outliers, has proven effective in matching the accuracy of full-FP baselines and has become a mainstream approach for efficient LLM deployment. Therefore, this work presents OA-CIM, an SRAM-based digital CIM macro that facilitates element-wise hybrid processing of BF16 outliers and INT4 normal values. The major contributions are: 1) an LUT-based multiply-and-accumulate (MAC) circuit design, which supports efficient FP/INT-compatible (FIC) MAC operations; 2) anxor-sharing non-maximum exponent gating scheme that reduces latency and area by bypassing unnecessary exponent comparisons in FP dataflow; and 3) a sparsity-aware readout circuit with distribution-offset weight encoding (DOWE) to mitigate the power-intensive charging/discharging process on the bitline. A 22-nm 512-kB 8T SRAM OA-CIM prototype is fabricated, which achieves an EEF of 346.6 TOPS/W in INT4 mode and 249.5 TFLOPS/W in outlier mode, representing a$2.7{\\times }$to$3.1{\\times }$improvement over state-of-the-art mixed-precision CIMs.",
     "abstract_zh": "大型语言模型 (LLM) 在复杂的人工智能 (AI) 任务中表现出了卓越的性能。然而，它们快速增加的参数大小导致大量的通信和计算开销，对人工智能处理器的能源效率（EEF）和内存占用提出了挑战。内存计算 (CIM) 架构已成为缓解带宽限制和提高 EEF 的有前景的解决方案。尽管如此，当应用于 LLM 时，整数 (INT) 和浮点 (FP) CIM 实现都在精度和内存需求之间进行权衡。离群值感知量化 (OAQ)，它对正常值采用低精度格式，并针对高幅度离群值保留 FP 格式，h...",
     "abstract_source": "openalex_doi",
@@ -2060,7 +2060,7 @@
     "abstract_en": "Near-infrared and short-wave infrared dual-band detection has emerged as a pivotal enabling technology in across diverse applications spanning material identification, biological diagnostics, and machine vision. Current dual-band device architectures based on vertically stacked photodetectors such as those employing two-dimensional materials or back-illuminated colloidal quantum dots remain constrained by limited large-area manufacturability and incompatibility with standard readout integrated circuits. Here, we report a top-illuminated p-i-n-i-p dual-band photodetector using two distinct sizes of solution-processed PbS colloidal quantum dots, which enables bias-switchable spectral response between near-infrared and short-wave infrared regimes. The device achieves a specific detectivity exceeding 1×1011 cm·Hz1/2·W-1 in both bands, with short-wave infrared crosstalk of 0.5% and near-infrared crosstalk of 7.7%. The successful fabrication of a monolithic integrated 128×128 dual-band focal plane array showcases a functional dual-band infrared imager. This work establishes a scalable and silicon-compatible platform toward high-performance, low-cost dual-band infrared imagers.",
     "abstract_zh": "近红外和短波红外双波段探测已成为一种关键的赋能技术，广泛应用于材料识别、生物诊断和机器视觉等多种领域。当前基于垂直堆叠光电探测器的双波段器件架构，例如使用二维材料或背照式胶体量子点的器件，仍然受限于大面积制造能力有限以及与标准读取集成电路的不兼容性。在此，我们报道了一种顶照式p-i-n-i-p双波段光电探测器，采用两种不同尺寸的溶液处理PbS胶体量子点，实现了近红外与短波红外区域之间的电压可切换光谱响应……",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 12,
+    "cited_by_count": 13,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5100642558，2026-11-27更新）",
     "status": "已索引出版记录",
@@ -2164,6 +2164,65 @@
     "category_id": "eeg_affect",
     "primary_category": "情感脑电与多模态生理信号",
     "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
+  },
+  {
+    "title": "Nucleation suppression by charge screening on grain boundaries: A kinetic model for bulk imprint in polycrystalline ferroelectric thin films",
+    "title_en": "Nucleation suppression by charge screening on grain boundaries: A kinetic model for bulk imprint in polycrystalline ferroelectric thin films",
+    "title_zh": "通过晶界电荷屏蔽实现成核抑制：多晶铁电薄膜中体积印记的动力学模型",
+    "year": 2026,
+    "venue": "Physical Review Applied",
+    "authors": [
+      "Huanhuan Tian",
+      "Jianguo Yang",
+      "Ming Liu"
+    ],
+    "doi": "10.1103/sj7p-6lkc",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1103/sj7p-6lkc",
+    "pdf_url": "https://arxiv.org/pdf/2512.13748",
+    "source_url": "https://openalex.org/W7171553052",
+    "abstract_en": "The imprint effect, a major reliability issue in ferroelectric memories, degrades the device by shifting the coercive field over time. This work reviews existing imprint models and introduces a phase-field model for polycrystalline thin films. The model identifies grain-boundary charge screening (GBCS) as a key bulk imprint mechanism. It demonstrates that the depolarization field near grain boundaries attracts trapped charges, which in turn suppress domain nucleation for reverse polarization switching. Furthermore, the model reveals that domain wall motion is essential for the GBCS mechanism to induce imprint in a thin film and can explain the widened hysteresis loop observed in experiments. These findings provide new insights into imprint physics and advance strategies for improving ferroelectric memory reliability.",
+    "abstract_zh": "印记效应是铁电存储器中的一个主要可靠性问题，会通过随着时间变化移动矫顽场而使器件性能下降。本文回顾了现有的印记模型，并提出了多晶薄膜的相场模型。该模型确定晶界电荷屏蔽（GBCS）是一个关键的体相印记机制。研究表明，晶界附近的去极化场会吸引被困电荷，而这些电荷反过来抑制反向极化切换的畴核化。此外，模型显示，畴壁运动对于GBCS机制在薄膜中引发印记是必不可少的，并能够解释实验中观察到的滞回环扩展现象。这些发现为印记提供了新的见解...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 2,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5100642558，2026-12-03更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "ming_liu_d35380ae1e2b6520",
+    "global_record_id": "d35380ae1e2b6520",
+    "scholar_id": "ming_liu",
+    "scholar_name": "刘明",
+    "scholar_ids": [
+      "ming_liu"
+    ],
+    "scholar_names": [
+      "刘明"
+    ],
+    "source_record_ids": [
+      "ming_liu_d35380ae1e2b6520"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "ming_liu": {
+        "category_id": "eeg_benchmark",
+        "label": "脑电基准、数据与评测",
+        "scholar_name": "刘明",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "刘明：脑电基准、数据与评测"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_benchmark",
+    "primary_category": "脑电基准、数据与评测"
   },
   {
     "title": "A 0.45% Relative Inaccuracy (3 σ) PMOS Threshold Voltage-Based Cryo-CMOS Temperature Sensor Operating From 4 to 410 K",
@@ -2913,7 +2972,7 @@
     "source_url": "https://openalex.org/W4409486619",
     "openalex_id": "https://openalex.org/W4409486619",
     "openalex_author_id": "https://openalex.org/A5100642558",
-    "cited_by_count": 251,
+    "cited_by_count": 253,
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
@@ -3148,7 +3207,7 @@
     "source_url": "https://openalex.org/W4411886624",
     "openalex_id": "https://openalex.org/W4411886624",
     "openalex_author_id": "https://openalex.org/A5100642558",
-    "cited_by_count": 78,
+    "cited_by_count": 81,
     "abstract_en": "Real-time sensing and processing of tactile information are essential to enhance the capability of artificial electronic skins (e-skins), enabling unprecedented intelligent applications in tactile exploration and object manipulation. However, conventional tactile e-skin systems typically execute redundant data transfer and conversion for decision making due to their physical separation between sensors and processing units, leading to high transmission latency and power consumption. Here, we report an in-sensor tactile computing system based on a flexible capacitive pressure sensor array. This system utilizes multiple connected sensor networks to execute in-situ analog multiplication and accumulation operations, achieving both tactile sensing and computing functionalities. We experimentally implemented the in-sensor tactile computing system for low-level tactile sensory processing tasks including noise reduction and edge detection. The consumed power for single sensing-computing operation is over 22 times lower than that of a conventional mixed electronic system. These results demonstrate that our capacitive in-sensor computing system paves a promising way for power-constrained applications such as robotics and human-machine interfaces.",
     "abstract_zh": "触觉信息的实时传感和处理对于增强人造电子皮肤（e-skins）的能力至关重要，从而在触觉探索和物体操纵方面实现前所未有的智能应用。然而，传统的触觉电子皮肤系统由于传感器和处理单元之间的物理分离，通常会执行冗余数据传输和转换以进行决策，从而导致高传输延迟和功耗。在这里，我们报告了一种基于柔性电容压力传感器阵列的传感器内触觉计算系统。该系统利用多个连接的传感器网络执行原位模拟乘法和累加运算，实现触觉传感...",
     "abstract_source": "openalex_verified",
@@ -3529,6 +3588,65 @@
     "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
   },
   {
+    "title": "Intrinsic threshold electric field for domain wall motion in ferroelectrics based on a discretized phase-field model",
+    "title_en": "Intrinsic threshold electric field for domain wall motion in ferroelectrics based on a discretized phase-field model",
+    "title_zh": "基于离散相场模型的铁电体中畴壁运动的本有阈值电场",
+    "year": 2025,
+    "venue": "Physical review. B./Physical review. B",
+    "authors": [
+      "Huanhuan Tian",
+      "Jianguo Yang",
+      "Ming Liu"
+    ],
+    "doi": "10.1103/physrevb.111.064102",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1103/physrevb.111.064102",
+    "pdf_url": "https://arxiv.org/pdf/2409.12496",
+    "source_url": "https://openalex.org/W4407156649",
+    "abstract_en": "With the development of ferroelectric memories, it is becoming increasingly important to understand the ferroelectric switching behaviors at small applied electric fields. In this paper we use discretized phase-field models to systematically investigate the intrinsic threshold electric field (TEF) to drive flat ${180}^{\\ensuremath{\\circ}}$ and ${90}^{\\ensuremath{\\circ}}$ domain walls (DWs), which cannot be captured by continuum models. The results show that this TEF increases as the ratio of DW width to unit-cell size decreases, and it becomes significant if the DW width is thinner than two unit cells. The results are qualitatively consistent with existing first-principles studies and cryogenic experiments. In addition, this work proposes a conceptual model to explain the activation electric field (AEF) observed in experiments at room temperature. This work improves the understanding of DW motion kinetics at small applied fields and shows that the mesh size and orientation are both important for the phase-field modeling of the above process.",
+    "abstract_zh": "随着铁电存储器的发展，理解在小外加电场下的铁电开关行为变得越来越重要。本文利用离散相场模型系统性研究驱动平坦 ${180}^{\\ensuremath{\\circ}}$ 和 ${90}^{\\ensuremath{\\circ}}$ 的磁域壁（DW），这些壁面无法被连续介质模型捕捉。结果表明，随着DW宽度与单位胞尺寸的比值减小，这个TEF会增加;如果DW宽度小于两个单位胞，TEF就变得显著。结果与现有第一原理研究和低温实验在定性上一致。此外，本研究还提出了一个......",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 7,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5100642558，2026-12-03更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "ming_liu_c5f3ae6804457ba0",
+    "global_record_id": "c5f3ae6804457ba0",
+    "scholar_id": "ming_liu",
+    "scholar_name": "刘明",
+    "scholar_ids": [
+      "ming_liu"
+    ],
+    "scholar_names": [
+      "刘明"
+    ],
+    "source_record_ids": [
+      "ming_liu_c5f3ae6804457ba0"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "ming_liu": {
+        "category_id": "eeg_benchmark",
+        "label": "脑电基准、数据与评测",
+        "scholar_name": "刘明",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "刘明：脑电基准、数据与评测"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_benchmark",
+    "primary_category": "脑电基准、数据与评测"
+  },
+  {
     "title": "First Demonstration of IGO-IGZO Based In-Sensormemory Computing Enables Dual-Stream C-RNN for Software-Level Accuracy Spatiotemporal Machine Vision",
     "title_en": "First Demonstration of IGO-IGZO Based In-Sensormemory Computing Enables Dual-Stream C-RNN for Software-Level Accuracy Spatiotemporal Machine Vision",
     "title_zh": "基于IGO-IGZO的传感器内存内计算首次演示，实现双流C-RNN，实现软件级的时空机器视觉精度",
@@ -3697,7 +3815,7 @@
     "source_url": "https://openalex.org/W4408682932",
     "openalex_id": "https://openalex.org/W4408682932",
     "openalex_author_id": "https://openalex.org/A5100642558",
-    "cited_by_count": 25,
+    "cited_by_count": 26,
     "abstract_en": "Neuromorphic electronic devices mimicking the structure and functionality of biological counterparts have shown promising applications in biorealistic computing and bioelectronic interfaces. However, current neuromorphic systems comprising synapses and neurons typically exhibit complex integrated structures and lack chemically mediated characteristics, hindering them from direct biointerfacing. Here, we report a compact artificial synapse-neuron module (ASNM) by seamlessly integrating an organic electrochemical synaptic transistor and a niobium dioxide Mott memristor, showing the chemically mediated synaptic plasticity and highly stable spiking characteristics (>10 10 cycles). Sodium ions and dopamine neurotransmitter induce the short-term and long-term plasticity of synaptic transistors, respectively, thus enabling temporary and long-term modulation of the ASNM’s firing frequency in a bioplausible range (0–100 Hz). Furthermore, we construct a chemically mediated artificial neuromuscular system based on the ASNM, which could replicate the learning processes of a shooting basketball. These results demonstrate that our ASNM could achieve multiple biorealistic functionalities including sensing, synaptic plasticity, and spiking in a compact structure, providing a promising way for direct biointerfacing.",
     "abstract_zh": "模仿生物对应物的结构和功能的神经形态电子设备在生物现实计算和生物电子接口中显示出有前景的应用。然而，当前包含突触和神经元的神经形态系统通常表现出复杂的集成结构，并且缺乏化学介导的特征，阻碍了它们直接的生物界面连接。在这里，我们报告了一种紧凑的人工突触神经元模块（ASNM），通过无缝集成有机电化学突触晶体管和二氧化铌莫特忆阻器，显示出化学介导的突触可塑性和高度稳定的尖峰特性（> 10 10 个循环）。钠离子和多巴胺神经递质诱发短期...",
     "abstract_source": "openalex_verified",
@@ -4620,6 +4738,65 @@
     "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
   },
   {
+    "title": "Depolarization and high permittivity in ferroelectric nanopillar capacitors caused by domain relaxation: A phase-field study",
+    "title_en": "Depolarization and high permittivity in ferroelectric nanopillar capacitors caused by domain relaxation: A phase-field study",
+    "title_zh": "铁电纳米柱电容器中由域弛豫引起的去极化和高介电常数：相场研究",
+    "year": 2025,
+    "venue": "Physical Review Applied",
+    "authors": [
+      "Huanhuan Tian",
+      "Jianguo Yang",
+      "Ming Liu"
+    ],
+    "doi": "10.1103/qfcp-3q49",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1103/qfcp-3q49",
+    "pdf_url": "",
+    "source_url": "https://openalex.org/W4414468023",
+    "abstract_en": "Hafnia-based ferroelectric materials have enabled ferroelectric memory scaling to sub-20-nm nodes. Yet, the impact of nanopillar structures on ferroelectric switching dynamics remains unclear. In this work, we employ phase-field simulations to study domain evolution during and after switching in nanopillar capacitors. Our results reveal that the nanopillar geometry can cause depolarization behavior. A combination of thick domain walls, small pillar radius, and proper grain orientation should result in significant depolarization, characterized by a large maximum depolarization, a short depolarization time, and strong resistance to nonideal effects. This depolarization behavior is potentially beneficial for applications requiring high-permittivity dielectrics (such as next-generation DRAM), but needs to be suppressed for nonvolatile memory applications. We conclude by discussing the limitations and potential extensions of this work.",
+    "abstract_zh": "基于HfO₂的铁电材料已经实现了铁电存储器向亚20纳米节点的扩展。然而，纳米柱结构对铁电开关动态的影响仍不清楚。在本工作中，我们采用相场模拟研究了纳米柱电容器在开关过程中及开关后域演化。我们的结果显示，纳米柱几何结构可能引起去极化行为。厚的畴壁、小的柱半径以及适当的晶粒取向的组合应导致显著的去极化，其特征为较大的最大去极化、较短的去极化时间以及对非理想效应的强抗性。这种去极化行为可能有利于需要高介电常数的应用...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 6,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5100642558，2026-12-03更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "ming_liu_abeff3645ccc09c5",
+    "global_record_id": "abeff3645ccc09c5",
+    "scholar_id": "ming_liu",
+    "scholar_name": "刘明",
+    "scholar_ids": [
+      "ming_liu"
+    ],
+    "scholar_names": [
+      "刘明"
+    ],
+    "source_record_ids": [
+      "ming_liu_abeff3645ccc09c5"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "ming_liu": {
+        "category_id": "eeg_benchmark",
+        "label": "脑电基准、数据与评测",
+        "scholar_name": "刘明",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "刘明：脑电基准、数据与评测"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_benchmark",
+    "primary_category": "脑电基准、数据与评测"
+  },
+  {
     "title": "Observation of ferron transport in ferroelectrics",
     "title_en": "Observation of ferron transport in ferroelectrics",
     "title_zh": "铁电体中铁输运的观察",
@@ -4721,7 +4898,7 @@
     "source_url": "https://dblp.org/rec/journals/ncs/XuWHLZYQWXSLML25.html",
     "openalex_id": "https://openalex.org/W4412819467",
     "openalex_author_id": "https://openalex.org/A5100607859",
-    "cited_by_count": 11,
+    "cited_by_count": 12,
     "abstract_en": "Abstract Current quantum chemistry and material science are dominated by first-principles methodologies (e.g., density function theory, DFT) running on digital computing platforms, which are widely used for modelling electronic and ionic interactions. However, this computational paradigm faces significant challenges as the system scales up, due to the computational complexity of DFT alongside the energy efficiency limit due to the von Neumann bottleneck and slowdown of Moore’s law in digital computers. To address these obstacles, we propose a software-hardware co-design: the resistive memory-based reservoir graph neural network (RGNN) for modelling systems with ionic and electronic interactions. Software-wise, RGNN eliminates the need for tedious self-consistent field calculation of DFT, significantly reducing computational complexity. In addition, RGNN features small training complexity thanks to reservoir computing. Hardware-wise, resistive in-memory computing collocates data storage and processing, improving energy efficiency associated with data shuttling. Moreover, stochasticity of resistive memory is leveraged to implement random weights of the reservoir. This co-designed system has been experimentally validated on a 40 nm 256 K in-memory computing macro and evaluated in computational tasks such as atomic forces, Hamiltonian, and ground-state many-body wavefunction, demonstrating comparable accuracy and computational complexity reduction of approximately 104, 106 and 102 times compared to DFT. Furthermore, our co-design achieves approximately 90.9%, 93.5%, 95.7% reductions in training costs compared to traditional GNNs, and approximately 72.1%, 64.7% and 82.5% improvements in energy efficiency relative to state-of-the-art digital hardware. Our co-design sets the stage for future large-scale, efficient, and affordable material system design.",
     "abstract_zh": "摘要 当前的量子化学和材料科学以在数字计算平台上运行的第一原理方法（例如密度函数理论，DFT）为主，广泛用于模拟电子和离子相互作用。然而，随着系统规模的扩大，这种计算范式面临着重大挑战，因为 DFT 的计算复杂性以及数字计算机中冯·诺依曼瓶颈和摩尔定律减速带来的能效限制。为了解决这些障碍，我们提出了一种软件-硬件协同设计：基于电阻记忆的储层图神经网络（RGNN），用于对具有离子和电子相互作用的系统进行建模。在软件方面，RGNN 消除了...",
     "abstract_source": "openalex_verified",
@@ -5025,7 +5202,7 @@
     "source_url": "https://openalex.org/W4411882614",
     "openalex_id": "https://openalex.org/W4411882614",
     "openalex_author_id": "https://openalex.org/A5100642558",
-    "cited_by_count": 41,
+    "cited_by_count": 42,
     "abstract_en": "Memristive computing-in-memory and near-threshold computing are two unconventional computing paradigms that can potentially enhance the energy efficiency and real-time performance of edge devices. However, their scalability faces challenges, primarily due to process variation. Here, we report a 1-Mb, 16-macro near-threshold memristive computing-in-memory engine. The two-transistor-one-resistor cells provide strong cell current modulation capability with more than 120-times amplified resistance ratio. To mitigate variation issues, we compensate for transistor mismatches by leveraging the intrinsic variations in memristors. Additionally, we propose a charge stacking technique between multiple analog-to-digital converters to perform analog weight-and-combine operations with small energy and area overhead. Moreover, we introduce an inter-macro hybrid control scheme to reduce the task-level inference power. The fabricated chip can perform highly parallel analog computing over 256 input channels with a 2.4% relative standard deviation. It achieves a throughput up to 10.49 tera-operations per second and an energy efficiency up to 88.51 tera-operations per second per watt. Memristive and near-threshold computing hold potential for the next-generation edge AI hardware, but their scalability remains a bottleneck. Wang et al. combine the two paradigms to achieve parallel Mb-level computing, whereby the variation in memristors cancels out the intrinsic transistor mismatch.",
     "abstract_zh": "内存中的忆阻计算和近阈值计算是两种非常规计算范例，可以潜在地提高边缘设备的能源效率和实时性能。然而，它们的可扩展性面临挑战，主要是由于流程变化。在这里，我们报告了一个 1 Mb、16 宏近阈值忆阻内存计算引擎。二管一电阻电池提供强大的电池电流调制能力，放大电阻比超过120倍。为了减轻变化问题，我们通过利用忆阻器的固有变化来补偿晶体管失配。此外，我们提出了多个模数转换器之间的电荷堆叠技术，以执行模拟量...",
     "abstract_source": "openalex_verified",
@@ -5109,7 +5286,7 @@
     "source_url": "https://dblp.org/rec/journals/ncs/LinWLWSHZYZZWWCJZLXQWSL25.html",
     "openalex_id": "https://openalex.org/W4406221479",
     "openalex_author_id": "https://openalex.org/A5100642558",
-    "cited_by_count": 42,
+    "cited_by_count": 43,
     "abstract_en": "The human brain is a complex spiking neural network (SNN), capable of learning multimodal signals in a zero-shot manner by generalizing existing knowledge. Remarkably, it maintains minimal power consumption through event-based signal propagation. However, replicating the human brain in neuromorphic hardware presents both hardware and software challenges. Hardware limitations, such as the slowdown of Moore's law and Von Neumann bottleneck, hinder the efficiency of digital computers. Additionally, SNNs are characterized by their software training complexities. To this end, we propose a hardware-software co-design on a 40 nm 256 Kb in-memory computing macro that physically integrates a fixed and random liquid state machine (LSM) SNN encoder with trainable artificial neural network (ANN) projections. We showcase the zero-shot LSM-based learning of multimodal events on the N-MNIST and N-TIDIGITS datasets, including visual and audio data association, as well as neural and visual data alignment for brain-machine interfaces. Our co-design achieves classification accuracy comparable to fully optimized software models, resulting in a 152.83 and 393.07-fold reduction in training costs compared to SOTA contrastive language-image pre-training (CLIP) and Prototypical networks, and a 23.34 and 160-fold improvement in energy efficiency compared to cutting-edge digital hardware, respectively. These proof-of-principle prototypes demonstrate zero-shot multimodal events learning capability for emerging efficient and compact neuromorphic hardware.",
     "abstract_zh": "人脑是一个复杂的脉冲神经网络（SNN），能够通过概括现有知识以零样本的方式学习多模态信号。值得注意的是，它通过基于事件的信号传播保持最低的功耗。然而，在神经形态硬件中复制人脑面临着硬件和软件方面的挑战。硬件限制，例如摩尔定律的减速和冯诺依曼瓶颈，阻碍了数字计算机的效率。此外，SNN 的特点是软件训练的复杂性。为此，我们提出了一种基于 40 nm 256 Kb 内存计算宏的硬件-软件协同设计，该宏在物理上集成了固定和随机液态状态机 (LSM) SNN 编码器...",
     "abstract_source": "arxiv_api",

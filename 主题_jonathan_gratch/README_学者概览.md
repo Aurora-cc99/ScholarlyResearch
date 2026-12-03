@@ -1,6 +1,6 @@
 # Jonathan Gratch（Jonathan Gratch）论文与开源资源
 
-检索更新截至 2026-11-27，按全历史生涯已核实身份范围收集。
+检索更新截至 2026-12-03，按全历史生涯已核实身份范围收集。
 
 - **身份/单位**：南加州大学创新技术研究所（USC ICT）
 - **英文姓名**：Jonathan Gratch · **ORCID**：[0000-0002-5959-809X](https://orcid.org/0000-0002-5959-809X) · **DBLP**：[71/3911](https://dblp.org/pid/71/3911.html)

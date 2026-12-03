@@ -1,6 +1,6 @@
 # Maja Pantic（Maja Pantic）论文与开源资源
 
-检索更新截至 2026-11-27，按全历史生涯已核实身份范围收集。
+检索更新截至 2026-12-03，按全历史生涯已核实身份范围收集。
 
 - **身份/单位**：伦敦帝国理工学院计算系（Imperial College London）
 - **英文姓名**：Maja Pantic · **ORCID**：[0000-0002-3620-5986](https://orcid.org/0000-0002-3620-5986) · **DBLP**：[p/MajaPantic](https://dblp.org/pid/p/MajaPantic.html)

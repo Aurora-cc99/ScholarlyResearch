@@ -1,6 +1,6 @@
 # Louis-Philippe Morency（Louis-Philippe Morency）论文与开源资源
 
-检索更新截至 2026-11-27，按全历史生涯已核实身份范围收集。
+检索更新截至 2026-12-03，按全历史生涯已核实身份范围收集。
 
 - **身份/单位**：卡内基梅隆大学语言技术研究所（CMU MultiComp Lab）
 - **英文姓名**：Louis-Philippe Morency · **ORCID**：[0000-0001-6376-7696](https://orcid.org/0000-0001-6376-7696) · **DBLP**：[31/739](https://dblp.org/pid/31/739.html)
