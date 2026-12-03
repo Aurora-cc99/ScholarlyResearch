@@ -204,7 +204,7 @@
     "abstract_en": "EEG foundation models (EEG-FMs) have been evaluated predominantly on clean, in-distribution accuracy, demonstrating modest gains over supervised baselines and weak frozen representations. This study examines whether these conclusions hold beyond clean accuracy by evaluating six EEG-FMs and a supervised baseline across ten datasets along three layers of analysis: (i) Robustness: we apply test-time perturbations including additive noise, random and region-based channel dropout and region-specific noise injection. Our analyses show that no single model dominates all failure modes. The most noise-robust model is among the most fragile under channel dropout and much of the dropout fragility disappears when channels are removed rather than zero-padded. (ii) Interpretability: using attribution methods in EEG-FMs, we show that models broadly concentrate relevance on task-appropriate brain regions consistent with known neurophysiology. (iii) Expressiveness: we demonstrate that the poor head-only performance previously attributed to low-quality pre-trained representations is largely explained by the pooling strategy and that EEG-FMs possess sufficient representational capacity when their token-level embeddings are preserved. Furthermore, with block-wise probing and attention analysis we show that late blocks are repurposed during fine-tuning, while early blocks already hold task-related information. Our results show that conclusions about EEG-FMs depend on evaluation choices and we recommend that future evaluation of EEG-FMs should report robustness per perturbation type, produce attribution maps and examine multiple pooling strategies.",
     "abstract_zh": "脑电图基础模型（EEG-FM）主要根据干净的、分布内的准确性进行评估，显示出相对于监督基线和弱冻结表示的适度增益。本研究通过评估六个 EEG-FM 和十个数据集的监督基线以及三个分析层来检验这些结论是否超出绝对准确性：（i）稳健性：我们应用测试时扰动，包括加性噪声、随机和基于区域的通道丢失以及特定于区域的噪声注入。我们的分析表明，没有一个模型能够主导所有故障模式。最抗噪的模型是在通道丢失情况下最脆弱的模型之一，并且当通道被移除而不是零 p 时，大部分丢失脆弱性都会消失......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 8,
+    "cited_by_count": 9,
     "topics": [
       "脑电基础大模型"
     ],
@@ -253,7 +253,7 @@
     "title_en": "From Affect to Complex Behavior: Advancing Multimodal Human-Centered AI at the 10th ABAW Workshop & Competition",
     "title_zh": "从情感到复杂行为：在第十届 ABAW 研讨会暨竞赛中推进以人为本的多模式人工智能",
     "year": 2026,
-    "venue": "CoRR",
+    "venue": "IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)",
     "authors": [
       "Jens Madsen",
       "Dimitris Kollias",
@@ -282,7 +282,7 @@
       "多模态与大语言模型"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（25/1885）",
-    "status": "预印本（arXiv/CoRR）",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
     "record_id": "stefanos_zafeiriou_d2176486335fc28b",
     "global_record_id": "d2176486335fc28b",
@@ -335,6 +335,137 @@
     "primary_category": "视觉感知、语音信号与通用人工智能"
   },
   {
+    "title": "Benchmarking EEG Foundation Models for Decoding Alzheimer's Disease-Relevant Neural Dynamics",
+    "title_en": "Benchmarking EEG Foundation Models for Decoding Alzheimer's Disease-Relevant Neural Dynamics",
+    "title_zh": "解码阿尔茨海默病相关神经动态的脑电基础模型基准测试",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": [
+      "Konstantinos Barmpas",
+      "Na Lee",
+      "Yannis Panagakis",
+      "Nikolaos Laskaris",
+      "Shibeshih Mitiku Belachew",
+      "Dimitrios A. Adamos",
+      "Stefanos P. Zafeiriou"
+    ],
+    "doi": "10.48550/arxiv.2611.36759",
+    "dblp_key": "",
+    "paper_url": "https://arxiv.org/abs/2611.36759",
+    "pdf_url": "https://arxiv.org/pdf/2611.36759",
+    "source_url": "https://openalex.org/W7241647023",
+    "abstract_en": "Early detection and measurement of Alzheimer's disease (AD) has the potential to delay disease progression, yet existing fluid-based and imaging diagnostic and monitoring approaches are often costly and typically used only after clinical symptoms appear. Electroencephalography (EEG) offers a low-cost, non-invasive and portable alternative, but substantial inter-subject variability has limited its potential as a practical screening tool. EEG foundation models (EEG-FMs), pre-trained on large-scale unlabeled datasets, offer the prospect of learning representations that generalize across individuals. However, their effectiveness on AD-related tasks remains largely unexplored. In this work, we benchmark six state-of-the-art EEG-FMs against a deep learning model trained from scratch. Using a minimal preprocessing pipeline and subject-independent cross-validation, we evaluate model performance across four levels of difficulty: basic brain states (eyes open/closed), AD detection (classification between AD and control), AD-relevant cognitive task dynamics (executive function, attention and short-term/working memory) and subtle pre-symptomatic genetic risk associated with the ApoE-ε4 allele. We consider both full fine-tuning and head-only settings. Several EEG-FMs recover brain states and working-memory load, demonstrating strong transferability. Several models also retain these representations under head-only training. In contrast, prediction of genetic risk remains at chance level across all evaluated models. These findings establish that EEG-FMs can capture AD-relevant functional and pathological signals across unseen individuals and support their further evaluation as scalable biomarkers of AD diagnosis and disease progression in early-stage AD trials.",
+    "abstract_zh": "早期发现和测量阿尔茨海默病（AD）有可能延缓疾病进展，但现有的基于体液和影像的诊断与监测方法通常成本高昂，通常仅在临床症状出现后使用。脑电图（EEG）提供了一种低成本、无创且便携的替代方案，但显著的个体间差异限制了其作为实用筛查工具的潜力。脑电图基础模型（EEG-FMs），在大规模未标注数据集上进行预训练，有望学到可跨个体泛化的表征。然而，它们在AD相关任务上的有效性仍 largely 未被探索。在本研究中，我们对六种最先进的EEG-FMs进行了基准测试，针对一个dee...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "脑电基础大模型",
+      "医学影像与脑疾病诊断"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5080553022，2026-12-03更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "stefanos_zafeiriou_3c2e320cd6e4e9af",
+    "global_record_id": "3c2e320cd6e4e9af",
+    "scholar_id": "stefanos_zafeiriou",
+    "scholar_name": "Stefanos Zafeiriou",
+    "scholar_ids": [
+      "stefanos_zafeiriou"
+    ],
+    "scholar_names": [
+      "Stefanos Zafeiriou"
+    ],
+    "source_record_ids": [
+      "stefanos_zafeiriou_3c2e320cd6e4e9af"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "stefanos_zafeiriou": {
+        "category_id": "general_vision_ai",
+        "label": "视觉感知、语音信号与通用人工智能",
+        "scholar_name": "Stefanos Zafeiriou",
+        "secondary_tags": [
+          "脑电基础大模型",
+          "医学影像与脑疾病诊断"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "Stefanos Zafeiriou：视觉感知、语音信号与通用人工智能"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "general_vision_ai",
+    "primary_category": "视觉感知、语音信号与通用人工智能"
+  },
+  {
+    "title": "Stereo Geometry Transformer",
+    "title_en": "Stereo Geometry Transformer",
+    "title_zh": "立体几何变换器",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": [
+      "Junpeng Jing",
+      "Yihan Wang",
+      "Zhelun Shen",
+      "Rolandos Alexandros Potamias",
+      "Stefanos P. Zafeiriou",
+      "Jiankang Deng"
+    ],
+    "doi": "10.48550/arxiv.2612.01501",
+    "dblp_key": "",
+    "paper_url": "https://arxiv.org/abs/2612.01501",
+    "pdf_url": "https://arxiv.org/pdf/2612.01501",
+    "source_url": "https://openalex.org/W7242232374",
+    "abstract_en": "We present Stereo Geometry Transformer (SGT), a large transformer for full-resolution stereo matching with strong zero-shot generalization. Despite the success of transformers in 3D vision, effective model scaling for full-resolution stereo matching remains challenging. SGT retains simple geometric guidance and uses standard vision transformer architectures for disparity initialization and iterative refinement, maintaining dense features, recurrent states, and disparity predictions at full image resolution. Our analysis identifies refinement as a key performance bottleneck and guides the development of an effective scaling strategy. Naively increasing model capacity, however, can destabilize training. We therefore introduce a simplified mixture-of-Laplace loss that improves the conditioning of uncertainty prediction, stabilizing optimization and enabling more effective model scaling. Extensive experiments demonstrate state-of-the-art results in both zero-shot and in-domain evaluations on standard stereo benchmarks. In particular, SGT reduces zero-shot Bad-1 error by 42.3\\% on the ETH3D test leaderboard relative to the strongest compared baseline.",
+    "abstract_zh": "我们提出了立体几何变换器（SGT），一个用于全分辨率立体匹配的大型变换器，具有强大的零样本泛化能力。尽管变换器在3D视觉中取得了成功，但针对全分辨率立体匹配的有效模型扩展仍然具有挑战性。SGT保留了简单的几何引导，并使用标准的视觉变换器架构进行视差初始化和迭代优化，在全图像分辨率下保持稠密特征、循环状态和视差预测。我们的分析表明，优化是性能的关键瓶颈，并指导了有效扩展策略的开发。然而，单纯增加模型容量可能会使训练不稳定。因此，我们引入了一种简化的混合...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5080553022，2026-12-03更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "stefanos_zafeiriou_479263ef2f16054d",
+    "global_record_id": "479263ef2f16054d",
+    "scholar_id": "stefanos_zafeiriou",
+    "scholar_name": "Stefanos Zafeiriou",
+    "scholar_ids": [
+      "stefanos_zafeiriou"
+    ],
+    "scholar_names": [
+      "Stefanos Zafeiriou"
+    ],
+    "source_record_ids": [
+      "stefanos_zafeiriou_479263ef2f16054d"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "stefanos_zafeiriou": {
+        "category_id": "general_vision_ai",
+        "label": "视觉感知、语音信号与通用人工智能",
+        "scholar_name": "Stefanos Zafeiriou",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "Stefanos Zafeiriou：视觉感知、语音信号与通用人工智能"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "general_vision_ai",
+    "primary_category": "视觉感知、语音信号与通用人工智能"
+  },
+  {
     "title": "Do You See What I Am Pointing At? Gesture-Based Egocentric Video Question Answering",
     "title_en": "Do You See What I Am Pointing At? Gesture-Based Egocentric Video Question Answering",
     "title_zh": "你看到我指的是什么了吗？基于手势的以自我为中心的视频问答",
@@ -356,7 +487,7 @@
     "abstract_en": "Understanding and answering questions based on a user's pointing gesture is essential for next-generation egocentric AI assistants. However, current Multimodal Large Language Models (MLLMs) struggle with such tasks due to the lack of gesture-rich data and their limited ability to infer fine-grained pointing intent from egocentric video. To address this, we introduce EgoPointVQA, a dataset and benchmark for gesture-grounded egocentric question answering, comprising 4000 synthetic and 400 real-world videos across multiple deictic reasoning tasks. Built upon it, we further propose Hand Intent Tokens (HINT), which encodes tokens derived from 3D hand keypoints using an off-the-shelf reconstruction model and interleaves them with the model input to provide explicit spatial and temporal context for interpreting pointing intent. We show that our model outperforms others in different backbones and model sizes. In particular, HINT-14B achieves 68.1% accuracy, on average over 6 tasks, surpassing the state-of-the-art, InternVL3-14B, by 6.6%. To further facilitate the open research, we will release the code, model, and dataset. Project page: https://yuuraa.github.io/papers/choi2026egovqa",
     "abstract_zh": "根据用户的指向手势理解并回答问题对于下一代以自我为中心的人工智能助手至关重要。然而，由于缺乏丰富的手势数据以及从以自我为中心的视频推断细粒度指向意图的能力有限，当前的多模态大型语言模型（MLLM）难以完成此类任务。为了解决这个问题，我们引入了 EgoPointVQA，这是一个基于手势的自我中心问答的数据集和基准，包含跨多个指示推理任务的 4000 个合成视频和 400 个真实世界视频。在此基础上，我们进一步提出了手部意图标记（HINT），它使用现成的重建模型对从 3D 手部关键点派生的标记进行编码，并将它们与模型输入交错......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 4,
+    "cited_by_count": 5,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -420,7 +551,7 @@
     "abstract_en": "3D Gaussian Splatting has recently revolutionised novel view synthesis as well as many other 3D vision methods and applications. Drawing inspiration from this representation, we now rethink textures to overcome the main issues of UV mapping while considerably lowering their memory footprint. Heat Kernel Textures (HKTex) eliminate UV unwrapping as well as their persistent issues of wasted UV space, seams, distortions, vertex-duplication, and varying resolution. Grounded in discrete Riemannian geometry and intrinsically defined on any manifold surface discretised as a triangular mesh, HKTex uses anisotropic heat kernels as geodesic equivalents to Gaussians. Like our kernels, also the optimisation of their position and the adaptive densification strategies were redefined to operate on the surface of the object to be textureised. Our novel representation is also fully integrated with a physically based renderer and can be optimised either from existing textures or multi-view images. Our project page and code are available at circle-group.github.io/research/HeatKernelTextures.",
     "abstract_zh": "3D 高斯点云（3D Gaussian Splatting）最近在新视角合成以及许多其他 3D 视觉方法和应用中引起了革命性变化。受这一表示方法的启发，我们现在重新思考纹理，以克服 UV 映射的主要问题，同时大幅降低它们的内存占用。热核纹理（Heat Kernel Textures, HKTex）消除了 UV 拆分及其持续存在的问题，如 UV 空间浪费、接缝、变形、顶点重复以及分辨率不一致。HKTex 基于离散黎曼几何，并在任何离散为三角网格的流形表面上本质定义，利用各向异性热核作为测地线上的高斯等价物。与我们的核函数类似，它们的位置优化及自适应密集化...",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 1,
+    "cited_by_count": 3,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（25/1885）",
     "status": "已索引出版/会议记录",
@@ -661,7 +792,7 @@
     "title_en": "AvatarAnyone: Agentic Reconstruction of Mesh-Based Layered Avatars from YouTube Video",
     "title_zh": "AvatarAnyone：从YouTube视频中基于网格的分层头像的自主重构",
     "year": 2026,
-    "venue": "arXiv",
+    "venue": "King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology)",
     "authors": [
       "Aymen Mir",
       "Peter Wonka",
@@ -679,7 +810,7 @@
     "cited_by_count": 0,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5080553022，2026-11-27更新）",
-    "status": "预印本",
+    "status": "已索引出版/会议记录",
     "source_kind": "openalex_verified",
     "record_id": "stefanos_zafeiriou_df6d1d4148cd9417",
     "global_record_id": "df6d1d4148cd9417",
@@ -831,7 +962,7 @@
     "abstract_en": "Recent advances in 4D Human-Object Interaction (HOI) generation have enabled increasingly realistic motion synthesis, particularly for single-object manipulation. Yet current research overlooks an inherent property of human behavior: people naturally coordinate both hands and manipulate multiple objects simultaneously. To address this gap, we present Dex2HOI, a unified diffusion model for single- and two-object HOI synthesis from text. At its core, Dex2HOI employs a Dual-Stream Diffusion approach, where each object is processed in a dedicated interaction stream and coordinated through bidirectional cross-attention. To synthesize the final motion, we introduce a Motion Fusion Network integrated with novel hand-relative object representations and contact-aware conditioning applied across the whole sequence. By sampling the diffusion process autoregressively over prefix-conditioned windows, Dex2HOI generates arbitrarily long sequences at real-time speed omitting redundant test-time optimization, achieving up to x540 inference speed-up over prior state-of-the-art methods. Extensive evaluation on both single- and two-object benchmarks demonstrates state-of-the-art quantitative results, marking a step beyond conventional single-object HOI generation and toward expressive multi-object manipulation. Project: https://cpratikaki.github.io/dex2hoi/",
     "abstract_zh": "4D 人机交互 (HOI) 生成领域的最新进展使得运动合成变得越来越真实，特别是对于单个对象操纵。然而，当前的研究忽视了人类行为的一个固有属性：人们自然地协调双手并同时操纵多个物体。为了解决这一差距，我们提出了 Dex2HOI，这是一种用于从文本合成单对象和双对象 HOI 的统一扩散模型。 Dex2HOI 的核心采用双流扩散方法，其中每个对象都在专用交互流中进行处理，并通过双向交叉注意力进行协调。为了合成最终的运动，我们引入了与新颖的手相关对象表示集成的运动融合网络......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（25/1885）",
     "status": "预印本（arXiv/CoRR）",
@@ -953,7 +1084,7 @@
     "abstract_en": "Intrinsic image decomposition aims to estimate physically based rendering (PBR) parameters such as albedo, roughness, and metallicity from images. While recent methods achieve strong single-view predictions, applying them independently to multiple views of the same scene often yields inconsistent estimates, limiting their use in downstream applications such as editable neural scenes and 3D reconstruction. Video-based models can improve cross-frame consistency but require dense, ordered sequences and substantial compute, limiting their applicability to sparse, unordered image collections. We propose Geo-ID, a novel test-time framework that repurposes pretrained single-view intrinsic predictors to produce cross-view consistent decompositions by coupling independent per-view predictions through sparse geometric correspondences that form uncertainty-aware consensus targets. Geo-ID is model-agnostic, requires no retraining or inverse rendering, and applies directly to off-the-shelf intrinsic predictors. Experiments on synthetic benchmarks and real-world scenes demonstrate substantial improvements in cross-view intrinsic consistency as the number of views increases, while maintaining comparable single-view decomposition performance. We further show that the resulting consistent intrinsics enable coherent appearance editing and relighting in downstream neural scene representations.",
     "abstract_zh": "内在图像分解旨在从图像中估计基于物理的渲染（PBR）参数，例如反照率、粗糙度和金属度。尽管最近的方法在单视图预测上取得了较好的效果，但将它们独立应用于同一场景的多个视图时通常会产生不一致的估计，这限制了它们在可编辑神经场景和三维重建等下游应用中的使用。基于视频的模型可以提高跨帧一致性，但需要密集、有序的序列和大量计算资源，这限制了它们在稀疏、无序图像集合中的适用性。我们提出了Geo-ID，一种新颖的测试时框架，它重新利用预训练的单视图内在预测器来生成跨视图一致的分解...",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 1,
+    "cited_by_count": 3,
     "topics": [
       "脑电基础大模型"
     ],
@@ -1040,7 +1171,7 @@
     "abstract_en": "Parametric models of the human head are essential tools traditionally used in computer vision and graphics for animation, rendering, and reconstruction. More recently, they serve as crucial conditioning signals within generative large vision models, allowing for tight spatial control of generated imagery. However, existing publicly available models are typically limited in anatomical scope, modeling only outer geometry while ignoring intra-oral and ocular structures, and frequently suffer from reduced geometric quality stemming from low-fidelity input datasets. In this report we introduce a new parametric model dubbed Generative aNthropometric Model (GNM), named as a homophone of the human genome. GNM encompasses the head, face, neck, eyeballs, teeth, and tongue, and it is built on an extensive database of high-resolution 3D scans combined with high-quality anatomy specific artist-made samples. This report details the data provenance, the model architecture including the specialized sub-models for the ocular and intra-oral structures, and shows its SotA performance on fitting target 3D face scans. To foster community innovation, the complete GNM framework is made publicly available.",
     "abstract_zh": "人体头部的参数模型是传统上用于计算机视觉和图形动画、渲染和重建的重要工具。最近，它们在生成大视觉模型中充当关键的调节信号，允许对生成的图像进行严格的空间控制。然而，现有的公开可用模型通常在解剖范围上受到限制，仅对外部几何结构进行建模，而忽略口腔内和眼部结构，并且经常会因低保真度输入数据集而导致几何质量下降。在本报告中，我们介绍了一种新的参数模型，称为生成人体测量模型（GNM），以人类基因组的同音字命名。 GNM 包括头、脸、颈、眼...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 4,
+    "cited_by_count": 5,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（25/1885）",
     "status": "预印本（arXiv/CoRR）",
@@ -1166,7 +1297,7 @@
     "abstract_en": "Recent advances in stereo matching have achieved remarkable accuracy, but often rely on large models, heavy computation, or additional foundation-model priors, making them difficult to deploy on resource-constrained platforms. In contrast, efficient stereo models offer faster inference but are commonly considered less capable of strong zero-shot generalization. In this paper, we challenge this assumption by introducing Lite Any Stereo V2 (LAS2), an ultra-fast model series designed for efficient zero-shot stereo matching. LAS2 is developed from both architecture and training perspectives. Architecturally, we revisit efficient stereo design under practical deployment settings and propose a 2D-only cost aggregation framework, optimized for real inference latency rather than theoretical MACs alone. For training, we develop a three-stage strategy that combines synthetic supervision, self-distillation, and real-world knowledge distillation. To improve the reliability of real-world pseudo supervision, we further introduce pseudo-label filtering and an error-clamping operation, enabling smoother synthetic-to-real transfer. We instantiate LAS2 as a family of models, including feed-forward variants for different efficiency budgets and an iterative variant for higher accuracy. Extensive experiments show that LAS2 achieves state-of-the-art accuracy among efficient stereo methods while maintaining significantly lower latency. Specifically, LAS2-H achieves stronger overall zero-shot performance than the iterative method Fast-FoundationStereo, with 1.8x and 2.7x faster inference on H200 and Orin, respectively. The project page, demos, and code are available at https://tomtomtommi.github.io/LiteAnyStereoV2/.",
     "abstract_zh": "立体匹配的最新进展已经取得了显着的准确性，但通常依赖于大型模型、繁重的计算或额外的基础模型先验，使得它们难以部署在资源受限的平台上。相比之下，高效的立体模型提供更快的推理速度，但通常被认为不太能够实现强大的零样本泛化。在本文中，我们通过引入 Lite Any Stereo V2 (LAS2) 来挑战这一假设，这是一个专为高效零样本立体匹配而设计的超快速模型系列。 LAS2是从架构和培训两个角度开发的。在架构上，我们重新审视了实际部署设置下的高效立体设计，并提出了一个仅 2D 成本聚合框架，针对实际情况进行了优化。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 3,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（25/1885）",
     "status": "预印本（arXiv/CoRR）",
@@ -1228,7 +1359,7 @@
     "abstract_en": "Sign language generation (SLG) aims to translate written texts into expressive sign motions, bridging communication barriers for the Deaf and Hard-of-Hearing communities. Recent studies formulate SLG within the language modeling framework using autoregressive language models, which suffer from unidirectional context modeling and slow token-by-token inference. To address these limitations, we present MaDiS, a masked-diffusion-based language model for SLG that captures bidirectional dependencies and supports efficient parallel multi-token generation. We further introduce a tri-level cross-modal pretraining scheme that jointly learns from token-, latent-, and 3D physical-space objectives to leverage complementary, multi-level sign representations. To accelerate model convergence in the fine-tuning stage, we design a novel unmasking strategy with temporal checkpoints, which restructures generation in a coarse-to-fine manner and reduces the combinatorial complexity of unmasking orders by over $10^{41}$ times. In addition, a mixture-of-parts embedding layer is developed to effectively fuse information stored in different part-wise sign tokens through a learnable gate and well-optimized codebooks. Extensive experiments on CSL-Daily, Phoenix-2014T, and How2Sign demonstrate that MaDiS achieves superior performance across multiple metrics, including DTW error and two newly introduced metrics, SiBLEU and SiCLIP, while delivering a 40\\% higher throughput. Code and models will be publicly released.",
     "abstract_zh": "手语生成 (SLG) 旨在将书面文本翻译成富有表现力的手语动作，为聋人和听力障碍群体消除沟通障碍。最近的研究使用自回归语言模型在语言建模框架内制定 SLG，但该模型存在单向上下文建模和缓慢的逐个标记推理的问题。为了解决这些限制，我们提出了 MaDiS，一种基于掩码扩散的 SLG 语言模型，它捕获双向依赖性并支持高效的并行多令牌生成。我们进一步介绍了一种三级跨模态预训练方案，该方案联合从令牌、潜在和 3D 物理空间目标中学习，以利用互补的多级符号表示......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 8,
+    "cited_by_count": 9,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -1420,14 +1551,16 @@
     ],
     "doi": "",
     "dblp_key": "conf/cvpr/NiCYDYLHDZ26",
-    "paper_url": "",
-    "pdf_url": "",
+    "paper_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Ni_SemanticVLA_Towards_Semantic_Reasoning_over_Action_Memorization_via_Synergistic_Explicit_CVPR_2026_paper.html",
+    "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Ni_SemanticVLA_Towards_Semantic_Reasoning_over_Action_Memorization_via_Synergistic_Explicit_CVPR_2026_paper.html",
     "source_url": "https://dblp.org/rec/conf/cvpr/NiCYDYLHDZ26",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "cited_by_count": 0,
-    "topics": [],
+    "abstract_en": "Vision-Language-Action (VLA) models have emerged as a promising paradigm where pretrained Vision-Language Models (VLMs) serve as System 2 for high-level reasoning, connected to action experts as System 1 for low-level motor control. However, current works fail to genuinely leverage VLM capabilities: VLMs produce latent embeddings that lack semantic interpretability, providing ambiguous and unstable guidance to downstream policies, while solely action supervision further causes VLMs to degenerate into parameter-heavy fusion encoders that memorize action patterns rather than perform generalized reasoning. To bridge this gap, we introduce SemanticVLA, which leverages VLM reasoning through synergistic dual-path design. Explicit trace reasoning generates interpretable spatial waypoints as textual coordinate sequences through the VLM's native language interface, directly reusing its pretrained spatial grounding to provide a thinking process for task planning. Latent action tokens complement trace reasoning by learning compact visuomotor primitives grounded in visual observations, providing more fine-grained action representations beyond pure coordinate prediction. This synergy enables trace reasoning to leverage VLM's multimodal understanding for refining latent token prediction, while latent tokens provide stable and grounded guidance that compensates for trace's numerical sensitivity. SemanticVLA achieves 97.0% average success rate on LIBERO and 65.1% on SimplerEnv WidowX, substantially outperforming strong baselines. More importantly, SemanticVLA maintains significantly more stable performance under instruction rephrasing in both simulation suites, and demonstrates strong advantages on real-world long-horizon and reasoning-intensive tasks. By bridging VLM reasoning and action expert through semantically explicit trace and visually grounded latent action tokens, our approach enables genuine reasoning rather than action memorization.",
+    "abstract_zh": "视觉-语言-行动（VLA）模型已经成为一种有前景的范式，其中预训练的视觉-语言模型（VLMs）作为系统2用于高级推理，并连接到行动专家作为系统1用于低级运动控制。然而，目前的研究未能真正利用VLM的能力：VLM生成的潜在嵌入缺乏语义可解释性，为下游策略提供模糊且不稳定的指导，而仅有行动监督进一步导致VLM退化为参数庞大的融合编码器，它们记忆动作模式而不是执行通用推理。为弥合这一差距，我们提出了SemanticVLA，通过协同的双路径设计利用VLM推理。显式的追踪推理 ...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 2,
+    "topics": [
+      "多模态与大语言模型"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（25/1885）",
     "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
@@ -1617,7 +1750,7 @@
     "abstract_en": "The 9th Affective and Behavior Analysis in-the-Wild (ABAW) Workshop, held in conjunction with ICCV 2025, advances research on modeling, analyzing and understanding human affect and behavior under real-world, unconstrained conditions. Continuing its dual format of competition and paper tracks, the workshop featured three core challenges: Valence-Arousal Estimation, Compound Expression Recognition and Fine-Grained Violence Detection, each designed to benchmark state-of-the-art methods on large-scale in-the-wild datasets. In parallel, the paper track showcased diverse contributions spanning multimodal affect recognition, human-robot interaction, novel datasets, data-centric methodologies, behavior understanding and anomaly detection. Together, these contributions highlight progress in multimodal and multitask learning, cross-domain generalization, privacy-preserving analysis and data efficiency. Building on the success of previous editions, the 9th ABAW Workshop not only provides rigorous benchmarks and curated resources but also strengthens interdisciplinary collaboration across computer vision, AI, psychology, and human-computer interaction, thereby shaping the next generation of human-centered affective computing technologies",
     "abstract_zh": "第九届野外情感和行为分析 (ABAW) 研讨会与 ICCV 2025 联合举办，推进了在现实世界、无约束条件下建模、分析和理解人类情感和行为的研究。研讨会继续采用竞赛和论文的双重形式，提出了三个核心挑战：效价唤醒估计、复合表达识别和细粒度暴力检测，每个挑战都旨在对大规模野外数据集上最先进的方法进行基准测试。与此同时，该论文展示了涵盖多模式情感识别、人机交互、新颖数据集、以数据为中心的方法、行为理解和异常检测等方面的不同贡献。一起，...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 21,
+    "cited_by_count": 28,
     "topics": [
       "情感智能",
       "多模态与大语言模型"
@@ -1699,7 +1832,7 @@
     "abstract_en": "Foundation Models have demonstrated significant success across various domains in Artificial Intelligence (AI), yet their capabilities for brainwave modeling remain unclear. In this paper, we comprehensively evaluate current Large Brainwave Foundation Models (LBMs) through systematic fine-tuning experiments across multiple Brain-Computer Interface (BCI) benchmark tasks, including memory tasks and sleep stage classification. Our extensive analysis shows that state-of-the-art LBMs achieve only marginal improvements (0.9%-1.2%) over traditional deep architectures while requiring significantly more parameters (millions vs thousands), raising important questions about their efficiency and applicability in BCI contexts. Moreover, through detailed ablation studies and Low-Rank Adaptation (LoRA), we significantly reduce trainable parameters without performance degradation, while demonstrating that architectural and training inefficiencies limit LBMs' current capabilities. Our experiments span both full model fine-tuning and parameter-efficient adaptation techniques, providing insights into optimal training strategies for BCI applications. We pioneer the application of LoRA to LBMs, revealing that performance benefits generally emerge when adapting multiple neural network components simultaneously. These findings highlight the critical need for domain-specific development strategies to advance LBMs, suggesting that current architectures may require redesign to fully leverage the potential of foundation models in brainwave analysis.",
     "abstract_zh": "基础模型在人工智能 (AI) 的各个领域都取得了巨大的成功，但其脑电波建模的能力仍不清楚。在本文中，我们通过跨多个脑机接口（BCI）基准任务（包括记忆任务和睡眠阶段分类）的系统微调实验，全面评估当前的大型脑电波基础模型（LBM）。我们的广泛分析表明，与传统深度架构相比，最先进的 LBM 仅实现了微小的改进 (0.9%-1.2%)，同时需要更多的参数（数百万对数千），这引发了关于它们在 BCI 环境中的效率和适用性的重要问题。此外，通过详细...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 22,
+    "cited_by_count": 23,
     "topics": [
       "脑电基础大模型",
       "脑机接口与神经解码"
@@ -1765,7 +1898,7 @@
     "abstract_en": "Robustness and resource-efficiency are two highly desirable properties for modern machine learning models. However, achieving them jointly remains a challenge. In this paper, we identify high learning rates as a facilitator for simultaneously achieving robustness to spurious correlations and network compressibility. We demonstrate that large learning rates also produce desirable representation properties such as invariant feature utilization, class separation, and activation sparsity. Our findings indicate that large learning rates compare favorably to other hyperparameters and regularization methods, in consistently satisfying these properties in tandem. In addition to demonstrating the positive effect of large learning rates across diverse spurious correlation datasets, models, and optimizers, we also present strong evidence that the previously documented success of large learning rates in standard classification tasks is related to addressing hidden/rare spurious correlations in the training dataset. Our investigation of the mechanisms underlying this phenomenon reveals the importance of confident mispredictions of bias-conflicting samples under large learning rates.",
     "abstract_zh": "鲁棒性和资源效率是现代机器学习模型的两个非常理想的属性。然而，共同实现这些目标仍然是一个挑战。在本文中，我们将高学习率确定为同时实现对虚假相关性和网络可压缩性的鲁棒性的促进剂。我们证明，大的学习率也会产生理想的表示属性，例如不变特征利用、类分离和激活稀疏性。我们的研究结果表明，在一致满足这些属性方面，大学习率比其他超参数和正则化方法更有利。除了展示大学习率对潜水员的积极影响之外......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（25/1885）",
     "status": "已索引出版/会议记录",
@@ -1828,7 +1961,7 @@
     "abstract_en": "This paper describes the 7th Affective Behavior Analysis in-the-wild (ABAW) Competition, which is part of the respective Workshop held in conjunction with ECCV 2024. The 7th ABAW Competition addresses novel challenges in understanding human expressions and behaviors, crucial for the development of human-centered technologies. The Competition comprises of two sub-challenges: i) Multi-Task Learning (the goal is to learn at the same time, in a multi-task learning setting, to estimate two continuous affect dimensions, valence and arousal, to recognise between the mutually exclusive classes of the 7 basic expressions and 'other'), and to detect 12 Action Units); and ii) Compound Expression Recognition (the target is to recognise between the 7 mutually exclusive compound expression classes). s-Aff-Wild2, which is a static version of the A/V Aff-Wild2 database and contains annotations for valence-arousal, expressions and Action Units, is utilized for the purposes of the Multi-Task Learning Challenge; a part of C-EXPR-DB, which is an A/V in-the-wild database with compound expression annotations, is utilized for the purposes of the Compound Expression Recognition Challenge. In this paper, we introduce the two challenges, detailing their datasets and the protocols followed for each. We also outline the evaluation metrics, and highlight the baseline systems and their results. Additional information about the competition can be found at \\url{https://affective-behavior-analysis-in-the-wild.github.io/7th}.",
     "abstract_zh": "本文介绍了第七届野外情感行为分析（ABAW）竞赛，该竞赛是与 ECCV 2024 联合举办的相应研讨会的一部分。第七届 ABAW 竞赛旨在应对理解人类表情和行为的新挑战，这对于开发以人为中心的技术至关重要。该竞赛包括两个子挑战：i) 多任务学习（目标是在多任务学习环境中同时学习，估计两个连续的情感维度——愉悦度和唤醒度，同时识别七种基本表情和“其他”类别之间的互斥类，并检测 12 个动作单元）；以及 ii) 复合表情识别（目标是识别七个基本表情及其复合表情之间的差异）",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 83,
+    "cited_by_count": 87,
     "topics": [
       "情感理解"
     ],
@@ -1908,7 +2041,7 @@
     "abstract_en": "Sign language is a visual language that encompasses all linguistic features of natural languages and serves as the primary communication method for the deaf and hard-of-hearing communities. Although many studies have successfully adapted pretrained language models (LMs) for sign language translation (sign-to-text), the reverse task-sign language generation (text-to-sign)-remains largely unexplored. In this work, we introduce a multilingual sign language model, Signs as Tokens (SOKE), which can generate 3D sign avatars autoregressively from text inputs using a pretrained LM. To align sign language with the LM, we leverage a decoupled tokenizer that discretizes continuous signs into token sequences representing various body parts. During decoding, unlike existing approaches that flatten all part-wise tokens into a single sequence and predict one token at a time, we propose a multi-head decoding method capable of predicting multiple tokens simultaneously. This approach improves inference efficiency while maintaining effective information fusion across different body parts. To further ease the generation process, we propose a retrieval-enhanced SLG approach, which incorporates external sign dictionaries to provide accurate word-level signs as auxiliary conditions, significantly improving the precision of generated signs. Extensive qualitative and quantitative evaluations demonstrate the effectiveness of SOKE.",
     "abstract_zh": "手语是一种视觉语言，包含自然语言的所有语言特征，是聋人和听力障碍群体的主要交流方式。尽管许多研究已经成功地将预训练语言模型（LM）应用于手语翻译（手语到文本），但反向任务——手语生成（文本到手语）仍然很大程度上未被探索。在这项工作中，我们引入了一种多语言手语模型，即 Signs as Tokens (SOKE)，它可以使用预训练的 LM 根据文本输入自回归生成 3D 手语头像。为了使手语与 LM 保持一致，我们利用解耦标记器将连续的符号离散化为代表不同身体部位的标记序列。装饰期间...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 50,
+    "cited_by_count": 54,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（25/1885）",
     "status": "已索引出版/会议记录",
@@ -2113,7 +2246,7 @@
     "abstract_en": "The 8th Affective & Behavior Analysis in-the-Wild (ABAW) Workshop at CVPR 2025 focuses on advancing the understanding and modeling of human affective and behavioral patterns in real-world scenarios. It serves as a platform for interdisciplinary collaboration, showcasing the latest methodologies and applications in affective computing and behavior analysis. A core feature of the workshop is the ABAW Competition, which tackles critical challenges in human affect and behavior recognition essential for developing human-centered AI technologies. The 8th ABAW Competition features six challenges: (1) estimation of two continuous affect dimensions (valence and arousal), (2) recognition of eight mutually exclusive classes (the 7 basic expressions and a category 'other'), (3) detection of twelve action units, (4) recognition of seven mutually exclusive compound expressions, (5) estimation of emotional mimicry intensity across six dimensions, and (6) recognition of presence and absence of ambivalence/hesitancy. These challenges leverage datasets such as Aff-Wild2, C-EXPR-DB, HUME-Vidmimic2, and BAH, providing a comprehensive benchmark for evaluating affective behavior analysis models. Each challenge is assessed using specialized performance metrics, including Concordance Correlation Coefficient, F1-score, and Pearson's correlation. This paper provides an overview of the competition, detailing the datasets, pre-processing methodologies, evaluation criteria, baseline models and top performing teams' in each Challenge, including their obtained performance. Further details on the competition are available at: https://affective-behavior-analysis-inthe-wild.github.io/8th.",
     "abstract_zh": "CVPR 2025 上的第八届野外情感与行为分析 (ABAW) 研讨会重点关注推进对现实场景中人类情感和行为模式的理解和建模。它作为跨学科合作的平台，展示情感计算和行为分析的最新方法和应用。该研讨会的核心特色是 ABAW 竞赛，该竞赛旨在解决人类情感和行为识别方面的关键挑战，这对于开发以人为本的人工智能技术至关重要。第八届ABAW竞赛设有六项挑战：（1）评估两个连续情感维度（效价和唤醒度），（2）识别八个互斥类别（7种基本表达和...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 44,
+    "cited_by_count": 53,
     "topics": [
       "情感智能"
     ],
@@ -2392,7 +2525,7 @@
     "abstract_en": "Human-centric generative models designed for AI-driven storytelling must bring together two core capabilities: identity consistency and precise control over human performance. While recent diffusion-based approaches have made significant progress in maintaining facial identity, achieving fine-grained expression control without compromising identity remains challenging. In this work, we present a diffusion-based framework that faithfully reimagines any subject under any particular facial expression. Building on an ID-consistent face foundation model, we adopt a compositional design featuring an expression cross-attention module guided by FLAME blendshape parameters for explicit control. Trained on a diverse mixture of image and video data rich in expressive variation, our adapter generalizes beyond basic emotions to subtle micro-expressions and expressive transitions, overlooked by prior works. In addition, a pluggable Reference Adapter enables expression editing in real images by transferring the appearance from a reference frame during synthesis. Extensive quantitative and qualitative evaluations show that our model outperforms existing methods in tailored and identity-consistent expression generation. Code and models can be found at https://github.com/foivospar/Arc2Face.",
     "abstract_zh": "为人工智能驱动的故事讲述而设计的以人为中心的生成模型必须结合两个核心功能：身份一致性和对人类表现的精确控制。虽然最近基于扩散的方法在保持面部身份方面取得了重大进展，但在不损害身份的情况下实现细粒度的表情控制仍然具有挑战性。在这项工作中，我们提出了一个基于扩散的框架，可以忠实地重新想象任何特定面部表情下的任何主题。基于 ID 一致的人脸基础模型，我们采用了一种组合设计，该设计具有由 FLAME blendshape 参数引导的表情交叉注意模块，以进行显式控制。经过图像和视频数据的多样化混合训练...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "topics": [
       "情感理解"
     ],
@@ -2652,7 +2785,7 @@
     "abstract_en": "We propose Dyn-HaMR, to the best of our knowledge, the first approach to reconstruct 4D global hand motion from monocular videos recorded by dynamic cameras in the wild. Reconstructing accurate 3D hand meshes from monocular videos is a crucial task for understanding human behaviour, with significant applications in augmented and virtual reality (AR/VR). However, existing methods for monocular hand reconstruction typically rely on a weak perspective camera model, which simulates hand motion within a limited camera frustum. As a result, these approaches struggle to recover the full 3D global trajectory and often produce noisy or incorrect depth estimations, particularly when the video is captured by dynamic or moving cameras, which is common in egocentric scenarios. Our DynHaMR consists of a multi-stage, multi-objective optimization pipeline, that factors in (i) simultaneous localization and mapping (SLAM) to robustly estimate relative camera motion, (ii) an interacting-hand prior for generative infilling and to refine the interaction dynamics, ensuring plausible recovery under (self-)occlusions, and (iii) hierarchical initialization through a combination of state-of-the-art hand tracking methods. Through extensive evaluations on both in-the-wild and indoor datasets, we show that our approach significantly outperforms state-of-the-art methods in terms of 4D global mesh recovery. This establishes a new benchmark for hand motion reconstruction from monocular video with moving cameras. Our project page is at https://dyn-hamr.github.io/.",
     "abstract_zh": "据我们所知，我们提出 Dyn-HaMR，这是第一种根据动态摄像机在野外记录的单目视频重建 4D 全局手部运动的方法。从单目视频重建准确的 3D 手部网格是理解人类行为的一项关键任务，在增强现实和虚拟现实 (AR/VR) 中具有重要应用。然而，现有的单目手部重建方法通常依赖于弱透视相机模型，该模型在有限的相机视锥体内模拟手部运动。因此，这些方法很难恢复完整的 3D 全局轨迹，并且经常产生噪声或不正确的深度估计，特别是当视频是由动态或移动摄像机捕获时，这很常见......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 82,
+    "cited_by_count": 88,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（25/1885）",
     "status": "已索引出版/会议记录",
@@ -2941,7 +3074,7 @@
     "paper_url": "https://doi.org/10.1109/ICCV51701.2025.00950",
     "pdf_url": "https://arxiv.org/pdf/2510.10793",
     "source_url": "https://dblp.org/rec/conf/iccv/PotamiasGDPZ25",
-    "abstract_en": "Over the last years, 3D morphable models (3DMMs) have emerged as a state-of-the-art methodology for modeling and generating expressive 3D avatars. However, given their reliance on a strict topology, along with their linear nature, they struggle to represent complex full-head shapes. Following the advent of deep implicit functions, we propose imHead, a novel implicit 3DMM that not only models expressive 3D head avatars but also facilitates localized editing of the facial features. Previous methods directly divided the latent space into local components accompanied by an identity encoding to capture the global shape variations, leading to expensive latent sizes. In contrast, we retain a single compact identity space and introduce an intermediate region-specific latent representation to enable local edits. To train imHead, we curate a large-scale dataset of 4K distinct identities, making a step-towards large scale 3D head modeling. Under a series of experiments we demonstrate the expressive power of the proposed model to represent diverse identities and expressions outperforming previous approaches. Additionally, the proposed approach provides an interpretable solution for 3D face manipulation, allowing the user to make localized edits.",
+    "abstract_en": "Over the last years, 3D morphable models (3DMMs) have emerged as a state-of-the-art methodology for modeling and generating expressive 3D avatars. However, given their reliance on a strict topology, along with their linear nature, they struggle to represent complex full-head shapes. Following the advent of deep implicit functions, we propose imHead, a novel implicit 3DMM that not only models expressive 3D head avatars but also facilitates localized editing of the facial features. Previous methods directly divided the latent space into local components accompanied by an identity encoding to capture the global shape variations, leading to expensive latent sizes. In contrast, we retain a single compact identity space and introduce an intermediate region-specific latent representation to enable local edits. To train imHead, we curate a large-scale dataset of$4 K$distinct identities, making a step-towards large scale 3D head modeling. Under a series of experiments we demonstrate the expressive power of the proposed model to represent diverse identities and expressions outperforming previous approaches. Additionally, the proposed approach provides an interpretable solution for 3D face manipulation, allowing the user to make localized edits. Data and models are available on our project page.",
     "abstract_zh": "在过去的几年里，3D 变形模型 (3DMM) 已成为建模和生成富有表现力的 3D 头像的最先进方法。然而，鉴于它们对严格拓扑的依赖以及线性特性，它们很难表示复杂的全头形状。随着深度隐式函数的出现，我们提出了 imHead，一种新颖的隐式 3DMM，它不仅可以模拟富有表现力的 3D 头部头像，而且还可以促进面部特征的本地化编辑。以前的方法直接将潜在空间划分为局部组件，并伴有身份编码以捕获全局形状变化，从而导致昂贵的潜在大小。相反，我们保留一个紧凑的身份空间并引入一个中间...",
     "abstract_source": "openalex_verified",
     "cited_by_count": 7,
@@ -3007,7 +3140,7 @@
     "abstract_en": "Biosignals such as electroencephalography (EEG), electrocardiography (ECG), and electromyography (EMG) encode physiological activity across multiple temporal and spectral scales, yielding representations that are rich but challenging for machine learning. Foundation models trained to predict masked signal tokens have shown promise in learning generalizable biosignal representations, yet their performance depends on the tokenizer's ability to preserve high-frequency dynamics and reconstruct signals with high fidelity. We introduce NeuroRVQ, a modality-adaptive biosignal tokenizer family designed for high-fidelity signal reconstruction. To capture the full frequency spectrum, NeuroRVQ decomposes biosignals into frequency-specific representations via multi-scale temporal convolutions, each encoded into hierarchical RVQ codebooks to preserve high-frequency detail, combined with a novel phase-aware training loss that respects the circular topology of Fourier phase. By tuning the temporal resolution, number and size of temporal kernels and RVQ depth, this design adapts to the spectro-temporal characteristics of each biosignal modality. To validate that tokenizer quality drives downstream performance, we train a simple masked-token foundation model for each modality (NeuroRVQ-FM) using the corresponding NeuroRVQ tokenizer. The NeuroRVQ-FM family achieves competitive or superior downstream performance compared to existing modality-specific foundation models, demonstrating that high-fidelity tokenization is a critical factor for effective biosignal modeling.",
     "abstract_zh": "脑电图 (EEG)、心电图 (ECG) 和肌电图 (EMG) 等生物信号对跨多个时间和频谱尺度的生理活动进行编码，产生丰富但对机器学习具有挑战性的表示。经过训练来预测屏蔽信号标记的基础模型在学习可泛化的生物信号表示方面显示出了希望，但它们的性能取决于标记器保留高频动态和高保真度重建信号的能力。我们推出 NeuroRVQ，一种模态自适应生物信号标记器系列，专为高保真信号重建而设计。为了捕获完整的频谱，NeuroRVQ 将生物信号分解为特定频率的表示...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 18,
+    "cited_by_count": 21,
     "topics": [
       "脑电基础大模型"
     ],
@@ -3254,10 +3387,10 @@
     "paper_url": "https://doi.org/10.1109/ICCV51701.2025.01331",
     "pdf_url": "https://arxiv.org/pdf/2504.10716",
     "source_url": "https://dblp.org/rec/conf/iccv/GalanakisLMKZ25",
-    "abstract_en": "Despite recent progress in diffusion models, generating realistic head portraits from novel viewpoints remains a significant challenge. Most current approaches are constrained to limited angular ranges, predominantly focusing on frontal or near-frontal views. Moreover, although the recent emerging large-scale diffusion models have been proven robust in handling 3D scenes, they underperform on facial data, given their complex structure and the uncanny valley pitfalls. In this paper, we propose SpinMeRound, a diffusion-based approach designed to generate consistent and accurate head portraits from novel viewpoints. By leveraging a number of input views alongside an identity embedding, our method effectively synthesizes diverse viewpoints of a subject whilst robustly maintaining its unique identity features. Through experimentation, we showcase our model's generation capabilities in 360 head synthesis, while beating current state-of-the-art multiview diffusion models.",
+    "abstract_en": "Despite recent progress in diffusion models, generating realistic head portraits from novel viewpoints remains a significant challenge in computer vision. Most current approaches are constrained to limited angular ranges, predominantly focusing on frontal or near-frontal views. Moreover, although the recent emerging large-scale diffusion models have been proven robust in handling 3D scenes, they underperform on facial data, given their complex structure and the uncanny valley pitfalls. In this paper, we propose SpinMeRound, a diffusion-based approach designed to generate consistent and accurate head portraits from novel viewpoints. By leveraging a number of input views alongside an identity embedding, our method effectively synthesizes diverse viewpoints of a subject whilst robustly maintaining its unique identity features. Through experimentation, we showcase our model's generation capabilities in full head synthesis, while beating current state-of-the-art multi-view diffusion models. Project page: spin-me-round.github.io.round.github.io.",
     "abstract_zh": "尽管扩散模型最近取得了进展，但从新颖的角度生成逼真的头像仍然是一个重大挑战。目前大多数方法都局限于有限的角度范围，主要集中在正面或近正面视图。此外，尽管最近新兴的大规模扩散模型已被证明在处理 3D 场景方面具有鲁棒性，但由于其复杂的结构和恐怖谷陷阱，它们在面部数据上的表现不佳。在本文中，我们提出了 SpinMeRound，这是一种基于扩散的方法，旨在从新颖的角度生成一致且准确的头像。通过利用大量输入视图和身份嵌入，我们的方法有效地综合了不同的观点......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 5,
+    "cited_by_count": 7,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（25/1885）",
     "status": "已索引出版/会议记录",
@@ -3378,7 +3511,7 @@
     "abstract_en": "In recent years, 3D hand pose estimation methods have garnered significant attention due to their extensive applications in human-computer interaction, virtual reality, and robotics. In contrast, there has been a notable gap in hand detection pipelines, posing significant challenges in constructing effective real-world multi-hand reconstruction systems. In this work, we present a data-driven pipeline for efficient multi-hand reconstruction in the wild. The proposed pipeline is composed of two components: a real-time fully convolutional hand localization and a high-fidelity transformer-based 3D hand reconstruction model. To tackle the limitations of previous methods and build a robust and stable detection network, we introduce a large-scale dataset with over than 2M in-the-wild hand images with diverse lighting, illumination, and occlusion conditions. Our approach outperforms previous methods in both efficiency and accuracy on popular 2D and 3D benchmarks. Finally, we showcase the effectiveness of our pipeline to achieve smooth 3D hand tracking from monocular videos, without utilizing any temporal components. Code, models, and dataset are available on our project page.",
     "abstract_zh": "近年来，3D手部姿势估计方法因其在人机交互、虚拟现实和机器人技术中的广泛应用而受到广泛关注。相比之下，手部检测流程存在显着差距，这对构建有效的现实世界多手重建系统提出了重大挑战。在这项工作中，我们提出了一种数据驱动的管道，用于在野外进行高效的多手重建。所提出的流程由两个组件组成：实时全卷积手部定位和基于高保真Transformer的 3D 手部重建模型。为了解决以前方法的局限性并建立强大且稳定的检测网络，我们引入了大规模...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 287,
+    "cited_by_count": 316,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（25/1885）",
     "status": "已索引出版/会议记录",

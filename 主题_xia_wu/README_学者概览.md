@@ -1,6 +1,6 @@
 # 邬霞（Xia Wu）论文与开源资源
 
-检索更新截至 2026-11-27，按全历史生涯已核实身份范围收集。
+检索更新截至 2026-12-03，按全历史生涯已核实身份范围收集。
 
 - **身份/单位**：Beijing Institute of Technology School of Computer Science; BCI and Brain-inspired Intelligence Center
 - **英文姓名**：Xia Wu · **ORCID**：[0000-0002-2377-6093](https://orcid.org/0000-0002-2377-6093) · **DBLP**：[29/4328-1](https://dblp.org/pid/29/4328-1.html)

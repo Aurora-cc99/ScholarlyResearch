@@ -94,6 +94,130 @@
     "abstract_zh": "现有的研究证实了大五人格特质与情绪状态之间的关联，但对人格特质如何调节情绪动态及其性别特定模式的研究仍然有限。本研究开发的TFace-Bi-GRU-SE深度学习模型在性能测试中取得了63.50±0.98%的加权准确率（单次峰值：64.96%）和65.21%的F1分数，单次推理时间为14.1 s，优于传统方法。该模型处理了 30 名参与者的 10 分钟视频记录（19,262 个观察值），生成效价 (P) 和唤醒 (A) 的时间序列数据。结合大五人格评估，持续..."
   },
   {
+    "title": "Concept rather than Document: Context Compression via AMR-based Conceptual Entropy",
+    "title_en": "Concept rather than Document: Context Compression via AMR-based Conceptual Entropy",
+    "title_zh": "概念而非文档：通过基于 AMR 的概念熵实现上下文压缩",
+    "year": 2026,
+    "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
+    "authors": [
+      "Kaize Shi",
+      "Xueyao Sun",
+      "Xiaohui Tao",
+      "Li Lin",
+      "Qika Lin",
+      "Guandong Xu"
+    ],
+    "doi": "10.18653/v1/2026.findings-acl.590",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.18653/v1/2026.findings-acl.590",
+    "pdf_url": "https://aclanthology.org/2026.findings-acl.590.pdf",
+    "source_url": "https://openalex.org/W7166870053",
+    "abstract_en": "Large Language Models (LLMs) face information overload when handling long contexts, particularly in Retrieval-Augmented Generation (RAG) where extensive supporting documents introduce redundant content that interferes with reasoning. Context engineering has emerged to address these challenges, yet existing methods rely on lexical or token-level features that fragment semantic units and fail to capture conceptually essential content. We propose an unsupervised context compression framework leveraging Abstract Meaning Representation (AMR) to preserve semantically essential information while filtering irrelevant text. By quantifying node-level entropy within AMR graphs, our method estimates the conceptual importance of each node, enabling retention of core semantics. Specifically, we construct AMR graphs from retrieved contexts, compute the conceptual entropy of each node, and identify statistically significant concepts to form a condensed, semantically focused context. Experiments on the PopQA and EntityQuestions datasets demonstrate that our method outperforms vanilla RAG and existing baselines, achieving superior accuracy while substantially reducing context length. To the best of our knowledge, this is the first work introducing AMR-based conceptual entropy for context compression, demonstrating the potential of structured linguistic representations in context engineering.",
+    "abstract_zh": "大型语言模型（LLMs）在处理长上下文时面临信息过载的问题，尤其是在增强检索生成（RAG）中，广泛的支持文档会引入冗余内容，从而干扰推理。上下文工程已应运而生以应对这些挑战，然而现有方法依赖于词汇或标记级特征，这会破坏语义单元并无法捕捉概念上重要的内容。我们提出了一种利用抽象意义表示（AMR）的无监督上下文压缩框架，以在筛除无关文本的同时保留语义上重要的信息。通过量化AMR图中节点级的熵，我们的方法能够估计每个节点的概念重要性，从而使重新佈局……",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5073318464，2026-12-03更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "sun_xiao_ee3b216fcd38ef8c",
+    "global_record_id": "ee3b216fcd38ef8c",
+    "scholar_id": "sun_xiao",
+    "scholar_name": "孙晓",
+    "scholar_ids": [
+      "sun_xiao"
+    ],
+    "scholar_names": [
+      "孙晓"
+    ],
+    "source_record_ids": [
+      "sun_xiao_ee3b216fcd38ef8c"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "sun_xiao": {
+        "category_id": "eeg_benchmark",
+        "label": "脑电基准、数据与评测",
+        "scholar_name": "孙晓",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "孙晓：脑电基准、数据与评测"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_benchmark",
+    "primary_category": "脑电基准、数据与评测"
+  },
+  {
+    "title": "Concept-based heterogeneous context fusion for enhancing RAG via AMR-driven distillation",
+    "title_en": "Concept-based heterogeneous context fusion for enhancing RAG via AMR-driven distillation",
+    "title_zh": "基于概念的异构情境融合，通过抗药共振（AMR）驱动蒸馏增强 RAG",
+    "year": 2026,
+    "venue": "Pattern Recognition",
+    "authors": [
+      "Kaize Shi",
+      "Xueyao Sun",
+      "Qika Lin",
+      "Yan Li",
+      "Qing Li",
+      "Guandong Xu"
+    ],
+    "doi": "10.1016/j.patcog.2026.114604",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1016/j.patcog.2026.114604",
+    "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0031320326015682/pdf",
+    "source_url": "https://openalex.org/W7203483513",
+    "abstract_en": "Retrieval Augmented Generation (RAG) enhances Large Language Models (LLMs) on knowledge-intensive tasks by involving external documents to support their inference. However, the retrieved documents inherently form a heterogeneous context, because individual sources differ in relevance, noise level, and informational completeness, which makes the aggregated context internally inconsistent. Naively concatenating such contexts dilutes the model’s attention and degrades inference accuracy. Motivated by the way humans selectively attend to essential concepts when processing complex information, we propose a concept-based heterogeneous context fusion framework driven by Abstract Meaning Representation (AMR) distillation. The framework uses AMR as a structured intermediate representation to parse each retrieved document into a semantic graph, from which an AMR-driven distillation algorithm extracts the informative concepts into a compact, unified set for downstream reasoning. A key advantage is that AMR’s abstraction principle normalizes surface-level variations across sources, producing cross-document consistent concepts with reduced linguistic noise. Extensive experiments on the open-domain Q&A datasets PopQA and EntityQuestions show that the proposed method consistently outperforms existing baselines, with gains becoming more pronounced as the number of supporting documents grows, while maintaining robustness across diverse backbone LLMs.",
+    "abstract_zh": "检索增强生成（RAG）通过引入外部文档来支持推理，从而在知识密集型任务上增强大型语言模型（LLM）。然而，检索到的文档本质上形成了异质上下文，因为单个来源在相关性、噪声水平和信息完整性上存在差异，这使得聚合的上下文内部不一致。简单地将这些上下文串联起来会分散模型的注意力并降低推理准确性。受到人类在处理复杂信息时选择性关注核心概念方式的启发，我们提出了一种基于概念的异质上下文融合框架，该框架由抽象语义表示（AMR）蒸馏驱动。该框架使用 AMR 作为...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5073318464，2026-12-03更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "sun_xiao_a1a06af1c7694e4a",
+    "global_record_id": "a1a06af1c7694e4a",
+    "scholar_id": "sun_xiao",
+    "scholar_name": "孙晓",
+    "scholar_ids": [
+      "sun_xiao"
+    ],
+    "scholar_names": [
+      "孙晓"
+    ],
+    "source_record_ids": [
+      "sun_xiao_a1a06af1c7694e4a"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "sun_xiao": {
+        "category_id": "eeg_benchmark",
+        "label": "脑电基准、数据与评测",
+        "scholar_name": "孙晓",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "孙晓：脑电基准、数据与评测"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_benchmark",
+    "primary_category": "脑电基准、数据与评测"
+  },
+  {
     "title": "MentalHospital: A Virtual Environment for Evaluating Psychiatric Clinical Encounters",
     "title_en": "MentalHospital: A Virtual Environment for Evaluating Psychiatric Clinical Encounters",
     "title_zh": "精神病院：评估精神病学临床经历的虚拟环境",
@@ -568,7 +692,7 @@
     "openalex_author_id": "",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 1,
+    "cited_by_count": 2,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "中国985/211高校情感计算与脑电方向全景名单（2026-11-15）；Crossref exact title",
@@ -1226,7 +1350,7 @@
     "source_url": "https://openalex.org/W4410288276",
     "openalex_id": "https://openalex.org/W4410288276",
     "openalex_author_id": "https://openalex.org/A5088062069",
-    "cited_by_count": 41,
+    "cited_by_count": 43,
     "abstract_en": "Advanced microneedles (MNs) are a series of complex and multifunctional MNs designed for a variety of clinical applications that are not only efficacious but also cost-effective, acceptable, and safe. In light of the potential limitations of conventional drug delivery, including low drug bioavailability and insufficient therapeutic efficiency, as well as the financial burden and discomfort associated with conventional detection, there is a thirst for alternatives. As a novel form of cargo delivery capable of penetrating tissue surface barriers easily, MNs avoid the various risks associated with traditional testing tools, and can achieve precise, on-demand, or continuous drug delivery. It has great potential to become an ideal clinical tool. Herein, an exhaustive review is proposed to summarize the designs and research progress of MNs. First, the designs and fabrication of it are introduced. Next, recent advances of applications in detection and therapy of MNs are systematically classified and discussed. Second, clinical trials of MNs in recent five years and commercial MNs are provided. Furthermore, this review discusses the limitations and challenges of MNs and speculates on their prospective evolution and applications in biomedicine. This review focuses on the future effective utilization of MNs and novel designs of innovative and effective clinical MNs devices.",
     "abstract_zh": "先进微针 (MN) 是一系列复杂的多功能微针，专为各种临床应用而设计，不仅有效，而且具有成本效益、可接受且安全。鉴于传统药物输送的潜在局限性，包括药物生物利用度低和治疗效率不足，以及与传统检测相关的经济负担和不适，人们迫切需要替代方案。 MN作为一种能够轻松穿透组织表面屏障的新型货物输送方式，避免了与传统检测工具相关的各种风险，并且可以实现精确、按需或连续的药物输送。它具有成为理想临床工具的巨大潜力......",
     "abstract_source": "openalex_verified",
@@ -1356,6 +1480,68 @@
       "孙晓：脑电基准、数据与评测"
     ],
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "category_id": "eeg_benchmark",
+    "primary_category": "脑电基准、数据与评测"
+  },
+  {
+    "title": "Concept than Document: Context Compression via AMR-based Conceptual Entropy",
+    "title_en": "Concept than Document: Context Compression via AMR-based Conceptual Entropy",
+    "title_zh": "概念胜于文档：通过基于 AMR 的概念熵实现上下文压缩",
+    "year": 2025,
+    "venue": "arXiv",
+    "authors": [
+      "Kaize Shi",
+      "Xueyao Sun",
+      "Tao, Xiaohui",
+      "Li, Lin",
+      "Lin, Qika",
+      "Xu, Guandong"
+    ],
+    "doi": "10.48550/arxiv.2511.18832",
+    "dblp_key": "",
+    "paper_url": "http://arxiv.org/abs/2511.18832",
+    "pdf_url": "https://arxiv.org/pdf/2511.18832",
+    "source_url": "https://openalex.org/W7106661539",
+    "abstract_en": "Large Language Models (LLMs) face information overload when handling long contexts, particularly in Retrieval-Augmented Generation (RAG) where extensive supporting documents often introduce redundant content. This issue not only weakens reasoning accuracy but also increases computational overhead. We propose an unsupervised context compression framework that exploits Abstract Meaning Representation (AMR) graphs to preserve semantically essential information while filtering out irrelevant text. By quantifying node-level entropy within AMR graphs, our method estimates the conceptual importance of each node, enabling the retention of core semantics. Specifically, we construct AMR graphs from raw contexts, compute the conceptual entropy of each node, and screen significant informative nodes to form a condensed and semantically focused context than raw documents. Experiments on the PopQA and EntityQuestions datasets show that our method outperforms vanilla and other baselines, achieving higher accuracy while substantially reducing context length. To the best of our knowledge, this is the first work introducing AMR-based conceptual entropy for context compression, demonstrating the potential of stable linguistic features in context engineering.",
+    "abstract_zh": "大型语言模型（LLMs）在处理长上下文时面临信息过载的问题，尤其是在增强检索生成（RAG）中，大量的支持文档往往引入冗余内容。这个问题不仅削弱了推理的准确性，还增加了计算开销。我们提出了一种无监督的上下文压缩框架，该框架利用抽象意义表示（AMR）图来保留语义上重要的信息，同时过滤掉无关文本。通过量化 AMR 图中节点级的熵，我们的方法能够估计每个节点的概念重要性，从而保留核心语义。具体而言，我们从原始上下文构建 AMR 图，计算每个节点的概念熵...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 3,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5073318464，2026-12-03更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "sun_xiao_852616a91d488d3d",
+    "global_record_id": "852616a91d488d3d",
+    "scholar_id": "sun_xiao",
+    "scholar_name": "孙晓",
+    "scholar_ids": [
+      "sun_xiao"
+    ],
+    "scholar_names": [
+      "孙晓"
+    ],
+    "source_record_ids": [
+      "sun_xiao_852616a91d488d3d"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "sun_xiao": {
+        "category_id": "eeg_benchmark",
+        "label": "脑电基准、数据与评测",
+        "scholar_name": "孙晓",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "孙晓：脑电基准、数据与评测"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
     "category_id": "eeg_benchmark",
     "primary_category": "脑电基准、数据与评测"
   },
@@ -2247,7 +2433,7 @@
     "openalex_author_id": "",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "official author publication page",
@@ -2793,7 +2979,7 @@
     "openalex_author_id": "https://openalex.org/A5088062069",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 15,
+    "cited_by_count": 16,
     "publication_types": "",
     "candidate_source": true,
     "source_kind": "Crossref ORCID-indexed author record",
@@ -2977,7 +3163,7 @@
     "openalex_author_id": "https://openalex.org/A5088062069",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 30,
+    "cited_by_count": 32,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "official author publication page",

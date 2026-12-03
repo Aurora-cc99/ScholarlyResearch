@@ -9,6 +9,28 @@
   abstract = {Existing research confirms associations between Big Five personality traits and emotional states, yet investigations into how personality traits modulate emotional dynamics and their gender-specific patterns remain limited. The present study developed a TFace-Bi-GRU-SE deep learning model that achieved a weighted accuracy of 63.50 ± 0.98% (peak single-run: 64.96%) and an F1 score of 65.21% in performance testing, with a single-inference time of 14.1 s, outperforming traditional methods. The model processed 10 min video recordings from 30 participants (19,262 observations), generating time-series data for valence (P) and arousal (A). Combined with Big Five personality assessments, continuous-time structural equation modeling (CTSEM) revealed distinct emotional dynamics: both P and A exhibited significant negative autoregression (−0.056 and −0.558, p < 0.001), with A reverting to baseline substantially faster (half-life: 1.2 s) than P (half-life: 12.3 s); cross-lagged effects were nonsignificant (P_A: 0.007; A_P: −0.026, p > 0.05). Arousal demonstrated greater instantaneous volatility (=0.339) than valence (=0.286, p < 0.001), with positive covariation between dimensions (0.218, p = 0.006). Exploratory analyses (N = 30) indicated that higher neuroticism and openness scores were associated with elevated arousal (Cohen’s d > 0.8), whereas higher agreeableness and conscientiousness scores were associated with elevated valence (d > 0.8). Gender moderated the neuroticism–arousal rel},
 }
 
+@misc{sun_xiao_ee3b216fcd38ef8c,
+  title = {Concept rather than Document: Context Compression via AMR-based Conceptual Entropy},
+  author = {Kaize Shi and Xueyao Sun and Xiaohui Tao and Li Lin and Qika Lin and Guandong Xu},
+  year = {2026},
+  doi = {10.18653/v1/2026.findings-acl.590},
+  url = {https://doi.org/10.18653/v1/2026.findings-acl.590},
+  howpublished = {Findings of the Association for Computational Linguistics: ACL (Findings of ACL)},
+  annotation = {中文辅助译名：概念而非文档：通过基于 AMR 的概念熵实现上下文压缩},
+  abstract = {Large Language Models (LLMs) face information overload when handling long contexts, particularly in Retrieval-Augmented Generation (RAG) where extensive supporting documents introduce redundant content that interferes with reasoning. Context engineering has emerged to address these challenges, yet existing methods rely on lexical or token-level features that fragment semantic units and fail to capture conceptually essential content. We propose an unsupervised context compression framework leveraging Abstract Meaning Representation (AMR) to preserve semantically essential information while filtering irrelevant text. By quantifying node-level entropy within AMR graphs, our method estimates the conceptual importance of each node, enabling retention of core semantics. Specifically, we construct AMR graphs from retrieved contexts, compute the conceptual entropy of each node, and identify statistically significant concepts to form a condensed, semantically focused context. Experiments on the PopQA and EntityQuestions datasets demonstrate that our method outperforms vanilla RAG and existing baselines, achieving superior accuracy while substantially reducing context length. To the best of our knowledge, this is the first work introducing AMR-based conceptual entropy for context compression, demonstrating the potential of structured linguistic representations in context engineering.},
+}
+
+@misc{sun_xiao_a1a06af1c7694e4a,
+  title = {Concept-based heterogeneous context fusion for enhancing RAG via AMR-driven distillation},
+  author = {Kaize Shi and Xueyao Sun and Qika Lin and Yan Li and Qing Li and Guandong Xu},
+  year = {2026},
+  doi = {10.1016/j.patcog.2026.114604},
+  url = {https://doi.org/10.1016/j.patcog.2026.114604},
+  howpublished = {Pattern Recognition},
+  annotation = {中文辅助译名：基于概念的异构情境融合，通过抗药共振（AMR）驱动蒸馏增强 RAG},
+  abstract = {Retrieval Augmented Generation (RAG) enhances Large Language Models (LLMs) on knowledge-intensive tasks by involving external documents to support their inference. However, the retrieved documents inherently form a heterogeneous context, because individual sources differ in relevance, noise level, and informational completeness, which makes the aggregated context internally inconsistent. Naively concatenating such contexts dilutes the model’s attention and degrades inference accuracy. Motivated by the way humans selectively attend to essential concepts when processing complex information, we propose a concept-based heterogeneous context fusion framework driven by Abstract Meaning Representation (AMR) distillation. The framework uses AMR as a structured intermediate representation to parse each retrieved document into a semantic graph, from which an AMR-driven distillation algorithm extracts the informative concepts into a compact, unified set for downstream reasoning. A key advantage is that AMR’s abstraction principle normalizes surface-level variations across sources, producing cross-document consistent concepts with reduced linguistic noise. Extensive experiments on the open-domain Q&A datasets PopQA and EntityQuestions show that the proposed method consistently outperforms existing baselines, with gains becoming more pronounced as the number of supporting documents grows, while maintaining robustness across diverse backbone LLMs.},
+}
+
 @misc{sun_xiao_b483e3b841cf,
   title = {MentalHospital: A Virtual Environment for Evaluating Psychiatric Clinical Encounters},
   author = {Xiao Sun},
@@ -157,6 +179,17 @@
   howpublished = {IEEE Transactions on Audio Speech and Language Processing},
   annotation = {中文辅助译名：多语言数据集 (MultiMWP) 和数学应用题生成基准},
   abstract = {We present a multi-way parallel corpus of Math Word Problems (MWPs) in nine languages, including six low-resource languages. To date, this is the largest multilingual MWP dataset available. We utilize this dataset and show the viability of using pre-trained multilingual sequence-sequence language models (prMSLMs) for autoregressive MWP generation in both monolingual and multilingual setups, particularly for low-resource languages. We also integrate a math constraint satisfaction module with autoregressive text generation. Our extensive evaluations identify several factors that affect autoregressive text generation on prMSLMs. These include language representation in the model, model size, existence of similar languages in the model, and language script. Overall, our results reveal that autoregressive MWP generation on top of prMSLMs is very promising, even for low-resource languages.},
+}
+
+@misc{sun_xiao_852616a91d488d3d,
+  title = {Concept than Document: Context Compression via AMR-based Conceptual Entropy},
+  author = {Kaize Shi and Xueyao Sun and Tao, Xiaohui and Li, Lin and Lin, Qika and Xu, Guandong},
+  year = {2025},
+  doi = {10.48550/arxiv.2511.18832},
+  url = {http://arxiv.org/abs/2511.18832},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：概念胜于文档：通过基于 AMR 的概念熵实现上下文压缩},
+  abstract = {Large Language Models (LLMs) face information overload when handling long contexts, particularly in Retrieval-Augmented Generation (RAG) where extensive supporting documents often introduce redundant content. This issue not only weakens reasoning accuracy but also increases computational overhead. We propose an unsupervised context compression framework that exploits Abstract Meaning Representation (AMR) graphs to preserve semantically essential information while filtering out irrelevant text. By quantifying node-level entropy within AMR graphs, our method estimates the conceptual importance of each node, enabling the retention of core semantics. Specifically, we construct AMR graphs from raw contexts, compute the conceptual entropy of each node, and screen significant informative nodes to form a condensed and semantically focused context than raw documents. Experiments on the PopQA and EntityQuestions datasets show that our method outperforms vanilla and other baselines, achieving higher accuracy while substantially reducing context length. To the best of our knowledge, this is the first work introducing AMR-based conceptual entropy for context compression, demonstrating the potential of stable linguistic features in context engineering.},
 }
 
 @misc{sun_xiao_1bbae6c85466db78,

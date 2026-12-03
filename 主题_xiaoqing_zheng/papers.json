@@ -73,7 +73,7 @@
     "title_en": "Learning Query-Specific Rubrics from Human Preferences for DeepResearch Report Generation",
     "title_zh": "从人类偏好中学习特定于查询的评分标准以生成深度研究报告",
     "year": 2026,
-    "venue": "CoRR",
+    "venue": "EMNLP",
     "authors": [
       "Xiaoqing Zheng",
       "Jie Zhou",
@@ -102,7 +102,7 @@
       "强化学习与决策优化"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（01/6746）",
-    "status": "预印本（arXiv/CoRR）",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
     "record_id": "xiaoqing_zheng_0f51bf610f488ecd",
     "global_record_id": "0f51bf610f488ecd",
@@ -2562,7 +2562,7 @@
     "abstract_en": "Spiking neural networks (SNNs) are bio-inspired networks that mimic how neurons in the brain communicate through discrete spikes, which have great potential in various tasks due to their energy efficiency and temporal processing capabilities. SNNs with self-attention mechanisms (spiking Transformers) have recently shown great advancements in various tasks, and inspired by traditional Transformers, several studies have demonstrated that spiking absolute positional encoding can help capture sequential relationships for input data, enhancing the capabilities of spiking Transformers for tasks such as sequential modeling and image classification. However, how to incorporate relative positional information into SNNs remains a challenge. In this paper, we introduce several strategies to approximate relative positional encoding in spiking Transformers while preserving the binary nature of spikes. Firstly, we formally prove that encoding relative distances with Gray Code ensures that the binary representations of positional indices maintain a constant Hamming distance whenever their decimal values differ by a power of two, and we propose Gray-PE based on this property. In addition, we propose another RPE method called Log-PE, which combines the logarithmic form of the relative distance matrix directly into the spiking attention map. Furthermore, we extend our RPE methods to a two-dimensional form, making them suitable for processing image patches. We evaluate our RPE methods on various tasks, including time series forecasting, text classification, and patch-based image classification, and the experimental results demonstrate a satisfying performance gain by incorporating our RPE methods across many architectures. Our results provide fresh perspectives on designing spiking Transformers to advance their sequential modeling capability, thereby expanding their applicability across various domains.",
     "abstract_zh": "脉冲神经网络 (SNN) 是一种仿生网络，模仿大脑中神经元如何通过离散尖峰进行通信，由于其能量效率和时间处理能力，在各种任务中具有巨大潜力。具有自注意力机制的 SNN（尖峰 Transformer）最近在各种任务中表现出了巨大的进步，并且受到传统 Transformer 的启发，多项研究表明尖峰绝对位置编码可以帮助捕获输入数据的顺序关系，增强尖峰 Transformer 在顺序建模和图像分类等任务中的能力。然而，如何将相对位置信息合并到 SNN 中仍然是一个挑战。在这个...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 9,
+    "cited_by_count": 10,
     "topics": [
       "脉冲神经网络与类脑计算"
     ],
@@ -3600,7 +3600,7 @@
     "abstract_en": "Synthetic high-quality multi-step reasoning data can significantly enhance the performance of large language models on various tasks.However, most existing methods rely on rejection sampling, which generates trajectories independently and suffers from inefficiency and imbalanced sampling across problems of varying difficulty.In this work, we introduce FastM-CTS, an innovative data synthesis strategy inspired by Monte Carlo Tree Search.FastMCTS provides a more efficient sampling method for multi-step reasoning data, offering step-level evaluation signals and promoting balanced sampling across problems of different difficulty levels.Experiments on both English and Chinese reasoning datasets demonstrate that FastMCTS generates over 30% more correct reasoning paths compared to rejection sampling as the number of generated tokens scales up.Furthermore, under comparable synthetic data budgets, models trained on FastMCTS-generated data outperform those trained on rejection sampling data by 3.9% across multiple benchmarks.As a lightweight sampling strategy, FastMCTS offers a practical and efficient alternative for synthesizing high-quality reasoning data.Our code will be publicly released.",
     "abstract_zh": "合成高质量的多步推理数据可以显着提高大型语言模型在各种任务上的性能。然而，大多数现有方法依赖于拒绝采样，独立生成轨迹，在不同难度的问题上存在效率低下和采样不平衡的问题。在这项工作中，我们引入了FastM-CTS，一种受蒙特卡罗树搜索启发的创新数据合成策略。FastMCTS为多步推理数据提供了更高效的采样方法，提供了步级评估信号并促进了跨问题的平衡采样。不同难度级别。在英语和汉语推理数据集上的实验表明，FastMCTS 生成的结果多出 30% 以上。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 25,
+    "cited_by_count": 26,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（01/6746）",
     "status": "已索引出版/会议记录",
@@ -4219,7 +4219,7 @@
     "abstract_en": "The continuous evolution and enhanced reasoning capabilities of large language models (LLMs) have elevated their role in complex tasks, notably in travel planning, where demand for personalized, high-quality itineraries is rising. However, current benchmarks often rely on unrealistic simulated data, failing to reflect the differences between LLM-generated and real-world itineraries. Existing evaluation metrics, which primarily emphasize constraints, fall short of providing a comprehensive assessment of the overall quality of travel plans. To address these limitations, we introduce TripTailor, a benchmark designed specifically for personalized travel planning in real-world scenarios. This dataset features an extensive collection of over 500,000 real-world points of interest (POIs) and nearly 4,000 diverse travel itineraries, complete with detailed information, providing a more authentic evaluation framework. Experiments show that fewer than 10\\% of the itineraries generated by the latest state-of-the-art LLMs achieve human-level performance. Moreover, we identify several critical challenges in travel planning, including the feasibility, rationality, and personalized customization of the proposed solutions. We hope that TripTailor will drive the development of travel planning agents capable of understanding and meeting user needs while generating practical itineraries. Our code and dataset are available at https://github.com/swxkfm/TripTailor",
     "abstract_zh": "大语言模型 (LLM) 的不断发展和推理能力的增强提升了它们在复杂任务中的作用，尤其是在旅行规划中，其中对个性化、高质量行程的需求不断增长。然而，当前的基准通常依赖于不切实际的模拟数据，无法反映大语言模型生成的行程与现实世界行程之间的差异。现有的评价指标主要强调约束条件，无法对出行计划的整体质量进行全面评估。为了解决这些限制，我们引入了 TripTailor，这是一个专门为现实场景中的个性化旅行规划而设计的基准。该数据集广泛收集了 500 多个...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 31,
+    "cited_by_count": 32,
     "topics": [
       "多模态与大语言模型"
     ],

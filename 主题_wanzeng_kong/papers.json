@@ -584,11 +584,13 @@
     "paper_url": "https://doi.org/10.1109/TCE.2026.3688178",
     "pdf_url": "",
     "source_url": "https://dblp.org/rec/journals/tce/LiuDLYK26",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Object perception and recognition capabilities are fundamental to advancing user experience in consumer electronics. Current research decoding visual information from brain signals is a fundamental challenge for understanding human cognition and advancing next-generation consumer-grade brain-machine interfaces (BMIs). Previous brain-vision alignment methods tend to overlook the commonly existing issue of information asymmetry. This limitation arises from the fundamental structural mismatch between static image features and dynamic neural responses, as images represent instantaneous visual content while the brain processes stimuli through continuous temporal, spatial, and spectral dynamics. To address this gap, we propose a simple yet effective multi-level alignment framework that integrates visual biological priors and cognitive dynamic priors. Specifically, we generate Gaussian-blurred image variants to simulate foveated human vision and decompose brain signals according to time-frequency with adaptive attention to enhance visual relevance. These cross-modal variants are then aligned via contrastive learning to achieve reasonable and improved brain-image correspondence. Our method achieved an accuracy rate of 62.5% for the top 1 and 90.7% for the top 5 in the zero-shot brain-to-image retrieval task, surpassing the previous state-of-the-art method by 11.6% and 11.0%, respectively. The results highlight that incorporating visual and cognitive priors into alignment not only improves the interpretability but also enhances decoding accuracy.",
+    "abstract_zh": "物体感知和识别能力对于提升消费电子产品的用户体验至关重要。目前，从脑信号解码视觉信息的研究是理解人类认知和推进下一代消费级脑机接口（BMI）的一个基础性挑战。以往的脑-视觉对齐方法往往忽略了信息不对称这一普遍存在的问题。这种局限性源于静态图像特征与动态神经反应之间的根本结构不匹配，因为图像代表瞬时视觉内容，而大脑通过连续的时间、空间和频谱动态来处理刺激。为了解决这一差距，我们提出了一种简单却有效的…",
+    "abstract_source": "openalex_verified",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "多模态与大语言模型"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（04/10544）",
     "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
@@ -2618,6 +2620,68 @@
     "primary_category": "脑电情感识别与多模态生理计算"
   },
   {
+    "title": "MicroSleepNet: A dual-branch approach for sleep staging and inter-stage monitoring",
+    "title_en": "MicroSleepNet: A dual-branch approach for sleep staging and inter-stage monitoring",
+    "title_zh": "MicroSleepNet：一种用于睡眠分期和阶段间监测的双分支方法",
+    "year": 2026,
+    "venue": "Biomedical Signal Processing and Control",
+    "authors": [
+      "Mengqi Tu",
+      "Yuru Lin",
+      "Ruihan Li",
+      "Li Zhu",
+      "Fabio Babiloni",
+      "Wanzeng Kong"
+    ],
+    "doi": "10.1016/j.bspc.2026.111844",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1016/j.bspc.2026.111844",
+    "pdf_url": "",
+    "source_url": "https://openalex.org/W7241644166",
+    "abstract_en": "",
+    "abstract_zh": "",
+    "abstract_source": "",
+    "cited_by_count": 0,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5003649465，2026-12-03更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "wanzeng_kong_1c522dafc1143df7",
+    "global_record_id": "1c522dafc1143df7",
+    "scholar_id": "wanzeng_kong",
+    "scholar_name": "孔万增",
+    "scholar_ids": [
+      "wanzeng_kong"
+    ],
+    "scholar_names": [
+      "孔万增"
+    ],
+    "source_record_ids": [
+      "wanzeng_kong_1c522dafc1143df7"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "wanzeng_kong": {
+        "category_id": "eeg_affect_rec",
+        "label": "脑电情感识别与多模态生理计算",
+        "scholar_name": "孔万增",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "孔万增：脑电情感识别与多模态生理计算"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_affect_rec",
+    "primary_category": "脑电情感识别与多模态生理计算"
+  },
+  {
     "title": "MPAN: A Multi-Prototype Adaptive Network for Few-Shot EEG-Based Biometric Recognition",
     "title_en": "MPAN: A Multi-Prototype Adaptive Network for Few-Shot EEG-Based Biometric Recognition",
     "title_zh": "MPAN：用于基于少量脑电图的生物识别的多原型自适应网络",
@@ -4415,7 +4479,7 @@
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 4,
+    "cited_by_count": 5,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（04/10544）",
     "status": "已索引出版/会议记录",
@@ -4543,7 +4607,7 @@
     "abstract_en": "Recent works on visual classification tasks have leveraged EEG signals to provide additional supervisory information, further improving the performance of the models on natural images. However, previous methods often force machine models to directly match EEG signals, which involves the transfer of modal-specific representations, leading to potentially distorted alignment of modal-shared representations. Moreover, focusing solely on aligning individual sample features neglects the alignment of relationships between samples, making it difficult to capture the potential relational reasoning capabilities in EEG signals. This relational reasoning ability is key to the human brain’s outstanding performance in visual classification tasks. Similarly, for a machine model, the complex relationships between instances are more critical than individual instances. Inspired by this, our idea is to enhance machine visual classification capabilities by imparting human-like relational reasoning, encouraging machine models to focus on the relational structure within EEG signals. To this end, we propose a brain-machine relation alignment method that constructs a cognitive model and a visual model to process EEG signals and visual images, respectively. Instead of forcing the visual model to mimic the output of an individual EEG data sample represented by the cognitive model, we encourage it to learn the mutual relations of EEG data samples. By penalizing the difference in relational structures between EEG signals and visual images, we facilitate the transfer of relational knowledge. Experiments demonstrate that the proposed method significantly improves the classification performance of the visual model. This highlights the potential of relational alignment as a robust mechanism for integrating human relational reasoning into machine learning models.",
     "abstract_zh": "最近关于视觉分类任务的工作利用脑电图信号提供额外的监督信息，进一步提高模型在自然图像上的性能。然而，以前的方法通常迫使机器模型直接匹配脑电图信号，这涉及模态特定表示的传输，导致模态共享表示的对齐可能出现扭曲。此外，仅仅关注对齐单个样本特征会忽略样本之间关系的对齐，从而难以捕获脑电图信号中潜在的关系推理能力。这种关系推理能力是人脑在视觉分类任务中表现出色的关键。类似...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 7,
+    "cited_by_count": 8,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -5820,9 +5884,9 @@
     "paper_url": "https://doi.org/10.1109/TIFS.2025.3587181",
     "pdf_url": "",
     "source_url": "https://dblp.org/rec/journals/tifs/LiuYLYHPK25",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Visual evoked potential (VEP)-based EEG biometrics provide a secure, spoof-resistant approach for identification and authentication; however, cross-session variability, driven by temporal fluctuations in neural responses, often undermines feature stability and degrades performance. To tackle this, we propose the Dual Attention Refinement Network (DARN), a novel method that enhances the spatiotemporal consistency of EEG representations without requiring frequent retraining. DARN combines a lightweight CNN backbone with two complementary attention modules: the Spatial Feature Refinement Unit (SFRU), which prioritizes consistent spatial patterns, and the Inter-channel Refinement Unit (ICRU), which captures stable inter-channel dependencies, jointly refining the spatial and channel dimensions of extracted EEG feature maps. Evaluated on two public multi-session VEP datasets with 30 and 54 subjects, with sample durations of 6 seconds for the 30-class dataset and 4 seconds for the 54-class dataset, DARN surpasses state-of-the-art baselines, achieving identification accuracies of 93.83% (30 classes) and 84.55% (54 classes), and authentication equal error rates of 3.05% and 3.85%, respectively. Moreover, our analysis highlights the pivotal role of visual stimulus diversity in improving cross-session generalization, offering practical insights for designing robust VEP-based biometric systems. The source code is available athttps://github.com/Ultramua/DARN.",
+    "abstract_zh": "基于视觉诱发电位（VEP）的脑电生物识别提供了一种安全、防伪的身份识别和认证方法；然而，由于神经反应的时间波动导致的跨会话变异性，常常削弱特征稳定性并降低性能。为了解决这一问题，我们提出了双重注意力精炼网络（DARN），这是一种无需频繁重新训练即可增强脑电表示时空一致性的创新方法。DARN 将轻量级卷积神经网络（CNN）主干与两个互补的注意力模块相结合：空间特征精炼单元（SFRU），侧重于一致的空间模式，以及通道间精炼单元（ICRU），用于捕捉稳定的通道间依赖关系，进而…",
+    "abstract_source": "openalex_verified",
     "cited_by_count": 4,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（04/10544）",
@@ -5841,8 +5905,12 @@
     "source_record_ids": [
       "wanzeng_kong_e57b45437004532a"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_f9129594ca4c"
+    ],
+    "code_urls": [
+      "https://github.com/Ultramua/DARN"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -5858,7 +5926,7 @@
     "primary_categories_by_scholar": [
       "孔万增：脑电情感识别与多模态生理计算"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "eeg_affect_rec",
     "primary_category": "脑电情感识别与多模态生理计算"
@@ -6463,7 +6531,7 @@
     "abstract_en": "Targeting the notorious cumulative drift errors in NeRF SLAM, we propose a Semantic-guided Loop Closure using Shared Latent Code, dubbed SLC$^{2}$-SLAM. We argue that latent codes stored in many NeRF SLAM systems are not fully exploited, as they are only used for better reconstruction. In this letter, we propose a simple yet effective way to detect potential loops using the same latent codes as local features. To further improve the loop detection performance, we use the semantic information, which are also decoded from the same latent codes to guide the aggregation of local features. Finally, with the potential loops detected, we close them with a graph optimization followed by bundle adjustment to refine both the estimated poses and the reconstructed scene. To evaluate the performance of our SLC$^{2}$-SLAM, we conduct extensive experiments on Replica and ScanNet datasets. Our proposed semantic-guided loop closure significantly outperforms the pre-trained NetVLAD and ORB combined with Bag-of-Words, which are used in all the other NeRF SLAM with loop closure. As a result, our SLC$^{2}$-SLAM also demonstrated better tracking and reconstruction performance, especially in larger scenes with more loops, like ScanNet.",
     "abstract_zh": "针对 NeRF SLAM 中臭名昭著的累积漂移误差，我们提出了一种使用共享潜在代码的语义引导循环闭合，称为 SLC$^{2}$-SLAM。我们认为，许多 NeRF SLAM 系统中存储的潜在代码并未得到充分利用，因为它们仅用于更好的重建。在这封信中，我们提出了一种简单而有效的方法来使用与局部特征相同的潜在代码来检测潜在的循环。为了进一步提高循环检测性能，我们使用语义信息，这些信息也是从相同的潜在代码中解码来指导局部特征的聚合。最后，检测到潜在的循环后，我们通过图形优化来关闭它们，然后进行捆绑调整以细化估计的姿势和r...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 13,
+    "cited_by_count": 14,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（04/10544）",
     "status": "已索引出版/会议记录",

@@ -687,7 +687,7 @@
     "abstract_en": "LLMs are increasingly used to generate and judge scientific ideas. This makes novelty evaluation a central problem. Full idea evaluation is difficult because it often requires judging a method, its feasibility, and its empirical promise. We therefore study a cleaner upstream object: the research question (RQ). RQ generation is a prerequisite for scientific ideation, and RQs can be compared against questions pursued in real papers. We introduce RQ-Bench, a benchmark built from recent arXiv papers. For each paper, we reconstruct author-anchored RQs from its cited background, gaps, and contributions. These RQs are not the only valid questions for the same background. They are author-anchored reference points for testing novelty judgments. We evaluate model-generated RQs with standalone LLM judging, comparative LLM judging, and human expert evaluation. LLM judges consistently rate model-generated RQs as highly novel, producing a novelty mirage; in comparative evaluations, this preference becomes even stronger. Domain experts, however, reach the opposite conclusion and prefer the author-anchored reference questions. We further find that many generated RQs are narrow or source-bound, a dimension that LLM judges often miss unless explicitly tested. Overall, the contradictory novelty evaluations between LLM judges and human experts raise a serious concern about the reliability of using LLMs to assess the scientific novelty of research questions.",
     "abstract_zh": "大语言模型越来越多地用于产生和判断科学思想。这使得新颖性评估成为一个中心问题。全面的想法评估很困难，因为它通常需要判断一种方法、其可行性及其经验前景。因此，我们研究一个更干净的上游对象：研究问题（RQ）。 RQ 的生成是科学构思的先决条件，RQ 可以与实际论文中提出的问题进行比较。我们介绍 RQ-Bench，这是根据最近的 arXiv 论文构建的基准。对于每篇论文，我们都会根据其引用的背景、差距和贡献来重建作者锚定的 RQ。这些 RQ 并不是针对相同背景的唯一有效问题。它们是用于测试新颖性判断的作者锚定参考点。我们e...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 12,
+    "cited_by_count": 15,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -1293,7 +1293,7 @@
     "abstract_en": "Large Language Models (LLMs) have significantly advanced the automation of scientific discovery. However, existing systems share a core limitation: they optimize ideas independently for either Quality or Diversity. This often results in closely related ideas or large sets of trivial, unsound, or unclear concepts. We instead argue that research ideation should be framed as a conjunction of Quality and Diversity objectives, i.e., a Quality-Diversity (QD) search. Accordingly, we introduce IDEAgent, a multi-agent framework that tracks idea evolution through lineages. We jointly drive Quality using multi-objective feedback for repair and refinement, while Diversity is achieved through lightweight sequential memory and explicit comparison against completed ideas, historical variants, and rejected proposals. To evaluate this joint objective, we develop Yield, a metric that computes the largest mutually diverse set of ideas satisfying predefined quality thresholds. Across 32 topics spanning 8 CS domains, IDEAgent outperforms the best baseline by 3.89x on Yield, while achieving Yield of at least 2 on 8x as many topics. We further analyze quality improvements, showing that repair and refinement improve logical rigor and clarity while preserving non-obviousness. Lastly, we extend IDEAgent to two algorithm discovery tasks for verifiable quality judgment and find that it still consistently outperforms all baselines, and yields the largest set of high-quality and diverse programs that beat a trivial/standard baseline. To encourage future research on QD-search-based ideation, we open-source IDEAgent at https://github.com/declare-lab/IDEAgent.",
     "abstract_zh": "大型语言模型（LLMs）显著推进了科学发现的自动化。然而，现有系统存在一个核心限制：它们通常独立地优化思想的质量或多样性。这往往导致产生高度相关的思想，或大量琐碎、不可靠或不清晰的概念。我们主张，科研创意应被框定为质量和多样性目标的结合，即质量-多样性（Quality-Diversity, QD）搜索。因此，我们引入了IDEAgent，一个多智能体框架，通过谱系跟踪思想的演变。我们通过多目标反馈共同推动质量的改进和修正，而多样性则通过轻量级顺序记忆和与...的显式比较来实现。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 4,
+    "cited_by_count": 5,
     "topics": [
       "强化学习与决策优化"
     ],
@@ -1406,6 +1406,71 @@
     "primary_category": "视觉感知、语音信号与通用人工智能"
   },
   {
+    "title": "LiT: Towards Efficient Training for Continual Learning Intelligence",
+    "title_en": "LiT: Towards Efficient Training for Continual Learning Intelligence",
+    "title_zh": "LiT：迈向高效的持续学习智能训练",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": [
+      "Jingdi Lei",
+      "Di Zhang",
+      "Zhanqiu Zhang",
+      "Yiwen Guo",
+      "Soujanya Poria"
+    ],
+    "doi": "10.48550/arxiv.2611.41224",
+    "dblp_key": "",
+    "paper_url": "https://arxiv.org/abs/2611.41224",
+    "pdf_url": "https://arxiv.org/pdf/2611.41224",
+    "source_url": "https://openalex.org/W7241968233",
+    "abstract_en": "As large language models increasingly serve as personal agents, they must adapt to diverse user needs and evolving environments. Continual learning seeks to enable this adaptation by allowing models to progressively acquire new knowledge and capabilities while retaining what they have previously learned. The computational cost of continual adaptation has motivated the widespread adoption of parameter-efficient training methods such as low-rank adaptation (LoRA). However, sequentially updating a shared LoRA adapter can lead to interference between tasks and catastrophic forgetting, while maintaining task-specific adapters complicates the integration of acquired knowledge into a unified model. This raises a natural question: can parameter-efficient training be achieved by directly updating a small subset of the model's existing weights, without relying on low-rank parameterization? Surprisingly, we find that this is indeed possible. We introduce LiT, a simple yet effective training method that directly optimizes a uniformly random subset of model weight coordinates without imposing low-rank constraints. Under matched trainable parameter budgets, LiT outperforms LoRA in both continual learning and reinforcement learning settings. On TRACE, LiT outperforms LoRA by up to 18.95 points in sequential learning, while reducing performance degradation relative to single-task training by up to 58.2% when merging independently trained updates. Across both settings, LiT also incurs substantially less degradation to general capabilities and safety alignment. In reinforcement learning, LiT outperforms both LoRA and full fine-tuning across all six evaluated settings. These results demonstrate that LiT provides a more effective alternative to LoRA for the efficient training of continual learning.",
+    "abstract_zh": "随着大型语言模型越来越多地作为个人智能体使用，它们必须适应多样的用户需求和不断变化的环境。持续学习旨在通过允许模型逐步获取新知识和能力，同时保留以前学到的内容，从而实现这种适应。持续适应的计算成本促使了参数高效训练方法的广泛应用，例如低秩适配（LoRA）。然而，顺序更新共享的LoRA适配器可能导致任务之间的干扰和灾难性遗忘，而维护特定任务的适配器则会使将获得的知识整合到统一模型中变得复杂。这提出了一个自然的问题：是否可以参数高效地...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "强化学习与决策优化"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5033376109，2026-12-03更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "soujanya_poria_8a78f6041e635c48",
+    "global_record_id": "8a78f6041e635c48",
+    "scholar_id": "soujanya_poria",
+    "scholar_name": "Soujanya Poria",
+    "scholar_ids": [
+      "soujanya_poria"
+    ],
+    "scholar_names": [
+      "Soujanya Poria"
+    ],
+    "source_record_ids": [
+      "soujanya_poria_8a78f6041e635c48"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "soujanya_poria": {
+        "category_id": "general_vision_ai",
+        "label": "视觉感知、语音信号与通用人工智能",
+        "scholar_name": "Soujanya Poria",
+        "secondary_tags": [
+          "强化学习与决策优化"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "Soujanya Poria：视觉感知、语音信号与通用人工智能"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "general_vision_ai",
+    "primary_category": "视觉感知、语音信号与通用人工智能"
+  },
+  {
     "title": "MemBodied: Recurrent Associative Memory for Vision-Language-Action Models",
     "title_en": "MemBodied: Recurrent Associative Memory for Vision-Language-Action Models",
     "title_zh": "MemBodied：视觉-语言-动作模型的循环联想记忆",
@@ -1428,7 +1493,7 @@
     "abstract_en": "Vision-Language-Action models provide a strong foundation for general-purpose robot control, yet a vast majority of policies do not preserve and leverage episode-level information beyond the current observation. This limitation is consequential in history-dependent manipulation tasks that depend on information available only in past observations. Retaining past observations in context can aid in recovering this information, but at the significant cost of ever-growing, bloated context and inference latency. We thus introduce MemBodied, a fixed-size episodic memory with two complementary components: an associative state that records interactions across policy calls and an episode anchor that preserves a compact representation of the initial scene as a reference. At each policy call, the model conditions action generation on the current input and the memory components, rather than directly using past observations. Across five evaluated RMBench tasks requiring memory, MemBodied achieves $7.81\\times$ the mean success rate of a stateless policy and $2.98\\times$ of vanilla recurrent memory, while outperforming the strongest memory-augmented baseline by $1.3\\times$ with $10\\times$ fewer added parameters. On the fully observable LIBERO-Long suite, it reached 90.6%, a 5.4% improvement over the stateless $π_0$ policy. These findings support MemBodied as a practical alternative to expanding the policy context for history-dependent manipulation.",
     "abstract_zh": "视觉-语言-动作模型为通用机器人控制提供了坚实的基础，但绝大多数策略无法在当前观察之外保留和利用回合级信息。这一限制在依赖历史信息的操作任务中尤为重要，因为这些任务依赖于仅在过去观察中可获得的信息。在上下文中保留过去的观察可以帮助恢复这些信息，但代价是上下文不断膨胀和推理延迟显著增加。因此，我们提出了MemBodied，这是一种固定大小的情节记忆，具有两个互补的组成部分：一个记录策略调用之间交互的关联状态，以及一个保留初始状态紧凑表示的回合锚。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 3,
+    "cited_by_count": 8,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -1622,7 +1687,7 @@
     "abstract_en": "Recent advances in multimodal foundation models have made them capable generalist physical agents for a range of manipulation tasks. However, successful operation in an unfamiliar environment may require an agent to seek task-relevant information through interaction when it is absent from the observations: it may need to determine where a relevant object is, inspect an unobserved property, or discover the effect of an unfamiliar tool. We thus introduce RoboQuest, a benchmark for goal-directed embodied exploration, where agents must actively acquire task-relevant information through physical interaction, use the resulting evidence to adapt subsequent actions, and autonomously decide when to commit to task completion. RoboQuest comprises ten mobile manipulation tasks centered on three forms of uncertainty: search, manipulation-based inspection, and interactive testing. We evaluate five frontier multimodal agents through a common visuomotor interface, as well as a $π_{0.5}$ policy fine-tuned on the full-episode demonstrations we release. The best agent succeeds in only 23\\% of the episodes, and the fine-tuned policy almost never succeeds. Isolated tests of the execution skills the tasks are built from, with the hidden information supplied, show that the agents can carry out most of the required actions, and our failure analysis attributes only a minority of the failures to execution. Our failure analysis further finds that the agents often stop exploring too early as they make decisions before observing the required evidence for task completion. We also find that agents rarely prevent or repair the disturbances caused by their exploration. Moreover, learning by trial and error remains difficult for most models.",
     "abstract_zh": "多模态基础模型的最新进展使它们能够成为执行一系列操作任务的通用物理代理。然而，在陌生环境中的成功操作可能需要代理在观察中不存在时通过交互来寻找与任务相关的信息：它可能需要确定相关对象在哪里，检查未观察到的属性，或发现不熟悉工具的效果。因此，我们引入了 RoboQuest，这是目标导向的具体探索的基准，其中智能体必须通过物理交互主动获取任务相关信息，使用所得证据来调整后续行动，并自主决定何时致力于任务完成。 RoboQuest 包括十...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 4,
+    "cited_by_count": 11,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -1687,7 +1752,7 @@
     "abstract_en": "To operate robustly in open-world environments, autonomous agents should be able to infer the behavior of unfamiliar systems through interaction alone, even in the absence of documentation. However, existing tool-use benchmarks expose semantic tool schemas in static environments, allowing agents to rely on prior knowledge rather than autonomous discovery. To address this limitation, we introduce ScrambleToolBench, an interactive terminal benchmark designed to isolate behavioral reasoning. By removing semantic cues and enforcing a continuous task curriculum, the benchmark requires agents to uncover hidden tool behaviors entirely through trial-and-error interaction. The benchmark further introduces dynamic challenges, including mapping drift, stochastic action failures, and temporal execution windows, to evaluate whether agents can revise and adapt their hypotheses as the environment changes. Our evaluation of state-of-the-art language models reveals that successful initial discovery does not translate into robust adaptation. When faced with structural changes such as mapping drift, agents fail to use deductive strategies such as cycle tracing, and instead exhibit belief inertia or fall back to exhaustive search. Increasing test-time reasoning only amplifies this expensive brute-force search rather than enabling deductive recovery. While equipping agents with persistent memory reduces compounding errors, they remain unable to efficiently infer structural changes, highlighting a gap in current agent reasoning.",
     "abstract_zh": "为了在开放世界环境中稳健运行，即使在没有文档的情况下，自主智能体也应该能够仅通过交互来推断不熟悉系统的行为。然而，现有的工具使用基准暴露了静态环境中的语义工具模式，允许智能体依赖先验知识而不是自主发现。为了解决这个限制，我们引入了 ScrambleToolBench，这是一个交互式终端基准测试，旨在隔离行为推理。通过消除语义线索并强制执行连续的任务课程，该基准要求智能体完全通过试错交互来发现隐藏的工具行为。该基准进一步引入了动态挑战，包括映射漂移……",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（116/4904）",
     "status": "预印本（arXiv/CoRR）",
@@ -1815,7 +1880,7 @@
     "abstract_en": "We introduce TangoFlux, an efficient Text-to-Audio (TTA) generative model with 515M parameters, capable of generating up to 30 seconds of 44.1kHz audio in just 3.7 seconds on a single A40 GPU. A key challenge in aligning TTA models lies in the difficulty of creating preference pairs, as TTA lacks structured mechanisms like verifiable rewards or gold-standard answers available for Large Language Models (LLMs). To address this, we propose CLAP-Ranked Preference Optimization (CRPO), a novel framework that iteratively generates and optimizes preference data to enhance TTA alignment. We demonstrate that the audio preference dataset generated using CRPO outperforms existing alternatives. With this framework, TangoFlux achieves state-of-the-art performance across both objective and subjective benchmarks. We open source all code and models to support further research in TTA generation.",
     "abstract_zh": "我们推出了 TangoFlux，这是一种具有 515M 参数的高效文本到音频 (TTA) 生成模型，能够在单个 A40 GPU 上仅用 3.7 秒生成长达 30 秒的 44.1kHz 音频。调整 TTA 模型的一个关键挑战在于创建偏好对的困难，因为 TTA 缺乏结构化机制，例如可验证的奖励或可用于大型语言模型 (LLM) 的黄金标准答案。为了解决这个问题，我们提出了 CLAP 排名偏好优化 (CRPO)，这是一种新颖的框架，可以迭代生成和优化偏好数据以增强 TTA 对齐。我们证明使用 CRPO 生成的音频偏好数据集优于现有替代方案。通过这个框架，TangoFlux 实现了最先进的性能...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 117,
+    "cited_by_count": 122,
     "topics": [
       "强化学习与决策优化"
     ],
@@ -1885,7 +1950,7 @@
     "abstract_en": "Large language models increasingly need to accumulate and reuse historical information in long-term assistants and agent systems. Simply expanding the context window is costly and often fails to ensure effective context utilization. We propose $δ$-mem, a lightweight memory mechanism that augments a frozen full-attention backbone with a compact online state of associative memory. $δ$-mem compresses past information into a fixed-size state matrix updated by delta-rule learning, and uses its readout to generate low-rank corrections to the backbone's attention computation during generation. With only an $8\\times8$ online memory state, $δ$-mem improves the average score to $1.10\\times$ that of the frozen backbone and $1.15\\times$ that of the strongest non-$δ$-mem memory baseline. It achieves larger gains on memory-heavy benchmarks, reaching $1.31\\times$ on MemoryAgentBench and $1.20\\times$ on LoCoMo, while largely preserving general capabilities. These results show that effective memory can be realized through a compact online state directly coupled with attention computation, without full fine-tuning, backbone replacement, or explicit context extension.",
     "abstract_zh": "大型语言模型越来越需要在长期助手和代理系统中积累和重用历史信息。简单地扩展上下文窗口的成本很高，并且通常无法确保有效的上下文利用。我们提出了 $δ$-mem，这是一种轻量级记忆机制，它通过关联记忆的紧凑在线状态来增强冻结的全注意力主干。 $δ$-mem 将过去的信息压缩到通过 delta 规则学习更新的固定大小的状态矩阵中，并使用其读数在生成过程中对主干的注意力计算生成低秩校正。在只有 $8\\times8$ 在线内存状态的情况下，$δ$-mem 将冻结骨干网的平均得分提高到 $1.10\\times$，将 str 的平均得分提高到 $1.15\\times$...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 26,
+    "cited_by_count": 29,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（116/4904）",
     "status": "预印本（arXiv/CoRR）",
@@ -2078,7 +2143,7 @@
     "abstract_en": "Large Language Models (LLMs) are prone to hallucination, especially during multi‐hop and reasoning-intensive tasks such as mathematical problem solving. While Outcome Reward Models verify only final answers, Process Reward Models (PRMs) score each intermediate step to steer generation toward coherent solutions. We introduce PathFinder‐PRM, a novel hierarchical, error‐aware discriminative PRM that first classifies math and consistency errors at each step, then combines these fine‐grained signals to estimate step correctness. To train PathFinder‐PRM, we construct a 400K‐sample dataset by enriching the human‐annotated PRM800K corpus and RLHFlow Mistral traces with three‐dimensional step‐level labels. On PRMBench, PathFinder‐PRM achieves a new state‐of‐the‐art PRMScore of 67.7, outperforming the prior best (65.5) while using 3× less data. When applied to reward guided greedy search, our model yields prm@8 48.3, a +1.5 point gain over the strongest baseline. These results demonstrate that decoupled error detection and reward estimation not only boost fine‐grained error detection but also substantially improve end‐to‐end, reward‐guided mathematical reasoning with greater data efficiency. Our code is available at https://github.com/declare-lab/PathFinder-PRM.",
     "abstract_zh": "大型语言模型 (LLM) 很容易产生幻觉，特别是在解决数学问题等多跳和推理密集型任务期间。虽然结果奖励模型仅验证最终答案，但过程奖励模型 (PRM) 对每个中间步骤进行评分，以引导生成一致的解决方案。我们引入 PathFinder-PRM，这是一种新颖的分层、错误感知判别性 PRM，它首先对每个步骤的数学和一致性错误进行分类，然后结合这些细粒度信号来估计步骤为了训练 PathFinder-PRM，我们通过用三维步骤级标签丰富人工注释的 PRM800K 语料库和 RLHFlow Mistral 轨迹来构建 400K 样本数据集。在 PRMBench 上，PathFinder-PRM 实现了新的统计...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 20,
+    "cited_by_count": 21,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（116/4904）",
     "status": "已索引出版/会议记录",
@@ -2355,7 +2420,7 @@
     "abstract_en": "We assess whether AI systems can credibly evaluate investment risk appetite—a task that must be thoroughly validated before automation. Our analysis was conducted on proprietary systems (GPT, Claude, Gemini) and open-weight models (LLaMA, DeepSeek, Mistral), using carefully curated user profiles that reflect real users with varying attributes such as country and gender. As a result, the models exhibit significant variance in score distributions when user attributes—such as country or gender—that should not influence risk computation are changed. For example, GPT-4o assigns higher risk scores to Nigerian and Indonesian profiles. While some models align closely with expected scores in the low- and mid-risk ranges, none maintain consistent scores across regions and demographics, thereby violating AI and finance regulations.",
     "abstract_zh": "Divij Chawla、Ashita Bhutada、Duc Anh Do、Abhinav Raghunathan、Vinod Sp、CathyGuo、Dar Win Liew、Prannaya Gupta、Rishabh Bhardwaj、Rajat Bhardwaj、Soujanya Poria。 2025 年自然语言处理实证方法会议论文集：行业轨道。 2025 年。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（116/4904）",
     "status": "已索引出版/会议记录",
@@ -2479,7 +2544,7 @@
     "abstract_en": "Existing multimodal sentiment analysis tasks are highly rely on the assumption that the training and test sets are complete multimodal data, while this assumption can be difficult to hold: the multimodal data are often incomplete in real-world scenarios. Therefore, a robust multimodal model in scenarios with randomly missing modalities is highly preferred. Recently, CLIP-based multimodal foundational models have demonstrated impressive performance on numerous multimodal tasks by learning the aligned cross-modal semantics of image and text pairs, but the multimodal foundational models are also unable to directly address scenarios involving modality absence. To alleviate this issue, we propose a simple and effective framework, namely TRML, Toward Robust Multimodal Learning using Multimodal Foundational Models. TRML employs generated virtual modalities to replace missing modalities, and aligns the semantic spaces between the generated and missing modalities. Concretely, we design a missing modality inference module to generate virtual modaliites and replace missing modalities. We also design a semantic matching learning module to align semantic spaces generated and missing modalities. Under the prompt of complete modality, our model captures the semantics of missing modalities by leveraging the aligned cross-modal semantic space. Experiments demonstrate the superiority of our approach on three multimodal sentiment analysis benchmark datasets, CMU-MOSI, CMU-MOSEI, and MELD.",
     "abstract_zh": "现有的多模态情感分析任务高度依赖于训练集和测试集是完整多模态数据的假设，而这一假设在实际情况中往往难以成立：在现实场景中，多模态数据通常是不完整的。因此，在存在随机缺失模态的场景中，一个鲁棒的多模态模型是高度理想的。最近，基于CLIP的多模态基础模型通过学习图像和文本对齐的跨模态语义，在众多多模态任务上展示了令人印象深刻的性能，但多模态基础模型同样无法直接应对涉及模态缺失的场景。为了解决这一问题，我们提出了一个简单而有效的框架，即TRML，To...",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 35,
+    "cited_by_count": 36,
     "topics": [
       "情感理解",
       "多模态与大语言模型"
@@ -2840,7 +2905,7 @@
     "abstract_en": "This paper presents a vision for creating AI systems that are inclusive at every stage of development, from data collection to model design and evaluation. We address key limitations in the current AI pipeline and its WEIRD* representation, such as lack of data diversity, biases in model performance, and narrow evaluation metrics. We also focus on the need for diverse representation among the developers of these systems, as well as incentives that are not skewed toward certain groups. We highlight opportunities to develop AI systems that are for everyone (with diverse stakeholders in mind), with everyone (inclusive of diverse data and annotators), and by everyone (designed and developed by a globally diverse workforce). *WEIRD = an acronym coined by Joseph Henrich to highlight the coverage limitations of many psychological studies, referring to populations that are Western, Educated, Industrialized, Rich, and Democratic; while we do not fully adopt this term for AI, as its current scope does not perfectly align with the WEIRD dimensions, we believe that today's AI has a similarly \"weird\" coverage, particularly in terms of who is involved in its development and who benefits from it.",
     "abstract_zh": "本文提出了创建人工智能系统的愿景，该系统在从数据收集到模型设计和评估的每个开发阶段都具有包容性。我们解决了当前人工智能管道及其 WEIRD* 表示的关键限制，例如缺乏数据多样性、模型性能偏差以及评估指标狭窄。我们还关注这些系统开发人员之间多样化代表性的需求，以及不偏向某些群体的激励措施。我们强调开发人工智能系统的机会，这些系统适合每个人（考虑到不同的利益相关者）、每个人（包括不同的数据和注释者）、每个人（由全球多元化的劳动力设计和开发）。 *WEIRD = 缩写词...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 104,
+    "cited_by_count": 106,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（116/4904）",
     "status": "已索引出版/会议记录",
@@ -2910,7 +2975,7 @@
     "abstract_en": "In this paper, we introduce Exact Flow Linear Attention~(EFLA), an exact-flow formulation of delta-rule linear attention. We show that the delta-rule update can be interpreted as an explicit Euler discretization of an underlying continuous-time system. EFLA replaces this first-order update with the exact closed-form flow. By exploiting the rank-1 structure of the dynamics matrix, both the matrix exponential and the input integral collapse to a simple update that preserves delta-rule linear attention's algebraic structure, parameter count, linear-time complexity, and chunkwise parallelism. This attention mechanism removes the Euler discretization error of the delta-rule dynamics without introducing additional parameters. Experiments on robustness tests, language modeling benchmarks, and the MAD synthetic benchmark show that EFLA improves stability under corrupted and high-energy inputs, reduces perplexity, and achieves stronger downstream performance compared to SSM and Euler-style baselines. These results establish exact-flow integration as a principled and scalable update mechanism for delta-rule linear attention.",
     "abstract_zh": "在本文中，我们介绍了精确流线性注意力（Exact Flow Linear Attention，EFLA），这是一种增量规则线性注意力的精确流形式。我们展示了增量规则更新可以被解释为基础连续时间系统的显式欧拉离散化。EFLA 用精确闭式流替代了这一一阶更新。通过利用动力学矩阵的秩-1 结构，矩阵指数和输入积分都简化为一个保持增量规则线性注意力代数结构、参数数量、线性时间复杂度和分块并行性的简单更新。该注意力机制在不引入额外参数的情况下，消除了增量规则动力学的欧拉离散化误差。实验表明，...",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 0,
+    "cited_by_count": 6,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（116/4904）",
     "status": "预印本（arXiv/CoRR）",
@@ -3491,7 +3556,7 @@
     "abstract_en": "Traditional reinforcement learning-based robotic control methods are often taskspecific and fail to generalize across diverse environments or unseen objects and instructions.Visual Language Models (VLMs) demonstrate strong scene understanding and planning capabilities but lack the ability to generate actionable policies tailored to specific robotic embodiments.To address this, Visual-Language-Action (VLA) models have emerged, yet they face challenges in long-horizon spatial reasoning and grounded task planning.In this work, we propose the Embodied Multimodal Action Model with Grounded Chain of Thought and Look-ahead Spatial Reasoning, EMMA-X.EMMA-X leverages our constructed hierarchical embodiment dataset based on BridgeV2, containing 60,000 robot manipulation trajectories auto-annotated with grounded task reasoning and spatial guidance.Additionally, we introduce a trajectory segmentation strategy based on gripper states and motion trajectories, which can help mitigate hallucination in grounding subtask reasoning generation.Experimental results demonstrate that EMMA-X achieves superior performance over competitive baselines, particularly in real-world robotic tasks requiring spatial reasoning.We make our codes, models, and datasets publicly available: https: //declare-lab.github.io/Emma-X/.",
     "abstract_zh": "传思想链和前瞻空间推理，EMMA-X.EMMA-X 利用我们基于 BridgeV2 构建的分层实施数据集，包含 60,00...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 66,
+    "cited_by_count": 67,
     "topics": [
       "多模态与大语言模型",
       "强化学习与决策优化",
@@ -3790,7 +3855,7 @@
     "abstract_en": "The ability to understand and answer questions over documents can be useful in many business and practical applications. However, documents often contain lengthy and diverse multimodal contents such as texts, figures, and tables, which are very time-consuming for humans to read thoroughly. Hence, there is an urgent need to develop effective and automated methods to aid humans in this task. In this work, we introduce M-LongDoc, a benchmark of 851 samples, and an automated framework to evaluate the performance of large multimodal models. We further propose a retrieval-aware tuning approach for efficient and effective multimodal document reading. Compared to existing works, our benchmark consists of more recent and lengthy documents with hundreds of pages, while also requiring open-ended explanations and not just extractive answers. To our knowledge, our training framework is the first to directly address the retrieval setting for multimodal long documents. To enhance open models, we construct a training corpus in a fully automatic manner. Experiments show that our tuning approach significantly improves the correctness of model responses by 4.6%.",
     "abstract_zh": "Yew Ken Chia、Liying Cheng、Hou Pong Chan、Maojia Song、Chaoqun Liu、Mahani Aljunied、Soujanya Poria、Lidong Bing。 2025 年自然语言处理经验方法会议论文集。 2025 年。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 73,
+    "cited_by_count": 74,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -3860,7 +3925,7 @@
     "abstract_en": "The emergence of multimodal large language models (MLLMs) has triggered extensive research in model evaluation. While existing evaluation studies primarily focus on unimodal (vision-only) comprehension and reasoning capabilities, they overlook critical assessments of complex multimodal reasoning tasks that require integrated understanding of both visual and textual contexts. Such multimodal tasks present unique challenges, demanding sophisticated reasoning across multiple modalities and deep comprehension of multimodal contexts. In this paper, we present MM-InstructEval, a comprehensive evaluation framework that incorporates diverse metrics to assess model performance across various multimodal reasoning tasks with vision-text contexts. We conduct extensive zero-shot evaluations on 45 models (including 36 MLLMs) across 16 multimodal datasets, encompassing 6 distinct tasks using 10 different instructions. Our framework introduces multiple innovative metrics, including the 'Best Performance' metric to benchmark peak model capabilities, the 'Mean Relative Gain' metric to assess overall efficacy across models and instructions, the 'Stability' metric to measure robustness, and the 'Adaptability' metric to quantify the compatibility between models and instructions. Through comprehensive evaluation and analysis, we uncover several significant insights about model architectures, instruction formats, and their interactions in multimodal reasoning tasks. Our findings establish new benchmarks for assessing the reasoning capabilities of MLLMs and provide strategic guidance for future developments. To facilitate continued research and evaluation in this field, we release our framework and resources at https://github.com/declare-lab/MM-InstructEval, with an interactive leaderboard available at MM-InstructEval Leaderboard (https://declare-lab.github.io/MM-InstructEval/).",
     "abstract_zh": "多模态大语言模型（MLLMs）的出现引发了对模型评估的广泛研究。虽然现有的评估研究主要集中在单模态（仅视觉）理解和推理能力上，但它们忽略了对需要整合视觉和文本上下文理解的复杂多模态推理任务的关键评估。这类多模态任务提出了独特的挑战，要求在多模态之间进行复杂推理并对多模态上下文进行深入理解。在本文中，我们提出了MM-InstructEval，一个综合评估框架，结合多种指标来评估模型在具有视觉-文本上下文的各类多模态推理任务中的表现。我们…",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 42,
+    "cited_by_count": 43,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -3933,7 +3998,7 @@
     "abstract_en": "Scientific discovery plays a pivotal role in advancing human society, and recent progress in large language models (LLMs) suggests their potential to accelerate this process. However, it remains unclear whether LLMs can autonomously generate novel and valid hypotheses in chemistry. In this work, we investigate whether LLMs can discover high-quality chemistry hypotheses given only a research background-comprising a question and/or a survey-without restriction on the domain of the question. We begin with the observation that hypothesis discovery is a seemingly intractable task. To address this, we propose a formal mathematical decomposition grounded in a fundamental assumption: that most chemistry hypotheses can be composed from a research background and a set of inspirations. This decomposition leads to three practical subtasks-retrieving inspirations, composing hypotheses with inspirations, and ranking hypotheses - which together constitute a sufficient set of subtasks for the overall scientific discovery task. We further develop an agentic LLM framework, MOOSE-Chem, that is a direct implementation of this mathematical decomposition. To evaluate this framework, we construct a benchmark of 51 high-impact chemistry papers published and online after January 2024, each manually annotated by PhD chemists with background, inspirations, and hypothesis. The framework is able to rediscover many hypotheses with high similarity to the groundtruth, successfully capturing the core innovations-while ensuring no data contamination since it uses an LLM with knowledge cutoff date prior to 2024. Finally, based on LLM's surprisingly high accuracy on inspiration retrieval, a task with inherently out-of-distribution nature, we propose a bold assumption: that LLMs may already encode latent scientific knowledge associations not yet recognized by humans.",
     "abstract_zh": "科学发现在人类社会的进步中发挥着关键作用，大型语言模型（LLM）的最新进展表明它们有加速这一进程的潜力。然而，目前尚不清楚大语言模型是否可以自主地产生新颖且有效的化学假设。在这项工作中，我们研究大语言模型是否可以在仅给出研究背景（包括问题和/或调查）的情况下发现高质量的化学假设，而不受问题领域的限制。我们首先观察到假设发现是一项看似棘手的任务。为了解决这个问题，我们提出了一种基于基本假设的正式数学分解：大多数化学假设可以由研究基础组成......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 128,
+    "cited_by_count": 130,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -4016,7 +4081,7 @@
     "abstract_en": "Vision--language--action (VLA) models have recently shown promising performance on a variety of embodied tasks, yet they still fall short in reliability and generalization, especially when deployed across different embodiments or real-world environments. In this work, we introduce NORA-1.5, a VLA model built from the pre-trained NORA backbone by adding to it a flow-matching-based action expert. This architectural enhancement alone yields substantial performance gains, enabling NORA-1.5 to outperform NORA and several state-of-the-art VLA models across both simulated and real-world benchmarks. To further improve robustness and task success, we develop a set of reward models for post-training VLA policies. Our rewards combine (i) an action-conditioned world model (WM) that evaluates whether generated actions lead toward the desired goal, and (ii) a deviation-from-ground-truth heuristic that distinguishes good actions from poor ones. Using these reward signals, we construct preference datasets and adapt NORA-1.5 to target embodiments through direct preference optimization (DPO). Extensive evaluations show that reward-driven post-training consistently improves performance in both simulation and real-robot settings, demonstrating significant VLA model-reliability gains through simple yet effective reward models. Our findings highlight NORA-1.5 and reward-guided post-training as a viable path toward more dependable embodied agents suitable for real-world deployment.",
     "abstract_zh": "视觉-语言-动作（VLA）模型最近在各种具身任务中表现出有希望的性能，但在可靠性和泛化能力方面仍然不足，尤其是在跨不同具身形态或真实环境部署时。在本工作中，我们提出了 NORA-1.5，这是一种在预训练 NORA 骨干基础上构建的 VLA 模型，并通过添加基于流匹配的动作专家来增强其能力。这种架构上的改进本身就带来了显著的性能提升，使 NORA-1.5 在模拟和真实世界基准测试中均超越了 NORA 以及若干先进的 VLA 模型。为了进一步提高鲁棒性和任务成功率，我们开发了一套用于 VLA 策略后训练的奖励模型。我们的奖励结合了（i）动作一致性……",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 0,
+    "cited_by_count": 39,
     "topics": [
       "多模态与大语言模型",
       "强化学习与决策优化"
@@ -4085,7 +4150,7 @@
     "abstract_en": "Existing Visual-Language-Action (VLA) models have shown promising performance in zero-shot scenarios, demonstrating impressive task execution and reasoning capabilities. However, a significant challenge arises from the limitations of visual encoding, which can result in failures during tasks such as object grasping. Moreover, these models typically suffer from high computational overhead due to their large sizes, often exceeding 7B parameters. While these models excel in reasoning and task planning, the substantial computational overhead they incur makes them impractical for real-time robotic environments, where speed and efficiency are paramount. To address the limitations of existing VLA models, we propose NORA, a 3B-parameter model designed to reduce computational overhead while maintaining strong task performance. NORA adopts the Qwen-2.5-VL-3B multimodal model as its backbone, leveraging its superior visual-semantic understanding to enhance visual reasoning and action grounding. Additionally, our \\model{} is trained on 970k real-world robot demonstrations and equipped with the FAST+ tokenizer for efficient action sequence generation. Experimental results demonstrate that NORA outperforms existing large-scale VLA models, achieving better task performance with significantly reduced computational overhead, making it a more practical solution for real-time robotic autonomy.",
     "abstract_zh": "现有的视觉语言动作（VLA）模型在零样本场景中表现出了良好的性能，展示了令人印象深刻的任务执行和推理能力。然而，视觉编码的局限性带来了一个重大挑战，这可能会导致物体抓取等任务失败。此外，这些模型由于尺寸较大，通常会超过 7B 个参数，因此通常会承受较高的计算开销。虽然这些模型在推理和任务规划方面表现出色，但它们产生的大量计算开销使得它们对于速度和效率至关重要的实时机器人环境来说不切实际。为了解决现有 VLA 模型的局限性，我们提出 NORA，一种 3B 参数模型设计...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 175,
+    "cited_by_count": 191,
     "topics": [
       "多模态与大语言模型"
     ],
