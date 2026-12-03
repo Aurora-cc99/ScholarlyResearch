@@ -1,6 +1,6 @@
 # 梁臻（Zhen Liang (Jane)）论文与开源资源
 
-检索更新截至 2026-11-27，按全历史生涯已核实身份范围收集。
+检索更新截至 2026-12-03，按全历史生涯已核实身份范围收集。
 
 - **身份/单位**：深圳大学医学部生物医学工程学院
 - **英文姓名**：Zhen Liang (Jane) · **ORCID**：[0000-0002-1749-2975](https://orcid.org/0000-0002-1749-2975) · **DBLP**：[96/7972 (mixed-name disambiguation; NOT unique target PID)](https://dblp.org/pid/96/7972 (mixed-name disambiguation; NOT unique target PID).html)

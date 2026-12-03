@@ -1,6 +1,6 @@
 # 黄铁军（Tiejun Huang）论文与开源资源
 
-检索更新截至 2026-11-27，按全历史生涯已核实身份范围收集。
+检索更新截至 2026-12-03，按全历史生涯已核实身份范围收集。
 
 - **身份/单位**：北京大学；北京智源人工智能研究院（BAAI）
 - **英文姓名**：Tiejun Huang · **ORCID**：[0000-0002-4234-6099](https://orcid.org/0000-0002-4234-6099) · **DBLP**：[h/TiejunHuang](https://dblp.org/pid/h/TiejunHuang.html)

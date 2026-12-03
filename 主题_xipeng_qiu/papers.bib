@@ -122,7 +122,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2604.11297},
   url = {https://doi.org/10.48550/ARXIV.2604.11297},
-  howpublished = {CoRR},
+  howpublished = {EMNLP},
   annotation = {中文辅助译名：过去并非过去：记忆增强的动态奖励塑造},
   abstract = {Despite the success of reinforcement learning for large language models, a common failure mode is reduced sampling diversity, where the policy repeatedly generates similar erroneous behaviors. Classical entropy regularization encourages randomness under the current policy, but does not explicitly discourage recurrent failure patterns across rollouts. We propose MEDS, a Memory-Enhanced Dynamic reward Shaping framework that incorporates historical behavioral signals into reward design. By storing and leveraging intermediate model representations, we capture features of past rollouts and use density-based clustering to identify frequently recurring error patterns. Rollouts assigned to more prevalent error clusters are penalized more heavily, encouraging broader exploration while reducing repeated mistakes. Across five datasets and three base models, MEDS consistently improves average performance over existing baselines, achieving gains of up to 4.13 pass@1 points and 4.37 pass@128 points. Additional analyses using both LLM-based annotations and quantitative diversity metrics show that MEDS increases behavioral diversity during sampling.},
 }
@@ -304,7 +304,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2608.27924},
   url = {https://doi.org/10.48550/ARXIV.2608.27924},
-  howpublished = {CoRR},
+  howpublished = {EMNLP},
   annotation = {中文辅助译名：是什么让代理内存对于可靠的无法回答的问题处理很有用？},
   abstract = {Reliable handling of unanswerable questions (UAQs) is critical for trustworthy LLM-based agents. Although memory is widely used in agent systems, its role in reliable UAQ handling remains unclear. We present a systematic study of agent memory for UAQ handling under a unified agentic RAG framework, evaluating four representative memory methods across three UAQ-related datasets and two base models. We find that memory can improve UAQ performance in some settings, but such gains are selective rather than universal and remain fragile under dataset shift. Interestingly, cross-model memory reuse is often more feasible than cross-dataset transfer, suggesting that shifts in answerability patterns pose a greater challenge to memory reuse than changes in the base model itself. We further find that UAQ gains are more strongly preserved through decision guidance than through trajectory shaping, and that memory effectiveness depends strongly on representation. In particular, procedural and rule-based memories often provide the most reliable support for UAQ handling, while memory composition is most effective when procedural guidance is combined with complementary behavioral signals. Overall, our findings suggest that reliable UAQ memory depends less on storing larger amounts of experience and more on preserving transferable behavioral guidance.},
 }
@@ -926,6 +926,15 @@
   abstract = {Audio is indispensable for real-world video, yet generation models have largely overlooked audio components. Current approaches to producing audio-visual content often rely on cascaded pipelines, which increase cost, accumulate errors, and degrade overall quality. While systems such as Veo 3 and Sora 2 emphasize the value of simultaneous generation, joint multimodal modeling introduces unique challenges in architecture, data, and training. Moreover, the closed-source nature of existing systems limits progress in the field. In this work, we introduce MOVA (MOSS Video and Audio), an open-source model capable of generating high-quality, synchronized audio-visual content, including realistic lip-synced speech, environment-aware sound effects, and content-aligned music. MOVA employs a Mixture-of-Experts (MoE) architecture, with a total of 32B parameters, of which 18B are active during inference. It supports IT2VA (Image-Text to Video-Audio) generation task. By releasing the model weights and code, we aim to advance research and foster a vibrant community of creators. The released codebase features comprehensive support for efficient inference, LoRA fine-tuning, and prompt enhancement.},
 }
 
+@misc{xipeng_qiu_c2c138529ca0110b,
+  title = {NimbleMoE: Collaboration-Aware Expert Merging with Sparse Compensation for Efficient Mixture-of-Experts LLMs},
+  author = {Ziwei He and Xinfei Guo and Zhiyuan Ning and Xiaoran Liu and Ruge Xu and Xipeng Qiu},
+  year = {2026},
+  url = {https://dblp.org/rec/conf/emnlp/NingLXGHQ26},
+  howpublished = {EMNLP},
+  annotation = {中文辅助译名：NimbleMoE：协作感知型专家合并，以稀疏补偿实现高效专家混合型语言模型},
+}
+
 @misc{xipeng_qiu_53db8768d8954dfd,
   title = {OmniVAE: An Audio-Video VAE with Cross-Modal Alignment for Joint Generation},
   author = {Jun Zhan and Kexin Huang and Donghua Yu and Tianyi Liang and Chen Yang and Ying Zhu and Xinchi Chen and Xiangyu Peng and Tengyue Zhang and Cheng Chang and Yitian Gong and Xiaogui Yang and Wenbo Zhang and Qinyuan Cheng and Shimin Li and Kuangwei Chen and Jiasheng Ye and Junqi Dai and Zhaoye Fei and Qi Chen and Xie Chen and Xipeng Qiu and Songlin Wang and Jin Wang and Zhe Xu and Qi Luo},
@@ -1209,7 +1218,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2506.11886},
   url = {https://doi.org/10.48550/ARXIV.2506.11886},
-  howpublished = {CoRR},
+  howpublished = {EMNLP},
   annotation = {中文辅助译名：超越同质注意力：通过傅里叶近似 KV 缓存实现内存高效的 LLM},
   abstract = {Large Language Models struggle with memory demands from the growing Key-Value (KV) cache as context lengths increase. Existing compression methods homogenize head dimensions or rely on attention-guided token pruning, often sacrificing accuracy or introducing computational overhead. We propose FourierAttention, a training-free framework that exploits the heterogeneous roles of transformer head dimensions: lower dimensions prioritize local context, while upper ones capture long-range dependencies. By projecting the long-context-insensitive dimensions onto orthogonal Fourier bases, FourierAttention approximates their temporal evolution with fixed-length spectral coefficients. Evaluations on LLaMA models show that FourierAttention achieves the best long-context accuracy on LongBench and Needle-In-A-Haystack (NIAH). Besides, a custom Triton kernel, FlashFourierAttention, is designed to optimize memory via streamlined read-write operations, enabling efficient deployment without performance compromise.},
 }
@@ -1882,7 +1891,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2510.13626},
   url = {https://doi.org/10.48550/ARXIV.2510.13626},
-  howpublished = {CoRR},
+  howpublished = {IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings},
   annotation = {中文辅助译名：LIBERO-Plus：视觉-语言-动作模型的深入稳健性分析},
   abstract = {Visual-Language-Action (VLA) models report impressive success rates on robotic manipulation benchmarks, yet these results may mask fundamental weaknesses in robustness. We perform a systematic vulnerability analysis by introducing controlled perturbations across seven dimensions: objects layout, camera viewpoints, robot initial states, language instructions, light conditions, background textures and sensor noise. We comprehensively analyzed multiple state-of-the-art models and revealed consistent brittleness beneath apparent competence. Our analysis exposes critical weaknesses: models exhibit extreme sensitivity to perturbation factors, including camera viewpoints and robot initial states, with performance dropping from 95% to below 30% under modest perturbations. Surprisingly, models are largely insensitive to language variations, with further experiments revealing that models tend to ignore language instructions completely. Our findings challenge the assumption that high benchmark scores equate to true competency and highlight the need for evaluation practices that assess reliability under realistic variation.},
 }
@@ -2090,7 +2099,7 @@
   url = {https://doi.org/10.1109/ICCV51701.2025.01037},
   howpublished = {ICCV},
   annotation = {中文辅助译名：VLABench：具有长视野推理任务的语言条件机器人操作的大规模基准},
-  abstract = {General-purposed embodied agents are designed to understand the users' natural instructions or intentions and act precisely to complete universal tasks. Recently, methods based on foundation models especially Vision-Language-Action models (VLAs) have shown a substantial potential to solve language-conditioned manipulation (LCM) tasks well. However, existing benchmarks do not adequately meet the needs of VLAs and relative algorithms. To better define such general-purpose tasks in the context of LLMs and advance the research in VLAs, we present VLABench, an open-source benchmark for evaluating universal LCM task learning. VLABench provides 100 carefully designed categories of tasks, with strong randomization in each category of task and a total of 2000+ objects. VLABench stands out from previous benchmarks in four key aspects: 1) tasks requiring world knowledge and common sense transfer, 2) natural language instructions with implicit human intentions rather than templates, 3) long-horizon tasks demanding multi-step reasoning, and 4) evaluation of both action policies and language model capabilities. The benchmark assesses multiple competencies including understanding of mesh\&texture, spatial relationship, semantic instruction, physical laws, knowledge transfer and reasoning, etc. To support the downstream finetuning, we provide high-quality training data collected via an automated framework incorporating heuristic skills and prior information. The experimental results indicate},
+  abstract = {General-purposed embodied agents are designed to understand the users' natural instructions or intentions and act precisely to complete universal tasks. Recently, methods based on foundation models especially Vision-Language-Action models (VLAs) have shown a substantial potential to solve language-conditioned manipulation (LCM) tasks well. However, existing benchmarks do not adequately meet the needs of VLAs and relative algorithms. To better define such general-purpose tasks in the context of LLMs and advance the research in VLAs, we present VLABench, an open-source benchmark for evaluating universal LCM task learning. VLABench provides 100 carefully designed categories of tasks, with strong randomization in each category of task and a total of$2000+$objects. VLABench stands out from previous benchmarks in four key aspects: 1) tasks requiring world knowledge and common sense transfer, 2) natural language instructions with implicit human intentions rather than templates, 3) long-horizon tasks demanding multi-step reasoning, and 4) evaluation of both action policies and language model capabilities. The benchmark assesses multiple competencies including understanding of mesh&texture, spatial relationship, semantic instruction, physical laws, knowledge transfer and reasoning, etc. To support the downstream finetuning, we provide high-quality training data collected via an automated framework incorporating heuristic skills and prior information. The experimental results indicate },
 }
 
 @misc{xipeng_qiu_045946b478e83687,
