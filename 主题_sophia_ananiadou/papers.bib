@@ -113,6 +113,7 @@
   url = {https://doi.org/10.48550/ARXIV.2610.19432},
   howpublished = {CoRR},
   annotation = {中文辅助译名：认知不是落地：多语言金融证据提取基准测试},
+  abstract = {Comparing financial disclosures across languages requires identifying shared accounting concepts and recovering all numerical facts that express them. Existing benchmarks evaluate aspects of these capabilities, but provide limited insight into whether both succeed on the same multilingual evidence. In particular, it remains unclear whether language models can recognize these concepts across languages and exhaustively recover their corresponding numerical evidence from the same contexts. We introduce MULTIFINGROUND, a benchmark designed to investigate this recognition-grounding gap in multilingual financial reports. Constructed from FY2025 disclosures of 90 issuers in English, French, and Greek, MULTIFINGROUND aligns independently authored reports through a shared accounting taxonomy and provides traceable fact-level annotations. The benchmark evaluates financial fact identification, concept recognition, exhaustive fact selection, and concept discrimination without candidate labels. Across 15 evaluated models, eight API and open-weight reference models achieve 97.3-99.4% concept recognition accuracy, yet miss at least one target fact in 26.6-41.9% of correctly recognized groups. Further analyses reveal substantial variation in concept discrimination and limited gains from the evaluated finance-specialized models. Our findings demonstrate that strong concept recognition can coexist with incomplete evidence recovery, highlighting the importance of evaluating semantic recognition},
 }
 
 @misc{sophia_ananiadou_f4131b1881e27946,
@@ -322,6 +323,16 @@
   howpublished = {BioNLP@ACL},
   annotation = {中文辅助译名：EmCellLLM：基于大型语言模型的人类植入周围胚胎细胞注释},
   abstract = {The advent of single-cell RNA sequencing has enabled unprecedented resolution of cell fate decisions and regulatory mechanisms during peri-implantation human embryogenesis, in which accurate cell type annotation is a fundamental prerequisite and the first step for subsequent fate and mechanism inference. Large language models (LLMs) have demonstrated outstanding performance in various fields. However, current studies mostly rely on traditional methods and have not explored the application of LLMs in the field of human embryonic cell annotation. The main reason is the lack of instruction tuning datasets and evaluation benchmarks. In this paper, we proposed EmCellLLM, the first open sourced LLMs that are specialized for human embryonic cell type prediction task based on fine-tuning Qwen3-8B with EmCell4Instruction, the first embryonic cell type prediction instruction dataset. To support LLM instruction tuning, we also build EmCellBench, the first benchmark for evaluating human embryonic cell type prediction ability of LLMs. We compare our models with a variety of LLMs on EmCellBench, where our model outperforms all other open-sourced LLMs as well as DeepSeek.},
+}
+
+@misc{sophia_ananiadou_c868f013a0b9b352,
+  title = {FinAuditor: A Proactive Traceable Auditor for Assessing Financial Decision Credibility and Report Quality},
+  author = {Tianshi Cai and Zimu Wang and Xueqing Peng and Sophia Ananiadou and Jiahuan Pei},
+  year = {2026},
+  url = {https://arxiv.org/abs/2612.08550},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：FinAuditor：用于评估财务决策可信度和报告质量的主动可追踪审计器},
+  abstract = {LLM-as-a-Judge is widely used for financial report assessment, but it often lacks proactive evidence seeking and traceable decision-making. We introduce FinAuditor, an agentic auditor that reframes financial report assessment as a proactive, tool-augmented process verification, rather than passive text scoring, with structured trails for evidence retrieved or computed during verification. Given an investment report, it employs a reasoning loop over three tool interfaces: semantic search over earnings-call transcripts, a sandboxed code interpreter for historical-price analysis, and web search for supplementary external context. It produces structured verdicts indicating whether each recommendation is evidence-grounded, along with rubric-based quality scores across five dimensions. We conduct a systematic evaluation on the Earnings2Insights benchmark across five LLM backbones. For all five, FinAuditor yields a higher Spearman correlation with the benchmark team ranking than the corresponding tool-disabled LLM-as-a-Judge baseline, although tool effects vary by backbone. These estimates are based on 12 teams, and the 95% confidence interval for each FinAuditor ranking correlation includes zero. Our implementation and prompts are publicly released.},
 }
 
 @misc{sophia_ananiadou_799113bc5a1354cb,

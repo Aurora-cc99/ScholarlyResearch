@@ -376,11 +376,13 @@
     "paper_url": "https://doi.org/10.34133/cbsystems.0746",
     "pdf_url": "https://doi.org/10.34133/cbsystems.0746",
     "source_url": "https://openalex.org/W7223047030",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "directions. We evaluated our approach through rigorous experiments involving cursor control, ground vehicle navigation, and quadcopter operation. Results from twenty-six participants demonstrated that our BCI system could reach a median squared tracking correlation of 0.53, outperforming the best contemporary noninvasive neural cursor reported by Edelman, B. J (Science Robotics, 2019) by 400% and attain a functional fidelity comparable to their invasive counterparts in continuous tracking tasks. Notably, owing to its excellent performance, our approach could be applied in a high-cognitive-demand task, i.e., controlling a quadcopter pursuing, targeting, and photographing a moving vehicle. Thus, we established a neuronal activity patternbased coding scheme to enhance noninvasive brain control of movement, which represents the first application of neuronal coding principles to noninvasive BCIs design. This approach narrows the performance gap with invasive systems, providing a safe and practical alternative to highperformance neuroprosthetics and enabling accurate and timely movement control in both dailylife interaction systems and unmanned operation scenarios.",
+    "abstract_zh": "方向。我们通过严格的实验评估了我们的方法，实验包括光标控制、地面车辆导航和四旋翼飞行器操作。来自二十六名参与者的结果表明，我们的脑机接口系统在平方跟踪相关性上达到了中位数0.53，超过Edelman, B. J（Science Robotics, 2019）报告的最佳当代非侵入性神经光标400%，并在连续跟踪任务中实现了与其侵入性对照组相当的功能保真度。值得注意的是，由于其出色的性能，我们的方法可以应用于高认知负荷任务，即控制四旋翼飞行器追踪、瞄准和拍摄移动车辆。因此，我们建立了基于神经活动模式的…",
+    "abstract_source": "openalex_verified",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "脑机接口与神经解码"
+    ],
     "verification": "OpenAlex作者实体与机构消歧核验（A5055443847）",
     "status": "已索引出版记录",
     "source_kind": "openalex_verified",
@@ -464,7 +466,7 @@
     "abstract_en": "Geometric eye trackers can provide the spatial accuracy required for gaze-based interaction and multimodal studies, but their measurements remain sensitive to residual session-specific calibration error. Research on correcting this error is difficult to compare because methods are typically evaluated with different devices, target layouts, and error definitions. We present a calibration-focused dataset containing 163 trials from 12 participants, with separate 18-point fitting and 32-point test grids, and use it to evaluate global, local, and composite correction functions under a common spatial-extrapolation protocol. We further introduce a lightweight neural refiner that combines ranked predictions from complementary calibrators. On this controlled dataset, post-vendor correction reduces the mean angular error from $1.53^\\circ$ to $1.03^\\circ$ with the strongest classical composite and to $0.96^\\circ$ with the refiner. In a closed-loop gaze task, lower residual error is associated with higher performance across four online correction conditions. These results provide a reproducible data-quality benchmark for using gaze as a behavioral signal in interactive modeling.",
     "abstract_zh": "几何眼动仪可以提供基于凝视的交互和多模态研究所需的空间精度，但它们的测量仍然对残余会话特定校准误差敏感。纠正此错误的研究很难进行比较，因为通常使用不同的设备、目标布局和错误定义来评估方法。我们提出了一个以校准为中心的数据集，其中包含来自 12 名参与者的 163 项试验，具有单独的 18 点拟合和 32 点测试网格，并使用它来评估通用空间外推协议下的全局、局部和复合校正函数。我们进一步引入了一种轻量级神经精炼器，它结合了来自互补校准器的排名预测。在这个...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -1011,7 +1013,7 @@
       "Irene Litvan",
       "Tzyy‐Ping Jung"
     ],
-    "doi": "",
+    "doi": "10.48550/arxiv.2612.03135",
     "dblp_key": "",
     "paper_url": "https://arxiv.org/abs/2612.03135",
     "pdf_url": "https://arxiv.org/pdf/2612.03135",
@@ -1161,7 +1163,7 @@
     "abstract_en": "Objective. EEG foundation models (FMs) report strong accuracy on clinical resting-state EEG. However, high accuracy under subject-disjoint cross-validation remains ambiguous: it can reflect a genuine clinical biomarker, or subject-identity features that correlate with the label. We name this the Identity Trap and ask whether it can be diagnosed at the representation level before fine-tuning. Approach. We propose FMScope, a frozen-representation protocol packaging five diagnostics: variance decomposition, subject-axis erasure, aperiodic 1/f ablation, layer-wise label probing, and within-subject direction consistency. We apply it to three pretrained FMs (LaBraM, CBraMod, REVE) across four datasets in a 2x2 layout: subject relation of label x presence of a consensus cross-subject EEG marker. Main results. (i) The Identity Trap is universal: frozen subject-variance is 13-89x a random null in 12/12 pairs, rising in all 12 under fine-tuning (+10 to +63 pp). This dominance is a removable linear axis: erasing it improves label decoding where the label varies within subject (+6 to +12 pp in primary cells; +4 to +27 pp across external cohorts). (ii) Aperiodic 1/f is one subject carrier: removing it drops the subject probe by 9-19 pp on LaBraM and CBraMod. REVE saturates subject identity without measurable aperiodic dependence. (iii) Fine-tuning amplifies label-variance only in cells with a literature-established cross-subject marker. Significance. The Identity Trap is a physically-grounded instance of shortcut learning: the preferred cue has a measurable physiological component, and subject-disjoint splitting alone cannot rule it out. FMScope separates gains reflecting a biological marker from those reflecting subject identity.",
     "abstract_zh": "客观。脑电图基础模型 (FM) 报告了临床静息态脑电图的高度准确性。然而，受试者不相交交叉验证下的高精度仍然不明确：它可以反映真正的临床生物标志物，或与标签相关的受试者身份特征。我们将其命名为“身份陷阱”，并询问是否可以在微调之前在表示级别进行诊断。方法。我们提出了 FMScope，一种冻结表示协议，包含五种诊断：方差分解、主题轴擦除、非周期 1/f 消融、分层标签探测和主题内方向一致性。我们将其应用于 2x2 布局中四个数据集的三个预训练 FM（LaBraM、CBraMod、REVE）：标签 x 的主题关系...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 7,
+    "cited_by_count": 8,
     "topics": [
       "脑电基础大模型",
       "医学影像与脑疾病诊断"
@@ -2578,6 +2580,81 @@
     "primary_category": "脑电情感识别与多模态生理计算"
   },
   {
+    "title": "EgoPVA: When and Where Must We Look? Benchmarking Precise Visual Attention on Egocentric AI Glasses",
+    "title_en": "EgoPVA: When and Where Must We Look? Benchmarking Precise Visual Attention on Egocentric AI Glasses",
+    "title_zh": "EgoPVA：我们何时何地必须观察？以自我视角 AI 眼镜基准测试精确视觉注意力",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": [
+      "Yuhong Zhang",
+      "Ye Tian",
+      "Guanhua Chen",
+      "Anthony L. Hu",
+      "Tiantian Xie",
+      "Ci-Jun Gao",
+      "Elina Wang",
+      "Jie Cui",
+      "Yuchen Xu",
+      "Lalith Kumar Sree Datta Sasubilli",
+      "Ying Choon Wu",
+      "Derek F. Wong",
+      "Tajana Rosing",
+      "Gert Cauwenberghs",
+      "Tzyy‐Ping Jung"
+    ],
+    "doi": "10.48550/arxiv.2612.04747",
+    "dblp_key": "",
+    "paper_url": "https://arxiv.org/abs/2612.04747",
+    "pdf_url": "https://arxiv.org/pdf/2612.04747",
+    "source_url": "https://openalex.org/W7242543030",
+    "abstract_en": "Many everyday actions, such as inserting a key or threading a needle, succeed only if the wearer looks closely at one small target at the right moment. Existing egocentric datasets annotate actions, gaze, and intent, but none marks when and where such close looking is needed. We call these moments precise visual attention (PVA) events. EgoPVA contains 220 recordings (23.9 h): our own recordings of scripted tasks in four scenes (an office, an electrical engineering bench, a biochemistry wet lab, and a gym) and annotated recordings from Aria Everyday Activities (AEA). Each recording has synchronized egocentric video, inertial measurement unit (IMU), and gaze streams from Meta Project Aria AI glasses, and our recordings add simultaneous mobile electroencephalography (EEG). Each PVA event is annotated with its temporal boundaries and a tight bounding box around the target, whose center is the task-critical image coordinate. The benchmark has three tasks: (1) deciding, from the video clip of a candidate PVA event, whether the wearer's action requires precise visual attention; (2) localizing, in the same clip, the image coordinate of the small PVA target; and (3) classifying PVA and non-PVA intervals from EEG. We evaluate eight open-source and two closed-source vision-language models on the first two tasks. Without task-specific training, most open models fail to beat a trivial baseline that marks every clip as PVA, and they locate the target poorly; fine-tuning one on EgoPVA raises its accuracy from 67.2% to 87.2% and puts 71% of its predicted targets within 5% of the image width (26% before). We present two downstream applications of EgoPVA: implicit eye-tracking calibration for egocentric AI glasses, where each detected PVA event provides a pseudo-calibration target, and EEG-based PVA classification toward brain-computer interfaces that sense when the wearer needs precise vision.",
+    "abstract_zh": "许多日常行为，例如插钥匙或穿针，只有在佩戴者在正确的时刻仔细观察一个小目标时才能成功。现有的自我中心数据集标注了动作、注视和意图，但没有一个标注了何时何地需要这种仔细观看。我们称这些时刻为精确视觉注意（PVA）事件。EgoPVA 包含 220 个录制数据（23.9 小时）：我们在四个场景（办公室、电气工程工作台、生物化学实验室和健身房）中拍摄的脚本化任务录制，以及来自 Aria Everyday Activities（AEA）的已标注录制。每条录制包括经过同步的自我中心视频、惯性测量单元（IMU）和 Meta Project Aria AI 眼镜的注视数据流，我们的录制还添加了同时的移动...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "多模态与大语言模型"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5055443847，2026-12-09更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "tzyy_ping_jung_d67642b844ee20b8",
+    "global_record_id": "d67642b844ee20b8",
+    "scholar_id": "tzyy_ping_jung",
+    "scholar_name": "钟子平",
+    "scholar_ids": [
+      "tzyy_ping_jung"
+    ],
+    "scholar_names": [
+      "钟子平"
+    ],
+    "source_record_ids": [
+      "tzyy_ping_jung_d67642b844ee20b8"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "tzyy_ping_jung": {
+        "category_id": "eeg_affect_bench",
+        "label": "生理情感数据库、基准与综述",
+        "scholar_name": "钟子平",
+        "secondary_tags": [
+          "多模态与大语言模型"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "钟子平：生理情感数据库、基准与综述"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_affect_bench",
+    "primary_category": "生理情感数据库、基准与综述"
+  },
+  {
     "title": "GazeAgent: VLM-Guided Implicit Gaze Calibration from Egocentric Multimodal Behavior for AI Glasses",
     "title_en": "GazeAgent: VLM-Guided Implicit Gaze Calibration from Egocentric Multimodal Behavior for AI Glasses",
     "title_zh": "GazeAgent：基于 AI 眼镜的自我中心多模态行为的 VLM 引导隐式注视校准",
@@ -2602,7 +2679,7 @@
     "abstract_en": "AI glasses typically require explicit, user-specific eye-tracker calibration, and accuracy can drift when the device shifts during use. We present GazeAgent, a VLM-guided framework that continuously and adaptively improves gaze-calibration accuracy from naturally occurring behavior without asking users to interrupt their activities. GazeAgent identifies precise visual attention (PVA) events from multimodal streams of inertial measurement unit (IMU), gaze, and wearer-hand signals, validates their task relevance, and localizes functional targets as pseudo-calibration targets. In a 10-participant scripted study, the system detected all 820 predefined PVA opportunities and, under device disturbance, reduced median gaze error by 44.1% compared with explicit calibration. In a five-participant case study, autonomous calibration produced the lowest workload and interruption ratings, and all participants preferred it for routine use. By deriving task-critical targets from natural multimodal behavior, GazeAgent demonstrates the potential for continuous, adaptive, and low-burden gaze interaction on egocentric AI glasses.",
     "abstract_zh": "AI 眼镜通常需要明确的、特定于用户的眼动仪校准，并且当设备在使用过程中移动时，精度可能会发生变化。我们推出了 GazeAgent，这是一个 VLM 引导的框架，可以持续、自适应地提高自然发生行为的注视校准准确性，而无需要求用户中断其活动。 GazeAgent 从惯性测量单元 (IMU)、凝视和佩戴者手部信号的多模流中识别精确的视觉注意 (PVA) 事件，验证其任务相关性，并将功能目标定位为伪校准目标。在一项 10 名参与者的脚本研究中，系统检测到了所有 820 个预定义的 PVA 机会，并且在设备干扰下，与之前相比，中位注视误差减少了 44.1%。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -3436,7 +3513,7 @@
     "abstract_en": "Objective: This study focuses on enhancing the applicability of brain–computer interface (BCI) systems for spinal cord injury (SCI) patients through improvements in electroencephalography (EEG) signal acquisition and decoding performance.Methods: This study developed an EEG acquisition optimization scheme leveraging virtual reality (VR) technology and integrated it with a deep learning framework for multi-feature fusion to improve decoding performance. To enhance immersion, VR motor imagery task scenarios (e.g., fruit picking) were designed, reducing interference from traditional screen cues and optimizing the quality of EEG signal acquisition at its source. The framework uses a continuous wavelet transform algorithm to extract time-frequency features and incorporates a hybrid architecture combining Convolutional Neural Networks and Transformer models (C-CTNet) to enable efficient multi-dimensional feature fusion and decoding.Results: EEG signals in VR scenes exhibit a significant event-related desynchronization/event-related synchronization phenomenon. Additionally, phase-locked value analysis reveals enhanced functional connectivity in the brain network. Motion intention decoding using C-CTNet achieved classification accuracies of 86.11 % on the BCI Competition IV 2a dataset, 89.53 % on the PhysioNet EEG Motor Movement/Imagery dataset and 92.41 % on a dataset of 10 SCI patients, significantly surpassing traditional methods.Conclusion: The findings confirm that integrating VR enhances EEG signal acquisition quality, while the proposed multi-feature fusion framework improves BCI decoding performance.Significance: This method improves the accuracy of motor intention recognition while enhancing the stability and reliability of EEG signals, thereby providing key support for intelligent, personalized, and immersive neurorehabilitation. It shows promise for speeding functional recovery in SCI patients and laying the groundwork for clinical application and widespread adoption of BCI systems.",
     "abstract_zh": "目的：本研究重点通过改善脑电图（EEG）信号采集和解码性能，增强脑机接口（BCI）系统对脊髓损伤（SCI）患者的适用性。方法：本研究利用虚拟现实（VR）技术开发了脑电采集优化方案，并将其与深度学习框架相结合，进行多特征融合，以提高解码性能。为了增强沉浸感，设计了 VR 运动想象任务场景（例如采摘水果），减少了传统屏幕提示的干扰，并从源头上优化了脑电图信号采集的质量。该框架使用连续小波变换算法来提取时频...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "topics": [
       "脑机接口与神经解码",
       "医学影像与脑疾病诊断"
@@ -3891,7 +3968,7 @@
     "openalex_author_id": "https://openalex.org/A5065497921",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 36,
+    "cited_by_count": 37,
     "publication_types": "",
     "candidate_source": true,
     "source_kind": "中国985/211高校情感计算与脑电方向全景名单（2026-11-15）",
@@ -4069,7 +4146,7 @@
     "abstract_en": "Mild cognitive impairment (MCI) is an early stage of non-age-related cognitive decline with an increased risk of progressing to dementia. Early detection of MCI is essential for implementing preventative strategies that can delay or prevent the onset of dementia, ultimately improving patient outcomes and reducing healthcare costs. Electroencephalograms (EEGs) and event-related potentials (ERPs) have shown significant promise in detecting MCI due to their affordability, real-time monitoring capabilities, and noninvasiveness. EEG provides continuous brain activity data, while ERPs offer insights into specific cognitive processes by analyzing brain responses to stimuli. These methods can complement each other in MCI diagnosis by providing a comprehensive view of overall brain function and detailed information on specific cognitive processes. However, EEG and ERP are susceptible to noise and interindividual variability, which can hinder their reliability. In addition, applying machine learning models on EEG or ERP for MCI detection presents challenges such as the risk of overfitting and difficulties in interpreting the underlying decision-making process. This review emphasizes recent advancements in signal processing and feature extraction methods applied to EEG and ERP data and explores the use of machine learning and deep learning techniques to enhance diagnostic accuracy and interpretative depth. By integrating these methodologies, the review highlights how EEG and ERP can contribute to a more effective understanding and monitoring of cognitive changes associated with MCI, underscoring the importance of early diagnosis for timely intervention and improved patient care. Finally, the review focuses on future research directions, including the development of advanced analytical techniques and multimodal integration approaches involving EEG and ERP to further improve diagnostic accuracy and clinical application.",
     "abstract_zh": "轻度认知障碍（MCI）是与年龄无关的认知能力下降的早期阶段，进展为痴呆的风险增加。早期发现 MCI 对于实施预防策略至关重要，这些策略可以延迟或预防痴呆症的发作，最终改善患者的治疗效果并降低医疗成本。脑电图 (EEG) 和事件相关电位 (ERP) 由于其经济实惠、实时监测功能和非侵入性，在检测 MCI 方面显示出巨大的前景。 EEG 提供连续的大脑活动数据，而 ERP 通过分析大脑对刺激的反应来深入了解特定的认知过程。这些方法可以在 MCI 诊断中相互补充，提供共同...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 23,
+    "cited_by_count": 25,
     "topics": [
       "脑机接口与神经解码",
       "多模态与大语言模型",
@@ -5016,7 +5093,7 @@
     "openalex_author_id": "https://openalex.org/A5082279530",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 146,
+    "cited_by_count": 150,
     "publication_types": "",
     "candidate_source": true,
     "source_kind": "Crossref ORCID-indexed author record",
@@ -5144,7 +5221,7 @@
     "openalex_author_id": "https://openalex.org/A5082279530",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 35,
+    "cited_by_count": 36,
     "publication_types": "",
     "candidate_source": true,
     "source_kind": "中国985/211高校情感计算与脑电方向全景名单（2026-11-15）",
@@ -5479,7 +5556,7 @@
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 16,
+    "cited_by_count": 17,
     "topics": [
       "脑机接口与神经解码"
     ],

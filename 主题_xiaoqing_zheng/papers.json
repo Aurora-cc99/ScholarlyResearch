@@ -2028,13 +2028,15 @@
     "doi": "10.48550/ARXIV.2610.32308",
     "dblp_key": "journals/corr/abs-2610-32308",
     "paper_url": "https://doi.org/10.48550/ARXIV.2610.32308",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2610.32308",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2610-32308",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Multi-step retrosynthesis requires recursively transforming a target molecule through successive reaction steps into purchasable building blocks, and recent work has begun to draw on large language model (LLM) reasoning to tackle the task. In its latest evolution, LLM reasoning has entered the long-horizon regime: models pursue objectives across interdependent steps, interact with environments, and adapt to feedback. This shift has markedly advanced LLM capabilities, as illustrated by breakthroughs in AI-driven mathematical research. At this frontier, we introduce Solvent, an 8B LLM that successfully extends long-horizon reasoning to multi-step retrosynthesis. Through a two-round post-training curriculum, Solvent learns to interleave iterative synthesis planning, external availability verification, and adaptive route revision. Experiments show that, following a $2.1\\times$ performance boost from RL, Solvent scores 61.86% across four benchmarks, surpassing mid-scale language models and prior search-based retrosynthesis systems, and rivaling frontier trillion-parameter LLMs.",
+    "abstract_zh": "多步逆合成需要将目标分子通过连续的反应步骤递归地转化为可购买的化学构建模块，最近的研究开始借助大型语言模型（LLM）的推理能力来完成这一任务。在其最新发展中，LLM 推理已经进入了长周期（long-horizon）阶段：模型在相互依赖的步骤中追求目标，与环境互动，并适应反馈。这一转变显著提升了 LLM 的能力，如通过人工智能驱动的数学研究突破所示。在这一前沿领域，我们推出了 Solvent，一个 8B 的 LLM，它成功地将长周期推理扩展到多步逆合成中。通过两轮后训练课程，Solvent 学会交替迭代…",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "多模态与大语言模型"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（01/6746，2026-11-27更新）",
     "status": "预印本（arXiv/CoRR）",
     "source_kind": "dblp_sparql_verified",
@@ -2053,10 +2055,17 @@
     "source_record_ids": [
       "xiaoqing_zheng_d8b61c39622a9d97"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_c3286979091f",
+      "res_md_27c2198ee523"
+    ],
+    "code_urls": [
+      "https://github.com/alden199/Solvent"
+    ],
     "data_urls": [],
-    "model_urls": [],
+    "model_urls": [
+      "https://huggingface.co/Alden19910/Solvent"
+    ],
     "scholar_categories": {
       "xiaoqing_zheng": {
         "category_id": "general_nlp_ai",
@@ -2079,7 +2088,7 @@
       "郑骁庆：自然语言处理、多模态学习与通用方法",
       "黄萱菁：通用预训练大模型、视听生成与基础方法"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "general_nlp_ai",
     "primary_category": "自然语言处理、多模态学习与通用方法",
     "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
@@ -2831,7 +2840,7 @@
     "abstract_en": "The convergence of artificial intelligence and edge computing has spurred growing interest in enabling intelligent services directly on resource-constrained devices. While traditional deep learning models require significant computational resources and centralized data management, the resulting latency, bandwidth consumption, and privacy concerns have exposed critical limitations in cloud-centric paradigms. Brain-inspired computing, particularly Spiking Neural Networks (SNNs), offers a promising alternative by emulating biological neuronal dynamics to achieve low-power, event-driven computation. This survey provides a comprehensive overview of Edge Intelligence based on SNNs (EdgeSNNs), examining their potential to address the challenges of on-device learning, inference, and security in edge scenarios. We present a systematic taxonomy of EdgeSNN foundations, encompassing neuron models, learning algorithms, and supporting hardware platforms. Three representative practical considerations of EdgeSNN are discussed in depth: on-device inference using lightweight SNN models, resource-aware training and updating under non-stationary data conditions, and secure and privacy-preserving issues. Furthermore, we highlight the limitations of evaluating EdgeSNNs on conventional hardware and introduce a dual-track benchmarking strategy to support fair comparisons and hardware-aware optimization. Through this study, we aim to bridge the gap between brain-inspired learning and practical edge deployment, offering insights into current advancements, open challenges, and future research directions. To the best of our knowledge, this is the first dedicated and comprehensive survey on EdgeSNNs, providing an essential reference for researchers and practitioners working at the intersection of neuromorphic computing and edge intelligence.",
     "abstract_source": "arxiv_api",
     "abstract_zh": "人工智能和边缘计算的融合激发了人们对直接在资源有限的设备上启用智能服务的兴趣日益浓厚。虽然传统的深度学习模型需要大量的计算资源和集中式数据管理，但由此产生的延迟、带宽消耗和隐私问题暴露了以云为中心的范例的严重局限性。类脑计算，特别是脉冲神经网络 (SNN)，通过模拟生物神经元动力学来实现低功耗、事件驱动的计算，提供了一种有前景的替代方案。该调查全面概述了基于 SNN (EdgeSNN) 的边缘智能、考试...",
-    "cited_by_count": 22
+    "cited_by_count": 24
   },
   {
     "title": "Cost-Effective On-Device Sequential Recommendation with Spiking Neural Networks",
@@ -2927,7 +2936,7 @@
     "abstract_en": "Backpropagation is the foundational algorithm for training neural networks and a key driver of deep learning's success. However, its biological plausibility has been challenged due to three primary limitations: weight symmetry, reliance on global error signals, and the dual-phase nature of training, as highlighted by the existing literature. Although various alternative learning approaches have been proposed to address these issues, most either fail to satisfy all three criteria simultaneously or yield suboptimal results. Inspired by the dynamics and plasticity of pyramidal neurons, we propose Dendritic Localized Learning (DLL), a novel learning algorithm designed to overcome these challenges. Extensive empirical experiments demonstrate that DLL satisfies all three criteria of biological plausibility while achieving state-of-the-art performance among algorithms that meet these requirements. Furthermore, DLL exhibits strong generalization across a range of architectures, including MLPs, CNNs, and RNNs. These results, benchmarked against existing biologically plausible learning algorithms, offer valuable empirical insights for future research. We hope this study can inspire the development of new biologically plausible algorithms for training multilayer networks and advancing progress in both neuroscience and machine learning. Our code is available at https://github.com/Lvchangze/Dendritic-Localized-Learning.",
     "abstract_zh": "反向传播是训练神经网络的基础算法，也是深度学习成功的关键驱动力。然而，正如现有文献所强调的那样，由于三个主要限制，其生物学合理性受到了挑战：权重对称性、对全局误差信号的依赖以及训练的双阶段性质。尽管已经提出了各种替代学习方法来解决这些问题，但大多数方法要么无法同时满足所有三个标准，要么产生次优结果。受锥体神经元动力学和可塑性的启发，我们提出了树突局部学习（DLL），这是一种旨在克服这些挑战的新颖学习算法。大量的实证实验表明...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 13,
+    "cited_by_count": 14,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（01/6746）",
     "status": "已索引出版/会议记录",
@@ -3826,7 +3835,7 @@
     "abstract_en": "Large language models (LLMs) are increasingly expected to tackle complex tasks, driven by their expanding applications and users' growing proficiency in crafting sophisticated prompts. However, as the number of explicitly stated requirements increases (particularly more than 10 constraints), LLMs often struggle to accurately follow such complex instructions, which limits their applicability in complex real-world scenarios. To the best of our knowledge, existing datasets do not exceed 10 constraints per instance. To address this challenge, we propose RECAST, an efficient and scalable framework for synthesizing datasets where each example incorporates far more constraints than those in existing benchmarks, aiming to challenge and extend the boundaries of models' ability to follow complex instructions. These constraints are extracted from real-world prompt-response pairs to ensure practical relevance. Using this framework, we construct RECAST-30K, a large-scale, high-quality dataset comprising 30k instances spanning 19 constraint types. Experimental results demonstrate that models finetuned on RECAST-30K substantially improve in following complex instructions while maintaining their general capabilities without degradation. Moreover, RECAST enables automatic verification of constraint satisfaction via rule-based validators for quantitative constraints and LLM-based validators for qualitative ones; the verifiability provided by RECAST enables the design of reward functions for reinforcement learning, which further boosts model performance on complex and challenging tasks.",
     "abstract_zh": "由于大型语言模型 (LLM) 的应用范围不断扩大以及用户在制作复杂提示方面的熟练程度不断提高，人们越来越期望大型语言模型 (LLM) 能够处理复杂的任务。然而，随着明确规定的要求数量的增加（特别是超过 10 个约束），大语言模型通常很难准确遵循此类复杂的指令，这限制了它们在复杂的现实场景中的适用性。据我们所知，现有数据集每个实例的约束不超过 10 个。为了应对这一挑战，我们提出了 RECAST，这是一种用于合成数据集的高效且可扩展的框架，其中每个示例都包含比现有基准测试中更多的约束，旨在挑战和扩展 b...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 29,
+    "cited_by_count": 30,
     "topics": [
       "多模态与大语言模型",
       "强化学习与决策优化"
@@ -3908,7 +3917,7 @@
     "abstract_en": "Large language models (LLMs) demonstrate remarkable performance across diverse tasks, yet their effectiveness frequently depends on costly commercial APIs or cloud services.Model selection thus entails a critical trade-off between performance and cost: high-performing LLMs typically incur substantial expenses, whereas budget-friendly small language models (SLMs) are constrained by limited capabilities.Current research primarily proposes two routing strategies: pre-generation routing and cascade routing.Both approaches have distinct characteristics, with cascade routing typically offering superior cost-effectiveness and accuracy despite its higher latency.To further address the limitations of both approaches, we introduce SATER, a dual-mode compatible approach that finetunes models through shortest-response preference optimization and a confidence-aware rejection mechanism.SATER significantly reduces redundant outputs and response times, while improving both the performance of pregeneration routing and the efficiency of cascade routing.Experiments across three SLMs and six datasets, varying in type and complexity, demonstrate that SATER achieves comparable performance while consistently reducing computational costs by over 50% and cascade latency by over 80%.",
     "abstract_zh": "大语言模型 (LLM) 在不同的任务中表现出卓越的性能，但其有效性往往取决于昂贵的商业 API 或云服务。因此，模型选择需要在性能和成本之间进行关键权衡：高性能的 LLM 通常会产生大量费用，而预算友好的小语言模型 (SLM) 则受到有限的能力的限制。当前的研究主要提出两种路由策略：预生成路由和级联路由。两种方法都有不同的特点，级联路由通常提供卓越的成本效益和准确性尽管其延迟较高。为了进一步解决这两种方法的局限性，我们推出了 SATER，一种双模...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 14,
+    "cited_by_count": 15,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（01/6746）",
     "status": "已索引出版/会议记录",
@@ -4219,7 +4228,7 @@
     "abstract_en": "The continuous evolution and enhanced reasoning capabilities of large language models (LLMs) have elevated their role in complex tasks, notably in travel planning, where demand for personalized, high-quality itineraries is rising. However, current benchmarks often rely on unrealistic simulated data, failing to reflect the differences between LLM-generated and real-world itineraries. Existing evaluation metrics, which primarily emphasize constraints, fall short of providing a comprehensive assessment of the overall quality of travel plans. To address these limitations, we introduce TripTailor, a benchmark designed specifically for personalized travel planning in real-world scenarios. This dataset features an extensive collection of over 500,000 real-world points of interest (POIs) and nearly 4,000 diverse travel itineraries, complete with detailed information, providing a more authentic evaluation framework. Experiments show that fewer than 10\\% of the itineraries generated by the latest state-of-the-art LLMs achieve human-level performance. Moreover, we identify several critical challenges in travel planning, including the feasibility, rationality, and personalized customization of the proposed solutions. We hope that TripTailor will drive the development of travel planning agents capable of understanding and meeting user needs while generating practical itineraries. Our code and dataset are available at https://github.com/swxkfm/TripTailor",
     "abstract_zh": "大语言模型 (LLM) 的不断发展和推理能力的增强提升了它们在复杂任务中的作用，尤其是在旅行规划中，其中对个性化、高质量行程的需求不断增长。然而，当前的基准通常依赖于不切实际的模拟数据，无法反映大语言模型生成的行程与现实世界行程之间的差异。现有的评价指标主要强调约束条件，无法对出行计划的整体质量进行全面评估。为了解决这些限制，我们引入了 TripTailor，这是一个专门为现实场景中的个性化旅行规划而设计的基准。该数据集广泛收集了 500 多个...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 32,
+    "cited_by_count": 33,
     "topics": [
       "多模态与大语言模型"
     ],

@@ -95,7 +95,7 @@
     "abstract_en": "Financial backtests of large language models (LLMs) are meaningful only if the model did not already know the outcomes it is asked to predict. Practitioners guard against this by trusting a vendor's stated knowledge cutoff, by asking the model what it knows, or by instructing it to answer as of a past date. To verify whether any of these safeguards can be trusted, we introduce FinDendro, a benchmark of 2,226 dated U.S. facts from 1999 to 2026, covering monthly macroeconomic series, month-end stock prices and Federal Reserve decisions. Each fact yields four prompts: a value question, Recall and Predict questions that pair each candidate value with a claim of knowing or guessing without a declared date, and a Predict question with a historical declared date. Controls for persistence and dominant outcomes keep chance accuracy near 0.27. Results show that for most frontier models, self-reports understate knowledge. GPT-5 answers 76% of controlled facts correctly but claims to know 38%, and answers 61% of the facts it says it does not know. Knowledge claims can persist beyond the measured knowledge boundary, by up to seven quarters, and a declared date removes most of the claims of prior knowledge while leaving accuracy unchanged. Backtests inside a model's training window therefore cannot be certified leak-free by self-report, instruction or stated cutoff. These findings motivate behavioral measurement of temporal knowledge boundaries, and FinDendro provides a benchmark and procedure for selecting backtest periods based on demonstrated factual knowledge.",
     "abstract_zh": "大型语言模型（LLM）的金融回测只有在模型事先不知道其被要求预测的结果时才有意义。实践者通过相信供应商声明的知识截止日期、询问模型所知道的内容，或指示其以过去的某一日期作答来防范此类问题。为了验证这些防护措施是否可靠，我们引入了 FinDendro，这是一个包含 1999 年至 2026 年 之间的 2,226 条带日期的美国事实的基准数据集，涵盖每月宏观经济系列数据、月末股票价格和美联储决策。每条事实生成四个提示：一个数值问题、Recall 和 Predict 问题（将每个候选值与声明知道或猜测而未声明日期的说法配对），以及一个带历史日期的预测问题...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5077976343，2026-11-27更新）",
     "status": "预印本",
@@ -748,11 +748,11 @@
     "doi": "10.48550/ARXIV.2610.19432",
     "dblp_key": "journals/corr/abs-2610-19432",
     "paper_url": "https://doi.org/10.48550/ARXIV.2610.19432",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2610.19432",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2610-19432",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Comparing financial disclosures across languages requires identifying shared accounting concepts and recovering all numerical facts that express them. Existing benchmarks evaluate aspects of these capabilities, but provide limited insight into whether both succeed on the same multilingual evidence. In particular, it remains unclear whether language models can recognize these concepts across languages and exhaustively recover their corresponding numerical evidence from the same contexts. We introduce MULTIFINGROUND, a benchmark designed to investigate this recognition-grounding gap in multilingual financial reports. Constructed from FY2025 disclosures of 90 issuers in English, French, and Greek, MULTIFINGROUND aligns independently authored reports through a shared accounting taxonomy and provides traceable fact-level annotations. The benchmark evaluates financial fact identification, concept recognition, exhaustive fact selection, and concept discrimination without candidate labels. Across 15 evaluated models, eight API and open-weight reference models achieve 97.3-99.4% concept recognition accuracy, yet miss at least one target fact in 26.6-41.9% of correctly recognized groups. Further analyses reveal substantial variation in concept discrimination and limited gains from the evaluated finance-specialized models. Our findings demonstrate that strong concept recognition can coexist with incomplete evidence recovery, highlighting the importance of evaluating semantic recognition and evidence completeness together.",
+    "abstract_zh": "跨语言比较财务披露需要识别共享的会计概念并恢复表达这些概念的所有数值信息。现有基准测试评估这些能力的某些方面，但对它们是否在相同的多语言证据上都成功提供了有限的洞察。特别是，目前尚不清楚语言模型是否能够跨语言识别这些概念，并从相同的上下文中全面恢复其对应的数值证据。我们推出了 MULTIFINGROUND，一个旨在研究多语言财务报告中这一识别-落地差距的基准测试。MULTIFINGROUND 由 90 个发行人在 2025 财年的英文、法文和希腊文披露构建，将独立编写的报告对齐...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（47/4142，2026-11-27更新）",
@@ -2213,6 +2213,71 @@
     "primary_category": "通用预训练大模型、视听生成与基础方法"
   },
   {
+    "title": "FinAuditor: A Proactive Traceable Auditor for Assessing Financial Decision Credibility and Report Quality",
+    "title_en": "FinAuditor: A Proactive Traceable Auditor for Assessing Financial Decision Credibility and Report Quality",
+    "title_zh": "FinAuditor：用于评估财务决策可信度和报告质量的主动可追踪审计器",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": [
+      "Tianshi Cai",
+      "Zimu Wang",
+      "Xueqing Peng",
+      "Sophia Ananiadou",
+      "Jiahuan Pei"
+    ],
+    "doi": "",
+    "dblp_key": "",
+    "paper_url": "https://arxiv.org/abs/2612.08550",
+    "pdf_url": "https://arxiv.org/pdf/2612.08550",
+    "source_url": "https://openalex.org/W7247811783",
+    "abstract_en": "LLM-as-a-Judge is widely used for financial report assessment, but it often lacks proactive evidence seeking and traceable decision-making. We introduce FinAuditor, an agentic auditor that reframes financial report assessment as a proactive, tool-augmented process verification, rather than passive text scoring, with structured trails for evidence retrieved or computed during verification. Given an investment report, it employs a reasoning loop over three tool interfaces: semantic search over earnings-call transcripts, a sandboxed code interpreter for historical-price analysis, and web search for supplementary external context. It produces structured verdicts indicating whether each recommendation is evidence-grounded, along with rubric-based quality scores across five dimensions. We conduct a systematic evaluation on the Earnings2Insights benchmark across five LLM backbones. For all five, FinAuditor yields a higher Spearman correlation with the benchmark team ranking than the corresponding tool-disabled LLM-as-a-Judge baseline, although tool effects vary by backbone. These estimates are based on 12 teams, and the 95% confidence interval for each FinAuditor ranking correlation includes zero. Our implementation and prompts are publicly released.",
+    "abstract_zh": "LLM作为裁判在财务报告评估中被广泛使用，但它通常缺乏主动的证据寻找和可追溯的决策过程。我们引入了FinAuditor，一种具代理性的审计员，它将财务报告评估重新框定为一种主动的、工具增强的过程验证，而不是被动的文本评分，并为验证过程中检索或计算的证据提供结构化轨迹。针对投资报告，它通过三个工具接口进行推理循环：对财报电话会议记录进行语义搜索、用于历史价格分析的沙箱代码解释器，以及用于补充外部背景的网络搜索。它生成结构化裁定，指明每项建议是否有证据支持，同时提供基于评分标准的...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "多模态与大语言模型"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5077976343，2026-12-09更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "sophia_ananiadou_c868f013a0b9b352",
+    "global_record_id": "c868f013a0b9b352",
+    "scholar_id": "sophia_ananiadou",
+    "scholar_name": "Sophia Ananiadou",
+    "scholar_ids": [
+      "sophia_ananiadou"
+    ],
+    "scholar_names": [
+      "Sophia Ananiadou"
+    ],
+    "source_record_ids": [
+      "sophia_ananiadou_c868f013a0b9b352"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "sophia_ananiadou": {
+        "category_id": "affective_llm_mllm",
+        "label": "情感大模型、多模态指令微调与共情生成",
+        "scholar_name": "Sophia Ananiadou",
+        "secondary_tags": [
+          "多模态与大语言模型"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "Sophia Ananiadou：情感大模型、多模态指令微调与共情生成"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "affective_llm_mllm",
+    "primary_category": "情感大模型、多模态指令微调与共情生成"
+  },
+  {
     "title": "FinChain: A Symbolic Benchmark for Verifiable Chain-of-Thought Financial Reasoning",
     "title_en": "FinChain: A Symbolic Benchmark for Verifiable Chain-of-Thought Financial Reasoning",
     "title_zh": "FinChain：可验证的思想链金融推理的象征性基准",
@@ -2253,7 +2318,7 @@
     "abstract_en": "Multi-step symbolic reasoning is essential for robust financial analysis; yet, current benchmarks largely overlook this capability. Existing datasets such as FinQA and ConvFinQA emphasize final numerical answers while neglecting the intermediate reasoning steps required for transparency and verification. To address this gap, we introduce FinChain, the first benchmark specifically designed for verifiable Chain-of-Thought evaluation in finance. FinChain spans 58 topics across 12 financial domains, each represented by parameterized symbolic templates with executable Python code that enable fully machine-verifiable reasoning and scalable, contamination-free data generation. To assess reasoning capacity, we propose ChainEval, a dynamic alignment measure that jointly evaluates both the final-answer correctness and the step-level reasoning consistency. Our evaluation of 26 leading LLMs reveals that even frontier LLMs exhibit clear limitations in symbolic financial reasoning, while domain-adapted and math-enhanced fine-tuned models can substantially narrow this gap. Overall, FinChain exposes persistent weaknesses in multi-step financial reasoning and provides a foundation for developing trustworthy, interpretable, and verifiable financial AI. This project is available at https://github.com/mbzuai-nlp/finchain.git.",
     "abstract_zh": "多步骤符号推理对于稳健的财务分析至关重要；然而，当前的基准测试在很大程度上忽视了这一功能。 FinQA 和 ConvFinQA 等现有数据集强调最终的数字答案，而忽略了透明度和验证所需的中间推理步骤。为了解决这一差距，我们引入了 FinChain，这是第一个专门为金融领域可验证的 思想链评估而设计的基准。 FinChain 涵盖 12 个金融领域的 58 个主题，每个主题都由带有可执行 Python 代码的参数化符号模板表示，可实现完全机器验证的推理和可扩展、无污染的数据生成。为了评估推理能力，我们提出了 ChainEval，一种动态对齐......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 42,
+    "cited_by_count": 43,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（47/4142）",
     "status": "已索引出版/会议记录",
@@ -2451,7 +2516,7 @@
     "abstract_en": "As AI agents advance, the central question is no longer whether they can solve isolated financial tasks, but whether their capabilities generalize across complete professional workflows. Existing benchmarks cannot answer this question because they evaluate either static competencies or agents within a single interaction structure. We introduce Herculean, a benchmark of end-to-end agentic financial intelligence that crosses agent architecture, backbone model, and four structurally distinct workflows: Trading, Hedging, Market Insights, and Auditing. Each workflow is implemented as an MCP skill that preserves its native state, actions, constraints, and outcome criteria, allowing intact agent systems to be evaluated under matched external conditions. Across 30 architecture--backbone configurations, we find that agent capability is not globally ordered. Workflow rankings are weakly aligned, changing the architecture frequently reverses performance under the same backbone, and each architecture concentrates failure in different forms of workflow control. These results establish that agent performance is an interaction between architecture and workflow demand, rather than an intrinsic property of the underlying model. Consequently, success on a single financial workflow provides little evidence of dependable, general financial intelligence.",
     "abstract_zh": "随着人工智能代理的进步，核心问题不再是它们是否能够解决孤立的财务任务，而是它们的能力是否可以推广到完整的专业工作流程。现有的基准无法回答这个问题，因为它们评估静态能力或单个交互结构中的代理。我们引入 Herculean，这是端到端代理金融智能的基准，它跨越代理架构、骨干模型和四个结构不同的工作流程：交易、对冲、市场洞察和审计。每个工作流程都作为 MCP 技能实现，保留其本机状态、操作、约束和结果标准，从而允许在匹配的外部条件下评估完整的代理系统。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 16,
+    "cited_by_count": 18,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（47/4142）",
     "status": "预印本（arXiv/CoRR）",
@@ -2525,7 +2590,7 @@
     "abstract_en": "Recent advances in large language models have highlighted their potential to automate computational research, particularly reproducing experimental results. However, existing approaches still use fixed sequential agent pipelines with weak global coordination, which limits their robustness and overall performance. In this work, we propose Hierarchical Research Agent System (HiRAS), a hierarchical multi-agent framework for end-to-end paper reproduction that employs supervisory manager agents to coordinate specialised agents across fine-grained stages. We also identify limitations in the reference-free evaluation of the Paper2Code benchmark and introduce Paper2Code-Extra (P2C-Ex), a refined protocol that incorporates repository-level information and better aligns with the original reference-based metric. We conduct extensive evaluation, validating the effectiveness and robustness of our proposed methods, and observing improvements, including >10% relative performance gain above the previous state-of-the-art using open-source backbone models and significantly reduced hallucination in the evaluation. All code and data will be made publicly available.",
     "abstract_zh": "大型语言模型的最新进展凸显了它们自动化计算研究的潜力，特别是再现实验结果。然而，现有方法仍然使用全局协调较弱的固定顺序代理管道，这限制了它们的鲁棒性和整体性能。在这项工作中，我们提出了分层研究代理系统（HiRAS），这是一种用于端到端论文复制的分层多智能体框架，它采用监督管理代理来协调跨细粒度阶段的专业代理。我们还确定了 Paper2Code 基准的无参考评估的局限性，并引入了 Paper2Code-Extra (P2C-Ex)，这是一种包含存储库级别信息的改进协议。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 9,
+    "cited_by_count": 10,
     "topics": [
       "强化学习与决策优化"
     ],
@@ -3146,7 +3211,7 @@
     "abstract_en": "Xueqing Peng, Lingfei Qian, Yan Wang, Ruoyu Xiang, Yueru He, Yang Ren, Mingyang Jiang, Vincent Jim Zhang, Yuqing Guo, Jeff Zhao, Huan He, Yi Han, Yun Feng, Yuechen Jiang, Yupeng Cao, Haohang Li, Yangyang Yu, Xiaoyu Wang, Penglei Gao, Shengyuan Lin, Keyi Wang, Shanshan Yang, Yilun Zhao, Zhiwei Liu, Peng Lu, Jerry Huang, Suyuchen Wang, Triantafillos Papadopoulos, Polydoros Giannouris, Efstathia Soufleri, Nuo Chen, Zhiyang Deng, Heming Fu, Yijia Zhao, Mingquan Lin, Meikang Qiu, Kaleb E Smith, Arman Cohan, Xiao-Yang Liu, Jimin Huang, Guojun Xiong, Alejandro Lopez-Lira, Xi Chen, Junichi Tsujii, Jian-Yun Nie, Sophia Ananiadou, Qianqian Xie. Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2026.",
     "abstract_zh": "彭学庆、钱令飞、王岩、向若宇、何月如、任洋、蒋明阳、张文森特、郭雨清、赵杰夫、何欢、韩一、冯云、蒋跃辰、曹宇鹏、李浩航、于阳阳、王晓宇、高蓬雷、林胜远、王科一、杨珊珊、赵逸伦、刘志伟、陆鹏、黄杰瑞、王苏宇辰、Triantafillos Papadopoulos、Polydoros Giannouris、Efstathia Soufleri、陈诺、邓志扬、傅鹤鸣、赵一佳、林明泉、邱美康、Kaleb E Smith、Arman Cohan、刘晓阳、黄济民、熊国军、Alejandro Lopez-Lira、陈曦、辻井淳一、聂建云、Sophia Ananiadou、倩倩谢。计算语言学协会第 64 届年会论文集（第一卷：长篇...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 72,
+    "cited_by_count": 73,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -4633,7 +4698,7 @@
     "abstract_en": "Accurately forecasting stock price movements is critical for informed financial decision-making, supporting applications ranging from algorithmic trading to risk management. However, this task remains challenging due to the difficulty of retrieving subtle yet high-impact patterns from noisy financial time-series data, where conventional retrieval methods, whether based on generic language models or simplistic numeric similarity, often fail to capture the intricate temporal dependencies and context-specific signals essential for precise market prediction. To bridge this gap, we introduce FinSrag, the first retrieval-augmented generation (RAG) framework with a novel domain-specific retriever FinSeer for financial time-series forecasting. FinSeer leverages a candidate selection mechanism refined by LLM feedback and a similarity-driven training objective to align queries with historically influential sequences while filtering out financial noise. Such training enables FinSeer to identify the most relevant time-series data segments for downstream forecasting tasks, unlike embedding or distance-based retrieval methods used in existing RAG frameworks. The retrieved patterns are then fed into StockLLM, a 1B-parameter LLM fine-tuned for stock movement prediction, which serves as the generative backbone. Beyond the retrieval method, we enrich the retrieval corpus by curating new datasets that integrate a broader set of financial indicators, capturing previously overlooked market dynamics. Experiments demonstrate that FinSeer outperforms existing textual retrievers and traditional distance-based retrieval approaches in enhancing the prediction accuracy of StockLLM, underscoring the importance of domain-specific retrieval frameworks in handling the complexity of financial time-series data.",
     "abstract_zh": "准确预测股价走势对于明智的财务决策至关重要，支持从算法交易到风险管理的各种应用。然而，由于从嘈杂的金融时间序列数据中检索微妙但影响力大的模式非常困难，这项任务仍然具有挑战性，传统的检索方法，无论是基于通用语言模型还是简单的数字相似性，通常无法捕获精确市场预测所必需的复杂的时间依赖性和特定于上下文的信号。为了弥补这一差距，我们引入了 FinSrag，这是第一个检索增强生成 (RAG) 框架，具有用于金融时间序列预测的新型特定领域检索器 FinSeer。芬斯...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 43,
+    "cited_by_count": 44,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -4926,7 +4991,7 @@
     "abstract_en": "Recent advancements in LLM alignment leverage token-level supervisions to perform finegrained preference optimization.However, existing token-level alignment methods either optimize on all available tokens, which can be noisy and inefficient, or perform selective training with complex and expensive key token selection strategies.In this work, we propose Selective Preference Optimization (SePO), a novel selective alignment strategy that centers on efficient key token selection without requiring strong, fine-grained supervision signals.We prove the feasibility of Direct Preference Optimization (DPO) as token-level reward function estimators, which applies to any existing alignment datasets and enables costefficient token selection with small-scale model sizes and training data.We then train an oracle model with DPO on the target data and utilize the estimated reward function to score all tokens within the target dataset, where only the key tokens are selected to supervise the target policy model with a contrastive objective function.Extensive experiments on three public evaluation benchmarks show that SePO significantly outperforms competitive baseline methods by only optimizing on 30% key tokens with up to 60% reduction in GPU training hours.We also explore SePO as a new paradigm for weakto-strong generalization, showing that weak oracle models effectively supervise strong policy models with up to 16.8× more parameters.SePO also selects useful supervision signals from out-of-distribution data, alleviating the over-optimization problem.The project is open-sourced here.",
     "abstract_zh": "LLM对齐的最新进展利用令牌级监督来执行细粒度的偏好优化。然而，现有的令牌级对齐方法要么对所有可用令牌进行优化，这可能是嘈杂且低效的，要么使用复杂且昂贵的关键令牌选择策略进行选择性训练。在这项工作中，我们提出选择性偏好优化（SePO），这是一种新颖的选择性对齐策略，以高效的关键令牌选择为中心，而不需要强大的、细粒度的监督信号。我们证明了直接偏好优化（DPO）作为令牌级的可行性奖励函数估计器，适用于任何现有的对齐数据集，并能够以小...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 32,
+    "cited_by_count": 33,
     "topics": [
       "多模态与大语言模型",
       "强化学习与决策优化"
@@ -6203,7 +6268,7 @@
     "abstract_en": "Large Language Models (LLMs) are increasingly utilised in software engineering, yet their ability to generate structured artefacts such as UML diagrams remains underexplored. In this work we present NOMAD, a cognitively inspired, modular multi-agent framework that decomposes UML generation into a series of role-specialised subtasks. Each agent handles a distinct modelling activity, such as entity extraction, relationship classification, and diagram synthesis, mirroring the goal-directed reasoning processes of an engineer. This decomposition improves interpretability and allows for targeted verification strategies. We evaluate NOMAD through a mixed design: a large case study (Northwind) for in-depth probing and error analysis, and human-authored UML exercises for breadth and realism. NOMAD outperforms all selected baselines, while revealing persistent challenges in fine-grained attribute extraction. Building on these observations, we introduce the first systematic taxonomy of errors in LLM-generated UML diagrams, categorising structural, relationship, and semantic/logical. Finally, we examine verification as a design probe, showing its mixed effects and outlining adaptive strategies as promising directions. Together, these contributions position NOMAD as both an effective framework for UML class diagram generation and a lens onto the broader research challenges of reliable language-to-model workflows.",
     "abstract_zh": "大型语言模型 (LLM) 在软件工程中的应用越来越多，但它们生成 UML 图等结构化工件的能力仍未得到充分开发。在这项工作中，我们提出了 NOMAD，一个受认知启发的模块化多智能体框架，它将 UML 生成分解为一系列角色专用的子任务。每个智能体处理不同的建模活动，例如实体提取、关系分类和图表合成，反映了工程师的目标导向推理过程。这种分解提高了可解释性并允许有针对性的验证策略。我们通过混合设计评估 NOMAD：用于深入探测和错误分析的大型案例研究 (Northwind)，以及人工验证...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 17,
+    "cited_by_count": 18,
     "topics": [
       "多模态与大语言模型",
       "强化学习与决策优化"
@@ -6341,7 +6406,7 @@
     "abstract_en": "Misinformation is prevalent in various fields such as education, politics, health, etc., causing significant harm to society.However, current methods for cross-domain misinformation detection rely on effort-and resourceintensive fine-tuning and complex model structures.With the outstanding performance of LLMs, many studies have employed them for misinformation detection.Unfortunately, they focus on in-domain tasks and do not incorporate significant sentiment and emotion features (which we jointly call affect).In this paper, we propose RAEmoLLM, the first retrieval augmented (RAG) LLMs framework to address cross-domain misinformation detection using in-context learning based on affective information.RAEmoLLM includes three modules.(1) In the index construction module, we apply an emotional LLM to obtain affective embeddings from all domains to construct a retrieval database.(2) The retrieval module uses the database to recommend top K examples (text-label pairs) from source domain data for target domain contents.(3) These examples are adopted as few-shot demonstrations for the inference module to process the target domain content.The RAEmoLLM can effectively enhance the general performance of LLMs in cross-domain misinformation detection tasks through affect-based retrieval, without fine-tuning.We evaluate our framework on three misinformation benchmarks.Results show that RAEmoLLM achieves significant improvements compared to the other few-shot methods on three datasets, with the highest increases of 15.64%, 31.18%, and 15.73% respectively.This project is available at https://github.com/lzw108/RAEmoLLM.",
     "abstract_zh": "错误信息普遍存在于教育、政治、健康等各个领域，对社会造成重大危害。然而，目前跨领域错误信息检测的方法依赖于大量精力和资源的微调以及复杂的模型结构。由于LLM的出色表现，许多研究都将其用于错误信息检测。不幸的是，它们专注于域内任务，没有纳入显着的情感和情感特征（我们统称为情感）。在本文中，我们提出了RAEmoLLM，第一个检索增强 (RAG) LLM 框架，使用基于情感信息的上下文学习来解决跨域错误信息检测。RAEmoLLM 包括三个模块。(1) 在...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 38,
+    "cited_by_count": 39,
     "topics": [
       "情感大模型",
       "多模态与大语言模型"
@@ -7170,7 +7235,7 @@
     "abstract_en": "Objective This review aims to deliver a comprehensive analysis of Large Language Models (LLMs) utilization in mental health care, evaluating their effectiveness, identifying challenges, and exploring their potential for future application. Materials and Methods A systematic search was performed across multiple databases including PubMed, Web of Science, Google Scholar, arXiv, medRxiv, and PsyArXiv in November 2023. The review includes all types of original research, regardless of peer-review status, published or disseminated between October 1, 2019, and December 2, 2023. Studies were included without language restrictions if they employed LLMs developed after T5 and directly investigated research questions within mental health care settings. Results Out of an initial 313 articles, 34 were selected based on their relevance to LLMs applications in mental health care and the rigor of their reported outcomes. The review identified various LLMs applications in mental health care, including diagnostics, therapy, and enhancing patient engagement. Key challenges highlighted were related to data availability and reliability, the nuanced handling of mental states, and effective evaluation methods. While LLMs showed promise in improving accuracy and accessibility, significant gaps in clinical applicability and ethical considerations were noted. Conclusion LLMs hold substantial promise for enhancing mental health care. For their full potential to be realized, emphasis must be placed on developing robust datasets, development and evaluation frameworks, ethical guidelines, and interdisciplinary collaborations to address current limitations.",
     "abstract_zh": "目的 本次综述旨在对大型语言模型（LLM）在精神卫生保健中的应用进行全面分析，评估其有效性，识别挑战，并探索其未来应用的潜力。材料和方法于2023年11月在包括PubMed、Web of Science、Google Scholar、arXiv、medRxiv和PsyArXiv在内的多个数据库中进行了系统检索。审查包括2019年10月1日至2023年12月2日期间发表或传播的所有类型的原创研究，无论同行评审状态如何。如果研究采用T5后开发的大语言模型并直接调查研究问题，则研究不受语言限制。在精神卫生保健机构内...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 266,
+    "cited_by_count": 267,
     "topics": [
       "情感智能",
       "医学影像与脑疾病诊断"

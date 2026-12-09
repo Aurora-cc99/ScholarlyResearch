@@ -1,6 +1,6 @@
 # 吴思（Si Wu）论文与开源资源
 
-检索更新截至 2026-12-03，按全历史生涯已核实身份范围收集。
+检索更新截至 2026-12-09，按全历史生涯已核实身份范围收集。
 
 - **身份/单位**：Peking University School of Psychological and Cognitive Sciences; McGovern Institute for Brain Research
 - **英文姓名**：Si Wu · **ORCID**：[0000-0001-9650-6935](https://orcid.org/0000-0001-9650-6935) · **DBLP**：[25/437-1](https://dblp.org/pid/25/437-1.html)
