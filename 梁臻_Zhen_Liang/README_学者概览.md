@@ -1,11 +1,11 @@
 # 梁臻（Zhen Liang (Jane)）论文与开源资源
 
-检索更新截至 2026-12-03，按全历史生涯已核实身份范围收集。
+检索更新截至 2026-12-09，按全历史生涯已核实身份范围收集。
 
 - **身份/单位**：深圳大学医学部生物医学工程学院
 - **英文姓名**：Zhen Liang (Jane) · **ORCID**：[0000-0002-1749-2975](https://orcid.org/0000-0002-1749-2975) · **DBLP**：[96/7972 (mixed-name disambiguation; NOT unique target PID)](https://dblp.org/pid/96/7972 (mixed-name disambiguation; NOT unique target PID).html)
 - **外部身份依据**：[身份源1](https://med.szu.edu.cn/szdw/jszgml/swyxgcxy2/content_9067) · [身份源2](https://sites.google.com/site/janezhenliang/) · [身份源3](https://orcid.org/0000-0002-1749-2975) · [身份源4](https://dblp.org/pid/96/7972 (mixed-name disambiguation; NOT unique target PID).html) · [身份源5](https://openalex.org/A5036446937)
-- **本轮核验书目记录**：**146** 条（其中含中英文摘要 **105** 条）；**开源资源入口**：**40** 条；**已关联资源的论文**：**37** 篇。
+- **本轮核验书目记录**：**146** 条（其中含中英文摘要 **106** 条）；**开源资源入口**：**40** 条；**已关联资源的论文**：**37** 篇。
 
 [论文分类目录](论文分类目录.md) · [按年份查看全部论文](全部论文.md) · [论文CSV](papers.csv) · [BibTeX](papers.bib) · [代码与项目](代码与项目.md) · [数据集与模型](数据集与模型.md) · [资源CSV](resources.csv) · [核验与缺口](核验与缺口.md) · [返回总导航](../README_总导航.md)
 

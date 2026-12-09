@@ -1,5 +1,72 @@
 [
   {
+    "title": "MBAGCN: A Multi-Band Adaptive Graph Convolutional Network for EEG-based cross-subject emotion classification",
+    "title_en": "MBAGCN: A Multi-Band Adaptive Graph Convolutional Network for EEG-based cross-subject emotion classification",
+    "title_zh": "MBAGCN：一种用于基于脑电图的跨被试情感分类的多频自适应图卷积网络",
+    "year": 2027,
+    "venue": "Biomed. Signal Process. Control.",
+    "authors": [
+      "Zhu Liang Yu",
+      "Changchun Li",
+      "Jiangfeng Shi",
+      "Jun Zhang",
+      "Ke Liu",
+      "Tianyou Yu",
+      "Zhenghui Gu"
+    ],
+    "doi": "10.1016/J.BSPC.2026.111525",
+    "dblp_key": "journals/bspc/LiSYLZGY27",
+    "paper_url": "https://doi.org/10.1016/J.BSPC.2026.111525",
+    "pdf_url": "",
+    "source_url": "https://dblp.org/rec/journals/bspc/LiSYLZGY27",
+    "abstract_en": "",
+    "abstract_zh": "",
+    "abstract_source": "",
+    "cited_by_count": 1,
+    "topics": [
+      "脑电情感识别"
+    ],
+    "verification": "DBLP官方SPARQL作者PID核验（29/3856，2026-12-09更新）",
+    "status": "已索引出版/会议记录",
+    "source_kind": "dblp_sparql_verified",
+    "record_id": "zhuliang_yu_a47dde17c105e31c",
+    "global_record_id": "a47dde17c105e31c",
+    "scholar_id": "zhuliang_yu",
+    "scholar_name": "俞祝良",
+    "scholar_ids": [
+      "zhuliang_yu"
+    ],
+    "scholar_names": [
+      "俞祝良"
+    ],
+    "source_record_ids": [
+      "zhuliang_yu_a47dde17c105e31c"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "zhuliang_yu": {
+        "category_id": "eeg_affect_rec",
+        "label": "脑电情感识别与多模态生理计算",
+        "scholar_name": "俞祝良",
+        "secondary_tags": [
+          "脑电情感识别"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "俞祝良：脑电情感识别与多模态生理计算"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_affect_rec",
+    "primary_category": "脑电情感识别与多模态生理计算"
+  },
+  {
     "title": "Beyond Static Representations: Learning Electroencephalogram Spatiotemporal Dynamics for Enhanced Emotion Recognition",
     "title_en": "Beyond Static Representations: Learning Electroencephalogram Spatiotemporal Dynamics for Enhanced Emotion Recognition",
     "title_zh": "超越静态表示：学习脑电图时空动力学以增强情绪识别",
@@ -564,6 +631,72 @@
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "eeg_affect_rec",
     "primary_category": "脑电情感识别与多模态生理计算"
+  },
+  {
+    "title": "Mitigating Hallucinations in Large Vision-Language Models With Fine-Grained Cross-Modal Attention",
+    "title_en": "Mitigating Hallucinations in Large Vision-Language Models With Fine-Grained Cross-Modal Attention",
+    "title_zh": "通过细粒度跨模态注意力缓解大规模视觉-语言模型中的幻觉",
+    "year": 2026,
+    "venue": "IEEE Trans. Multim.",
+    "authors": [
+      "Mingkui Tan",
+      "Zhu Liang Yu",
+      "Kaiyan Chen",
+      "Zhiquan Wen",
+      "Weihao Zhu",
+      "Qi Wu"
+    ],
+    "doi": "10.1109/TMM.2026.3736511",
+    "dblp_key": "journals/tmm/WenCZYTW26",
+    "paper_url": "https://doi.org/10.1109/TMM.2026.3736511",
+    "pdf_url": "",
+    "source_url": "https://dblp.org/rec/journals/tmm/WenCZYTW26",
+    "abstract_en": "Large Vision-Language Models (LVLMs) achieve strong performance on many multimodal tasks but still suffer from object hallucinations, where they confidently describe nonexistent or visually unsupported objects. Recent studies suggest that such errors are closely linked to imbalanced cross-modal attention: during decoding, LVLMs often over-rely on textual priors and fail to attend to query-relevant visual evidence. By revisiting internal attention patterns, we empirically observe that, except for the very early layers, attention heads with higher image-attention scores tend to concentrate on queryrelevant regions. Motivated by this finding, we proposeFinegrained Cross-modal Attention(FCA), a training-free and toolfree decoding framework that mitigates hallucinations by directly manipulating the LVLM's own cross-modal attention. Concretely, FCA locates the layer and heads that place the strongest focus on image tokens, aggregates their cross-modal attention into a joint map, and selects a compact set of query-relevant image tokens via a cumulative-attention criterion. It then injects tokenlevel masks at selected layers and performs attention-guided dual-branch decoding under an adaptive plausibility constraint, selectively amplifying grounded visual evidence while suppressing hallucination-prone predictions. Extensive experiments on hallucination benchmarks (i.e., POPE, CHAIR, and MME) and standard VQA datasets (i.e., VizWiz, MM-Vet, GQA, and MMBench) demonstrate that FCA substantially reduces hallucinations while maintaining or even improving overall VQA performance.",
+    "abstract_zh": "大型视觉-语言模型（LVLMs）在许多多模态任务上取得了强劲的表现，但仍然存在对象幻觉问题，即它们自信地描述不存在或视觉上不支持的对象。最近的研究表明，这类错误与跨模态注意力的不平衡密切相关：在解码过程中，LVLMs 往往过度依赖文本先验，未能关注与查询相关的视觉证据。通过重新审视内部注意力模式，我们经验性地观察到，除了最早的几层之外，具有较高图像注意力分数的注意力头往往集中在与查询相关的区域。基于这一发现，我们提出了细粒度跨模态注意力（FCA），这是一种无需训练和工具的解码框架...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "多模态与大语言模型"
+    ],
+    "verification": "DBLP官方SPARQL作者PID核验（29/3856，2026-12-09更新）",
+    "status": "已索引出版/会议记录",
+    "source_kind": "dblp_sparql_verified",
+    "record_id": "zhuliang_yu_e279821c67c468c9",
+    "global_record_id": "e279821c67c468c9",
+    "scholar_id": "zhuliang_yu",
+    "scholar_name": "俞祝良",
+    "scholar_ids": [
+      "zhuliang_yu"
+    ],
+    "scholar_names": [
+      "俞祝良"
+    ],
+    "source_record_ids": [
+      "zhuliang_yu_e279821c67c468c9"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "zhuliang_yu": {
+        "category_id": "eeg_affect_bench",
+        "label": "生理情感数据库、基准与综述",
+        "scholar_name": "俞祝良",
+        "secondary_tags": [
+          "多模态与大语言模型"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "俞祝良：生理情感数据库、基准与综述"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_affect_bench",
+    "primary_category": "生理情感数据库、基准与综述"
   },
   {
     "title": "A Hybrid Periodic Decomposition-Based Network for MI-EEG Decoding",
@@ -2396,7 +2529,7 @@
     "source_url": "https://dblp.org/rec/journals/corr/abs-2505-12334.html",
     "openalex_id": "https://openalex.org/W4414360502",
     "openalex_author_id": "https://openalex.org/A5036301580",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "abstract_en": "Open-domain dialogue systems aim to generate natural and engaging conversations, providing significant practical value in real applications such as social robotics and personal assistants. The advent of large language models (LLMs) has greatly advanced this field by improving context understanding and conversational fluency. However, existing LLM-based dialogue systems often fall short in proactively understanding the user's chatting preferences and guiding conversations toward user-centered topics. This lack of user-oriented proactivity can lead users to feel unappreciated, reducing their satisfaction and willingness to continue the conversation in human-computer interactions. To address this issue, we propose a User-oriented Proactive Chatbot (UPC) to enhance the user-oriented proactivity. Specifically, we first construct a critic to evaluate this proactivity inspired by the LLM-as-a-judge strategy. Given the scarcity of high-quality training data, we then employ the critic to guide dialogues between the chatbot and user agents, generating a corpus with enhanced user-oriented proactivity. To ensure the diversity of the user backgrounds, we introduce the ISCO-800, a diverse user background dataset for constructing user agents. Moreover, considering the communication difficulty varies among users, we propose an iterative curriculum learning method that trains the chatbot from easy-to-communicate users to more challenging ones, thereby gradually enhancing its performance. Experiments demonstrate that our proposed training method is applicable to different LLMs, improving user-oriented proactivity and attractiveness in open-domain dialogues. Code and appendix are available at github.com/wang678/LLM-UPC.",
     "abstract_zh": "开放域对话系统旨在生成自然且引人入胜的对话，在社交机器人和个人助理等实际应用中提供重要的实用价值。大型语言模型 (LLM) 的出现通过提高上下文理解和对话流畅性极大地推进了这一领域。然而，现有的基于LLM的对话系统往往无法主动了解用户的聊天偏好并引导对话转向以用户为中心的主题。缺乏以用户为导向的主动性可能会导致用户感到不受重视，从而降低他们的满意度和在人机交互中继续对话的意愿。为了解决这个问题，我们提出了一个面向用户的主动Cha...",
     "abstract_source": "openalex_verified",
@@ -2801,7 +2934,7 @@
     "source_url": "https://dblp.org/rec/journals/taffco/XiaoQWHYWYLGY25.html",
     "openalex_id": "https://openalex.org/W4411446487",
     "openalex_author_id": "https://openalex.org/A5100672536",
-    "cited_by_count": 13,
+    "cited_by_count": 14,
     "abstract_en": "Emotion recognition from EEG signals offers significant advantages in affective computing, as EEG more accurately reflects internal emotional states than other modalities, such as facial expressions or peripheral physiological signals. Modeling and capturing subtle affective changes over time is crucial for real-world applications to achieve better human-computer interaction. However, training such models usually requires segment-level emotion labels, which are costly and may not be feasible. Assigning the overall label to all EEG segments within a trial can lead to inaccurate model training and degraded performance, as emotions evolve continuously. This highlights the need for models capable of learning from trial-wise emotion labels while capturing temporal dynamics of emotional responses within each segment because trial-wise post-stimulus labels are more accessible. To this end, we propose EmotionMIL, an end-to-end EEG-based emotion recognition framework that leverages recent advances in deep multiple instance learning (MIL). This framework enables robust emotion recognition from weakly labeled EEG signals and identifies the most prominent emotional responses. EmotionMIL captures the temporal dynamics of emotions using a retentive self-attention mechanism, which adaptively assigns weights to EEG segments based on their relevance in predicting the overall emotion label. A pseudo-bag augmentation strategy is also introduced to enhance the model's generalization ability by generating additional pseudo-bags from the original ones. Evaluated on three benchmark datasets—DEAP, DREAMER, and SEED—EmotionMIL outperforms state-of-the-art non-MIL and MIL models in both subject-dependent and subject-independent tasks, achieving superior accuracy and F1-score. Ablation study further validates the model design, while visualization results demonstrate that EmotionMIL effectively identifies both spatial EEG patterns and temporal emotional dynamics. These findings underscore EmotionMIL's potential for robust, interpretable emotion recognition, paving the way for real-world applications in emotion-aware systems. The code is available athttps://github.com/yuty2009/emotionmil.",
     "abstract_zh": "脑电图信号的情绪识别在情感计算方面具有显着的优势，因为脑电图比其他方式（例如面部表情或外周生理信号）更准确地反映内部情绪状态。随着时间的推移，建模和捕捉微妙的情感变化对于现实世界的应用程序实现更好的人机交互至关重要。然而，训练此类模型通常需要分段级别的情感标签，成本高昂且可能不可行。由于情绪不断变化，将整体标签分配给试验中的所有脑电图片段可能会导致模型训练不准确和性能下降。这凸显了需要能够从试验性情感标签中学习的模型，同时……",
     "abstract_source": "openalex_verified",

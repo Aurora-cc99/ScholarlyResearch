@@ -162,6 +162,17 @@
   abstract = {We introduce Goal-Conditioned Visual Navigation Instruction Generation (GoViG), a new task that aims to generate contextually coherent navigation instructions solely from egocentric visual observations of initial and goal states. Unlike prior work relying on structured inputs, such as semantic annotations or environmental maps, GoViG exclusively leverages raw egocentric visual data, improving adaptability to unseen and unstructured environments. Our method addresses this task by decomposing it into two interconnected subtasks: (1) navigation visualization, predicting intermediate visual states bridging the initial and goal views; and (2) instruction generation, synthesizing coherent instructions grounded in observed and anticipated visuals. Both subtasks are integrated within an autoregressive multimodal LLM trained with tailored objectives to ensure spatial accuracy and linguistic clarity. Furthermore, we introduce two multimodal reasoning strategies, one-pass and interleaved reasoning, to mimic incremental human navigation cognition. To comprehensively evaluate our method, we propose the R2R-Goal dataset, combining diverse synthetic and real-world trajectories. Empirical results demonstrate significant performance improvements over state-of-the-art methods in BLEU-4 and CIDEr scores along with robust cross-domain generalization. Our project is available at https://github.com/F1y1113/GoViG.},
 }
 
+@misc{zhi_qi_cheng_dfaa0c5c77529cc2,
+  title = {HA-VLN 2.0 : An Open Benchmark and Leaderboard for Human-Aware Navigation in Discrete and Continuous Environments with Dynamic Multi-Human Interactions},
+  author = {Zebang Cheng and Fengyi Wu and Yifei Dong and Qi Dai and Minghan Li and Lingdong Kong and Zhi-Qi Cheng and Yuxuan Zhou and Alex Hauptmann and Qi He and Jingdong Sun and Heng Li},
+  year = {2026},
+  doi = {10.1109/IROS61738.2026.11777155},
+  url = {https://doi.org/10.1109/IROS61738.2026.11777155},
+  howpublished = {IROS},
+  annotation = {中文辅助译名：HA-VLN 2.0：一个面向离散和连续环境中具有动态多人体交互的人类感知导航的开放基准和排行榜},
+  abstract = {Vision-and-Language Navigation (VLN) has been studied mainly in either discrete or continuous spaces, with little attention to dynamic, crowded environments. We present HA-VLN 2.0, a unified benchmark introducing explicit social-awareness constraints. Our contributions are: (i) a standardized task and metrics capturing both goal accuracy and personal-space adherence; (ii) HAPS 2.0 dataset and simulators modeling multi-human interactions, outdoor contexts, and finer language–motion alignment; (iii) benchmarks on 16,844 socially grounded instructions, revealing sharp performance drops of leading agents under human dynamics and partial observability; and (iv) real-world robot experiments validating sim-to-real transfer, with an open leaderboard enabling transparent comparison. Results show that explicit social modeling improves navigation robustness and reduces collisions, underscoring necessity of human-centric approaches. By releasing datasets, simulators, baselines, and protocols, HA-VLN 2.0 provides a strong foundation for safe, human-aware navigation research. Project Page: https://uwmilab.github.io/HA-VLN-webpage.},
+}
+
 @misc{zebang_cheng_36289c40f9540d11,
   title = {HUG-VIS: A Multimodal Benchmark for Human-centered Understanding and Generation in Visual Intelligence},
   author = {Minghui Li and Hongbo Xu and Hanling Wang and Yihua Shao and Nicu Sebe and Qi Tian and Dong Wang and Zhou Liu and Yuqing Gao and Zebang Cheng and Long Ma and Fei Ma and Yuyong Tan and Laizhong Cui},
@@ -268,6 +279,7 @@
   url = {https://doi.org/10.1145/3767308.3837709},
   howpublished = {ACM International Conference on Multimedia (ACM MM)},
   annotation = {中文辅助译名：SAGE：以执行为基础的交互式智能体自适应规划},
+  abstract = {Egocentric interactive agents must translate first-person observations and constrained user requests into reliable tool-mediated actions. ReAct acquires branch-specific evidence but may over-rely on local observations; Plan-and-Solve decomposes tasks globally but can linearize mutually exclusive branches. We introduce SAGE, a Status-Aware Grounded Execution framework. SAGE maintains a unified task state, executes currently supported steps grounded in visual and tool evidence, and replans unresolved requirements before branch actions. The tool branch uses compact planner views, step-specific schemas, and Reporter summaries, while the visual branch applies Staggered Pair Grounding to pair hand-indicated targets with less-occluded temporal evidence. Without task-specific training, SAGE achieves 78.13% joint success (25/32) on retail1, outperforming the official Qwen3.5-397B-A17B baseline by 34.38 percentage points. It reaches 81.01% ground-truth tool-call recall, compared with 75.95% for ReAct and 69.62% for Plan-and-Solve.},
 }
 
 @misc{zhi_qi_cheng_15aa030de9ba0559,

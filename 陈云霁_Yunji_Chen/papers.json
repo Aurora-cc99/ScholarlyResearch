@@ -312,7 +312,7 @@
     ],
     "openalex_id": "https://openalex.org/W7166868545",
     "openalex_author_id": "https://openalex.org/A5139802074",
-    "cited_by_count": 4,
+    "cited_by_count": 5,
     "abstract_en": "Large Language Models (LLMs) achieve strong program repair performance but often suffer from over-editing, where excessive modifications overwrite correct code and hinder bug localization. We systematically quantify its impact and introduce precise repair task, which maximizes reuse of correct code while fixing only buggy parts. Building on this insight, we propose PRepair, a framework that mitigates over-editing and improves repair accuracy. PRepair has two components: Self-Breaking, which generates diverse buggy programs via controlled bug injection and min–max sampling, and Self-Repairing, which trains models with Edit-Aware Group Relative Policy Optimization (EA-GRPO) using an edit-aware reward to encourage minimal yet correct edits. Experiments show that PRepair improves repair precision by up to 31.4% under fix 1 @1 , a metric that jointly considers repair correctness and extent, and significantly increases decoding throughput when combined with speculative editing, demonstrating its potential for precise and practical code repair.",
     "abstract_source": "openalex_verified",
     "abstract_zh": "Changxin Ke, Rui Zhang, Jiaming Guo, Yuanbo Wen, Li Ding, Shuo Wang, Xuyuan Zhu, Xiong Peng, Di Huang, Zidong Du, Xing Hu, Qi Guo, Yunji Chen. Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2026 年。"
@@ -1245,7 +1245,7 @@
     ],
     "openalex_id": "https://openalex.org/W7160820266",
     "openalex_author_id": "https://openalex.org/A5135828489",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "abstract_en": "Long-context inference in Large Language Models (LLMs) is bottlenecked by the linear growth of Key-Value (KV) cache memory.Existing KV cache compression paradigms are fundamentally limited by heuristics: heuristic budgeting relies on statistical priors rather than task objectives, causing resource misallocation, while heuristic selection relies on coupled query-key interactions or static inductive biases (e.g., attention sinks).To address this limitation, we introduce LKV (Learned KV Eviction), which formulates KV compression as an end-to-end differentiable optimization problem.LKV integrates LKV-H to learn task-optimized global budgets, and LKV-T to derive intrinsic KV importance without materializing attention matrices.This design bypasses heuristic proxies, strictly aligning compression with task objectives.Extensive evaluations demonstrate that LKV achieves state-of-the-art performance on both LongBench and RULER benchmarks at high compression rates.In particular, on LongBench, LKV achieves near-lossless performance with only 15% KV cache retention, and delivers up to 3.19× decoding throughput gains with negligible (∼0.7%) overhead.Crucially, our analysis identifies learned budgeting as the dominant driver of fidelity, demonstrating that data-driven allocation is essential to overcome the limitations of hand-crafted heuristics. 1",
     "abstract_source": "openalex_verified",
     "abstract_zh": "大型语言模型（LLM）中的长上下文推理受到键值（KV）缓存线性增长的瓶颈。现有的 KV 缓存压缩范式从根本上受到启发式的限制：启发式预算依赖于统计先验而不是任务目标，导致资源错配，而启发式选择依赖于耦合的查询键交互或静态归纳偏差（例如注意力池）。为了解决这个限制，我们引入了 LKV （Learned KV Eviction），它将 KV 压缩表述为端到端可微优化问题。LKV 集成了 LKV-H 来学习任务优化的全局预算，并集成了 LKV-T 来导出内在的 KV 重要性，而无需..."
@@ -1595,7 +1595,8 @@
     "openalex_author_id": "https://openalex.org/A5135828489",
     "abstract_en": "Vision-Language-Action (VLA) models offer a promising paradigm for generalist robotic policies, yet their adaptation is hindered by data inefficiency and poor generalization. We argue that these bottlenecks stem from the prevailing Direct Instruction-to-Control Mapping, which forces models to memorize monolithic trajectories rather than reusable motion patterns, i.e., primitives. We propose PrimitiveVLA, a framework that shifts this paradigm toward a Primitive-Centric Disassemble & Assemble paradigm. Supported by a shared Multimodal Canonical Representation (MCR), PrimitiveVLA unifies two phases: (1) Fine-tuning-phase Disassembly, which uses an automated pipeline to disassemble demonstrations into reusable primitives; and (2) Inference-phase Assembly, which employs a VLM-based planner and an LLM-generated switch module for robust closed-loop execution. By disassembling tasks into reusable primitives, PrimitiveVLA enables VLA models to learn invariant motion patterns instead of task-specific trajectories. Extensive experiments show that our framework improves data efficiency and achieves superior zero-shot generalization across unseen and long-horizon tasks.",
     "abstract_source": "openalex_verified",
-    "abstract_zh": "视觉-语言-动作（VLA）模型为通用机器人策略提供了一个有前途的范例，但它们的适应性受到数据效率低下和泛化能力差的阻碍。我们认为这些瓶颈源于盛行的直接指令到控制映射，它迫使模型记住整体轨迹而不是可重用的运动模式，即基元。我们提出了 PrimitiveVLA，一个将这种范式转变为以原始为中心的拆卸和组装范式的框架。在共享多模态规范表示 (MCR) 的支持下，PrimitiveVLA 统一了两个阶段：(1) 微调阶段反汇编，它使用自动化管道来反汇编演示..."
+    "abstract_zh": "视觉-语言-动作（VLA）模型为通用机器人策略提供了一个有前途的范例，但它们的适应性受到数据效率低下和泛化能力差的阻碍。我们认为这些瓶颈源于盛行的直接指令到控制映射，它迫使模型记住整体轨迹而不是可重用的运动模式，即基元。我们提出了 PrimitiveVLA，一个将这种范式转变为以原始为中心的拆卸和组装范式的框架。在共享多模态规范表示 (MCR) 的支持下，PrimitiveVLA 统一了两个阶段：(1) 微调阶段反汇编，它使用自动化管道来反汇编演示...",
+    "cited_by_count": 1
   },
   {
     "title": "QiMeng-CRUX: Narrowing the Gap Between Natural Language and Verilog via Core Refined Understanding eXpression",

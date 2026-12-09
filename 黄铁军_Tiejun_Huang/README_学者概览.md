@@ -1,11 +1,11 @@
 # 黄铁军（Tiejun Huang）论文与开源资源
 
-检索更新截至 2026-12-03，按全历史生涯已核实身份范围收集。
+检索更新截至 2026-12-09，按全历史生涯已核实身份范围收集。
 
 - **身份/单位**：北京大学；北京智源人工智能研究院（BAAI）
 - **英文姓名**：Tiejun Huang · **ORCID**：[0000-0002-4234-6099](https://orcid.org/0000-0002-4234-6099) · **DBLP**：[h/TiejunHuang](https://dblp.org/pid/h/TiejunHuang.html)
 - **外部身份依据**：[身份源1](https://cfcs.pku.edu.cn/english/people/faculty/tiejunhuang/index.htm) · [身份源2](https://brain-inspired-lab.github.io/members/tiejun-huang) · [身份源3](https://dblp.org/pid/h/TiejunHuang.html) · [身份源4](https://orcid.org/0000-0002-4234-6099) · [身份源5](https://openalex.org/A5129672887) · [身份源6](https://openalex.org/A5111925815)
-- **本轮核验书目记录**：**626** 条（其中含中英文摘要 **500** 条）；**开源资源入口**：**129** 条；**已关联资源的论文**：**104** 篇。
+- **本轮核验书目记录**：**626** 条（其中含中英文摘要 **502** 条）；**开源资源入口**：**130** 条；**已关联资源的论文**：**105** 篇。
 
 [论文分类目录](论文分类目录.md) · [按年份查看全部论文](全部论文.md) · [论文CSV](papers.csv) · [BibTeX](papers.bib) · [代码与项目](代码与项目.md) · [数据集与模型](数据集与模型.md) · [资源CSV](resources.csv) · [核验与缺口](核验与缺口.md) · [返回总导航](../README_总导航.md)
 

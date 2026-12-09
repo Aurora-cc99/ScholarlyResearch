@@ -312,11 +312,11 @@
     "doi": "10.48550/ARXIV.2610.16720",
     "dblp_key": "journals/corr/abs-2610-16720",
     "paper_url": "https://doi.org/10.48550/ARXIV.2610.16720",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2610.16720",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2610-16720",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Existing benchmarks for GUI agents primarily focus on increasing task difficulty by extending task horizons. Besides, enabling agents to explore unfamiliar environments and successfully complete tasks within them is also a critical yet challenging problem. We introduce LatentGUIWorld, a benchmark of six tasks in three matched pairs organized by the evidence needed for control: $I_0$ uses prior knowledge and available observations, $I_1$ requires interaction that directly reveals hidden semantics, and $I_2$ identifies dynamics from action-response relationships. Frontier models struggle especially on $I_2$ tasks. We introduce MOVE, which separates movement from button events and exposes intermediate visual feedback, together with demonstrations of iterative exploration and control. Ablations show that both action granularity and multi-step demonstrations improve performance. After SFT, LatentLearner-9B achieves 50.0% overall success on LatentGUIWorld, comparable to several frontier models. Joint RL further raises egocentric Drag and Ten-Choice success to 92.0% and 75.3%. Behavioral analysis reveals multi-step exploration. In egocentric Drag, RL increases Pearson correlation between error-normalized commands and ideal gain compensation from 0.610 to 0.803. Together, these behaviors show that models learn to explore through interaction and adapt their control to environment dynamics. The same format improves GUI grounding after RL, reaching 67.37% mean accuracy across five benchmarks versus 66.72% for conventional RL.",
+    "abstract_zh": "现有的 GUI 智能体基准测试主要关注通过延长任务范围来增加任务难度。此外，使智能体能够探索不熟悉的环境并在其中成功完成任务也是一个关键但具有挑战性的问题。我们引入了 LatentGUIWorld，这是一个包含六个任务的基准测试，这些任务按所需的控制证据分为三对匹配的任务：$I_0$ 使用先验知识和可用观察，$I_1$ 需要通过交互直接揭示隐藏语义，$I_2$ 从动作-响应关系中识别动态。前沿模型在 $I_2$ 任务上尤其困难。我们引入了 MOVE，它将移动与按钮事件分离，并暴露中间视觉反馈，同时提供示范...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（69/1395，2026-11-27更新）",
@@ -335,9 +335,16 @@
     "source_record_ids": [
       "xipeng_qiu_e642d7e4d23df98a"
     ],
-    "resource_ids": [],
-    "code_urls": [],
-    "data_urls": [],
+    "resource_ids": [
+      "res_gh_b8ce51fb3e00",
+      "res_ds_fdfa3dfbbec5"
+    ],
+    "code_urls": [
+      "https://github.com/ti-mm/LearnFromMove"
+    ],
+    "data_urls": [
+      "https://huggingface.co/datasets/OpenMOSS-Team/LatentGUIWorld"
+    ],
     "model_urls": [],
     "scholar_categories": {
       "xipeng_qiu": {
@@ -352,7 +359,7 @@
     "primary_categories_by_scholar": [
       "邱锡鹏：通用预训练大模型、视听生成与基础方法"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "general_foundation",
     "primary_category": "通用预训练大模型、视听生成与基础方法",
     "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
@@ -1186,11 +1193,11 @@
     "doi": "10.48550/ARXIV.2610.27613",
     "dblp_key": "journals/corr/abs-2610-27613",
     "paper_url": "https://doi.org/10.48550/ARXIV.2610.27613",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2610.27613",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2610-27613",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Can embodied task agents use tactile experience to perform fine manipulation without task-specific model training? We investigate this capability through Tactile-ETA, a system that incorporates tactile experience into an embodied task agent through in-context learning. Successful expert demonstrations show how contact changes during manipulation. We pair each recorded robot movement with its camera views and bilateral tactile observations. We keep tactile observations at the start and end of each movement and add two neighboring time points when the tactile images change markedly in between. The agent combines these demonstrations with current vision, tactile observations, and proprioception to select actions through general-purpose robot tools, without updating model parameters. Across four simulated manipulation tasks, adding tactile observations to the same two expert demonstrations increases average success from 15.75% to 24.00%, with current sensing and execution interfaces held fixed. Further experiments show that performance depends on the sensory content and representation of demonstrations, while comparing agent models on Lift Bottle reveals substantial differences under the same system configuration. On the real-robot tasks, demonstrations with aligned visual and tactile observations increase the task success rate from 0% to 60%. These findings demonstrate the feasibility of using tactile experience in context for fine manipulation and suggest a path toward extending embodied task agents to additional sensory inputs.",
+    "abstract_zh": "具身任务代理是否可以利用触觉经验在不进行任务特定模型训练的情况下执行精细操作？我们通过 Tactile-ETA 系统研究了这种能力，该系统通过情境学习将触觉经验融入具身任务代理。成功的专家示范展示了在操作过程中接触如何变化。我们将每个记录的机器人动作与其相机视图和双侧触觉观测配对。我们在每次动作的开始和结束保留触觉观测，并在触觉图像在中间发生明显变化时添加两个相邻时间点。代理将这些示范与当前的视觉、触觉观测和本体感受结合起来，通过通用机器人任务选取动作...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（69/1395，2026-11-27更新）",
@@ -4110,11 +4117,11 @@
     "doi": "10.48550/ARXIV.2610.32002",
     "dblp_key": "journals/corr/abs-2610-32002",
     "paper_url": "https://doi.org/10.48550/ARXIV.2610.32002",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2610.32002",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2610-32002",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "The rapid growth of microdramas has increased demand for high-quality script production. Long-form microdrama script generation with LLMs requires both diverse plot progression and long-range narrative coherence. Our observations reveal that candidate continuations increasingly concentrate on fewer narrative mechanisms as generation progresses, while conventional retrieval may reinforce trope reuse and overlook historical information essential to future plots. To address these challenges, we propose DraMaze, a multi-agent pipeline that explores diverse causal paths through trope memory-guided evolutionary tree search and mutation. It further constructs a Backward Narrative Dependency Tree to organize, retain, and retrieve historical memories based on future narrative goals. We also introduce MiDramaBench, a bilingual benchmark for evaluating script logic and creative quality across different script lengths, together with causal-pattern metrics for narrative repetition and diversity. Experiments show consistent improvements across three backbone LLMs. For 60-episode scripts of up to 60k words, DraMaze reduces causal-pattern repetition by 32.1% and achieves a Logic score of 82.5, outperforming the best-performing baseline by 8.5 points.",
+    "abstract_zh": "微短剧的快速发展增加了对高质量剧本制作的需求。利用大语言模型生成长篇微短剧剧本既需要情节发展的多样性，也需要长程叙事的连贯性。我们的观察显示，随着生成过程的推进，候选续写内容越来越集中于较少的叙事机制，而传统的检索方法可能强化陈词滥调的重复使用，并忽视对未来剧情至关重要的历史信息。为了解决这些挑战，我们提出了DraMaze，这是一种多智能体流水线，通过基于陈词滥调记忆的进化树搜索和变异探索多样的因果路径。它还构建了一个后向叙事依赖树，以组织、保留和检索历史记忆...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [
       "强化学习与决策优化"
@@ -4947,7 +4954,7 @@
     "abstract_en": "Recent advancements in Multimodal Large Language Models (MLLMs) have demonstrated significant improvement in offline video understanding. However, extending these capabilities to streaming video inputs, remains challenging, as existing models struggle to simultaneously maintain stable understanding performance, real-time responses, and low GPU memory overhead. To address this challenge, we propose HERMES, a novel training-free architecture for real-time and accurate understanding of video streams. Based on a mechanistic attention investigation, we conceptualize KV cache as a hierarchical memory framework that encapsulates video information across multiple granularities. During inference, HERMES reuses a compact KV cache, enabling efficient streaming understanding under resource constraints. Notably, HERMES requires no auxiliary computations upon the arrival of user queries, thereby guaranteeing real-time responses for continuous video stream interactions, which achieves 10$\\times$ faster TTFT compared to prior SOTA. Even when reducing video tokens by up to 68% compared with uniform sampling, HERMES achieves superior or comparable accuracy across all benchmarks, with up to 11.4% gains on streaming datasets.",
     "abstract_zh": "多模态大语言模型 (MLLM) 的最新进展证明了离线视频理解方面的显着改进。然而，将这些功能扩展到流视频输入仍然具有挑战性，因为现有模型很难同时保持稳定的理解性能、实时响应和低 GPU 内存开销。为了应对这一挑战，我们提出了 HERMES，这是一种新颖的免训练架构，用于实时准确地理解视频流。基于机械注意力研究，我们将 KV 缓存概念化为分层内存框架，封装跨多个粒度的视频信息。在推理过程中，HERMES 重用紧凑的 KV 缓存，从而实现高效...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 65,
+    "cited_by_count": 69,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -6796,7 +6803,7 @@
     "abstract_en": "Implicit Chain-of-Thought (CoT) methods offer a token-efficient alternative to explicit CoT reasoning in Large Language Models (LLMs), but a persistent performance gap has limited their adoption. We identify a core latent instability issue when scaling the computational budget of implicit CoT: as the number of reasoning tokens increases, training often becomes unstable and collapses. Our analysis shows that this instability arises from latent representations becoming homogeneous and losing semantic diversity, caused by insufficient step-level supervision in current implicit CoT methods. To address this, we propose SIM-CoT, a plug-and-play training module that introduces step-level supervision to stabilize and enrich the latent reasoning space. SIM-CoT employs an auxiliary decoder during training to align each implicit token with its corresponding explicit reasoning step, ensuring latent states capture distinct and meaningful information. The auxiliary decoder is removed at inference, preserving the efficiency of implicit CoT with no added overhead. It also provides interpretability by projecting each latent token onto an explicit reasoning vocabulary, enabling per-step visualization and diagnosis. SIM-CoT significantly improves both in-domain accuracy and out-of-domain stability of implicit CoT methods, boosting Coconut by +8.2\\% on GPT-2 and CODI by +3.0\\% on LLaMA-3.1 8B. It further surpasses the explicit CoT baseline on GPT-2 by 2.1\\% with 2.3$\\times$ greater token efficiency, while closing the performance gap on larger models like LLaMA-3.1 8B. Code: https://github.com/InternLM/SIM-CoT",
     "abstract_zh": "隐式思维链 (CoT) 方法为大型语言模型 (LLM) 中的显式 CoT 推理提供了一种Token高效的替代方案，但持续的性能差距限制了它们的采用。在扩展隐式 CoT 的计算预算时，我们发现了一个核心的潜在不稳定问题：随着推理标记数量的增加，训练通常会变得不稳定并崩溃。我们的分析表明，这种不稳定性是由于潜在表示变得同质并失去语义多样性而引起的，这是由于当前隐式 CoT 方法中步骤级监督不足造成的。为了解决这个问题，我们提出了 SIM-CoT，这是一种即插即用的训练模块，它引入了步骤级监督来稳定和丰富潜在推理空间...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 111,
+    "cited_by_count": 114,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（69/1395）",
     "status": "已索引出版/会议记录",
@@ -6859,13 +6866,15 @@
     "doi": "10.48550/ARXIV.2610.19716",
     "dblp_key": "journals/corr/abs-2610-19716",
     "paper_url": "https://doi.org/10.48550/ARXIV.2610.19716",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2610.19716",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2610-19716",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Real-world voice separation must recover individual voices from overlapping speech, environmental noise, and music, yet isolated source recordings are rarely available for supervision. We introduce Soloist, a generative model for blind voice separation that autoregressively generates individual voice streams as audio-codec sequences conditioned on the mixture, without requiring a target-speaker query or a predefined voice count. We propose a two-stage training paradigm to learn from synthetic mixtures and adapt to real recordings. The first stage combines supervised separation on synthetic mixtures with isolated source targets and an auxiliary task that predicts speaker timelines from real recordings, learning who speaks when from natural acoustics. The second stage applies reinforcement learning to real recordings, with rewards supplied by a model judge that compares candidate separations based on voice purity and content preservation without isolated source targets. Across diverse scenarios, Soloist recovers clean speech from multi-speaker overlap and noisy recordings, and extracts singing vocals from music accompaniment while maintaining relatively high pitch accuracy and intelligibility. On real-world recordings with unknown voice counts, Soloist also separates voices well. Finally, we integrate Soloist into a full-duplex conversation processing pipeline that assembles separated outputs into continuous speaker tracks, demonstrating its practical utility in real conversations.",
+    "abstract_zh": "现实世界中的语音分离必须从重叠的语音、环境噪音和音乐中恢复出单独的声音，但用于监督的孤立声源录音却很少可用。我们提出了 Soloist，一种用于盲语音分离的生成模型，它以自回归方式生成单独的语音流作为音频编解码序列，并以混合语音为条件，无需目标说话者查询或预定义的语音数量。我们提出了一个两阶段训练范式，用于从合成混音中学习并适应真实录音。第一阶段结合了对合成混音进行有监督分离（并利用孤立源目标）以及一个辅助任务，即从真实录音中预测说话者时间线，从自然音频中学习谁在何时说话……",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "强化学习与决策优化"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（69/1395，2026-11-27更新）",
     "status": "预印本（arXiv/CoRR）",
     "source_kind": "dblp_sparql_verified",
@@ -7269,14 +7278,15 @@
     "doi": "10.48550/ARXIV.2610.18216",
     "dblp_key": "journals/corr/abs-2610-18216",
     "paper_url": "https://doi.org/10.48550/ARXIV.2610.18216",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2610.18216",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2610-18216",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "LLM agents can adapt to task feedback by revising the textual context that guides their behavior, without changing their model parameters. However, turning execution rewards into reusable context updates is challenging: individual trajectories offer limited comparative evidence about what to change, while task-specific fixes may overgeneralize when incorporated into a shared context. We introduce TextualRL, a gradient-free reinforcement learning framework that treats a group of rollouts from the same task under the same context, rather than an isolated trajectory, as the unit of policy critique. Groupwise Policy Critique contrasts successful and failed rollouts within a task; when outcomes are uniform, it draws on cross-task evidence to identify behaviors worth preserving or formulate repair hypotheses. Cross-Group Policy Update reviews the resulting proposals against evidence pooled across groups, including observations that yield no proposed edit, to refine their content and applicability. Reviewed proposals form a bounded textual patch, with adoption of the candidate context determined by held-out validation rewards. Together, these components establish a reward-driven policy optimization loop in which multiple attempts jointly inform reusable context updates. We evaluate TextualRL with five target agents on six benchmarks. Averaged over the six benchmarks, TextualRL improves test accuracy over the base model by 24.4 and 15.3 percentage points for GPT-5.5 and Qwen3.8-27B, respectively.",
+    "abstract_zh": "大型语言模型（LLM）智能体可以通过修改引导其行为的文本上下文来适应任务反馈，而无需更改其模型参数。然而，将执行奖励转化为可重用的上下文更新具有挑战性：单个轨迹提供的关于应修改内容的比较证据有限，而任务特定的修正可能在融入共享上下文时过度泛化。我们引入了TextualRL，这是一种无梯度强化学习框架，它将来自同一任务且在相同上下文下的一组回滚视为策略批评的单位，而不是孤立的轨迹。分组策略批评在任务内对成功和失败的回滚进行对比；当结果一致时，它借助跨任务的证据来指导...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [
-      "强化学习与决策优化"
+      "强化学习与决策优化",
+      "多模态与大语言模型"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（69/1395，2026-11-27更新）",
     "status": "预印本（arXiv/CoRR）",
@@ -7878,13 +7888,15 @@
     "doi": "10.48550/ARXIV.2610.18067",
     "dblp_key": "journals/corr/abs-2610-18067",
     "paper_url": "https://doi.org/10.48550/ARXIV.2610.18067",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2610.18067",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2610-18067",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Scaling interactive environments is important for training long-horizon agents through reinforcement learning. These environments often require further testing and refinement after initial generation, and correcting defects in a task may also require updating its work context and verifier. However, existing construction pipelines offer limited support for such iterative refinement while keeping these components aligned. We introduce WorkRover, a framework for training long-horizon cowork agents through recursive environment evolution. Its harness-driven synthesis enables construction agents to jointly build and validate semantically aligned work contexts, executable tasks, and evidence-grounded verifiers, adapting their actions to workspace state and execution feedback rather than following a fixed construction workflow. To support environment evolution, we introduce Factorial Compatibility Replay (FCR), which uses rollout feedback to evaluate combinations of component revisions through dependency-closed replay and selects the smallest validated repair among tested candidates while preserving task requirements and evaluation constraints. To provide finer-grained training signals, we propose Verifier-to-Turn Credit Assignment (VTCA), which augments trajectory-level GRPO advantages with signals from deterministic workspace-progress checks and assigns a bounded share of positive-progress credit to prerequisite turns using recorded tool-output and artifact dependencies. Using WorkRover, we post-train Qwen3.5-35B-A3B to obtain WorkRover-35B-A3B and evaluate it on several cowork-agent benchmarks. Its reported scores exceed those of Qwen3.5-35B-A3B by 26.27 percentage points on JobBench, 29.32 percentage points on OfficeQA Pro, and 413.25 Elo points on GDPval v2. These results suggest that WorkRover offers a promising foundation for scalable training of long-horizon cowork agents.",
+    "abstract_zh": "扩展交互式环境对于通过强化学习训练长时程智能体非常重要。这些环境在初步生成后通常需要进一步测试和改进，而纠正任务中的缺陷也可能需要更新其工作上下文和验证器。然而，现有的构建流程在保持这些组件一致的同时，对此类迭代改进的支持有限。我们引入了 WorkRover，这是一个通过递归环境演化训练长时程协作智能体的框架。其基于装置的合成方法使构建智能体能够共同构建和验证语义对齐的工作上下文、可执行任务及基于证据的验证器，并根据工作空间调整其操作...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "强化学习与决策优化"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（05/6735-1，2026-11-27更新）",
     "status": "预印本（arXiv/CoRR）",
     "source_kind": "dblp_sparql_verified",
@@ -8234,7 +8246,7 @@
     "abstract_en": "As Artificial General Intelligence (AGI) becomes increasingly integrated into various facets of human life, ensuring the safety and ethical alignment of such systems is paramount. Previous studies primarily focus on single-modality threats, which may not suffice given the integrated and complex nature of cross-modality interactions. We introduce a novel safety alignment challenge called Safe Inputs but Unsafe Output (*SIUO*) to evaluate cross-modality safety alignment. Specifically, it considers cases where single modalities are safe independently but could potentially lead to unsafe or unethical outputs when combined. To empirically investigate this problem, we developed the *SIUO*, a cross-modality benchmark encompassing 9 critical safety domains, such as self-harm, illegal activities, and privacy violations. Our findings reveal substantial safety vulnerabilities in both closed- and open-source LVLMs, such as GPT-4V and LLaVA, underscoring the inadequacy of current models to reliably interpret and respond to complex, real-world scenarios.",
     "abstract_zh": "随着通用人工智能（AGI）越来越多地融入人类生活的各个方面，确保这些系统的安全性和伦理一致性至关重要。以往的研究主要关注单一模态的威胁，但鉴于跨模态交互的集成性和复杂性，这可能不足以应对实际情况。我们提出了一种新的安全一致性挑战，称为“安全输入但不安全输出”（*SIUO*），用于评估跨模态的安全一致性。具体而言，它考虑了单一模态单独来看是安全的，但在组合使用时可能导致不安全或不道德输出的情况。为了对这一问题进行实证研究，我们开发了*SIUO*，这是一个涵盖9个关键安全领域的跨模态基准...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 51,
+    "cited_by_count": 53,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -8386,7 +8398,7 @@
     "abstract_en": "People acquire concepts through rich physical and social experiences and use them to understand and navigate the world. In contrast, large language models (LLMs), trained solely through next-token prediction on text, exhibit strikingly human-like behaviors. Are these models developing concepts akin to those of humans? If so, how are such concepts represented, organized, and related to behavior? Here, we address these questions by investigating the representations formed by LLMs during an in-context concept inference task. We found that LLMs can flexibly derive concepts from linguistic descriptions in relation to contextual cues about other concepts. The derived representations converge toward a shared, context-independent structure, and alignment with this structure reliably predicts model performance across various understanding and reasoning tasks. Moreover, the convergent representations effectively capture human behavioral judgments and closely align with neural activity patterns in the human brain, providing evidence for biological plausibility. Together, these findings establish that structured, human-like conceptual representations can emerge purely from language prediction without real-world grounding, highlighting the role of conceptual structure in understanding intelligent behavior. More broadly, our work suggests that LLMs offer a tangible window into the nature of human concepts and lays the groundwork for advancing alignment between artificial and human intelligence.",
     "abstract_zh": "人们通过丰富的身体和社会经验获取概念，并利用它们来理解和驾驭世界。相比之下，仅通过文本的下一个标记预测来训练的大型语言模型（LLM）表现出惊人的类似人类的行为。这些模型是否正在开发类似于人类的概念？如果是这样，这些概念是如何表示、组织以及与行为相关的？在这里，我们通过调查大语言模型在上下文概念推理任务中形成的表征来解决这些问题。我们发现大语言模型可以灵活地从与其他概念的上下文线索相关的语言描述中推导出概念。派生的表示趋向于共享的、上下文无关的结构，并且...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 35,
+    "cited_by_count": 36,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5088834359）",
     "status": "已索引出版记录",
@@ -8497,7 +8509,7 @@
     "abstract_en": "—The rapid advancement of large models, driven by their exceptional abilities in learning and generalization through large-scale pre-training, has reshaped the landscape of Artificial Intelligence (AI). These models are now foundational to a wide range of applications, including conversational AI, recommendation systems, autonomous driving, content generation, medical diagnostics, and scientific discovery. However, their widespread deployment also exposes them to significant safety risks, raising concerns about robustness, reliability, and ethical implications. This survey provides a systematic review of current safety research on large models, covering Vision Foundation Models (VFMs), Large Language Models (LLMs), Vision-Language Pre-training (VLP) models, Vision-Language Models (VLMs), Diffusion Models (DMs), and large-model-based Agents. Our contributions are summarized as follows: (1) We present a comprehensive taxonomy of safety threats to these models, including adversarial attacks, data poisoning, backdoor attacks, jailbreak and prompt injection attacks, energy-latency attacks, data and model extraction attacks, and emerging agent-specific threats. (2) We review defense strategies proposed for each type of attacks if available and summarize the commonly used datasets and benchmarks for safety research. (3) Building on this, we identify and discuss the open challenges in large model safety, emphasizing the need for comprehensive safety evaluations, scalable and effective defense mechanisms, and sustainable data practices. More importantly, we highlight the necessity of collective efforts from the research community and international collaboration. Our work can serve as a useful reference for researchers and practitioners, fostering the ongoing development of comprehensive defense systems and platforms to safeguard AI models. GitHub: https://github.com/xingjunm/Awesome-Large-Model-Safety. Index Terms—Large Model Safety, AI Safety, Attacks and Defenses",
     "abstract_zh": "——在大规模预训练中卓越的学习和泛化能力的推动下，大型模型的快速发展重塑了人工智能（AI）的格局。这些模型现在是广泛应用的基础，包括对话式人工智能、推荐系统、自动驾驶、内容生成、医疗诊断和科学发现。然而，它们的广泛部署也使它们面临重大的安全风险，引发了人们对稳健性、可靠性和道德影响的担忧。这项调查对当前大型模型的安全性研究进行了系统回顾，涵盖视觉基础模型（VFM）、大型语言模型（LLM）、视觉语言预训练……",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 95,
+    "cited_by_count": 98,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -9242,7 +9254,7 @@
     "abstract_en": "For a long time, humanity has pursued artificial intelligence (AI) equivalent to or surpassing the human level, with AI agents considered a promising vehicle for this pursuit. AI agents are artificial entities that sense their environment, make decisions, and take actions. Many efforts have been made to develop intelligent agents, but they mainly focus on advancement in algorithms or training strategies to enhance specific capabilities or performance on particular tasks. Actually, what the community lacks is a general and powerful model to serve as a starting point for designing AI agents that can adapt to diverse scenarios. Due to the versatile capabilities they demonstrate, large language models (LLMs) are regarded as potential sparks for Artificial General Intelligence (AGI), offering hope for building general AI agents. Many researchers have leveraged LLMs as the foundation to build AI agents and have achieved significant progress. In this paper, we perform a comprehensive survey on LLM-based agents. We start by tracing the concept of agents from its philosophical origins to its development in AI, and explain why LLMs are suitable foundations for agents. Building upon this, we present a general framework for LLM-based agents, comprising three main components: brain, perception, and action, and the framework can be tailored for different applications. Subsequently, we explore the extensive applications of LLM-based agents in three aspects: single-agent scenarios, multi-agent scenarios, and human-agent cooperation. Following this, we delve into agent societies, exploring the behavior and personality of LLM-based agents, the social phenomena that emerge from an agent society, and the insights they offer for human society. Finally, we discuss several key topics and open problems within the field. A repository for the related papers at https://github.com/WooooDyy/LLM-Agent-Paper-List.",
     "abstract_zh": "长期以来，人类一直在追求与人类水平相当或超越人类的人工智能（AI），而AI智能体被认为是实现这一追求的有前景的载体。AI智能体是能够感知环境、做出决策并采取行动的人工实体。虽然已经进行了许多开发智能智能体的努力，但它们主要集中在算法或训练策略的改进上，以增强特定任务的特定能力或性能。实际上，社区所缺乏的是一个通用且强大的模型，作为设计能够适应多样化场景的AI智能体的起点。由于其展示的多功能能力，大型语言模型（LLMs）被视为潜在的火花……",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 3479,
+    "cited_by_count": 3508,
     "topics": [
       "多模态与大语言模型",
       "脑电基础大模型",
@@ -9543,7 +9555,7 @@
     "abstract_en": "Denoising-based generative models, particularly diffusion and flow matching algorithms, have achieved remarkable success. However, aligning their output distributions with complex downstream objectives, such as human preferences, compositional accuracy, or data compressibility, remains challenging. While reinforcement learning (RL) fine-tuning methods, inspired by advances in RL from human feedback (RLHF) for large language models, have been adapted to these generative frameworks, current RL approaches are suboptimal for diffusion models and offer limited flexibility in controlling alignment strength after fine-tuning. In this work, we reinterpret RL fine-tuning for diffusion models through the lens of stochastic differential equations and implicit reward conditioning. We introduce Reinforcement Learning Guidance (RLG), an inference-time method that adapts Classifier-Free Guidance (CFG) by combining the outputs of the base and RL fine-tuned models via a geometric average. Our theoretical analysis shows that RLG's guidance scale is mathematically equivalent to adjusting the KL-regularization coefficient in standard RL objectives, enabling dynamic control over the alignment-quality trade-off without further training. Extensive experiments demonstrate that RLG consistently improves the performance of RL fine-tuned models across various architectures, RL algorithms, and downstream tasks, including human preferences, compositional control, compressibility, and text rendering. Furthermore, RLG supports both interpolation and extrapolation, thereby offering unprecedented flexibility in controlling generative alignment. Our approach provides a practical and theoretically sound solution for enhancing and controlling diffusion model alignment at inference. The source code for RLG is publicly available at the Github: https://github.com/jinluo12345/Reinforcement-learning-guidance.",
     "abstract_zh": "基于去噪的生成模型，特别是扩散和流匹配算法，已经取得了显着的成功。然而，将其输出分布与复杂的下游目标（例如人类偏好、成分准确性或数据可压缩性）保持一致仍然具有挑战性。虽然强化学习 (RL) 微调方法受到大型语言模型的人类反馈 (RLHF) 的 RL 进步的启发，已适应这些生成框架，但当前的 RL 方法对于扩散模型来说不是最佳的，并且在微调后控制对齐强度方面提供的灵活性有限。在这项工作中，我们通过随机微分方程的视角重新解释了扩散模型的 RL 微调，并且......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 14,
+    "cited_by_count": 15,
     "topics": [
       "强化学习与决策优化"
     ],
@@ -9687,7 +9699,7 @@
     "abstract_en": "The hypothesis of Universality in interpretability suggests that different neural networks may converge to implement similar algorithms on similar tasks. In this work, we investigate two mainstream architectures for language modeling, namely Transformers and Mambas, to explore the extent of their mechanistic similarity. We propose to use Sparse Autoencoders (SAEs) to isolate interpretable features from these models and show that most features are similar in these two models. We also validate the correlation between feature similarity and Universality. We then delve into the circuit-level analysis of Mamba models and find that the induction circuits in Mamba are structurally analogous to those in Transformers. We also identify a nuanced difference we call \\emph{Off-by-One motif}: The information of one token is written into the SSM state in its next position. Whilst interaction between tokens in Transformers does not exhibit such trend.",
     "abstract_zh": "可解释性的普遍性假设表明，不同的神经网络可能会收敛以在相似的任务上实现相似的算法。在这项工作中，我们研究了两种主流的语言建模架构，即 Transformers 和 Mambas，以探索它们机制相似的程度。我们建议使用稀疏自动编码器（SAE）从这些模型中分离出可解释的特征，并表明这两个模型中的大多数特征是相似的。我们还验证了特征相似性和普遍性之间的相关性。然后我们深入研究 Mamba 模型的电路级分析，发现 Mamba 中的感应电路在结构上与变形金刚中的感应电路类似。我们还确定了细微差别...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 30,
+    "cited_by_count": 31,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（69/1395）",
     "status": "已索引出版/会议记录",
@@ -9965,7 +9977,7 @@
     "abstract_en": "Recent advances in large vision-language models (LVLMs) have shown promise for embodied task planning, yet they struggle with fundamental challenges like dependency constraints and efficiency.Existing approaches either solely optimize action selection or leverage world models during inference, overlooking the benefits of learning to model the world as a way to enhance planning capabilities.We propose Dual Preference Optimization (D²PO), a new learning framework that jointly optimizes state prediction and action selection through preference learning, enabling LVLMs to understand environment dynamics for better planning.To automatically collect trajectories and stepwise preference data without human annotation, we introduce a tree search mechanism for extensive exploration via trial-and-error.Extensive experiments on VoTa-Bench demonstrate that our D²PO-based method significantly outperforms existing methods and GPT-4o when applied to Qwen2-VL (7B), LLaVA-1.6 (7B), and LLaMA-3.2 (11B), achieving superior task success rates with more efficient execution paths.",
     "abstract_zh": "大型视觉语言模型（LVLM）的最新进展显示了具体任务规划的希望，但它们正在努力应对依赖约束和效率等基本挑战。现有方法要么仅仅优化动作选择，要么在推理过程中利用世界模型，忽视了学习对世界建模作为增强规划能力的方法的好处。我们提出了双重偏好优化（D²PO），这是一种新的学习框架，通过偏好学习联合优化状态预测和动作选择，使 LVLM 能够了解环境动态以更好地进行规划。无需人工注释的轨迹和逐步偏好数据，我们引入了树搜索机制......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 42,
+    "cited_by_count": 43,
     "topics": [
       "多模态与大语言模型",
       "强化学习与决策优化"
@@ -10033,7 +10045,7 @@
     "abstract_en": "Large Vision-Language Models (LVLMs) show promise for embodied planning tasks but struggle with complex scenarios involving unfamiliar environments and multi-step goals. Current approaches rely on environment-agnostic imitation learning that disconnects instructions from environmental contexts, causing models to struggle with context-sensitive instructions and rely on supplementary cues rather than visual reasoning during long-horizon interactions. In this work, we propose World-Aware Planning Narrative Enhancement (WAP), a framework that infuses LVLMs with comprehensive environmental understanding through four cognitive capabilities (visual appearance modeling, spatial reasoning, functional abstraction, and syntactic grounding) while developing and evaluating models using only raw visual observations through curriculum learning. Evaluations on the EB-ALFRED benchmark demonstrate substantial improvements, with Qwen2.5-VL achieving a 60.7 absolute improvement in task success rates, particularly in commonsense reasoning (+60.0) and long-horizon planning (+70.0). Notably, our enhanced open-source models outperform proprietary systems like GPT-4o and Claude-3.5-Sonnet by a large margin.",
     "abstract_zh": "大型视觉语言模型 (LVLM) 在具体规划任务方面表现出了良好的前景，但在处理涉及不熟悉的环境和多步骤目标的复杂场景时却遇到了困难。目前的方法依赖于与环境无关的模仿学习，这种学习将指令与环境上下文断开，导致模型难以处理上下文敏感的指令，并且在长视野交互过程中依赖补充线索而不是视觉推理。在这项工作中，我们提出了世界感知规划叙事增强（WAP），这是一个框架，通过四种认知能力（视觉外观建模、空间推理、功能抽象和句法基础）为 LVLM 注入全面的环境理解，同时开发...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 10,
+    "cited_by_count": 11,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -10729,7 +10741,7 @@
     "title_en": "Ask-to-Clarify: Resolving Instruction Ambiguity through Multi-turn Dialogue",
     "title_zh": "要求澄清：通过多轮对话解决指令歧义",
     "year": 2025,
-    "venue": "CoRR",
+    "venue": "IROS",
     "authors": [
       "Hui Zhang",
       "Zuxuan Wu",
@@ -10753,7 +10765,7 @@
       "多模态与大语言模型"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（69/1395）",
-    "status": "预印本（arXiv/CoRR）",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
     "record_id": "xipeng_qiu_222a30452c6616c7",
     "global_record_id": "222a30452c6616c7",
@@ -11323,7 +11335,7 @@
     "abstract_en": "Zhiheng Xi, Yiwen Ding, Wenxiang Chen, Boyang Hong, Honglin Guo, Junzhe Wang, Xin Guo, Dingwen Yang, Chenyang Liao, Wei He, Songyang Gao, Lu Chen, Rui Zheng, Yicheng Zou, Tao Gui, Qi Zhang, Xipeng Qiu, Xuanjing Huang, Zuxuan Wu, Yu-Gang Jiang. Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2025.",
     "abstract_zh": "奚志恒、丁一文、陈文祥、洪博阳、郭洪林、王俊哲、郭鑫、杨丁文、廖晨阳、何伟、高松阳、陈璐、郑锐、邹一成、桂涛、张琪、邱西鹏、黄玄晶、吴祖玄、蒋玉刚。计算语言学协会第 63 届年会论文集（第一卷：长论文）。 2025 年。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 104,
+    "cited_by_count": 105,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -11405,7 +11417,7 @@
     "abstract_en": "While logical reasoning evaluation of Large Language Models (LLMs) has attracted significant attention, existing benchmarks predominantly rely on multiple-choice formats that are vulnerable to random guessing, leading to overestimated performance and substantial performance fluctuations. To obtain more accurate assessments of models' reasoning capabilities, we propose an automated method for synthesizing open-ended logic puzzles, and use it to develop a bilingual benchmark, AutoLogi. Our approach features program-based verification and controllable difficulty levels, enabling more reliable evaluation that better distinguishes models' reasoning abilities. Extensive evaluation of eight modern LLMs shows that AutoLogi can better reflect true model capabilities, with performance scores spanning from 35% to 73% compared to the narrower range of 21% to 37% on the source multiple-choice dataset. Beyond benchmark creation, this synthesis method can generate high-quality training data by incorporating program verifiers into the rejection sampling process, enabling systematic enhancement of LLMs' reasoning capabilities across diverse datasets.",
     "abstract_zh": "虽然大型语言模型（LLM）的逻辑推理评估引起了极大的关注，但现有的基准测试主要依赖于容易受到随机猜测的多项选择格式，导致性能高估和大幅性能波动。为了更准确地评估模型的推理能力，我们提出了一种合成开放式逻辑难题的自动化方法，并用它开发了双语基准 AutoLogi。我们的方法具有基于程序的验证和可控的难度级别，可以实现更可靠的评估，更好地区分模型的推理能力。对八个现代大语言模型的广泛评估表明，AutoLogi 可以更好地反映真实的情况...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 37,
+    "cited_by_count": 38,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（05/6735-1）",
     "status": "预印本（arXiv/CoRR）",
@@ -12305,7 +12317,7 @@
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 15,
+    "cited_by_count": 16,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -12949,7 +12961,7 @@
     "abstract_en": "Visual-Language-Action (VLA) models report impressive success rates on robotic manipulation benchmarks, yet these results may mask fundamental weaknesses in robustness. We perform a systematic vulnerability analysis by introducing controlled perturbations across seven dimensions: objects layout, camera viewpoints, robot initial states, language instructions, light conditions, background textures and sensor noise. We comprehensively analyzed multiple state-of-the-art models and revealed consistent brittleness beneath apparent competence. Our analysis exposes critical weaknesses: models exhibit extreme sensitivity to perturbation factors, including camera viewpoints and robot initial states, with performance dropping from 95% to below 30% under modest perturbations. Surprisingly, models are largely insensitive to language variations, with further experiments revealing that models tend to ignore language instructions completely. Our findings challenge the assumption that high benchmark scores equate to true competency and highlight the need for evaluation practices that assess reliability under realistic variation.",
     "abstract_zh": "视觉语言动作（VLA）模型在机器人操作基准上报告了令人印象深刻的成功率，但这些结果可能掩盖了鲁棒性方面的根本弱点。我们通过引入七个维度的受控扰动来进行系统的漏洞分析：对象布局、摄像机视角、机器人初始状态、语言指令、光照条件、背景纹理和传感器噪声。我们全面分析了多种最先进的模型，并揭示了表面能力之下始终存在的脆弱性。我们的分析暴露了关键的弱点：模型对扰动因素（包括摄像机视角和机器人初始状态）表现出极度敏感，性能从 95% 下降到 30% 以下，并且...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 539,
+    "cited_by_count": 552,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -13700,7 +13712,7 @@
     "abstract_en": "We present REARANK, a large language model (LLM)-based listwise reasoning reranking agent.REARANK explicitly reasons before reranking, significantly improving both performance and interpretability.Leveraging reinforcement learning and data augmentation, REARANK achieves substantial improvements over baseline models across popular information retrieval benchmarks, notably requiring only 179 annotated samples.Built on top of Qwen2.5-7B,our REARANK-7B demonstrates performance comparable to GPT-4 on both indomain and out-of-domain benchmarks and even surpasses GPT-4 on reasoning-intensive BRIGHT benchmarks.These results underscore the effectiveness of our approach and highlight how reinforcement learning can enhance LLM reasoning capabilities in reranking.",
     "abstract_zh": "我们推出了 RERANK，一种基于大型语言模型 (LLM) 的列表推理重排序智能体。REARANK 在重排序之前明确推理，显着提高了性能和可解释性。利用强化学习和数据增强，REARANK 在流行的信息检索基准测试中比基线模型实现了实质性改进，特别是只需要 179 个带注释的样本。我们的 RERANK-7B 建立在 Qwen2.5-7B 之上，在性能上与 GPT-4 相当。在域内和域外基准测试上，甚至在推理密集型 BRIGHT 基准测试上超过了 GPT-4。这些结果强调了我们方法的有效性，并强调了强化学习如何增强 LLM 推理能力...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 73,
+    "cited_by_count": 74,
     "topics": [
       "多模态与大语言模型",
       "强化学习与决策优化"
@@ -14190,7 +14202,7 @@
     "abstract_en": "While Rotary Position Embedding (RoPE) and its variants are widely adopted for their long-context capabilities, the extension of the 1D RoPE to video, with its complex spatio-temporal structure, remains an open challenge. This work first introduces a comprehensive analysis that identifies four key characteristics essential for the effective adaptation of RoPE to video, which have not been fully considered in prior work. As part of our analysis, we introduce a challenging V-NIAH-D (Visual Needle-In-A-Haystack with Distractors) task, which adds periodic distractors into V-NIAH. The V-NIAH-D task demonstrates that previous RoPE variants, lacking appropriate temporal dimension allocation, are easily misled by distractors. Based on our analysis, we introduce \\textbf{VideoRoPE}, with a \\textit{3D structure} designed to preserve spatio-temporal relationships. VideoRoPE features \\textit{low-frequency temporal allocation} to mitigate periodic oscillations, a \\textit{diagonal layout} to maintain spatial symmetry, and \\textit{adjustable temporal spacing} to decouple temporal and spatial indexing. VideoRoPE consistently surpasses previous RoPE variants, across diverse downstream tasks such as long video retrieval, video understanding, and video hallucination. Our code will be available at \\href{https://github.com/Wiselnn570/VideoRoPE}{https://github.com/Wiselnn570/VideoRoPE}.",
     "abstract_zh": "虽然旋转位置嵌入 (RoPE) 及其变体因其长上下文功能而被广泛采用，但由于其复杂的时空结构，将 1D RoPE 扩展到视频仍然是一个开放的挑战。这项工作首先进行了全面的分析，确定了 RoPE 有效适应视频所必需的四个关键特征，而这些特征在之前的工作中尚未得到充分考虑。作为我们分析的一部分，我们引入了一项具有挑战性的 V-NIAH-D（带有干扰器的视觉大海捞针）任务，该任务将周期性干扰器添加到 V-NIAH 中。 V-NIAH-D 任务表明，之前的 RoPE 变体缺乏适当的时间维度分配，很容易被干扰因素误导。根据我们的分析，...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 95,
+    "cited_by_count": 97,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（69/1395）",
     "status": "已索引出版/会议记录",
@@ -14329,7 +14341,7 @@
     "abstract_en": "General-purposed embodied agents are designed to understand the users' natural instructions or intentions and act precisely to complete universal tasks. Recently, methods based on foundation models especially Vision-Language-Action models (VLAs) have shown a substantial potential to solve language-conditioned manipulation (LCM) tasks well. However, existing benchmarks do not adequately meet the needs of VLAs and relative algorithms. To better define such general-purpose tasks in the context of LLMs and advance the research in VLAs, we present VLABench, an open-source benchmark for evaluating universal LCM task learning. VLABench provides 100 carefully designed categories of tasks, with strong randomization in each category of task and a total of$2000+$objects. VLABench stands out from previous benchmarks in four key aspects: 1) tasks requiring world knowledge and common sense transfer, 2) natural language instructions with implicit human intentions rather than templates, 3) long-horizon tasks demanding multi-step reasoning, and 4) evaluation of both action policies and language model capabilities. The benchmark assesses multiple competencies including understanding of mesh&texture, spatial relationship, semantic instruction, physical laws, knowledge transfer and reasoning, etc. To support the downstream finetuning, we provide high-quality training data collected via an automated framework incorporating heuristic skills and prior information. The experimental results indicate that both the current state-of-the-art pretrained VLAs and the workflow based on VLMs face challenges in our tasks.11Codes and more videos are available at https://vlabench.github.io/22Corresponding to: sdzhang23@m.fudan.edu.cn, xpqiu@fudan.edu.cn.",
     "abstract_zh": "通用的具体智能体旨在理解用户的自然指令或意图，并精确地完成通用任务。最近，基于基础模型，特别是视觉-语言-动作模型（VLA）的方法已经显示出很好地解决语言条件操作（LCM）任务的巨大潜力。然而，现有的基准测试并不能充分满足VLA和相关算法的需求。为了在大语言模型背景下更好地定义此类通用任务并推进 VLA 的研究，我们提出了 VLABench，一个用于评估通用 LCM 任务学习的开源基准。 VLABench提供了100个精心设计的任务类别，每个类别的任务都具有很强的随机性，并且总共...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 336,
+    "cited_by_count": 342,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -15421,7 +15433,7 @@
     "abstract_en": "Large Language Models (LLMs) like GPT and LLaMA are revolutionizing the AI industry with their sophisticated capabilities. Training these models requires vast GPU clusters and significant computing time, posing major challenges in terms of scalability, efficiency, and reliability. This survey explores recent advancements in training systems for LLMs, including innovations in training infrastructure with AI accelerators, networking, storage, and scheduling. Additionally, the survey covers parallelism strategies, as well as optimizations for computation, communication, and memory in distributed LLM training. It also includes approaches of maintaining system reliability over extended training periods. By examining current innovations and future directions, this survey aims to provide valuable insights towards improving LLM training systems and tackling ongoing challenges. Furthermore, traditional digital circuit-based computing systems face significant constraints in meeting the computational demands of LLMs, highlighting the need for innovative solutions such as optical computing and optical networks.",
     "abstract_zh": "GPT 和 LLaMA 等大型语言模型 (LLM) 以其复杂的功能正在彻底改变人工智能行业。训练这些模型需要大量的 GPU 集群和大量的计算时间，这在可扩展性、效率和可靠性方面提出了重大挑战。这项调查探讨了大语言模型培训系统的最新进展，包括人工智能加速器、网络、存储和调度等培训基础设施的创新。此外，该调查还涵盖并行策略，以及分布式大语言模型培训中计算、通信和内存的优化。它还包括在延长培训期间维持系统可靠性的方法。通过检查当前的创新和未来...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 90,
+    "cited_by_count": 92,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -17736,7 +17748,7 @@
     "abstract_en": "Large language models (LLMs) have revolutionized numerous applications, yet their deployment remains challenged by memory constraints on local devices. While scaling laws have enhanced LLM capabilities, the primary bottleneck has shifted from \\textit{capability} to \\textit{availability}, emphasizing the need for efficient memory management. Traditional compression methods, such as quantization, often require predefined compression ratios and separate compression processes for each setting, complicating deployment in variable memory environments. In this paper, we introduce \\textbf{BitStack}, a novel, training-free weight compression approach that enables megabyte-level trade-offs between memory usage and model performance. By leveraging weight decomposition, BitStack can dynamically adjust the model size with minimal transmission between running memory and storage devices. Our approach iteratively decomposes weight matrices while considering the significance of each parameter, resulting in an approximately 1-bit per parameter residual block in each decomposition iteration. These blocks are sorted and stacked in storage as basic transmission units, with different quantities loaded based on current memory availability. Extensive experiments across a wide range of tasks demonstrate that, despite offering fine-grained size control, BitStack consistently matches or surpasses strong quantization baselines, particularly at extreme compression ratios. To the best of our knowledge, this is the first decomposition-based method that effectively bridges the gap to practical compression techniques like quantization. Code is available at https://github.com/xinghaow99/BitStack.",
     "abstract_zh": "大型语言模型 (LLM) 已经彻底改变了许多应用程序，但它们的部署仍然受到本地设备内存限制的挑战。虽然缩放法则增强了 LLM 功能，但主要瓶颈已从 \\textit{capability} 转移到 \\textit{availability}，强调了高效内存管理的需求。传统的压缩方法（例如量化）通常需要预定义的压缩比和每个设置的单独压缩过程，从而使可变内存环境中的部署变得复杂。在本文中，我们介绍了 \\textbf{BitStack}，这是一种新颖的、免训练的权重压缩方法，可以在内存使用和模型性能之间实现兆字节级的权衡。通过利用威...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 16,
+    "cited_by_count": 17,
     "topics": [
       "多模态与大语言模型"
     ],

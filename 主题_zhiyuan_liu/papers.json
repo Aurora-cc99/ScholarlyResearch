@@ -545,11 +545,11 @@
     "doi": "10.48550/ARXIV.2610.26830",
     "dblp_key": "journals/corr/abs-2610-26830",
     "paper_url": "https://doi.org/10.48550/ARXIV.2610.26830",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2610.26830",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2610-26830",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Many modern language models have adopted hybrid architectures that incorporate both linear-time recurrence and softmax attention. Modern recurrence layers provide a highly expressive mixing mechanism while ensuring high throughput by compressing contextual information into a fixed-size state, but underperform softmax attention in contextual information retrieval. In this paper, we reveal a Competing Learning phenomenon where different kinds of mixers compete to learn the same function, and when any layer learns a function, it suppresses the corresponding learning signal for other layers. Layer attribution analysis reveals that under typical data distributions, modern recurrence learns retrieval functions faster than softmax attention, causing attention to fail to learn retrieval in most cases. Stopping weight updates in recurrence in the middle of training helps attention learn retrieval. Based on these results, we propose a staged training procedure for pre-training hybrid architectures on natural language. Empirical results on models up to 1B parameters show that our method results in substantial improvement in language modeling loss, common-sense reasoning, as well as a wide range of retrieval-related tasks across different context lengths.",
+    "abstract_zh": "许多现代语言模型采用了混合架构，结合了线性时间循环和 softmax 注意力机制。现代循环层提供了一种高度表达的混合机制，同时通过将上下文信息压缩到固定大小的状态中来确保高吞吐量，但在上下文信息检索方面，其表现不如 softmax 注意力。在本文中，我们揭示了一种竞争学习现象，不同类型的混合器会竞争学习相同的函数，当任何一层学习某个函数时，它会抑制其他层的相应学习信号。层归因分析显示，在典型的数据分布下，现代循环层比 softmax 注意力更快学习检索函数，从而导致...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（53/3245-1，2026-11-27更新）",
@@ -2130,7 +2130,7 @@
     "abstract_en": "Efficient reproduction of research papers is pivotal to accelerating scientific progress. However, the increasing complexity of proposed methods often renders reproduction a labor-intensive endeavor, necessitating profound domain expertise.To address this, we introduce the paper lineage, which systematically mines implicit knowledge from the cited literature. This algorithm serves as the backbone of our proposed , a multi-agent framework designed to autonomously reproduce experimental code in a complete, end-to-end manner. To ensure code executability, incorporates a sampling-based unit testing strategy for rapid validation. To assess reproduction capabilities, we introduce , a benchmark featuring verified implementations, alongside comprehensive metrics for evaluating both reproduction and execution fidelity. Extensive evaluations on PaperBench and demonstrate that consistently surpasses existing baselines across all metrics. Notably, it yields substantial improvements in reproduction fidelity and final execution performance. The code is available at https://github.com/AI9Stars/AutoReproduce .",
     "abstract_zh": "赵选乐、桑子林、李宇轩、石奇、赵伟伦、王硕、张笃真、韩旭、刘志远、孙茂松。计算语言学协会第 64 届年会论文集（第一卷：长论文）。 2026 年。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 43,
+    "cited_by_count": 45,
     "topics": [
       "强化学习与决策优化"
     ],
@@ -2937,7 +2937,7 @@
     "abstract_en": "Legal relations serve as an important analytical framework for dispute resolution in civil cases. However, legal relations in Chinese civil cases remain underexplored in the field of legal AI, largely due to the absence of comprehensive schemas. In this work, we first introduce a comprehensive schema for legal relations in civil cases, which contains a hierarchical taxonomy and definitions of arguments. Based on this schema, we formulate a legal relation extraction task and present **LexRel**, an expert-annotated benchmark for legal relation extraction in the Chinese civil law domain. We use **LexRel** to evaluate state-of-the-art large language models (LLMs) on legal relation extraction, showing that current LLMs exhibit significant limitations in accurately identifying civil legal relations. Furthermore, we demonstrate that explicitly incorporating information about legal relations leads to promising performance gains on other downstream legal AI tasks.",
     "abstract_zh": "蔡义达、胡冉觉晓、谢慧媛、李晨阳、刘云、叶雨晓、刘正浩、沉卫星、刘志远。计算语言学协会第 64 届年会论文集（第一卷：长论文）。 2026 年。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（53/3245-1）",
     "status": "已索引出版/会议记录",
@@ -4000,11 +4000,11 @@
     "doi": "10.48550/ARXIV.2610.23960",
     "dblp_key": "journals/corr/abs-2610-23960",
     "paper_url": "https://doi.org/10.48550/ARXIV.2610.23960",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2610.23960",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2610-23960",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Code generation has become a core capability of large language models (LLMs), and code data is central to the pre-training process that develops it. As obtaining public code of sufficient quality becomes more difficult, further progress cannot rely on corpus expansion alone. Tiered data management instead applies increasingly targeted processing to smaller data pools, producing data states suited to different training objectives. Following this perspective, we present UltraData-Code as four connected data states spanning repository archival at L0, standardized natural code at L1, algorithmic selection at L2, and task-oriented synthesis at L3. L0 preserves repository data and provenance for reprocessing, while L1 applies scalable filtering, normalization, and near-deduplication for broad pre-training. L2 selects high-quality algorithmically relevant files using language-adaptive relevance signals and quality constraints, yielding approximately 400B tokens of UltraData-Code-L2 across 11 programming languages for focused continual pre-training. L3 converts selected implementations into structured programming exercises, yielding approximately 150B tokens of UltraData-Code-L3 across the same 11 languages for task-oriented mid-training or supervised fine-tuning (SFT). Under controlled 10B-token continual pre-training of a 1B model, L2 improves pass@1 over L1 by 7.80 percentage points (pp) on EvalPlus and 5.13pp on MultiPL-E. Replacing half of the L2 training tokens with L3 yields a further gain of 8.42pp and 8.07pp on the two benchmarks, respectively. Both gains increase when the training budget scales to 100B tokens. We have released our datasets and classifiers to support further research on LLMs.",
+    "abstract_zh": "代码生成已成为大型语言模型（LLM）的核心能力，而代码数据是其开发过程中预训练的核心。随着获得足够质量的公共代码变得越来越困难，进一步的进展不能仅依赖于语料库的扩展。分级数据管理则对较小的数据池应用越来越有针对性的处理，生成适合不同训练目标的数据状态。基于这一视角，我们提出了UltraData-Code，将其视为四个互相关联的数据状态，覆盖从L0的仓库归档、L1的标准化自然代码、L2的算法选择到L3的面向任务的合成。L0保留仓库数据及其来源以供重新处理，而L1应用可扩展的过滤，...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（53/3245-1，2026-11-27更新）",
@@ -4117,7 +4117,7 @@
     "title_en": "UltraX: Refining Pre-Training Data at Scale with Adaptive Programmatic Editing",
     "title_zh": "UltraX：通过自适应编程编辑大规模细化预训练数据",
     "year": 2026,
-    "venue": "CoRR",
+    "venue": "EMNLP",
     "authors": [
       "Qiang Ma",
       "Xu Han",
@@ -4145,7 +4145,7 @@
       "多模态与大语言模型"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（53/3245-1）",
-    "status": "预印本（arXiv/CoRR）",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
     "record_id": "zhiyuan_liu_1cfee1dfe996e350",
     "global_record_id": "1cfee1dfe996e350",
@@ -5484,7 +5484,7 @@
     "abstract_en": "Recent breakthroughs in large language model-driven autonomous agents have revealed that multi-agent collaboration often surpasses each individual through collective reasoning. Inspired by the neural scaling law--increasing neurons enhances performance, this study explores whether the continuous addition of collaborative agents can yield similar benefits. Technically, we utilize directed acyclic graphs to organize agents into a multi-agent collaboration network (MacNet), upon which their interactive reasoning is topologically orchestrated for autonomous task solving. Extensive evaluations reveal that it effectively supports collaboration among over a thousand agents, with irregular topologies outperforming regular ones. We also identify a collaborative scaling law--the overall performance follows a logistic growth pattern as agents scale, with collaborative emergence occurring earlier than traditional neural emergence. We speculate this may be because scaling agents catalyzes their multidimensional considerations during interactive reflection and refinement, thereby producing more comprehensive artifacts. The code is available at https://github.com/OpenBMB/ChatDev/tree/macnet.",
     "abstract_zh": "最近在大型语言模型驱动的自主智能体方面取得的突破表明，多智能体协作往往通过集体推理超越每个个体。受神经缩放定律（增加神经元可提高性能）的启发，本研究探讨了持续添加协作智能体是否可以产生类似的好处。从技术上讲，我们利用有向无环图将智能体组织到多智能体协作网络（MacNet）中，在此基础上对它们的交互式推理进行拓扑编排以实现自主任务解决。广泛的评估表明，它有效地支持了一千多个智能体之间的协作，并且不规则拓扑的性能优于常规拓扑。我们还确定了一个...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 445,
+    "cited_by_count": 451,
     "topics": [
       "多模态与大语言模型",
       "强化学习与决策优化"
@@ -5989,7 +5989,7 @@
     "abstract_en": "Dataset distillation has emerged as a powerful approach for reducing data requirements in deep learning. Among various methods, distribution matching-based approaches stand out for their balance of computational efficiency and strong performance. However, existing distance metrics used in distribution matching often fail to accurately capture distributional differences, leading to unreliable measures of discrepancy. In this paper, we reformulate dataset distillation as a minmax optimization problem and introduce Neural Characteristic Function Discrepancy (NCFD), a comprehensive and theoretically grounded metric for measuring distributional differences. NCFD leverages the Characteristic Function (CF) to encapsulate full distributional information, employing a neural network to optimize the sampling strategy for the CF’s frequency arguments, thereby maximizing the discrepancy to enhance distance estimation. Simultaneously, we minimize the difference between real and synthetic data under this optimized NCFD measure. Our approach, termed Neural Characteristic Function Matching (NCFM), inherently aligns the phase and amplitude of neural features in the complex plane for both real and synthetic data, achieving a balance between realism and diversity in synthetic samples. Experiments demonstrate that our method achieves significant performance gains over state-of-the-art methods on both low- and high-resolution datasets. Notably, we achieve a 22.9% accuracy boost on ImageSquawk. Our method also reduces GPU memory usage by over 300× and achieves 20× faster processing speeds compared to state-of-the-art methods. To the best of our knowledge, this is the first work to achieve lossless compression of CIFAR-100 on a single NVIDIA 2080 Ti GPU using only 2.3 GB of memory. The code for this work is publicly available at: https://github.com/gszfwsb/NCFM.",
     "abstract_zh": "数据集蒸馏已成为减少深度学习中数据需求的强大方法。在各种方法中，基于分布匹配的方法因其计算效率和强大性能的平衡而脱颖而出。然而，分布匹配中使用的现有距离度量通常无法准确捕获分布差异，导致差异度量不可靠。在本文中，我们将数据集蒸馏重新表述为最小最大优化问题，并引入神经特征函数差异（NCFD），这是一种用于测量分布差异的综合且有理论基础的指标。 NCFD 利用特征函数 (CF) 封装完整的分布信息...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 65,
+    "cited_by_count": 66,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5100320723）",
     "status": "已索引出版记录",
@@ -6200,7 +6200,7 @@
     "abstract_en": "Large Language Models (LLMs) excel in traditional natural language processing tasks but struggle with problems that require complex domain-specific calculations or simulations. While equipping LLMs with external tools to build LLM-based agents can enhance their capabilities, existing approaches lack the flexibility to address diverse and ever-evolving user queries in open domains. Currently, there is also no existing dataset that evaluates LLMs on open-domain knowledge that requires tools to solve. To this end, we introduce OpenAct benchmark to evaluate the open-domain task-solving capability, which is built on human expert consultation and repositories in GitHub. It comprises 339 questions spanning 7 diverse domains that need to be solved with domain-specific methods. In our experiments, even state-of-the-art LLMs and LLM-based agents demonstrate unsatisfactory success rates, underscoring the need for a novel approach.Furthermore, we present OpenAgent, a novel LLM-based agent system that can tackle evolving queries in open domains through autonomously integrating specialized tools from GitHub. OpenAgent employs 1) a hierarchical framework where specialized agents handle specific tasks and can assign tasks to inferior agents, 2) a bi-level experience learning mechanism to learn from both humans’ and its own experiences to tackle tool flaws. Experiments demonstrate its superior effectiveness and efficiency, which significantly outperforms baselines. Our data and code are open-source at https://github.com/OpenBMB/OpenAct.",
     "abstract_zh": "吕博涵、丛欣、余河阳、潘阳、程谦、王子和、秦雨佳、叶一宁、路亚西、陈茜、张忠、严玉坤、林彦凯、刘志远、孙茂松。计算语言学协会第 63 届年会论文集（第一卷：长论文）。 2025 年。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 18,
+    "cited_by_count": 19,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -7248,7 +7248,7 @@
     "abstract_en": "This study investigates the structured generation capabilities of large language models (LLMs), focusing on producing valid JSON outputs against a given schema. Despite the widespread use of JSON in integrating language models with programs, there is a lack of comprehensive analysis and benchmarking of these capabilities. We explore various aspects of JSON generation, such as structure understanding, escaping, and natural language description, to determine how to assess and enable LLMs to generate valid responses. Building upon this, we propose SchemaBench features around 40K different JSON schemas to obtain and assess models' abilities in generating valid JSON. We find that the latest LLMs are still struggling to generate a valid JSON string. Moreover, we demonstrate that incorporating reinforcement learning with a Fine-grained Schema Validator can further enhance models' understanding of JSON schema, leading to improved performance. Our models demonstrate significant improvement in both generating JSON outputs and downstream tasks.",
     "abstract_zh": "本研究研究了大型语言模型 (LLM) 的结构化生成功能，重点是针对给定模式生成有效的 JSON 输出。尽管 JSON 在语言模型与程序集成方面得到广泛使用，但缺乏对这些功能的全面分析和基准测试。我们探索 JSON 生成的各个方面，例如结构理解、转义和自然语言描述，以确定如何评估并使大语言模型能够生成有效的响应。在此基础上，我们提出 SchemaBench 具有大约 40K 种不同 JSON 模式的功能，以获取和评估模型生成有效 JSON 的能力。我们发现最新的大语言模型仍然难以生成有效的 JSON 字符串...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 60,
+    "cited_by_count": 62,
     "topics": [
       "强化学习与决策优化"
     ],
@@ -7446,7 +7446,7 @@
     "abstract_en": "Single-cell RNA sequencing (scRNA-seq) offers detailed insights into cellular heterogeneity. Recent advancements leverage single-cell large language models (scLLMs) for effective representation learning. These models focus exclusively on transcriptomic data, neglecting complementary biological knowledge from textual descriptions. To overcome this limitation, we propose scMMGPT, a novel multimodal framework designed for language-enhanced representation learning in single-cell transcriptomics. Unlike existing methods, scMMGPT employs robust cell representation extraction, preserving quantitative gene expression data, and introduces an innovative two-stage pre-training strategy combining discriminative precision with generative flexibility. Extensive experiments demonstrate that scMMGPT significantly outperforms unimodal and multimodal baselines across key downstream tasks, including cell annotation and clustering, and exhibits superior generalization in out-of-distribution scenarios.",
     "abstract_zh": "单细胞 RNA 测序 (scRNA-seq) 提供了对细胞异质性的详细了解。最近的进展利用单细胞大语言模型 (scLLM) 进行有效的表示学习。这些模型仅关注转录组数据，忽略了文本描述中的补充生物学知识。为了克服这一限制，我们提出了 scMMGPT，这是一种新型多模态框架，专为单细胞转录组学中的语言增强表示学习而设计。与现有方法不同，scMMGPT 采用稳健的细胞表示提取，保留定量基因表达数据，并引入创新的两阶段预训练策略，将判别精度与生成灵活性相结合。前任...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 9,
+    "cited_by_count": 10,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -7595,7 +7595,7 @@
     "abstract_en": "Multimodal large language models have revolutionized AI research and industry, paving the way toward the next milestone. However, their large sizes and high computational costs restrict deployment to cloud servers, limiting use in mobile, offline, energy-sensitive, or privacy-critical scenarios. We present MiniCPM-V, efficient models for edge devices that integrate advancements in architecture, training, and data. The 8B model outperforms GPT-4V, Gemini Pro, and Claude 3 across 11 public benchmarks, processes high-resolution images at any aspect ratio, achieves robust optical character recognition, exhibits low hallucination rates, and supports over 30 languages while running efficiently on mobile phones. This progress reflects a broader trend: The sizes for high-performing models are rapidly decreasing alongside growing edge computation capacity, enabling advanced multimodal models to operate locally on consumer hardware. Such developments unlock applications across diverse real-world scenarios, from enhanced mobile AI to privacy-preserving solutions, marking a critical step toward democratizing powerful multimodal intelligence.",
     "abstract_zh": "多模态大语言模型彻底改变了人工智能研究和行业，为下一个里程碑铺平了道路。然而，它们的大尺寸和高计算成本限制了云服务器的部署，限制了在移动、离线、能源敏感或隐私关键场景中的使用。我们推出 MiniCPM-V，这是一种针对边缘设备的高效模型，集成了架构、训练和数据方面的进步。 8B 模型在 11 个公共基准测试中优于 GPT-4V、Gemini Pro 和 Claude 3，可以处理任何长宽比的高分辨率图像，实现强大的光学字符识别，表现出较低的幻觉率，并支持 30 多种语言，同时在手机上高效运行。这一进展反映了更广泛的趋势...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 107,
+    "cited_by_count": 110,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -7729,7 +7729,7 @@
     "abstract_en": "Standardized, one-size-fits-all educational content often fails to connect with students' individual backgrounds and interests, leading to disengagement and a perceived lack of relevance. To address this challenge, we introduce PAGE, a novel framework that leverages large language models (LLMs) to automatically personalize educational materials by adapting them to each student's unique context, such as their major and personal interests. To validate our approach, we deployed PAGE in a semester-long intelligent tutoring system and conducted a user study to evaluate its impact in an authentic educational setting. Our findings show that students who received personalized content demonstrated significantly improved learning outcomes and reported higher levels of engagement, perceived relevance, and trust compared to those who used standardized materials. This work demonstrates the practical value of LLM-powered personalization and offers key design implications for creating more effective, engaging, and trustworthy educational experiences.",
     "abstract_zh": "标准化、一刀切的教育内容往往无法与学生的个人背景和兴趣联系起来，导致学生脱离并被认为缺乏相关性。为了应对这一挑战，我们引入了 PAGE，这是一种新颖的框架，它利用大型语言模型 (LLM)，通过适应每个学生的独特背景（例如他们的专业和个人兴趣）来自动个性化教育材料。为了验证我们的方法，我们在一个为期一个学期的智能辅导系统中部署了 PAGE，并进行了一项用户研究，以评估其在真实教育环境中的影响。我们的研究结果表明，收到个性化内容的学生表现出显着改善的学习成果，并报告...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 14,
+    "cited_by_count": 15,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -8310,7 +8310,7 @@
     "abstract_en": "Zhong Zhang, Yaxi Lu, Yikun Fu, Yupeng Huo, Shenzhi Yang, Yesai Wu, Han Si, Xin Cong, Haotian Chen, Yankai Lin, Xie Xie, Wei Zhou, Wang Xu, Zhou Su, Zhongwu Zhai, Xiaoming Liu, Meiyudong, Jianming Xu, Hongyan Tian, Chongyi Wang, Chi Chen, Yuan Yao, Zhiyuan Liu, Maosong Sun. Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing: System Demonstrations. 2025.",
     "abstract_zh": "张忠、路雅熙、付一坤、霍宇鹏、杨慎之、吴业赛、斯韩、丛欣、陈浩天、林彦凯、谢谢、周伟、王旭、苏周、翟忠武、刘晓明、梅玉栋、徐建明、田红艳、王崇义、陈驰、姚远、刘志远、孙茂松。 2025 年自然语言处理经验方法会议论文集：系统演示。 2025 年。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 91,
+    "cited_by_count": 93,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（53/3245-1）",
     "status": "已索引出版/会议记录",
@@ -8376,7 +8376,7 @@
     "abstract_en": "Existing LLM-based agents have achieved strong performance on held-in tasks, but their generalizability to unseen tasks remains poor. Hence, some recent work focus on fine-tuning the policy model with more diverse tasks to improve the generalizability. In this work, we find that finetuning a reward model to guide the policy model is more robust than directly finetuning the policy model.Based on this finding, we propose AgentRM, a 8B generalizable reward model, to guide the policy model for effective test-time search.We comprehensively investigate three approaches to construct the reward model, including explicit reward modeling, implicit reward modeling and LLM-as-a-judge.We then use AgentRM to guide the answer generation with Best-of-N sampling and beam search.We show that AgentRM is robust to paraphrasings of task instructions and can generalize to unseen tasks that require novel optimal behavior.Through extensive evaluation across nine tasks spanning four categories, AgentRM enhances the non-finetuned 8B policy model by 8.8 points on average, surpassing the top general agent by 4.0.Moreover, it demonstrates weak-to-strong generalization, yielding greater improvement on more powerful policy models.As for the specializability, AgentRM can also boost a finetuned policy model and outperform the top specialized agent by 11.4 on three held-in tasks.Further analysis verifies its effectiveness in test-time scaling.We release the code and data at https://github.com/thunlp/AgentRM.",
     "abstract_zh": "现有的基于 LLM 的智能体在保留任务上取得了很强的性能，但它们对未见任务的通用性仍然很差。因此，最近的一些工作侧重于通过更多样化的任务来微调政策模型，以提高普遍性。在这项工作中，我们发现微调奖励模型来指导策略模型比直接微调策略模型更稳健。基于这一发现，我们提出了 AgentRM，一种可推广的奖励模型，来指导有效测试时搜索的策略模型。我们全面研究了三种构建奖励模 型的方法，包括显式奖励模型、隐式奖励模型和大语言模型作为法官。然后，我们使用 AgentRM 通过 Best-of-N sam 指导答案生成...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 25,
+    "cited_by_count": 26,
     "topics": [
       "多模态与大语言模型",
       "强化学习与决策优化"
@@ -10705,7 +10705,7 @@
     "abstract_en": "Parameter-Efficient Fine-Tuning (PEFT) methods such as LoRA have significantly improved the adaptation of LLMs to downstream tasks in a resource-efficient manner.However, in multi-task scenarios, challenges such as training imbalance and the seesaw effect frequently emerge.Mixture-of-LoRA (MoLoRA), which combines LoRA with sparse Mixture-of-Experts, mitigates some of these issues by promoting task-specific learning among experts.Despite this, MoLoRA remains inefficient in terms of training speed, parameter utilization, and overall multi-task performance.In this paper, we propose Mixture of Asymmetric Low-Rank Adaptaion (MALoRA), a flexible fine-tuning framework that leverages asymmetric optimization among LoRA experts.MALoRA reduces the number of trainable parameters by 30% to 48%, increases training speed by 1.2x, and matches the computational efficiency of single-task LoRA models.Additionally, MALoRA addresses overfitting issues commonly seen in high-rank configurations, enhancing performance stability.Extensive experiments across diverse multi-task learning scenarios demonstrate that MALoRA consistently outperforms all baseline methods in both inter-domain and intra-domain tasks.",
     "abstract_zh": "LoRA 等参数高效微调（PEFT）方法以资源高效的方式显着提高了 LLM 对下游任务的适应能力。然而，在多任务场景中，经常出现训练不平衡和跷跷板效应等挑战。Mixture-of-LoRA（MoLoRA）将 LoRA 与稀疏的专家混合（Sparse Mixture-of-Experts）相结合，通过促进专家之间的特定任务学习来缓解其中的一些问题。尽管如此，MoLoRA 在在训练速度、参数利用率和整体多任务性能方面。在本文中，我们提出了非对称低阶自适应混合（MALoRA），这是一种灵活的微调框架，利用 LoRA 专家之间的非对称优化。MALoRA 减少了...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 28,
+    "cited_by_count": 29,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（53/3245-1）",
     "status": "已索引出版/会议记录",
@@ -11111,7 +11111,7 @@
     "abstract_en": "Large Language Model (LLM) based multiagent systems (MAS) show remarkable potential in collaborative problem-solving, yet they still face critical challenges: low communication efficiency, poor scalability, and a lack of effective parameter-updating optimization methods.We present OPTIMA, a novel framework that addresses these issues by significantly enhancing both communication efficiency and task effectiveness in LLM-based MAS through training.OPTIMA employs an iterative generate, rank, select, and train paradigm with a reward function balancing task performance, token efficiency, and communication readability.We explore various algorithms, including Supervised Fine-Tuning, Direct Preference Optimization, and their hybrid approaches, providing insights into their effectiveness-efficiency trade-offs.We integrate Monte Carlo Tree Search-inspired techniques for DPO data generation, treating conversation turns as tree nodes to explore diverse interaction paths.Evaluated on common multi-agent tasks, including information-asymmetric question answering and complex reasoning, OPTIMA shows consistent and substantial improvements over single-agent baselines and vanilla MAS based on Llama 3 8B / 3.2 3B, achieving up to 2.8x performance gain with less than 10% tokens on tasks requiring heavy information exchange.Moreover, OPTIMA's efficiency gains enable more effective compute utilization during inference, leading to improved inferencetime scaling laws.By addressing fundamental challenges in LLM-based MAS, OPTIMA shows the potential towards scalable, efficient, and effective MAS.Our code is available at https://github.com/thunlp/Optima.",
     "abstract_zh": "基于大语言模型 (LLM) 的多智能体系统 (MAS) 在协作解决问题方面显示出巨大的潜力，但它们仍然面临严峻的挑战：通信效率低、可扩展性差以及缺乏有效的参数更新优化方法。我们提出了 OPTIMA，这是一种新颖的框架，通过训练显着提高基于 LLM 的 MAS 中的通信效率和任务有效性来解决这些问题。OPTIMA 采用迭代生成、排名、选择和训练范式，并具有平衡任务性能、令牌效率和通信的奖励函数可读性。我们探索各种算法，包括监督微调、直接偏好优化及其混合方法，提供...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 120,
+    "cited_by_count": 122,
     "topics": [
       "多模态与大语言模型",
       "强化学习与决策优化"
@@ -12432,7 +12432,7 @@
     "abstract_en": "Retrieval-augmented generation (RAG) is an effective technique that enables large language models (LLMs) to utilize external knowledge sources for generation. However, current RAG systems are solely based on text, rendering it impossible to utilize vision information like layout and images that play crucial roles in real-world multi-modality documents. In this paper, we introduce VisRAG, which tackles this issue by establishing a vision-language model (VLM)-based RAG pipeline. In this pipeline, instead of first parsing the document to obtain text, the document is directly embedded using a VLM as an image and then retrieved to enhance the generation of a VLM. Compared to traditional text-based RAG, VisRAG maximizes the retention and utilization of the data information in the original documents, eliminating the information loss introduced during the parsing process. We collect both open-source and synthetic data to train the retriever in VisRAG and explore a variety of generation methods. Experiments demonstrate that VisRAG outperforms traditional RAG in both the retrieval and generation stages, achieving a 20--40% end-to-end performance gain over traditional text-based RAG pipeline. Further analysis reveals that VisRAG is efficient in utilizing training data and demonstrates strong generalization capability, positioning it as a promising solution for RAG on multi-modality documents. Our code and data are available at https://github.com/openbmb/visrag.",
     "abstract_zh": "检索增强生成（RAG）是一种有效的技术，使大型语言模型（LLM）能够利用外部知识源进行生成。然而，当前的 RAG 系统仅基于文本，无法利用在现实世界多模态文档中发挥关键作用的布局和图像等视觉信息。在本文中，我们介绍了 VisRAG，它通过建立基于视觉语言模型 (VLM) 的 RAG 管道来解决这个问题。在此管道中，不是首先解析文档以获得文本，而是使用VLM直接将文档作为图像嵌入，然后检索以增强VLM的生成。与传统的基于文本的 RAG 相比，VisRAG 最大限度地保留和利用...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 413,
+    "cited_by_count": 419,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -12508,7 +12508,7 @@
     "abstract_en": "Generative models for speech synthesis face a fundamental trade-off: discrete tokens ensure stability but sacrifice expressivity, while continuous signals retain acoustic richness but suffer from error accumulation due to task entanglement. This challenge has driven the field towards multi-stage pipelines that rely on pre-trained speech tokenizers, but these create a semantic-acoustic divide, limiting holistic and expressive speech generation. We resolve these dilemma through hierarchical semantic-acoustic modeling with semi-discrete residual representations and present a novel tokenizer-free TTS model VoxCPM. Our framework introduces a differentiable quantization bottleneck that induces natural specialization: a Text-Semantic Language Model (TSLM) generates semantic-prosodic plans, while a Residual Acoustic Model (RALM) recovers fine-grained acoustic details. This hierarchical semantic-acoustic representation guides a local diffusion-based decoder to generate high-fidelity speech latents. Critically, the entire architecture is trained end-to-end under a simple diffusion objective, eliminating dependency on external speech tokenizers. Trained on a massive 1.8 million hours of bilingual corpus, our VoxCPM-0.5B model achieves state-of-the-art zero-shot TTS performance among open-source systems, demonstrating that our approach delivers expressive and stable synthesis. Besides, VoxCPM shows the capability to comprehend text to infer and generate appropriate prosody and style, delivering speech with context-aware expressiveness and natural flow. To facilitate community-driven research and development, VoxCPM is publicly accessible under Apache 2.0.",
     "abstract_zh": "语音合成的生成模型面临一个基本的权衡：离散标记确保稳定性但牺牲表达性，而连续信号保留声学丰富性但由于任务纠缠而遭受错误累积。这一挑战推动该领域转向依赖预先训练的语音标记器的多级管道，但这会造成语义声学鸿沟，限制整体和富有表现力的语音生成。我们通过具有半离散残差表示的分层语义声学建模解决了这些困境，并提出了一种新颖的无标记器的 TTS 模型 VoxCPM。我们的框架引入了一个可微分的量化瓶颈，它会导致自然的专业化：文本语义语言模式......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 86,
+    "cited_by_count": 89,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（53/3245-1）",
     "status": "已索引出版/会议记录",
@@ -13220,7 +13220,7 @@
     "abstract_en": "Large language models (LLMs) have emerged as a milestone in artificial intelligence. The scaling law indicates that the performance of LLMs can continually improve as the model size increases, which poses challenges for training and deployment. Despite numerous efforts to improve LLM efficiency, there is no general consensus on development trends and evaluation metrics for efficiency of LLMs with different scales. To address this tension between model performance and efficiency, we introduce the concept of capability density as a metric to evaluate the quality of the LLMs and describe the trend of LLMs in terms of both effectiveness and efficiency. Intuitively, capability density can be understood as the capability contained within each unit of model parameters. Capability density provides a unified framework for assessing both model performance and efficiency. Here we show an empirical observation, called the ‘densing law’, that the capability density of LLMs grows exponentially over time. More specifically, using widely used benchmarks for evaluation, the maximum capability density of open-source LLMs doubles approximately every 3.5 months. This reveals that both parameter requirements and inference costs of LLMs for achieving equivalent performance decrease exponentially, offering insights for efficient LLM development strategies.",
     "abstract_zh": "大型语言模型（LLM）已成为人工智能的里程碑。缩放定律表明，LLM 的性能可以随着模型大小的增加而不断提高，这给训练和部署带来了挑战。尽管为提高LLM效率做出了许多努力，但对于不同规模的LLM效率的发展趋势和评估指标尚未达成普遍共识。为了解决模型性能和效率之间的这种紧张关系，我们引入了能力密度的概念，作为评估大语言模型质量的指标，并描述大语言模型在有效性和效率方面的趋势。直观上，能力密度可以理解为每个单元所包含的能力...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 131,
+    "cited_by_count": 132,
     "topics": [
       "多模态与大语言模型"
     ],
