@@ -79,7 +79,8 @@
     "global_record_id": "97fa0083f3ecbdf1",
     "primary_categories_by_scholar": [
       "傅昌锃：情感脑电与多模态生理信号"
-    ]
+    ],
+    "dblp_key": "journals/bspc/ZhaoCWFDYS27"
   },
   {
     "title": "BioDiff: Spectrally consistent diffusion modeling for high-fidelity physiological signal generation",
@@ -161,7 +162,8 @@
     "global_record_id": "419a20fec267e609",
     "primary_categories_by_scholar": [
       "傅昌锃：情感脑电与多模态生理信号"
-    ]
+    ],
+    "dblp_key": "journals/eswa/DaiDZFYSZ27"
   },
   {
     "title": "522 - Personality-guided Public-Private Domain Disentangled Hypergraph-Former Network for Multimodal Depression Detection",
@@ -553,9 +555,9 @@
     "paper_url": "https://doi.org/10.1109/icme66108.2026.11791998",
     "pdf_url": "",
     "source_url": "https://openalex.org/W7241998535",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Multimodal Emotion Recognition in Conversation (MERC) requires effective modeling of speaker-specific characteristics to improve generalization. Existing methods typically rely on discrete demographic attributes (e.g., gender, age, personality) integrated through multi-task learning or auxiliary information injection, which fail to construct nuanced individual representations. While recent multimodal large language models (MLLMs) show potential inference ability for individual-aware emotion recognition, they are computationally prohibitive and data-hungry. To these ends, we propose LILG-MER, a framework that efficiently leverages LLM capabilities for individual modeling while maintaining computational tractability. GPT-4V generates behavioral profiles for the target speaker as compact individual-specific priors. A Local-Global Graph Network integrates these profiles with conversational context and cross-modal dependencies. To be robust toward inferior quality in LLM-generated descriptions, we introduce a hierarchical decision fusion strategy that enforces label-oriented feature alignment across modalities. Experiments on IEMOCAP, MELD, and EmoryNLP confirm LILG-MER outperforms baselines, capturing individual differences without overhead of full MLLM retraining.",
+    "abstract_zh": "对话中的多模态情感识别（MERC）需要对说话者特定特征进行有效建模，以提高泛化能力。现有方法通常依赖离散的人口统计属性（例如性别、年龄、人格），通过多任务学习或辅助信息注入来整合这些属性，但这无法构建细致的个体表示。尽管最近的多模态大语言模型（MLLMs）在个体感知情感识别方面显示出潜在的推理能力，但它们计算成本高且数据需求大。为此，我们提出了 LILG-MER 框架，该框架能够在保持计算可行性的同时高效利用大型语言模型的能力进行个体建模。GPT-4V 生成行为...",
+    "abstract_source": "openalex_verified",
     "cited_by_count": 0,
     "topics": [
       "情感大模型",
@@ -580,7 +582,10 @@
     ],
     "resource_ids": [],
     "code_urls": [],
-    "data_urls": [],
+    "data_urls": [
+      "https://sail.usc.edu/iemocap/",
+      "https://affective-meld.github.io/"
+    ],
     "model_urls": [],
     "scholar_categories": {
       "panorama_dddac779a55d": {
@@ -1279,7 +1284,7 @@
     "source_url": "https://dblp.org/rec/conf/aaai/FuZZJZL26.html",
     "openalex_id": "https://openalex.org/W7138221982",
     "openalex_author_id": "https://openalex.org/A5085633547",
-    "cited_by_count": 3,
+    "cited_by_count": 4,
     "abstract_en": "Depression represents a global mental health challenge requiring efficient and reliable automated detection methods. Current Transformer- or Graph Neural Networks (GNNs)-based multimodal depression detection methods face significant challenges in modeling individual differences and cross-modal temporal dependencies across diverse behavioral contexts. Therefore, we propose P$^3$HF (Personality-guided Public-Private Domain Disentangled Hypergraph-Former Network) with three key innovations: (1) personality-guided representation learning using LLMs to transform discrete individual features into contextual descriptions for personalized encoding; (2) Hypergraph-Former architecture modeling high-order cross-modal temporal relationships; (3) event-level domain disentanglement with contrastive learning for improved generalization across behavioral contexts. Experiments on MPDD-Young dataset show P$^3$HF achieves around 10\\% improvement on accuracy and weighted F1 for binary and ternary depression classification task over existing methods. Extensive ablation studies validate the independent contribution of each architectural component, confirming that personality-guided representation learning and high-order hypergraph reasoning are both essential for generating robust, individual-aware depression-related representations. The code is released at https://github.com/hacilab/P3HF.",
     "abstract_zh": "抑郁症代表了全球心理健康挑战，需要高效可靠的自动检测方法。当前基于 Transformer 或图神经网络 (GNN) 的多模态抑郁症检测方法在建模不同行为背景下的个体差异和跨模态时间依赖性方面面临着重大挑战。因此，我们提出P$^3$HF（个性引导的公私域解缠超图形成网络），具有三个关键创新：（1）个性引导的表示学习，使用LLM将离散的个体特征转换为上下文描述以进行个性化编码； (2) Hypergraph-Former 架构建模高阶跨模态时间关系； (3) 事件-...",
     "abstract_source": "openalex_verified",
@@ -1790,7 +1795,7 @@
     "source_url": "https://openalex.org/W7225295032",
     "openalex_id": "https://openalex.org/W7225295032",
     "openalex_author_id": "https://openalex.org/A5077713342",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "abstract_en": "Despite growing interest in automated depression detection, existing benchmarks largely rely on conversational modalities, overlooking gait-based psychomotor cues and individual heterogeneity. The MPDD-AVG 2026 Challenge addresses these limitations by combining audio-visual interviews, wearable IMU-based gait sequences, personality and demographic annotations across Young and Elderly cohorts, each comprising 110 participants. We present the official baseline which independently encodes audio, visual, and gait sequences and fuses them with participant-level contextual representations. The benchmark includes three settings, i.e., Audio-Visual with Personality (A-V+P), Audio-Visual-Gait with Personality (A-V-G+P), and Gait with Personality (G+P), for binary/ternary classification, and PHQ-9 regression under a shared evaluation protocol. Results show that gait provides complementary information in several binary-classification settings and that modality effectiveness varies across age groups.",
     "abstract_zh": "尽管人们对自动抑郁症检测越来越感兴趣，但现有的基准在很大程度上依赖于对话方式，忽视了基于步态的精神运动线索和个体异质性。 MPDD-AVG 2026 挑战赛通过结合视听采访、基于可穿戴 IMU 的步态序列、年轻人和老年人群体的个性和人口统计注释来解决这些限制，每个群体由 110 名参与者组成。我们提出了官方基线，该基线独立编码音频、视觉和步态序列，并将它们与参与者级别的上下文表示融合。该基准包括三种设置，即视听个性化（A-V+P）、视听步态个性化（A-V-G+P）和步态个性化（G+...",
     "abstract_source": "openalex_verified",
