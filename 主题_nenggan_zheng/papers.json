@@ -22,7 +22,7 @@
     "abstract_en": "Self-evolving agents convert interaction feedback into persistent artifacts, such as memories or skills, which in turn guide subsequent decisions. As these artifacts are iteratively updated throughout an experience stream, the capabilities they support may evolve. Consequently, endpoint performance alone offers an incomplete view of self-evolution. Process-level evaluation is therefore essential to identify when a target capability emerges and whether later updates strengthen, preserve, or weaken it. Motivated by this, we propose \\textsc{EvoPathBench}, a benchmark that tracks individual capabilities during artifact-level self-evolution. EvoPathBench fixes the base model, tools, freezes evolving artifacts at successive checkpoints, and evaluates the target capability on held-out episodes. This benchmark evaluates agent self-evolution using public trading data and calibrated trajectories. It tests three capabilities: generalization to unseen tasks, retention after unrelated learning, and rule adaptation to new evidence. Experimental results show that gains on similar unseen tasks often weaken under distribution shift, retention losses are concentrated in a minority of evolution paths, and no method achieves reliable rule adaptation. Moreover, while self-evolution enables agents to generate candidate artifacts with substantial held-out gains, the selected updates consistently fall short of realizing this potential. Together, these findings establish capability-level process evaluation as a foundation for analyzing self-evolution, identifying candidate evaluation and selection as key targets for improvement.",
     "abstract_zh": "自我进化代理将交互反馈转化为持久的工件，例如记忆或技能，从而指导后续决策。随着这些工件在整个体验流中迭代更新，它们支持的功能可能会不断发展。因此，端点性能本身无法提供自我进化的完整视图。因此，过程级评估对于确定目标能力何时出现以及后续更新是否加强、保留或削弱它至关重要。受此启发，我们提出了 \\textsc{EvoPathBench}，这是一个在工件级自我进化过程中跟踪个体能力的基准。 EvoPathBench 修复了基本模型、工具，在连续检查点冻结不断演变的工件，并评估...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 12,
+    "cited_by_count": 13,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（16/5702）",
     "status": "预印本（arXiv/CoRR）",
@@ -770,6 +770,70 @@
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_ml_biomed",
     "primary_category": "通用模式识别、临床脑科学与跨领域应用"
+  },
+  {
+    "title": "HiM-RL: Hierarchical Model-Based Offline Reinforcement Learning for Efficient Soft Locomotion Control",
+    "title_en": "HiM-RL: Hierarchical Model-Based Offline Reinforcement Learning for Efficient Soft Locomotion Control",
+    "title_zh": "HiM-RL：用于高效柔性运动控制的分层基于模型的离线强化学习",
+    "year": 2026,
+    "venue": "IEEE Transactions on Automation Science and Engineering",
+    "authors": [
+      "Hongqiang Lin",
+      "Weihao Tang",
+      "Pengfei Wang",
+      "Nenggan Zheng"
+    ],
+    "doi": "10.1109/tase.2026.3760032",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1109/tase.2026.3760032",
+    "pdf_url": "",
+    "source_url": "https://openalex.org/W7242474256",
+    "abstract_en": "The flexible locomotion ofDrosophilalarvae arises from a functional decoupling between high-level pattern generation and low-level actuation within their hierarchical neural circuits. Investigating their locomotion mechanisms offers insights for designing soft locomotion control algorithms. Offline Reinforcement Learning (RL) offers a way to learn control policies for soft structures from empirical data. However, learning to coordinate high-dimensional muscle actuation and select locomotion instructions for task execution remains challenging when offline data cover only a limited range of body configurations and actions. Inspired by larval locomotion neural circuits, this paper proposes HiM-RL, a hierarchical model-based offline RL control algorithm. HiM-RL decouples locomotion control into high-level pattern generation and low-level actuation: the former selects locomotion instructions according to the task objective, while the latter produces state-dependent muscle coordination. To train the high-level policy from offline data, we use a dynamics model learned under a regret-minimization formulation to generate one-step synthetic transitions. Mild-pessimism policy iteration accounts for model uncertainty when using these transitions to improve instruction selection. Additionally, we couple HiM-RL with a neuromechanical model based on larval anatomy and morphology to form a simulated soft-bodied larval agent. Experiments show that HiM-RL improves locomotion efficiency and achieves higher average task scores than the compared learned controllers. Further evaluations on public offline RL benchmarks and recorded larval trajectories support the algorithm’s task performance and ability to reproduce larval path geometry.",
+    "abstract_zh": "果蝇幼虫的灵活运动源于其分层神经回路中高级模式生成与低级执行之间的功能性解耦。研究它们的运动机制可为软体运动控制算法的设计提供启示。离线强化学习（RL）提供了一种从经验数据中学习软体结构控制策略的方法。然而，当离线数据仅涵盖有限范围的身体构型和动作时，学习协调高维肌肉执行并选择运动指令以完成任务仍然具有挑战性。受幼虫运动神经回路的启发，本文提出了HiM-RL，一种分层的基于模型的离线RL控制方法……",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "强化学习与决策优化"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5040143894，2026-12-09更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "nenggan_zheng_2a40c9ea7c3b1df6",
+    "global_record_id": "2a40c9ea7c3b1df6",
+    "scholar_id": "nenggan_zheng",
+    "scholar_name": "郑能干",
+    "scholar_ids": [
+      "nenggan_zheng"
+    ],
+    "scholar_names": [
+      "郑能干"
+    ],
+    "source_record_ids": [
+      "nenggan_zheng_2a40c9ea7c3b1df6"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "nenggan_zheng": {
+        "category_id": "eeg_affect_bench",
+        "label": "生理情感数据库、基准与综述",
+        "scholar_name": "郑能干",
+        "secondary_tags": [
+          "强化学习与决策优化"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "郑能干：生理情感数据库、基准与综述"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_affect_bench",
+    "primary_category": "生理情感数据库、基准与综述"
   },
   {
     "title": "Neural-CAT-SNN: Spike-Driven Neural Decoder with Multi-scale Temporal Dynamic and Reparameterized Linear Attention",

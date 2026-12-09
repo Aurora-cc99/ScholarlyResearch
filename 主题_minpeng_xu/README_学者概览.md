@@ -1,11 +1,11 @@
 # 许敏鹏（Minpeng Xu）论文与开源资源
 
-检索更新截至 2026-12-03，按全历史生涯已核实身份范围收集。
+检索更新截至 2026-12-09，按全历史生涯已核实身份范围收集。
 
 - **身份/单位**：Tianjin University Academy of Medical Engineering and Translational Medicine
 - **英文姓名**：Minpeng Xu · **ORCID**：[0009-0001-5013-845X](https://orcid.org/0009-0001-5013-845X)
 - **外部身份依据**：[身份源1](https://mstu.tju.edu.cn/info/1193/4237.htm) · [身份源2](https://faculty.tju.edu.cn/XuMinpeng/en/index.htm) · [身份源3](https://orcid.org/0009-0001-5013-845X) · [身份源4](https://openalex.org/A5082279530)
-- **本轮核验书目记录**：**250** 条（其中含中英文摘要 **221** 条）；**开源资源入口**：**2** 条；**已关联资源的论文**：**3** 篇。
+- **本轮核验书目记录**：**250** 条（其中含中英文摘要 **222** 条）；**开源资源入口**：**2** 条；**已关联资源的论文**：**3** 篇。
 
 [论文分类目录](论文分类目录.md) · [按年份查看全部论文](全部论文.md) · [论文CSV](papers.csv) · [BibTeX](papers.bib) · [代码与项目](代码与项目.md) · [数据集与模型](数据集与模型.md) · [资源CSV](resources.csv) · [核验与缺口](核验与缺口.md) · [返回总导航](../README_总导航.md)
 

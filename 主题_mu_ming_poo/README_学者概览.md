@@ -1,6 +1,6 @@
 # 蒲慕明（Mu-ming Poo）论文与开源资源
 
-检索更新截至 2026-12-03，按全历史生涯已核实身份范围收集。
+检索更新截至 2026-12-09，按全历史生涯已核实身份范围收集。
 
 - **身份/单位**：Chinese Academy of Sciences Institute of Neuroscience; UC Berkeley Paul Licht Distinguished Professor Emeritus; Hong Kong Institute for Advanced Study Senior Fellow
 - **英文姓名**：Mu-ming Poo · **ORCID**：[0000-0001-5494-6975](https://orcid.org/0000-0001-5494-6975)
