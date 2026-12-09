@@ -225,8 +225,8 @@
       <div class="empty">正在加载数据集…</div>
     </div>
   </main>
-  <script src="data/db-meta.js?v=20261203v1"></script>
-  <script src="app-common.js?v=20261203v1"></script>
+  <script src="data/db-meta.js?v=20261209v1"></script>
+  <script src="app-common.js?v=20261209v1"></script>
   <script>
     (async function () {
       'use strict';
@@ -238,7 +238,7 @@
         return;
       }
       if (typeof C.loadAllPaperShards !== 'function') {
-        const verSuffix = (typeof location !== 'undefined' && location.protocol === 'file:') ? '' : '?v=20261203v1';
+        const verSuffix = (typeof location !== 'undefined' && location.protocol === 'file:') ? '' : '?v=20261209v1';
         C.loadAllPaperShards = function (targetDb) {
           if (!targetDb || targetDb._shardsLoaded || !(targetDb.shards && Array.isArray(targetDb.shards.papers) && targetDb.shards.papers.length)) {
             if (targetDb) { targetDb._shardsLoaded = true; C.prepareDb(targetDb); }
