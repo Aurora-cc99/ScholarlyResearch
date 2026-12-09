@@ -21,7 +21,7 @@
     "abstract_en": "Sleep physiology arises from the coordinated dynamics of the central nervous system (CNS) and autonomic nervous system (ANS), as reflected by multimodal polysomnography signals including EEG, EOG, EMG, ECG, and respiration. However, existing sleep foundation models often fuse heterogeneous biosignals in a topology-agnostic manner, overlooking their physiological organization. We introduce Omni-Sleep, a sleep foundation model that uses the CNS/ANS partition as a physiological prior for topology-constrained representation learning. Omni-Sleep learns structured representations through three objectives: intra-system consistency, which captures shared subsystem-level factors within neural and cardio-respiratory signals; inter-system synchronization, which aligns subsystem trajectories to model brain--body dynamics; and latent-space masked temporal modeling, which captures long-horizon sleep dynamics. Pre-trained on over 100,000 hours of multi-center multimodal PSG data, Omni-Sleep is evaluated on sleep staging and multi-disease classification. Across datasets and modality-ablation settings, Omni-Sleep outperforms strong foundation-model baselines, showing improved label efficiency, cross-dataset generalization, and robustness to missing modalities. These results highlight the value of physiological hierarchy for generalizable sleep representation learning. Code is available at https://github.com/AutoBrain-sleep/OmniSleep.",
     "abstract_zh": "睡眠生理源自中枢神经系统（CNS）和自主神经系统（ANS）的协调动力学，这一点可通过包括脑电图（EEG）、眼电图（EOG）、肌电图（EMG）、心电图（ECG）和呼吸在内的多模态多导睡眠监测信号反映出来。然而，现有的睡眠基础模型通常以拓扑无关的方式融合异构生物信号，忽视了它们的生理组织结构。我们提出了Omni-Sleep，一种利用中枢神经系统/自主神经系统划分作为拓扑约束表示学习的生理先验的睡眠基础模型。Omni-Sleep通过三个目标学习结构化表示：系统内一致性，它捕捉神经信号和心肺信号中共享的子系统级因子；系统间同步性，",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "topics": [
       "脑电基础大模型",
       "多模态与大语言模型"
@@ -2456,7 +2456,7 @@
     "abstract_en": "Can the spatial organization of cortical activity help transfer frozen image representations to fMRI prediction? We introduce FlatClip, which renders cortical activity as anatomy-linked flatmaps and extracts features with a frozen SigLIP2 encoder. Only a lightweight downstream probe is trained, without fMRI-specific encoder pretraining or fine-tuning. Across four resting-state benchmarks, FlatClip outperforms the evaluated ROI-level baselines on HCP and ADNI, but is weaker on PPMI and below the strongest voxel-level models overall. On NSD visual-fMRI decoding, restricting inputs to visual or NSD-provided task-active cortex improves recognition over whole-cortex inputs. Spatial perturbations reduce performance with both retrained and fixed readouts, and anatomy-linked arrangements outperform cortical-pixel permutations across three colormaps. Together, these results demonstrate a practical route for reusing image-pretrained features in fMRI and highlight cortical arrangement and input-region selection as important design choices. Code is available at https://github.com/OneMore1/FlatClip.",
     "abstract_zh": "皮层活动的空间组织能否帮助将冻结图像表征转移到功能磁共振成像预测中？我们引入了 FlatClip，它将皮质活动渲染为与解剖学相关的平面图，并使用冻结的 SigLIP2 编码器提取特征。仅训练轻量级下游探针，无需进行特定于 fMRI 的编码器预训练或微调。在四个静息态基准中，FlatClip 的表现优于 HCP 和 ADNI 上评估的 ROI 水平基线，但在 PPMI 上较弱，总体低于最强的体素水平模型。在 NSD 视觉功能磁共振成像解码中，限制对视觉或 NSD 提供的任务活跃皮层的输入可以提高对整个皮层输入的识别。空间扰动会降低再训练和固定 r 的性能...",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [
       "医学影像与脑疾病诊断"
     ],
@@ -2529,7 +2529,7 @@
     "abstract_en": "The success of large-scale deep learning models in neuroscience is fundamentally constrained by severe data heterogeneity. Native fMRI data aggregated from diverse sources exhibit substantial variation in both spatial and temporal resolutions. Consequently, most existing frameworks rely on lengthy, rigid preprocessing pipelines that enforce uniformity across datasets. This practice introduces two critical limitations: (1) potential degradation of subject-specific anatomical information; (2) significant computational overhead, often requiring hours of processing per subject. Here, we propose FlexiBrain, a resolution-agnostic voxel-level encoding framework for native fMRI based on Mamba-JEPA. FlexiBrain defines patch sizes in real-world physical units and employs a dynamic patch resizing, thereby bypassing destructive spatial standardization while enabling direct ingestion of data in native space. We instantiate the framework using an efficient Mamba-JEPA backbone to model high-dimensional 4D fMRI signals. Across five diverse downstream neuroscience tasks, FlexiBrain consistently outperforms recent state-of-the-art methods, achieving gains of up to 12 percentage points without external data augmentation. Importantly, FlexiBrain functions as a seamless plug-in module, substantially reducing preprocessing costs and accelerating the development of robust voxel-level fMRI foundation models. Code is available at https://github.com/OneMore1/FlexiBrain.",
     "abstract_zh": "神经科学中大规模深度学习模型的成功在根本上受到严重数据异质性的限制。从不同来源汇集的原始 fMRI 数据在空间和时间分辨率上都表现出显著差异。因此，大多数现有框架依赖冗长且严格的预处理流程，以在数据集之间强制统一。这种做法带来了两个关键限制：（1）可能导致个体特定解剖信息的损失；（2）显著的计算开销，通常每个个体需要数小时处理。在此，我们提出了 FlexiBrain，一种基于 Mamba-JEPA 的原始 fMRI 分辨率无关的体素级编码框架。FlexiBrain 在真实世界的生理尺度上定义了补丁尺寸…",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 7,
+    "cited_by_count": 9,
     "topics": [
       "医学影像与脑疾病诊断"
     ],
@@ -2729,14 +2729,15 @@
     "doi": "10.48550/ARXIV.2610.17845",
     "dblp_key": "journals/corr/abs-2610-17845",
     "paper_url": "https://doi.org/10.48550/ARXIV.2610.17845",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2610.17845",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2610-17845",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Functional near-infrared spectroscopy (fNIRS) provides portable and spatially localized measurements of cortical hemodynamics, but differences in channel count, probe layout, signal distribution, and task type hinder joint pretraining across datasets. We introduce GeoNIRS, a geometry-aware framework that uses source-detector locations as a shared spatial reference across heterogeneous probe layouts. GeoNIRS compresses variable-size channel sets into a fixed-size latent representation and employs bidirectional HbO/HbR cross-reconstruction with contiguous temporal masking. GeoNIRS-base is pretrained on eight heterogeneous datasets, while GeoNIRS-large scales to 22 datasets. Neither downstream data nor labels are used during pretraining, enabling evaluation under a strict cross-task setting. To our knowledge, GeoNIRS is the first fNIRS framework to explicitly model physical channel geometry during joint pretraining across heterogeneous channel configurations, and the first to provide complete source code and downloadable pretrained checkpoints. We evaluate GeoNIRS on eight held-out tasks spanning clinical and auditory assessment, pain and affective processing, semantic decoding, and motor function. GeoNIRS achieves the highest task-averaged balanced accuracy among the evaluated conventional machine-learning, fNIRS-specific, general time-series, and fNIRS pretraining baselines. Compared with random initialization, pretraining improves average balanced accuracy by 4.12 percentage points under linear probing and 3.30 points under full fine-tuning, with larger benefits when labels are scarce. GeoNIRS also remains robust to missing input channels. Geometry perturbations and pretraining ablations further show that both channel geometry and cross-chromophore reconstruction contribute to the learned representations.",
+    "abstract_zh": "功能性近红外光谱（fNIRS）提供了皮层血流动力学的便携式和空间定位测量，但通道数量、探头布局、信号分布和任务类型的差异阻碍了跨数据集的联合预训练。我们介绍了GeoNIRS，一种几何感知框架，它使用光源-探测器位置作为异构探头布局之间的共享空间参考。GeoNIRS将可变大小的通道集合压缩为固定大小的潜在表示，并采用双向HbO/HbR交叉重建与连续时间掩码。GeoNIRS-base在八个异构数据集上进行预训练，而GeoNIRS-large扩展到22个数据集。预训练期间不使用下游数据或标签，从而使…",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [
-      "脑机接口与神经解码"
+      "脑机接口与神经解码",
+      "医学影像与脑疾病诊断"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（30/8420，2026-11-27更新）",
     "status": "预印本（arXiv/CoRR）",
@@ -2754,8 +2755,12 @@
     "source_record_ids": [
       "quanying_liu_e74a5b2f0439a81d"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_e828c496aa48"
+    ],
+    "code_urls": [
+      "https://github.com/GeoNIRS/GeoNIRS"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -2773,7 +2778,7 @@
     "primary_categories_by_scholar": [
       "刘泉影：脑电基础大模型与自监督预训练"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "eeg_foundation",
     "primary_category": "脑电基础大模型与自监督预训练",
     "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
@@ -2938,7 +2943,7 @@
     "abstract_en": "Self-supervised fMRI foundation models have shown promising transfer performance, yet most rely on predefined region-level parcellations that discard fine-grained voxel information and introduce atlas-dependent biases. We propose Omni-fMRI, an atlas-free foundation model that operates directly on voxel-level signals. To enable scalable pretraining on 49,497 fMRI sessions across nine datasets, Omni-fMRI introduces a dynamic patching mechanism that substantially reduces computational cost while preserving informative spatial structure. To support reproducibility and fair comparison, we establish a comprehensive benchmark suite spanning 11 datasets and a diverse set of resting-state and task-based fMRI tasks. Experimental results demonstrate that Omni-fMRI consistently outperforms existing foundation models, providing a scalable and reproducible framework for atlas-free brain representation learning. Code and logs are available.",
     "abstract_zh": "自监督功能磁共振成像基础模型已经显示出有希望的传输性能，但大多数依赖于预定义的区域级分割，这些分割会丢弃细粒度的体素信息并引入依赖于图谱的偏差。我们提出了 Omni-fMRI，这是一种直接对体素级信号进行操作的无图谱基础模型。为了对跨 9 个数据集的 49,497 个 fMRI 会话进行可扩展的预训练，Omni-fMRI 引入了动态修补机制，可大幅降低计算成本，同时保留信息丰富的空间结构。为了支持可重复性和公平比较，我们建立了一个全面的基准套件，涵盖 11 个数据集以及一组不同的静息状态和基于任务的 fMRI 任务。实验结果表明...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 17,
+    "cited_by_count": 18,
     "topics": [
       "医学影像与脑疾病诊断"
     ],
@@ -3182,13 +3187,15 @@
     "doi": "10.48550/ARXIV.2610.18088",
     "dblp_key": "journals/corr/abs-2610-18088",
     "paper_url": "https://doi.org/10.48550/ARXIV.2610.18088",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2610.18088",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2610-18088",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Autoresearch systems increasingly undertake entire research projects. In practice, scientific research requires systems to pursue multiple interdependent claims through a continuous, multi-stage workflow and revise experiments as evidence accumulates. Existing evaluations of autoresearch systems, however, typically score isolated tasks or final artifacts, leaving these process-level capabilities largely unmeasured. We therefore introduce ResearchFlow-Eval, a fine-grained framework for assessing continuous scientific execution and iteration at both the stage and claim levels. Each evaluation is grounded in a published anchor paper, from which we derive stage-specific rubrics that decompose each research stage into dimensions and separately scored rubric items. Using these rubrics, we score each research stage and examine experimental execution in detail, focusing on multi-claim completion and revisions across attempts. We apply the evaluation framework to general-purpose agent harnesses, skill-augmented harnesses, and systems with research-specific orchestration. Averaged over two runs per system, each scored by two LLM judges, experimental execution lags behind design and planning for every evaluated system. Within execution, systems struggle to produce high-quality results and meet claim requirements, and repeated attempts rarely yield measurable improvements. Moreover, neither skill augmentation nor research-specific orchestration reliably yields higher scores. ResearchFlow-Eval thus extends autoresearch evaluation beyond isolated, single-objective runs to continuous workflows in which systems pursue multiple claims and refine their work across iterations.",
+    "abstract_zh": "自动研究系统越来越多地承担整个研究项目。实际上，科学研究要求系统通过一个连续的多阶段工作流程来追求多个相互依赖的论点，并随着证据的积累修改实验。然而，现有的自动研究系统评估通常只对孤立任务或最终产出进行评分，而这些过程层面的能力在很大程度上没有被衡量。因此，我们引入了ResearchFlow-Eval，这是一种细粒度框架，用于在阶段和论点层面对连续科学执行和迭代进行评估。每次评估都以已发表的锚定论文为基础，从中我们推导出阶段特定的评分标准，将每个研究阶段分解为各个维度，并分别...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "多模态与大语言模型"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（30/8420，2026-11-27更新）",
     "status": "预印本（arXiv/CoRR）",
     "source_kind": "dblp_sparql_verified",
@@ -3825,7 +3832,7 @@
     "openalex_author_id": "https://openalex.org/A5038486986",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 10,
+    "cited_by_count": 11,
     "publication_types": "data-paper",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -4122,7 +4129,7 @@
     "openalex_author_id": "",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 9,
+    "cited_by_count": 10,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "代表论文/官方页面",
@@ -4743,7 +4750,7 @@
     "abstract_en": "Deep brain stimulation (DBS) has emerged as a prospective treatment for psychiatric disorders; for example, DBS targeting the nucleus accumbens (NAc) abolishes addictive behaviors. However, neither the core pathway nor the cellular mechanisms underlying these therapeutic effects are known. Here, morphine-induced conditioned place preference (CPP) in mice as an addiction model and NAc-DBS combined with adeno-associated virus gene delivery for activity-dependent tagging, transgenic and chemogenetic manipulation of recruited neuronal networks are used. It is reported that a cortical-accumbal pathway and local fibroblast growth factor 1 (FGF1) signaling in the medial prefrontal cortex (mPFC) are critical for NAc-DBS to be effective in altering morphine CPP. It is shown that NAc-DBS retrogradely activates mPFC neurons projecting to the NAc, and chemogenetic activation/inhibition of these DBS-activated neuron ensembles in the mPFC reproduces the NAc-DBS effects on CPP. Sustained therapeutic effects accompany reductions in local FGF1 binding to fibroblast growth factor receptor 1 (FGFR1) in these neurons. Additionally, overexpressing FGF1 in the mPFC-NAc pathway abolishes the therapeutic effects of NAc-DBS. These results demonstrate that the mPFC-NAc pathway forms a top-down motif to regulate the therapeutic effects of subcortical DBS on addiction. These results support the potential for addiction treatments involving FGF1 signaling and highlight the mPFC as a target for noninvasive brain stimulation.",
     "abstract_zh": "深部脑刺激（DBS）已成为精神疾病的一种前瞻性治疗方法；例如，针对伏隔核 (NAc) 的 DBS 可以消除成瘾行为。然而，这些治疗作用的核心途径和细胞机制尚不清楚。在这里，使用吗啡诱导的小鼠条件性位置偏好（CPP）作为成瘾模型，并使用 NAc-DBS 与腺相关病毒基因传递相结合，对招募的神经元网络进行活性依赖性标记、转基因和化学遗传学操作。据报道，内侧前额皮质 (mPFC) 中的皮质累积通路和局部成纤维细胞生长因子 1 (FGF1) 信号传导对于 NAc-DBS 有效改变...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 11,
+    "cited_by_count": 12,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5078854583）",
     "status": "已索引出版记录",
@@ -5353,7 +5360,7 @@
     "abstract_en": "The effective and precise processing of visual information by the human eye primarily relies on the diverse contrasting functions achieved through synaptic regulation of ion transport in the retina. Developing a bio-inspired retina that uses ions as information carriers can more accurately replicate retina's natural signal processing capabilities, enabling high-performance machine vision. Herein, an ion-confined transport strategy is proposed to construct a bio-inspired retina by developing artificial synapses with inhibitory and excitatory contrasting functions. By fine-tuning the ionic hydrogel structures to control ion transport across the heterogeneous interfaces, inhibitory and excitatory synapses are realized to negatively or positively modulate the optical signal. The integration of these synapses facilitates advanced tasks such as image recognition and motion analysis. Moreover, as a proof of concept, guiding robot vehicles to perform path planning is demonstrated. This work offers a new idea for constructing the bio-inspired retina by precisely regulating ion transport, allowing it to reach a level closer to the biological retina.",
     "abstract_zh": "人眼对视觉信息的有效和精确处理主要依赖于通过视网膜中离子传输的突触调节所实现的多种对比功能。开发使用离子作为信息载体的仿生视网膜可以更准确地复制视网膜的自然信号处理能力，从而实现高性能机器视觉。在此，提出了一种离子限制运输策略，通过开发具有抑制和兴奋对比功能的人工突触来构建仿生视网膜。通过微调离子水凝胶结构来控制跨异质界面的离子传输，抑制性和兴奋性突触被实现为负或正......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 47,
+    "cited_by_count": 49,
     "topics": [
       "脉冲神经网络与类脑计算"
     ],
@@ -5568,7 +5575,7 @@
     "openalex_author_id": "https://openalex.org/A5038486986",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 20,
+    "cited_by_count": 21,
     "publication_types": "data-paper",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -6095,7 +6102,7 @@
     "abstract_en": "Understanding how the brain represents visual information is a fundamental challenge in neuroscience and artificial intelligence. While AI-driven decoding of neural data has provided insights into the human visual system, integrating multimodal neuroimaging signals, such as EEG, MEG, and fMRI, remains a critical hurdle due to their inherent spatiotemporal misalignment. Current approaches often analyze these modalities in isolation, limiting a holistic view of neural representation. In this study, we introduce BrainFLORA, a unified framework for integrating cross-modal neuroimaging data to construct a shared neural representation. Our approach leverages multimodal large language models (MLLMs) augmented with modality-specific adapters and task decoders, achieving state-of-the-art performance in joint-subject visual retrieval task and has the potential to extend multitasking. Combining neuroimaging analysis methods, we further reveal how visual concept representations align across neural modalities and with real world object perception. We demonstrate that the brain's structured visual concept representations exhibit an implicit mapping to physical-world stimuli, bridging neuroscience and machine learning from different modalities of neural imaging. Beyond methodological advancements, BrainFLORA offers novel implications for cognitive neuroscience and brain-computer interfaces (BCIs). Our code is available at https://github.com/ncclab-sustech/BrainFLORA.",
     "abstract_zh": "了解大脑如何表示视觉信息是神经科学和人工智能的基本挑战。虽然人工智能驱动的神经数据解码提供了对人类视觉系统的洞察，但由于其固有的时空错位，集成多模态神经影像信号（例如脑电图、脑磁图和功能磁共振成像）仍然是一个关键障碍。当前的方法通常单独分析这些模式，限制了神经表征的整体视图。在这项研究中，我们引入了 BrainFLORA，这是一个统一的框架，用于整合跨模式神经影像数据以构建共享的神经表示。我们的方法利用多模态大语言模型（MLLM），并通过特定模态的适配器和任务进行增强...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 22,
+    "cited_by_count": 23,
     "topics": [
       "脑机接口与神经解码",
       "多模态与大语言模型",

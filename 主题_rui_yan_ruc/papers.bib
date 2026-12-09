@@ -26,6 +26,7 @@
   url = {https://doi.org/10.48550/ARXIV.2610.28393},
   howpublished = {CoRR},
   annotation = {中文辅助译名：当复制很困难时：用于精确跨度复现的复制受限解码},
+  abstract = {Precisely reproducing a target span verbatim within a long context is a fundamental capability test for LLMs: even when the target string is present in context, models often still drift within the span or fail to stop correctly, revealing limitations in source grounding and boundary control. This capability has broad practical relevance. For instance, code generation often requires embedding sensitive strings such as API keys exactly as they appear in context. In this work, we construct a benchmark to test exact span reproduction ability across contracts, scientific literature, code, and random sequences, and find that current models still make surprisingly frequent errors. To address this, we propose CopyGen, a lightweight copy-constrained plugin for frozen LLMs that turns copying from a byproduct of next-token prediction into a controlled process. Our key idea is to decompose copying into three distinct decisions: when to copy, how far to copy, and when to stop. Concretely, CopyGen first determines whether to enter copy mode, then predicts a tentative copy length, and finally verifies the generated span token by token. During verification, we adaptively adjust the logits of copy continuation tokens to incentivize or suppress continuation, and emit only the longest valid prefix. Across three LLM backbones and four benchmark tasks, CopyGen improves average exact match by 35% relative without model finetuning, and integrates seamlessly with SFT to further improve it by 4%, whi},
 }
 
 @misc{rui_yan_ruc_c2907b71e72063e2,
@@ -183,6 +184,7 @@
   url = {https://doi.org/10.48550/ARXIV.2610.27516},
   howpublished = {CoRR},
   annotation = {中文辅助译名：HealBench：用于评估文本到图像生成中心理舒适度的细粒度基准},
+  abstract = {Despite advances in photorealism, semantic fidelity, and aesthetics, text-to-image generation and image editing remain understudied in a human-centered dimension: whether their outputs feel psychologically comforting. Grounded in cognitive evaluation theory, we define psychological comfort as an affective response shaped by viewers' appraisal of restorative and emotionally supportive visual cues. We introduce HealBench, a fine-grained benchmark of 30,000 high-quality image-text pairs spanning 19 categories and 92 subcategories, selected from 100,000 candidates through a human- and expert-in-the-loop pipeline combining vision-language model matching, human preference models, expert filtering, and exemplar-guided augmentation. We also construct HealBench-Eval, a feature-clustered evaluation set of 1,095 instances. Using HealBench-Eval, we conduct objective and subjective evaluations of 14 representative image generation models and prompt-rewriting strategies. Results reveal a gap between conventional visual quality and perceived comfort: strong semantic alignment and aesthetics do not guarantee emotionally restorative images. Reinforcement learning experiments further show that HealScorer can serve as a reward signal for assessing and improving the emotional and restorative quality of generated images. These findings establish psychological comfort as a distinct dimension of human-centered image generation and position HealBench as a foundation for affect-aware generative model},
 }
 
 @misc{rui_yan_ruc_5833c99c57444788,
@@ -237,6 +239,7 @@
   url = {https://doi.org/10.48550/ARXIV.2610.26824},
   howpublished = {CoRR},
   annotation = {中文辅助译名：SpecMRL：在参数化谱内重新设计套娃表示学习},
+  abstract = {Matryoshka Representation Learning (MRL) is designed to support flexible representation sizes by jointly optimizing nested prefixes. While effective, this design lacks an explicit constraint to ensure that the leading portion provides a suitable compact encoding. To address this, we propose SpecMRL, which reorganizes the feature space to enable more effective prefix readout. Specifically, we extend MRL with a parameter-derived spectral basis organized with feature importance. SpecMRL otherwise follows standard MRL, with prefix readout performed in the learned spectral space. Experiments on MTEB show that SpecMRL outperforms MRL at all evaluated reduced dimensions, with larger gains under more aggressive compression. These results suggest that the learned spectral basis better prioritizes informative directions, enabling more effective representation compression. Notably, SpecMRL extends the performance frontier of MRL, surpassing full-dimensional MRL with only half the embedding dimensions.},
 }
 
 @misc{rui_yan_ruc_a93c63008c84788d,
@@ -257,6 +260,15 @@
   url = {https://doi.org/10.1145/3770855.3817654},
   howpublished = {KDD (2)},
   annotation = {中文辅助译名：SUDER：自我改进的统一大型多模态模型，用于理解和生成双重自我奖励},
+}
+
+@misc{rui_yan_ruc_73b514b736a44fb0,
+  title = {TagPR: Tag-Guided Process Supervision for Personalization Reasoning in Large Language Models},
+  author = {Yufei Zhang and Fei Jiang and Rui Yan and Song Jin and Yong Liu and Wei Lin and Xun Zhang and Juntian Zhang and Guojun Yin and Ruyu Lyu},
+  year = {2026},
+  url = {https://dblp.org/rec/conf/emnlp/JinZLLZZJYLY26},
+  howpublished = {EMNLP},
+  annotation = {中文辅助译名：TagPR：用于大语言模型个性化推理的标签引导过程监督},
 }
 
 @misc{rui_yan_ruc_5667efd5e54b3e68,

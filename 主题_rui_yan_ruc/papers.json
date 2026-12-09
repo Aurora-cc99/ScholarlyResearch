@@ -143,13 +143,15 @@
     "doi": "10.48550/ARXIV.2610.28393",
     "dblp_key": "journals/corr/abs-2610-28393",
     "paper_url": "https://doi.org/10.48550/ARXIV.2610.28393",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2610.28393",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2610-28393",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Precisely reproducing a target span verbatim within a long context is a fundamental capability test for LLMs: even when the target string is present in context, models often still drift within the span or fail to stop correctly, revealing limitations in source grounding and boundary control. This capability has broad practical relevance. For instance, code generation often requires embedding sensitive strings such as API keys exactly as they appear in context. In this work, we construct a benchmark to test exact span reproduction ability across contracts, scientific literature, code, and random sequences, and find that current models still make surprisingly frequent errors. To address this, we propose CopyGen, a lightweight copy-constrained plugin for frozen LLMs that turns copying from a byproduct of next-token prediction into a controlled process. Our key idea is to decompose copying into three distinct decisions: when to copy, how far to copy, and when to stop. Concretely, CopyGen first determines whether to enter copy mode, then predicts a tentative copy length, and finally verifies the generated span token by token. During verification, we adaptively adjust the logits of copy continuation tokens to incentivize or suppress continuation, and emit only the longest valid prefix. Across three LLM backbones and four benchmark tasks, CopyGen improves average exact match by 35% relative without model finetuning, and integrates seamlessly with SFT to further improve it by 4%, while substantially accelerating generation. These results suggest that reliable exact copying is not something LLMs obtain for free, but a decoding-time control problem that requires explicit modeling. Code is available at https://github.com/mbzuai-nlp/CopyGen.",
+    "abstract_zh": "在长上下文中精确逐字复现目标片段是大语言模型的一项基本能力测试：即使目标字符串出现在上下文中，模型仍经常在片段内偏离或者无法正确停止，这暴露了源信息定位和边界控制的局限性。这种能力具有广泛的实际意义。例如，代码生成经常需要精确嵌入诸如 API 密钥等敏感字符串。在本研究中，我们构建了一个基准测试，用于检验模型在合同、科学文献、代码和随机序列中的精确片段复现能力，结果发现现有模型仍然频繁出现令人惊讶的错误。为了解决这一问题，我们提出了 CopyGen，一种轻量级的复制约束方法...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "多模态与大语言模型"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（19/2405-1，2026-11-27更新）",
     "status": "预印本（arXiv/CoRR）",
     "source_kind": "dblp_sparql_verified",
@@ -166,8 +168,12 @@
     "source_record_ids": [
       "rui_yan_ruc_c4b38f04908d3f22"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_3adeca4d7a35"
+    ],
+    "code_urls": [
+      "https://github.com/mbzuai-nlp/CopyGen"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -183,7 +189,7 @@
     "primary_categories_by_scholar": [
       "严睿：自然语言处理、多模态学习与通用方法"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "general_nlp_ai",
     "primary_category": "自然语言处理、多模态学习与通用方法",
     "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
@@ -1145,13 +1151,16 @@
     "doi": "10.48550/ARXIV.2610.27516",
     "dblp_key": "journals/corr/abs-2610-27516",
     "paper_url": "https://doi.org/10.48550/ARXIV.2610.27516",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2610.27516",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2610-27516",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Despite advances in photorealism, semantic fidelity, and aesthetics, text-to-image generation and image editing remain understudied in a human-centered dimension: whether their outputs feel psychologically comforting. Grounded in cognitive evaluation theory, we define psychological comfort as an affective response shaped by viewers' appraisal of restorative and emotionally supportive visual cues. We introduce HealBench, a fine-grained benchmark of 30,000 high-quality image-text pairs spanning 19 categories and 92 subcategories, selected from 100,000 candidates through a human- and expert-in-the-loop pipeline combining vision-language model matching, human preference models, expert filtering, and exemplar-guided augmentation. We also construct HealBench-Eval, a feature-clustered evaluation set of 1,095 instances. Using HealBench-Eval, we conduct objective and subjective evaluations of 14 representative image generation models and prompt-rewriting strategies. Results reveal a gap between conventional visual quality and perceived comfort: strong semantic alignment and aesthetics do not guarantee emotionally restorative images. Reinforcement learning experiments further show that HealScorer can serve as a reward signal for assessing and improving the emotional and restorative quality of generated images. These findings establish psychological comfort as a distinct dimension of human-centered image generation and position HealBench as a foundation for affect-aware generative models.",
+    "abstract_zh": "尽管在照片写实、语义忠实度和美学方面取得了进展，文本到图像生成和图像编辑在人本维度上仍然研究不足：即它们的输出是否在心理上令人感到舒适。基于认知评价理论，我们将心理舒适定义为观众对具有恢复性和情感支持的视觉线索进行评估所形成的情感反应。我们引入了HealBench，这是一个细粒度基准，包括30,000对高质量图文对，涵盖19个类别和92个子类别，这些图文对从100,000个候选中通过结合视觉-语言模型匹配、人类偏好模型、专家筛选和示例引导增强的人机循环流程中选取。我们还构建了...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "多模态与大语言模型",
+      "强化学习与决策优化"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（19/2405-1，2026-11-27更新）",
     "status": "预印本（arXiv/CoRR）",
     "source_kind": "dblp_sparql_verified",
@@ -1514,11 +1523,11 @@
     "doi": "10.48550/ARXIV.2610.26824",
     "dblp_key": "journals/corr/abs-2610-26824",
     "paper_url": "https://doi.org/10.48550/ARXIV.2610.26824",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2610.26824",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2610-26824",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Matryoshka Representation Learning (MRL) is designed to support flexible representation sizes by jointly optimizing nested prefixes. While effective, this design lacks an explicit constraint to ensure that the leading portion provides a suitable compact encoding. To address this, we propose SpecMRL, which reorganizes the feature space to enable more effective prefix readout. Specifically, we extend MRL with a parameter-derived spectral basis organized with feature importance. SpecMRL otherwise follows standard MRL, with prefix readout performed in the learned spectral space. Experiments on MTEB show that SpecMRL outperforms MRL at all evaluated reduced dimensions, with larger gains under more aggressive compression. These results suggest that the learned spectral basis better prioritizes informative directions, enabling more effective representation compression. Notably, SpecMRL extends the performance frontier of MRL, surpassing full-dimensional MRL with only half the embedding dimensions.",
+    "abstract_zh": "套娃表示学习（MRL）旨在通过联合优化嵌套前缀来支持灵活的表示大小。虽然有效，但这种设计缺乏明确的约束，无法确保前导部分提供合适的紧凑编码。为了解决这个问题，我们提出了SpecMRL，它重新组织特征空间以实现更有效的前缀读取。具体而言，我们通过参数导出的谱基来扩展MRL，并按特征重要性进行组织。除此之外，SpecMRL遵循标准MRL，在学习的谱空间中进行前缀读取。在MTEB上的实验表明，SpecMRL在所有评估的降维情况下都优于MRL，在更激进的压缩下增益更大。这些结果表明...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（19/2405-1，2026-11-27更新）",
@@ -1689,6 +1698,76 @@
     ],
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
+    "category_id": "general_nlp_ai",
+    "primary_category": "自然语言处理、多模态学习与通用方法"
+  },
+  {
+    "title": "TagPR: Tag-Guided Process Supervision for Personalization Reasoning in Large Language Models",
+    "title_en": "TagPR: Tag-Guided Process Supervision for Personalization Reasoning in Large Language Models",
+    "title_zh": "TagPR：用于大语言模型个性化推理的标签引导过程监督",
+    "year": 2026,
+    "venue": "EMNLP",
+    "authors": [
+      "Yufei Zhang",
+      "Fei Jiang",
+      "Rui Yan",
+      "Song Jin",
+      "Yong Liu",
+      "Wei Lin",
+      "Xun Zhang",
+      "Juntian Zhang",
+      "Guojun Yin",
+      "Ruyu Lyu"
+    ],
+    "doi": "",
+    "dblp_key": "conf/emnlp/JinZLLZZJYLY26",
+    "paper_url": "",
+    "pdf_url": "",
+    "source_url": "https://dblp.org/rec/conf/emnlp/JinZLLZZJYLY26",
+    "abstract_en": "",
+    "abstract_zh": "",
+    "abstract_source": "",
+    "cited_by_count": 0,
+    "topics": [
+      "多模态与大语言模型"
+    ],
+    "verification": "DBLP官方SPARQL作者PID核验（19/2405-1，2026-12-09更新）",
+    "status": "已索引出版/会议记录",
+    "source_kind": "dblp_sparql_verified",
+    "record_id": "rui_yan_ruc_73b514b736a44fb0",
+    "global_record_id": "73b514b736a44fb0",
+    "scholar_id": "rui_yan_ruc",
+    "scholar_name": "严睿",
+    "scholar_ids": [
+      "rui_yan_ruc"
+    ],
+    "scholar_names": [
+      "严睿"
+    ],
+    "source_record_ids": [
+      "rui_yan_ruc_73b514b736a44fb0"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "rui_yan_ruc": {
+        "category_id": "general_nlp_ai",
+        "label": "自然语言处理、多模态学习与通用方法",
+        "scholar_name": "严睿",
+        "secondary_tags": [
+          "多模态与大语言模型"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "严睿：自然语言处理、多模态学习与通用方法"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_nlp_ai",
     "primary_category": "自然语言处理、多模态学习与通用方法"
   },
@@ -4136,7 +4215,7 @@
     "abstract_en": "Symbolic music generation aims to create musical notes, which can help users compose music, such as generating target instrument tracks based on provided source tracks. In practical scenarios where there’s a predefined ensemble of tracks and various composition needs, an efficient and effective generative model that can generate any target tracks based on the other tracks becomes crucial. However, previous efforts have fallen short in addressing this necessity due to limitations in their music representations and models. In this paper, we introduce a framework known as GETMusic, with ``GET'' standing for ``GEnerate music Tracks.'' This framework encompasses a novel music representation ``GETScore'' and a diffusion model ``GETDiff.'' GETScore represents musical notes as tokens and organizes tokens in a 2D structure, with tracks stacked vertically and progressing horizontally over time. At a training step, each track of a music piece is randomly selected as either the target or source. The training involves two processes: In the forward process, target tracks are corrupted by masking their tokens, while source tracks remain as the ground truth; in the denoising process, GETDiff is trained to predict the masked target tokens conditioning on the source tracks. Our proposed representation, coupled with the non-autoregressive generative model, empowers GETMusic to generate music with any arbitrary source-target track combinations.Our experiments demonstrate that the versatile GETMusic outperforms prior works proposed for certain specific composition tasks.",
     "abstract_zh": "符号音乐生成旨在创建音符，这可以帮助用户创作音乐，例如根据提供的源曲目生成目标乐器曲目。在存在预定义的曲目集合和各种合成需求的实际场景中，能够基于其他曲目生成任何目标曲目的高效且有效的生成模型变得至关重要。然而，由于音乐表现形式和模型的限制，之前的努力未能满足这种必要性。在本文中，我们介绍了一个称为 GETMusic 的框架，其中“GET”代表“生成音乐曲目”。该框架包含新颖的音乐表示“GETScore”和扩散模型“GETDiff”。GETScor...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 29,
+    "cited_by_count": 30,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（19/2405-1）",
     "status": "已索引出版/会议记录",
@@ -4672,7 +4751,7 @@
     "abstract_en": "Mobile phone agents can assist people in automating daily tasks on their phones, which have emerged as a pivotal research spotlight. However, existing procedure-oriented agents struggle with cross-app instructions, due to the following challenges: (1) complex task relationships, (2) diverse app environment, and (3) error propagation and information loss in multi-step execution. Drawing inspiration from object-oriented programming principles, we recognize that object-oriented solutions is more suitable for cross-app instruction. To address these challenges, we propose a self-evolving multi-agent framework named MobileSteward which integrates multiple app-oriented StaffAgents coordinated by a centralized StewardAgent. We design three specialized modules in MobileSteward: (1) Dynamic Recruitment generates a scheduling graph guided by information flow to explicitly associate tasks among apps. (2) Assigned Execution assigns the task to app-oriented StaffAgents, each equipped with app-specialized expertise to address the diversity between apps. (3) Adjusted Evaluation conducts evaluation to provide reflection tips or deliver key information, which alleviates error propagation and information loss during multi-step execution. To continuously improve the performance of MobileSteward, we develop a Memory-based Self-evolution mechanism, which summarizes the experience from successful execution, to improve the performance of MobileSteward. We establish the first English Cross-APP Benchmark (CAPBench) in the real-world environment to evaluate the agents' capabilities of solving complex cross-app instructions. Experimental results demonstrate that MobileSteward achieves the best performance compared to both single-agent and multi-agent frameworks, highlighting the superiority of MobileSteward in better handling user instructions with diverse complexity.",
     "abstract_zh": "手机代理可以帮助人们在手机上自动执行日常任务，这已成为关键的研究热点。然而，由于以下挑战，现有的面向过程的代理在跨应用程序指令方面遇到了困难：（1）复杂的任务关系，（2）多样化的应用程序环境，以及（3）多步执行中的错误传播和信息丢失。从面向对象的编程原理中汲取灵感，我们认识到面向对象的解决方案更适合跨应用程序指令。为了应对这些挑战，我们提出了一个名为 MobileSteward 的自我进化多智能体框架，它集成了多个由集中式 StewardAgent 协调的面向应用程序的 StaffAgent。我们设计了三种特殊...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 33,
+    "cited_by_count": 34,
     "topics": [
       "强化学习与决策优化"
     ],
@@ -4738,7 +4817,7 @@
     "abstract_en": "Online recruitment platforms have reshaped job-seeking and recruiting processes, driving increased demand for applications that enhance person-job matching. Traditional methods generally rely on analyzing textual data from resumes and job descriptions, limiting the dynamic, interactive aspects crucial to effective recruitment. Recent advances in Large Language Models (LLMs) have revealed remarkable potential in simulating adaptive, role-based dialogues, making them well-suited for recruitment scenarios. In this paper, we propose MockLLM, a novel framework to generate and evaluate mock interview interactions. The system consists of two key components: mock interview generation and two-sided evaluation in handshake protocol. By simulating both interviewer and candidate roles, MockLLM enables consistent and collaborative interactions for real-time and two-sided matching. To further improve the matching quality, MockLLM further incorporates reflection memory generation and dynamic strategy modification, refining behaviors based on previous experience. We evaluate MockLLM on real-world data Boss Zhipin, a major Chinese recruitment platform. The experimental results indicate that MockLLM outperforms existing methods in matching accuracy, scalability, and adaptability across job domains, highlighting its potential to advance candidate assessment and online recruitment.",
     "abstract_zh": "在线招聘平台重塑了求职和招聘流程，推动了对增强人职匹配的申请的需求增加。传统方法通常依赖于分析简历和职位描述中的文本数据，限制了对有效招聘至关重要的动态、交互方面。大型语言模型 (LLM) 的最新进展显示出在模拟自适应、基于角色的对话方面的巨大潜力，使其非常适合招聘场景。在本文中，我们提出了 MockLLM，这是一种用于生成和评估模拟面试互动的新颖框架。该系统由两个关键组件组成：模拟面试生成和握手协议中的双边评估。通过模拟机器人...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 28,
+    "cited_by_count": 29,
     "topics": [
       "强化学习与决策优化"
     ],

@@ -1,6 +1,6 @@
 # Saif M. Mohammad（Saif M. Mohammad）论文与开源资源
 
-检索更新截至 2026-12-03，按全历史生涯已核实身份范围收集。
+检索更新截至 2026-12-09，按全历史生涯已核实身份范围收集。
 
 - **身份/单位**：加拿大国家研究委员会（National Research Council Canada）
 - **英文姓名**：Saif M. Mohammad · **ORCID**：[0000-0003-2716-7516](https://orcid.org/0000-0003-2716-7516) · **DBLP**：[58/380](https://dblp.org/pid/58/380.html)

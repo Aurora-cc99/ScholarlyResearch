@@ -212,7 +212,7 @@
     "abstract_en": "Vision-language models (VLMs) such as CLIP have demonstrated remarkable zero-shot generalization, yet remain highly vulnerable to adversarial examples (AEs). While test-time defenses are promising, existing methods fail to provide sufficient robustness against strong attacks and are often hampered by high inference latency and task-specific applicability. To address these limitations, we start by investigating the intrinsic properties of AEs, which reveals that AEs exhibit severe feature inconsistency under progressive frequency attenuation. We further attribute this to the model's inherent spectral bias. Leveraging this insight, we propose an efficient test-time defense named Contrastive Spectral Rectification (CSR). CSR optimizes a rectification perturbation to realign the input with the natural manifold under a spectral-guided contrastive objective, which is applied input-adaptively. Extensive experiments across 16 classification benchmarks demonstrate that CSR outperforms the SOTA by an average of 18.1% against strong APGD with modest inference overhead. Furthermore, CSR exhibits broad applicability across diverse visual tasks. Code is available at https://github.com/Summu77/CSR.",
     "abstract_zh": "CLIP 等视觉语言模型 (VLM) 已经表现出卓越的零样本泛化能力，但仍然极易受到对抗性示例 (AE) 的影响。虽然测试时防御很有希望，但现有方法无法提供足够的鲁棒性来抵御强攻击，并且常常受到高推理延迟和特定于任务的适用性的阻碍。为了解决这些限制，我们首先研究 AE 的内在特性，这表明 AE 在渐进频率衰减下表现出严重的特征不一致。我们进一步将此归因于模型固有的光谱偏差。利用这一见解，我们提出了一种有效的测试时防御，称为对比光谱校正（CSR）。 CSR优化整流器...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -1586,6 +1586,72 @@
     "primary_category": "情感理解数据集、评测基准与综述"
   },
   {
+    "title": "Black-Box Optimization for Compositional Vision-Language Models via Demonstration Search",
+    "title_en": "Black-Box Optimization for Compositional Vision-Language Models via Demonstration Search",
+    "title_zh": "通过示范搜索对组合视觉-语言模型进行黑箱优化",
+    "year": 2026,
+    "venue": "IEEE Transactions on Multimedia",
+    "authors": [
+      "Jiachen Liang",
+      "Minyang Hu",
+      "Hong Chang",
+      "Ruibing Hou",
+      "Shiguang Shan",
+      "Chen Xilin"
+    ],
+    "doi": "10.1109/tmm.2026.3761070",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1109/tmm.2026.3761070",
+    "pdf_url": "",
+    "source_url": "https://openalex.org/W7247532504",
+    "abstract_en": "",
+    "abstract_zh": "",
+    "abstract_source": "",
+    "cited_by_count": 0,
+    "topics": [
+      "多模态与大语言模型"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5050297728，2026-12-09更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "shiguang_shan_563b2d7b2fa29aff",
+    "global_record_id": "563b2d7b2fa29aff",
+    "scholar_id": "shiguang_shan",
+    "scholar_name": "山世光",
+    "scholar_ids": [
+      "shiguang_shan"
+    ],
+    "scholar_names": [
+      "山世光"
+    ],
+    "source_record_ids": [
+      "shiguang_shan_563b2d7b2fa29aff"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "shiguang_shan": {
+        "category_id": "general_vision_ai",
+        "label": "视觉感知、语音信号与通用人工智能",
+        "scholar_name": "山世光",
+        "secondary_tags": [
+          "多模态与大语言模型"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "山世光：视觉感知、语音信号与通用人工智能"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "general_vision_ai",
+    "primary_category": "视觉感知、语音信号与通用人工智能"
+  },
+  {
     "title": "Patching the visual ability of large multimodal models by collaborating with small models",
     "title_en": "Patching the visual ability of large multimodal models by collaborating with small models",
     "title_zh": "通过与小型模型协作来修补大型多模态模型的视觉能力",
@@ -2634,7 +2700,7 @@
     "abstract_en": "Face Forgery Detection (FFD), or Deepfake detection, aims to determine whether a digital face is real or fake. Due to different face synthesis algorithms with diverse forgery patterns, FFD models often overfit specific patterns in training datasets, resulting in poor generalization to other unseen forgeries. Existing FFD methods primarily leverage pre-trained backbones with general image representation capabilities and fine-tune them to identify facial forgery cues. However, these backbones lack domain-specific facial knowledge and insufficiently capture complex facial features, thus hindering effective implicit forgery cue identification and limiting generalization. Therefore, it is essential to revisit FFD workflow across the pre-training and fine-tuning stages, achieving an elaborate integration from facial representation to forgery detection to improve generalization. Specifically, we develop an FFD-specific pre-trained backbone with superior facial representation capabilities through self-supervised pre-training on real faces. We then propose a competitive fine-tuning framework that stimulates the backbone to identify implicit forgery cues through a competitive learning mechanism. Moreover, we devise a threshold optimization mechanism that utilizes prediction confidence to improve the inference reliability. Comprehensive experiments demonstrate that our method achieves excellent performance in FFD and extra face-related tasks, i.e., presentation attack detection.",
     "abstract_zh": "人脸伪造检测（FFD）或 Deepfake 检测旨在确定数字人脸是真还是假。由于不同的人脸合成算法具有不同的伪造模式，FFD 模型通常会过度拟合训练数据集中的特定模式，导致对其他看不见的伪造的泛化能力较差。现有的 FFD 方法主要利用具有一般图像表示功能的预训练主干网，并对它们进行微调以识别面部伪造线索。然而，这些主干网络缺乏特定领域的面部知识，并且不足以捕获复杂的面部特征，从而阻碍了有效的隐式伪造线索识别并限制了泛化。因此，有必要在预训练过程中重新审视 FFD 工作流程......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 7,
+    "cited_by_count": 8,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（s/ShiguangShan）",
     "status": "已索引出版/会议记录",
@@ -2952,7 +3018,7 @@
     "abstract_en": "Human-centric visual analysis plays a pivotal role in diverse applications, including surveillance, healthcare, and human-computer interaction. With the emergence of large-scale unlabeled human image datasets, there is an increasing need for a general unsupervised pre-training model capable of supporting diverse human-centric downstream tasks. To achieve this goal, we propose CLASP (CLIP-guided Adaptable Self-suPervised learning), a novel framework designed for unsupervised pre-training in human-centric visual tasks. CLASP leverages the powerful vision-language model CLIP to generate both low-level (e.g. body parts) and high-level (e.g. attributes) semantic pseudo-labels. These multi-level semantic cues are then integrated into the learned visual representations, enriching their expressiveness and generalizability. Recognizing that different downstream tasks demand varying levels of semantic granularity, CLASP incorporates a Prompt-Controlled Mixture-of-Experts (MoE) module. MoE dynamically adapts feature extraction based on task-specific prompts, mitigating potential feature conflicts and enhancing transferability. Furthermore, CLASP employs a multi-task pre-training strategy, where part- and attribute-level pseudo-labels derived from CLIP guide the representation learning process. Extensive experiments across multiple benchmarks demonstrate that CLASP consistently outperforms existing unsupervised pre-training methods, advancing the field of human-centric visual analysis.",
     "abstract_zh": "以人为中心的视觉分析在监控、医疗保健和人机交互等多种应用中发挥着关键作用。随着大规模未标记人类图像数据集的出现，对能够支持各种以人为中心的下游任务的通用无监督预训练模型的需求不断增加。为了实现这一目标，我们提出了 CLASP（CLIP 引导的自适应自我监督学习），这是一种新颖的框架，专为以人为中心的视觉任务中的无监督预训练而设计。 CLASP 利用强大的视觉语言模型 CLIP 生成低级（例如身体部位）和高级（例如属性）语义伪标签。然后，这些多层次的语义线索被整合到学习的......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -3778,6 +3844,74 @@
     "primary_category": "视觉感知、语音信号与通用人工智能"
   },
   {
+    "title": "HAPE: Hybrid Alignment of Pretrained Encoders for Face-Voice Association Across Languages and Gender",
+    "title_en": "HAPE: Hybrid Alignment of Pretrained Encoders for Face-Voice Association Across Languages and Gender",
+    "title_zh": "HAPE：跨语言与性别的人脸-声音关联预训练编码器混合对齐",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": [
+      "Shuokun Cheng",
+      "Shuang Yang",
+      "Yuheng Fan",
+      "Shiguang Shan"
+    ],
+    "doi": "",
+    "dblp_key": "",
+    "paper_url": "https://arxiv.org/abs/2612.08687",
+    "pdf_url": "https://arxiv.org/pdf/2612.08687",
+    "source_url": "https://openalex.org/W7247812122",
+    "abstract_en": "The Face-voice Association across LAnguages and Gender (FLAG) 2027 challenge requires face-voice association models to generalize to languages unheard during training without relying on gender cues. For this target, we build shared face-voice embedding spaces on pretrained face and speech encoders, using two types of branches: one learns embedding heads with a bidirectional cross-modal contrastive loss, while the other fits canonical correlation analysis (CCA) projections to identity prototypes in closed form, without backpropagation. Under the gender-constrained protocol, iterative nullspace projection (INLP) is applied to remove gender directions from the embeddings, and branch distances are averaged with equal weights. Our system ranks fourth with an average equal error rate (EER) of 16.25%. Code: https://github.com/CUGfreshman/FLAG-2027-VIPL_LR-TEAM-SYSTEM.",
+    "abstract_zh": "跨语言与性别的面部-语音关联（FLAG）2027 挑战要求面部-语音关联模型在训练中未接触过的语言上进行泛化，同时不依赖性别线索。为此，我们在预训练的面部和语音编码器上构建共享的面部-语音嵌入空间，使用两种类型的分支：一类通过双向跨模态对比损失学习嵌入头，另一类则以闭式形式将典型相关分析（CCA）投影拟合到身份原型，无需反向传播。在性别约束协议下，采用迭代零空间投影（INLP）从嵌入中去除性别方向，并且分支距离按相等权重平均。我们的系统排名第...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "多模态与大语言模型"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5050297728，2026-12-09更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "shiguang_shan_39ef8cb5777bd750",
+    "global_record_id": "39ef8cb5777bd750",
+    "scholar_id": "shiguang_shan",
+    "scholar_name": "山世光",
+    "scholar_ids": [
+      "shiguang_shan"
+    ],
+    "scholar_names": [
+      "山世光"
+    ],
+    "source_record_ids": [
+      "shiguang_shan_39ef8cb5777bd750"
+    ],
+    "resource_ids": [
+      "res_gh_a250f0c97cf8"
+    ],
+    "code_urls": [
+      "https://github.com/CUGfreshman/FLAG-2027-VIPL_LR-TEAM-SYSTEM"
+    ],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "shiguang_shan": {
+        "category_id": "general_vision_ai",
+        "label": "视觉感知、语音信号与通用人工智能",
+        "scholar_name": "山世光",
+        "secondary_tags": [
+          "多模态与大语言模型"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "山世光：视觉感知、语音信号与通用人工智能"
+    ],
+    "resource_status": "已关联公开资源入口",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "general_vision_ai",
+    "primary_category": "视觉感知、语音信号与通用人工智能"
+  },
+  {
     "title": "HumanPCR: Probing MLLM Capabilities in Diverse Human-Centric Scenes",
     "title_en": "HumanPCR: Probing MLLM Capabilities in Diverse Human-Centric Scenes",
     "title_zh": "HumanPCR：在各种以人为中心的场景中探索 MLLM 功能",
@@ -3863,6 +3997,66 @@
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "category_id": "eeg_benchmark",
     "primary_category": "脑电基准、数据与评测"
+  },
+  {
+    "title": "A Dual-Branch Disentanglement Diffusion for ID-Attribute Conditional Face Generation",
+    "title_en": "A Dual-Branch Disentanglement Diffusion for ID-Attribute Conditional Face Generation",
+    "title_zh": "ID属性条件人脸生成的双分支解耦扩散",
+    "year": 2026,
+    "venue": "Transactions on machine learning research",
+    "authors": [
+      "Yuhao Zhang",
+      "Zhenliang He",
+      "Meina Kan",
+      "Shiguang Shan"
+    ],
+    "doi": "",
+    "dblp_key": "",
+    "paper_url": "https://openreview.net/forum?id=LyZL8UuATf",
+    "pdf_url": "https://openreview.net/forum?id=LyZL8UuATf",
+    "source_url": "https://openalex.org/W7242556129",
+    "abstract_en": "",
+    "abstract_zh": "",
+    "abstract_source": "",
+    "cited_by_count": 0,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5050297728，2026-12-09更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "shiguang_shan_c3241939e5b12c53",
+    "global_record_id": "c3241939e5b12c53",
+    "scholar_id": "shiguang_shan",
+    "scholar_name": "山世光",
+    "scholar_ids": [
+      "shiguang_shan"
+    ],
+    "scholar_names": [
+      "山世光"
+    ],
+    "source_record_ids": [
+      "shiguang_shan_c3241939e5b12c53"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "shiguang_shan": {
+        "category_id": "general_vision_ai",
+        "label": "视觉感知、语音信号与通用人工智能",
+        "scholar_name": "山世光",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "山世光：视觉感知、语音信号与通用人工智能"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "general_vision_ai",
+    "primary_category": "视觉感知、语音信号与通用人工智能"
   },
   {
     "title": "INFACT: A Diagnostic Benchmark for Induced Faithfulness and Factuality Hallucinations in Video-LLMs",
@@ -4013,7 +4207,7 @@
     "abstract_en": "The dense, temporal nature of video presents a profound challenge for automated analysis. Despite the use of powerful Vision-Language Models, prevailing methods for video understanding are limited by the inherent disconnect between reasoning and perception: they rely on static, pre-processed information and cannot actively seek raw evidence from video as their understanding evolves. To address this, we introduce LensWalk, a flexible agentic framework that empowers a Large Language Model reasoner to control its own visual observation actively. LensWalk establishes a tight reason-plan-observe loop where the agent dynamically specifies, at each step, the temporal scope and sampling density of the video it observes. Using a suite of versatile, Vision-Language Model based tools parameterized by these specifications, the agent can perform broad scans for cues, focus on specific segments for fact extraction, and stitch evidence from multiple moments for holistic verification. This design allows for progressive, on-demand evidence gathering that directly serves the agent's evolving chain of thought. Without requiring any model fine-tuning, LensWalk delivers substantial, plug-and-play performance gains on multiple model recipes, boosting their accuracy by over 5\\% on challenging long-video benchmarks like LVBench and Video-MME. Our analysis reveals that enabling an agent to control how it sees is key to unlocking more accurate, robust, and interpretable video reasoning.",
     "abstract_zh": "视频的密集性和时间性对自动化分析提出了严峻的挑战。尽管使用了强大的视觉语言模型，但流行的视频理解方法受到推理和感知之间固有的脱节的限制：它们依赖于静态的、预处理的信息，并且随着理解的发展，无法主动从视频中寻找原始证据。为了解决这个问题，我们引入了 LensWalk，这是一个灵活的智能体框架，使大型语言模型推理器能够主动控制自己的视觉观察。 LensWalk 建立了一个紧密的原因-计划-观察循环，其中智能体在每一步动态指定其观察的视频的时间范围和采样密度。使用一套多功能、...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 34,
+    "cited_by_count": 35,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -4073,11 +4267,11 @@
     "doi": "10.48550/ARXIV.2610.12067",
     "dblp_key": "journals/corr/abs-2610-12067",
     "paper_url": "https://doi.org/10.48550/ARXIV.2610.12067",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2610.12067",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2610-12067",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Elucidating molecular structures from spectra is a foundational problem in chemical and materials characterization, yet remains challenging due to spectral ambiguity and the vast molecular space. Although recent diffusion-based generators show strong promise for spectra-conditioned elucidation, existing methods struggle to learn robust spectra-structure relationships from limited paired data when relying solely on global spectral representation. Moreover, the repeated full sampling inference strategy incurs substantial computation overhead. To address these limitations, we propose \\textbf{MAST}, a \\textbf{M}otif-\\textbf{A}ugmented diffusion framework with \\textbf{S}earch \\textbf{T}ree, for joint 2D-3D spectroscopic molecular structure elucidation. MAST introduces explicit, interpretable \\emph{motif priors} as intermediate evidences throughout denoising, reducing conditional ambiguity and facilitating spectra-conditioned optimization. We further cast diffusion sampling as \\emph{reward-guided tree search} to prioritize high-reward denoising trajectories, yielding a compact set of spectra-consistent candidates under limited budgets. On the QM9S multi-spectra benchmark, MAST achieves \\textbf{94.89\\%} exact recovery and improves 3D fidelity, while preserving high chemical validity and stability. Code is available at https://github.com/Jia040223/MAST.",
+    "abstract_zh": "从光谱解析分子结构是化学和材料表征中的基础性问题，但由于光谱的模糊性和庞大的分子空间，这一问题仍然具有挑战性。尽管近期基于扩散的生成器在条件光谱解析方面显示出强大的潜力，现有方法在仅依赖全局光谱表示时，仍难以从有限的配对数据中学习稳健的光谱-结构关系。此外，重复的全采样推理策略会带来大量计算开销。为了解决这些限制，我们提出了\\textbf{MAST}，一种带有\\textbf{S}earch \\textbf{T}ree的\\textbf{M}otif-\\textbf{A}ugmented扩散框架，用于联合2D-3D光谱分子结构解析。",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（s/ShiguangShan，2026-11-27更新）",
@@ -4096,8 +4290,12 @@
     "source_record_ids": [
       "shiguang_shan_60635f34cd5807db"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_8d0ee08c6329"
+    ],
+    "code_urls": [
+      "https://github.com/Jia040223/MAST"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -4113,7 +4311,7 @@
     "primary_categories_by_scholar": [
       "山世光：视觉感知、语音信号与通用人工智能"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "general_vision_ai",
     "primary_category": "视觉感知、语音信号与通用人工智能",
     "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
@@ -4255,6 +4453,73 @@
     "primary_category": "视觉感知、语音信号与通用人工智能"
   },
   {
+    "title": "MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions",
+    "title_en": "MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions",
+    "title_zh": "MotionRelay：长周期人形动作的实时生成与连续执行",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": [
+      "Yuwei Gui",
+      "Shuai Yuan",
+      "Siyuan Meng",
+      "Wenhao Cui",
+      "Ruibing Hou",
+      "Bingpeng Ma",
+      "Shiguang Shan"
+    ],
+    "doi": "10.48550/arxiv.2612.05191",
+    "dblp_key": "",
+    "paper_url": "https://arxiv.org/abs/2612.05191",
+    "pdf_url": "https://arxiv.org/pdf/2612.05191",
+    "source_url": "https://openalex.org/W7242543015",
+    "abstract_en": "Recent advances in multimodal motion generation and whole-body control have enabled humanoid robots to perform expressive motions conditioned on text or music. However, generating an entire reference trajectory before execution delays motion onset and prevents the robot from responding to new commands mid-motion. Generating reference segments concurrently with tracking reduces startup latency, but each segment must arrive before the execution buffer runs out and continue smoothly from already committed frames. We present MotionRelay, an online framework that coordinates concurrent motion generation and whole-body tracking across segment boundaries and command switches. Its Execution-Aligned Relay synchronizes newly generated segments with the advancing execution timeline while preserving committed frames. Variable-prefix training promotes coherent continuation, and four-step flow distillation enables low-latency synthesis. In simulation, MotionRelay substantially reduces boundary discontinuities at segment boundaries while maintaining motion quality and tracking stability. On a physical Unitree G1 humanoid, MotionRelay enables smooth motion transitions in response to real-time text commands and uninterrupted tracking of minute-long music-driven performance.",
+    "abstract_zh": "多模态动作生成和全身控制的最新进展使类人机器人能够执行基于文本或音乐的表现性动作。然而，在执行前生成完整的参考轨迹会延迟动作开始，并且会阻止机器人在动作过程中对新指令作出反应。同步生成参考片段并跟踪可以减少启动延迟，但每个片段必须在执行缓冲耗尽之前到达，并且能够从已提交的帧平滑地继续。我们提出了 MotionRelay，一个在线框架，可以协调跨片段边界和指令切换的并发动作生成与全身跟踪。其执行对齐中继将新生成的片段与 t...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "多模态与大语言模型"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5050297728，2026-12-09更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "shiguang_shan_0a418a468a7a6b9b",
+    "global_record_id": "0a418a468a7a6b9b",
+    "scholar_id": "shiguang_shan",
+    "scholar_name": "山世光",
+    "scholar_ids": [
+      "shiguang_shan"
+    ],
+    "scholar_names": [
+      "山世光"
+    ],
+    "source_record_ids": [
+      "shiguang_shan_0a418a468a7a6b9b"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "shiguang_shan": {
+        "category_id": "general_vision_ai",
+        "label": "视觉感知、语音信号与通用人工智能",
+        "scholar_name": "山世光",
+        "secondary_tags": [
+          "多模态与大语言模型"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "山世光：视觉感知、语音信号与通用人工智能"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "general_vision_ai",
+    "primary_category": "视觉感知、语音信号与通用人工智能"
+  },
+  {
     "title": "Multi-PA: A Multi-perspective Benchmark on Privacy Assessment for Large Vision-Language Models",
     "title_en": "Multi-PA: A Multi-perspective Benchmark on Privacy Assessment for Large Vision-Language Models",
     "title_zh": "Multi-PA：大视觉语言模型隐私评估的多视角基准",
@@ -4275,7 +4540,7 @@
     "abstract_en": "Large Vision-Language Models (LVLMs) exhibit impressive potential across various tasks but also face significant privacy risks, limiting their practical applications. Current researches on privacy assessment for LVLMs are limited in scope, with gaps in both assessment dimensions and privacy categories. To bridge this gap, we propose Multi-PA, a comprehensive benchmark for evaluating the privacy preservation capabilities of LVLMs in terms of privacy awareness and leakage. Privacy awareness measures the model’s ability to recognize the privacy sensitivity of input data, while privacy leakage assesses the risk of the model unintentionally disclosing privacy information in its output. We design a range of sub-tasks to thoroughly evaluate the model’s privacy protection offered by LVLMs. Multi-PA covers 26 categories of personal privacy, 15 categories of trade secrets, and 18 categories of state secrets, totaling 31,962 samples. Based on Multi-PA, we evaluate the privacy preservation capabilities of 25 open-source and 2 closed-source LVLMs. Our results reveal that current LVLMs generally pose a high risk of privacy breaches, with vulnerabilities varying across personal privacy, trade secret, and state secret. We release our code and data at: https://github.com/Xiangkui-Cao/Multi-P2A.",
     "abstract_zh": "大型视觉语言模型（LVLM）在各种任务中展现出令人印象深刻的潜力，但也面临着巨大的隐私风险，限制了它们的实际应用。目前LVLM隐私评估的研究范围有限，在评估维度和隐私类别上都存在差距。为了弥补这一差距，我们提出了 Multi-PA，这是一个综合基准，用于评估 LVLM 在隐私意识和泄露方面的隐私保护能力。隐私意识衡量模型识别输入数据的隐私敏感性的能力，而隐私泄漏评估模型无意中在其输出中泄露隐私信息的风险。我们设计了一系列子任务来彻底评估模型......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 19,
+    "cited_by_count": 20,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -4477,7 +4742,7 @@
     "abstract_en": "Safe and feasible trajectory planning is critical for real-world autonomous driving systems. However, existing learning-based planners rely heavily on expert demonstrations, which not only lack explicit safety awareness but also risk inheriting undesirable behaviors such as speeding from suboptimal human driving data. Inspired by the success of large language models, we propose Plan-R1, a two-stage trajectory planning framework that decouples principle alignment from behavior learning. In the first stage, a general trajectory predictor is pre-trained on expert data to capture diverse, human-like driving behaviors. In the second stage, the model is fine-tuned with rule-based rewards using Group Relative Policy Optimization (GRPO), explicitly aligning ego planning with principles such as safety, comfort, and traffic rule compliance. This two-stage paradigm retains human-like behaviors while enhancing safety awareness and discarding undesirable patterns from demonstrations. Furthermore, we identify a key limitation of directly applying GRPO to planning: group-wise normalization erases cross-group scale differences, causing rare, high-variance safety-violation groups to have similar advantages as abundant low-variance safe groups, thereby suppressing optimization for safety-critical objectives. To address this, we propose Variance-Decoupled GRPO (VD-GRPO), which replaces normalization with centering and fixed scaling to preserve absolute reward magnitudes, ensuring that safety-critical objectives remain dominant throughout training. Experiments on the nuPlan benchmark demonstrate that Plan-R1 significantly improves planning safety and feasibility, achieving state-of-the-art performance, particularly in realistic reactive settings. Our code is available at https://github.com/XiaolongTang23/Plan-R1.",
     "abstract_zh": "安全可行的轨迹规划对于现实世界的自动驾驶系统至关重要。然而，现有的基于学习的规划器严重依赖专家演示，这不仅缺乏明确的安全意识，而且还存在因人类驾驶数据欠佳而导致超速等不良行为的风险。受大型语言模型成功的启发，我们提出了 Plan-R1，这是一个两阶段轨迹规划框架，可将原则对齐与行为学习分离。在第一阶段，通用轨迹预测器根据专家数据进行预训练，以捕获多样化的、类人的驾驶行为。在第二阶段，使用组相对策略优化（GRPO）对模型进行基于规则的奖励进行微调，明确地......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 33,
+    "cited_by_count": 34,
     "topics": [
       "强化学习与决策优化"
     ],
@@ -5054,7 +5319,7 @@
     "abstract_en": "Adversarial attacks have evolved from simply disrupting predictions on conventional task-specific models to the more complex goal of manipulating image semantics on Large Vision-Language Models (LVLMs). However, existing methods struggle with controllability and fail to precisely manipulate the semantics of specific concepts in the image. We attribute this limitation to semantic entanglement in the patch-token representations on which adversarial attacks typically operate: global context aggregated by self-attention in the vision encoder dominates individual patch features, making them unreliable handles for precise local semantic manipulation. Our systematic investigation reveals a key insight: value features (V) computed within the transformer attention block serve as much more precise handles for manipulation. We show that V suppresses global-context channels, allowing it to retain high-entropy, disentangled local semantic information. Building on this discovery, we propose V-Attack, a novel method designed for precise local semantic attacks. V-Attack targets the value features and introduces two core components: (1) a Self-Value Enhancement module to refine V's intrinsic semantic richness, and (2) a Text-Guided Value Manipulation module that leverages text prompts to locate source concept and optimize it toward a target concept. By bypassing the entangled patch features, V-Attack achieves highly effective semantic control. Extensive experiments across diverse LVLMs, including LLaVA, InternVL, DeepseekVL and GPT-4o, show that V-Attack improves the attack success rate by an average of 36% over state-of-the-art methods, exposing critical vulnerabilities in modern visual-language understanding. Our code and data are available https://github.com/Summu77/V-Attack.",
     "abstract_zh": "对抗性攻击已经从简单地破坏传统任务特定模型的预测发展到操纵大视觉语言模型（LVLM）上的图像语义的更复杂的目标。然而，现有的方法在可控性方面存在困难，并且无法精确操纵图像中特定概念的语义。我们将这种限制归因于对抗性攻击通常在其上运行的补丁令牌表示中的语义纠缠：视觉编码器中的自注意力聚合的全局上下文主导着各个补丁特征，使它们无法可靠地处理精确的本地语义操作。我们的系统调查揭示了一个关键的见解：在传输过程中计算的价值特征 (V)...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 16,
+    "cited_by_count": 17,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -5252,7 +5517,7 @@
     "abstract_en": "The emergence of Large Vision-Language Models (LVLMs) marks significant strides towards achieving general artificial intelligence. However, these advancements are accompanied by concerns about biased outputs, a challenge that has yet to be thoroughly explored. Existing benchmarks are not sufficiently comprehensive in evaluating biases due to their limited data scale, single questioning format and narrow sources of bias. To address this problem, we introduce VLBiasBench, a comprehensive benchmark designed to evaluate biases in LVLMs. VLBiasBench features a dataset that covers nine distinct categories of social biases, including age, disability status, gender, nationality, physical appearance, race, religion, profession, social economic status, as well as two intersectional bias categories: race × gender and race × social economic status. To build a large-scale dataset, we use Stable Diffusion XL model to generate 46,848 high-quality images, which are combined with various questions to create 128,342 samples. These questions are divided into open-ended and close-ended types, ensuring thorough consideration of bias sources and a comprehensive evaluation of LVLM biases from multiple perspectives. We conduct extensive evaluations on 15 open-source models as well as two advanced closed-source models, yielding new insights into the biases present in these models.",
     "abstract_zh": "大视觉语言模型（LVLM）的出现标志着实现通用人工智能的重大进步。然而，这些进步伴随着对产出偏差的担忧，这是一个尚未得到彻底探讨的挑战。由于数据规模有限、提问形式单一、偏差来源狭窄，现有基准在评估偏差方面不够全面。为了解决这个问题，我们引入了 VLBiasBench，这是一个旨在评估 LVLM 偏差的综合基准。 VLBiasBench 的数据集涵盖九种不同类别的社会偏见，包括年龄、残疾状况、性别、国籍、外貌、种族、宗教、职业、社会经济地位……",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 62,
+    "cited_by_count": 63,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -6170,7 +6435,7 @@
     "abstract_en": "Current clothes-changing person re-identification (re-id) approaches usually perform retrieval based on clothes-irrelevant features, while neglecting the potential of clothes-relevant features. However, we observe that relying solely on clothes-irrelevant features for clothes-changing re-id is limited, since they often lack adequate identity information and suffer from large intra-class variations. On the contrary, clothes-relevant features can be used to discover same-clothes intermediaries that possess informative identity clues. Based on this observation, we propose a Feasibility-Aware Intermediary Matching (FAIM) framework to additionally utilizeclothes-relevant featuresfor retrieval. First, an Intermediary Matching (IM) module is designed to perform an intermediary-assisted matching process. This process involves using clothes-relevant features to find informative intermediates, and then using clothes-irrelevant features of these intermediates to complete the matching. Second, in order to reduce the negative effect of low-quality intermediaries, an Intermediary-Based Feasibility Weighting (IBFW) module is designed to evaluate the feasibility of intermediary matching process by assessing the quality of intermediaries. Extensive experiments demonstrate that our method outperforms state-of-the-art methods on several widely-used clothes-changing re-id benchmarks.",
     "abstract_zh": "目前换衣服的人重新识别（re-id）方法通常基于与衣服无关的特征进行检索，而忽略了与衣服相关的特征的潜力。然而，我们观察到，仅仅依靠与衣服无关的特征来进行换衣重新识别是有限的，因为它们通常缺乏足够的身份信息，并且存在较大的类内差异。相反，与衣服相关的特征可以用来发现拥有信息身份线索的同衣中介。基于这一观察，我们提出了一种可行性感知中介匹配（FAIM）框架，以额外利用与衣服相关的特征进行检索。首先，设计了一个中介匹配（IM）模块...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 9,
+    "cited_by_count": 10,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（s/ShiguangShan）",
     "status": "已索引出版/会议记录",
@@ -6628,7 +6893,7 @@
     "abstract_en": "This paper presents a novel approach that enables autoregressive video generation with high efficiency. We propose to reformulate the video generation problem as a non-quantized autoregressive modeling of temporal frame-by-frame prediction and spatial set-by-set prediction. Unlike raster-scan prediction in prior autoregressive models or joint distribution modeling of fixed-length tokens in diffusion models, our approach maintains the causal property of GPT-style models for flexible in-context capabilities, while leveraging bidirectional modeling within individual frames for efficiency. With the proposed approach, we train a novel video autoregressive model without vector quantization, termed NOVA. Our results demonstrate that NOVA surpasses prior autoregressive video models in data efficiency, inference speed, visual fidelity, and video fluency, even with a much smaller model capacity, i.e., 0.6B parameters. NOVA also outperforms state-of-the-art image diffusion models in text-to-image generation tasks, with a significantly lower training cost. Additionally, NOVA generalizes well across extended video durations and enables diverse zero-shot applications in one unified model. Code and models are publicly available at https://github.com/baaivision/NOVA.",
     "abstract_zh": "本文提出了一种能够高效生成自回归视频的新颖方法。我们建议将视频生成问题重新表述为时间逐帧预测和空间逐集预测的非量化自回归模型。与先前自回归模型中的光栅扫描预测或扩散模型中固定长度标记的联合分布建模不同，我们的方法保留了 GPT 样式模型的因果属性，以实现灵活的上下文功能，同时利用各个帧内的双向建模来提高效率。通过所提出的方法，我们训练了一种无需矢量量化的新型视频自回归模型，称为 NOVA。我们的结果表明 NOVA 超越...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 233,
+    "cited_by_count": 234,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（s/ShiguangShan）",
     "status": "已索引出版/会议记录",
@@ -7385,7 +7650,7 @@
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 9,
+    "cited_by_count": 10,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -7721,7 +7986,7 @@
     "abstract_en": "Out-of-distribution (OOD) detection is critical for ensuring the reliability of deep learning models in open-world applications. While post-hoc methods are favored for their efficiency and ease of deployment, existing approaches often underexploit the rich information embedded in the model's logits space. In this paper, we propose LogitGap, a novel post-hoc OOD detection method that explicitly exploits the relationship between the maximum logit and the remaining logits to enhance the separability between in-distribution (ID) and OOD samples. To further improve its effectiveness, we refine LogitGap by focusing on a more compact and informative subset of the logit space. Specifically, we introduce a training-free strategy that automatically identifies the most informative logits for scoring. We provide both theoretical analysis and empirical evidence to validate the effectiveness of our approach. Extensive experiments on both vision-language and vision-only models demonstrate that LogitGap consistently achieves state-of-the-art performance across diverse OOD detection scenarios and benchmarks. Code is available at https://github.com/GIT-LJc/LogitGap.",
     "abstract_zh": "分布外 (OOD) 检测对于确保开放世界应用中深度学习模型的可靠性至关重要。虽然事后方法因其效率和易于部署而受到青睐，但现有方法往往没有充分利用模型 Logits 空间中嵌入的丰富信息。在本文中，我们提出了 LogitGap，一种新颖的事后 OOD 检测方法，它显式地利用最大 logit 和剩余 logit 之间的关系来增强分布内 (ID) 和 OOD 样本之间的可分离性。为了进一步提高其有效性，我们通过关注 Logit 空间的更紧凑和信息丰富的子集来改进 LogitGap。具体来说，我们引入了一种免训练策略，可以自动...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 15,
+    "cited_by_count": 16,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -8129,7 +8394,7 @@
     "abstract_en": "Visually impaired individuals encounter significant challenges when walking and acting in unfamiliar environments, particularly in outdoor scenarios. The complexity of outdoor environments, characterized by diverse obstacles, traffic signals, and societal norms, poses substantial barriers to mobility of visually impaired individuals and makes long-distance walking especially arduous. Although GPS-based navigation systems can facilitate long-distance travel, they often suffer from location inaccuracies in urban areas and even completely fail indoors. Moreover, these systems lack the capability to provide detailed information about walkways and immediate surroundings, which are crucial for safe and efficient walking. To address these limitations, we introduce a proof-of-concept wearable navigation system named eLabrador, designed to assist visually impaired individuals in long-distance walking in unfamiliar outdoor environments. The eLabrador integrates public maps (e.g. Amap or Google Maps) and GPS for global route planning, while leveraging computational visual perception to provide precise and safe local guidance. This hybrid approach enables accurate and safe navigation for visually impaired individuals in outdoor scenarios. Specifically, the eLabrador utilizes a head-mounted RGB-D camera to capture environmental geometric terrain and objects in outdoor urban environments. These inputs are processed into a 3D semantic map, offering a detailed representation of the surrounding environment. The planning module then integrates this 3D semantic map with route information from the global map (i.e. Amap) to generate an optimized walking path. Finally, the interaction module utilizes the audio-haptic dual-channel to relay navigation instructions to visually impaired user. Together, these three modules work seamlessly to facilitate long-distance navigation for visually impaired individuals in outdoor environments. The eLabrador is evaluated with two real-world outdoor scenarios, involving 10 visually impaired and visually masked participants. The experiments show that eLabrador successfully guides visually impaired participants to their destinations in outdoor environments. Additionally, the eLabrador provides descriptive information about landmarks and other navigation cues, helping visually impaired users better understand their surroundings. Subjective evaluations further indicate that most participants felt a sense of safety and reported an acceptable cognitive load during navigation, indicating its usability and effectiveness. Note to Practitioners—Visually impaired individuals almost cannot walk long distance in unfamiliar outdoor environments. Without proper assistance, their mobility and quality of life can be severely impacted. To address this issue, this article presents a wearable navigation system eLabrador to assist visually impaired individuals in walking outdoors, such as traveling from a residential entrance to a nearby park. Experimental results from real-world scenarios involving 10 participants demonstrate that eLabrador safely guides visually impaired users to their destination, significantly enhancing their mobility and independence.",
     "abstract_zh": "视障人士在陌生的环境中行走和行动时会遇到重大挑战，特别是在户外场景中。户外环境的复杂性，以不同的障碍物、交通信号和社会规范为特征，对视障人士的行动构成了巨大的障碍，并使长途步行变得尤其困难。虽然基于GPS的导航系统可以方便长途旅行，但它们在城市地区经常会出现位置不准确的问题，甚至在室内完全失效。此外，这些系统缺乏提供有关人行道和周围环境的详细信息的能力，而这对于安全和高效的步行至关重要。为了解决这些限制...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 18,
+    "cited_by_count": 19,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（s/ShiguangShan）",
     "status": "已索引出版/会议记录",
@@ -8252,7 +8517,7 @@
     "abstract_en": "In recent years, the Vision Transformer (ViT) model has gradually become mainstream in various computer vision tasks, and the robustness of the model has received increasing attention. However, existing large models tend to prioritize performance during training, potentially neglecting the robustness, which may lead to serious security concerns. In this paper, we establish a new challenge: exploring how to use a small number of additional parameters for adversarial finetuning to quickly and effectively enhance the adversarial robustness of a standardly trained model. To address this challenge, we develop novel LNLoRA module, incorporating a learnable layer normalization before the conventional LoRA module, which helps mitigate magnitude differences in parameters between the adversarial and standard training paradigms. Furthermore, we propose the FullLoRA framework by integrating the learnable LNLoRA modules into all key components of ViT-based models while keeping the pretrained model frozen, which can significantly improve the model robustness via adversarial finetuning in a parameter-efficient manner. Extensive experiments on several datasets demonstrate the superiority of our proposed FullLoRA framework. It achieves comparable robustness with full finetuning while only requiring about 5% of the learnable parameters. This also effectively addresses concerns regarding extra model storage space and enormous training time caused by adversarial finetuning.",
     "abstract_zh": "近年来，Vision Transformer（ViT）模型逐渐成为各种计算机视觉任务中的主流，模型的鲁棒性受到越来越多的关注。然而，现有的大型模型往往在训练过程中优先考虑性能，可能忽视鲁棒性，这可能会导致严重的安全问题。在本文中，我们提出了一个新的挑战：探索如何使用少量附加参数进行对抗性微调，以快速有效地增强标准训练模型的对抗性鲁棒性。为了应对这一挑战，我们开发了新颖的 LNLoRA 模块，在传统 LoRA 模块之前结合了可学习层归一化，这有助于减轻幅度差异……",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 19,
+    "cited_by_count": 20,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（s/ShiguangShan）",
     "status": "已索引出版/会议记录",
@@ -8378,7 +8643,7 @@
     "abstract_en": "Understanding how genes influence phenotype across species is a fundamental challenge in genetic engineering, which will facilitate advances in various fields such as crop breeding, conservation biology, and personalized medicine. However, current phenotype prediction models are limited to individual species and expensive phenotype labeling process, making the genotype-to-phenotype prediction a highly domain-dependent and data-scarce problem. To this end, we suggest taking images as morphological proxies, facilitating cross-species generalization through large-scale multimodal pretraining. We propose the first genotype-to-phenotype diffusion model (G2PDiffusion) that generates morphological images from DNA considering two critical evolutionary signals, i.e., multiple sequence alignments (MSA) and environmental contexts. The model contains three novel components: 1) a MSA retrieval engine that identifies conserved and co-evolutionary patterns; 2) an environment-aware MSA conditional encoder that effectively models complex genotype-environment interactions; and 3) an adaptive phenomic alignment module to improve genotype-phenotype consistency. Extensive experiments show that integrating evolutionary signals with environmental context enriches the model's understanding of phenotype variability across species, thereby offering a valuable and promising exploration into advanced AI-assisted genomic analysis.",
     "abstract_zh": "了解基因如何影响跨物种的表型是基因工程的一个基本挑战，这将促进作物育种、保护生物学和个性化医疗等各个领域的进步。然而，当前的表型预测模型仅限于单个物种和昂贵的表型标记过程，使得基因型到表型的预测成为一个高度依赖领域且数据稀缺的问题。为此，我们建议将图像作为形态学代理，通过大规模多模态预训练促进跨物种泛化。我们提出了第一个基因型到表型扩散模型 (G2PDiffusion)，该模型考虑到两个关键的进化，从 DNA 生成形态学图像......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 3,
+    "cited_by_count": 4,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -8645,7 +8910,7 @@
     "abstract_en": "The molecular large language models have garnered widespread attention due to their promising potential on molecular applications. However, current molecular large language models face significant limitations in understanding molecules due to inadequate textual descriptions and suboptimal molecular representation strategies during pretraining. To address these challenges, we introduce KnowMol-100K, a large-scale dataset with 100K fine-grained molecular annotations across multiple levels, bridging the gap between molecules and textual descriptions. Additionally, we propose chemically-informative molecular representation, effectively addressing limitations in existing molecular representation strategies. Building upon these innovations, we develop KnowMol, a state-of-the-art multi-modal molecular large language model. Extensive experiments demonstrate that KnowMol achieves superior performance across molecular understanding and generation tasks. GitHub: https://github.com/yzf-code/KnowMol Huggingface: https://hf.co/datasets/yzf1102/KnowMol-100K",
     "abstract_zh": "分子大语言模型因其在分子应用方面的巨大潜力而受到广泛关注。然而，由于预训练过程中文本描述不充分和分子表示策略不理想，当前的分子大语言模型在理解分子方面面临着重大限制。为了应对这些挑战，我们引入了 KnowMol-100K，这是一个大规模数据集，具有跨多个级别的 100K 细粒度分子注释，弥合了分子和文本描述之间的差距。此外，我们提出了化学信息分子表示，有效解决了现有分子表示策略的局限性。基于这些创新，我们...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 7,
+    "cited_by_count": 8,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -8714,7 +8979,7 @@
     "abstract_en": "Large audio-language models (LALMs), built upon powerful Large Language Models (LLMs), have exhibited remarkable audio comprehension and reasoning capabilities. However, the training of LALMs demands a large corpus of audio-language pairs, which requires substantial costs in both data collection and training resources. In this paper, we propose \\textbf{MATS}, an audio-language multimodal LLM designed to handle \\textbf{M}ultiple \\textbf{A}udio task using solely \\textbf{T}ext-only \\textbf{S}upervision. By leveraging pre-trained audio-language alignment models such as CLAP, we develop a text-only training strategy that projects the shared audio-language latent space into LLM latent space, endowing the LLM with audio comprehension capabilities without relying on audio data during training. To further bridge the modality gap between audio and language embeddings within CLAP, we propose the \\textbf{S}trongly-rel\\textbf{a}ted \\textbf{n}oisy \\textbf{t}ext with \\textbf{a}udio (\\textbf{Santa}) mechanism. Santa maps audio embeddings into CLAP language embedding space while preserving essential information from the audio input. Extensive experiments demonstrate that MATS, despite being trained exclusively on text data, achieves competitive performance compared to recent LALMs trained on large-scale audio-language pairs. The code is publicly available in \\href{https://github.com/wangwen-banban/MATS}{https://github.com/wangwen-banban/MATS}.",
     "abstract_zh": "基于强大的大型语言模型 (LLM) 构建的大型音频语言模型 (LALM) 表现出了卓越的音频理解和推理能力。然而，LALM 的训练需要大量的音频语言对语料库，这需要大量的数据收集和培训资源成本。在本文中，我们提出 \\textbf{MATS}，一种音频语言多模式大语言模型，旨在仅使用 \\textbf{T}ext-only \\textbf{S} 监督来处理 \\textbf{M} 多个 \\textbf{A} 音频任务。通过利用预先训练的音频语言对齐模型（例如 CLAP），我们开发了一种纯文本训练策略，将共享的音频语言潜在空间投影到 LLM 潜在空间中，赋予 LLM 音频理解能力……",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -8783,7 +9048,7 @@
     "abstract_en": "This paper proposes MotionVerse, a unified framework that harnesses the capabilities of Large Language Models (LLMs) to comprehend, generate, and edit human motion in both single-person and multi-person scenarios. To efficiently represent motion data, we employ a motion tokenizer with residual quantization, which converts continuous motion sequences into multi-stream discrete tokens. Furthermore, we introduce a \\textit{Delay Parallel} Modeling strategy, which temporally staggers the encoding of residual token streams. This design enables LLMs to effectively capture inter-stream dependencies while maintaining computational efficiency comparable to single-stream modeling. Moreover, to alleviate modality interference between motion and language, we design a \\textit{dual-tower architecture} with modality-specific parameters, ensuring stable integration of motion information for both comprehension and generation tasks. Comprehensive ablation studies demonstrate the effectiveness of each component in MotionVerse, and extensive experiments showcase its superior performance across a wide range of motion-relevant tasks.",
     "abstract_zh": "本文提出了 MotionVerse，这是一个统一的框架，利用大型语言模型 (LLM) 的功能来理解、生成和编辑单人和多人场景中的人体动作。为了有效地表示运动数据，我们采用了具有残差量化的运动标记器，它将连续运动序列转换为多流离散标记。此外，我们引入了 \\textit{Delay Parallel} 建模策略，该策略在时间上交错剩余令牌流的编码。这种设计使大语言模型能够有效地捕获流间依赖性，同时保持与单流建模相当的计算效率。此外，为了减轻运动和语言之间的模态干扰......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -9229,7 +9494,7 @@
     "abstract_en": "As XR technology continues to advance rapidly, 3D generation and editing are increasingly crucial. Among these, stylization plays a key role in enhancing the appearance of 3D models. By utilizing stylization, users can achieve consistent artistic effects in 3D editing using a single reference style image, making it a user-friendly editing method. However, recent NeRF-based 3D stylization methods encounter efficiency issues that impact the user experience, and their implicit nature limits their ability to accurately transfer geometric pattern styles. Additionally, the ability for artists to apply flexible control over stylized scenes is considered highly desirable to foster an environment conducive to creative exploration. To address the above issues, we introduce StylizedGS, an efficient 3D neural style transfer framework with adaptable control over perceptual factors based on 3D Gaussian Splatting representation. We propose a filter-based refinement to eliminate floaters that affect the stylization effects in the scene reconstruction process. The nearest neighbor-based style loss is introduced to achieve stylization by fine-tuning the geometry and color parameters of 3DGS, while a depth preservation loss with other regularizations is proposed to prevent the tampering of geometry content. Moreover, facilitated by specially designed losses, StylizedGS enables users to control color, stylized scale, and regions during the stylization to possess customization capabilities. Our method achieves high-quality stylization results characterized by faithful brushstrokes and geometric consistency with flexible controls. Extensive experiments across various scenes and styles demonstrate the effectiveness and efficiency of our method concerning both stylization quality and inference speed.",
     "abstract_zh": "随着 XR 技术不断快速发展，3D 生成和编辑变得越来越重要。其中，风格化在增强 3D 模型的外观方面起着关键作用。通过利用风格化，用户可以使用单一参考风格图像在 3D 编辑中获得一致的艺术效果，使其成为一种用户友好的编辑方法。然而，最近基于 NeRF 的 3D 风格化方法遇到了影响用户体验的效率问题，并且它们的隐式性质限制了它们准确转移几何图案风格的能力。此外，艺术家对风格化场景进行灵活控制的能力被认为非常有利于营造有利于创造性探索的环境。为了解决...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 78,
+    "cited_by_count": 79,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（s/ShiguangShan）",
     "status": "已索引出版/会议记录",
@@ -9479,7 +9744,7 @@
     "abstract_en": "Contrastive Language-Image Pre-training (CLIP) has become a foundation model and has been applied to various vision and multimodal tasks. However, recent works indicate that CLIP falls short in distinguishing detailed differences in images and shows suboptimal performance on dense-prediction and vision-centric multimodal tasks. Therefore, this work focuses on improving existing CLIP models, aiming to capture as many visual details in images as possible. We find that a specific type of generative models, unCLIP, provides a suitable framework for achieving our goal. Specifically, unCLIP trains an image generator conditioned on the CLIP image embedding. In other words, it inverts the CLIP image encoder. Compared to discriminative models like CLIP, generative models are better at capturing image details because they are trained to learn the data distribution of images. Additionally, the conditional input space of unCLIP aligns with CLIP's original image-text embedding space. Therefore, we propose to invert unCLIP (dubbed un$^2$CLIP) to improve the CLIP model. In this way, the improved image encoder can gain unCLIP's visual detail capturing ability while preserving its alignment with the original text encoder simultaneously. We evaluate our improved CLIP across various tasks to which CLIP has been applied, including the challenging MMVP-VLM benchmark, the dense-prediction open-vocabulary segmentation task, and multimodal large language model tasks. Experiments show that un$^2$CLIP significantly improves the original CLIP and previous CLIP improvement methods. Code and models will be available at https://github.com/LiYinqi/un2CLIP.",
     "abstract_zh": "对比语言-图像预训练（CLIP）已成为基础模型，并已应用于各种视觉和多模态任务。然而，最近的研究表明，CLIP 在区分图像的细节差异方面存在不足，并且在密集预测和以视觉为中心的多模态任务中表现不佳。因此，这项工作的重点是改进现有的 CLIP 模型，旨在捕获图像中尽可能多的视觉细节。我们发现一种特定类型的生成模型 unCLIP 为实现我们的目标提供了合适的框架。具体来说，unCLIP 训练以 CLIP 图像嵌入为条件的图像生成器。换句话说，它反转了 CLIP 图像编码器。与 C 等判别模型相比...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 11,
+    "cited_by_count": 13,
     "topics": [
       "多模态与大语言模型",
       "医学影像与脑疾病诊断"

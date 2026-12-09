@@ -107,7 +107,7 @@
     "abstract_en": "Multimodal Emotion Recognition (MER) systems often suffer from missing modalities in real-world scenarios. Existing methods usually generate, align, or distill missing modalities as a whole, overlooking the heterogeneous nature of the information carried by each modality. Such holistic treatment mixes inferable shared semantics with uncertain modality-specific details, yielding unstable representations and degrading robustness. To address this issue, we propose the Primitive Memory Distillation (PriMD) framework. Unlike existing methods, PriMD takes an intra-modal perspective and focuses on how different types of information within a modality differ in recoverability within each modality. PriMD first disentangles cross-modal shared semantics from modality-specific representations, and then discretizes the latter into learnable semantic primitives to construct modality-specific memory banks. When modalities are missing, PriMD is a teacher–student framework that the student model uses the shared semantics of available modalities as queries to dynamically retrieve primitives. It compensates for missing modality-specific information within a constrained memory space and aligns with the teacher model. Extensive experiments on IEMOCAP, CMU-MOSI, and CMU-MOSEI demonstrate that PriMD achieves state-of-the-art performance and consistently stronger robustness across a wide range of missing-modality settings, while mitigating the instability caused by holistic feature inference. Our code and project website are available at https://github.com/JiaqiZhang-Sengoku/PriMD and https://jiaqizhang-sengoku.github.io/PriMD/, respectively.",
     "abstract_zh": "多模态情感识别（MER）系统在现实场景中经常会遇到模态缺失的问题。现有的方法通常将缺失的模态作为一个整体生成、对齐或提取，而忽略了每种模态所携带信息的异构性。这种整体处理将可推断的共享语义与不确定的模态特定细节混合在一起，产生不稳定的表示并降低鲁棒性。为了解决这个问题，我们提出了原始记忆蒸馏（PriMD）框架。与现有方法不同， PriMD 采用模态内的视角，重点关注模态内不同类型的信息在可恢复性方面的差异。PriMD 首先将跨模态共享语义与模态特定的关系分开...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "topics": [
       "情感理解",
       "多模态与大语言模型"
@@ -1835,7 +1835,7 @@
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 1,
+    "cited_by_count": 2,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（65/10574）",
     "status": "已索引出版/会议记录",
@@ -3717,7 +3717,7 @@
     "openalex_author_id": "https://openalex.org/A5112613657",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 14,
+    "cited_by_count": 15,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -4417,7 +4417,7 @@
     "abstract_en": "Embodied learning for object-centric robotic manipulation is a rapidly developing and challenging area in embodied AI. It is crucial for advancing next-generation intelligent robots and has garnered significant interest recently. Unlike data-driven machine learning methods, embodied learning focuses on robot learning through physical interaction with the environment and perceptual feedback, making it especially suitable for robotic manipulation. In this paper, we provide a comprehensive survey of the latest advancements in this field and categorize the existing work into three main branches: 1) Embodied perceptual learning, which aims to predict object pose and affordance through various data representations; 2) Embodied policy learning, which focuses on generating optimal robotic decisions using methods such as reinforcement learning and imitation learning; 3) Embodied task-oriented learning, designed to optimize the robot’s performance based on the characteristics of different tasks in object grasping and manipulation. In addition, we offer an overview and discussion of public datasets, evaluation metrics, representative applications, current challenges, and potential future research directions. A project associated with this survey has been established at https://github.com/RayYoh/OCRM_survey .",
     "abstract_zh": "以对象为中心的机器人操作的具身学习是具身人工智能中快速发展且充满挑战的领域。它对于推进下一代智能机器人至关重要，并且最近引起了人们的极大兴趣。与数据驱动的机器学习方法不同，体现学习侧重于通过与环境的物理交互和感知反馈来进行机器人学习，使其特别适合机器人操作。在本文中，我们对该领域的最新进展进行了全面的调查，并将现有工作分为三个主要分支：1）具身感知学习，旨在通过各种数据表示来预测物体姿态和可供性； 2）体现政策学习，...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 94,
+    "cited_by_count": 97,
     "topics": [
       "强化学习与决策优化"
     ],
@@ -4966,7 +4966,7 @@
     "abstract_en": "The parameter-efficient adaptation of the image-text pre-training model CLIP for video-text retrieval is a prominent area of research. While CLIP is focused on image-level vision-language matching, video-text retrieval demands comprehensive understanding at the video level. Three key discrepancies emerge in the transfer from image-level to video-level: vision, language, and alignment. However, existing methods mainly focus on vision while neglecting language and alignment. In this paper, we propose Discrepancy Reduction in Vision, Language, and Alignment (DiscoVLA), which simultaneously mitigates all three discrepancies. Specifically, we introduce Image-Video Features Fusion to integrate image-level and video-level features, effectively tackling both vision and language discrepancies. Additionally, we generate pseudo image captions to learn fine-grained image-level alignment. To mitigate alignment discrepancies, we propose Image-To-Video Alignment Distillation, which leverages image-level alignment knowledge to enhance video-level alignment. Extensive experiments demonstrate the superiority of our DiscoVLA. In particular, on MSRVTT with CLIP (ViT-B/16), DiscoVLA outperforms previous methods by 2.2% R@1 and 7.5% R@sum. The code is available at https://github.com/LunarShen/DsicoVLA.",
     "abstract_zh": "用于视频文本检索的图像文本预训练模型 CLIP 的参数高效适应是一个突出的研究领域。 CLIP 专注于图像级视觉语言匹配，而视频文本检索则需要视频级的全面理解。从图像级到视频级的转换中出现了三个关键差异：视觉、语言和对齐。然而，现有的方法主要关注视觉，而忽略了语言和对齐。在本文中，我们提出了视觉、语言和一致性方面的差异减少（DiscoVLA），它同时减轻了所有三个差异。具体来说，我们引入图像-视频特征融合来集成图像级和视频级特征，有效地解决...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 20,
+    "cited_by_count": 21,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -5037,7 +5037,7 @@
     "abstract_en": "Video Large Language Models have demonstrated strong video understanding capabilities, yet their practical deployment is hindered by substantial inference costs caused by redundant video tokens. Existing pruning techniques fail to effectively exploit the spatiotemporal redundancy present in video data. To bridge this gap, we perform a systematic analysis of video redundancy from two perspectives: temporal context and visual context. Leveraging these insights, we propose Dynamic Density Pruning for Fast Video LLMs termed FastVID. Specifically, FastVID dynamically partitions videos into temporally ordered segments to preserve temporal structure and applies a density-based token pruning strategy to maintain essential spatial and temporal information. Our method significantly reduces computational overhead while maintaining temporal and visual integrity. Extensive evaluations show that FastVID achieves state-of-the-art performance across various short- and long-video benchmarks on leading Video LLMs, including LLaVA-OneVision, LLaVA-Video, Qwen2-VL, and Qwen2.5-VL. Notably, on LLaVA-OneVision-7B, FastVID effectively prunes $\\textbf{90.3%}$ of video tokens, reduces FLOPs to $\\textbf{8.3%}$, and accelerates the LLM prefill stage by $\\textbf{7.1}\\times$, while maintaining $\\textbf{98.0%}$ of the original accuracy. The code is available at https://github.com/LunarShen/FastVID.",
     "abstract_zh": "视频大语言模型已经表现出了强大的视频理解能力，但其实际部署却受到冗余视频令牌造成的大量推理成本的阻碍。现有的修剪技术无法有效地利用视频数据中存在的时空冗余。为了弥补这一差距，我们从两个角度对视频冗余进行了系统分析：时间上下文和视觉上下文。利用这些见解，我们提出了快速视频 LLM 的动态密度修剪，称为 FastVID。具体来说，FastVID 动态地将视频划分为按时间排序的片段以保留时间结构，并应用基于密度的令牌修剪策略来维护基本的空间和时间信息...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 133,
+    "cited_by_count": 144,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -5167,7 +5167,7 @@
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 31,
+    "cited_by_count": 33,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（65/10574）",
     "status": "已索引出版/会议记录",
