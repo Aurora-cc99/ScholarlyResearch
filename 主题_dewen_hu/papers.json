@@ -418,6 +418,70 @@
     "primary_category": "视觉感知、仿生导航控制与智能系统"
   },
   {
+    "title": "Remember Your Driving Feel: Proprioception Based Online Learning for UGV Traversability Across Complex Terrains",
+    "title_en": "Remember Your Driving Feel: Proprioception Based Online Learning for UGV Traversability Across Complex Terrains",
+    "title_zh": "记住你的驾驶感觉：基于本体感受的无人地面车辆跨复杂地形可通行性在线学习",
+    "year": 2026,
+    "venue": "IROS",
+    "authors": [
+      "Kexin Fei",
+      "Zhenping Sun",
+      "Zikang Xie",
+      "Binhan Du",
+      "Jian Li",
+      "Shucheng Li",
+      "Dewen Hu",
+      "Xiaohui Li"
+    ],
+    "doi": "10.1109/IROS61738.2026.11777604",
+    "dblp_key": "conf/iros/XieDFLSLHL26",
+    "paper_url": "https://doi.org/10.1109/IROS61738.2026.11777604",
+    "pdf_url": "",
+    "source_url": "https://dblp.org/rec/conf/iros/XieDFLSLHL26",
+    "abstract_en": "Robust navigation in complex unstructured environments remains a critical challenge for Unmanned Ground Vehicles (UGVs). Conventional exteroceptive perception methods relying on LiDAR and cameras are inadequate to characterize actual traversability, often resulting in risky situations or navigation failures. For example, icy or waterlogged roads are geometrically flat but prone to wheel slippage, whereas grass clumps visually appear as obstacles yet are safely traversable. The core limitation is that geometric profiles and rigid semantic labels cannot capture the inherent mechanical properties of terrains, and the exteroceptive perception paradigm fails to bridge the gap from visual appearance to embodied understanding. To address this, inspired by human cognitive mechanisms, we propose Proprioception-based Online Learning for UGV Traversability (POLT). This framework enables the online learning and prediction of complex terrain traversability through proprioceptive feedback and dynamic memory. Specifically, a Temporal-aware Physics-Informed Neural Network (T-PINN) is designed to learn traversability from real-time proprioceptive signals. Meanwhile, a dynamic memory mechanism is introduced to fuse offline physical priors with online experiences for knowledge accumulation and fast adaptation. Experiments demonstrate that our method outperforms both exteroceptive perception-based and online learning-based baselines, and it can learn and predict terrain traversability adaptively across the challenging road conditions of icy, waterlogged and grass clump-covered terrains.",
+    "abstract_zh": "在复杂非结构化环境中实现稳健的导航仍然是无人地面车辆（UGV）的一个关键挑战。依赖 LiDAR 和摄像头的传统外感知方法不足以准确描述实际的可通行性，常常导致危险情况或导航失败。例如，结冰或积水的道路在几何上是平坦的，但容易发生车轮打滑，而草丛在视觉上看起来像障碍物，但实际上是安全可通行的。核心限制在于，几何轮廓和固定的语义标签无法捕捉地形的内在机械性质，而外感知范式无法弥合视觉外观与实际感知之间的差距。为解决这一问题，...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [],
+    "verification": "DBLP官方SPARQL作者PID核验（10/6414，2026-12-09更新）",
+    "status": "已索引出版/会议记录",
+    "source_kind": "dblp_sparql_verified",
+    "record_id": "dewen_hu_51d330502696bea1",
+    "global_record_id": "51d330502696bea1",
+    "scholar_id": "dewen_hu",
+    "scholar_name": "胡德文",
+    "scholar_ids": [
+      "dewen_hu"
+    ],
+    "scholar_names": [
+      "胡德文"
+    ],
+    "source_record_ids": [
+      "dewen_hu_51d330502696bea1"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "dewen_hu": {
+        "category_id": "bci_eeg_decoding",
+        "label": "脑机接口、脑电信号处理与视觉神经解码",
+        "scholar_name": "胡德文",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "胡德文：脑机接口、脑电信号处理与视觉神经解码"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "bci_eeg_decoding",
+    "primary_category": "脑机接口、脑电信号处理与视觉神经解码"
+  },
+  {
     "title": "An asynchronous Chinese speller integrating eye tracking and large language models into a reactive BCI",
     "title_en": "An asynchronous Chinese speller integrating eye tracking and large language models into a reactive BCI",
     "title_zh": "将眼动追踪和大型语言模型集成到反应式 BCI 中的异步中文拼写器",
@@ -2097,7 +2161,7 @@
     "abstract_en": "Recent advances in 3D Gaussian Splatting (3DGS) have enabled RGB-only SLAM systems to achieve high-fidelity scene representation. However, the heavy reliance of existing systems on photometric rendering loss for camera tracking undermines their robustness, especially in unbounded outdoor environments with severe viewpoint and illumination changes. To address these challenges, we propose TVG-SLAM, a robust RGB-only 3DGS SLAM system that leverages a novel tri-view geometry paradigm to ensure consistent tracking and high-quality mapping. We introduce a dense tri-view matching module that aggregates reliable pairwise correspondences into consistent tri-view matches, forming robust geometric constraints across frames. For tracking, we propose Hybrid Geometric Constraints, which leverage tri-view matches to construct complementary geometric cues alongside photometric loss, ensuring accurate and stable pose estimation even under drastic viewpoint shifts and lighting variations. For mapping, we propose a new probabilistic initialization strategy that encodes geometric uncertainty from tri-view correspondences into newly initialized Gaussians. Additionally, we design a Dynamic Attenuation of Rendering Trust mechanism to mitigate tracking drift caused by mapping latency. Experiments on multiple public outdoor datasets show that our TVG-SLAM outperforms prior RGB-only 3DGS-based SLAM systems. Notably, in the most challenging dataset, our method improves tracking robustness, reducing the average Absolute Trajectory Error (ATE) by 69.0\\% while achieving state-of-the-art rendering quality. The implementation of our method will be released as open-source.",
     "abstract_zh": "3D 高斯分布 (3DGS) 的最新进展使纯 RGB SLAM 系统能够实现高保真场景表示。然而，现有系统对相机跟踪的光度渲染损失的严重依赖削弱了它们的鲁棒性，特别是在具有严重视点和照明变化的无界室外环境中。为了应对这些挑战，我们提出了 TVG-SLAM，这是一种强大的纯 RGB 3DGS SLAM 系统，利用新颖的三视图几何范例来确保一致的跟踪和高质量的映射。我们引入了一个密集的三视图匹配模块，它将可靠的成对对应聚合为一致的三视图匹配，形成跨帧的鲁棒几何约束。对于跟踪，我们建议 Hy...",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（10/6414）",
     "status": "已索引出版/会议记录",
@@ -3077,7 +3141,7 @@
     "abstract_en": "Tracking any point based on image frames is constrained by frame rates, leading to instability in high-speed scenarios and limited generalization in real-world applications. To overcome these limitations, we propose an image-event fusion point tracker, FE-TAP, which combines the contextual information from image frames with the high temporal resolution of events, achieving high frame rate and robust point tracking under various challenging conditions. Specifically, we designed an Evolution Fusion module (EvoFusion) to model the image generation process guided by events. This module can effectively integrate valuable information from both modalities operating at different frequencies. To achieve smoother point trajectories, we employed a transformer-based refinement strategy that updates the point's trajectories and features iteratively. Extensive experiments demonstrate that our method outperforms state-of-the-art approaches, particularly improving expected feature age by 24$\\%$ on EDS datasets. Finally, we qualitatively validated the robustness of our algorithm in real driving scenarios using our custom-designed high-resolution image-event synchronization device. Our source code will be released at https://github.com/ljx1002/FE-TAP.",
     "abstract_zh": "基于图像帧跟踪任意点受到帧速率的限制，导致高速场景中的不稳定以及实际应用中的泛化能力有限。为了克服这些限制，我们提出了一种图像事件融合点跟踪器 FE-TAP，它将图像帧的上下文信息与事件的高时间分辨率相结合，在各种具有挑战性的条件下实现高帧速率和鲁棒的点跟踪。具体来说，我们设计了一个进化融合模块（EvoFusion）来模拟由事件引导的图像生成过程。该模块可以有效地集成来自以不同频率运行的两种模式的有价值的信息。为了实现更平滑的点轨迹，我们采用了......",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 10,
+    "cited_by_count": 11,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -3998,7 +4062,7 @@
     "abstract_en": "Spiking neural networks (SNNs) are biologically more plausible and computationally more powerful than artificial neural networks due to their intrinsic temporal dynamics. However, vanilla spiking neurons struggle to simultaneously encode spatiotemporal dynamics of inputs. Inspired by biological multisynaptic connections, we propose the Multi-Synaptic Firing (MSF) neuron, where an axon can establish multiple synapses with different thresholds on a postsynaptic neuron. MSF neurons jointly encode spatial intensity via firing rates and temporal dynamics via spike timing, and generalize Leaky Integrate-and-Fire (LIF) and ReLU neurons as special cases. We derive optimal threshold selection and parameter optimization criteria for surrogate gradients, enabling scalable deep MSF-based SNNs without performance degradation. Extensive experiments across various benchmarks show that MSF neurons significantly outperform LIF neurons in accuracy while preserving low power, low latency, and high execution efficiency, and surpass ReLU neurons in event-driven tasks. Overall, this work advances neuromorphic computing toward real-world spatiotemporal applications. Spiking neural networks struggle to encode spatiotemporal input features effectively. Here, the authors introduce a Multi-Synaptic Firing neuron, a neuron model enabling simultaneous encoding of spatial intensity and temporal dynamics through diverse synaptic thresholds.",
     "abstract_zh": "由于其内在的时间动态性，脉冲神经网络 (SNN) 比人工神经网络在生物学上更合理，在计算上更强大。然而，普通尖峰神经元很难同时编码输入的时空动态。受生物多突触连接的启发，我们提出了多突触放电（MSF）神经元，其中轴突可以在突触后神经元上建立具有不同阈值的多个突触。 MSF 神经元通过放电率联合编码空间强度，并通过尖峰计时联合编码时间动态，并将泄漏积分和激发 (LIF) 和 ReLU 神经元概括为特殊情况。我们推导出替代梯度的最佳阈值选择和参数优化标准......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 36,
+    "cited_by_count": 37,
     "topics": [
       "脉冲神经网络与类脑计算"
     ],
@@ -4128,7 +4192,7 @@
     "abstract_en": "3D Gaussian Splatting (3DGS) has achieved impressive rendering performance in novel view synthesis. However, its efficacy diminishes considerably in sparse image sequences, where inherent data sparsity amplifies geometric uncertainty during optimization. This often leads to convergence at suboptimal local minima, resulting in noticeable structural artifacts in the reconstructed scenes.To mitigate these issues, we propose Uncertainty-aware Normal-Guided Gaussian Splatting (UNG-GS), a novel framework featuring an explicit Spatial Uncertainty Field (SUF) to quantify geometric uncertainty within the 3DGS pipeline. UNG-GS enables high-fidelity rendering and achieves high-precision reconstruction without relying on priors. Specifically, we first integrate Gaussian-based probabilistic modeling into the training of 3DGS to optimize the SUF, providing the model with adaptive error tolerance. An uncertainty-aware depth rendering strategy is then employed to weight depth contributions based on the SUF, effectively reducing noise while preserving fine details. Furthermore, an uncertainty-guided normal refinement method adjusts the influence of neighboring depth values in normal estimation, promoting robust results. Extensive experiments demonstrate that UNG-GS significantly outperforms state-of-the-art methods in both sparse and dense sequences. The code will be open-source.",
     "abstract_zh": "3D 高斯泼溅 (3DGS) 在新颖的视图合成中取得了令人印象深刻的渲染性能。然而，它的功效在稀疏图像序列中大大减弱，其中固有的数据稀疏性放大了优化过程中的几何不确定性。这通常会导致在次优局部最小值处收敛，从而导致重建场景中出现明显的结构伪影。为了缓解这些问题，我们提出了不确定性感知法线引导高斯泼溅 (UNG-GS)，这是一种新颖的框架，具有显式空间不确定性场 (SUF)，用于量化 3DGS 管道内的几何不确定性。 UNG-GS无需依赖先验即可实现高保真渲染并实现高精度重建。具体来说，我们首先...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 7,
+    "cited_by_count": 8,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（10/6414）",
     "status": "预印本（arXiv/CoRR）",
@@ -4251,7 +4315,7 @@
     "abstract_en": "Pedestrian crossing intention prediction is crucial for autonomous vehicles due to their inherent inertia, yet challenging. The prevailing practice is to leverage multi-modal data that correlate with pedestrian crossing intention as input to infer it, with ego-vehicle speed being a commonly used modality. However, from a causal perspective, we identify two critical issues overlooked by existing methods: 1) The causal relationship between ego-vehicle speed and pedestrian crossing intention is inconsistent across the training and testing phases, leading to a distribution shift in the data; 2) There exists a bidirectional causality between ego-vehicle speed and pedestrian crossing intention, comprising forward causality and anti-causality. The imbalanced distribution of these two causal directions in natural datasets results in causal confusion, further exacerbating the distribution shift. These issues lead to a counter-intuitive hypothesis: removing ego-vehicle speed as input can actually benefit prediction performance. Therefore, we propose LIM (Less Is More), a uni-modal model that utilizes only skeleton sequences as input. LIM features specially designed modules for efficient skeleton sequence processing, eliminating the reliance on unstable ego-vehicle speed. Moreover, LIM employs adversarial training to identify and remove any latent ego-vehicle speed information embedded within the skeleton sequences. LIM achieves competitive prediction performance compared to state-of-the-art multi-modal models while offering superior real-time capabilities and lower computational costs. By revealing critical issues overlooked by most existing work and providing a more robust crossing intention prediction model, our work contributes to the development of safer autonomous vehicles.",
     "abstract_zh": "由于自动驾驶汽车固有的惯性，行人过路意图预测对于自动驾驶汽车至关重要，但也具有挑战性。普遍的做法是利用与行人过路意图相关的多模态数据作为推断的输入，其中自我车辆速度是常用的模态。然而，从因果角度来看，我们发现了现有方法忽视的两个关键问题：1）自我车辆速度与行人过路意图之间的因果关系在训练和测试阶段不一致，导致数据的分布变化； 2）自我车速与行人过街意愿之间存在双向因果关系，包括正向因果关系和反因果关系。这...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 8,
+    "cited_by_count": 11,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（10/6414）",
     "status": "已索引出版/会议记录",
@@ -4382,7 +4446,7 @@
     "abstract_en": "Electroencephalography (EEG) plays a crucial role in neuroscience research and clinical practice, but it remains limited by nonuniform data, noise, and difficulty in labeling. To address these challenges, we develop a pretraining framework named DMAE-EEG, a denoising masked autoencoder for mining generalizable spatiotemporal representation from massive unlabeled EEG. First, we propose a novel brain region topological heterogeneity (BRTH) division method to partition the nonuniform data into fixed patches based on neuroscientific priors. Second, we design a denoised pseudo-label generator (DPLG), which utilizes a denoising reconstruction pretext task to enable the learning of generalizable representations from massive unlabeled EEG, suppressing the influence of noise and artifacts. Furthermore, we utilize an asymmetric autoencoder with self-attention as the backbone in the proposed DMAE-EEG, which captures long-range spatiotemporal dependencies and interactions from unlabeled EEG data across 14 public datasets. The proposed DMAE-EEG is validated on both generative (signal quality enhancement) and discriminative tasks (motion intention recognition). In the quality enhancement, DMAE-EEG outperforms existing statistical methods with normalized mean squared error (nMSE) reduction of 27.78%-50.00% under corruption levels of 25%, 50%, and 75%, respectively. In motion intention recognition, DMAE-EEG achieves a relative improvement of 2.71%-6.14% in intrasession classification balanced accuracy across 2-6 class motor execution and imagery tasks, outperforming state-of-the-art methods. Overall, the results suggest that the pretraining framework DMAE-EEG can capture generalizable spatiotemporal representations from massive unlabeled EEG and enhance the knowledge transferability across sessions, subjects, and tasks in various downstream scenarios, advancing EEG-aided diagnosis and brain-computer communication and control, and other clinical practice.",
     "abstract_zh": "脑电图（EEG）在神经科学研究和临床实践中发挥着至关重要的作用，但它仍然受到数据不一致、噪音和标记困难的限制。为了应对这些挑战，我们开发了一个名为 DMAE-EEG 的预训练框架，这是一种去噪掩模自动编码器，用于从大量未标记的 EEG 中挖掘可概括的时空表示。首先，我们提出了一种新颖的脑区域拓扑异质性（BRTH）划分方法，根据神经科学先验将非均匀数据划分为固定的块。其次，我们设计了一个去噪伪标签生成器（DPLG），它利用去噪重建借口任务来从大量未标记的脑电图中学习可概括的表示，抑制......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 21,
+    "cited_by_count": 22,
     "topics": [
       "脑机接口与神经解码",
       "多模态与大语言模型",
@@ -4574,7 +4638,7 @@
     "abstract_en": "Visual localization refers to the process of determining camera poses and orientation within a known scene representation. This task is often complicated by factors such as changes in illumination and variations in viewing angles. In this paper, we propose HGSLoc, a novel lightweight plug-and-play pose optimization framework, which integrates 3D reconstruction with a heuristic refinement strategy to achieve higher pose estimation accuracy. Specifically, we introduce an explicit geometric map for 3D representation and high-fidelity rendering, allowing the generation of high-quality synthesized views to support accurate visual localization. Our method demonstrates higher localization accuracy compared to NeRF-based neural rendering localization approaches. We introduce a heuristic refinement strategy, its efficient optimization capability can quickly locate the target node, while we set the step level optimization step to enhance the pose accuracy in the scenarios with small errors. With carefully designed heuristic functions, it offers efficient optimization capabilities, enabling rapid error reduction in rough localization estimations. Our method mitigates the dependence on complex neural network models while demonstrating improved robustness against noise and higher localization accuracy in challenging environments, as compared to neural network joint optimization strategies. The optimization framework proposed in this paper introduces novel approaches to visual localization by integrating the advantages of 3D reconstruction and the heuristic refinement strategy, which demonstrates strong performance across multiple benchmark datasets, including 7Scenes and Deep Blending dataset. The implementation of our method has been released at https://github.com/anchang699/HGSLoc.",
     "abstract_zh": "视觉定位是指在已知场景表示内确定相机姿势和方向的过程。这项任务通常会因照明变化和视角变化等因素而变得复杂。在本文中，我们提出了 HGSLoc，一种新颖的轻量级即插即用姿态优化框架，它将 3D 重建与启发式细化策略相结合，以实现更高的姿态估计精度。具体来说，我们引入了用于 3D 表示和高保真渲染的显式几何图，允许生成高质量的合成视图以支持准确的视觉定位。与基于 NeRF 的神经渲染定位相比，我们的方法表现出更高的定位精度...",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 15,
+    "cited_by_count": 16,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（10/6414）",
     "status": "已索引出版/会议记录",
@@ -4836,7 +4900,7 @@
     "abstract_en": "Considering that scene flow estimation has the capability of the spatial domain to focus but lacks the coherence of the temporal domain, this study proposes long-term scene flow estimation (LSFE), a comprehensive task that can simultaneously capture the fine-grained and long-term 3D motion in an online manner. We introduce SceneTracker, the first LSFE network that adopts an iterative approach to approximate the optimal 3D trajectory. The network dynamically and simultaneously indexes and constructs appearance correlation and depth residual features. Transformers are then employed to explore and utilize long-range connections within and between trajectories. With detailed experiments, SceneTracker shows superior capabilities in addressing 3D spatial occlusion and depth noise interference, highly tailored to the needs of the LSFE task. We build a real-world evaluation dataset, LSFDriving, for the LSFE field and use it in experiments to further demonstrate the advantage of SceneTracker in generalization abilities. The code and data are available at https://github.com/wwsource/SceneTracker.",
     "abstract_zh": "考虑到场景流估计具有空间域的聚焦能力，但缺乏时间域的连贯性，本研究提出了长期场景流估计（LSFE），这是一项能够以在线方式同时捕获细粒度和长期3D运动的综合任务。我们引入了 SceneTracker，这是第一个采用迭代方法来近似最佳 3D 轨迹的 LSFE 网络。该网络动态地同时索引和构建外观相关性和深度残差特征。然后使用 Transformer 来探索和利用轨迹内部和轨迹之间的远程连接。通过详细的实验，SceneTracker 显示了解决 3D 问题的卓越能力...",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 38,
+    "cited_by_count": 40,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（10/6414）",
     "status": "已索引出版/会议记录",

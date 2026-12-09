@@ -1,6 +1,6 @@
 # Demetres Kostas（Demetres Kostas）论文与开源资源
 
-检索更新截至 2026-12-03，按全历史生涯已核实身份范围收集。
+检索更新截至 2026-12-09，按全历史生涯已核实身份范围收集。
 
 - **身份/单位**：多伦多大学 / Vector Institute（University of Toronto）
 - **英文姓名**：Demetres Kostas · **ORCID**：[0000-0001-9516-8145](https://orcid.org/0000-0001-9516-8145) · **DBLP**：[284/1258](https://dblp.org/pid/284/1258.html)

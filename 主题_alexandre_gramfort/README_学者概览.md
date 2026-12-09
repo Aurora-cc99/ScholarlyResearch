@@ -1,6 +1,6 @@
 # Alexandre Gramfort（Alexandre Gramfort）论文与开源资源
 
-检索更新截至 2026-12-03，按全历史生涯已核实身份范围收集。
+检索更新截至 2026-12-09，按全历史生涯已核实身份范围收集。
 
 - **身份/单位**：法国国家信息与自动化研究所 / Meta AI（Inria / Meta AI）
 - **英文姓名**：Alexandre Gramfort · **ORCID**：[0000-0001-9791-4404](https://orcid.org/0000-0001-9791-4404) · **DBLP**：[15/7980](https://dblp.org/pid/15/7980.html)

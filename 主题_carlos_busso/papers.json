@@ -20,7 +20,7 @@
     "abstract_en": "Large audio-language models (LALMs) can reason about audio, yet it remains unclear whether they can perform comparative judgments between two speech signals along emotional, environmental, linguistic, prosodic, and interpersonal dimensions.We study this question in the context of speech emotion recognition (SER), where the model determines which utterance exhibits higher arousal, valence, or dominance.We introduce a reasoning-guided ordinal SER framework that conditions an LALM on paired speech inputs.The model is trained using reasoning traces generated from both semantic audio descriptions and acoustic evidence derived from GeMAPS features, enabling interpretable comparative decisions.Beyond direct supervision, we also employ direct preference optimization to encourage stronger separation for emotional differences.Experiments show that the proposed framework improves preference prediction while requiring only 5% of the training data used by conventional ordinal SER systems.",
     "abstract_zh": "大型音频语言模型 (LALM) 可以对音频进行推理，但目前尚不清楚它们是否可以在情感、环境、语言、韵律和人际维度上对两个语音信号进行比较判断。我们在语音情感识别 (SER) 的背景下研究这个问题，其中模型确定哪种话语表现出更高的唤醒度、效价或优势。我们引入了一种推理引导的序数 SER 框架，该框架以成对的语音输入为条件对 LALM 进行训练。该模型使用以下方法进行训练：从语义音频描述和源自 GeMAPS 特征的声学证据生成的推理轨迹，从而实现可解释的比较决策。除了直接监督之外，我们还采用直接偏好...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 1,
+    "cited_by_count": 2,
     "topics": [
       "情感理解"
     ],
@@ -610,7 +610,7 @@
     "abstract_en": "Speech emotion recognition(SER) systems often struggle in real-world environments, where ambient noise severely degrades their performance. This paper explores a novel approach that exploits prior knowledge of testing environments to maximize SER performance under noisy conditions. To address this task, we propose a text-guided, environment-aware training where an SER model is trained with contaminated speech samples and their paired noise description. We use a pre-trained text encoder to extract the text-based environment embedding and then fuse it to a transformer-based SER model during training and inference. We demonstrate the effectiveness of our approach through our experiment with the MSP-Podcast corpus and real-world additive noise samples collected from the Freesound and DEMAND repositories. Our experiment indicates that the text-based environment descriptions processed by alarge language model(LLM) produce representations that improve the noise-robustness of the SER system. With acontrastive learning(CL)-based representation, our proposed method can be improved by jointly fine-tuning the text encoder with the emotion recognition model. Under the -5dBsignal-to-noise ratio(SNR) level, fine-tuning the text encoder improves our CL-based representation method by 76.4% (arousal), 100.0% (dominance), and 27.7% (valence).",
     "abstract_zh": "语音情感识别 (SER) 系统经常在现实环境中陷入困境，环境噪声会严重降低其性能。本文探讨了一种新颖的方法，该方法利用测试环境的先验知识来最大限度地提高噪声条件下的 SER 性能。为了解决此任务，我们提出了一种文本引导的环境感知训练，其中使用受污染的语音样本及其配对噪声描述来训练 SER 模型。我们使用预先训练的文本编码器来提取基于文本的环境嵌入，然后在训练和推理过程中将其融合到基于 Transformer 的 SER 模型。我们通过 MSP-Podcast 语料库和现实世界的加性噪声 实验证明了我们方法的有效性......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 13,
+    "cited_by_count": 14,
     "topics": [
       "情感大模型",
       "情感理解",
@@ -1669,7 +1669,7 @@
     "abstract_en": "The availability of large, high-quality emotional speech databases is essential for advancing speech emotion recognition (SER) in real-world scenarios. However, many existing databases face limitations in size, emotional balance, and speaker diversity. This study describes the MSP-Podcast corpus, summarizing our ten-year effort. The corpus consists of over 400 hours of diverse audio samples from various audio sharing websites, all of which have Common Licenses that permit the distribution of the corpus. We annotate the corpus with rich emotional labels, including primary (single dominant emotion) and secondary (multiple emotions perceived in the audio) emotional categories, as well as emotional attributes for valence, arousal, and dominance. At least five raters annotate these emotional labels. The corpus also has speaker identification for most samples, and human transcriptions of the lexical content of the sentences for the entire corpus. The data collection protocol includes a machine learning-driven pipeline for selecting emotionally diverse recordings, ensuring a balanced and varied representation of emotions across speakers and environments. The resulting database provides a comprehensive, high-quality resource, better suited for advancing SER systems in practical, real-world scenarios.",
     "abstract_zh": "大型、高质量的情感语音数据库的可用性对于在现实场景中推进语音情感识别 (SER) 至关重要。然而，许多现有数据库面临着规模、情感平衡和说话者多样性方面的限制。本研究描述了 MSP-Podcast 语料库，总结了我们十年来的努力。该语料库由来自各个音频共享网站的 400 多个小时的不同音频样本组成，所有这些网站都拥有允许分发该语料库的通用许可证。我们用丰富的情感标签来注释语料库，包括主要（单一主导情感）和次要（音频中感知的多种情感）情感类别，以及效价、唤醒和主导的情感属性......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 72,
+    "cited_by_count": 75,
     "topics": [
       "情感理解"
     ],
@@ -2331,7 +2331,7 @@
     "abstract_en": "Lack of large, well-annotated emotional speech corpora continues to limit the performance and robustness of speech emotion recognition (SER), particularly as models grow more complex and the demand for multimodal systems increases. While generative data augmentation offers a promising solution, existing approaches often produce emotionally inconsistent samples due to oversimplified conditioning on categorical labels. This paper introduces a novel mutual-information-regularised generative framework that combines cross-modal alignment with feature-level synthesis. Building on an InfoGAN-style architecture, our method first learns a semantically aligned audio-text representation space using pre-trained transformers and contrastive objectives. A feature generator is then trained to produce emotion-aware audio features while employing mutual information as a quantitative regulariser to ensure strong dependency between generated features and their conditioning variables. We extend this approach to multimodal settings, enabling the generation of novel, paired (audio, text) features. Comprehensive evaluation on three benchmark datasets (IEMOCAP, MSP-IMPROV, MSP-Podcast) demonstrates that our framework consistently outperforms existing augmentation methods, achieving state-of-the-art performance with improvements of up to 2.6% in unimodal SER and 3.2% in multimodal emotion recognition. Most importantly, we demonstrate that mutual information functions as both a regulariser and a measurable metric for generative quality, offering a systematic approach to data augmentation in affective computing.",
     "abstract_zh": "缺乏大型、注释良好的情感语音语料库继续限制语音情感识别 (SER) 的性能和鲁棒性，特别是随着模型变得更加复杂以及对多模态系统的需求增加。虽然生成数据增强提供了一个有前途的解决方案，但由于分类标签的条件过于简单化，现有方法经常会产生情感上不一致的样本。本文介绍了一种新颖的互信息正则化生成框架，该框架将跨模式对齐与特征级合成相结合。基于 InfoGAN 风格的架构，我们的方法首先使用预先训练的转换器和对比目标来学习语义对齐的音频文本表示空间。 ...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 1,
+    "cited_by_count": 2,
     "topics": [
       "情感理解",
       "情感智能",
@@ -3347,7 +3347,7 @@
     "abstract_en": "Deep learning has significantly advanced the field of Speech Emotion Recognition (SER), yet its efficacy in cross-corpus scenarios remains a challenge. To overcome this limitation, recent studies demonstrate the success of multitask learning, which uses auxiliary tasks to reduce difference between source and target dataset (or transfer knowledge from source to target datasets). Despite the efforts, the overall accuracy for cross-corpus SER is still relatively low and needs attention. To improve performance, we propose a multitask framework with SER as the primary task and contrastive learning and information maximization as auxiliary tasks. We design the auxiliary tasks innovatively to use the target data without emotional labels to develop a better understanding of the target data. The core of our multitask framework is a pre-trained transformer. While transformers have gained attention in SER, their application to cross-corpus scenarios is still limited. Multimodal approaches for cross-corpus scenario is substantially limited as well. We use text as the second modality, developing separate multitask transformers for audio and text and conduct decision-level fusion during inference. We use publicly available and widely used speech corpora, including the IEMOCAP, MSP-IMPROV and EMO-DB databases. The results demonstrate the benefits of the proposed approach, achieving improved performance on the benchmark databases in cross-corpus settings.",
     "abstract_zh": "深度学习极大地推进了语音情感识别（SER）领域的发展，但其在跨语料库场景中的功效仍然是一个挑战。为了克服这一限制，最近的研究证明了多任务学习的成功，它使用辅助任务来减少源数据集和目标数据集之间的差异（或将知识从源数据集转移到目标数据集）。尽管做出了这些努力，跨语料库 SER 的总体准确率仍然较低，需要引起注意。为了提高性能，我们提出了一个多任务框架，以 SER 作为主要任务，对比学习和信息最大化作为辅助任务。我们创新地设计了辅助任务，利用没有情感标签的目标数据来开发......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 28,
+    "cited_by_count": 29,
     "topics": [
       "情感理解",
       "多模态与大语言模型"
@@ -4022,7 +4022,7 @@
     "abstract_en": "The Speech Emotion Recognition in Naturalistic Conditions Challenge, part of Interspeech 2025, builds on previous efforts to advance Speech Emotion Recognition (SER) in real-world scenarios. The focus is on recognizing emotions from spontaneous speech, moving beyond controlled datasets. It provides a framework for speaker-independent training, development, and evaluation, with annotations for both categorical and dimensional tasks. The challenge attracted a record number of participants, significantly increasing submissions and benchmarking performances, leading to state-of-the-art results. This paper summarizes key outcomes, analyzing top-performing methods, emerging trends, and innovative directions. We highlight the effectiveness of combining audio and text-based foundational models to achieve robust SER systems. The competition website, with leaderboards, baseline code, and instructions, is available at: \\url{https://lab-msp.com/MSP-Podcast_Competition/IS2025/}.",
     "abstract_zh": "面向自然条件下语音情感识别的挑战赛，是 Interspeech 2025 的一部分，它在以往推动真实场景语音情感识别（SER）的努力基础上发展而来。该挑战赛的重点是识别自然生成的语音中的情感，超越了受控数据集的限制。它提供了一个独立于说话者的训练、开发和评估框架，并对类别任务和维度任务都进行了标注。该挑战赛吸引了创纪录数量的参与者，显著增加了提交数量和基准性能，从而实现了最先进的结果。本文总结了主要成果，分析了表现最优的方法、新兴趋势和创新方向。我们强调了组合方法的有效性...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 34,
+    "cited_by_count": 35,
     "topics": [
       "情感理解"
     ],

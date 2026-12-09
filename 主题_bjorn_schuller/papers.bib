@@ -1096,7 +1096,7 @@
   url = {https://doi.org/10.48550/ARXIV.2606.07309},
   howpublished = {CoRR},
   annotation = {中文辅助译名：用于语音情感识别的音频语言模型中的声学提示对齐},
-  abstract = {Instruction-following audio language models (ALMs) can be augmented with explicit acoustic cues, yet it remains unclear whether such cues are used in a grounded way when the raw audio is already available. We study this question in speech emotion recognition (SER) by deriving six interpretable acoustic concept tokens from the standardised eGeMAPS paralinguistic feature set. These tokens summarise energy, pitch, dynamics, brightness, formants, and voice quality, and are appended to the textual prompt while the audio input is kept unchanged. Across the widely used FAU-Aibo and IEMOCAP benchmarks, aligned tokens improve unweighted average recall (UAR), whereas shuffled, conflicting, or corrupted tokens reduce performance relative to aligned tokens and shift confusions toward neutral. Importantly, predictions do not collapse under strong token perturbations, suggesting that the models are sensitive to the symbolic cue channel but remain partly anchored to the audio signal. We argue that token-only interventions provide a practical way to probe audio-grounded cue use, robustness, and interpretability in ALM-based affective computing.},
+  abstract = {Reasoning over interpretable intermediate evidence has improved large language model (LLM) performance, but it remains unclear what reasoning should look like for audio language models (ALMs), where this evidence is continuous and acoustic. We study speech emotion recognition (SER) and propose to use interpretable acoustic concepts as such intermediate evidence. Before training ALMs to generate these concepts, we test their effectiveness in the oracle setting: six concept tokens (energy, pitch, brightness, dynamics, formants, and voice quality) derived label-free from eGeMAPS and appended to the prompt, with the audio input unchanged. Unlike prior work supplying acoustic descriptions to text-only LLMs, our ALMs also accept audio as input, letting us probe how textual and acoustic channels are integrated. Across FAU-Aibo and IEMOCAP, aligned tokens consistently improve unweighted average recall. Token-only interventions (shuffle, conflict, graded corruption) show that the gain is largely content-driven and degrades monotonically as token quality decreases, while perturbed-token conditions remain close to the audio-only baseline. This suggests that ALMs use symbolic acoustic evidence, but are not dominated by it, motivating models that generate such concepts themselves.},
 }
 
 @misc{jianhua_tao_88b892cfbd790669,
@@ -1664,6 +1664,15 @@
   abstract = {Depression commonly co-occurs with neurodegenerative disorders like Multiple Sclerosis (MS), yet the potential of speech-based Artificial Intelligence for detecting depression in such contexts remains unexplored. This study examines the transferability of speech-based depression detection methods to people with MS (pwMS) through cross-corpus and cross-lingual analysis using English data from the general population and German data from pwMS. Our approach implements supervised machine learning models using: 1) conventional speech and language features commonly used in the field, 2) emotional dimensions derived from a Speech Emotion Recognition (SER) model, and 3) exploratory speech feature analysis. Despite limited data, our models detect depressive mood in pwMS with moderate generalisability, achieving a 66% Unweighted Average Recall (UAR) on a binary task. Feature selection further improved performance, boosting UAR to 74%. Our findings also highlight the relevant role emotional changes have as an indicator of depressive mood in both the general population and within PwMS. This study provides an initial exploration into generalising speech-based depression detection, even in the presence of co-occurring conditions, such as neurodegenerative diseases.},
 }
 
+@misc{bjorn_schuller_0598ef84cfc076c9,
+  title = {Speaker vs Noise Conditioning for Adaptive Speech Enhancement},
+  author = {Michael Müller and Hendrik Schröter and Andreas Triantafyllopoulos and Iosif Tsangko and Björn W. Schuller},
+  year = {2025},
+  url = {https://dblp.org/rec/conf/ITGspeech/TriantafyllopoulosTMSS25},
+  howpublished = {ITG Speech},
+  annotation = {中文辅助译名：发言人与噪声调节的自适应语音增强},
+}
+
 @misc{bjorn_schuller_fa37c1293dac089e,
   title = {Non-Verbal Vocalisations and their Challenges: Emotion, Privacy, Sparseness, and Real Life},
   author = {Shahin Amiriparian and Björn W. Schuller and Anton Batliner},
@@ -2169,6 +2178,7 @@
   url = {https://doi.org/10.1016/j.medp.2025.100085},
   howpublished = {Medicine Plus},
   annotation = {中文辅助译名：数字心理健康的基础模型：点燃黎明},
+  abstract = {In the past decade, information technologies (e.g., artificial intelligence (AI), big data, wearables) have deeply influenced the field of mental health. As a typical breaking-through idea, computational psychophysiology (CPP) has changed the paradigm of mental healthcare from traditional "symptom description-driven" to "data-driven". 1 In this rapidly evolving landscape, AI-powered tools like ChatGPT are further revolutionizing the field, marking a significant milestone in the AI era. This technological leap is closely tied to the emergence of foundation models (FMs), which have set a new benchmark in AI development. Foundation Models represent a significant advancement by offering large, pre-trained models that can be fine-tuned for a wide variety of tasks. Their ability to process diverse data types-ranging from text and images to video and structured data-enables them to solve complex problems across numerous domains, including mental health. 2 Built on transformer architectures and trained on massive datasets in an unsupervised manner, these models generate generalizable features that make them highly adaptable for downstream tasks. An overview of how FMs contribute across the key stages of digital mental health-ranging from data acquisition to adaptive feedback-is illustrated in Fig. 1. Recent advancements in AI-enabled systems have significantly impacted mental health, including emotion recognition and personalized interventions. A notable application of FMs is the dev},
 }
 
 @misc{bjorn_schuller_8912fad86f8157c4,

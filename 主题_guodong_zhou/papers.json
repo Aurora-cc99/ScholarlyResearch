@@ -1124,14 +1124,15 @@
     "doi": "10.48550/ARXIV.2610.21877",
     "dblp_key": "journals/corr/abs-2610-21877",
     "paper_url": "https://doi.org/10.48550/ARXIV.2610.21877",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2610.21877",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2610-21877",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "While large language models (LLMs) offer strong semantic representations, their application to first-stage retrieval incurs substantial latency and storage costs. Neural sparse retrievers such as SPLADE provide efficient retrieval but rely on relatively compact encoders with limited representational capacity. To bridge this gap, we propose an LLM-based sparse retrieval framework with input-adaptive sparse alignment. Specifically, we introduce a dynamic $α$-truncation strategy that selects input-specific supervision supports based on the cumulative activation mass of SPLADE representations. This strategy guides the LLM to preserve salient lexical signals while suppressing less informative activations, without relying on a fixed support budget. Subsequent retrieval fine-tuning combines contrastive learning, knowledge distillation, and sparsity regularization to improve retrieval effectiveness. Experiments on MS MARCO and six selected BEIR datasets demonstrate improvements over SPLADE++ while maintaining competitive effectiveness against LLM-based sparse retrievers. Compared with Lion-sp, our method reduces index storage by 6.4-fold and end-to-end query latency by over 11-fold, achieving a favorable effectiveness-efficiency trade-off.",
+    "abstract_zh": "虽然大型语言模型（LLM）提供了强大的语义表示，但它们在第一阶段检索中的应用会产生显著的延迟和存储成本。诸如SPLADE的神经稀疏检索器提供了高效的检索，但依赖相对紧凑的编码器，其表示能力有限。为弥合这一差距，我们提出了一种基于LLM的稀疏检索框架，并具有输入自适应稀疏对齐。具体而言，我们引入了一种动态$α$截断策略，该策略根据SPLADE表示的累积激活质量选择特定于输入的监督支持。这一策略引导LLM保留显著的词汇信号，同时抑制信息量较低的激活，而无需依赖固定的支持预算。",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [
-      "多模态与大语言模型"
+      "多模态与大语言模型",
+      "脑电基础大模型"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（42/6620-1，2026-11-27更新）",
     "status": "预印本（arXiv/CoRR）",
@@ -1800,11 +1801,11 @@
     "doi": "10.48550/ARXIV.2610.40133",
     "dblp_key": "journals/corr/abs-2610-40133",
     "paper_url": "https://doi.org/10.48550/ARXIV.2610.40133",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2610.40133",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2610-40133",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Web agents are typically evaluated with goals fully specified before execution and fixed thereafter, whereas real users often revise their requirements during interaction. To study such interactions, we introduce DynaRev, a benchmark of 181 tasks to evaluate web agents under dynamic goal revision. DynaRev uses semantic milestones to deliver revisions at task-defined stages, covers additive revisions, unconditional overrides, and runtime-conditioned overrides, and evaluates correctness, responsiveness, and efficiency through trajectory-grounded evaluation. Five-model evaluations show that agents often satisfy only part of the task requirements, with performance varying across task sources, revision types, and models. Further analyses reveal varied milestone timing, mixed effects of dynamic delivery, and contrasting revision-handling outcomes, with gains from instruction rewriting while preserving browser state and losses from browser resets. DynaRev provides a testbed for studying how web agents adapt to evolving user goals. The code and data are available at https://github.com/zsq259/DynaRev.",
+    "abstract_zh": "网页代理通常在执行前目标已完全指定，之后固定不变，而实际用户在交互过程中往往会修改他们的需求。为了研究这种交互，我们引入了 DynaRev，这是一个包含 181 个任务的基准，用于评估网页代理在动态目标修订下的表现。DynaRev 使用语义里程碑在任务定义的阶段提供修订，涵盖附加修订、无条件覆盖和运行时条件覆盖，并通过轨迹基准评估正确性、响应性和效率。对五个模型的评估显示，代理通常只能满足部分任务要求，且性能在任务来源、修订类型和模型之间有所不同。进一步分析显示……",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（42/6620-1，2026-11-27更新）",
@@ -1823,8 +1824,12 @@
     "source_record_ids": [
       "guodong_zhou_f2bad43709e68bb6"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_f9a9c8db1110"
+    ],
+    "code_urls": [
+      "https://github.com/zsq259/DynaRev"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -1840,7 +1845,7 @@
     "primary_categories_by_scholar": [
       "周国栋：情感大模型、知识推理与评测基准"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "category_id": "affect_int_llm",
     "primary_category": "情感大模型、知识推理与评测基准",
     "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
@@ -2183,7 +2188,7 @@
     "abstract_en": "Retrieval-Augmented Generation (RAG) grounds language models in external evidence, but multi-hop question answering remains difficult because iterative pipelines must control what to retrieve next and when the available evidence is adequate. In practice, systems may answer from incomplete evidence chains, or they may accumulate redundant or distractor-heavy text that interferes with later retrieval and reasoning. We propose S2G-RAG (Structured Sufficiency and Gap-judging RAG), an iterative framework with an explicit controller, S2G-Judge. At each turn, S2G-Judge predicts whether the current evidence memory supports answering and, if not, outputs structured gap items that describe the missing information. We map these gap items into the next retrieval query, producing stable multi-turn retrieval trajectories. To reduce noise accumulation, we maintain a sentence-level Evidence Context by extracting a compact set of relevant sentences from retrieved documents. Experiments on TriviaQA, HotpotQA, and 2WikiMultiHopQA show that S2G-RAG improves multi-hop QA performance and robustness under multi-turn retrieval. Furthermore, S2G-RAG can be integrated into existing RAG pipelines with a lightweight component, without modifying the search engine or retraining the generator.",
     "abstract_zh": "检索增强生成（RAG）将语言模型建立在外部证据的基础上，但多跳问答仍然很困难，因为迭代管道必须控制下一步要检索什么以及何时可用证据足够。在实践中，系统可能会从不完整的证据链中进行回答，或者它们可能会积累冗余或干扰较多的文本，从而干扰后续的检索和推理。我们提出了S2G-RAG（结构化充分性和差距判断RAG），一种具有显式控制器 S2G-Judge 的迭代框架。在每个回合，S2G-Judge 都会预测当前证据记忆是否支持回答，如果不支持，则输出描述缺失信息的结构化间隙项。我们将这些间隙项映射到下一个重...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 26,
+    "cited_by_count": 29,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（42/6620-1）",
     "status": "已索引出版/会议记录",
@@ -2296,11 +2301,11 @@
     "doi": "10.48550/ARXIV.2610.20122",
     "dblp_key": "journals/corr/abs-2610-20122",
     "paper_url": "https://doi.org/10.48550/ARXIV.2610.20122",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2610.20122",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2610-20122",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Large language models can reduce vocabulary mismatch in sparse retrieval by generating alternative views of a query. Once these views are searched independently, however, their ranked lists may be complementary, redundant, or affected by query drift, making fixed fusion suboptimal. We present XViewRank, a lightweight retrieval-side method for conditionally fusing BM25 results from an original query, a hypothesis view, and a step-back view. For each pooled candidate, XViewRank retains three normalized BM25 scores and three query-level overlaps between the retrieved result sets. A small nonlinear scorer uses the overlaps as context that changes how the view-specific scores are interpreted, without jointly encoding query and passage text. Under a matched-input protocol, XViewRank improves nDCG@10 and MAP numerically over reciprocal rank fusion on both TREC DL 2019 and 2020, with a statistically significant MAP gain on DL19. Additional analyses show that the clearest benefit occurs when the view rankings have low agreement, while the evidence on DL20 is weaker. The results support overlap-conditioned score fusion as a compact retrieval-side alternative to fixed fusion, while also delimiting where its advantage is empirically established.",
+    "abstract_zh": "大型语言模型可以通过生成查询的替代视图来减少稀疏检索中的词汇不匹配。然而，一旦这些视图被独立搜索，它们的排序列表可能是互补的、冗余的或受到查询漂移的影响，使得固定融合效果不佳。我们提出了 XViewRank，这是一种轻量级的检索端方法，用于有条件地融合来自原始查询、假设视图和回退视图的 BM25 结果。对于每个汇总候选项，XViewRank 保留三个归一化的 BM25 分数以及三个检索结果集之间的查询级重叠。一个小型非线性评分器使用这些重叠作为上下文，从而改变视图特定分数的解释方式，而无需联合编码查询和段落文本。未...",
+    "abstract_source": "arxiv_api",
     "cited_by_count": 0,
     "topics": [
       "多模态与大语言模型"

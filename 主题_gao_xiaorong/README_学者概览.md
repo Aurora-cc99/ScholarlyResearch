@@ -1,6 +1,6 @@
 # 高小榕（Xiaorong Gao）论文与开源资源
 
-检索更新截至 2026-12-03，按全历史生涯已核实身份范围收集。
+检索更新截至 2026-12-09，按全历史生涯已核实身份范围收集。
 
 - **身份/单位**：Tsinghua University School of Biomedical Engineering
 - **英文姓名**：Xiaorong Gao · **ORCID**：[0000-0003-0499-2740](https://orcid.org/0000-0003-0499-2740)

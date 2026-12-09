@@ -235,7 +235,7 @@
     "abstract_en": "Multimodal Emotion Recognition (MER) systems often suffer from missing modalities in real-world scenarios. Existing methods usually generate, align, or distill missing modalities as a whole, overlooking the heterogeneous nature of the information carried by each modality. Such holistic treatment mixes inferable shared semantics with uncertain modality-specific details, yielding unstable representations and degrading robustness. To address this issue, we propose the Primitive Memory Distillation (PriMD) framework. Unlike existing methods, PriMD takes an intra-modal perspective and focuses on how different types of information within a modality differ in recoverability within each modality. PriMD first disentangles cross-modal shared semantics from modality-specific representations, and then discretizes the latter into learnable semantic primitives to construct modality-specific memory banks. When modalities are missing, PriMD is a teacher–student framework that the student model uses the shared semantics of available modalities as queries to dynamically retrieve primitives. It compensates for missing modality-specific information within a constrained memory space and aligns with the teacher model. Extensive experiments on IEMOCAP, CMU-MOSI, and CMU-MOSEI demonstrate that PriMD achieves state-of-the-art performance and consistently stronger robustness across a wide range of missing-modality settings, while mitigating the instability caused by holistic feature inference. Our code and project website are available at https://github.com/JiaqiZhang-Sengoku/PriMD and https://jiaqizhang-sengoku.github.io/PriMD/, respectively.",
     "abstract_zh": "多模态情感识别（MER）系统在现实场景中经常会遇到模态缺失的问题。现有的方法通常将缺失的模态作为一个整体生成、对齐或提取，而忽略了每种模态所携带信息的异构性。这种整体处理将可推断的共享语义与不确定的模态特定细节混合在一起，产生不稳定的表示并降低鲁棒性。为了解决这个问题，我们提出了原始记忆蒸馏（PriMD）框架。与现有方法不同， PriMD 采用模态内的视角，重点关注模态内不同类型的信息在可恢复性方面的差异。PriMD 首先将跨模态共享语义与模态特定的关系分开...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "topics": [
       "情感理解",
       "多模态与大语言模型"
@@ -324,7 +324,7 @@
     "abstract_en": "Blind and low-vision (BLV) audiences remain underserved by visual art descriptions, particularly across languages and in museum settings where privacy and intellectual-property constraints may favour small on-premise vision-language models (VLMs). This pilot study investigates curator-guided multilingual art description with Qwen2.5-VL-3B-Instruct for German, Romanian, and Serbian. We construct a parallel BLV-oriented caption corpus from artwork images and metadata, and compare language-specific LoRA adapters with a single multilingual adapter under a fixed backbone and training budget. Evaluation combines automatic lexical and embedding-based metrics with an LLM-as-Judge protocol calibrated against a small Romanian BLV pilot study. Under our pilot setup, language-specific adapters show more stable controllability and visually grounded description quality for Romanian and Serbian, while multilingual adaptation remains competitive in German. We frame these findings as deployment-oriented evidence for small on-premise VLMs, and highlight the need for larger BLV user studies and broader language coverage before drawing general conclusions about multilingual accessibility.",
     "abstract_zh": "视觉艺术描述仍然无法为盲人和低视力 (BLV) 观众提供足够的服务，特别是在跨语言和博物馆环境中，隐私和知识产权的限制可能有利于小型的本地视觉语言模型 (VLM)。这项试点研究利用 Qwen2.5-VL-3B-Instruct 的德语、罗马尼亚语和塞尔维亚语调查策展人引导的多语言艺术描述。我们从艺术品图像和元数据构建了一个并行的面向 BLV 的字幕语料库，并在固定骨干和培训预算下将特定于语言的 LoRA 适配器与单个多语言适配器进行比较。评估将自动词汇和基于嵌入的指标与大语言模型作为法官协议结合起来，该协议根据罗马尼亚小型 BLV 试点研究进行校准。在奥...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -990,7 +990,7 @@
     "abstract_en": "Recent advances in multimodal large language models (MLLMs) have demonstrated remarkable multi- and cross-modal integration capabilities. However, their potential for fine-grained emotion understanding remains systematically underexplored. While open-vocabulary multimodal emotion recognition (MER-OV) has emerged as a promising direction to overcome the limitations of closed emotion sets, no comprehensive evaluation of MLLMs in this context currently exists. To address this, our work presents the first large-scale benchmarking study of MER-OV on the OV-MERD dataset, evaluating 19 mainstream MLLMs , including general-purpose, modality-specialized, and reasoning-enhanced architectures. Through systematic analysis of model reasoning capacity, fusion strategies, contextual utilization, and prompt design, we provide key insights into the capabilities and limitations of current MLLMs for MER-OV. Our evaluation reveals that a two-stage, trimodal (audio, video, and text) fusion approach achieves optimal performance in MER-OV, with video emerging as the most critical modality. We further identify a surprisingly narrow gap between open- and closed-source LLMs. These findings establish essential benchmarks and offer practical guidelines for advancing open-vocabulary and fine-grained affective computing, paving the way for more nuanced and interpretable emotion AI systems. Associated code will be made publicly available upon acceptance.",
     "abstract_zh": "多模态大语言模型（MLLM）的最新进展展示了卓越的多模态和跨模态集成能力。然而，它们细粒度情感理解的潜力仍未得到系统性的探索。虽然开放词汇多模态情感识别 (MER-OV) 已成为克服封闭情感集局限性的一个有希望的方向，但目前在这种情况下还没有对 MLLM 进行全面的评估。为了解决这个问题，我们的工作在 OV-MERD 数据集上首次对 MER-OV 进行了大规模基准测试研究，评估了 19 种主流 MLLM，包括通用、模态专用和推理增强架构。通过对模型推理能力的系统分析，...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [
       "情感理解",
       "情感智能",
@@ -2106,7 +2106,7 @@
     "abstract_en": "Speech-based journaling provides both acoustic cues and semantically rich content, offering strong potential for mental health monitoring.But how well do current models infer indicators such as mood and stress from naturalistic data?We introduce a longitudinal corpus of 61 speakers and 769 daily recordings, labeled with the Multidimensional Mood Questionnaire and Perceived Stress Scale, to compare eGeMAPS and wav2vec2 models with GBERT-large and zero-shot Mistral-7B-Instruct.We reveal that linguistic models clearly dominate at the population-level: GBERT reaches .122concordance for arousal, and Mistral .466for valence and .360for stress, whereas acoustic results are near zero.Mistral, however, is geared towards inferring trait-like differences rather than daily speaker variations.The acoustics indicate a relation between pause variations and valence at the speaker-level.We conclude that our models are limited in their ability to monitor individuals and require personalization.",
     "abstract_zh": "基于语音的日记提供了声学线索和丰富的语义内容，为心理健康监测提供了强大的潜力。但是，当前的模型从自然数据中推断情绪和压力等指标的效果如何？我们引入了一个由 61 位说话者和 769 个日常录音组成的纵向语料库，并用多维情绪问卷和感知压力量表进行标记，以将 eGeMAPS 和 wav2vec2 模型与 GBERT-large 和零样本进行比较Mistral-7B-Instruct。我们揭示了语言模型在群体层面上明显占主导地位：GBERT 的唤醒度达到 0.122，Mistral 的效价达到 0.466，压力达到 0.360，而声学结果接近于零。然而，Mistral 旨在推断类似特质的差异...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [
       "情感智能"
     ],
@@ -4685,7 +4685,7 @@
       "Björn Wolfgang Schuller"
     ],
     "doi": "10.1007/s00530-026-02755-3",
-    "dblp_key": "",
+    "dblp_key": "journals/mms/XuTXZGS26",
     "paper_url": "https://doi.org/10.1007/s00530-026-02755-3",
     "pdf_url": "",
     "source_url": "https://openalex.org/W7224772274",
@@ -4765,7 +4765,7 @@
     "source_url": "https://dblp.org/rec/journals/bspc/HanWFYLZHLNCSQHGXWSY26.html",
     "openalex_id": "https://openalex.org/W7128015885",
     "openalex_author_id": "",
-    "cited_by_count": 3,
+    "cited_by_count": 4,
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
@@ -6138,7 +6138,7 @@
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 12,
+    "cited_by_count": 13,
     "topics": [
       "情感智能"
     ],
@@ -6206,7 +6206,7 @@
     "abstract_en": "BACKGROUND: Social media timelines contain rich signals of users' mental states but are too voluminous for direct clinical review. Although large language models (LLMs) demonstrate robust linguistic and summarization capabilities in general‑purpose tasks, distilling clinically relevant insights demands deeper psychological analysis and sensitivity to each individual's unique personality and context. Accurately capturing subtle, personalized affective and behavioral patterns remains a significant challenge for current models. A thorough, systematic evaluation of LLM‑generated clinical summaries is therefore essential to understand their readiness for real‑world mental health monitoring. OBJECTIVE: This study evaluates the ability of an LLM-based pipeline to generate clinically meaningful summaries of social media timelines, compared to summaries written by human clinicians. The summaries are structured along 3 key clinical aspects, including an overall mental health assessment, intrapersonal and interpersonal patterns, and mental state changes over time. METHODS: We use a recent state-of-the-art approach that combines a hierarchical variational autoencoder (VAE) with an LLM (Large Language Model-Meta AI 2 13-billion-parameter version; LLaMA2 13B). This method first summarizes the patient's history using the VAE and then transforms this summary into a clinical narrative using the LLM. We also test both single-step and multistep LLM-prompting techniques and devise comprehensive clinical prompts. For 30 social media timelines, model outputs were evaluated against human-written summaries through human ratings and expert qualitative analysis. Linguistic diversity was automatically measured as a proxy for personalization. RESULTS: Human summaries scored highest for factual consistency (3.75) and general usefulness (3.63). The timeline-hierarchical variational autoencoder (TH-VAE) model outperformed LLaMA for factual consistency (3.35 vs 3.08) and general usefulness (3.28 vs 3.38). Both 2-step models were comparable to humans in describing interpersonal and intrapersonal patterns (3.45-3.48 vs 3.33) and changes over time (3.42 vs 3.35-3.30). The naive LLaMA baseline scored lower on all criteria except factual consistency. Furthermore, a qualitative analysis observed that human summaries provided more accurate, deep, and personalized insights, while LLMs offered more exhaustive but generic descriptions. Quantitatively, linguistic diversity was higher in human summaries both at the semantic level (mean Cohen d=1.19) and at the surface level (mean Cohen d=1.31). CONCLUSIONS: At this time medium-size LLMs can generate largely accurate and informative clinical summaries of social media timelines, and advanced prompting boosts performance modestly. However, at the time of this writing, they underperform human clinicians in capturing subtle psychological nuances and individual idiosyncrasies. Future work should integrate domain‑specific fine‑tuning and enhanced context modeling to improve LLM clinical fidelity.",
     "abstract_zh": "背景：社交媒体时间线包含丰富的用户心理状态信号，但对于直接临床审查而言过于庞大。尽管大型语言模型 (LLM) 在通用任务中表现出强大的语言和总结能力，但提炼临床相关见解需要更深入的心理分析以及对每个人独特个性和背景的敏感性。准确捕捉微妙的、个性化的情感和行为模式仍然是当前模型的重大挑战。因此，对大语言模型生成的临床总结进行彻底、系统的评估对于了解他们对现实世界心理健康监测的准备情况至关重要。目的：这项研究评估了大语言模型的能力...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 1,
+    "cited_by_count": 2,
     "topics": [
       "情感大模型",
       "情感智能",
@@ -7293,13 +7293,15 @@
     "paper_url": "https://doi.org/10.48550/ARXIV.2606.07309",
     "pdf_url": "https://arxiv.org/pdf/2606.07309",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2606-07309",
-    "abstract_en": "Instruction-following audio language models (ALMs) can be augmented with explicit acoustic cues, yet it remains unclear whether such cues are used in a grounded way when the raw audio is already available. We study this question in speech emotion recognition (SER) by deriving six interpretable acoustic concept tokens from the standardised eGeMAPS paralinguistic feature set. These tokens summarise energy, pitch, dynamics, brightness, formants, and voice quality, and are appended to the textual prompt while the audio input is kept unchanged. Across the widely used FAU-Aibo and IEMOCAP benchmarks, aligned tokens improve unweighted average recall (UAR), whereas shuffled, conflicting, or corrupted tokens reduce performance relative to aligned tokens and shift confusions toward neutral. Importantly, predictions do not collapse under strong token perturbations, suggesting that the models are sensitive to the symbolic cue channel but remain partly anchored to the audio signal. We argue that token-only interventions provide a practical way to probe audio-grounded cue use, robustness, and interpretability in ALM-based affective computing.",
+    "abstract_en": "Reasoning over interpretable intermediate evidence has improved large language model (LLM) performance, but it remains unclear what reasoning should look like for audio language models (ALMs), where this evidence is continuous and acoustic. We study speech emotion recognition (SER) and propose to use interpretable acoustic concepts as such intermediate evidence. Before training ALMs to generate these concepts, we test their effectiveness in the oracle setting: six concept tokens (energy, pitch, brightness, dynamics, formants, and voice quality) derived label-free from eGeMAPS and appended to the prompt, with the audio input unchanged. Unlike prior work supplying acoustic descriptions to text-only LLMs, our ALMs also accept audio as input, letting us probe how textual and acoustic channels are integrated. Across FAU-Aibo and IEMOCAP, aligned tokens consistently improve unweighted average recall. Token-only interventions (shuffle, conflict, graded corruption) show that the gain is largely content-driven and degrades monotonically as token quality decreases, while perturbed-token conditions remain close to the audio-only baseline. This suggests that ALMs use symbolic acoustic evidence, but are not dominated by it, motivating models that generate such concepts themselves.",
     "abstract_zh": "可以通过明确的声学提示来增强遵循指令的音频语言模型（ALM），但尚不清楚当原始音频已经可用时是否以扎实的方式使用这些提示。我们通过从标准化 eGeMAPS 副语言特征集中派生出六个可解释的声学概念标记来研究语音情感识别 (SER) 中的这个问题。这些标记总结了能量、音高、动态、亮度、共振峰和语音质量，并附加到文本提示中，同时音频输入保持不变。在广泛使用的 FAU-Aibo 和 IEMOCAP 基准中，对齐的令牌可提高未加权平均召回率 (UAR)，而打乱、冲突或损坏的令牌相对于对齐的令牌会降低性能......",
     "abstract_source": "openalex_verified",
     "cited_by_count": 1,
     "topics": [
       "情感理解",
-      "情感智能"
+      "情感智能",
+      "情感大模型",
+      "多模态与大语言模型"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（54/4934）",
     "status": "预印本（arXiv/CoRR）",
@@ -7698,7 +7700,7 @@
     "abstract_en": "Text-to-speech (TTS) evaluation is an open challenge.While the primary target was \"naturalness,\" recent fidelity gains shifted focus toward \"appropriateness\" and whether speech is correct for its context.In this work, we examine how perception changes when the expected downstream use varies.We measure the appropriateness and human-likeness of five SOTA TTS systems across five domains: AI assistant, reader, actor, animated character, and spontaneous speaker.Results show appropriateness varies across domains independently of naturalness.While systems shine at reading, expressive domains remain challenging, and optimizing for one can degrade others.Furthermore, naturalness scores tend to penalize stylized speech while rewarding spontaneity.Finally, our study also highlights blind spots in onesize-fits-all evaluation metrics across more expressive domains.We demonstrate that TTS performance is not \"solved\" but depends on the target domain, requiring context-aware evaluation.",
     "abstract_zh": "文本转语音 (TTS) 评估是一项公开的挑战。虽然主要目标是“自然性”，但最近的保真度提升将焦点转向“适当性”以及语音是否适合其上下文。在这项工作中，我们研究了当预期的下游使用发生变化时感知如何变化。我们测量了跨五个领域的五个 SOTA TTS 系统的适当性和人类相似性：AI 助手、阅读器、演员、动画角色和自发演讲者。结果表明，适当性在不同领域中的变化与自然性无关。而系统表现出色在阅读中，表达领域仍然具有挑战性，对一个领域进行优化可能会降低其他领域的质量。此外，自然度分数往往会惩罚风格化的演讲，而奖励自发性。芬...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（54/4934）",
     "status": "已索引出版/会议记录",
@@ -9053,7 +9055,7 @@
     "openalex_author_id": "",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 7,
+    "cited_by_count": 8,
     "publication_types": "",
     "candidate_source": true,
     "source_kind": "Crossref ORCID-indexed author record",
@@ -9287,7 +9289,7 @@
     "abstract_en": "Differentiable frontends, such as the LEArnable Frontend (LEAF), have drawn increasing interest from the computer audition (CA) community combining the rigour of traditional signal processing techniques with the flexibility and potential of end-to-end deep learning approaches. Concretely, they promise the ability to automatically learn task-specific features, resulting in both higher performance and better interpretability of CA applications. With the adaptability of LEAF’s parameters being questioned in recent literature, we further dig into the reasons why LEAF does not adjust its parameters. We thus perform a detailed analysis investigating the effects of filterbank initialisation for LEAF in a wide, previously unmatched range of computer audition tasks, namely speech recognition, speech emotion recognition, acoustic scene classification, and bird activity detection. In line with literature, we report that performance stays constantly high irrespective of filterbank initialisation, so long as it covers the entire frequency spectrum, in which case adaptation is minimal. Crucially, however, a filterbank initialised with all frequency bands equally does change its centre frequencies and bandwidths, yet remains with a lower performance. This effect is seemingly independent of how information is spread across frequencies, as we confirm in an additional set of experiments with controlled frequency distributions. This points towards the critical role of initialisation and the inductive bias of LEAF and manifests concerns about the adaptability and interpretability of LEAF across many settings. The code for our experiments is publicly available under https://github.com/millinma/LEAFFrequencyAnalysis .",
     "abstract_zh": "可微前端，例如 LEArnable Frontend (LEAF)，将传统信号处理技术的严谨性与端到端深度学习方法的灵活性和潜力相结合，引起了计算机试镜 (CA) 社区越来越多的兴趣。具体来说，它们承诺能够自动学习特定于任务的功能，从而提高 CA 应用程序的性能和更好的可解释性。随着近期文献对LEAF参数适应性的质疑，我们进一步深入探究LEAF不调整其参数的原因。因此，我们进行了详细的分析，研究 LEAF 的滤波器组初始化在广泛的、以前无与伦比的计算范围中的影响...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 1,
+    "cited_by_count": 2,
     "topics": [
       "情感理解"
     ],
@@ -9375,7 +9377,7 @@
     "openalex_author_id": "",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 1,
+    "cited_by_count": 2,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "arXiv exact normalized-title match",
@@ -9740,7 +9742,7 @@
     "source_url": "https://openalex.org/W7225295032",
     "openalex_id": "https://openalex.org/W7225295032",
     "openalex_author_id": "https://openalex.org/A5077713342",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "abstract_en": "Despite growing interest in automated depression detection, existing benchmarks largely rely on conversational modalities, overlooking gait-based psychomotor cues and individual heterogeneity. The MPDD-AVG 2026 Challenge addresses these limitations by combining audio-visual interviews, wearable IMU-based gait sequences, personality and demographic annotations across Young and Elderly cohorts, each comprising 110 participants. We present the official baseline which independently encodes audio, visual, and gait sequences and fuses them with participant-level contextual representations. The benchmark includes three settings, i.e., Audio-Visual with Personality (A-V+P), Audio-Visual-Gait with Personality (A-V-G+P), and Gait with Personality (G+P), for binary/ternary classification, and PHQ-9 regression under a shared evaluation protocol. Results show that gait provides complementary information in several binary-classification settings and that modality effectiveness varies across age groups.",
     "abstract_zh": "尽管人们对自动抑郁症检测越来越感兴趣，但现有的基准在很大程度上依赖于对话方式，忽视了基于步态的精神运动线索和个体异质性。 MPDD-AVG 2026 挑战赛通过结合视听采访、基于可穿戴 IMU 的步态序列、年轻人和老年人群体的个性和人口统计注释来解决这些限制，每个群体由 110 名参与者组成。我们提出了官方基线，该基线独立编码音频、视觉和步态序列，并将它们与参与者级别的上下文表示融合。该基准包括三种设置，即视听个性化（A-V+P）、视听步态个性化（A-V-G+P）和步态个性化（G+...",
     "abstract_source": "openalex_verified",
@@ -11592,7 +11594,7 @@
     "abstract_en": "Despite recent advancements in speech emotion recognition (SER) models, state-of-the-art deep learning (DL) approaches face the challenge of the limited availability of annotated data. The advent of large language models (LLMs) has revolutionised our understanding of natural language, introducing emergent properties that broaden comprehension in language, speech, and vision. This paper explores the potential of LLMs, such as ChatGPT, to annotate abundant speech data with the goal of advancing the state-of-the-art in SER. Specifically, it proposes a method that integrates audio representations and gender information with textual prompts to enhance the annotation process using LLMs. Our evaluation encompasses single-shot and few-shots scenarios, revealing performance variability in SER. Notably, this work achieves improved results through data augmentation by incorporating ChatGPT-annotated samples into the existing datasets. Our work also uncovers new frontiers in speech emotion classification, highlighting the increasing significance of LLMs in this field moving forward.",
     "abstract_zh": "尽管语音情感识别（SER）模型最近取得了进展，但最先进的深度学习（DL）方法面临着注释数据可用性有限的挑战。大语言模型 (LLM) 的出现彻底改变了我们对自然语言的理解，引入了扩展语言、语音和视觉理解的新兴属性。本文探讨了 LLM（例如 ChatGPT）注释丰富语音数据的潜力，其目标是推进 SER 的最新技术。具体来说，它提出了一种将音频表示和性别信息与文本提示相结合的方法，以增强使用大语言模型的注释过程。我们的评估包括单镜头和少镜头场景......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 48,
+    "cited_by_count": 50,
     "topics": [
       "情感理解"
     ],
@@ -11797,6 +11799,67 @@
     ],
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
+    "category_id": "general_nlp_ai",
+    "primary_category": "自然语言处理、多模态学习与通用方法"
+  },
+  {
+    "title": "Speaker vs Noise Conditioning for Adaptive Speech Enhancement",
+    "title_en": "Speaker vs Noise Conditioning for Adaptive Speech Enhancement",
+    "title_zh": "发言人与噪声调节的自适应语音增强",
+    "year": 2025,
+    "venue": "ITG Speech",
+    "authors": [
+      "Michael Müller",
+      "Hendrik Schröter",
+      "Andreas Triantafyllopoulos",
+      "Iosif Tsangko",
+      "Björn W. Schuller"
+    ],
+    "doi": "",
+    "dblp_key": "conf/ITGspeech/TriantafyllopoulosTMSS25",
+    "paper_url": "",
+    "pdf_url": "",
+    "source_url": "https://dblp.org/rec/conf/ITGspeech/TriantafyllopoulosTMSS25",
+    "abstract_en": "",
+    "abstract_zh": "",
+    "abstract_source": "",
+    "cited_by_count": 0,
+    "topics": [],
+    "verification": "DBLP官方SPARQL作者PID核验（54/4934，2026-12-09更新）",
+    "status": "已索引出版/会议记录",
+    "source_kind": "dblp_sparql_verified",
+    "record_id": "bjorn_schuller_0598ef84cfc076c9",
+    "global_record_id": "0598ef84cfc076c9",
+    "scholar_id": "bjorn_schuller",
+    "scholar_name": "Björn W. Schuller",
+    "scholar_ids": [
+      "bjorn_schuller"
+    ],
+    "scholar_names": [
+      "Björn W. Schuller"
+    ],
+    "source_record_ids": [
+      "bjorn_schuller_0598ef84cfc076c9"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "bjorn_schuller": {
+        "category_id": "general_nlp_ai",
+        "label": "自然语言处理、多模态学习与通用方法",
+        "scholar_name": "Björn W. Schuller",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "Björn W. Schuller：自然语言处理、多模态学习与通用方法"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_nlp_ai",
     "primary_category": "自然语言处理、多模态学习与通用方法"
   },
@@ -12599,7 +12662,7 @@
     "abstract_en": "The rapid advancement of communicative artificial intelligence (ComAI) is profoundly impacting science communication, offering new opportunities for easier and more audience-oriented communication. However, it also poses several challenges for its practice. Based on a narrative review of literature on science communication and ComAI quality, this article develops a framework of quality principles for science communication with ComAI. The framework identifies the quality dimensions of scientific integrity, human-centricity, ethical responsiveness, inclusive impact, and governance. We discuss applications of this framework in technology development, practitioner training, guideline development, and quality evaluation. This work aims to foster critical discussions on the normative standards for ComAI use in this field.",
     "abstract_zh": "通信人工智能（ComAI）的快速发展正在深刻地影响科学传播，为更轻松、更面向受众的通信提供了新的机会。然而，它也给其实践带来了一些挑战。基于对科学传播和 ComAI 质量文献的叙述性回顾，本文开发了 ComAI 科学传播的质量原则框架。该框架确定了科学诚信、以人为本、道德响应、包容性影响和治理的质量维度。我们讨论该框架在技术开发、从业人员培训、指南制定和质量评估中的应用。这项工作旨在促进...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 18,
+    "cited_by_count": 19,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5043060302）",
     "status": "已索引出版记录",
@@ -12853,7 +12916,7 @@
     "abstract_en": "The continuous development of artificial intelligence (AI) theory has propelled this field to unprecedented heights, owing to the relentless efforts of scholars and researchers. In the medical realm, AI takes a pivotal role, leveraging robust machine learning (ML) algorithms. AI technology in medical imaging aids physicians in X-ray, computed tomography (CT) scans, and magnetic resonance imaging (MRI) diagnoses, conducts pattern recognition and disease prediction based on acoustic data, delivers prognoses on disease types and developmental trends for patients, and employs intelligent health management wearable devices with human-computer interaction technology to name but a few. While these well-established applications have significantly assisted in medical field diagnoses, clinical decision-making, and management, collaboration between the medical and AI sectors faces an urgent challenge: How to substantiate the reliability of decision-making? The underlying issue stems from the conflict between the demand for accountability and result transparency in medical scenarios and the black-box model traits of AI. This article reviews recent research grounded in explainable artificial intelligence (XAI), with an emphasis on medical practices within the visual, audio, and multimodal perspectives. We endeavor to categorize and synthesize these practices, aiming to provide support and guidance for future researchers and healthcare professionals.",
     "abstract_zh": "在学者和研究人员的不懈努力下，人工智能（AI）理论的不断发展将这一领域推向了前所未有的高度。在医疗领域，人工智能利用强大的机器学习 (ML) 算法发挥着关键作用。医学影像领域的AI技术可以帮助医生进行X光、CT、MRI诊断，基于声学数据进行模式识别和疾病预测，为患者提供疾病类型和发展趋势的预测，以及采用具有人机交互技术的智能健康管理可穿戴设备等。虽然这些成熟的应用程序具有显着的...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 150,
+    "cited_by_count": 152,
     "topics": [
       "多模态与大语言模型",
       "医学影像与脑疾病诊断"
@@ -13283,7 +13346,7 @@
     "abstract_en": "Navigating the complexities of Autism Spectrum Disorder (ASD) diagnosis and intervention requires a nuanced approach that addresses both the inherent variability in therapeutic practices and the imperative for scalable solutions. This paper presents a transformative Robot-Enhanced Therapy (RET) framework, leveraging an intricate amalgamation of an Adaptive Boosted 3D biomarker approach and Saliency Maps generated through Kernel Density Estimation. By seamlessly integrating these methodologies through majority voting, the framework pioneers a new frontier in automating the assessment of ASD levels and Autism Diagnostic Observation Schedule (ADOS) scores, offering unprecedented precision and efficiency. Drawing upon the rich tapestry of the DREAM Dataset, encompassing data from 61 children, this study meticulously crafts novel features derived from diverse modalities including body skeleton, head movement, and eye gaze data. Our 3D bio-marker approach achieves a remarkable predictive prowess, boasting a staggering 95.59% accuracy and an F1 score of 92.75% for ASD level prediction, alongside an RMSE of 1.78 and an R-squared value of 0.74 for ADOS score prediction. Furthermore, the introduction of a pioneering saliency map generation method, harnessing gaze data, further enhances predictive models, elevating ASD level prediction accuracy to an impressive 97.36%, with a corresponding F1 score of 95.56%. Beyond technical achievements, this study underscores RET's transformative potential in reshaping ASD intervention paradigms, offering a promising alternative to Standard Human Therapy (SHT) by mitigating therapist variability and providing scalable therapeutic approaches. While acknowledging limitations in the research, such as sample constraints and model generalizability, our findings underscore RET's capacity to revolutionize ASD management.",
     "abstract_zh": "应对自闭症谱系障碍 (ASD) 诊断和干预的复杂性需要采取细致入微的方法，既解决治疗实践中固有的可变性，又需要可扩展的解决方案。本文提出了一种变革性的机器人增强治疗 (RET) 框架，利用自适应增强 3D 生物标记方法和通过核密度估计生成的显着性图的复杂组合。通过多数投票无缝集成这些方法，该框架开创了自动评估 ASD 水平和自闭症诊断观察表 (ADOS) 分数的新领域，提供了前所未有的精度和效率。借鉴 D 丰富的挂毯......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 23,
+    "cited_by_count": 25,
     "topics": [
       "多模态与大语言模型",
       "医学影像与脑疾病诊断"
@@ -13856,7 +13919,7 @@
     "abstract_en": "Digital mental health interventions (DMHIs) have become increasingly prominent as scalable solutions to address global mental health needs. However, many existing tools lack the emotional sensitivity required to foster meaningful engagement and therapeutic effectiveness. Affective computing, a field focused on designing systems capable of detecting and responding to human emotions, offers promising advancements to the emotional responsiveness of these digital interventions. This narrative review examines how affective computing methods such as emotion recognition, sentiment analysis, emotion synthesis, and audiovisual and physiological signal processing, are being integrated into DMHIs to enhance user engagement and improve clinical outcomes. The findings suggest that emotionally adaptive systems can strengthen user engagement, simulate empathy, and support more personalized care. Early studies indicate potential benefits in terms of symptom reduction and user satisfaction, though clinical validation remains limited. Challenges such as algorithmic bias, privacy concerns, and the need for ethical design frameworks continue to shape the development of this emerging field. By synthesizing current trends, technological advancements, and ethical considerations, this review highlights the potential of affective computing in digital mental health and identifies key directions for future research and implementation.",
     "abstract_zh": "作为满足全球心理健康需求的可扩展解决方案，数字心理健康干预措施 (DMHI) 已变得越来越重要。然而，许多现有工具缺乏促进有意义的参与和治疗效果所需的情感敏感性。情感计算是一个专注于设计能够检测和响应人类情感的系统的领域，它为这些数字干预的情感响应提供了有希望的进步。这篇叙述性评论探讨了如何将情感计算方法（例如情感识别、情感分析、情感合成以及视听和生理信号处理）集成到 DMHI 中，以增强用户参与度并改善临床结果……",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 63,
+    "cited_by_count": 64,
     "topics": [
       "情感理解",
       "情感智能",
@@ -13925,7 +13988,7 @@
     "abstract_en": "Affective Computing (AC) has enabled Artificial Intelligence (AI) systems to recognise, interpret, and respond to human emotions - a capability also known as Artificial Emotional Intelligence (AEI). It is increasingly seen as an important component of Artificial General Intelligence (AGI). We discuss whether in order to peruse this goal, AI benefits from moving beyond emotion recognition and synthesis to develop internal emotion-like states, which we term as Artificial Emotion (AE). This shift potentially allows AI to benefit from the paradigm of `inner emotions' in ways we - as humans - do. Although recent research shows early signs that AI systems may exhibit AE-like behaviours, a clear framework for how emotions can be realised in AI remains underexplored. In this paper, we discuss potential advantages of AE in AI, review current manifestations of AE in machine learning systems, examine emotion-modulated architectures, and summarise mechanisms for modelling and integrating AE into future AI. We also explore the ethical implications and safety risks associated with `emotional' AGI, while concluding with our opinion on how AE could be beneficial in the future.",
     "abstract_zh": "情感计算 (AC) 使人工智能 (AI) 系统能够识别、解释和响应人类情感，这种能力也称为人工情感智能 (AEI)。它越来越被视为通用人工智能（AGI）的重要组成部分。我们讨论了为了实现这一目标，人工智能是否可以从情感识别和合成之外发展出类似情感的内部状态，我们将其称为人工情感（AE）。这种转变可能使人工智能能够像我们人类一样从“内在情感”范式中受益。尽管最近的研究显示人工智能系统可能表现出类似 AE 的行为的早期迹象，但关于如何在人工智能记忆中实现情感的清晰框架......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 14,
+    "cited_by_count": 15,
     "topics": [
       "情感理解",
       "情感智能"
@@ -15099,12 +15162,16 @@
     "paper_url": "https://doi.org/10.1016/j.medp.2025.100085",
     "pdf_url": "https://doi.org/10.1016/j.medp.2025.100085",
     "source_url": "https://openalex.org/W4409953926",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "In the past decade, information technologies (e.g., artificial intelligence (AI), big data, wearables) have deeply influenced the field of mental health. As a typical breaking-through idea, computational psychophysiology (CPP) has changed the paradigm of mental healthcare from traditional \"symptom description-driven\" to \"data-driven\". 1 In this rapidly evolving landscape, AI-powered tools like ChatGPT are further revolutionizing the field, marking a significant milestone in the AI era. This technological leap is closely tied to the emergence of foundation models (FMs), which have set a new benchmark in AI development. Foundation Models represent a significant advancement by offering large, pre-trained models that can be fine-tuned for a wide variety of tasks. Their ability to process diverse data types-ranging from text and images to video and structured data-enables them to solve complex problems across numerous domains, including mental health. 2 Built on transformer architectures and trained on massive datasets in an unsupervised manner, these models generate generalizable features that make them highly adaptable for downstream tasks. An overview of how FMs contribute across the key stages of digital mental health-ranging from data acquisition to adaptive feedback-is illustrated in Fig. 1. Recent advancements in AI-enabled systems have significantly impacted mental health, including emotion recognition and personalized interventions. A notable application of FMs is the development of AI-powered chatbots 3 , like GPT-4, for psychiatric assessments and automated patient communication, enabling non-invasive mental health screening and transforming how healthcare providers interact with patients and make clinical decisions. These models leverage clinical records, sensor data, and biometric readings to predict depression, anxiety, and stress, offering real-time monitoring and dynamic treatment adjustments. FMs are also used in emotion recognition systems that analyze multimodal inputs,",
+    "abstract_zh": "在过去的十年中，信息技术（例如人工智能（AI）、大数据、可穿戴设备）深刻地影响了心理健康领域。作为一个典型的突破性理念，计算心理生理学（CPP）已经将心理健康护理的范式从传统的“症状描述驱动”转变为“数据驱动”。在这个快速发展的环境中，像 ChatGPT 这样的 AI 驱动工具正在进一步革新这一领域，标志着 AI 时代的一个重要里程碑。这一技术飞跃与基础模型（FMs）的出现密切相关，基础模型在 AI 发展中设定了新的标杆。基础模型通过提供大型的预训练模型，可以针对广泛的下游任务进行微调，代表了显著的进步...",
+    "abstract_source": "openalex_verified",
     "cited_by_count": 8,
     "topics": [
-      "情感智能"
+      "情感智能",
+      "情感大模型",
+      "情感理解",
+      "多模态与大语言模型",
+      "医学影像与脑疾病诊断"
     ],
     "verification": "OpenAlex作者实体与机构消歧核验（A5043060302）",
     "status": "已索引出版记录",
@@ -15248,7 +15315,7 @@
     "abstract_en": "While current emotional text-to-speech (TTS) systems can generate highly intelligible emotional speech, achieving fine control over emotion rendering of the output speech still remains a significant challenge. In this paper, we introduce ParaEVITS, a novel emotional TTS framework that leverages the compositionality of natural language to enhance control over emotional rendering. By incorporating a text-audio encoder inspired by ParaCLAP, a contrastive language-audio pretraining (CLAP) model for computational paralinguistics, the diffusion model is trained to generate emotional embeddings based on textual emotional style descriptions. Our framework first trains on reference audio using the audio encoder, then fine-tunes a diffusion model to process textual inputs from ParaCLAP’s text encoder. During inference, speech attributes such as pitch, jitter, and loudness are manipulated using only textual conditioning. Our experiments demonstrate that ParaEVITS effectively control emotion rendering without compromising speech quality. Speech demos are publicly available1.",
     "abstract_zh": "虽然当前的情感文本转语音（TTS）系统可以生成高度可理解的情感语音，但实现对输出语音的情感渲染的精细控制仍然是一个重大挑战。在本文中，我们介绍了 ParaEVITS，这是一种新颖的情感 TTS 框架，它利用自然语言的组合性来增强对情感渲染的控制。通过结合受 ParaCLAP（一种用于计算副语言学的对比语言音频预训练 (CLAP) 模型）启发的文本音频编码器，扩散模型经过训练，可根据文本情感风格描述生成情感嵌入。我们的框架首先使用音频编码器对参考音频进行训练，然后微调扩散模型以......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 16,
+    "cited_by_count": 17,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（54/4934）",
     "status": "已索引出版/会议记录",
@@ -15770,7 +15837,7 @@
     "abstract_en": "The advent of text-to-video generation models has revolutionized content creation as it produces high-quality videos from textual prompts. However, concerns regarding inherent biases in such models have prompted scrutiny, particularly regarding gender representation. Our study investigates the presence of gender bias in OpenAI’s Sora, a state-of-the-art text-to-video generation model. We uncover significant evidence of bias by analyzing the generated videos from a diverse set of gender-neutral and stereotypical prompts. The results indicate that Sora disproportionately associates specific genders with stereotypical behaviors and professions, which reflects societal prejudices embedded in its training data.",
     "abstract_zh": "文本到视频生成模型的出现彻底改变了内容创建，因为它可以根据文本提示生成高质量的视频。然而，对此类模型固有偏见的担忧引发了审查，特别是在性别代表性方面。我们的研究调查了 OpenAI 的 Sora（一种最先进的文本到视频生成模型）中是否存在性别偏见。我们通过分析根据不同的中性和刻板提示生成的视频，发现了偏见的重要证据。结果表明，Sora 不成比例地将特定性别与刻板行为和职业联系起来，这反映了其训练数据中嵌入的社会偏见。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 21,
+    "cited_by_count": 25,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（54/4934）",
     "status": "已索引出版/会议记录",
@@ -16039,7 +16106,7 @@
     "abstract_en": "As e-health offerings rapidly expand, they are transforming and challenging traditional mental health care systems globally, presenting both promising opportunities and significant risks. This article critically examines the potential and pitfalls of integrating digital technologies into mental health care, particularly in the realms of diagnosis, prevention, and treatment. It explores current advancements and evidence-based practices, and provides a vision for how future technologies can evolve responsibly to meet mental health needs. The article concludes with the TEQUILA framework, addressing essential elements and challenges for fostering a beneficial and ethical future. A responsible future for digital mental health requires building Trust by ensuring data privacy, security, and transparency in AI-driven decisions, along with Evidence-based and robust regulatory oversight to maintain Quality. Usability, design, usability tailored to diverse needs, and ethical alignment with users' Interests will all be essential, while Liability and Accreditation standards will safeguard accountability in this evolving landscape.",
     "abstract_zh": "标准将在这个不断变化的环境中保障问责制。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 222,
+    "cited_by_count": 224,
     "topics": [
       "情感智能"
     ],
@@ -19325,7 +19392,7 @@
     "abstract_en": "Although speech emotion recognition (SER) has advanced significantly with deep learning, annotation remains a major hurdle. Human annotation is not only costly but also subject to inconsistencies annotators often have different preferences and may lack the necessary contextual knowledge, which can lead to varied and inaccurate labels. Meanwhile, Large Language Models (LLMs) have emerged as a scalable alternative for annotating text data. However, the potential of LLMs to perform emotional speech data annotation without human supervision has yet to be thoroughly investigated. To address these problems, we apply GPT-4o to annotate a multimodal dataset collected from the sitcom Friends, using only textual cues as inputs. By crafting structured text prompts, our methodology capitalizes on the knowledge GPT-4o has accumulated during its training, showcasing that it can generate accurate and contextually relevant annotations without direct access to multimodal inputs. Therefore, we propose MELT, a multimodal emotion dataset fully annotated by GPT-4o. We demonstrate the effectiveness of MELT by fine-tuning four self-supervised learning (SSL) backbones and assessing speech emotion recognition performance across emotion datasets. Additionally, our subjective experiments\\' results demonstrate a consistence performance improvement on SER.",
     "abstract_zh": "尽管语音情感识别 (SER) 通过深度学习取得了显着进步，但注释仍然是一个主要障碍。人工注释不仅成本高昂，而且容易出现不一致的情况，注释者通常有不同的偏好，并且可能缺乏必要的上下文知识，这可能导致标签多样化且不准确。与此同时，大型语言模型 (LLM) 已成为注释文本数据的可扩展替代方案。然而，大语言模型在没有人类监督的情况下执行情感语音数据注释的潜力尚未得到彻底研究。为了解决这些问题，我们应用 GPT-4o 来注释从情景喜剧《老友记》收集的多模态数据集，仅使用文本提示作为输入。通过精心设计结构化...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "topics": [
       "情感大模型",
       "情感理解",
@@ -19437,7 +19504,7 @@
     "openalex_author_id": "https://openalex.org/A5058509635",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 81,
+    "cited_by_count": 82,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -19989,7 +20056,7 @@
     "abstract_en": "Despite recent progress in learned image compression, current image codecs still struggle to maintain realistic reconstructions at low bit-rates, often producing structured artifacts such as grid patterns or repetitive textures, even when trained with perceptual or adversarial losses. We introduce PerCoV2, an ultra-low bit-rate perceptual image compression system that unifies semantic tokenization, flow-based generation, and learned entropy modeling within a single framework. Building on the fully open flow-based SANA architecture, PerCoV2 introduces a novel resolution-adaptive 1D query-based tokenizer that produces compact semantic image tokens with a dual role in flow matching: providing a data-dependent reconstruction prior for initialization and a conditioning signal for flow-based refinement. By explicitly decoupling semantic representation from perceptual generation, our dual representation simplifies the flow-based learning objective, leading to more stable optimization and improved perceptual compression performance. PerCoV2 further introduces a dedicated 1D masked entropy model to improve rate efficiency and optional decoder-side multimodal enhancement via a vision-language model (Molmo) without increasing the transmitted bit budget. On MSCOCO-30k, PerCoV2 achieves state-of-the-art statistical fidelity, measured by FID and KID, across ultra-low and extreme bit-rates (0.0015-0.025 bpp). When trained solely on the general-purpose SA-1B dataset, PerCoV2 further demonstrates strong zero-shot generalization to widely adopted high-resolution benchmarks, including DIV2K and CLIC 2020, achieving competitive statistical fidelity with the current leading method, AEIC-ME. Finally, we introduce PerCoV2-distilled, a practical single-step variant derived from multi-step flow matching that accelerates decoding by 5.37x over PerCoV1, while preserving perceptual compression performance.",
     "abstract_zh": "尽管在学习型图像压缩方面近期取得了一些进展，但现有的图像编码器在低比特率下仍难以保持逼真的重建效果，往往产生结构化的伪影，如网格图案或重复纹理，即使在使用感知损失或对抗损失训练时也是如此。我们提出了PerCoV2，一种超低比特率的感知图像压缩系统，将语义标记化、基于流的生成和学习熵建模统一在单一框架内。在完全开放的基于流的SANA架构基础上，PerCoV2引入了一种新颖的分辨率自适应1D查询式标记器，该标记器生成紧凑的语义图像标记，并在流匹配中具有双重作用：为初始化提供数据依赖的重建先验…",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 3,
+    "cited_by_count": 4,
     "topics": [
       "多模态与大语言模型"
     ],

@@ -418,6 +418,16 @@
   abstract = {Critique ability, defined as the capacity to identify and rectify flaws in text generation, is crucial for the applications of Large Language Models (LLMs). As a meta-cognitive capability, enhancing the critique ability of LLMs poses significant challenges. Recent studies have proposed improving this ability through fine-tuning on critique datasets. However, the static data distribution of existing datasets often leads to a mismatch between the training data and the diverse optimization needs of target models, thereby hindering their effectiveness. To address this issue, we introduce a novel Dynamic Iterative Data Distribution Optimization Method (DIDD) that dynamically adjusts training data distributions to align with the specific optimization requirements of target models. Specifically, DIDD detects the vulnerable data distribution of target optimization models by conducting the meta-critique on synthesized test set. The detected vulnerable data distribution are then leveraged to construct the training dataset that aligns with target model more closely, improving the effectiveness of the training dataset. Extensive experimental results across four benchmarks demonstrate that our proposed DIDD effectively alleviates the mismatch between the training dataset and target optimization models.},
 }
 
+@misc{bin_hu_9de18136be38f3a4,
+  title = {Toward Patient-Centered Human–AI Collaboration in Traditional Chinese Medicine},
+  author = {Jinfeng Sun and Hang Li and Jingyu Liu and Bin Hu},
+  year = {2026},
+  doi = {10.1109/tcss.2026.3751796},
+  url = {https://doi.org/10.1109/tcss.2026.3751796},
+  howpublished = {IEEE Transactions on Computational Social Systems},
+  annotation = {中文辅助译名：面向以患者为中心的中医人机协作},
+}
+
 @misc{bin_hu_4bfc3a8eafa5,
   title = {A Pattern and Polarization Reconfigurable Circular Patch Antenna},
   author = {Guo‐Ping Gao and Wen‐Di Guo and Jin‐Ming Bai and Li‐Jun Jin and Ge Ma and Bin Hu},
@@ -1263,6 +1273,7 @@
   url = {https://doi.org/10.48550/ARXIV.2610.33057},
   howpublished = {CoRR},
   annotation = {中文辅助译名：DRA-SAM：基于分歧驱动的引用主动SAM，用于低空无人机引用分割},
+  abstract = {Referring segmentation in low-altitude drone imagery requires distinguishing small, visually similar instances under complex linguistic and spatial constraints. Global inference may yield multiple plausible masks or leave the intended referent insufficiently represented, motivating selective local re-inference. We propose DRA-SAM, a disagreement-driven framework that allocates an additional inference pass according to competing referential hypotheses and an unresolved state. A lightweight EvidenceScorer estimates beliefs over existing candidates and the unresolved state. A training-free Referential Disagreement LOOK policy balances belief-weighted candidate competition and unresolved-region coverage to select a crop for local re-inference. The same benchmark-adapted SAM3-I backbone processes the selected region, and the resulting evidence updates existing hypotheses and introduces new candidates. Among the compared methods, DRA-SAM achieves state-of-the-art performance on six of seven test metrics on both RIS-LAD and UAVid-RIS, including mIoU and P@0.5-P@0.9, and on all seven RIS-LAD validation metrics. On RIS-LAD, DRA-SAM improves the matched global SAM3-I baseline from 49.55 to 52.34 mIoU and from 46.80 to 58.05 P@0.5. On UAVid-RIS, the independently adapted DRA-SAM achieves 73.26 mIoU and 86.86 P@0.5. Controlled crop-policy comparisons demonstrate the effectiveness of disagreement-guided crop selection, while target-size analysis reveals particularly pronounced gains for a},
 }
 
 @misc{bin_hu_1fd1dc7690af,
@@ -1353,6 +1364,7 @@
   url = {https://doi.org/10.48550/ARXIV.2610.28109},
   howpublished = {CoRR},
   annotation = {中文辅助译名：FIT-MAC：一个用于稳健视觉-语言-行动模型的闭环多智能体框架},
+  abstract = {Vision-language-action (VLA) models have achieved strong performance on standard robotic manipulation benchmarks. However, their reliability can degrade substantially when task conditions deviate from the nominal setting. Perturbations in object positions and task instructions may lead to complete task failure. Existing VLA policies generally lack an explicit runtime mechanism for distinguishing these failure modes and selecting an appropriate recovery strategy. To systematically mitigate this issue, we propose FIT-MAC, a failure-aware, closed-loop multi-agent control framework for improving the robustness of VLA policies at inference time. FIT-MAC augments a VLA policy with an inference-time control layer. First, the Planner Agent parses the language instruction into a structured task specification that captures the manipulation goal and spatial constraints, and the Grounder Agent resolves each instruction-level reference to a visual target. Next, the Verifier Agent tracks phase-specific execution progress, distinguishes target-binding errors from local execution failures, and determines whether intervention is warranted. The Correction Agent then routes permitted interventions to target rebinding or bounded grasping or placement recovery, depending on the failure type. When no intervention is required, the pretrained VLA remains the default action generator. Extensive experiments on LIBERO-PRO demonstrate that FIT-MAC improves robustness across multiple VLA backbones, consi},
 }
 
 @misc{bin_hu_f9eb08f6c7ad,
@@ -1429,6 +1441,16 @@
   annotation = {中文辅助译名：HM-RAG：通过分层进行长视频推理和异常检测多智能体检索增强生成},
 }
 
+@misc{bin_hu_18b178ad6c2527cc,
+  title = {I $^2$ DTL: Intra- and Inter-Modal Dual-Context Topological Learning for Emotion Recognition in Conversations},
+  author = {Yulan Ma and Fangkun Li and Dongfang Xu and Bin Hu and Yang Li},
+  year = {2026},
+  doi = {10.1109/taffc.2026.3760528},
+  url = {https://doi.org/10.1109/taffc.2026.3760528},
+  howpublished = {IEEE Transactions on Affective Computing},
+  annotation = {中文辅助译名：I $^2$ DTL：面向对话中情绪识别的跨模态与模态内双上下文拓扑学习},
+}
+
 @misc{bin_hu_cbb5edf35560,
   title = {MAMILS: A Memory-Aware Multiobjective Scheduler for Real-Time Embedded EEG Depression Diagnosis},
   author = {Fuze Tian and Lixin Zhang and Qi Pan and Jingyu Liu and Qinglin Zhao and Bin Hu},
@@ -1489,6 +1511,7 @@
   url = {https://doi.org/10.48550/ARXIV.2610.27656},
   howpublished = {CoRR},
   annotation = {中文辅助译名：PACE-MoE：用于医学视觉定位的自适应域采样与特定域LoRA},
+  abstract = {Medical visual grounding requires models to align clinical descriptions with spatial evidence across heterogeneous imaging domains. However, existing multi-domain post-training strategies typically rely on fixed domain sampling and shared parameter updates, overlooking the need to adapt both which domains receive training and where their updates are applied. To address this issue, we propose PACE-MoE, a policy-guided framework that jointly performs adaptive domain sampling and domain-specific adaptation for medical visual grounding. PACE dynamically assesses the training value of each imaging domain from current-policy feedback and progressively adjusts domain coverage through domain admission, replay, and final all-domain balancing. Meanwhile, domain-specific LoRA adapters route updates to the corresponding imaging domains while preserving the pretrained backbone and visual encoder. This coordinated design aligns training-data allocation with parameter adaptation without modifying the original reward formulation or Group Relative Policy Optimization (GRPO) objective. Experiments across seven medical imaging domains show that PACE-MoE consistently improves grounding performance over fixed-domain training, achieving a 3.64% relative improvement in mean box IoU over the Vanilla baseline. Under matched domain-specific adapter architectures, adaptive sampling alone further improves mean box IoU by 2.07%, demonstrating the benefit of policy-guided domain allocation. These results },
 }
 
 @misc{bin_hu_3bd146a054fcd70c,
@@ -2373,6 +2396,7 @@
   url = {https://doi.org/10.1016/j.medp.2025.100085},
   howpublished = {Medicine Plus},
   annotation = {中文辅助译名：数字心理健康的基础模型：点燃黎明},
+  abstract = {In the past decade, information technologies (e.g., artificial intelligence (AI), big data, wearables) have deeply influenced the field of mental health. As a typical breaking-through idea, computational psychophysiology (CPP) has changed the paradigm of mental healthcare from traditional "symptom description-driven" to "data-driven". 1 In this rapidly evolving landscape, AI-powered tools like ChatGPT are further revolutionizing the field, marking a significant milestone in the AI era. This technological leap is closely tied to the emergence of foundation models (FMs), which have set a new benchmark in AI development. Foundation Models represent a significant advancement by offering large, pre-trained models that can be fine-tuned for a wide variety of tasks. Their ability to process diverse data types-ranging from text and images to video and structured data-enables them to solve complex problems across numerous domains, including mental health. 2 Built on transformer architectures and trained on massive datasets in an unsupervised manner, these models generate generalizable features that make them highly adaptable for downstream tasks. An overview of how FMs contribute across the key stages of digital mental health-ranging from data acquisition to adaptive feedback-is illustrated in Fig. 1. Recent advancements in AI-enabled systems have significantly impacted mental health, including emotion recognition and personalized interventions. A notable application of FMs is the dev},
 }
 
 @misc{bin_hu_67bdadb9a6d573b5,
