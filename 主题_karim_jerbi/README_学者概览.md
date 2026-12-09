@@ -1,6 +1,6 @@
 # 卡里姆·杰尔比（Karim Jerbi）论文与开源资源
 
-检索更新截至 2026-12-03，按全历史生涯已核实身份范围收集。
+检索更新截至 2026-12-09，按全历史生涯已核实身份范围收集。
 
 - **身份/单位**：Université de Montréal / Mila / UNIQUE；REVE合作团队
 - **英文姓名**：Karim Jerbi · **ORCID**：[0000-0002-3790-9651](https://orcid.org/0000-0002-3790-9651) · **DBLP**：[03/3229](https://dblp.org/pid/03/3229.html)

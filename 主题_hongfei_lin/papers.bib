@@ -188,6 +188,17 @@
   abstract = {Stance detection requires identifying an author's attitude toward a given target, sometimes based on conversational context. Jev, a specialized decision model designed for structured decision-making, offers an alternative to general-purpose large language models (LLMs). In this work, we evaluate Jev on two stance detection datasets, VAST (English texts) and ZS-CSD (Chinese conversations), comparing it with four general-purpose LLMs and two fine-tuned models. Results show that Jev achieves competitive performance on VAST, matching GPT-5.6 and outperforming the other general-purpose LLMs. However, it falls behind stronger LLMs on ZS-CSD, particularly in distinguishing favor from against. Further analysis suggests that this limitation may be related to understanding reply relationships and stance direction rather than conversation length alone. These findings highlight both the potential and limitations of Jev for stance detection.},
 }
 
+@misc{hongfei_lin_dba4bab68e2fab5b,
+  title = {Domain-Guided Mixture-of-Experts for Cross-Domain Large Language Model-Generated Text Detection},
+  author = {Hongfei Lin and Zhikui Chen and Bo Xu and Yang Tian and Zihan Bai},
+  year = {2026},
+  doi = {10.1109/LSP.2026.3742322},
+  url = {https://doi.org/10.1109/LSP.2026.3742322},
+  howpublished = {IEEE Signal Process. Lett.},
+  annotation = {中文辅助译名：领域引导的专家混合用于跨领域大语言模型生成文本检测},
+  abstract = {Reliable detection of large language model (LLM) generated text remains challenging when training and test data differ in text domains and underlying generators. To address this problem, we develop a domain-guided detection framework that integrates multi-task Mixture-of-Experts (MMoE) representation learning, domain-supervised expert routing, and supervised contrastive learning. Specifically, a first-stage MMoE module learns complementary representations for domain recognition and LLM-generated text detection through task-specific gates over shared experts. The domain representation is further trans formed and fused with the detection representation to support the subsequent classification stage. A second-stage MoE classifier then uses an auxiliary domain-classification objective to directly supervise its routing distribution, encouraging domain-related expert specialization while allowing each input to be adaptively processed by multiple detection experts. This design does not rely on an explicit expert-utilization balancing regularizer. In addition, supervised contrastive learning is applied to the fused detection representation to improve class discrimination and promote more transferable representations under distribution shifts. Experiments on the English track of SemEval-2024 Task 8 demonstrate that the proposed framework achieves strong performance on the adversarial Outfox test set, with an accuracy of 0.925. Generator-wise evaluation further shows stable detection p},
+}
+
 @misc{hongfei_lin_96d36a0d78a21a5c,
   title = {Geometric insights into the relationship between weight landscape and generalization},
   author = {Yuanyu Zhang and Hongfei Lin and Bo Xu and Yuanyuan Sun and Zhixing Lu and Paerhati Tulajiang},
@@ -289,6 +300,7 @@
   url = {https://doi.org/10.48550/ARXIV.2610.21477},
   howpublished = {CoRR},
   annotation = {中文辅助译名：用于从病人笔记进行可靠医学计算的工具增强型大型语言模型},
+  abstract = {Medical calculators translate raw patient observations into clinically actionable values and scores. However, applying these calculators directly to free-form patient notes requires precise variable extraction combined with the exact execution of complex formulas, scoring rules, and output conventions. Relying solely on direct large language model (LLM) prompting is unreliable in this context, as rule recall, parameter extraction, arithmetic reasoning, and formatting become entangled within a single generative step. To address these limitations, we propose a tool-augmented LLM framework for reliable medical calculation from patient notes. The framework retrieves and structures calculator specifications, generates reusable executable tools, and uses a constrained extractor to map each patient note to calculator-ready inputs. The tools then perform deterministic calculation, separating clinical language understanding from rule execution and arithmetic. Evaluated on the MedCalc-Bench dataset, our method achieves 86.73% final-answer accuracy, outperforming the one-shot prompting and supervised fine tuning-only baselines by 24.0 and 17.27 percentage points. Ablation and error analyses show that these performance gains are primarily driven by rule-grounded tool synthesis and schema-constrained extraction, whereas remaining failures are concentrated in clinical-semantic extraction and benchmark-specific output contracts. By grounding calculator logic in executable tools, the propose},
 }
 
 @misc{hongfei_lin_f5d03c79c3fcdfb9,
@@ -425,6 +437,7 @@
   url = {https://doi.org/10.48550/ARXIV.2610.29606},
   howpublished = {CoRR},
   annotation = {中文辅助译名：CHIP 2026 第1共享任务概述：全文本生物医学文献中的特定病人表型概念识别},
+  abstract = {Automatic phenotype information extraction plays an important role in rare disease diagnosis, genotype-phenotype analysis, and precision medicine. However, accurately identifying phenotype concepts and determining their associations with specific patients remain challenging, particularly in full-text biomedical articles involving multiple patients and complex clinical descriptions. This paper presents an overview of CHIP 2026 Shared Task 1, which aims to promote the development of methods for patient-specific phenotype concept recognition from full-text biomedical literature. The task consists of two subtasks: full-text phenotype concept recognition and patient-specific phenotype association. For this evaluation, we used 200 annotated full-text biomedical articles from the PatientPheX dataset, containing 506 patients, 15,193 phenotype mentions, and 5,656 patient-phenotype associations. A total of 455 teams registered for the competition, with 189 and 103 valid submissions received on the Phase A and Phase B leaderboards, respectively. The best-performing system achieved an overall score of 0.7389 on the final test set, outperforming the baseline by 8.37 percentage points. The top-performing teams explored diverse approaches combining biomedical language models, large language models (LLMs), and ensemble strategies. The evaluation results highlight both the potential of these approaches and the remaining challenges in patient attribution and phenotype normalization from full-t},
 }
 
 @misc{hongfei_lin_648a7e7e0608210a,

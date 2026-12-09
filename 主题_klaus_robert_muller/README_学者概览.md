@@ -1,6 +1,6 @@
 # Klaus-Robert Müller（Klaus-Robert Müller）论文与开源资源
 
-检索更新截至 2026-12-03，按全历史生涯已核实身份范围收集。
+检索更新截至 2026-12-09，按全历史生涯已核实身份范围收集。
 
 - **身份/单位**：柏林工业大学机器学习组（TU Berlin）
 - **英文姓名**：Klaus-Robert Müller · **ORCID**：[0000-0002-3861-7685](https://orcid.org/0000-0002-3861-7685) · **DBLP**：[m/KRMuller](https://dblp.org/pid/m/KRMuller.html)

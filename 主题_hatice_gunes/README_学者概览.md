@@ -1,6 +1,6 @@
 # Hatice Gunes（Hatice Gunes）论文与开源资源
 
-检索更新截至 2026-12-03，按全历史生涯已核实身份范围收集。
+检索更新截至 2026-12-09，按全历史生涯已核实身份范围收集。
 
 - **身份/单位**：剑桥大学情感智能与机器人实验室（University of Cambridge）
 - **英文姓名**：Hatice Gunes · **ORCID**：[0000-0003-2407-3012](https://orcid.org/0000-0003-2407-3012) · **DBLP**：[38/1743](https://dblp.org/pid/38/1743.html)

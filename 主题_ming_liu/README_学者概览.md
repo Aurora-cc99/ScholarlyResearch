@@ -1,6 +1,6 @@
 # 刘明（Ming Liu）论文与开源资源
 
-检索更新截至 2026-12-03，按全历史生涯已核实身份范围收集。
+检索更新截至 2026-12-09，按全历史生涯已核实身份范围收集。
 
 - **身份/单位**：Fudan University Institute of Frontier Chip and System Technologies; Institute of Microelectronics, Chinese Academy of Sciences
 - **英文姓名**：Ming Liu · **ORCID**：[0000-0002-0937-7547](https://orcid.org/0000-0002-0937-7547) · **DBLP**：[20/2039-22](https://dblp.org/pid/20/2039-22.html)

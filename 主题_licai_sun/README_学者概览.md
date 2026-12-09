@@ -1,6 +1,6 @@
 # 孙立才（Licai Sun）论文与开源资源
 
-检索更新截至 2026-12-03，按全历史生涯已核实身份范围收集。
+检索更新截至 2026-12-09，按全历史生涯已核实身份范围收集。
 
 - **身份/单位**：University of Oulu CMVS; collaboration with Prof. Guoying Zhao; PhD supervised by Prof. Jianhua Tao
 - **英文姓名**：Licai Sun · **ORCID**：[0000-0002-7944-3458](https://orcid.org/0000-0002-7944-3458) · **DBLP**：[241/3466](https://dblp.org/pid/241/3466.html)
