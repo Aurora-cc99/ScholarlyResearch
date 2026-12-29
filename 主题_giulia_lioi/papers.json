@@ -694,6 +694,73 @@
     "abstract_zh": "摘要 中风通常会导致长期运动障碍，因此需要创新的康复策略。神经反馈 (NF) 已成为一种很有前途的工具，通过使患者能够调节目标大脑活动来促进中风后的功能恢复。在这项研究中，我们使用数据驱动的网络级方法研究了 NF 训练如何影响慢性中风患者的全脑功能连接。该分析是在与之前报道的临床研究相同的数据集上进行的，重点关注通过功能连接的角度 NF 的影响。三十名慢性中风患者接受了多模式 NF 训练（结合 EEG-fMRI 和 EEG-..."
   },
   {
+    "title": "This Person Does Not Exist: Synthetic-Subject Augmentation for Cross-Subject EEG Decoding",
+    "title_en": "This Person Does Not Exist: Synthetic-Subject Augmentation for Cross-Subject EEG Decoding",
+    "title_zh": "这个人不存在：用于跨受试者脑电解码的合成对象增强",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": [
+      "Philippe Forest",
+      "Giulia Lioi",
+      "Mai Pham Quyen",
+      "Adrien Merlini",
+      "Javen Shi"
+    ],
+    "doi": "10.48550/arxiv.2612.12179",
+    "dblp_key": "",
+    "paper_url": "https://arxiv.org/abs/2612.12179",
+    "pdf_url": "https://arxiv.org/pdf/2612.12179",
+    "source_url": "https://openalex.org/W7248880589",
+    "abstract_en": "Models trained for EEG-to-image decoding typically lose about half of their accuracy when they are evaluated on subjects they were not trained on. In this work, we look inside one such decoder, ATM, in order to understand how it relies on subject identity while processing signals from different subjects. To do so, we split each trial into the subject's mean event-related potential (ERP) over all images and an image-dependent residual, and show that ATM reads image content conditionally on this mean ERP. We use activation patching to trace this conditioning through electrode attention and feed-forward gates, which we find to be largely private to each training subject. Because of this, the mean ERP of a new subject finds no matching set of gates, which in turn generates a mean displacement of the embeddings that drives most of the accuracy loss on new subjects. Building on this diagnosis, we introduce SESAME (SynthEtic-Subject Augmentation with Mean ERPs), a new method of data augmentation that simulates training on synthetic subjects, making the model more resistant to test trials with unknown mean ERP. Without any data from the test subject, SESAME raises leave-one-subject-out top-1 accuracy on THINGS-EEG2 from 35.3% to 54.0%, 17 points above the best published inductive method.",
+    "abstract_zh": "用于脑电图到图像解码训练的模型在评估未参与训练的受试者时，通常会失去大约一半的准确性。在这项工作中，我们对其中一个解码器 ATM 进行了深入分析，以了解它在处理不同受试者的信号时如何依赖受试者身份。为此，我们将每次试验拆分为受试者在所有图像上的平均事件相关电位（ERP）和依赖图像的残差，并表明 ATM 在这一平均 ERP 的条件下读取图像内容。我们使用激活修补来追踪这一条件效应通过电极注意力和前馈门的传递，我们发现这些大部分是对每个训练受试者特有的。正因为如此，新受试者的平均 ERP 没有找到匹配的一组 g...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "脑电基础大模型",
+      "脑机接口与神经解码"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5057283436，2026-12-29更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "giulia_lioi_5b06949fab922caa",
+    "global_record_id": "5b06949fab922caa",
+    "scholar_id": "giulia_lioi",
+    "scholar_name": "朱莉娅·廖伊",
+    "scholar_ids": [
+      "giulia_lioi"
+    ],
+    "scholar_names": [
+      "朱莉娅·廖伊"
+    ],
+    "source_record_ids": [
+      "giulia_lioi_5b06949fab922caa"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "giulia_lioi": {
+        "category_id": "eeg_foundation",
+        "label": "脑电基础模型与通用解码",
+        "scholar_name": "朱莉娅·廖伊",
+        "secondary_tags": [
+          "脑电基础大模型",
+          "脑机接口与神经解码"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "朱莉娅·廖伊：脑电基础模型与通用解码"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_foundation",
+    "primary_category": "脑电基础模型与通用解码"
+  },
+  {
     "title": "Mind the brain age: How segmentation and template selection reshape structural connectomes",
     "title_en": "Mind the brain age: How segmentation and template selection reshape structural connectomes",
     "title_zh": "注意大脑年龄：分割和模板选择如何重塑结构连接体",
@@ -775,6 +842,87 @@
     "abstract_en": "Diffusion-weighted MRI samples the directional diffusion of water in vivo, and tractography uses this information to reconstruct brain fiber pathways. Mapping streamlines to an anatomical parcellation yields structural connectomes. However, in older adults, where white matter alterations and atrophy are common, the choice of reference template and tissue segmentation could be particularly consequential for obtaining accurate, interpretable structural connectomes. Using a conventional pipeline, we evaluated how these two factors, the normalization template and the segmentation used to constrain anatomically guided tractography, affect connectome estimates in cognitively healthy elderly participants. These methodological choices produced systematic and significant differences in network topology and their relationships with clinically relevant variables across standard connectome measures, particularly in patients with white matter hyperintensities. Age-appropriate normalization and lesion-aware anatomically constrained tractography yielded networks with more plausible anatomy and more consistent relationships with cognition and imaging measures, whereas unconstrained tracking inflated density without improving interpretability. These findings demonstrate that structural connectome outcomes are contingent upon template and segmentation selection. We, therefore, advocate for explicit reporting of these methodological parameters and recommend the use of age-appropriate templates combined with white matter lesion-aware segmentation incorporating anatomically informed constraints.",
     "abstract_source": "openalex_verified",
     "abstract_zh": "扩散加权 MRI 对体内水的定向扩散进行采样，纤维束成像利用这些信息来重建脑纤维通路。将流线映射到解剖分区会产生结构连接体。然而，在老年人中，白质改变和萎缩很常见，参考模板和组织分割的选择对于获得准确、可解释的结构连接体可能特别重要。使用传统的流程，我们评估了这两个因素（标准化模板和用于约束解剖引导纤维束成像的分割）如何影响认知健康的老年人的连接组估计......"
+  },
+  {
+    "title": "Key Ingredients for EEG Foundation Models: What Works - and What Doesn't",
+    "title_en": "Key Ingredients for EEG Foundation Models: What Works - and What Doesn't",
+    "title_zh": "EEG 基础模型的关键要素：有效的与无效的",
+    "year": 2026,
+    "venue": "HAL",
+    "authors": [
+      "Giulia Lioi",
+      "Yassine El Ouahidi",
+      "Jonathan Lys",
+      "Philipp Thölke",
+      "Bastien Pasdeloup",
+      "Vincent Gripon",
+      "Nicolas Farrugia",
+      "Karim Jerbi"
+    ],
+    "doi": "",
+    "dblp_key": "",
+    "paper_url": "https://hal.science/hal-05914511v1",
+    "pdf_url": "https://hal.science/hal-05914511v1",
+    "source_url": "https://openalex.org/W7254406243",
+    "abstract_en": "Electroencephalography (EEG) signals present wellknown challenges for machine learning, including strong intersubject variability, heterogeneous acquisition protocols, and a scarcity of labeled data. Although these factors may appear unfavorable for the development of foundation models, recent studies demonstrate that it is possible to train robust EEG models when appropriate design choices are made. In this paper, we review the key architectural and methodological elements underlying modern EEG foundation models. We examine tokenization approaches, positional encoding schemes, selfsupervised pretraining objectives, and the properties of largescale pretraining datasets used in state-of-the-art systems. Our comparative analysis highlights a clear shift toward large-scale pretraining and identifies design choices that support generalization across diverse EEG tasks. At the same time, we show that increasing model scale does not automatically translate into superior generalization compared to smaller models trained from scratch for specific tasks. We conclude by outlining the remaining challenges, particularly the need for data-efficient and lightweight adaptation strategies in low-data settings, as well as the lack of fair and comprehensive evaluation benchmarks.",
+    "abstract_zh": "脑电图 (EEG) 信号对机器学习提出了众所周知的挑战，包括显著的个体间差异、异质的采集协议以及标注数据的稀缺。尽管这些因素看起来不利于基础模型的发展，但最近的研究表明，当采用适当的设计选择时，训练稳健的 EEG 模型是可能的。在本文中，我们回顾了现代 EEG 基础模型的关键架构和方法论要素。我们研究了标记化方法、位置编码方案、自监督预训练目标，以及用于最先进系统的大规模预训练数据集的特性。我们的比较分析强调了一个...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "脑电基础大模型"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5051870567，2026-12-29更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "karim_jerbi_b5c1aad45b6f0df6",
+    "global_record_id": "b5c1aad45b6f0df6",
+    "scholar_id": "karim_jerbi",
+    "scholar_name": "卡里姆·杰尔比",
+    "scholar_ids": [
+      "karim_jerbi",
+      "giulia_lioi"
+    ],
+    "scholar_names": [
+      "卡里姆·杰尔比",
+      "朱莉娅·廖伊"
+    ],
+    "source_record_ids": [
+      "karim_jerbi_b5c1aad45b6f0df6"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "karim_jerbi": {
+        "category_id": "eeg_foundation",
+        "label": "脑电基础模型与通用解码",
+        "scholar_name": "卡里姆·杰尔比",
+        "secondary_tags": [
+          "脑电基础大模型"
+        ],
+        "confidence": "medium",
+        "note": ""
+      },
+      "giulia_lioi": {
+        "category_id": "eeg_foundation",
+        "label": "脑电基础模型与通用解码",
+        "scholar_name": "朱莉娅·廖伊",
+        "secondary_tags": [
+          "脑电基础大模型"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "卡里姆·杰尔比：脑电基础模型与通用解码",
+      "朱莉娅·廖伊：脑电基础模型与通用解码"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_foundation",
+    "primary_category": "脑电基础模型与通用解码"
   },
   {
     "title": "A Preliminary Study on EEG-MR related artifcats",
@@ -885,7 +1033,7 @@
     "abstract_en": "Neural decoding of visual experience from electroencephalography (EEG) has achieved strong performance in intra-subject settings, but current methods fail to generalize across individuals: on the standard 200-way benchmark THINGS-EEG-2, top-1 accuracy drops from above 80% within subjects to about 32% for an unseen subject. Adapting a pre-trained encoder to new subjects and sessions typically requires labeled data, a bottleneck whose collection time severely limits practical device deployment. In a practical Brain-Computer Interface (BCI), however, the possible outcomes are known in advance and form a gallery of candidates, and the unlabeled EEG of the user accumulates as soon as the device is used. We propose a new setting, incremental transductive calibration, in which the decoder is calibrated regularly on all the unlabeled EEG received so far and on the known gallery, without any labels. This setting is closer to the conditions of a deployed BCI than the zero-shot and batch evaluations in current use. We evaluate it with a protocol in which queries arrive one at a time, with unknown and possibly unequal frequencies, and each query is decoded before it is used for calibration. In this setting, we introduce GALA : GAllery-Level Alignment, a label-free calibration method which registers the unlabeled EEG embeddings onto the gallery through shrinkage whitening, hubness correction and a Sinkhorn--Procrustes alignment with query frequencies estimated from the buffer, updated after every query. On THINGS-EEG-2, with a gallery of 200 images, it raises the top-1 accuracy on a new subject from 28% to 67% over 53 minutes of use. Across 60 evaluation settings that vary the gallery size, the query frequencies and the number of repetitions averaged per query, GALA is the most accurate label-free method in every setting, 6.6 points above the best competing method on average at the end of the stream.",
     "abstract_zh": "通过脑电图（EEG）进行视觉体验的神经解码在受试者内部环境中取得了优异表现，但当前方法未能在个体间推广：在标准的200路基准测试THINGS-EEG-2中，前一准确率在受试者中超过80%降至未被观察的受试者约32%。将预先训练好的编码器适配到新的受试者和新会话时，通常需要带标签的数据，这一瓶颈的收集时间严重限制了设备的实际部署。然而，在实际的脑机接口（BCI）中，可能的结果事先已知并形成候选结果库，用户未标记的脑电图一旦使用设备便会积累。我们提出了一种新的设置——增量传输......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [
       "脑电基础大模型",
       "脑机接口与神经解码"
@@ -1274,7 +1422,7 @@
     "openalex_author_id": "https://openalex.org/A5057283436",
     "semantic_scholar_id": "d3a7ca356a13603a86bd03021f74a4d8b20419ea",
     "semantic_scholar_author_id": "2295893958",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "publication_types": "conference-paper",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -1789,7 +1937,7 @@
     "openalex_author_id": "https://openalex.org/A5057283436",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 24,
+    "cited_by_count": 26,
     "publication_types": "article",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -1881,7 +2029,7 @@
     "openalex_author_id": "https://openalex.org/A5051870567",
     "semantic_scholar_id": "4bd4eb927e9d11b1b9567cf54a39d768d636fbff",
     "semantic_scholar_author_id": "2243936288",
-    "cited_by_count": 175,
+    "cited_by_count": 220,
     "publication_types": "conference-paper",
     "candidate_source": false,
     "source_kind": "Semantic Scholar author works",

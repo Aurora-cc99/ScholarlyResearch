@@ -85,7 +85,7 @@
     "abstract_en": "Recent reasoning-focused large language models (LLMs) (e.g., GPT-o1 and DeepSeek-R1) combine chain-of-thought prompting with reinforcement learning to generate explicit, multi-step derivations. However, their practical advantages over standard instruction-tuned models remain underexplored. In this article, we present a comprehensive empirical study to address these gaps. We compare reasoning-focused and non-reasoning LLMs across several critical dimensions: (1) their performance on mathematical and general reasoning benchmarks; (2) their generalization capabilities across 30 sub-disciplines spanning six scientific domains; (3) the qualitative and quantitative differences in their underlying solution processes; and (4) the impact of model compression via distillation on core reasoning capabilities. Crucially, to reliably conduct our in-depth process analysis, we address the critical issue of LLM-as-a-Judge reliability by proposing and validating a multi-level evaluation framework against human experts. Our experimental results demonstrate that reasoning-focused models significantly outperform non-reasoning counterparts on logic-intensive tasks such as mathematics and physics, while the latter remain competitive on factual or observational problems (e.g., biology, geography). Specifically, our validated process analysis reveals distinct styles: DeepSeek-R1 generates more elaborate reasoning processes, correlating with greater effectiveness on harder tasks, despite potential redundancy. In contrast, GPT-o1 exhibits greater conciseness and frequently presents solutions with superior clarity and efficiency, particularly on simpler problems, while struggling with complex scenarios. Additionally, reasoning capabilities can be partially preserved through distillation, with distilled reasoning models consistently outperforming their non-reasoning counterparts across all domains. These findings provide new insights into when and how explicit reasoning contributes to LLM performance, offering practical guidance for model development and deployment.",
     "abstract_zh": "最近以推理为中心的大型语言模型 (LLM)（例如 GPT-o1 和 DeepSeek-R1）将思维链提示与强化学习相结合，以生成明确的多步骤推导。然而，它们相对于标准指令调整模型的实际优势仍未得到充分探索。在本文中，我们提出了一项全面的实证研究来解决这些差距。我们在几个关键维度上比较了推理型大语言模型和非推理型大语言模型：（1）他们在数学和一般推理基准上的表现； (2) 跨越六个科学领域的 30 个子学科的泛化能力； (3)其底层求解过程的定性和定量差异； (4)模型的影响...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "topics": [
       "多模态与大语言模型",
       "强化学习与决策优化"
@@ -158,7 +158,7 @@
     "abstract_en": "How the brain supports language across different languages is a basic question in neuroscience and a useful test for multilingual artificial intelligence. Neuroimaging has identified language-responsive brain regions across languages, but it cannot by itself show whether the underlying processing is shared or language-specific. Here we use six multilingual large language models (LLMs) as controllable systems and create targeted ``computational lesions'' by zeroing small parameter sets that are important across languages or especially important for one language. We then compare intact and lesioned models in predicting functional magnetic resonance imaging (fMRI) responses during 100 minutes of naturalistic story listening in native English, Chinese and French (112 participants). Lesioning a compact shared core reduces whole-brain encoding correlation by 60.32% relative to intact models, whereas language-specific lesions preserve cross-language separation in embedding space but selectively weaken brain predictivity for the matched native language. These results support a shared backbone with embedded specializations and provide a causal framework for studying multilingual brain-model alignment.",
     "abstract_zh": "大脑如何支持不同语言之间的语言是神经科学的基本问题，也是多语言人工智能的有用测试。神经影像学已经识别出跨语言的语言反应大脑区域，但它本身无法显示底层处理是共享的还是特定于语言的。在这里，我们使用六种多语言大语言模型（LLM）作为可控系统，并通过将跨语言重要或对一种语言特别重要的小参数集归零来创建有针对性的“计算损伤”。然后，我们比较完整模型和受损模型在 100 分钟用母语英语听自然故事期间预测功能磁共振成像 (fMRI) 的反应，...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [
       "脑电基础大模型",
       "医学影像与脑疾病诊断"
@@ -765,7 +765,7 @@
     "abstract_en": "While current emotional support dialogue systems typically rely on expert-defined scalar rewards for alignment, these signals suffer from severe information sparsity. They cannot explain why a response failed or how to adapt to dynamic user states, often diverging from the actual goal of facilitating positive emotional shifts. In practice, the most direct and reliable learning signal emerges from the user's continuous reactions during ongoing interaction. We therefore propose Reaction Aware Policy Optimization (RAPO), a framework that optimizes over interaction consequences rather than rubric scores. RAPO treats dialogue as a reaction-driven process and utilizes simulated user responses to generate dense natural-language feedback through three core components: Hindsight Dialogue Selection, which isolates pivotal turns that meaningfully alter user emotional trajectories; Generative Hindsight Feedback, which transforms user reactions into contrastive ranking signals and natural-language critiques; and Scalar-Verbal Hybrid Policy Optimization, which couples scalar reward optimization for global alignment with verbal feedback distillation for fine-grained semantic refinement. Extensive experiments on ESC and Sotopia demonstrate that RAPO significantly outperforms strong reinforcement learning baselines in driving positive interaction outcomes.",
     "abstract_zh": "目前的情感支持对话系统通常依赖专家定义的标量奖励进行对齐，但这些信号存在严重的信息稀疏问题。它们无法解释为何一个回应失败或如何适应动态的用户状态，往往偏离了促进积极情绪转变的实际目标。在实践中，最直接且可靠的学习信号来自用户在持续交互过程中的连续反应。因此，我们提出了反应感知策略优化（Reaction Aware Policy Optimization, RAPO）框架，该框架针对交互后果进行优化，而不是基于评分标准。RAPO 将对话视为一个由反应驱动的过程，并利用模拟用户的回应，通过 th... 生成密集的自然语言反馈。",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 2,
+    "cited_by_count": 4,
     "topics": [
       "强化学习与决策优化",
       "情感智能"
@@ -1280,7 +1280,7 @@
     "abstract_en": "Large language models (LLMs) increasingly exhibit human-like linguistic behaviors and internal representations that they could serve as computational simulators of language cognition. We ask whether LLMs can be systematically manipulated to reproduce language-production impairments characteristic of aphasia following focal brain lesions. Such models could provide scalable proxies for testing rehabilitation hypotheses, and offer a controlled framework for probing the functional organization of language. We introduce a clinically grounded, component-level framework that simulates aphasia by selectively perturbing functional components in LLMs, and apply it to both modular Mixture-of-Experts models and dense Transformers using a unified intervention interface. Our pipeline (i) identifies subtype-linked components for Broca's and Wernicke's aphasia, (ii) interprets these components with linguistic probing tasks, and (iii) induces graded impairments by progressively perturbing the top-k subtype-linked components, evaluating outcomes with Western Aphasia Battery (WAB) subtests summarized by Aphasia Quotient (AQ). Across architectures and lesioning strategies, subtype-targeted perturbations yield more systematic, aphasia-like regressions than size-matched random perturbations, and MoE modularity supports more localized and interpretable phenotype-to-component mappings. These findings suggest that modular LLMs, combined with clinically informed component perturbations, provide a promising platform for simulating aphasic language production and studying how distinct language functions degrade under targeted disruptions.",
     "abstract_zh": "大型语言模型（LLM）越来越多地表现出类似人类的语言行为和内部表示，它们可以作为语言认知的计算模拟器。我们询问是否可以系统地操纵大语言模型来重现局灶性脑损伤后失语症的语言产生障碍特征。这些模型可以为测试康复假设提供可扩展的代理，并为探索语言的功能组织提供受控框架。我们引入了一种以临床为基础的组件级框架，该框架通过选择性地扰动大语言模型中的功能组件来模拟失语症，并将其应用到模块化专家混合模型和使用统一干预的密集Transformer中。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（38/6093）",
     "status": "预印本（arXiv/CoRR）",
@@ -1398,7 +1398,7 @@
       "Chengqing Zong"
     ],
     "doi": "10.18653/2026.findings-emnlp.2340",
-    "dblp_key": "",
+    "dblp_key": "conf/emnlp/WuZXZ26",
     "paper_url": "https://doi.org/10.18653/2026.findings-emnlp.2340",
     "pdf_url": "https://aclanthology.org/2026.findings-emnlp.2340.pdf",
     "source_url": "https://openalex.org/W7224366789",
@@ -1659,7 +1659,7 @@
       "Chengqing Zong"
     ],
     "doi": "10.18653/2026.aacl-long.184",
-    "dblp_key": "",
+    "dblp_key": "conf/ijcnlp/ZhangCZJGMFZ26",
     "paper_url": "https://doi.org/10.18653/2026.aacl-long.184",
     "pdf_url": "https://aclanthology.org/2026.aacl-long.184.pdf",
     "source_url": "https://openalex.org/W7225647286",
@@ -1724,7 +1724,7 @@
       "Chengqing Zong"
     ],
     "doi": "10.18653/2026.aacl-long.271",
-    "dblp_key": "",
+    "dblp_key": "conf/ijcnlp/SongZSZZ26",
     "paper_url": "https://doi.org/10.18653/2026.aacl-long.271",
     "pdf_url": "https://aclanthology.org/2026.aacl-long.271.pdf",
     "source_url": "https://openalex.org/W7225645134",
@@ -2064,7 +2064,7 @@
     "abstract_en": "Current evaluation paradigms for emotional support conversations tend to reward generic empathetic responses, yet they fail to assess whether the support is genuinely personalized to users’ unique psychological profiles and contextual needs. We introduce \\textbf{EmoHarbor}, an automated evaluation framework that adopts a \\textbf{User-as-a-Judge} paradigm by simulating the user's inner world. EmoHarbor employs a Chain-of-Agent architecture that decomposes users' internal processes into three specialized roles, enabling agents to interact with supporters and complete assessments in a manner similar to human users. We instantiate this benchmark using 100 real-world user profiles that cover diverse personality traits and situations, and define 10 evaluation dimensions of personalized support quality. Comprehensive evaluation of 20 advanced LLMs on EmoHarbor reveals a critical insight: while these models excel at generating empathetic responses, they consistently fail to tailor support to individual user contexts. This finding reframes the central challenge, shifting research focus from merely enhancing generic empathy to developing truly user-aware emotional support. EmoHarbor provides a reproducible and scalable framework to guide the development and evaluation of more nuanced and user-aware emotional support systems.",
     "abstract_zh": "当前情感支持对话的评估范式倾向于奖励一般的同理心反应，但它们无法评估支持是否真正针对用户独特的心理特征和情境需求进行个性化。我们引入 \\textbf{EmoHarbor}，一个自动评估框架，它通过模拟用户的内心世界采用 \\textbf{User-as-a-Judge} 范式。 EmoHarbor采用了智能体链架构，将用户的内部流程分解为三个专门的角色，使智能体能够与支持者交互并以类似于人类用户的方式完成评估。我们使用 100 个真实世界的用户配置文件来实例化这个基准，这些用户配置文件涵盖了不同的个性特征和情况，并定义了......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 7,
+    "cited_by_count": 8,
     "topics": [
       "情感智能"
     ],
@@ -2325,7 +2325,7 @@
     "source_url": "https://openalex.org/W7129598290",
     "openalex_id": "https://openalex.org/W7129598290",
     "openalex_author_id": "https://openalex.org/A5101640516",
-    "cited_by_count": 16,
+    "cited_by_count": 17,
     "abstract_en": "Large language models (LLMs) have demonstrated remarkable capabilities in complex reasoning tasks, yet they often suffer from hallucinations and lack reliable factual grounding. Meanwhile, knowledge graphs (KGs) provide structured factual knowledge, but lack the flexible reasoning abilities of LLMs. In this paper, we present Reason-Align-Respond (RAR), a novel framework that systematically integrates LLM reasoning with knowledge graphs for knowledge graph question answering (KGQA). Our approach consists of three key components: a Reasoner that generates human-like natural language reasoning chains, an Aligner that maps these chains to valid KG paths, and a Responser that synthesizes the final answer. We formulate this process as a latent variable mixture model and optimize it using the Expectation-Maximization algorithm, which iteratively refines the reasoning chains and knowledge paths. Extensive experiments on multiple benchmarks demonstrate the effectiveness of RAR, achieving state-of-the-art performance with Hit scores of 93.3% and 91.0% on WebQSP and CWQ respectively. Human evaluation confirms that RAR generates high-quality, interpretable reasoning chains well-aligned with KG paths while maintaining computational efficiency during inference.",
     "abstract_zh": "大型语言模型（LLM）在复杂的推理任务中表现出了卓越的能力，但它们经常出现幻觉并且缺乏可靠的事实基础。同时，知识图谱（KG）提供结构化的事实知识，但缺乏大语言模型灵活的推理能力。在本文中，我们提出了 Reason-Align-Respond (RAR)，这是一种新颖的框架，系统地将 LLM 推理与知识图谱集成以实现知识图问答 (KGQA)。我们的方法由三个关键组件组成：一个生成类人自然语言推理链的 Reasoner、一个将这些链映射到有效 KG 路径的 Aligner，以及一个综合最终答案的 Responser。我们将此过程表述为潜在价值...",
     "abstract_source": "openalex_verified",
@@ -2390,7 +2390,7 @@
     "title_en": "TokAlign++: Advancing Vocabulary Adaptation via Better Token Alignment",
     "title_zh": "TokAlign++：通过更好的标记对齐推进词汇适应",
     "year": 2026,
-    "venue": "CoRR",
+    "venue": "Computational Linguistics",
     "authors": [
       "Yingzhuo Deng",
       "Chengqing Zong",
@@ -2409,7 +2409,7 @@
     "cited_by_count": 2,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（38/6093）",
-    "status": "预印本（arXiv/CoRR）",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
     "record_id": "chengqing_zong_1657c35e822e5ea8",
     "global_record_id": "1657c35e822e5ea8",
@@ -2923,7 +2923,7 @@
     "abstract_en": "Existing multimodal summarization approaches struggle with scenarios involving numerous images as input, leading to a heavy load for readers. Summarizing both the input text and numerous images helps readers quickly grasp the key points of multimodal input. This paper introduces a novel task, Numerous Images-Oriented Multimodal Summarization (NIMMS). To benchmark this task, we first construct the dataset based on a public multimodal summarization dataset. Considering that most existing metrics evaluate summaries from a unimodal perspective, we propose a new Multimodal Information evaluation (M-info) method, measuring the differences between the generated summary and the multimodal input. Finally, we compare various summarization methods on NIMMS and analyze associated challenges. Experimental results have shown that M-info correlates more closely with human judgments than five widely used metrics. Meanwhile, existing models struggle with summarizing numerous images. We hope that this research will shed light on the development of multimodal summarization. Furthermore, our code and dataset will be released to the public.",
     "abstract_zh": "肖敏、朱俊男、翟飞飞、宗承庆、周宇。计算语言学协会美洲国家分会 2025 年会议论文集：人类语言技术（第一卷：长论文）。 2025 年。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 8,
+    "cited_by_count": 9,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -3181,7 +3181,7 @@
     "abstract_en": "Large Language Models (LLMs) have demonstrated their transformative potential across numerous disciplinary studies, reshaping the existing research methodologies and fostering interdisciplinary collaboration. However, a systematic understanding of their integration into diverse disciplines remains underexplored. This survey paper provides a comprehensive overview of the application of LLMs in interdisciplinary studies, categorising research efforts from both a technical perspective and with regard to their applicability. From a technical standpoint, key methodologies such as supervised fine-tuning, retrieval-augmented generation, agent-based approaches, and tool-use integration are examined, which enhance the adaptability and effectiveness of LLMs in discipline-specific contexts. From the perspective of their applicability, this paper explores how LLMs are contributing to various disciplines including mathematics, physics, chemistry, biology, and the humanities and social sciences, demonstrating their role in discipline-specific tasks. The prevailing challenges are critically examined and the promising research directions are highlighted alongside the recent advances in LLMs. By providing a comprehensive overview of the technical developments and applications in this field, this survey aims to serve as an invaluable resource for the researchers who are navigating the complex landscape of LLMs in the context of interdisciplinary studies.",
     "abstract_zh": "大语言模型（LLM）已经在众多学科研究中展示了其变革潜力，重塑了现有的研究方法并促进了跨学科合作。然而，对它们与不同学科的整合的系统理解仍未得到充分探索。本调查报告全面概述了大语言模型在跨学科研究中的应用，从技术角度和适用性方面对研究工作进行了分类。从技术角度来看，检查了监督微调、检索增强生成、基于代理的方法和工具使用集成等关键方法，这些方法增强了适应性和有效性......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 17,
+    "cited_by_count": 18,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（38/6093）",
     "status": "已索引出版/会议记录",
@@ -3372,7 +3372,7 @@
     "abstract_en": "Multimodal Large Language Models (MLLMs) have shown strong performance in document image tasks, especially Optical Character Recognition (OCR). However, they struggle with Document Image Machine Translation (DIMT), which requires handling both cross-modal and cross-lingual challenges. Previous efforts to enhance DIMT capability through Supervised Fine-Tuning (SFT) on the DIMT dataset often result in the forgetting of the model’s existing monolingual abilities, such as OCR. To address these challenges, we introduce a novel fine-tuning paradigm, named Synchronously Self-Reviewing (SSR) its OCR proficiency, inspired by the concept “Bilingual Cognitive Advantage”. Specifically, SSR prompts the model to generate OCR text before producing translation text, which allows the model to leverage its strong monolingual OCR ability while learning to translate text across languages. Comprehensive experiments demonstrate the proposed SSR learning helps mitigate catastrophic forgetting, improving the generalization ability of MLLMs on both OCR and DIMT tasks. The code will be released upon acceptance.",
     "abstract_zh": "多模态大型语言模型（MLLMs）在文档图像任务中表现出强大的性能，尤其是在光学字符识别（OCR）方面。然而，它们在文档图像机器翻译（DIMT）任务中表现不佳，该任务需要同时处理跨模态和跨语言的挑战。以往通过在DIMT数据集上进行监督微调（SFT）来增强DIMT能力的尝试，通常会导致模型现有的单语言能力（如OCR）被遗忘。为了解决这些挑战，我们提出了一种新的微调范式，称为同步自我复审（SSR）其OCR能力，灵感来自“双语认知优势”的概念。具体而言，SSR促使模型在生成翻译文本之前先生成OCR文本...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 7,
+    "cited_by_count": 8,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -3558,7 +3558,7 @@
     "abstract_en": "Constructing task-state large-scale brain networks can enhance our understanding of the organization of brain functions during cognitive tasks. The primary goal of brain network partitioning is to cluster functionally homogeneous brain regions. However, a brain region often serves multiple cognitive functions, complicating the partitioning process. This study proposes a novel clustering method for partitioning large-scale brain networks based on specific cognitive functions, selecting semantic representation as the target cognitive function to evaluate the validity of the proposed method. Specifically, we analyzed functional magnetic resonance imaging (fMRI) data from 11 subjects, each exposed to 672 concepts, and correlated this with semantic rating data related to these concepts. We identified distinct semantic networks based on the concept comprehension task and validated the robustness of our network partitioning through multiple methods. We found that the semantic networks derived from multidimensional semantic activation clustering exhibit high reliability and cross-semantic model consistency (semantic ratings and word embeddings extracted from GPT-2), particularly in networks associated with high semantic functions. Moreover, these semantic networks exhibits significant differences from the resting-state and task-based brain networks obtained using traditional methods. Further analysis revealed functional differences between semantic networks, including disparities in their multidimensional semantic representation capabilities, differences in the information modalities they rely on to acquire semantic information, and varying associations with general cognitive domains. This study introduces a novel approach for analyzing brain networks tailored to specific cognitive functions, establishing a standard semantic parcellation with seven networks for future research, potentially enriching our understanding of complex cognitive processes and their neural bases.",
     "abstract_zh": "构建任务状态大规模大脑网络可以增强我们对认知任务期间大脑功能组织的理解。大脑网络分区的主要目标是对功能同质的大脑区域进行聚类。然而，大脑区域通常具有多种认知功能，使划分过程变得复杂。本研究提出了一种基于特定认知功能划分大规模脑网络的新型聚类方法，选择语义表示作为目标认知功能来评估该方法的有效性。具体来说，我们分析了 11 位受试者的功能磁共振成像 (fMRI) 数据，每个受试者接触了 672 个概念，并将其与语义相关联……",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 12,
+    "cited_by_count": 13,
     "topics": [
       "脑电基础大模型",
       "医学影像与脑疾病诊断"
@@ -3625,7 +3625,7 @@
     "abstract_en": "Direct Preference Optimization (DPO) has become a prominent method for aligning Large Language Models (LLMs) with human preferences.While DPO has enabled significant progress in aligning English LLMs, multilingual preference alignment is hampered by data scarcity.To address this, we propose a novel approach that captures learned preferences from well-aligned English models by implicit rewards and transfers them to other languages through iterative training.Specifically, we derive an implicit reward model from the logits of an English DPO-aligned model and its corresponding reference model.This reward model is then leveraged to annotate preference relations in cross-lingual instructionresponse pairs, using English instructions to evaluate multilingual responses.The annotated data is subsequently used for multilingual DPO fine-tuning, facilitating preference knowledge transfer from English to other languages.Fine-tuning Llama3 for two iterations resulted in a 12.72% average improvement in Win Rate and a 5.97% increase in Length Control Win Rate across all training languages on the X-AlpacaEval leaderboard.Our findings demonstrate that leveraging existing English-aligned models can enable efficient and effective multilingual preference alignment, significantly reducing the need for extensive multilingual preference data.",
     "abstract_zh": "直接偏好优化 (DPO) 已成为使大型语言模型 (LLM) 与人类偏好保持一致的重要方法。虽然 DPO 在对齐英语 LLM 方面取得了重大进展，但多语言偏好对齐受到数据稀缺的阻碍。为了解决这个问题，我们提出了一种新颖的方法，通过隐式奖励从良好对齐的英语模型中捕获学习偏好，并通过迭代训练将它们转移到其他语言。具体来说，我们从英语 DPO 对齐的逻辑中推导出隐式奖励模型模型及其相应的参考模型。然后利用该奖励模型来注释跨语言指令响应对中的偏好关系，使用英语指令来评估多...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 24,
+    "cited_by_count": 27,
     "topics": [
       "强化学习与决策优化"
     ],
@@ -3757,7 +3757,7 @@
     "abstract_en": "Large Language Models (LLMs) have achieved state-of-the-art performance across numerous tasks. However, these advancements have predominantly benefited \"first-class\" languages such as English and Chinese, leaving many other languages underrepresented. This imbalance, while limiting broader applications, generates a natural preference ranking between languages, offering an opportunity to bootstrap the multilingual capabilities of LLM in a self-improving manner. Thus, we propose $\\textit{Language Imbalance Driven Rewarding}$, where the inherent imbalance between dominant and non-dominant languages within LLMs is leveraged as a reward signal. Iterative DPO training demonstrates that this approach not only enhances LLM performance in non-dominant languages but also improves the dominant language's capacity, thereby yielding an iterative reward signal. Fine-tuning Meta-Llama-3-8B-Instruct over two iterations of this approach results in continuous improvements in multilingual performance across instruction-following and arithmetic reasoning tasks, evidenced by an average improvement of 7.46% win rate on the X-AlpacaEval leaderboard and 13.9% accuracy on the MGSM benchmark. This work serves as an initial exploration, paving the way for multilingual self-improvement of LLMs. The code is available at https://github.com/ZNLP/Language-Imbalance-Driven-Rewarding",
     "abstract_zh": "大型语言模型 (LLM) 在众多任务中都取得了最先进的性能。然而，这些进步主要有利于“一流”语言，例如英语和中文，而许多其他语言的代表性不足。这种不平衡虽然限制了更广泛的应用，但在语言之间产生了自然的偏好排名，为以自我改进的方式引导大语言模型的多语言能力提供了机会。因此，我们提出$\\textit{语言不平衡驱动奖励}$，其中大语言模型内主导语言和非主导语言之间的固有不平衡被用作奖励信号。迭代 DPO 培训表明，这种方法不仅提高了非主导领域的 LLM 表现...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 40,
+    "cited_by_count": 44,
     "topics": [
       "多模态与大语言模型",
       "强化学习与决策优化"
@@ -3834,7 +3834,7 @@
     "abstract_en": "The rapid advancement of large language models (LLMs) and multimodal foundation models has sparked growing interest in their potential for scientific research. However, scientific intelligence encompasses a broad spectrum of abilities ranging from understanding fundamental knowledge to conducting creative discovery, and existing benchmarks remain fragmented. Most focus on narrow tasks and fail to reflect the hierarchical and multi-disciplinary nature of real scientific inquiry. We introduce \\textbf{HiSciBench}, a hierarchical benchmark designed to evaluate foundation models across five levels that mirror the complete scientific workflow: \\textit{Scientific Literacy} (L1), \\textit{Literature Parsing} (L2), \\textit{Literature-based Question Answering} (L3), \\textit{Literature Review Generation} (L4), and \\textit{Scientific Discovery} (L5). HiSciBench contains 8,735 carefully curated instances spanning six major scientific disciplines, including mathematics, physics, chemistry, biology, geography, and astronomy, and supports multimodal inputs including text, equations, figures, and tables, as well as cross-lingual evaluation. Unlike prior benchmarks that assess isolated abilities, HiSciBench provides an integrated, dependency-aware framework that enables detailed diagnosis of model capabilities across different stages of scientific reasoning. Comprehensive evaluations of leading models, including GPT-5, DeepSeek-R1, and several multimodal systems, reveal substantial performance gaps: while models achieve up to 69\\% accuracy on basic literacy tasks, performance declines sharply to 25\\% on discovery-level challenges. HiSciBench establishes a new standard for evaluating scientific Intelligence and offers actionable insights for developing models that are not only more capable but also more reliable. The benchmark will be publicly released to facilitate future research.",
     "abstract_zh": "大语言模型（LLM）和多模态基础模型的快速发展引发了人们对其科学研究潜力的日益浓厚的兴趣。然而，科学智能涵盖了广泛的能力，从理解基础知识到进行创造性发现，而现有的基准仍然分散。大多数关注于狭隘的任务，未能反映真正科学探究的层次性和多学科性质。我们引入 \\textbf{HiSciBench}，一个分层基准，旨在评估反映完整科学工作流程的五个级别的基础模型：\\textit{科学素养} (L1)、\\textit{文学解析} (L2)、\\textit{基于文献的问题 A...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 8,
+    "cited_by_count": 9,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -4105,7 +4105,7 @@
     "abstract_en": "Simultaneous Machine Translation (SiMT) generates translations while receiving streaming source inputs. This requires the SiMT model to learn a read/write policy, deciding when to translate and when to wait for more source input. Numerous linguistic studies indicate that audiences in SiMT scenarios have distinct preferences, such as accurate translations, simpler syntax, and no unnecessary latency. Aligning SiMT models with these human preferences is crucial to improve their performances. However, this issue still remains unexplored. Additionally, preference optimization for SiMT task is also challenging. Existing methods focus solely on optimizing the generated responses, ignoring human preferences related to latency and the optimization of read/write policy during the preference optimization phase. To address these challenges, we propose Simultaneous Preference Learning (SimulPL), a preference learning framework tailored for the SiMT task. In the SimulPL framework, we categorize SiMT human preferences into five aspects: \\textbf{translation quality preference}, \\textbf{monotonicity preference}, \\textbf{key point preference}, \\textbf{simplicity preference}, and \\textbf{latency preference}. By leveraging the first four preferences, we construct human preference prompts to efficiently guide GPT-4/4o in generating preference data for the SiMT task. In the preference optimization phase, SimulPL integrates \\textbf{latency preference} into the optimization objective and enables SiMT models to improve the read/write policy, thereby aligning with human preferences more effectively. Experimental results indicate that SimulPL exhibits better alignment with human preferences across all latency levels in Zh$\\rightarrow$En, De$\\rightarrow$En and En$\\rightarrow$Zh SiMT tasks. Our data and code will be available at https://github.com/EurekaForNLP/SimulPL.",
     "abstract_zh": "同步机器翻译 (SiMT) 在接收流源输入的同时生成翻译。这需要 SiMT 模型学习读/写策略，决定何时翻译以及何时等待更多源输入。大量语言学研究表明，SiMT 场景中的受众有不同的偏好，例如准确的翻译、更简单的语法以及没有不必要的延迟。让 SiMT 模型与这些人类偏好保持一致对于提高其性能至关重要。然而，这个问题仍未得到探索。此外，SiMT 任务的偏好优化也具有挑战性。现有的方法仅专注于优化生成的响应，忽略了与延迟相关的人类偏好以及......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 12,
+    "cited_by_count": 13,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（38/6093）",
     "status": "已索引出版/会议记录",
@@ -4232,7 +4232,7 @@
     "abstract_en": "Tokenization serves as a foundational step for Large Language Models (LLMs) to process text.In new domains or languages, the inefficiency of the tokenizer will slow down the training and generation of LLM.The mismatch in vocabulary also hinders deep knowledge transfer between LLMs like token-level distillation.To mitigate this gap, we propose an efficient method named TokAlign to replace the vocabulary of LLM from the token co-occurrences view, and further transfer the token-level knowledge between models.It first aligns the source vocabulary to the target one by learning a oneto-one mapping matrix for token IDs.Model parameters, including embeddings, are rearranged and progressively fine-tuned for the new vocabulary.Our method significantly improves multilingual text compression rates and vocabulary initialization for LLMs, decreasing the perplexity from 3.4e 2 of strong baseline methods to 1.2e 2 after initialization.Experimental results on models across multiple parameter scales demonstrate the effectiveness and generalization of TokAlign, which costs as few as 5k steps to restore the performance of the vanilla model.After unifying vocabularies between LLMs, token-level distillation can remarkably boost (+4.4% than sentence-level distillation) the base model, costing only 235M tokens. 1",
     "abstract_zh": "分词是大型语言模型（LLM）处理文本的基础步骤。在新的领域或语言中，分词器的低效会减慢LLM的训练和生成速度。词汇的不匹配也阻碍了LLM之间的深度知识迁移，如token级蒸馏。为了弥补这一差距，我们提出了一种名为TokAlign的有效方法，从token共现的角度替换LLM的词汇，并进一步在模型之间迁移token级知识。通过学习令牌 ID 的一对一映射矩阵，将源词汇与目标词汇对齐。模型参数（包括嵌入）会针对新词汇进行重新排列和逐步微调。我们的方法显着...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 23,
+    "cited_by_count": 24,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -4358,7 +4358,7 @@
     "abstract_en": "LLMs have achieved remarkable fluency and coherence in text generation, yet their widespread adoption has raised concerns about content reliability and accountability. In high-stakes domains, it is crucial to understand where and how the content is created. To address this, we introduce the Text pROVEnance (TROVE) challenge, designed to trace each sentence of a target text back to specific source sentences within potentially lengthy or multi-document inputs. Beyond identifying sources, TROVE annotates the fine-grained relationships (quotation, compression, inference, and others), providing a deep understanding of how each target sentence is formed.To benchmark TROVE, we construct our dataset by leveraging three public datasets covering 11 diverse scenarios (e.g., QA and summarization) in English and Chinese, spanning source texts of varying lengths (0–5k, 5–10k, 10k+), emphasizing the multi-document and long-document settings essential for provenance. To ensure high-quality data, we employ a three-stage annotation process: sentence retrieval, GPT-4o provenance, and human provenance. We evaluate 11 LLMs under direct prompting and retrieval-augmented paradigms, revealing that retrieval is essential for robust performance, larger models perform better in complex relationship classification, and closed-source models often lead, yet open-source models show significant promise, particularly with retrieval augmentation. We make our dataset available here: https://github.com/ZNLP/ZNLP-Dataset .",
     "abstract_zh": "大语言模型在文本生成方面取得了显着的流畅性和连贯性，但它们的广泛采用引起了人们对内容可靠性和问责制的担忧。在高风险领域，了解内容在何处以及如何创建至关重要。为了解决这个问题，我们引入了文本 pROVEnance (TROVE) 挑战，旨在将目标文本的每个句子追溯到可能冗长或多文档输入中的特定源句子。除了识别来源之外，TROVE 还注释了细粒度的关系（引用、压缩、推理等），提供对每个目标句子如何形成的深入理解。为了对 TROVE 进行基准测试，我们通过利用涵盖 11 个潜水员的三个公共数据集构建我们的数据集...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 14,
+    "cited_by_count": 17,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（38/6093）",
     "status": "已索引出版/会议记录",

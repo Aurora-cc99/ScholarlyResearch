@@ -71,6 +71,17 @@
   abstract = {Abstract Stroke often results in long-term motor impairments, necessitating innovative rehabilitation strategies. Neurofeedback (NF) has emerged as a promising tool to promote functional recovery after stroke by enabling patients to modulate targeted brain activity. In this study, we investigated how NF training influences whole-brain functional connectivity in chronic stroke patients using a data-driven, network-level approach. The analysis was conducted on the same dataset as a previously reported clinical study, focusing here on the effects of NF through the lens of functional connectivity. Thirty chronic stroke patients underwent either multimodal NF training (combining EEG-fMRI and EEG-only feedback targeting motor regions) or a matched motor imagery (MI) control condition without feedback. Pre- and post-intervention fMRI data were analyzed using Network-Based Statistics (NBS) to identify distributed changes in connectivity. Within-group analyses revealed significant reductions in connectivity within motor networks and the default mode network (DMN) in the NF group, while no significant effects were found in the MI control group. These connectivity reductions, particularly in contralesional motor network, were significantly correlated with motor function improvement. These findings highlight the relevance of network-level mechanisms in NF-induced plasticity and support the development of connectivity-informed NF strategies in stroke rehabilitation.},
 }
 
+@misc{giulia_lioi_5b06949fab922caa,
+  title = {This Person Does Not Exist: Synthetic-Subject Augmentation for Cross-Subject EEG Decoding},
+  author = {Philippe Forest and Giulia Lioi and Mai Pham Quyen and Adrien Merlini and Javen Shi},
+  year = {2026},
+  doi = {10.48550/arxiv.2612.12179},
+  url = {https://arxiv.org/abs/2612.12179},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：这个人不存在：用于跨受试者脑电解码的合成对象增强},
+  abstract = {Models trained for EEG-to-image decoding typically lose about half of their accuracy when they are evaluated on subjects they were not trained on. In this work, we look inside one such decoder, ATM, in order to understand how it relies on subject identity while processing signals from different subjects. To do so, we split each trial into the subject's mean event-related potential (ERP) over all images and an image-dependent residual, and show that ATM reads image content conditionally on this mean ERP. We use activation patching to trace this conditioning through electrode attention and feed-forward gates, which we find to be largely private to each training subject. Because of this, the mean ERP of a new subject finds no matching set of gates, which in turn generates a mean displacement of the embeddings that drives most of the accuracy loss on new subjects. Building on this diagnosis, we introduce SESAME (SynthEtic-Subject Augmentation with Mean ERPs), a new method of data augmentation that simulates training on synthetic subjects, making the model more resistant to test trials with unknown mean ERP. Without any data from the test subject, SESAME raises leave-one-subject-out top-1 accuracy on THINGS-EEG2 from 35.3% to 54.0%, 17 points above the best published inductive method.},
+}
+
 @misc{giulia_lioi_daca7b401647,
   title = {Mind the brain age: How segmentation and template selection reshape structural connectomes},
   author = {Carlo Ferritto and Giulia Lioi and Pierre‐Yves Jonin and Julie Coloigner},
@@ -80,6 +91,16 @@
   howpublished = {Imaging Neuroscience},
   annotation = {中文辅助译名：注意大脑年龄：分割和模板选择如何重塑结构连接体},
   abstract = {Diffusion-weighted MRI samples the directional diffusion of water in vivo, and tractography uses this information to reconstruct brain fiber pathways. Mapping streamlines to an anatomical parcellation yields structural connectomes. However, in older adults, where white matter alterations and atrophy are common, the choice of reference template and tissue segmentation could be particularly consequential for obtaining accurate, interpretable structural connectomes. Using a conventional pipeline, we evaluated how these two factors, the normalization template and the segmentation used to constrain anatomically guided tractography, affect connectome estimates in cognitively healthy elderly participants. These methodological choices produced systematic and significant differences in network topology and their relationships with clinically relevant variables across standard connectome measures, particularly in patients with white matter hyperintensities. Age-appropriate normalization and lesion-aware anatomically constrained tractography yielded networks with more plausible anatomy and more consistent relationships with cognition and imaging measures, whereas unconstrained tracking inflated density without improving interpretability. These findings demonstrate that structural connectome outcomes are contingent upon template and segmentation selection. We, therefore, advocate for explicit reporting of these methodological parameters and recommend the use of age-appropriate templates },
+}
+
+@misc{karim_jerbi_b5c1aad45b6f0df6,
+  title = {Key Ingredients for EEG Foundation Models: What Works - and What Doesn't},
+  author = {Giulia Lioi and Yassine El Ouahidi and Jonathan Lys and Philipp Thölke and Bastien Pasdeloup and Vincent Gripon and Nicolas Farrugia and Karim Jerbi},
+  year = {2026},
+  url = {https://hal.science/hal-05914511v1},
+  howpublished = {HAL},
+  annotation = {中文辅助译名：EEG 基础模型的关键要素：有效的与无效的},
+  abstract = {Electroencephalography (EEG) signals present wellknown challenges for machine learning, including strong intersubject variability, heterogeneous acquisition protocols, and a scarcity of labeled data. Although these factors may appear unfavorable for the development of foundation models, recent studies demonstrate that it is possible to train robust EEG models when appropriate design choices are made. In this paper, we review the key architectural and methodological elements underlying modern EEG foundation models. We examine tokenization approaches, positional encoding schemes, selfsupervised pretraining objectives, and the properties of largescale pretraining datasets used in state-of-the-art systems. Our comparative analysis highlights a clear shift toward large-scale pretraining and identifies design choices that support generalization across diverse EEG tasks. At the same time, we show that increasing model scale does not automatically translate into superior generalization compared to smaller models trained from scratch for specific tasks. We conclude by outlining the remaining challenges, particularly the need for data-efficient and lightweight adaptation strategies in low-data settings, as well as the lack of fair and comprehensive evaluation benchmarks.},
 }
 
 @misc{giulia_lioi_5d1d1c8dd505,

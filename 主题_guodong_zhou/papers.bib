@@ -73,6 +73,17 @@
   annotation = {中文辅助译名：利用生成模型中的句法信息增强方面情感四边形预测},
 }
 
+@misc{zhongqing_wang_a15ea7932194174a,
+  title = {Enhancing Pun Meme Understanding with Visual Semantic Cues},
+  author = {Meng Li and Zhongqing Wang and Guodong Zhou},
+  year = {2026},
+  doi = {10.18653/2026.findings-emnlp.1198},
+  url = {https://doi.org/10.18653/2026.findings-emnlp.1198},
+  howpublished = {EMNLP (Findings)},
+  annotation = {中文辅助译名：利用视觉语义线索增强双关表情包理解},
+  abstract = {Internet memes have become important carriers of online expression, and pun memes, as a typical multimodal category, pose significant challenges to machine understanding due to their reliance on textual ambiguity and cross-modal interaction with visual content. Existing multimodal models for pun meme understanding suffer from classification bias, weak sentiment perception, and performance gaps compared to human comprehension, mainly due to neglecting fine-grained correlation cues for semantic reasoning. To address this, we propose a fusion framework enhanced by multi-source auxiliary cues, including visual salient perception, textual deep semantics, and abnormal pun linguistic features, which are embedded into the multimodal reasoning pipeline. Experiments show that our framework stably optimizes vision-language models, improving accuracy in pun meme detection and implicit sentiment fine-grained analysis.},
+}
+
 @misc{guodong_zhou_b21463b9c80bfa56,
   title = {Towards Closed-Loop Embodied Empathy Evolution: Probing LLM-Centric Lifelong Empathic Motion Generation in Unseen Scenarios},
   author = {Jiawen Wang and Tianyang Chen and Guodong Zhou and Jingjing Wang and Min Zhang},
@@ -102,6 +113,17 @@
   url = {https://doi.org/10.1016/J.INFFUS.2026.104160},
   howpublished = {Inf. Fusion},
   annotation = {中文辅助译名：双层提示集成：利用系统和用户级指令实现稳健的基于 LLM 的查询扩展和排名融合},
+}
+
+@misc{guodong_zhou_7cbb8a44a799299e,
+  title = {Does the Linguistic Register of Thinking Matter? Wenyan as a Compact Reasoning Register for Chinese LLMs},
+  author = {Minghan Li and Guodong Zhou},
+  year = {2026},
+  doi = {10.48550/arxiv.2610.19741},
+  url = {https://arxiv.org/abs/2610.19741},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：思维的语言风格重要吗？文言作为中文大型语言模型的紧凑推理风格},
+  abstract = {Visible reasoning traces of Chinese reasoning-oriented LLMs are typically written in modern vernacular Chinese, which may be verbose under limited decoding budgets. We ask whether the linguistic register of reasoning can be used to improve efficiency. We propose Wenyan Thinking, which emits intermediate reasoning in Classical Chinese (wenyanwen) while retaining a short direct-answer output. Starting from modern-Chinese reasoning traces, we rewrite only the reasoning field into wenyan and fine-tune Qwen3-4B-Thinking-2507 on the rewritten supervision. We compare Wenyan with a compact modern-Chinese control built from a common source pool using the same teacher family, base model, and SFT recipe. We evaluate the systems across decoding budgets on MMLU-ProX-Lite-ZH, CEVAL, and AGIEval-CN. On MMLU-ProX-Lite-ZH at a 1,024-token budget, Wenyan Thinking raises accuracy from 11.4% to 52.9% relative to the original model and cuts average output length from 1,008.0 to 394.2 tokens. Both compact-reasoning systems make substantial gains under tight budgets. Wenyan yields higher accuracy point estimates than Compact Modern Chinese at all four budgets on the primary benchmark and remains competitive across the additional benchmarks. These results identify linguistic register as a practical design axis for efficient visible reasoning in Chinese LLMs.},
 }
 
 @misc{guodong_zhou_7182895180ce080e,
@@ -156,6 +178,17 @@
   annotation = {中文辅助译名：通过超图注意 LSTM 网络和 LLM 驱动的数据增强进行负焦点检测},
 }
 
+@misc{guodong_zhou_eb045141e1f2189a,
+  title = {Data Augmentation via Relation-Variant Discourse Recasting for Implicit Discourse Relation Recognition},
+  author = {Yikang Yang and Weihao Sun and Yu Hong and Zhipang Wang and Guodong Zhou},
+  year = {2026},
+  doi = {10.18653/2026.findings-emnlp.966},
+  url = {https://doi.org/10.18653/2026.findings-emnlp.966},
+  howpublished = {Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)},
+  annotation = {中文辅助译名：通过关系变异话语重构的数据增强用于隐含话语关系识别},
+  abstract = {Implicit discourse relation recognition (abbr., IDRR) is a task of automatically classifying semantic relations between pairwise arguments in the absence of explicit connectives. IDRR suffers from imbalanced data distribution of different relations. The current data augmentation approaches have relieved this problem to some extent. However, the incorporated discourse samples during augmentation lack customized contrastive effects. To address this issue, we propose to construct topic-relevant relation-inconsistent arguments for augmentation. Specifically, we implement a Relation-Variant Discourse Recasting (RVDR) approach. RVDR utilizes Qwen3-4B to paraphrase discourses under the forcible constraints of preserving inherent topics and transforming relation senses toward infrequent target relations. To avoid excessive divergent thinking of RVDR, we optimize the Qwen3-4B via reinforcement learning, where Group Relative Policy Optimization (GRPO) is used along with multiple task-specific rewards. Furthermore, rule-based filtering and confidence estimation are used to ensure data quality, which additionally enable two application modes, i.e., Confidence-based and Progressive Data Augmentation (i.e., CDA and PDA). Experiments on PDTB 2.0 and 3.0 show that RVDR-based CDA consistently improves IDRR performance across multiple backbones, including both encoder-only and decoder-only cases. It also allows the strong IDRR frameworks CP-KD and SCDN to be enhanced further. The code is publi},
+}
+
 @misc{guodong_zhou_1e087bc423960aac,
   title = {Unlocking the Advantage of Context Interaction via Bi-Graph Reasoning for Document-Level Aspect-Based Sentiment Analysis},
   author = {Chenyan Yang and Xiabing Zhou and Guodong Zhou},
@@ -186,6 +219,16 @@
   howpublished = {ACL (Findings)},
   annotation = {中文辅助译名：危险取决于思想：基于思想理论的数据集和上下文相关危险言论模型},
   abstract = {Dangerous speech detection is a well-studied task, but existing approaches typically treat utterances in isolation, relying on binary labels that ignore who is speaking and in what mental state.We formulate a context-dependent variant of this task by grounding it in Theory-of-Mind (ToM).In cognitive science, ToM studies how humans attribute latent mental states-such as emotions, intentions, and actions-to others.We argue that such states are key signals for assessing the risk of an utterance.Building on this view, we construct ToM-DS, a 79Kinstance dataset where each utterance is paired with structured speaker profiles, ToM states (emotion, intent, action), and topic hierarchies.During data construction, we first identify context-dependent sentences and generate diverse safe and dangerous scenarios surrounding them.High-quality annotations are obtained with state-of-the-art LLMs and a multi-stage cross-agent validation pipeline, yielding a comprehensive and reliable resource for contextdependent dangerous speech detection and fine-grained risk level classification.We further propose ToMGuard, a lightweight model with a dynamic ToM attention mechanism that adaptively weighs different mental-state cues.ToMGuard outperforms strong proprietary and open-source LLMs with significantly fewer parameters.Experimental results show that ToMGuard sets a new benchmark for contextdependent dangerous speech detection and risk level classification on ToM-DS.Our dataset and model are publicly},
+}
+
+@misc{guodong_zhou_183a921106967209,
+  title = {Reading As Humans: Unified Negation Detection via Cascade Linear Attention Network with Model-Agnostic Meta-Learning},
+  author = {Qian Zhong and Peifeng Li and Qiaoming Zhu and Guodong Zhou},
+  year = {2026},
+  url = {https://proceedings.mlr.press/v337/qian26a.html},
+  howpublished = {Uncertainty in Artificial Intelligence},
+  annotation = {中文辅助译名：像人类一样阅读：通过模型无关元学习的级联线性注意网络进行统一否定检测},
+  abstract = {Negation Detection (ND) aims to extract negative statements with non-factual semantics, including negative scopes, xscopes, focuses, where (x)scopes are continuous spans governed by negative cues, and focuses are the most principal negated texts in scopes. Previous studies are confined to task-specific models, and failed to develop a unified solution for (x)scopes and focuses based on the correlations of their definitions, nor implemented the mutual promotion for each task. Moreover, existing work did not design fine-grained encoders, resulting in reliance on external features, such as syntactic parse trees. To address these issues, we construct a unified negation detection paradigm with Model-Agnostic Meta-Learning (MAML) to facilitate those ND sub-tasks. Besides, inspired by reading mechanism of humans, we synthesize Cascade Linear Attention Network (CLAN) by heterogeneous linear attentions with cascade coefficients as fine-grained encoder. Experimental results on several corpora demonstrate that CLAN can outperform the state-of-the-arts.},
 }
 
 @misc{guodong_zhou_13c4f7e844837517,
@@ -252,6 +295,17 @@
   annotation = {中文辅助译名：照顾您：为社交媒体中的视觉帖子生成实时个性化标题},
 }
 
+@misc{guodong_zhou_72fde0dcaa79a39a,
+  title = {Cascade-SC: A Pareto-Efficient Cross-Model Cascade for Test-Time Reasoning},
+  author = {Minghan Li and Siqi Zhao and Luoliang Hua and Guodong Zhou},
+  year = {2026},
+  doi = {10.18653/2026.emnlp-main.1572},
+  url = {https://doi.org/10.18653/2026.emnlp-main.1572},
+  howpublished = {Conference on Empirical Methods in Natural Language Processing (EMNLP)},
+  annotation = {中文辅助译名：Cascade-SC：用于测试时推理的帕累托高效跨模型级联},
+  abstract = {In test-time reasoning, pairing a weak local generator with a strong but expensive teacher makes deployment cost hinge on when additional teacher computation is worthwhile. We propose Cascade-SC, a containment-gated cascade that accepts the teacher’s independently solved answer when it matches the generator’s candidate set and draws additional teacher samples otherwise. The cross-model gate fires roughly 5× less often than within-model unanimity, concentrating teacher compute on harder cases. Across GSM8K, MATH500, and AIME-2024, Cascade-SC improves over self-consistency by 11–37%. On GSM8K, it matches ModelSwitch within 0.46% at roughly one-third the teacher-inference cost and beats matched-compute Teacher-only SC by 1.71%. On low-recall AIME-2024, it reaches 40.00% versus the candidate-restricted Oracle@8 ceiling of 11.11%. It also outperforms trained 7B process-reward rerankers by 4–11% without verifier training. Self-consistency and Teacher-greedy arise as special cases, while a teacher-only versus union-vote ablation shows that aggregation is a separate design choice. Source codes are available at https://github.com/SUGAR-NLP/Cascade-SC.},
+}
+
 @misc{guodong_zhou_8d9741e1db04aa76,
   title = {DeepSVU: Towards In-depth Security-oriented Video Understanding via Unified Physical-world Regularized MoE},
   author = {Yujie Jin and Wenxin Zhang and Guodong Zhou and Jingjing Wang},
@@ -282,6 +336,17 @@
   howpublished = {CoRR},
   annotation = {中文辅助译名：DynaRev：在动态目标修订下评测网页代理},
   abstract = {Web agents are typically evaluated with goals fully specified before execution and fixed thereafter, whereas real users often revise their requirements during interaction. To study such interactions, we introduce DynaRev, a benchmark of 181 tasks to evaluate web agents under dynamic goal revision. DynaRev uses semantic milestones to deliver revisions at task-defined stages, covers additive revisions, unconditional overrides, and runtime-conditioned overrides, and evaluates correctness, responsiveness, and efficiency through trajectory-grounded evaluation. Five-model evaluations show that agents often satisfy only part of the task requirements, with performance varying across task sources, revision types, and models. Further analyses reveal varied milestone timing, mixed effects of dynamic delivery, and contrasting revision-handling outcomes, with gains from instruction rewriting while preserving browser state and losses from browser resets. DynaRev provides a testbed for studying how web agents adapt to evolving user goals. The code and data are available at https://github.com/zsq259/DynaRev.},
+}
+
+@misc{guodong_zhou_a99fd4081b83b54a,
+  title = {EviRerank: Adaptive Evidence Construction for Long-Document LLM Reranking},
+  author = {Éric Gaussier and Juntao Li and Guodong Zhou and Minghan Li},
+  year = {2026},
+  doi = {10.18653/2026.findings-emnlp.704},
+  url = {https://doi.org/10.18653/2026.findings-emnlp.704},
+  howpublished = {EMNLP (Findings)},
+  annotation = {中文辅助译名：EviRerank：面向长文档大语言模型重排序的自适应证据构建},
+  abstract = {Decoder-only LLM rerankers struggle with long documents: inference is costly and relevance signals can be diluted by irrelevant context. Motivated by an attention analysis indicating a consistent degradation trend when non-relevant text is appended, we propose EviRerank, an evidence-based long-document reranking framework for decoder-only LLMs. EviRerank (i) scores document blocks with a lightweight selector (BM25, bi-encoder, or cross-encoder), (ii) constructs a compact reranking context under a hard token cap by dynamically budgeting evidence blocks with Adaptive Evidence Budgeting (AEB) and adding a global summary cue via Summary Augmentation (SA), and (iii) reranks with a decoder-only LLM. Across TREC DL’19, DL’22, DL’23, and MLDR-zh, EviRerank consistently outperforms full-document LLM reranking and strong block-selection baselines while substantially reducing the required input length. On TREC DL’19, EviRerank reaches up to 0.744 nDCG@10 while substantially reducing reranking latency. Additional RankZephyr-7B experiments confirm transfer to listwise reranking under matched context budgets.},
 }
 
 @misc{guodong_zhou_1161c4703c3a736b,
@@ -324,6 +389,7 @@
   url = {https://doi.org/10.1609/AAAI.V40I23.39000},
   howpublished = {AAAI},
   annotation = {中文辅助译名：PCoKG：个性意识常识推理与辩论},
+  abstract = {Most commonsense reasoning models overlook the influence of personality traits, limiting their effectiveness in personalized systems such as dialogue generation. To address this limitation, we introduce the Personality-aware Commonsense Knowledge Graph (PCoKG), a structured dataset comprising 521,316 quadruples. We begin by employing three evaluators to score and filter events from the ATOMIC dataset, selecting those that are likely to elicit diverse reasoning patterns across different personality types. For knowledge graph construction, we leverage the role-playing capabilities of large language models (LLMs) to perform reasoning tasks. To enhance the quality of the generated knowledge, we incorporate a debate mechanism consisting of a proponent, an opponent, and a judge, which iteratively refines the outputs through feedback loops. We evaluate the dataset from multiple perspectives and conduct fine-tuning and ablation experiments using multiple LLM backbones to assess PCoKG's robustness and the effectiveness of its construction pipeline. Our LoRA-based fine-tuning results indicate a positive correlation between model performance and the parameter scale of the base models. Finally, we apply PCoKG to persona-based dialogue generation, where it demonstrates improved consistency between generated responses and reference outputs. This work bridges the gap between commonsense reasoning and individual cognitive differences, enabling the development of more personalized and context},
 }
 
 @misc{guodong_zhou_f99759b26b70d37a,
@@ -352,9 +418,21 @@
   title = {SAGA: Structured Applicability-Guided Alignment for Conversational Legal Retrieval},
   author = {Xinxuan Lv and Guodong Zhou and Minghan Li},
   year = {2026},
-  url = {https://dblp.org/rec/conf/emnlp/LvLZ26},
+  doi = {10.18653/2026.emnlp-main.702},
+  url = {https://doi.org/10.18653/2026.emnlp-main.702},
   howpublished = {EMNLP},
   annotation = {中文辅助译名：SAGA：对话式法律检索的结构化适用性引导对齐},
+  abstract = {Conversational legal retrieval requires identifying statutes that are better aligned with a user’s case context, even when relevant facts are revealed incrementally and incompletely across dialogue turns. Sparse and dense retrievers may return semantically related statutes that are poorly matched to these factual conditions. We propose SAGA, a training-free legal retrieval framework that injects structured applicability-oriented cues into dense retrieval. SAGA constructs a Case Applicability Frame (CAF) from user-side dialogue context to summarize dispute issues, core facts, and missing facts, and uses an offline Article Applicability Frame (AAF) to represent statute-side issue tags, prerequisites, legal effects, and evidence cues. It combines raw semantic and structural applicability streams through late fusion. Experiments on two Chinese statute retrieval benchmarks, LexRAG and STARD, show that SAGA improves over strong sparse, dense, and LLM-enhanced baselines under a unified full-corpus protocol. SAGA yields statistically significant gains on the conversational LexRAG benchmark and more modest gains on STARD over the strongest dense baseline, improving nDCG@10 from 0.3504 to 0.3696 and from 0.5862 to 0.5940, respectively. These results suggest that structured applicability-oriented cues provide useful retrieval signals beyond raw semantic matching, especially in conversational legal retrieval.},
+}
+
+@misc{guodong_zhou_c56a27e1a815a572,
+  title = {SPA-GateFusion: Speaker-Perceptive Adaptive Graph Convolution with Entropy-Constrained Gated Fusion for Instructional Dialogue Act Recognition},
+  author = {Yan-Cui Li and Xiao-Yu Zhou and Guo-Yi Miao and Fang Kong and Guodong Zhou},
+  year = {2026},
+  doi = {10.1007/s11390-026-6225-6},
+  url = {https://doi.org/10.1007/s11390-026-6225-6},
+  howpublished = {Journal of Computer Science and Technology},
+  annotation = {中文辅助译名：SPA-GateFusion：用于指令对话行为识别的讲者感知自适应图卷积与熵约束门控融合},
 }
 
 @misc{guodong_zhou_8e86d3886be89a60,

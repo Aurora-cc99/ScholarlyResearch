@@ -226,6 +226,16 @@
   abstract = {Depression detection refers to the task of automatically identifying or estimating depressive states and their severity from multimodal data, including behavioral, linguistic, acoustic, and visual cues. Among these modalities, nonverbal behavioral data, such as visual and acoustic signals, has received particular attention because it provides objective indicators of depressive tendencies. However, neglecting critical auxiliary enhancement descriptors poses challenges in distinguishing between depressed and non-depressed states, especially in low-quality data. To tackle this challenge, we introduce EPMdd, an Enhanced Prompt-supervised Multimodal depression detection framework. This approach leverages a Probability-Based Enhancement Module (PBEM) that employs a pre-trained text-based Large Language Model (LLM) as a behavioral analysis engine to integrate multimodal nonverbal behavioral cues with linguistic descriptions during training. PBEM enables robust and fine-grained detection of depressive emotional variations, strengthening the model’s feature extraction capability while maintaining computational efficiency. To further capture temporal dependencies and enhance discriminative representation, we design a Local-Global Self-Attention Module (LGAM) that jointly learns local and global contextual features. More importantly, we propose a Multimodal Cross-Attention Fusion (MCAF) module that fuses high-level semantic representations derived from low-level visual and acoustic feat},
 }
 
+@misc{bin_hu_22bc5d3bc877641d,
+  title = {A comprehensive review of EEG-based epilepsy diagnosis from datasets, tasks, techniques, and challenges},
+  author = {Zepeng Li and Zhengxin Yang and Molei Zhang and Fei Chai and Tianyi Li and Jianghong Zhu and Jianbo Lu and Zhenwen Zhang and Bin Hu},
+  year = {2026},
+  doi = {10.1016/j.artmed.2026.103590},
+  url = {https://doi.org/10.1016/j.artmed.2026.103590},
+  howpublished = {Artificial Intelligence in Medicine},
+  annotation = {中文辅助译名：基于数据集、任务、技术和挑战的EEG癫痫诊断的综合评述},
+}
+
 @misc{bin_hu_23af9f8bb48c,
   title = {Decoupled Feature Interaction for Sparse EEG-Based Emotion Recognition},
   author = {Tianqi Fan and Fuze Tian and Lixian Zhu and Haoyan Zhang and Jingxin Liu and Bin Hu},
@@ -1243,6 +1253,17 @@
   abstract = {Cytological images originate from exfoliated cells, collected via liquid-based slides and digitized into whole slide images (WSIs). Unlike histological WSIs that exhibit continuous and well-structured tissue, cytological WSIs are sparse in spatial distribution and unstructured in cellular relationships. Typically, the nucleus serves as the primary diagnostic feature, while surrounding cytoplasmic information plays a supportive role. These unique characteristics limit the development of effective foundation models and hinder the transferability of histology-based models for cytopathology. To address this, we propose **Cyto-SSL**, the first self-supervised pretraining framework for cytological images. It introduces **Nuclei-Centered Perturbation**, which highlights individual nuclei by perturbing non-nuclear regions. We also design an SR-Transformer module, which complements this by using sparse attention to concentrate on diagnostically relevant scattered cells, while iRPE helps model to capture local spatial relationships and avoids unnecessary attention to irrelevant global structures. Experimental results show that **Cyto-SSL** enhances performance across diverse cytological datasets and Multiple Instance Learning (MIL) methods. On a WSI-level dataset, it achieved 95.67% accuracy and outperformed ImageNet-pretrained ResNet-50 by 11.33%, demonstrating superior feature representation for cytological analysis. Additionally, **Cyto-SSL** modules are plug-and-play, easily integr},
 }
 
+@misc{bin_hu_fc3d90b658f68be5,
+  title = {DARFEC: A Lightweight Dual-Attention Network for ECG–GSR Emotion Recognition},
+  author = {Xiaokun Jin and Lixian Zhu and Zixuan Lai and Gang Luo and Zikai Song and Chengtan Liu and Jingxin Liu and Bin Hu},
+  year = {2026},
+  doi = {10.1109/jsen.2026.3762676},
+  url = {https://doi.org/10.1109/jsen.2026.3762676},
+  howpublished = {IEEE Sensors Journal},
+  annotation = {中文辅助译名：DARFEC：用于ECG–GSR情感识别的轻量级双注意力网络},
+  abstract = {Emotion recognition from physiological signals is gaining traction in human–computer interaction, cognitive science, and emotional disorder diagnosis. Electrocardiogram (ECG) and Galvanic Skin Response (GSR) signals are widely used due to their rich emotional content and high signal-to-noise ratio, making them practical for acquisition. However, current deep learning models for emotion recognition often suffer from performance limitations and parameter redundancy, hindering deployment on resource-constrained platforms. To address these issues, we developed a portable ECG and GSR acquisition wristband to establish a small dataset, and proposed an end-to-end lightweight classification network named Dual Attention and Residual Feature Extraction Chain (DARFEC), specifically designed for mobile devices using ECG and GSR data. Additionally, we introduce Self-Attention Conditional Generative Adversarial Network (SAC-GAN), a bimodal data generation model that generates task-relevant synthetic ECG and GSR signals conditioned on emotion labels, enhancing data diversity and downstream classification performance. Experiments on two public datasets and our own collected dataset demonstrate the efficacy of our approach. The proposed DARFEC contains 164.93K trainable parameters and requires approximately 21.43M multiply–accumulate operations (MACs), corresponding to 42.86M FLOPs under the convention of two FLOPs per MAC, for each 5 s input window. On a Raspberry Pi 5, the measured on-devic},
+}
+
 @misc{bin_hu_f4babb9ec022a028,
   title = {DMT-CBT: Longitudinal Therapeutic State Modeling for CBT Counseling},
   author = {Chang Liu and Shuyi Zhang and Changsheng Ma and Yongfeng Tao and Minqiang Yang and Bin Hu},
@@ -1449,6 +1470,7 @@
   url = {https://doi.org/10.1109/taffc.2026.3760528},
   howpublished = {IEEE Transactions on Affective Computing},
   annotation = {中文辅助译名：I $^2$ DTL：面向对话中情绪识别的跨模态与模态内双上下文拓扑学习},
+  abstract = {Emotion recognition in conversations (ERC) aims to identify the underlying emotion of each utterance within a conversation. Unlike traditional unimodal approaches, multimodal ERC leverages complementary semantic information from multiple modalities to enhance recognition performance. However, most existing methods fail to effectively capture the dynamic emotional dependencies within conversational contexts. Moreover, predefined connections in existing hypergraph-based methods may introduce irrelevant and redundant information, limiting multimodal interaction modeling. To tackle these issues, we propose I $^2$ DTL, a novel Intra- and Inter-modal Dual-context Topological Learning network for ERC. Specifically, we first design an intra-modal context dynamic graph topological learning strategy, which leverages the affinity-aware dynamic graph with context-selective state-space propagation to effectively capture fine-grained local transitions and long-range dependencies within each modality. Then, we introduce an inter-modal context adaptive hypergraph topological learning network, which not only adaptively identifies informative high-order cross-modal and cross-utterance contextual relationships but also refines multimodal representations to enhance discriminability via a cross-modal contrastive loss. Extensive experiments on IEMOCAP, MELD, and CMU-MOSEI demonstrate that our method achieves weighted F1 scores of 73.02%, 67.47%, and 47.11%, outperforming the strongest compared b},
 }
 
 @misc{bin_hu_cbb5edf35560,
@@ -1482,6 +1504,17 @@
   howpublished = {CoRR},
   annotation = {中文辅助译名：MODF-SIR：用于社交智能推理的多智能体全模态蒸馏框架},
   abstract = {We propose a multi-agent collaborative framework built upon a lightweight Multimodal Large Language Model (MLLM), specifically designed for social intelligence reasoning. A key feature of our approach is that both the training and inference phases are augmented via knowledge distillation. Within this architecture, multi-modal data pertinent to social intelligence is precisely localized. Furthermore, relevant long-tail events are identified, extracted, and rendered as formatted, explicit text. This formatting strategy prevents critical long-tail information from being overshadowed by head events and environmental noise during the tokenization process. Specifically, we integrate Test-Time Adaptation (TTA) across the entire reasoning pipeline, encompassing the extraction and representation of long-tail events, Chain-of-Thought (CoT) prompting, and self-reflection. This TTA mechanism is also distillation-enhanced, utilizing Low-Rank Adaptation (LoRA) to fine-tune the foundation model exclusively for instance-level reasoning. Extensive evaluations against various open-source and proprietary AI models across multiple benchmarks demonstrate the effectiveness of the proposed framework. With around 30% of training data from IntentTrain, we achieve state-of-the-art results. Codes are available at https://github.com/eeee-sys/MODF-SIR, demo is available at https://huggingface.co/spaces/Harry-1234/MODF-SIR, LoRA is available at https://huggingface.co/Harry-1234/MODF-SIR and the dataset fo},
+}
+
+@misc{bin_hu_acef12c0bfca8cf8,
+  title = {MoDREA-PNet: An EEG-Based Depression Screening Network With Adaptive Dual-Path Pretraining},
+  author = {Kunlin Li and Jieshuo Zhang and Tianqi Fan and Fuze Tian and Lei Jiang and Jian Guo Shen and Qunxi Dong and Bin Hu},
+  year = {2026},
+  doi = {10.1109/tim.2026.3761193},
+  url = {https://doi.org/10.1109/tim.2026.3761193},
+  howpublished = {IEEE Transactions on Instrumentation and Measurement},
+  annotation = {中文辅助译名：MoDREA-PNet：基于脑电的抑郁症筛查网络，具有自适应双路径预训练},
+  abstract = {Accurate EEG-based depression detection faces two fundamental challenges: (1) conventional classification models often rely primarily on direct label supervision, which may be insufficient to capture subtle depression-relevant EEG differences; and (2) EEG signals exhibit substantial inter-subject variability, often overshadowing disease-related patterns and degrading model generalization. To address these challenges, we propose the Modular Depression Recognition Network with Adaptive Dual-Path Pretraining and Adaptive Encoding (MoDREA-PNet), a binary classification framework for depression screening. Specifically, the proposed adaptive dual-path pretraining strategy improves representation learning by jointly modeling healthy-sample reconstruction and adversarial depressive-sample reconstruction, thereby enhancing the separation between healthy and depressive EEG patterns. In addition, an adaptive mixture-of-experts encoder is introduced to accommodate inter-individual heterogeneity through input-adaptive routing and strengthen depression-sensitive representations. By combining dual-path adversarial reconstruction with adaptive expert encoding, MoDREA-PNet derives a reconstruction-error-based decision score and applies a training-derived threshold for binary depression discrimination. Extensive experiments on three-lead prefrontal EEG demonstrate strong cross-subject performance, with MoDREA-PNet achieving the highest subject-level accuracy and F1-score among the compared CNN},
 }
 
 @misc{bin_hu_7a8ebfd07613,

@@ -294,7 +294,7 @@
     "abstract_en": "While Vision-Language Models (VLMs) have achieved remarkable performance across diverse downstream tasks, recent studies have shown that they can inherit social biases from the training data and further propagate them into downstream applications. To address this issue, various debiasing approaches have been proposed, yet most of them aim to improve fairness without having a theoretical guarantee that the utility of the model is preserved. In this paper, we introduce a debiasing method that yields a \\textbf{closed-form} solution in the cross-modal space, achieving Pareto-optimal fairness with \\textbf{bounded utility losses}. Our method is \\textbf{training-free}, requires \\textbf{no annotated data}, and can jointly debias both visual and textual modalities across downstream tasks. Extensive experiments show that our method outperforms existing methods in debiasing VLMs across diverse fairness metrics and datasets for both group and \\textbf{intersectional} fairness in downstream tasks such as zero-shot image classification, text-to-image retrieval, and text-to-image generation while preserving task performance.",
     "abstract_zh": "虽然视觉语言模型 (VLM) 在各种下游任务中取得了显着的性能，但最近的研究表明，它们可以从训练数据中继承社会偏见，并将其进一步传播到下游应用程序中。为了解决这个问题，人们提出了各种去偏差方法，但大多数方法都是为了提高公平性，而没有从理论上保证模型的实用性得到保留。在本文中，我们引入了一种去偏方法，该方法在跨模态空间中产生 \\textbf{闭合形式} 解决方案，从而在 \\textbf{有界效用损失} 的情况下实现帕累托最优公平性。我们的方法是 \\textbf{免训练}，需要 \\textbf{无注释数据}，并且可以联合消除视觉和文本的偏差......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 4,
+    "cited_by_count": 5,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -314,8 +314,12 @@
     "source_record_ids": [
       "dimitrios_kollias_9110fb626b83365c"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_4d1841d2e6be"
+    ],
+    "code_urls": [
+      "https://github.com/Supltz/Debias_VLM"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -333,7 +337,7 @@
     "primary_categories_by_scholar": [
       "Dimitrios Kollias：视觉感知、语音信号与通用人工智能"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_vision_ai",
     "primary_category": "视觉感知、语音信号与通用人工智能"
@@ -377,8 +381,12 @@
     "source_record_ids": [
       "dimitrios_kollias_ea757439f02e28a8"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_5aec0f7ecd89"
+    ],
+    "code_urls": [
+      "https://github.com/damith92/AVIS-Mamba"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -396,8 +404,73 @@
     "primary_categories_by_scholar": [
       "Dimitrios Kollias：视觉感知、语音信号与通用人工智能"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
+    "category_id": "general_vision_ai",
+    "primary_category": "视觉感知、语音信号与通用人工智能"
+  },
+  {
+    "title": "FuseMamba-VD: Dual Branch VideoMamba with Gated Class Token Fusion for Violence Detection",
+    "title_en": "FuseMamba-VD: Dual Branch VideoMamba with Gated Class Token Fusion for Violence Detection",
+    "title_zh": "FuseMamba-VD：用于暴力检测的双分支 VideoMamba 及门控类别令牌融合",
+    "year": 2026,
+    "venue": "AVSS",
+    "authors": [
+      "Shibo Li",
+      "Dimitris Kollias",
+      "Gregory Slabaugh",
+      "Damith Chamalke Senadeera",
+      "Awais Rauf"
+    ],
+    "doi": "10.1109/AVSS69871.2026.11814913",
+    "dblp_key": "conf/avss/SenadeeraRLKS26",
+    "paper_url": "https://doi.org/10.1109/AVSS69871.2026.11814913",
+    "pdf_url": "https://arxiv.org/pdf/2506.03162",
+    "source_url": "https://dblp.org/rec/conf/avss/SenadeeraRLKS26",
+    "abstract_en": "The rapid proliferation of surveillance cameras has increased the demand for automated violence detection. While CNNs and Transformers have shown success in extracting spatio-temporal features, they struggle with long-term dependencies and computational efficiency. We propose FuseMamba-VD: Dual Branch VideoMamba with Gated Class Token Fusion (GCTF), an efficient architecture combining a dual-branch design and a state-space model (SSM) backbone where one branch captures spatial features, while the other focuses on temporal dynamics. The model performs continuous fusion via a gating mechanism from the spatial branch into the temporal branch to enhance detection of violent activities even in challenging surveillance scenarios. We also present a new benchmark by merging RWF-2000, RLVS, SURV and VioPeru datasets in video violence detection, ensuring strict separation between training and testing sets. Experimental results demonstrate that our model achieves state-of-the-art performance on this benchmark and also on DVD dataset which is a recently introduced dataset on video violence detection, offering an optimal balance between accuracy and computational efficiency, demonstrating the promise of SSMs for scalable, resource efficient video violence detection. The code and pre-trained models are available at https://github.com/damith92/FuseMamba-VD.",
+    "abstract_zh": "监控摄像头的快速普及增加了对自动暴力检测的需求。虽然卷积神经网络（CNN）和变换器（Transformers）在提取时空特征方面取得了一定成功，但它们在处理长期依赖和计算效率方面仍存在困难。我们提出了 FuseMamba-VD：具有门控类令牌融合（GCTF）的双分支 VideoMamba，这是一种高效架构，结合了双分支设计和状态空间模型（SSM）主干，其中一个分支捕捉空间特征，而另一个分支专注于时间动态。该模型通过一个从空间分支到时间分支的门控机制进行连续融合，即使在具有挑战性的监控场景中也能增强对暴力活动的检测能力。我们还提出...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 8,
+    "topics": [],
+    "verification": "DBLP官方SPARQL作者PID核验（173/8787，2026-12-29更新）",
+    "status": "已索引出版/会议记录",
+    "source_kind": "dblp_sparql_verified",
+    "record_id": "dimitrios_kollias_dc4be3d0ae2ecda4",
+    "global_record_id": "dc4be3d0ae2ecda4",
+    "scholar_id": "dimitrios_kollias",
+    "scholar_name": "Dimitrios Kollias",
+    "scholar_ids": [
+      "dimitrios_kollias"
+    ],
+    "scholar_names": [
+      "Dimitrios Kollias"
+    ],
+    "source_record_ids": [
+      "dimitrios_kollias_dc4be3d0ae2ecda4"
+    ],
+    "resource_ids": [
+      "res_gh_6819c250b511"
+    ],
+    "code_urls": [
+      "https://github.com/damith92/FuseMamba-VD"
+    ],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "dimitrios_kollias": {
+        "category_id": "general_vision_ai",
+        "label": "视觉感知、语音信号与通用人工智能",
+        "scholar_name": "Dimitrios Kollias",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "Dimitrios Kollias：视觉感知、语音信号与通用人工智能"
+    ],
+    "resource_status": "已关联公开资源入口",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_vision_ai",
     "primary_category": "视觉感知、语音信号与通用人工智能"
   },
@@ -559,7 +632,7 @@
     "abstract_en": "The 9th Affective and Behavior Analysis in-the-Wild (ABAW) Workshop, held in conjunction with ICCV 2025, advances research on modeling, analyzing and understanding human affect and behavior under real-world, unconstrained conditions. Continuing its dual format of competition and paper tracks, the workshop featured three core challenges: Valence-Arousal Estimation, Compound Expression Recognition and Fine-Grained Violence Detection, each designed to benchmark state-of-the-art methods on large-scale in-the-wild datasets. In parallel, the paper track showcased diverse contributions spanning multimodal affect recognition, human-robot interaction, novel datasets, data-centric methodologies, behavior understanding and anomaly detection. Together, these contributions highlight progress in multimodal and multitask learning, cross-domain generalization, privacy-preserving analysis and data efficiency. Building on the success of previous editions, the 9th ABAW Workshop not only provides rigorous benchmarks and curated resources but also strengthens interdisciplinary collaboration across computer vision, AI, psychology, and human-computer interaction, thereby shaping the next generation of human-centered affective computing technologies",
     "abstract_zh": "第九届野外情感和行为分析 (ABAW) 研讨会与 ICCV 2025 联合举办，推进了在现实世界、无约束条件下建模、分析和理解人类情感和行为的研究。研讨会继续采用竞赛和论文的双重形式，提出了三个核心挑战：效价唤醒估计、复合表达识别和细粒度暴力检测，每个挑战都旨在对大规模野外数据集上最先进的方法进行基准测试。与此同时，该论文展示了涵盖多模式情感识别、人机交互、新颖数据集、以数据为中心的方法、行为理解和异常检测等方面的不同贡献。一起，...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 28,
+    "cited_by_count": 29,
     "topics": [
       "情感智能",
       "多模态与大语言模型"
@@ -731,7 +804,7 @@
     "abstract_en": "The 8th Affective & Behavior Analysis in-the-Wild (ABAW) Workshop at CVPR 2025 focuses on advancing the understanding and modeling of human affective and behavioral patterns in real-world scenarios. It serves as a platform for interdisciplinary collaboration, showcasing the latest methodologies and applications in affective computing and behavior analysis. A core feature of the workshop is the ABAW Competition, which tackles critical challenges in human affect and behavior recognition essential for developing human-centered AI technologies. The 8th ABAW Competition features six challenges: (1) estimation of two continuous affect dimensions (valence and arousal), (2) recognition of eight mutually exclusive classes (the 7 basic expressions and a category 'other'), (3) detection of twelve action units, (4) recognition of seven mutually exclusive compound expressions, (5) estimation of emotional mimicry intensity across six dimensions, and (6) recognition of presence and absence of ambivalence/hesitancy. These challenges leverage datasets such as Aff-Wild2, C-EXPR-DB, HUME-Vidmimic2, and BAH, providing a comprehensive benchmark for evaluating affective behavior analysis models. Each challenge is assessed using specialized performance metrics, including Concordance Correlation Coefficient, F1-score, and Pearson's correlation. This paper provides an overview of the competition, detailing the datasets, pre-processing methodologies, evaluation criteria, baseline models and top performing teams' in each Challenge, including their obtained performance. Further details on the competition are available at: https://affective-behavior-analysis-inthe-wild.github.io/8th.",
     "abstract_zh": "CVPR 2025 上的第八届野外情感与行为分析 (ABAW) 研讨会重点关注推进对现实场景中人类情感和行为模式的理解和建模。它作为跨学科合作的平台，展示情感计算和行为分析的最新方法和应用。该研讨会的核心特色是 ABAW 竞赛，该竞赛旨在解决人类情感和行为识别方面的关键挑战，这对于开发以人为本的人工智能技术至关重要。第八届ABAW竞赛设有六项挑战：（1）评估两个连续情感维度（效价和唤醒度），（2）识别八个互斥类别（7种基本表达和...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 53,
+    "cited_by_count": 54,
     "topics": [
       "情感智能"
     ],
@@ -804,12 +877,12 @@
     "doi": "10.1145/3746027.3755340",
     "dblp_key": "conf/mm/0003K025",
     "paper_url": "https://doi.org/10.1145/3746027.3755340",
-    "pdf_url": "",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3746027.3755340",
     "source_url": "https://dblp.org/rec/conf/mm/0003K025",
     "abstract_en": "Multimodal Emotion Recognition in Conversations remains a challenging task due to the complex interplay of textual, acoustic and visual signals. While recent models have improved performance via advanced fusion strategies, they often lack psychologically meaningful priors to guide multimodal alignment. In this paper, we revisit the use of CLIP and propose a novel Visual Emotion Guided Anchoring (VEGA) mechanism that introduces class-level visual semantics into the fusion and classification process. Distinct from prior work that primarily utilizes CLIP's textual encoder, our approach leverages its image encoder to construct emotion-specific visual anchors based on facial exemplars. These anchors guide unimodal and multimodal features toward a perceptually grounded and psychologically aligned representation space, drawing inspiration from cognitive theories (prototypical emotion categories and multisensory integration). A stochastic anchor sampling strategy further enhances robustness by balancing semantic stability and intra-class diversity. Integrated into a dual-branch architecture with self-distillation, our VEGA-augmented model achieves sota performance on IEMOCAP and MELD. Code is available at: https://github.com/dkollias/VEGA",
     "abstract_zh": "由于文本、声音和视觉信号的复杂相互作用，对话中的多模态情感识别仍然是一项具有挑战性的任务。虽然最近的模型通过先进的融合策略提高了性能，但它们通常缺乏心理上有意义的先验来指导多模态对齐。在本文中，我们重新审视 CLIP 的使用，并提出一种新颖的视觉情感引导锚定（VEGA）机制，将类级视觉语义引入融合和分类过程。与主要利用 CLIP 文本编码器的先前工作不同，我们的方法利用其图像编码器基于面部样本构建特定于情感的视觉锚。这些锚点引导单峰和多峰特征......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "topics": [
       "情感理解",
       "多模态与大语言模型"
@@ -1013,7 +1086,7 @@
     "abstract_en": "Evaluating affect analysis methods presents challenges due to inconsistencies in database partitioning and evaluation protocols, leading to unfair and biased results. Previous studies claim continuous performance improvements, but our findings challenge such assertions. Using these insights, we propose a unified protocol for database partitioning that ensures fairness and comparability. Specifically, our contributions include extending detailed demographic annotations (in terms of race, gender, and age) for six commonly used affective databases, providing fairness evaluation metrics, and establishing a common framework for expression recognition, action unit detection, and valence-arousal estimation. Additionally, we conduct extensive experiments using state-of-the-art and baseline methods under the new protocol, revealing previously unobserved fairness discrepancies and biases. We also rerun the methods with the new protocol and introduce new leaderboards to encourage future research in affect recognition with fairer comparisons. Our annotations, codes and pre-trained models are available here.",
     "abstract_zh": "由于数据库分区和评估协议的不一致，评估影响分析方法面临挑战，导致不公平和有偏见的结果。之前的研究声称性能持续改进，但我们的研究结果对这种说法提出了挑战。利用这些见解，我们提出了一种统一的数据库分区协议，以确保公平性和可比性。具体来说，我们的贡献包括为六个常用情感数据库扩展详细的人口统计注释（种族、性别和年龄），提供公平性评估指标，以及建立表情识别、动作单元检测和效价唤醒估计的通用框架。此外，我们还进行了广泛的经验...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 15,
+    "cited_by_count": 17,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（173/8787）",
     "status": "已索引出版/会议记录",
@@ -1333,7 +1406,7 @@
     "abstract_en": "Fairness in machine learning has been extensively studied in single-task settings, while fair multi-task learning (MTL), especially with heterogeneous tasks (classification, detection, regression) and partially missing labels, remains largely unexplored. Existing fairness methods are predominantly classification-oriented and fail to extend to continuous outputs, making a unified fairness objective difficult to formulate. Further, existing MTL optimization is structurally misaligned with fairness: constraining only the shared representation, allowing task heads to absorb bias and leading to uncontrolled task-specific disparities. Finally, most work treats fairness as a zero-sum trade-off with utility, enforcing symmetric constraints that achieve parity by degrading well-served groups. We introduce FairMT, a unified fairness-aware MTL framework that accommodates all three task types under incomplete supervision. At its core is an Asymmetric Heterogeneous Fairness Constraint Aggregation mechanism, which consolidates task-dependent asymmetric violations into a unified fairness constraint. Utility and fairness are jointly optimized via a primal--dual formulation, while a head-aware multi-objective optimization proxy provides a tractable descent geometry that explicitly accounts for head-induced anisotropy. Across three homogeneous and heterogeneous MTL benchmarks encompassing diverse modalities and supervision regimes, FairMT consistently achieves substantial fairness gains while maintaining superior task utility. Code will be released upon paper acceptance.",
     "abstract_zh": "机器学习的公平性已在单任务设置中得到了广泛的研究，而公平的多任务学习（MTL），尤其是异构任务（分类、检测、回归）和部分缺失标签的问题，在很大程度上仍未得到探索。现有的公平方法主要是面向分类的，无法扩展到连续输出，使得难以制定统一的公平目标。此外，现有的 MTL 优化在结构上与公平性不一致：仅限制共享表示，允许任务头吸收偏差并导致不受控制的特定于任务的差异。最后，大多数工作将公平视为与效用的零和权衡，强制执行对称约束......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 2,
+    "cited_by_count": 5,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（173/8787）",
     "status": "预印本（arXiv/CoRR）",

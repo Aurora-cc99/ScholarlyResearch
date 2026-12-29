@@ -84,14 +84,14 @@
       "Badong Chen"
     ],
     "doi": "10.1038/s41746-026-03011-8",
-    "dblp_key": "",
+    "dblp_key": "journals/npjdm/ZhengZSCLCHFWLC26",
     "paper_url": "https://doi.org/10.1038/s41746-026-03011-8",
-    "pdf_url": "",
+    "pdf_url": "https://www.nature.com/articles/s41746-026-03011-8_reference.pdf",
     "source_url": "https://pubmed.ncbi.nlm.nih.gov/42477489/",
     "abstract_en": "Major Depressive Disorder (MDD) is highly heterogeneous, limiting treatment efficacy. Despite efforts to delineate patient heterogeneity through subtyping, current approaches remain limited by noise, lack of clinical applicability, and insufficient external validation. Crucially, they focus on subtyping while neglecting staging information (e.g., illness duration). We developed BrainCVAE, a contrastive variational autoencoder, to disentangle MDD-specific neural features. Applying BrainCVAE to fALFF-derived resting-state fMRI from 1590 patients and 1308 controls identified two subtypes: Subtype 1 with hyperactivity in visual, attention, and default mode networks, and Subtype 2 with hypoactivity. Subtypes were validated in 1276 patients across independent centers. Subtype 1 showed superior responsiveness to pharmacological (SSRIs, SNRIs) and non-pharmacological (rTMS) interventions. Cross-sectional analyses revealed subtype-specific differences in DMN profiles across illness duration: Subtype 1 shifted from hyper- to hypoactivity, whereas Subtype 2 remained consistently hypoactive. In an independent dataset, illness duration correlated negatively with symptom reduction (r = -0.5565, 95% CI = (-0.8123, -0.1210), p = 0.0165). Datasets were ethically approved and registered on ClinicalTrials.gov: XJ_QG (NCT05577481, May 24, 2023), SAINT (NCT04653337, Oct 21, 2020), XJ_KG (NCT05544071, May 24, 2023). Integrating subtyping with illness staging bridges neurobiological heterogeneity and disease progression, providing a clinically actionable framework for precision treatment in MDD.",
     "abstract_zh": "重度抑郁症（MDD）具有高度异质性，限制了治疗效果。尽管努力通过分型来描绘患者异质性，但目前的方法仍然受到噪声、缺乏临床适用性和外部验证不足的限制。至关重要的是，他们专注于子分型，而忽略了分期信息（例如疾病持续时间）。我们开发了 BrainCVAE，一种对比变分自动编码器，用于解开 MDD 特定的神经特征。将 BrainCVAE 应用到 1590 名患者和 1308 名对照者的 fALFF 静息态 fMRI 中，确定了两种亚型：视觉、注意力和默认模式网络过度活跃的亚型 1，以及活动减退的亚型 2。亚型在 1276 名患者中得到验证...",
     "abstract_source": "pubmed_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 2,
     "topics": [
       "医学影像与脑疾病诊断",
       "脑电情感识别"
@@ -104,10 +104,12 @@
     "scholar_id": "dewen_hu",
     "scholar_name": "胡德文",
     "scholar_ids": [
-      "dewen_hu"
+      "dewen_hu",
+      "badong_chen"
     ],
     "scholar_names": [
-      "胡德文"
+      "胡德文",
+      "陈霸东"
     ],
     "source_record_ids": [
       "dewen_hu_8397e60393a27a68"
@@ -127,10 +129,22 @@
         ],
         "confidence": "medium",
         "note": ""
+      },
+      "badong_chen": {
+        "category_id": "eeg_foundation",
+        "label": "脑电基础大模型与自监督预训练",
+        "scholar_name": "陈霸东",
+        "secondary_tags": [
+          "医学影像与脑疾病诊断",
+          "脑电情感识别"
+        ],
+        "confidence": "medium",
+        "note": ""
       }
     },
     "primary_categories_by_scholar": [
-      "胡德文：功能脑影像、脑网络与精神疾病计算诊断"
+      "胡德文：功能脑影像、脑网络与精神疾病计算诊断",
+      "陈霸东：脑电基础大模型与自监督预训练"
     ],
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
@@ -291,7 +305,7 @@
     "abstract_en": "Major depressive disorder (MDD) remains clinically diagnosed based on subjective symptoms rather than objective neurobiological markers, which limits diagnostic accuracy and the ability to tailor treatment. We present an ensemble hybrid framework that integrates graph neural networks (GNN) with unsupervised clustering to classify and subtype MDD using resting-state functional connectivity (rs-fMRI) profiles. A GNN was trained to distinguish MDD from healthy controls using functional connectivity derived brain graphs, and the resulting subject level embeddings were clustered to uncover subtype structure. We evaluated the approach on two public multisite cohorts, REST-meta-MDD (China; N = 1,604; 17 sites) and SRPBS (Japan; N = 446; 4 sites), using leave-one-site-out cross-validation and cross-national transfer. The classifier achieved 0.73 leave-one-site-out accuracy on REST-meta-MDD and retained 0.78 sensitivity when transferred from the Chinese to the Japanese cohort, outperforming BrainIB and CI GNN under the same protocol. To mitigate site related confounds, we applied a standardized preprocessing pipeline and ComBat harmonization. Clustering consistently identified three MDD subtypes with distinct connectivity signatures involving the default mode network and cerebellum, the insula-cingulum temporal circuit, and frontostriatal circuitry. These findings provide a reproducible and biologically interpretable stratification of MDD. Prospective studies will be needed to link these subtypes to treatment response and other clinically meaningful outcomes.",
     "abstract_zh": "重度抑郁症（MDD）的临床诊断仍然基于主观症状而不是客观的神经生物学标志物，这限制了诊断的准确性和定制治疗的能力。我们提出了一个集成混合框架，它将图神经网络 (GNN) 与无监督聚类相集成，以使用静息状态功能连接 (rs-fMRI) 配置文件对 MDD 进行分类和子类型化。 GNN 经过训练，可以使用功能连接衍生的脑图将 MDD 与健康对照区分开来，并对所得的主题级嵌入进行聚类以揭示亚型结构。我们在两个公共多站点队列 REST-meta-MDD（中国；N = 1,604；17 个站点）和 SRPBS（日本；N = 446；4 个站点）上评估了该方法，...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "topics": [
       "情感智能",
       "医学影像与脑疾病诊断",

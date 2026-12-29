@@ -1,6 +1,6 @@
 # 胡德文（Dewen Hu）论文与开源资源
 
-检索更新截至 2026-12-09，按全历史生涯已核实身份范围收集。
+检索更新截至 2026-12-29，按全历史生涯已核实身份范围收集。
 
 - **身份/单位**：国防科技大学智能科学学院（National University of Defense Technology）
 - **英文姓名**：Dewen Hu · **ORCID**：[0000-0001-7357-0053](https://orcid.org/0000-0001-7357-0053) · **DBLP**：[10/6414](https://dblp.org/pid/10/6414.html)
