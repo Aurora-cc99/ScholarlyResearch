@@ -121,6 +121,17 @@
   annotation = {中文辅助译名：ADSO-TCNet：一种用于脑电图情感识别的自适应数据结构优化的三维卷积网络。信息科学},
 }
 
+@misc{panorama_e8981be47f6c_8fd8790f290a008c,
+  title = {CARA: Capacity-Aware Rank Allocation via Task Affinity for Multi-Task PEFT},
+  author = {Yifei Wang and Bangjun Wang and Li Zhang and Juan Li and Zhen Yi},
+  year = {2026},
+  doi = {10.1145/3862739.3863272},
+  url = {https://doi.org/10.1145/3862739.3863272},
+  howpublished = {ACM International Conference on Multimedia in Asia (MMAsia)},
+  annotation = {中文辅助译名：CARA：通过任务亲和进行的容量感知秩分配用于多任务PEFT},
+  abstract = {Parameter-efficient fine-tuning (PEFT) has become an effective way to adapt pre-trained vision backbones to multi-task dense prediction, where a central challenge is to organize and allocate limited adaptation capacity under a fixed parameter budget. Although shared adaptation enables parameter-efficient knowledge sharing across tasks, existing multi-task PEFT methods usually compress all tasks into a single shared subspace. This can cause a structural mismatch between shared capacity and heterogeneous task relationships, leading to redundant or inefficient use of shared PEFT parameters. To address this issue, we propose CARA, a capacity-aware rank allocation framework that first estimates directed task affinities from warm-up training to decompose the all-task shared space into affinity-based group-shared subspaces, and then reallocates the original shared-rank budget across groups through validation-guided affinity-based rank transfer. On PASCAL-Context and NYUD-v2, CARA consistently improves over matched MTLoRA baselines. With Swin-Tiny and Rtotal = 32, it improves Δm from +2.16 to +3.82 and from -1.53 to +4.62, respectively, and also surpasses rank-64 MTLoRA while using fewer trainable parameters.},
+}
+
 @misc{panorama_e8981be47f6c_a99dcbb21dbe580d,
   title = {F2SST: Frequency-to-Spatial Semantic Transfer for Few-Shot Image Classification},
   author = {Xueyi Chen and Bangjun Wang and Jiaqing Fan and Li Zhang and Fanzhang Li},
@@ -204,6 +215,17 @@
   howpublished = {arXiv},
   annotation = {中文辅助译名：RT-Counter：实时文本引导的开放词汇目标计数},
   abstract = {Text-guided open-vocabulary object counting (TOOC) aims to count objects belonging to the categories specified by natural language descriptions. Although vision-language pre-trained models have been successful applied to TOOC tasks, they still struggle with fine-grained spatial understanding and real-time inference requirements in counting scenarios. To address these limitations, this paper proposes a real-time TOOC framework, called the Real-Time Counter (RT-Counter), that achieves not only good counting accuracy but also high computational efficiency. RT-Counter designs a novel Visual Prototype Textualization (VPT) module that can project learned visual features into a text feature space and then generate features containing the abstract information that is hard to capture with visual prototypes and the detailed prototype information that is difficult to describe in text, enhancing the object-level visual-language model's counting capabilities. Additionally, RT-Counter incorporates our Weaving Transformer (Weaformer) layers, maintaining high descriptive power at a fraction of the computational cost. The Weaformer layer adopts a novel hybrid attention mechanism that can efficiently weave together local and global visual features. Extensive experiments on three public datasets show that RT-Counter successfully breaks the accuracy-speed trade-off in TOOC. While achieving a competitive MAE of 13.30 on FSC147, RT-Counter operates at 112.48 FPS, making it 7.4x faster and over 4$\},
+}
+
+@misc{panorama_e8981be47f6c_a1d74fe4b05d36eb,
+  title = {UniPoRA: A Unified Prompt–LoRA Framework with Shared-Aware Prompt Pruning for Parameter-Efficient Multi-Task Learning},
+  author = {Yifei Wang and Bangjun Wang and Li Zhang and Juan Li and Zhen Yi},
+  year = {2026},
+  doi = {10.1145/3862739.3863221},
+  url = {https://doi.org/10.1145/3862739.3863221},
+  howpublished = {ACM International Conference on Multimedia in Asia (MMAsia)},
+  annotation = {中文辅助译名：UniPoRA：一种统一的Prompt–LoRA框架，结合共享感知的Prompt剪枝用于参数高效的多任务学习},
+  abstract = {Multi-Task Learning (MTL) with pre-trained models has become a mainstream paradigm for improving generalization across related tasks. However, adapting these models to multiple tasks remains challenging due to task interference and balancing shared and task-specific adaptation. The existing low-rank multi-task adapters separate task-agnostic and task-specific components, yet gains are often dominated by shared branches, leaving limited task-level discrimination. To address this, we propose UniPoRA, a parameter-efficient framework that combines low-rank adaptation with prompt-based feature modulation to coordinate shared and task-specific learning. UniPoRA includes two components: Global-Aware LoRA (GA-LoRA), which captures task-invariant semantics, and Task-Aware Prompt (TA-Prompt), which injects task-conditioned tokens into Transformer layers to enhance task discrimination. Furthermore, we introduce Shared-Aware Prompt Pruning (SAP-Prune), a post-training greedy pruning strategy that exploits the functional overlap between shared adaptation and task-specific prompts, removing redundant prompt tokens without modifying the backbone or LoRA parameters. Experiments on four dense prediction tasks in PASCAL-Context and NYUD-v2 show competitive results under comparable parameter budgets, and SAP-Prune improves the performance-efficiency trade-off.},
 }
 
 @misc{panorama_e8981be47f6c_d83e5cbde23b454c,
