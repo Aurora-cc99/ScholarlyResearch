@@ -9,6 +9,28 @@
   abstract = {Prefill-decode disaggregation (PD) and roofline-based operator placement are common strategies for partitioning Large Language Model (LLM) inference across heterogeneous systems, but they are often insufficient in practice. End-to-end latency also depends on workload shape, runtime device contention, and persistent weight layout. We present DOPS (dynamic operator scheduling), a hardware-aware, closed-loop framework that jointly optimizes operator scheduling and blockwise weight layouts. DOPS constructs a stage-aware directed acyclic graph (DAG) and integrates two components: the Bifocal scheduler for dynamic operator-to-device placement and the Weight Layout Arbiter (WLA) for selecting hardware-efficient weight layouts under strict memory constraints. Across representative heterogeneous systems combining neural processing units (NPUs) and processing-in-memory (PIM) devices, Bifocal achieves geometric-mean speedups of 1.20$\times$ to 2.23$\times$ over the PD baseline. WLA provides an additional geometric-mean speedup of 1.28$\times$ to 1.33$\times$ over Bifocal/Linear. DOPS also supports systematic analysis of workload sensitivity and hardware scalability for LLM serving. The source code is available at https://github.com/YIAI-02/TriForm, and the visualization tool is demonstrated at https://youtu.be/Ya_oMCyYno0.},
 }
 
+@misc{yuchao_yang_cabd21e3fafa5bd7,
+  title = {Technology Roadmap of Bioinspired Computing Hardware},
+  author = {Shuang Wang and Zhiyuan Li and Mengjiao Pei and Qinqi Ren and Ming Deng and Ang Kah-Wee and Alon Ascoli and Sarbajit Banerjee and Michele Bonnin and Yoeri van de Burgt and Bojun Cheng and Leon Ong Chua and Pier Paolo Civalleri and Fernando Corinto and Tie Jun Cui and Saptarshi Das and Ahmet Şamil Demirkol and Sebastiaan van Dijken and Yijia Fan and Lu Fang and Matteo Farronato and Zi Rui Feng and Emanuele Gemo and Marco Gilli and Sreetosh Goswami and Yuhui He and Chaoran Huang and Qianqian Huang and Cheol Seong Hwang and Daniele Ielmini and Yoon Ho Jang and Zdenka Kuncic and Max Christian Lemme and Can Li and Shi-Jun Liang and Keqin Liu and Shaojie Liu and Jin Luo and Qian Ma and Wolfgang Maass and Piergiulio Mannocci and Ioannis Messaris and Feng Miao and Thomas Mikolajick and V. Ntinas and John D. Ponis and Themis Prodromakis and Dimitrios A. Prousalis and Qiming Shao and Stefan Slesazeck and John Paul Strachan and Hongwei Tan and Jianshi Tang and Ronald Tetzlaff and Le Phuong Lan Tran and Ilia Valov and Anthony Vorias and Benshan Wang and Jiangjing Wang and Shengbo Wang and Xiaozhe Wang and Yasai Wang and Huaqiang Wu and Qiangfei Xia and Kai Xiao and Zhihua Xiao and Zheshun Xiong and Tengji Xu and Ming-Jay Yang and Yuchao Yang and Yuekun Yang and Wei Zhang and Yang Chai},
+  year = {2026},
+  doi = {10.1021/acsnano.5c17087},
+  url = {https://doi.org/10.1021/acsnano.5c17087},
+  howpublished = {ACS Nano},
+  annotation = {中文辅助译名：仿生计算硬件技术路线图},
+  abstract = {The rapid growth of artificial intelligence (AI) is increasingly constrained by fundamental hardware bottlenecks in computation throughput and energy efficiency. Bioinspired computing (BIC) offers a promising alternative by emulating the intrinsic advantages of biological systems, such as parallelism, adaptability, and robustness. Progress in BIC hardware demands interdisciplinary convergence that bridges materials science and device physics with neuroscience, computer science, mathematics, and information science. Therefore, the development of this cross-disciplinary field urgently requires a comprehensive roadmap that analyzes systematically and in-depth the frontier issues and the latest progress. In this roadmap, we categorize the critical challenges into three components: hardware foundations, architectures, and prototype realizations. We highlight how biological features inspire the design of BIC hardware through device physics and discuss their performance metrics and engineering challenges. We then describe how diverse signaling rules and structural organizations in BIC architectures support specific computational prototypes, including electronic and photonic BIC chips, and present a technological roadmap that outlines opportunities to expand the functional scope of BIC hardware through coordinated advances in devices, architectures, and system demonstrations. This ongoing convergence of interdisciplinary knowledge can help accelerate the shift toward high-efficiency },
+}
+
+@misc{yuchao_yang_2f98f352e4d149cd,
+  title = {High-concurrency tri-mode memristor-based ordinary differential equation solver},
+  author = {Lianfeng Yu and Teng Zhang and Yang Han and Bowen Wang and Ziang Xie and Haochen Zhang and Jiaxin Liu and Longhao Yan and Pek Jun Tiw and Daijing Shi and Lei Cai and Yaoyu Tao and Yuchao Yang},
+  year = {2026},
+  doi = {10.1038/s41467-025-68122-4},
+  url = {https://doi.org/10.1038/s41467-025-68122-4},
+  howpublished = {Nature Communications},
+  annotation = {中文辅助译名：高并发三模忆阻器基础常微分方程求解器},
+  abstract = {Ordinary differential equations (ODEs) are widely used in science, engineering, and mathematics, but their numerical solution on traditional Von Neumann hardware is time- and energy-consuming, especially for high-order ODEs. Here, we present a high-concurrency memristor-based ODE solver supporting arbitrary order and three configurable modes: coarse, fine, and coarse-to-fine look-ahead, to meet diverse accuracy requirements. History-based memristor programming (HMP) accelerates device conductance programming by up to 3.29 × without compromising accuracy. The reconfigurable hardware implements coarse solver via analog compute-in-memory, fine solver via digital compute-in-memory, and coarse-to-fine solver using Parareal methods for high-concurrency numerical integration. We demonstrate its performance on exponential functions, Lorenz attractors, and three-body problems, achieving 601 × ~ 6.92 × 103 × speedup and 1.71 × 103 × ~ 3.93 × 103 × energy improvement over CPU/GPU, respectively, when solving the same ODE tasks. The memristor-based tri-mode solver pushes ODE solver hardware performance to a new paradigm with orders of magnitude concurrency improvements.},
+}
+
 @misc{yuchao_yang_a181a8e8ef548acc,
   title = {Optical Flow Sensor: A Direction-Selective Bionic Retina Design},
   author = {Juchen Zhou and Bonan Yan and Yuchao Yang},
@@ -31,6 +53,16 @@
   abstract = {Path planning is a fundamental task in robotics, autonomous systems, and spatial optimization, in which real-time and energy-efficient computations are crucial. Conventional digital architectures exhibit limited parallelism when exploring large search spaces, leading to challenges in power efficiency, latency, and scalability. The Ising model offers a promising hardware framework for addressing such problems through energy-minimization dynamics. The spins that represent obstacles and paths in an Ising model update simultaneously, providing substantial acceleration in large-scale pathfinding. However, existing implementations are constrained by inefficient problem mapping and are typically limited to two-dimensional (2D) scenarios. To address these challenges, this work presents a CMOS Ising machine with a three-dimensional (3D) lattice topology for efficient 3D path planning, achieving a 91.3% reduction in transistor count compared with prior work. CMOS simulations verify that the proposed system correctly solves a 16 × 16 × 16 maze within 45 iterations, consuming 8.625 μW per spin and occupying 496.31 μm2per spin.},
 }
 
+@misc{yuchao_yang_06ceaa9fe09a5f18,
+  title = {An end-to-end memristive hardware system based on single-spike coding for human–machine interfaces},
+  author = {Pek Jun Tiw and Rui Yuan and Teng Zhang and Lianfeng Yu and Yuchao Yang},
+  year = {2026},
+  doi = {10.1038/s41928-025-01544-6},
+  url = {https://doi.org/10.1038/s41928-025-01544-6},
+  howpublished = {Nature Electronics},
+  annotation = {中文辅助译名：基于单脉冲编码的人机接口端到端忆阻器硬件系统},
+}
+
 @misc{yuchao_yang_58e0c6766d5c1e4a,
   title = {In Situ Quantization with Memory‐Transistor Transfer Unit Based on Electrochemical Random‐Access Memory for Edge Applications},
   author = {Zhen Yang and Yuxiang Yang and Baiqian Wang and Yaoyu Tao and Pan Zelun and Lei Cai and Teng Zhang and Longhao Yan and Xianbin Li and Yuchao Yang},
@@ -40,6 +72,28 @@
   howpublished = {Advanced Science},
   annotation = {中文辅助译名：基于电化学随机存取存储器的记忆晶体管传输单元在边缘应用中的原位量化},
   abstract = {In-memory computing based on nonvolatile synaptic arrays with computing functions has significantly improved the computing energy efficiency of neural networks. However, current synaptic devices are mostly limited to accelerating matrix-vector multiplication operators, and the differentiated requirements for device characteristics in the training/inference stage have led to a sharp increase in the integration complexity of hybrid synaptic units. Hence, for low-precision quantization calculations of networks, a compact synaptic unit based on ionic nonvolatile memory-transistor coupling integration, which enables in situ approximate weight quantization without additional binary programming while maintaining parallel MVM computing capabilities, is developed. Results show that the quantization function, derived from the cell's physical electrical properties, achieves classification accuracy in binary neural networks comparable to the ideal quantization function. This approach supports low-precision continual learning, mitigates catastrophic forgetting, and enables efficient computations for binary/ternary large language models. At a 4 Mb array scale, ECRAM- and RRAM-based units achieve energy consumption advantage of 25.51× and 4.84×, respectively, over traditional digital platforms, offering a robust in situ quantization framework for low-precision edge training.},
+}
+
+@misc{yuchao_yang_f4c6226a2329dea0,
+  title = {Homogeneous integration of two-dimensional material-based optoelectronic neurons and ferroelectric synapses for neuromorphic vision},
+  author = {Jiarong Wang and Keqin Liu and Pek Jun Tiw and Dawei He and Lianfeng Yu and Bowen Wang and Jinxuan Bai and Teng Zhang and Xin Shan and Yang Yang and Yuzhe Wang and Yongsheng Wang and Yaoyu Tao and Xiaoxian Zhang and Yuchao Yang},
+  year = {2026},
+  doi = {10.1038/s41467-026-68905-3},
+  url = {https://doi.org/10.1038/s41467-026-68905-3},
+  howpublished = {Nature Communications},
+  annotation = {中文辅助译名：基于二维材料的光电子神经元与铁电突触的同质集成用于类脑视觉},
+  abstract = {Dynamic vision processing at the edge requires in-sensor spiking neural networks (SNNs) to achieve high energy efficiency and rapid processing. Although optoelectronic leaky integrate-and-fire (LIF) neurons are essential for optical sensing and sparse coding, their practical utility has been hindered by incomplete emulation of biological behaviors and integration difficulties with synaptic devices. Here, we show an optoelectronic LIF neuron based on a MoS2 phototransistor that reproduces key neuronal features, including multispectral sensing, capacitor-less integration, and threshold-triggered spiking. This neuron supports complementary rate and time-to-first-spike coding, enabling versatile visual information processing at the hardware level. Furthermore, we achieve the homogeneous integration of these neurons with MoS2 ferroelectric synapses on a single substrate, unifying volatile optical encoding with non-volatile weight storage. The integrated SNN system attains recognition accuracies of 91.7% for color recognition and 93.5% for object detection, indicating its potential for scalable, high-performance next-generation neuromorphic vision systems.},
+}
+
+@misc{yuchao_yang_002859e694c3ab59,
+  title = {Homeostatic dendritic neuron based on co-integrated volatile and non-volatile memristors for neuromorphic processing},
+  author = {Licheng Zhang and Teng Zhang and Pek Jun Tiw and Xulei Wu and Yuqi Su and Yuchao Yang},
+  year = {2026},
+  doi = {10.1038/s41467-026-73669-x},
+  url = {https://doi.org/10.1038/s41467-026-73669-x},
+  howpublished = {Nature Communications},
+  annotation = {中文辅助译名：基于共集成易失性与非易失性忆阻器的稳态树突神经元用于类脑处理},
+  abstract = {Neuromorphic systems offer energy-efficient solutions for temporal signal processing by emulating the dynamics and heterogeneity of biological neural circuits. However, conventional approaches face challenges in adaptive regulation and in capturing multi-timescale temporal features. Here, we present a bio-inspired neuromorphic hardware system that integrates homeostatic neurons with programmable dendritic structures. Utilizing the threshold-switching characteristics of VO2, we construct a homeostatic neuron enabling autonomous stabilization of neuronal activity. The dendritic module, co-designed using CMOS-RRAM and VO2 devices at the board level, enables programmable spike delays for multi-timescale temporal feature extraction. When embedded into a spiking neural network, the system achieves classification accuracies of 92.14% ± 0.99% for industrial defect detection and 86.53% ± 0.18% for speech recognition, while operating at 19.29 pJ per spike, surpassing conventional processors. The results demonstrate a scalable and biologically inspired hardware framework for efficient temporal signal processing, suggesting potential in next-generation neuromorphic accelerators.},
 }
 
 @misc{yuchao_yang_ddc0973389ae4164,
@@ -61,6 +115,16 @@
   url = {https://doi.org/10.5281/ZENODO.19162997},
   howpublished = {来源待核},
   annotation = {中文辅助译名：基于相变忆阻器的亚 10ms 神经动力学系统},
+}
+
+@misc{yuchao_yang_95017ce374b6c468,
+  title = {A first-principles hetero-integrated Fourier transform system based on memristors},
+  author = {Lei Cai and Yaoyu Tao and Teng Zhang and Chang Liu and Pek Jun Tiw and Lianfeng Yu and Zelun Pan and Longhao Yan and Haoyang Luo and Yihang Zhu and Bowen Wang and Bonan Yan and Xiyuan Tang and Ru Huang and Yuchao Yang},
+  year = {2026},
+  doi = {10.1038/s41928-025-01534-8},
+  url = {https://doi.org/10.1038/s41928-025-01534-8},
+  howpublished = {Nature Electronics},
+  annotation = {中文辅助译名：基于忆阻器的第一性原理异质集成傅里叶变换系统},
 }
 
 @misc{yuchao_yang_fc754e82c76e9115,
@@ -118,6 +182,16 @@
   abstract = {Biological neurons exhibit internal complexity that enables a variety of spiking behaviors, complex encoding strategies, and the possibility of advanced networks that underpin cognitive brain functions. Neuromorphic computing, especially using memristors with biologically plausible dynamics, is imperative to realizing next-generation artificial intelligence. However, current attempts still rely on simple neurons with limited support for novel network algorithms. This work proposes a multi-mode reconfigurable memristive spiking neuron with a simple transistor-capacitor feedback circuit that enables fast-spiking, adaptive spiking, phasic bursting, or single-spiking. Every spike train parameter in each mode can be freely tuned. With this, a multiplexed encoding strategy in a hazard avoidance application is demonstrated, wherein 3 driving actions and 6 maneuvering control variables are encoded using distinct spiking modes and spike train parameters. Furthermore, long-short-term memory spiking neural networks (LSNN) that incorporate either heterogeneous slow time constants or dynamic mode switching are proposed, demonstrating up to 8.0% and 13.7% improvements in accuracy in highly temporal tasks compared with homogeneous LSNNs, while also exhibiting superior generalization capabilities. The ability to support these advanced encoding and network strategies distinguishes the proposed reconfigurable neuron from existing implementations, highlighting its potential to empower more adva},
 }
 
+@misc{yuchao_yang_096a7a3cbb610c29,
+  title = {Spiking neural networks with fatigue spike-timing-dependent plasticity learning using hybrid memristor arrays},
+  author = {Bingjie Dang and Teng Zhang and Fanqi Meng and Keqin Liu and Liutao Yu and Qinghua Zhang and Si Wu and Lin ‐Jian Gu and Ru Huang and Yuchao Yang},
+  year = {2026},
+  doi = {10.1038/s41928-025-01554-4},
+  url = {https://doi.org/10.1038/s41928-025-01554-4},
+  howpublished = {Nature Electronics},
+  annotation = {中文辅助译名：利用混合忆阻器阵列的疲劳尖峰时序依赖可塑性学习脉冲神经网络},
+}
+
 @misc{yuchao_yang_e9d66fed2b272f8d,
   title = {Dual-target gene therapy in Parkinson’s disease: a multicenter phase 1 trial},
   author = {Mengyue Niu and Jifeng Guo and Yuchao Yang and Qian Xu and Cheng Cheng and Hao Li and Ningdi Luo and HJ Zhou and Pingchen Zhang and Yuanyuan Li and Ningyuan Wang and 王春毅 and Dianyou Li and Zhengyu Lin and Peng Huang and Zhiquan Yang and Zhuanyi Yang and Yanyan Song and Jing Zheng and Wei Jiang and Zengmin Du and Yuanxin Qi and Huirong Peng and Yuyan Tan and Xintian Hu and Xiao Xiao and Lu Hua Shen and Jiaji Lin and Jun Liu},
@@ -139,6 +213,17 @@
   abstract = {Reducing sugar content while maintaining perceived sweetness is a major challenge in beverage formulation. This study combined sensory evaluation and electroencephalography (EEG) to investigate how varying odor intensities influence sweetness perception in sucrose solutions. Sixteen participants evaluated solutions with matched sugar content but different odor levels while EEG signals were recorded. Behavioral results revealed an inverted U-shaped response: beverages with moderate odor intensity elicited the highest perceived sweetness, increasing ratings by 14.7% relative to the sucrose-only baseline (no added odor), whereas high odor intensity slightly reduced sweetness perception by 5.4%. EEG analysis showed that α-band functional connectivity exhibited the strongest and most concentration-dependent modulation, with source localization identifying the temporal lobe as the principal hub coordinating distributed cortical networks. Although changes in individual graph-theoretical metrics were minimal, integrating multiple EEG features through a random forest model enabled accurate classification of sweetness-related conditions, achieving an average accuracy of 84.5%. These findings indicate that sweetness perception arises from distributed, high-dimensional network coordination rather than isolated pathways. By combining sensory and neurophysiological measures, this approach provides actionable guidance for optimizing odor formulations, enabling sugar reduction while maintain},
 }
 
+@misc{yuchao_yang_d04ce799215ba44d,
+  title = {Thermally Coupled Mott Spiking Neuron for Spatiotemporal Image Processing},
+  author = {Yuheng Liu and Pek Jun Tiw and Yanghao Wang and Yuxiang Yang and Teng Zhang and Zhongyuan Li and Yuzhe Wang and Yuchao Yang},
+  year = {2026},
+  doi = {10.1093/nsr/nwag799},
+  url = {https://doi.org/10.1093/nsr/nwag799},
+  howpublished = {National Science Review},
+  annotation = {中文辅助译名：热耦合莫特脉冲神经元用于时空图像处理},
+  abstract = {Bio-inspired neuromorphic computing systems are considered promising for achieving efficient edge computing, and the intrinsic dynamic characteristics of memristors enable effective emulation of biological neurons. A key design question is how to organize local electrothermal interactions between Mott memristors into computational kernels for efficient neuromorphic computing. This work reports computing kernels based on the thermal coupling of Mott memristors and neuromorphic computing systems composed of these kernels. Epitaxially grown vanadium oxide devices exhibiting thermal coupling were fabricated, and a compact model describing the heat transfer process between devices was established. Utilizing these devices, thermally coupled neurons were designed, and their thermal coupling strength and modulation were quantitatively characterized through experiments, demonstrating synchronization and inhibition behaviors. Computing kernels based on thermally coupled neurons were proposed for efficient edge detection and image classification applications. This work systematically investigates the thermal coupling characteristics of Mott memristors and connects inter-device thermal dynamics with local computational kernels for image processing, thereby facilitating efficient neuromorphic computing.},
+}
+
 @misc{yuchao_yang_51c5e0f7e3dd5c55,
   title = {Neuromorphic Denoising with Fully Analog Memristive In-Memory Computing},
   author = {Daijing Shi and Teng Zhang and Yuqi Li and Yaoyu Tao and Bonan Yan and Yuchao Yang},
@@ -150,6 +235,17 @@
   abstract = {Analog compute‐in‐memory (CIM) technology utilizes the physical characteristics of memory devices to cancel the repeated data movement between memory and processors. Since this method gets rid of the signal domain conversion, analog CIM is suitable for the post‐sensing processing systems. However, two critical challenges emerge: a lack of area‐efficient analog buffers to complete the analog computing flow and the inevitable accumulation of noise throughout the continuous signal path. Previous works either incur extra power and space costs to mitigate these issues or compromise the analog CIM concept by introducing digital circuits. In this article, we borrow the concepts of episodic memory in human brains to experimentally implement a memristor‐based neuromorphic denoising process. We experimentally demonstrate a homogeneous memristor processing unit for both temporal storage and neural network computation, imitating the synapses in the human brain. Furthermore, based on previous research on functional modeling of episodic memory, we experimentally demonstrate an analog neuromorphic denoising system utilizing the proposed homogeneous memristor cores. Thanks to this neuromorphic design, compared with the latest analog computing neural network works, the proposed method improves the power efficiency by times, saves overall on‐chip analog buffer by times, and achieves area efficiency improvement.},
 }
 
+@misc{yuchao_yang_c6c5bbfcfdac9e6d,
+  title = {Sub-fJ programming in ferroelectric reconfigurable homojunctions for photovoltaic in-sensor computing},
+  author = {Jiarong Wang and Keqin Liu and Jinwen Zhuang and Yinglin Zhang and Pek Jun Tiw and Chengzhi Zhang and Wenwen Wu and Xin Shan and Dawei He and Yongsheng Wang and Yaoyu Tao and Yuchao Yang and Xiaoxian Zhang},
+  year = {2026},
+  doi = {10.26599/nr.2026.94908610},
+  url = {https://doi.org/10.26599/nr.2026.94908610},
+  howpublished = {Nano Research},
+  annotation = {中文辅助译名：铁电可重构同质结中的亚飞焦耳编程用于光伏传感器内计算},
+  abstract = {Conventional vision systems encounter data bottlenecks and high-power consumption in emerging applications due to the separation of sensing and computation. In-sensor computing architectures address this limitation by integrating reconfigurable, self-powered photodiodes at the pixel level to enable in-situ visual preprocessing. However, existing devices are constrained by high programming energy, poor weight retention, or complementary metal-oxide-semiconductor (CMOS) incompatibility, hindering simultaneous optimization of power efficiency, speed, stability, and integrability. Here, we demonstrate a self-powered reconfigurable photodiode based on a bipolar WSe2 channel and a sub-20-nm ferroelectric HfxZr1−xO2 (HZO) layer. The device employs a split-gate architecture to generate polarity-switchable short-circuit photocurrent under photovoltaic mode, achieving ultralow programming energy (< 1 fJ), a switching speed of 50 μs, and weight retention exceeding 100 s. When deployed as a physical convolution kernel, the device performs in-sensor matrix-vector multiplication on incident light. In simulated edge-detection tasks, it achieves a remarkably low normalized mean squared error (~ 3.2 × 10−4), producing edge maps nearly indistinguishable from ideal software results. This work establishes an energy-efficient and self-driven hardware platform that unifies sensing, memory, and computation, realizing a practical framework for in-sensor computing.},
+}
+
 @misc{yuchao_yang_a16954b88e9d5e29,
   title = {Frequency-specific dynamic characteristics of brain networks during salt taste perception: an EEG-based functional and effective connectivity analysis},
   author = {Tong Liu and He Wang and Yuchao Yang and Jinxia Liu and Qun Wang and Hong Men and Yan Shi},
@@ -158,6 +254,17 @@
   url = {https://doi.org/10.1007/s11571-026-10558-5},
   howpublished = {Cognitive Neurodynamics},
   annotation = {中文辅助译名：盐味感知过程中大脑网络的频率特异性动态特征：基于EEG的功能与有效连接分析},
+}
+
+@misc{yuchao_yang_f5c42f2554594620,
+  title = {A Scalable Charge-Domain CIM Macro With 2T1R1C Cells and Capacitor Reuse Method},
+  author = {Bowen Wang and Longhao Yan and Xiyuan Tang and Xile Wang and Yuqi Li and Zeyu Wang and Zelun Pan and Daijing Shi and Zhe Zhan and Yaoyu Tao and Zhitang Song and Yuchao Yang},
+  year = {2026},
+  doi = {10.23919/ics.2026.3676379},
+  url = {https://doi.org/10.23919/ics.2026.3676379},
+  howpublished = {Integrated Circuits and Systems},
+  annotation = {中文辅助译名：一种可扩展的电荷域CIM宏单元，采用2T1R1C单元及电容复用方法},
+  abstract = {The requirement of artificial intelligence edge computing is growing rapidly, which needs to transfer massive volume of data between the processor and memory. Computing in memory becomes a popular hardware implementation method because it can overcome the von Neumann bottleneck by enabling computation directly within memory arrays. This work presents a 126×256 PCM-based charge-domain analog computing-in-memory macro with 4.73-TOPS/mm2 area efficiency and 617.7-TOPS/W energy efficiency in 40 nm CMOS technology. We propose a new non-volatile based charge domain cell to increase the computing margin with reduced power consumption and a capacitor-reuse SAR ADC to cut down area by 35.7% compared with conventional methods. Additionally, a local compute unit which can support dual mode, including weight Hadamard product and configurable weight bit width, is proposed to shorten the distance between the cell array and ADC, eliminating the parasitic effect and improving scalability.},
 }
 
 @misc{yuchao_yang_b03e3151e1962856,
@@ -204,6 +311,17 @@
   abstract = {Alkaline stress disrupts ion balance and physiological homeostasis in plants, yet its timely assessment remains challenging because conventional phenotyping methods are often destructive, discontinuous, or delayed relative to the onset of stress symptoms. In this study, we developed a non-invasive plant electrophysiological sensing framework for the identification of alkaline stress in Clivia. Thin-film patch electrodes were used to record bioelectrical signals under five alkaline gradients (pH 7.0, 7.5, 8.0, 8.5, and 9.0) in a controlled environment. The acquired signals were subjected to wavelet denoising and normalization, and were then analyzed using a dedicated deep learning model, the Spatial Channel Alkaline Stress Network (SCANet). To provide a more rigorous evaluation of generalization, model performance was assessed using plant-wise five-fold cross-validation. Under this protocol, SCANet achieved 97.51% ± 0.77% accuracy, 97.55% ± 0.75% precision, 97.51% ± 0.77% recall, and 97.52% ± 0.77% F1-score, outperforming representative convolutional and transformer-based baselines. Ablation experiments further showed that both the spatial reconstruction module and the channel reconstruction module contributed to performance improvement, and that a 30 s input window provided the best balance between signal completeness and discrimination. These results indicate that plant electrophysiological signals can support accurate, non-destructive identification of alkaline stress level},
 }
 
+@misc{yuchao_yang_58121212d3d3dc81,
+  title = {Correcting processing-in-memory multiply-accumulate arithmetic errors with LDPC},
+  author = {Daijing Shi and Yihan Fu and Yihang Zhu and Anjunyi Fan and Yaoyu Tao and B Y Yan and Yuchao Yang},
+  year = {2026},
+  doi = {10.1038/s44335-026-00061-9},
+  url = {https://doi.org/10.1038/s44335-026-00061-9},
+  howpublished = {npj Unconventional Computing},
+  annotation = {中文辅助译名：用LDPC纠正内存计算中乘-累加算术错误},
+  abstract = {Emerging processing-in-memory (PIM) architectures using memristors and analog computing face reliability issues from device non-idealities and noise. While error-correcting codes (ECCs) are vital, existing methods suffer from discontinuity and inefficiency. We propose a non-binary low-density parity-check (NB-LDPC) code over Galois field (GF) to address this. The design employs a 1024-symbol information word with 64 GF(3)-encoded check symbols, achieving 8-symbol error correction and compatibility with multi-level memory cells. A 40 nm prototype chip demonstrates: 59.65 ×lower bit error rate, 1.562 ×better power efficiency, and seamless operation without dataflow interruption. This GF-based approach enables unified error correction for memory and computation, resolving key reliability-performance trade-offs in neuro-inspired hardware, paving the way for robust PIM systems.},
+}
+
 @misc{yuchao_yang_e6dfe3ef0db3f67e,
   title = {Signing Crossbar Columns Instead of Neural Network Weights in Compute-in-Memory Accelerators},
   author = {Jun Pei and Shaocong Wang and Yian Yang and Jiukai Fang and Jiuxian Zhang and Yuliang Shen and Yujian Du and Yan Wang and Yuchao Yang},
@@ -224,6 +342,17 @@
   howpublished = {Plants},
   annotation = {中文辅助译名：在受控叶面盐处理模型下，对君子兰叶片电生理信号采集的空间优化},
   abstract = {Plant electrophysiological signals can rapidly reflect the dynamic responses of plants to external stimuli, giving them strong potential for nondestructive monitoring and early state recognition. However, differences among plant organs, as well as spatial heterogeneity within the same organ, may substantially affect signal quality and stability because of variations in tissue structure and local physiological activity. To address this issue, this study used Clivia as an experimental model and established a controlled local leaf-surface salt-treatment paradigm to systematically evaluate the relative discriminative ability of electrophysiological signals recorded from different spatial positions on leaves. First, stepwise screening of longitudinal leaf regions and leaf hierarchy was performed using 0 mM and 100 mM NaCl agarose gel treatments to determine the optimal signal acquisition position. Then, based on the selected position, a five-level NaCl treatment recognition task was constructed, and LRPNet, a residual network integrating PoolFormer and an efficient channel attention mechanism, was proposed for multi-gradient classification of plant electrophysiological signals. The results showed that, within the current experimental framework, the basal region of the top leaf exhibited the highest relative separability and the best overall recognition performance. In the five-gradient recognition task, LRPNet achieved the highest mean Accuracy of 92.21% among the compared models.},
+}
+
+@misc{yuchao_yang_4b9afe5cf4300fa8,
+  title = {BrainCoT: A Multi-Task Zero-Shot Brain Signal Foundation Model with Neurometric-Anchored Chain-of-Thought Reasoning},
+  author = {Yiyu Gui and Mingzhi Chen and Guibo Luo and Yuchao Yang},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.09082},
+  url = {https://arxiv.org/abs/2611.09082},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：BrainCoT：一种基于神经度量锚定链式思维推理的多任务零样本脑信号基础模型},
+  abstract = {Brain signals exhibit substantial multi-center heterogeneity, strong inter-subject variability, and highly diverse task settings, which makes it difficult to build models that generalize beyond a single task. While recent brain signal foundation models leverage large-scale pretraining to learn generalizable representations, they often fall short in practice because they still require target-data-specific supervised adaptation, lack multi-task zero-shot capability, and rarely provide verifiable evidence to support their predictions. In this work, we present BrainCoT, a multi-task zero-shot Brain signal foundation model with neurometric-anchored Chain-of-Thought (CoT) reasoning. BrainCoT unifies heterogeneous tasks into an instruction-driven framework so that, after pretraining, a single model can be directly applied to multiple tasks in zero-shot settings without additional adaptation. It further introduces neurometric-anchored chain-of-thought grounded in neurometric evidence for verifiable reasoning, and adopts Decision-Consistent Rationale Training to keep process learning aligned with correct predictions. Across extensive evaluations, BrainCoT achieves an average ACC of 67.41% and AUC of 74.33% in zero-shot classification without downstream training data, outperforming the strongest linear-probing baseline trained with 1% labeled downstream data by 3.85% in ACC and 5.97% in AUC.},
 }
 
 @misc{yuchao_yang_7c85e98a5fd9388f,

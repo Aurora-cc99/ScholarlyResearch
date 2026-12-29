@@ -94,6 +94,15 @@
   abstract = {Hybrid Transformer architectures, which combine softmax attention blocks and recurrent neural networks (RNNs), have shown a desirable performance-throughput tradeoff for long-context modeling, but their adoption and studies are hindered by the prohibitive cost of large-scale pre-training from scratch. Some recent studies have shown that pre-trained softmax attention blocks can be converted into RNN blocks through parameter transfer and knowledge distillation. However, these transfer methods require substantial amounts of training data (more than 10B tokens), and the resulting hybrid models also exhibit poor long-context performance, which is the scenario where hybrid models enjoy significant inference speedups over Transformer-based models. In this paper, we present HALO (Hybrid Attention via Layer Optimization), a pipeline for distilling Transformer models into RNN-attention hybrid models. We then present HypeNet, a hybrid architecture with superior length generalization enabled by a novel position encoding scheme (named HyPE) and various architectural modifications. We convert the Qwen3 series into HypeNet using HALO, achieving performance comparable to the original Transformer models while enjoying superior long-context performance and efficiency. The conversion requires just 2.3B tokens, less than 0.01% of their pre-training data},
 }
 
+@misc{zhiyuan_liu_69545dccf876e4be,
+  title = {Writing As Reasoning: Interleaving Drafting and Deepening for Open-Ended Deep Research},
+  author = {Yishan Li and Yukun Yan and Xin Cong and Yankai Lin and Yaxi Lu and Zhong Zhang and Wentong Chen and Mingwei Li and Zhenghao Liu and Kunpeng Liu and Maosong Sun and Shuo Wang and Zhiyuan Liu},
+  year = {2026},
+  url = {https://dblp.org/rec/conf/emnlp/LiCYLLCWZLLLLS26},
+  howpublished = {EMNLP (Findings)},
+  annotation = {中文辅助译名：将写作作为推理：为开放性深度研究交错进行草拟与深化},
+}
+
 @misc{zhiyuan_liu_a002846c854e2561,
   title = {Diffusion Reward Models},
   author = {Cheng Qian and Yuanchun Shi and Chaojun Xiao and Ning Ding and Jiaze Wang and Wenbin Zhang and Youbang Sun and Ziqing Qiao and Bingxiang He and Huan-ang Gao and Yuxin Zuo and Ran Li and Xiangyang Wang and Chun Yu and Zhiyuan Liu and Zeyuan Liu},
@@ -322,7 +331,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2609.00714},
   url = {https://doi.org/10.48550/ARXIV.2609.00714},
-  howpublished = {CoRR},
+  howpublished = {EMNLP (System Demonstrations)},
   annotation = {中文辅助译名：ChatDev 2.0：用于开发一切的无代码多智能体平台},
   abstract = {Large language model (LLM)-based multi-agent systems (MAS) have shown strong potential for solving complex tasks, yet their development forces a tradeoff: code frameworks are expressive but engineering-intensive, while no-code builders simplify authoring but constrain agent interactions to author-defined workflows. We present ChatDev 2.0: DevAll (hereafter DevAll), a no-code platform for building, executing, and inspecting heterogeneous MAS that delivers both high expressiveness and ease of use. In terms of expressiveness, DevAll pairs a declarative executable graph abstraction with a cycle-aware execution engine, so that heterogeneous agents and dynamic and cyclic interactions can be represented and executed within a single framework. For ease of use, an integrated visual interface lets users author, run, monitor, and inspect MAS, including human-in-the-loop steps, entirely without writing code. Experiments demonstrate that DevAll reproduces state-of-the-art MAS across three representative tasks at competitive performance and without task-specific orchestration code, highlighting its effectiveness as a general-purpose platform for LLM-based MAS. DevAll is available at https://github.com/OpenBMB/ChatDev.},
 }
@@ -506,6 +515,7 @@
   url = {https://doi.org/10.1007/978-3-032-37189-8_12},
   howpublished = {ECCV (65)},
   annotation = {中文辅助译名：NaVLM-PVC：渐进式视觉压缩，用于 MLLM 中的高效本机分辨率编码},
+  abstract = {Visual encoding followed by token condensing has become the standard architectural paradigm in multi-modal large language models (MLLMs). Many recent MLLMs increasingly favor global native- resolution visual encoding over slice-based methods. To investigate this trend, we systematically compare their behavior on vision-language understanding and attention patterns, revealing that global encoding enhances overall capability but at the expense of greater computational overhead. To address this issue, we present LLaVA-UHD v3, an MLLM centered upon our proposed Progressive Visual Compression (PVC) method, which can be seamlessly integrated into standard Vision Transformer (ViT) to enable efficient native-resolution encoding. The PVC approach consists of two key modules: (i) refined patch embedding, which supports flexible patch-size scaling for fine-grained visual model- ing, (ii) windowed token compression, hierarchically deployed across ViT layers to progressively aggregate local token representations. Jointly modulated by these two modules, a widely pretrained ViT can be reconfigured into an efficient architecture while largely preserving generality. Evaluated across extensive benchmarks, the transformed ViT, termed ViT-UHD, demonstrates competitive performance with MoonViT while reducing TTFT (time-to-first-token) by 2.4x, when developed within an identical MLLM architecture. Building upon ViT-UHD, LLaVA-UHD v3 also achieves competitive performance to Qwen2-VL, while further },
 }
 
 @misc{zhiyuan_liu_ff001b56f1fb558f,
@@ -1462,7 +1472,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2506.02503},
   url = {https://doi.org/10.48550/ARXIV.2506.02503},
-  howpublished = {CoRR},
+  howpublished = {EMNLP (Findings)},
   annotation = {中文辅助译名：KARE-RAG：RAG 的知识感知细化和增强},
   abstract = {Retrieval-Augmented Generation (RAG) equips large language models with external knowledge and is central to knowledge-intensive tasks. As RAG systems enter real-world use, generators must reliably leverage retrieved evidence. Recent fine-tuning methods improve adaptation to RAG scenarios, but optimization remains challenging because retrieval may return incomplete, fragmented, noisy, or conflicting contexts. Complex tasks further require fine-grained evidence dependencies. These challenges make high-quality supervision costly and limit generalization. We present KARE-RAG (Knowledge-Aware Refinement and Enhancement for RAG), a training-time scaffolded alignment framework. It uses structured knowledge representations as temporary scaffolds to expose evidence organization, support localized factual refinement, and construct fine-grained preference pairs. In our main implementation, an expert LLM refines a lightweight graph-structured evidence sketch. The generator is optimized with token-weighted Dense Direct Preference Optimization (DDPO), which focuses learning on edited scaffold regions. Scaffolds are used only for data construction and training supervision. At inference time, the model runs as standard Vanilla RAG without graph construction, extra retrieval, or latency overhead. Experiments show that KARE improves transfer across the evaluated QA and relation extraction datasets with limited training data, while leaving general capabilities largely unchanged. KARE can also c},
 }
@@ -1758,6 +1768,17 @@
   howpublished = {NAACL (Long Papers)},
   annotation = {中文辅助译名：Seq1F1B：用于大型语言模型训练的高效序列级管道并行性},
   abstract = {Training large language models (LLMs) heavily relies on distributed training strategies, among which pipeline parallelism (PP) plays a crucial role. As training sequences extend to 32k or even 128k tokens, current PP methods face severe bottlenecks, including substantial pipeline bubbles and high memory footprint, greatly hindering training throughput and model scalability. This paper introduces a sequence-level one-forward-one-backward (1F1B) PP method, named Seq1F1B, tailored for training LLMs on long sequences with high training throughput and memory efficiency. Unlike typical PP methods, which adopt batch-level pipeline schedule, Seq1F1B schedules the pipeline of training LLMs at the sequence level. It uses a computational strategy to partition sequences appropriately, significantly reducing pipeline bubbles and memory footprint. Compared to competitive PP baselines such as Megatron 1F1B PP, Seq1F1B achieves 1.14X training throughput with half memory footprint.Notably, Seq1F1B trains an LLM with 30B parameters on sequences up to 64k tokens using 64X NVIDIA A100 GPUs without using recomputation strategies, a feat unachievable with existing methods.We have released our code on GitHub to facilitate further research and development in LLM training on long sequences: https://github.com/thunlp/Seq1F1B.},
+}
+
+@misc{zhiyuan_liu_69e5879ba6a0589e,
+  title = {Stuffed Mamba: Oversized States Lead to the Inability to Forget},
+  author = {Yingfa Chen and Xinrong Zhang and Shengding Hu and Xu Han and Zhiyuan Liu and Maosong Sun},
+  year = {2025},
+  doi = {10.52202/087201-0068},
+  url = {https://doi.org/10.52202/087201-0068},
+  howpublished = {学术期刊/预印本},
+  annotation = {中文辅助译名：Stuffed Mamba：过大的状态导致无法遗忘},
+  abstract = {Recent advancements in recurrent architectures, such as Mamba and RWKV, have showcased strong language capabilities. Unlike transformer-based models, these architectures encode all contextual information into a fixed-size state, leading to great inference efficiency. However, this approach can cause information interference, where different token data conflicts, resulting in performance degradation and incoherent outputs beyond a certain context length. To prevent this, most RNNs incorporate mechanisms designed to "forget" earlier tokens. In this paper, we reveal that Mamba-based models struggle to effectively forget earlier tokens even with built-in forgetting mechanisms. We demonstrate that this issue stems from training on contexts that are too short for the state size, enabling the model to perform well without needing to learn how to forget. Then, we show that the minimum training length required for the model to learn forgetting scales linearly with the state size, and the maximum context length for accurate retrieval of a 5-digit passkey scales exponentially with the state size, indicating that the model retains some information beyond the point where forgetting begins. These findings highlight a critical limitation in current RNN architectures and provide valuable insights for improving long-context modeling. Our work suggests that future RNN designs must account for the interplay between state size, training length, and forgetting mechanisms to achieve robust perform},
 }
 
 @misc{zhiyuan_liu_5f93c7bbe6735384,

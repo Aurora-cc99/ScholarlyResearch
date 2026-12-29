@@ -73,6 +73,28 @@
   abstract = {Remote Photoplethysmography (rPPG) enables convenient non-contact physiological measurement. Existing Self-Supervised Learning (SSL) methods commonly fall into a correlation trap: they tend to learn the most dominant periodic signals in the data, such as high-energy motion or illumination noise, rather than the faint, true rPPG signal, leading to poor model generalization. To address this, we propose a new SSL paradigm, Physiological Causal Probing (PCP), which treats the latent rPPG signal as the underlying physical source and the resulting pixel chrominance variations as its visual manifestation. Its core idea is to shift from passive correlation learning to active, precise intervention: it intervenes on the video based on a proposed rPPG hypothesis, and verifies whether the post-intervention changes match physical expectations. We propose the Interv-rPPG framework to implement PCP: an rPPG extractor named PhysMambaFormer hypothesizes the rPPG signal, while a Controllable Physiological Signal Editor conducts precise chrominance-domain interventions on videos based on this hypothesis. Interv-rPPG validates the physical realism of the hypothesis through `Falsifiability via Nulling' and `Axiomatic Equivariance'. Our editor achieves precise editing of the rPPG signal by intervening in the low-frequency chrominance components of the video. Our method improves both in-domain and cross-domain performance on challenging datasets such as VIPL-HR and MMPD. Furthermore, it surpasses t},
 }
 
+@misc{xin_liu_268500e421f93e73,
+  title = {Multi-Granularity Facial Emotional Representation With Unlabeled Data and Textual Supervision},
+  author = {Kaishen Yuan and Zitong Yu and Xin Liu and Bohao Xing and Yuting Zhang and Weicheng Xie and Linlin Shen and Björn W. Schuller},
+  year = {2026},
+  doi = {10.1109/TIP.2026.3675883},
+  url = {https://doi.org/10.1109/TIP.2026.3675883},
+  howpublished = {IEEE Trans. Image Process.},
+  annotation = {中文辅助译名：具有未标记数据和文本监督的多粒度面部情感表示},
+  abstract = {Facial expressions (FEs) and action units (AUs) are facial emotional representations at different levels of granularity. In the past, recognizing them has often been treated as two separate tasks. There are also some methods that use the knowledge of one to aid in recognizing the other, but currently, unified models capable of recognizing both FEs and AUs simultaneously remain rare. In this paper, we construct a unified model with strong generalization capability to jointly perform facial expression recognition (FER) and action unit detection (AUD). Considering the extremely limited training samples annotated with both FEs and AUs, we introduce a large amount of unlabeled facial data from the wild. We carefully design category-specific confidence margins and leverage the correspondences between FEs and AUs to assign credible pseudo-labels to the unlabeled facial data. Furthermore, we incorporate semantically richer textual descriptions as supervision and refine them through visual perception, leveraging the inherent correlations between AUs and between FEs and AUs to enhance their precision. Extensive experiments demonstrate the superiority of the proposed method from various perspectives, including a unified zero-shot benchmark for exploring the model's comprehensive generalization capability to recognize facial emotional representations across multiple datasets, as well as within-domain and cross-domain evaluations after fine-tuning. The code for the proposed method is avai},
+}
+
+@misc{zitong_yu_600d465a827af872,
+  title = {Quality-Guided Forgery Adapter for Generalizable AIGC Image Detection},
+  author = {Jun Wang and Zitong Yu and Chaomeng Chen and Lingchen Gu and Wenbo Wan and Jiantao Zhou and Weiming Zhang},
+  year = {2026},
+  doi = {10.1109/tifs.2026.3698571},
+  url = {https://doi.org/10.1109/tifs.2026.3698571},
+  howpublished = {IEEE Transactions on Information Forensics and Security},
+  annotation = {中文辅助译名：面向可泛化AIGC图像检测的质量引导伪造适配器},
+  abstract = {The rapid advancement of AI-generated content (AIGC) presents significant challenges for digital forensics, necessitating robust and generalizable detection frameworks. Existing detection methods primarily rely on visual feature extraction, while vision-language model-based approaches are limited to class-label prompts, failing to capture quality-related artifacts introduced by different generative models. To address this limitation, we introduce QAFD, a novel Quality-Assisted Forgery Detection framework that incorporates image quality information into the detection process. Specifically, we design a quality queried attention block to effectively fuse class-based content prompts with quality-aware text prompts. This integration enhances the model’s ability to capture semantic artifacts related to degradation patterns commonly associated with AI-generated images. Furthermore, we introduce the Quality-Guided Forgery Adapter (QGFA) to incorporate quality-aware textual cues into the visual domain, improving feature extraction for both spatial and frequency-based forgery artifacts. This synergy allows frequency cues to enhance low-level artifact perception, while quality-aware guidance strengthens high-level discriminative representation. Extensive experiments demonstrate that QAFD achieves superior generalization to unseen generative models over three datasets and significantly maintains its robustness against common image post-processing operations. The codes will be released at},
+}
+
 @misc{zitong_yu_6323bb093ee4e5fb,
   title = {Robust Speech Emotion Recognition under Tone-Word Conflict: A Benchmark and Framework},
   author = {Zitong Yu and Xiaojiang Peng and Yongjie Lv and Dawei Huang and Ruijie Xiong and Chunxiang Jin and Bin Li and Xiaohui Wang},
@@ -240,7 +262,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2605.15681},
   url = {https://doi.org/10.48550/ARXIV.2605.15681},
-  howpublished = {CoRR},
+  howpublished = {ACM Transactions on Graphics},
   annotation = {中文辅助译名：DealMaTe：通过扩散Transformer进行多维材料传输},
   abstract = {Recently, diffusion-based material transfer methods rely on image fine-tuning or complex architectures with auxiliary networks but face challenges such as text dependency, additional computational costs, and feature misalignment. To address these limitations, we propose \textbfDealMaTe, using \underline\textbfdepth, norm\underline\textbfal, and \underline\textbflighting images for \underline\textbfmaterial \underline\textbftransf\underline\textbfer. DealMaTe is a simplified diffusion framework that eliminates text guidance and reference networks. We design a lightweight 3D information injection method, Multi-Dim 3D Shader LoRA, which, without modifying the base model weights, enables compatible control conditions and achieves harmonious and stable results. Additionally, we optimize the attention mechanism with Shader Causal Mutual Attention and key-value (KV) caching to reduce inference latency caused by multiple conditions, improve computational efficiency, and achieve high-quality material transfer results with low architectural complexity. Extensive experiments covering a wide variety of objects and lighting conditions consistently demonstrate that DealMaTe achieves remarkable high-fidelity material transfer under arbitrary input materials. The code is available at https://github.com/haha-lisa/DealMaTe.},
 }
@@ -265,6 +287,39 @@
   howpublished = {Int. J. Comput. Vis.},
   annotation = {中文辅助译名：EMO-LLaMA：通过指令调整增强面部情绪理解},
   abstract = {Abstract Facial expression recognition (FER) has emerged as an important research topic in recent years. However, current FER paradigms face challenges in generalization, lack semantic information aligned with natural language, and struggle to process both images and videos within a unified framework. Multimodal Large Language Models (MLLMs) have recently achieved success, offering advantages in addressing these issues and potentially overcoming the limitations of current FER paradigms. Nonetheless, directly applying pre-trained MLLMs to FER remains challenging due to insufficient instruction datasets and the inability of vision encoders to extract fine-grained facial information. Our zero-shot evaluations of existing open-source MLLMs on FER reveal a significant performance gap compared to GPT-4V and state-of-the-art supervised methods. In this paper, we aim to enhance MLLMs’ capabilities in understanding facial expressions. We first introduce a facial expression recognition instruction dataset ( FERID ), which has 376k category instructions and 339k conversational instructions. We then propose a novel MLLM, named EMO-LLaMA , which incorporates facial priors from a pretrained facial analysis network to enhance its understanding of human facial information. Specifically, we design a Face Info Mining module to extract both global and local facial information. Furthermore, we utilize a handcrafted prompt to introduce age-gender-race attributes, considering the emotional differe},
+}
+
+@misc{zitong_yu_b0fee7edaedcc8cc,
+  title = {FELT: Federated Ensemble Learning for Long-Tailed IoT Data via Communication-Efficient Private Voting},
+  author = {Chaomeng Chen and Shuo Ye and Haochen Liang and Shuai Gao and Fei Luo and Lu Wang and Zitong Yu},
+  year = {2026},
+  doi = {10.1109/jiot.2026.3690483},
+  url = {https://doi.org/10.1109/jiot.2026.3690483},
+  howpublished = {IEEE Internet of Things Journal},
+  annotation = {中文辅助译名：FELT：通过通信高效的私有投票实现长尾物联网数据的联邦集成学习},
+  abstract = {Federated learning (FL) enables collaborative model training on decentralized Internet of Things (IoT) data while keeping raw data local, thereby mitigating privacy risks. In practice, however, IoT deployments suffer from two coupled challenges: strict uplink bandwidth constraints and long-tailed label distributions where rare events are most critical. Existing work treats these issues separately—communication-efficient FL often neglects data imbalance, whereas federated long-tail methods typically incur heavy communication overheads and privacy risks. We propose FELT, short for Federated Ensemble Learning for Long-Tailed IoT Data, a framework that jointly addresses communication efficiency, long-tail robustness, and privacy through a communication-efficient private voting protocol. Instead of transmitting full model updates, FELT devices function as teacher models, transmitting only single-integer votes on public queries. This architecture reduces communication traffic by up to one order of magnitude (approx. 10×) compared to standard FL methods. On the server, FELT aggregates votes with calibrated noise to ensure (ε, δ)-differential privacy, followed by a post-hoc class-prior-based calibration that improves tail-class predictions with negligible extra computational overhead on the server side. Experiments on multiple real-world IoT datasets demonstrate that FELT substantially boosts tail-class F1 scores (up to 26% improvement) under the same privacy budget. These results hi},
+}
+
+@misc{zitong_yu_1f57c42bfbafd6aa,
+  title = {FMA-Net: Flexible Modality Adaptation for Robust Multimodal Face Presentation Attack Detection},
+  author = {Yuhao Gao and Yichen Shi and Zitong Yu and Hongyang Wang and Hongrui Li and Ruixin Zhang and Shouhong Ding and Jun Feng},
+  year = {2026},
+  doi = {10.1109/tbiom.2026.3752790},
+  url = {https://doi.org/10.1109/tbiom.2026.3752790},
+  howpublished = {IEEE Transactions on Biometrics, Behavior, and Identity Science},
+  annotation = {中文辅助译名：FMA-Net：灵活的模态适应性用于稳健的多模态人脸呈现攻击检测},
+  abstract = {Face Presentation Attack Detection (fPAD) is a fundamental component of secure face recognition systems. While multimodal fPAD improves robustness by exploiting complementary cues from RGB, depth, and infrared (IR) modalities, its practical deployment remains challenging when one or more modalities are unavailable or incomplete. Existing flexible-modality fPAD methods address this issue mainly through zero-filling or modality omission, which may discard useful cross-modal information and introduce modality-dependent bias. To overcome these limitations, we propose the Flexible Modality Adaptation Network (FMA-Net), a unified framework for flexible-modality fPAD that compensates for missing modalities through instruction-guided latent-space translation. Specifically, the Face Modality Instruct Translator (FMIT) estimates target modality observations from available RGB inputs, while a context-aware category enhancement mechanism embeds learnable text prompts as modality-invariant semantic anchors to alleviate modality bias. The Facial Feature Adapter (F2A) module further enhances discriminative facial representations by integrating global facial structure and local spoof-relevant cues. In addition, a Synthetic-to-Real Face Domain Alignment (SR-FDA) module reduces the feature discrepancy between translated and real modalities, with benefits that depend on the missing-modality pattern and data domain. Extensive experiments on the WMCA and PADISI-Face datasets validate the effectiv},
+}
+
+@misc{zitong_yu_56984541c15ab5fd,
+  title = {GazeCLIP: Gaze-Guided CLIP With Adaptive-Enhanced Fine-Grained Language Prompt for Deepfake Attribution and Detection},
+  author = {Yaning Zhang and Linlin Shen and Zitong Yu and Chunjie Ma and Zan Gao},
+  year = {2026},
+  doi = {10.1109/tifs.2026.3750724},
+  url = {https://doi.org/10.1109/tifs.2026.3750724},
+  howpublished = {IEEE Transactions on Information Forensics and Security},
+  annotation = {中文辅助译名：GazeCLIP：基于注视引导的CLIP，具有自适应增强的细粒度语言提示，用于深度伪造归因与检测},
+  abstract = {The challenge of tracing the source attribution and authenticity of forged faces has attracted significant attention. Current deepfake attribution or deepfake detection works tend to exhibit poor generalization to novel generative methods due to the limited exploration in visual modalities alone. They tend to assess the attribution or detection performance of models on unseen advanced generators, coarsely, and fail to consider the synergy of the two tasks. To this end, we propose a novel gaze-guided CLIP with adaptive-enhanced fine-grained language prompts for fine-grained deepfake attribution and detection (DFAD). Specifically, we conduct a novel and fine-grained benchmark to evaluate the DFAD performance of networks on novel generators like diffusion and flow models. Additionally, we introduce a gaze-aware model based on CLIP, namely GazeCLIP, which enhances the generalization to unseen face forgery attacks. Built upon the novel observation of significant distribution differences between pristine and forged gaze embeddings, and the preservation distinction of the target gaze in GAN and diffusion-synthesized facial images, we design a visual perception encoder (VPE) to employ the inherent gaze differences to mine global forgery embeddings across appearance and gaze domains. We propose a gaze-aware image encoder (GIE) that fuses forgery gaze prompts extracted via a gaze encoder with common forged image embeddings to capture general attribution patterns, allowing features to b},
 }
 
 @misc{zitong_yu_fdcb1636ea314fdb,
@@ -309,6 +364,17 @@
   annotation = {中文辅助译名：LLM启用的6G网络多智能体系统：双环边缘终端协作的框架和方法},
 }
 
+@misc{zitong_yu_d2f4991a5f08c576,
+  title = {MoGA-ETA: Generalized Face Anti-Spoofing With Enhanced Text Guidance and Alignment},
+  author = {Liepiao Zhang and Kun Liu and Tianming Xie and Junduan Huang and Zitong Yu and Wenxiong Kang},
+  year = {2026},
+  doi = {10.1109/tbiom.2026.3657113},
+  url = {https://doi.org/10.1109/tbiom.2026.3657113},
+  howpublished = {IEEE Transactions on Biometrics, Behavior, and Identity Science},
+  annotation = {中文辅助译名：MoGA-ETA：基于增强文本引导与对齐的泛化人脸防欺骗},
+  abstract = {Face anti-spoofing (FAS) methods struggle with cross-domain generalization due to variations in attack types and imaging conditions. While recent vision-language approaches leverage image-text contrastive learning, they face three critical limitations: 1) simplistic text prompts fail to capture nuanced spoofing artifacts like moiré patterns or 3D mask boundaries, 2) suboptimal visual encoder fine-tuning leads to either inadequate adaptation or overfitting, and 3) substantial semantic gaps between image and text features undermine cross-modal alignment. To address these limitations, we propose the Enhanced Text Guidance and Alignment (MoGA-ETA) to enhance language-guided face anti-spoofing. First, we introduce an in-context text prompt enhancement strategy to generate detailed descriptions with fine-grained textual descriptions, capturing both global attributes (e.g., illumination anomalies) and local cues (e.g., Moiré patterns) through the large vision-language model. Second, we design and embed a mixture of gradient adapters into the language-image contrastive pretrained visual encoder during the post-training period. Third, we investigate image-text alignment via a hard positive and negative mining strategy to improve the efficacy of cross-modal contrastive learning. Extensive experiments on leave-one-out cross-domain benchmarks demonstrate that our method can achieve state-of-the-art performance, and ablation studies confirm the necessity of each component. The code is rel},
+}
+
 @misc{zitong_yu_df68445bc5074ed8,
   title = {MViR: Multi-View Visual-Semantic Representation for Fake News Detection},
   author = {Chaomeng Chen and Haochen Liang and Xinqi Su and Jun Wang and Zitong Yu},
@@ -326,7 +392,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2606.25906},
   url = {https://doi.org/10.48550/ARXIV.2606.25906},
-  howpublished = {CoRR},
+  howpublished = {ICME},
   annotation = {中文辅助译名：OracleAnalyser：通过带有后训练的 MLLM 分析 Oracle Bone 脚本的隐式语义},
   abstract = {With the advancement of artificial intelligence, research on oracle bone scripts has entered a new era. However, existing methods and benchmarks remain largely confined to recognition tasks, overlooking the equally crucial aspect of oracle bone analysis. To address this gap, we propose OracleAnalyser, a reasoning framework for oracle bone analysis based on post-training techniques. Specifically, we fine-tune Qwen2.5-VL-3B-Instruct through multiple post-training stages and introduce a new preference optimization algorithm, Stable Focal Preference Optimization (SFPO), tailored to the characteristics of oracle bone datasets. In addition, we release both an oracle bone reasoning dataset and an oracle bone preference dataset, and further construct a new benchmark to evaluate models' analytical capabilities for oracle bone scripts. Extensive experiments validate the superior analytical performance of OracleAnalyser, which achieves remarkable results with only 3B parameters, surpassing models with substantially larger scales.},
 }
@@ -423,7 +489,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2604.09985},
   url = {https://doi.org/10.48550/ARXIV.2604.09985},
-  howpublished = {CoRR},
+  howpublished = {Visual Intelligence},
   annotation = {中文辅助译名：YUV20K：用于视频伪装目标检测的复杂性驱动基准和轨迹感知对齐模型},
   abstract = {Video Camouflaged Object Detection (VCOD) is currently constrained by the scarcity of challenging benchmarks and the limited robustness of models against erratic motion dynamics. Existing methods often struggle with Motion-Induced Appearance Instability and Temporal Feature Misalignment caused by complex motion scenarios. To address the data bottleneck, we present YUV20K, a pixel-level annoated complexity-driven VCOD benchmark. Comprising 24,295 annotated frames across 91 scenes and 47 kinds of species, it specifically targets challenging scenarios like large-displacement motion, camera motion and other 4 types scenarios. On the methodological front, we propose a novel framework featuring two key modules: Motion Feature Stabilization (MFS) and Trajectory-Aware Alignment (TAA). The MFS module utilizes frame-agnostic Semantic Basis Primitives to stablize features, while the TAA module leverages trajectory-guided deformable sampling to ensure precise temporal alignment. Extensive experiments demonstrate that our method significantly outperforms state-of-the-art competitors on existing datasets and establishes a new baseline on the challenging YUV20K. Notably, our framework exhibits superior cross-domain generalization and robustness when confronting complex spatiotemporal scenarios. Our code and dataset will be available at https://github.com/K1NSA/YUV20K},
 }
@@ -653,7 +719,7 @@
   url = {http://arxiv.org/abs/2509.12546},
   howpublished = {IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings},
   annotation = {中文辅助译名：Agent4FaceForgery：用于真实人脸伪造检测的多智能体大语言模型框架},
-  abstract = {Face forgery detection faces a critical challenge: a persistent gap between offline benchmarks and real-world efficacy,which we attribute to the ecological invalidity of training data.This work introduces Agent4FaceForgery to address two fundamental problems: (1) how to capture the diverse intents and iterative processes of human forgery creation, and (2) how to model the complex, often adversarial, text-image interactions that accompany forgeries in social media. To solve this,we propose a multi-agent framework where LLM-poweredagents, equipped with profile and memory modules, simulate the forgery creation process. Crucially, these agents interact in a simulated social environment to generate samples labeled for nuanced text-image consistency, moving beyond simple binary classification. An Adaptive Rejection Sampling (ARS) mechanism ensures data quality and diversity. Extensive experiments validate that the data generated by our simulationdriven approach brings significant performance gains to detectors of multiple architectures, fully demonstrating the effectiveness and value of our framework.},
+  abstract = {Face forgery detection faces a critical challenge: a persistent gap between offline benchmarks and real-world efficacy, which we attribute to the ecological invalidity of training data. This work introduces Agent4FaceForgery to address two fundamental problems: (1) how to capture the diverse intents and iterative processes of human forgery creation, and (2) how to model the complex, often adversarial, text-image interactions that accompany forgeries in social media. To solve this, we propose a multi-agent framework where LLM-powered agents, equipped with profile and memory modules, simulate the forgery creation process. Crucially, these agents interact in a simulated social environment to generate samples labeled for nuanced text-image consistency, moving beyond simple binary classification. An Adaptive Rejection Sampling (ARS) mechanism ensures data quality and diversity. Extensive experiments validate that the data generated by our simulation-driven approach brings significant performance gains to detectors of multiple architectures, fully demonstrating the effectiveness and value of our framework. Our code and datasets are publicly available at https://github.com/laiyingxin2/Agent4FaceForgery.},
 }
 
 @misc{xin_liu_b4d2b60f64b1baa4,
@@ -1004,6 +1070,7 @@
   url = {https://doi.org/10.1007/978-3-032-04981-0_61},
   howpublished = {Lecture notes in computer science},
   annotation = {中文辅助译名：TRRG：利用跨模态疾病线索增强大语言模型生成真实的放射学报告},
+  abstract = {The vision-language modeling capability of multi-modal large language models has attracted wide attention from the community. However, in medical domain, radiology report generation using vision-language models still faces significant challenges due to the imbalanced data distribution caused by numerous negated descriptions in radiology reports and issues such as rough alignment between radiology reports and radiography. In this paper, we propose a truthful radiology report generation framework, namely TRRG, based on stage-wise training for cross-modal disease clue injection into large language models. In pre-training stage, During the pre-training phase, contrastive learning is employed to enhance the ability of visual encoder to perceive fine-grained disease details. In fine-tuning stage, the clue injection module we proposed significantly enhances the disease-oriented perception capability of the large language model by effectively incorporating the robust zero-shot disease perception. Finally, through the cross-modal clue interaction module, our model effectively achieves the multi-granular interaction of visual embeddings and an arbitrary number of disease clue embeddings. This significantly enhances the report generation capability and clinical effectiveness of multi-modal large language models in the field of radiology reportgeneration. Experimental results demonstrate that our proposed pre-training and fine-tuning framework achieves state-of-the-art performance in rad},
 }
 
 @misc{zitong_yu_24d5fe796bd8fc5c,

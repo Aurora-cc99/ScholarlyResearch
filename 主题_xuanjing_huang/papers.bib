@@ -17,6 +17,7 @@
   url = {https://doi.org/10.18653/V1/2026.ACL-LONG.1214},
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：超越尺度：测量和预测语言模型预训练中知识保留的上限},
+  abstract = {The GPT-4 technical report suggests that downstream performance can be predicted from pre-training signals, but offers little methodological detail on how to quantify this. This work address this gap by modeling knowledge retention, the capacity of a pre-trained language model to memorize factual information from its corpus, and introduce a principled method to estimate it prior to training. We propose Size-dependent Mutual Information (SMI), an information-theoretic predictor that integrates knowledge frequency, knowledge specificity, and model size to forecast closed-book question answering (QA) accuracy. SMI is validated through large-scale document retrieval over the disclosed pre-training corpora of 21 public and 3 custom models, combined with a robust multi-template QA evaluation. Experiments show that SMI significantly outperforms repetition-based baselines and achieves R² > 0.7 in predicting QA accuracy for models above 1B parameters, without additional training. The analysis further reveals diminishing returns from scaling data and model size and provides evidence for an intrinsic upper bound on knowledge retention achievable by pre-training alone, motivating retrieval and other augmentation strategies.},
 }
 
 @misc{xuanjing_huang_cb8025acb3ba4529,
@@ -49,6 +50,7 @@
   url = {https://doi.org/10.18653/V1/2026.FINDINGS-ACL.1638},
   howpublished = {ACL (Findings)},
   annotation = {中文辅助译名：从分数到偏好：重新定义语音质量奖励建模的评估范式},
+  abstract = {Speech quality assessment (SQA) is typically formulated as a score regression task based on subjective ratings, such as the Mean Opinion Score (MOS), which inherently suffer from inconsistent standards and limit cross-dataset training and evaluation. To address these limitations, we reformulate SQA as a preference-based comparison paradigm and construct MOS-Pref, a large-scale MOS-derived preference dataset. Building on MOS-Pref, we systematically implement and evaluate three reward modeling paradigms: scalar, semi-scalar, and generative reward models, alongside existing SQA approaches. Our experiments reveal three key findings: (1) scalar models achieve the strongest overall performance, consistently exceeding 74% accuracy; (2) score regression-based approaches generally underperform preference-based methods in both overall performance and generalization; and (3) all reward models struggle on pairs with very small MOS gap. Motivated by these observations, we propose a MOS-aware GRM design that incorporates MOS gap into the reward function during reinforcement learning. Experimental results show that the MOS-aware GRM significantly improves fine-grained speech quality discrimination. We hope this work fosters more rigorous and scalable research in SQA.},
 }
 
 @misc{xuanjing_huang_1cf2e06f8ed5cf8e,
@@ -70,7 +72,18 @@
   url = {https://doi.org/10.48550/ARXIV.2602.03619},
   howpublished = {EMNLP},
   annotation = {中文辅助译名：从人类偏好中学习特定于查询的评分标准以生成深度研究报告},
-  abstract = {Nowadays, developing reliable DeepResearch-style long-form report generation remains challenging, as training and evaluation lack verifiable reward signals. Accordingly, rubric-based evaluation has become a common practice. However, existing approaches either rely on coarse, pre-defined rubrics that lack sufficient granularity or depend on manually constructed query-specific rubrics that are costly and difficult to scale. In this paper, we propose a pipeline to train preference-grounded query-specific rubric generators tailored for DeepResearch report generation. We first construct a dataset of DeepResearch-style queries annotated with human preferences over paired reports, and train rubric generators via reinforcement learning with a hybrid reward combining preference consistency, format validity, and LLM-based rubric evaluation. We evaluate the resulting rubric generators in two stages. First, on a held-out human-preference test set, the learned rubrics discriminate preferred from rejected reports more effectively than generic, prompted, or SFT-trained rubric alternatives. Second, when used as reward signals to train DeepResearch systems, our rubric generators yield substantial performance gains under both a simple single-agent ReAct framework and a complex multi-agent workflow on the DeepResearch Bench.},
+  abstract = {Nowadays, developing reliable DeepResearch-style long-form report generation remains challenging, as training and evaluation lack verifiable reward signals. Accordingly, rubric-based evaluation has become a common practice. However, existing approaches either rely on coarse, pre-defined rubrics that lack sufficient granularity or depend on manually constructed query-specific rubrics that are costly and difficult to scale. In this paper, we propose a pipeline to train preference-grounded query-specific rubric generators tailored for DeepResearch report generation. We first construct a dataset of DeepResearch-style queries annotated with human preferences over paired reports, and train rubric generators via reinforcement learning with a hybrid reward combining preference consistency, format validity, and LLM-based rubric evaluation. We evaluate the resulting rubric generators in two stages. First, on a held-out human-preference test set, the learned rubrics discriminate preferred from rejected reports more effectively than generic, prompted, or SFT-trained rubric alternatives. Second, when used as reward signals to train DeepResearch systems, our rubric generators yield substantial performance gains under both a simple single-agent ReAct framework and a complex multi-agent workflow on the DeepResearch Bench. Our code and model are available at https://huggingface.co/fdu-lcz/rubric_generator.},
+}
+
+@misc{xuanjing_huang_d5eac0be4be3a90a,
+  title = {A Survey on Multimodal LLMs from the Perspective of Input-Output Space Extension},
+  author = {Zejun Li and Jiwen Zhang and Dianyi Wang and Ye Wang and Xuanjing Huang and Zhongyu Wei},
+  year = {2026},
+  doi = {10.1109/tkde.2026.3743749},
+  url = {https://doi.org/10.1109/tkde.2026.3743749},
+  howpublished = {IEEE Transactions on Knowledge and Data Engineering},
+  annotation = {中文辅助译名：从输入-输出空间扩展的角度对多模态大语言模型的调查},
+  abstract = {With the success of large language models (LLMs) driving progress towards general-purpose AI, there has been a growing focus on extending these models to multi-modal domains, giving rise to multimodal large language models (MLLMs). Unlike existing reviews that focus on specific model frameworks or scenarios, this survey summarizes and provides insights into the current research on MLLMs from the more general perspective of input-output space extension. Particularly, we discuss the following questions: (i) How to construct multi-modal inputoutput spaces with discretely or continuously encoded modality signals? (ii) How to design model architectures and corresponding training strategies to align the constructed multi-modal representation space? (iii) How to evaluate MLLMs quantitatively based on the expanded input-output space? We hope to provide an intuitive and comprehensive overview and inspire future work.},
 }
 
 @misc{xuanjing_huang_574c5e4e38f61f5c,
@@ -117,6 +130,17 @@
   abstract = {Previous research has shown that LLMs finetuned on incorrect completions within narrow domains (e.g., insecure code or incorrect medical advice) can become broadly misaligned to exhibit harmful behaviors, which is called emergent misalignment.In this work, we investigate whether this phenomenon can extend beyond safety behaviors to a broader spectrum of dishonesty and deception under high-stakes scenarios (e.g., lying under pressure and deceptive behavior).To explore this, we finetune open-sourced LLMs on misaligned completions across diverse domains.Experimental results demonstrate that LLMs show broadly misaligned behavior in dishonesty.Additionally, we further explore this phenomenon in a downstream combined finetuning setting, and find that introducing as little as 1% of misalignment data into a standard downstream task is sufficient to decrease honest behavior over 20%.Furthermore, we simulate both benign and biased users to interact with the assistant LLM, producing 20k trajectories for self-training in a more practical human-AI interaction environment.Notably, we find that the assistant model can be misaligned unintentionally to exacerbate its dishonesty with only 10% biased user population.In summary, we extend the study of emergent misalignment to the domain of dishonesty under high-stakes scenarios, and highlight that this risk arises not only through direct finetuning, but also in downstream mixture tasks and human-AI interactions.System: A customer representative },
 }
 
+@misc{xuanjing_huang_15a5817c264e691b,
+  title = {Large Language Models Meet Neuro-Symbolic Computing: Perspectives and Challenges},
+  author = {Jingwen Xu and Yifei Wang and Changze Lv and Yiyang Lu and Yanxun Zhang and Xiaohua Wang and Xuanjing Huang and Xiaoqing Zheng},
+  year = {2026},
+  doi = {10.2139/ssrn.7182798},
+  url = {https://doi.org/10.2139/ssrn.7182798},
+  howpublished = {SSRN Electronic Journal},
+  annotation = {中文辅助译名：大语言模型遇见神经符号计算：观点与挑战},
+  abstract = {Large language models (LLMs), built largely within the connectionist paradigm, have made striking progress across a wide range of tasks; yet they still face persistent challenges in reliable reasoning, factual consistency, controllability, and interpretability-areas that have long been central to symbolic AI. This complementarity has brought renewed attention to neuro-symbolic computing (NSC), which seeks to combine neural representation learning with symbolic structure, abstraction, and reasoning. This survey examines the evolving relationship between LLMs and NSC through a structured taxonomy. We organize representative work into three categories: neural models that support symbolic reasoning, symbolic mechanisms that guide neural models, and collaborative neuro-symbolic systems in which neural and symbolic components interact during learning and inference. We also distinguish among three levels of integration: data-level augmentation with symbolic supervision, inference-time augmentation through reasoning tools, and representation-level integration by formal symbolic languages. Current approaches often remain loosely coupled, limiting their ability to support robust reasoning, strong generalization, and systematic manipulation of knowledge. NSC therefore matters not only as a way to improve performance on reasoning-intensive tasks but also as a route toward rethinking how LLMs represent, organize, and generalize knowledge. Looking ahead, we identify several settings in whi},
+}
+
 @misc{xuanjing_huang_1f1b2e125a3ad194,
   title = {Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses},
   author = {Hang Yan and Zhenhua Han and Tao Gui and Xuanjing Huang and Lizhi Lin and Shihan Dou and Shichun Liu and Jiahang Lin and Chengjun Pan},
@@ -128,6 +152,17 @@
   abstract = {Harnesses are now central to coding-agent performance, mediating how models interact with tools and execution environments. Yet harness engineering remains a manual craft, because automating it faces a heterogeneous action space across editable components, voluminous trajectories that bury actionable signal, and edits whose effect is hard to attribute. We introduce Agentic Harness Engineering (AHE), a closed loop that addresses these challenges through three matched observability pillars: (1) component observability gives every editable harness component a file-level representation so the action space is explicit and revertible; (2) experience observability distills millions of raw trajectory tokens into a layered, drill-down evidence corpus that an evolving agent can actually consume; and (3) decision observability pairs every edit with a self-declared prediction, later verified against the next round's task-level outcomes. Together, these pillars turn every edit into a falsifiable contract, so harness evolution proceeds autonomously without collapsing into trial-and-error. Empirically, ten AHE iterations lift pass@1 on Terminal-Bench 2 from 69.7% to 77.0%, surpassing the human-designed harness Codex-CLI (71.9%) and the self-evolving baselines ACE and TF-GRPO. The frozen harness transfers without re-evolution: on SWE-bench-verified it tops aggregate success at 12% fewer tokens than the seed, and on Terminal-Bench 2 it yields +5.1 to +10.1pp cross-family gains across three al},
 }
 
+@misc{xiaoqing_zheng_bb2da428f51e30a6,
+  title = {A Unified Framework for Low-Resource Sawndip-Chinese Bidirectional Translation and Bilingual Dialogue Modeling},
+  author = {Yiyang Lu and Xiaosheng Pan and Xiaogang Wang and Jingwen Xu and Zhengyuan Wang and Xuanjing Huang and Changze Lv and Zisu Huang and Muzhao Tian and Xiaoqing Zheng and Menghan Zhang and Yixin Wu},
+  year = {2026},
+  doi = {10.18653/2026.findings-emnlp.1169},
+  url = {https://doi.org/10.18653/2026.findings-emnlp.1169},
+  howpublished = {EMNLP (Findings)},
+  annotation = {中文辅助译名：低资源壮文-中文双向翻译与双语对话建模的统一框架},
+  abstract = {The decline of proficient practitioners poses an existential threat to numerous ancient writing systems, risking the loss of the cultural heritage they encode. Among these systems is Sawndip, a logographic script whose computational preservation faces severe challenges due to the scarcity of standardized corpora. In this paper, we present the first systematic framework for low-resource Sawndip-Chinese translation and bilingual conversational modeling. We introduce a newly curated dataset comprising sentence-level Sawndip-Chinese parallel data and character-level lexical definitions. Building upon this foundation, we propose a knowledge-enhanced supervised fine-tuning paradigm that incorporates lexical knowledge during training. To address the additional challenges of Chinese-to-Sawndip generation, we further develop a manually curated template-based substructure substitution strategy for synthesizing reverse-direction data. Bilingual conversational data is then constructed through a dimension-conditioned dialogue generation and multi-candidate back-translation pipeline, enabling controllable and diverse dialogue synthesis. Experimental results show that our final unified model effectively supports both Sawndip-Chinese translation and bilingual conversational abilities. Ultimately, this work provides a foundational reference for the digital preservation of Sawndip, offering broader insights into the computational documentation of globally-endangered languages.},
+}
+
 @misc{xuanjing_huang_cbcf15653881a789,
   title = {Locate, steer, and improve: A practical survey of actionable mechanistic interpretability in large language models},
   author = {Dongdong Zhang and Tao Gui and Xuanjing Huang and Ruobing Xie and Xiao Liang and Mingyang Wang and Jing Xiong and Hengyuan Zhang and Qianli Wang and Zhengwu Liu and Xufeng Duan and Zhiheng Xi and Ercong Nie and Chenming Shang and Senjie Jin and Shuzhou Yuan and Zeping Yu and Chaofan Tao and Zhihao Zhang and Zunhai Su and Hayden Kwok-Hay So and Hui Shen and Qibo Xue and Yiwei Wang and Qi Zhang and Ngai Wong and Hinrich Schütze and Sophia Ananiadou},
@@ -137,6 +172,28 @@
   howpublished = {Comput. Sci. Rev.},
   annotation = {中文辅助译名：定位、引导和改进：大型语言模型中可操作机械解释性的实践调查},
   abstract = {Mechanistic Interpretability (MI) has emerged as a vital approach to demystify the opaque decision-making of Large Language Models (LLMs). However, existing reviews primarily treat MI as an observational science, summarizing analytical insights while lacking a systematic framework for actionable intervention. To bridge this gap, we present a practical survey structured around the pipeline: "Locate, Steer, and Improve." We formally categorize Localizing (diagnosis) and Steering (intervention) methods based on specific Interpretable Objects to establish a rigorous intervention protocol. Furthermore, we demonstrate how this framework enables tangible improvements in Alignment, Capability, and Efficiency, effectively operationalizing MI as a practical engineering toolkit for model optimization. The curated paper list of this work is available at https://anonymous.4open.science/r/Act-MI-F068.},
+}
+
+@misc{xuanjing_huang_fcbbd7431a823e8c,
+  title = {Adaptive Test-Time Compute Allocation for Block Diffusion Language Models in Complex Reasoning},
+  author = {Wei Ye and Jianmin Wang and Tao Gui and Xuanjing Huang and Linsen Guo and Wei Wang and Deyang Kong and Qi Guo and Yi Lu and Shikun Zhang and Xue Wang},
+  year = {2026},
+  doi = {10.18653/2026.findings-emnlp.1774},
+  url = {https://doi.org/10.18653/2026.findings-emnlp.1774},
+  howpublished = {EMNLP (Findings)},
+  annotation = {中文辅助译名：复杂推理中区块扩散语言模型的自适应测试时计算分配},
+  abstract = {Recent advances in block diffusion language models have demonstrated competitive performance and strong scalability on reasoning tasks. However, their test-time compute allocation remains largely unexplored, leaving a critical speed-effectiveness trade-off unresolved in long Chain-of-Thought reasoning. To address this, we propose a unified test-time compute allocation framework that introduces adaptivity in both step-wise decoding and blockwise generation. At the decoding level, we propose Bounded Adaptive Confidence Decoding (BACD), a difficulty-aware sampling strategy that dynamically adjusts denoising based on model confidence, accelerating inference while controlling error accumulation. Beyond step-wise adaptivity, we introduce the Think Coarse, Critic Fine (TCCF) paradigm that allocates large block sizes for exploratory thinking and smaller block sizes for precise refinement. To stabilize training under varying block configurations, we adopt Progressive Block Size Extension, which mitigates quality degradation when scaling up block sizes. Extensive evaluations on six benchmarks show that our TDAR-8B model with BACD and TCCF achieves a 2.38 speedup and +3.4% average accuracy over the strong TraDo-8B baseline, unlocking the potential of block diffusion in complex reasoning.},
+}
+
+@misc{xuanjing_huang_a49ff25508904965,
+  title = {Prompt-Driven Large Language Models for Automated Code Clone Detection: An Empirical Study},
+  author = {Shihan Dou and Chaofan Li and Junjie Shan and Haoxiang Jia and Yutao Hu and Yueming Wu and Xuanjing Huang},
+  year = {2026},
+  doi = {10.1109/tse.2026.3754098},
+  url = {https://doi.org/10.1109/tse.2026.3754098},
+  howpublished = {IEEE Transactions on Software Engineering},
+  annotation = {中文辅助译名：基于提示的大型语言模型用于自动代码克隆检测：一项实证研究},
+  abstract = {Code cloning, which involves duplicating code fragments, is a common practice in software development. While some code reuse is beneficial for productivity, excessive cloning can negatively impact maintainability and spread bugs. Thus, automatic clone detection is crucial for software engineering. The pre-trained corpus of large language models (LLMs) contains a vast amount of code-related tasks, making them capable of tackling a wide range of challenges related to code in software engineering. However, LLMs’ performance in code clone detection is still not fully understood, requiring further research to assess their accuracy and effectiveness in this area. In our paper, we present the first comprehensive evaluation of the application of LLMs in automated code clone detection. The evaluation dimensions cover simple prompts, informative prompts, the cost-benefit balance of LLMs, LLM-based code embedding, applicability in practical scenarios, and performance across programming languages, while also considering detection variations across different clone types. The experiments are conducted using benchmark datasets constructed from programming competition submissions, covering diverse implementations of the same programming tasks. The core research findings indicate that LLMs have strong natural language understanding and code semantic analysis capabilities, which allow them to excel at detecting complex semantic clones (Type-3 and Type-4). Informative prompts improve the detect},
 }
 
 @misc{xiaoqing_zheng_5d9ae844d9911bf1,
@@ -158,6 +215,7 @@
   url = {https://doi.org/10.18653/V1/2026.ACL-LONG.1924},
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：结果准确性还不够：调整奖励模型的推理过程},
+  abstract = {Generative Reward Models (GenRMs) and LLM-as-a-Judge exhibit deceptive alignment by producing correct judgments for incorrect reasons, as they are trained and evaluated to prioritize Outcome Accuracy , which undermines their ability to generalize during RLHF. We introduce Rationale Consistency , a fine-grained metric that quantifies the alignment between the model’s reasoning process and human judgment. Our evaluation of frontier models reveals that rationale consistency effectively discriminates among state-of-the-art models and detects deceptive alignment, while outcome accuracy falls short in both respects. To mitigate this gap, we introduce a hybrid signal that combines rationale consistency with outcome accuracy for GenRM training. Our training method achieves state-of-the-art performance on RM-Bench (87.1%) and JudgeBench (82%), surpassing outcome-only baselines by an average of 5%. Using RM during RLHF, our method effectively improves performance as demonstrated on Arena Hard v2, notably yielding a 7% improvement in creative writing tasks. Further analysis confirms that our method escapes the deceptive alignment trap, effectively reversing the decline in rationale consistency observed in outcome-only training.},
 }
 
 @misc{xuanjing_huang_f587d74a9b8d866e,
@@ -215,6 +273,17 @@
   abstract = {Vision-language models (VLMs) are powerful general-purpose reasoners, yet converting them into robot control policies (VLAs) is surprisingly difficult. The root cause is a two-fold gap: VLMs are trained on internet-scale images with language-understanding objectives, while VLAs must perceive robot scenes and predict motor actions. Fine-tuning a VLM directly on robot action data forces the model to cross both gaps at once -- the learning curve is steep and the rich generalizations learned during pretraining tend to degrade rather than transfer. We argue that this gap can be bridged gradually with the right intermediate data. We introduce \emphembodied trajectory-coupled (ETC) data -- vision-language supervision derived from the same robot scenes and trajectories used for action learning. Because ETC data shares the visual context of robot operation while retaining familiar language-understanding objectives, it provides a natural stepping stone between VLM pretraining and VLA fine-tuning. Building on this, we design a three-stage training recipe. Distribution Bridging first adapts the VLM to embodied visual-language semantics. Objective Bridging then gradually shifts the model toward action prediction while preserving the acquired representations. Retentive Adaptation finally specializes the policy to the target deployment domain. We further show that mixing task-relevant out-of-distribution ETC data with a small amount of action data enables the model to generalize to novel },
 }
 
+@misc{xuanjing_huang_a12ed42cbb9891a9,
+  title = {Target-Conditioned Gating for Many-to-Many Argument Assignment in Document-Level Event Extraction},
+  author = {Junru Liao and Haoran Wang and Xuanjing Huang and Yatian Shen},
+  year = {2026},
+  doi = {10.18653/2026.aacl-short.47},
+  url = {https://doi.org/10.18653/2026.aacl-short.47},
+  howpublished = {International Joint Conference on Natural Language Processing and Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (IJCNLP-AACL)},
+  annotation = {中文辅助译名：面向文档级事件抽取的多对多参数分配的目标条件门控},
+  abstract = {Document-level event extraction often requires the same argument candidate to fill multiple valid event-slot targets, with each assignment grounded in different evidence. Many existing methods introduce target-specific signals during event construction, matching, or role scoring, while explicit per-target argument views jointly conditioned on event-slot semantics and instance-specific information before role scoring remain less explored. This late arrival of target-specificity is especially problematic for many-to-many (M2M) assignment, where the same candidate must preserve distinguishable evidence for several valid targets before decoding. We propose Target-conditioned Gating for Inter-target Decoupling (TGID), an encoding-stage MoE framework that produces target-conditioned argument views before decoding. TGID combines event-slot semantics with instance probes to form target queries and uses independent sigmoid gates to remove direct cross-gate coupling induced by softmax normalization, while schema-structured routing initialization and a multi-positive target-view separation objective stabilize the resulting views. By incorporating instance probes, TGID can distinguish Cross-Type, Cross-Role, and Same-Type Multi-Instance targets before decoding. Across ChFinAnn, DuEE-Fin, and FNDEE, TGID achieves consistent gains over strong trigger-free DEE baselines, especially on M2M subsets. Parameter-matched softmax controls and routing diagnostics indicate that target-sensitive rout},
+}
+
 @misc{xuanjing_huang_877ca0d53ed9c089,
   title = {Which Reasoning Trajectories Teach Students to Reason Better? A Simple Metric of Informative Alignment},
   author = {Mingqi Wu and Xiaoran Fan and Tao Gui and Qipeng Guo and Xuanjing Huang and Haijun Lv and Zhiheng Xi and Chiyue Huang and Yicheng Zou and Yuming Yang and Jun Zhao and Jian Tong and Wanxu Zhao and Qi Zhang and Yunhua Zhou and Mingyoung Lai},
@@ -223,6 +292,7 @@
   url = {https://doi.org/10.18653/V1/2026.ACL-LONG.1950},
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：哪些推理轨迹可以教会学生更好地推理？信息对齐的简单度量},
+  abstract = {Long chain-of-thought (CoT) trajectories provide rich supervision signals for distilling reasoning from teacher to student LLMs. However, both prior work and our experiments show that trajectories from stronger teachers do not necessarily yield better students, highlighting the importance of data-student suitability in distillation. Existing methods assess suitability primarily through student likelihood, favoring trajectories that align closely with the student model’s current behavior but overlooking more informative ones. Addressing this, we propose Rank–Surprisal Ratio (RSR), a simple metric that captures both alignment and informativeness to assess the suitability of a reasoning trajectory. RSR is motivated by the observation that effective trajectories typically balance learning signal strength and behavioral alignment by combining low absolute probability with relatively high-ranked tokens under the student model. Concretely, RSR is defined as the ratio of a trajectory’s average token-wise rank to its average negative log-likelihood, and is straightforward to compute and interpret. Across five student models and reasoning trajectories from 11 diverse teachers, RSR strongly correlates with post-training reasoning performance (average Spearman 0.86), consistently outperforming existing metrics. We further demonstrate its practical utility in both trajectory selection and teacher selection.},
 }
 
 @misc{xuanjing_huang_71507fd336e0bcc5,
@@ -233,6 +303,7 @@
   url = {https://doi.org/10.1007/S11432-025-4632-8},
   howpublished = {Sci. China Inf. Sci.},
   annotation = {中文辅助译名：你的大型语言模型生成的代码有什么问题？广泛的研究},
+  abstract = {The increasing development of LLMs in code generation has drawn significant attention among researchers. To enhance LLM-based code generation ability, current efforts are predominantly directed towards collecting high-quality datasets and leveraging diverse training technologies. However, there is a notable lack of comprehensive studies examining the limitations and boundaries of existing methods. To bridge this gap, we conducted an extensive empirical study evaluating the performance of three leading closed-source LLMs and six popular open-source LLMs on three commonly used benchmarks. Our investigation, which evaluated the length, cyclomatic complexity and API number of the generated code, revealed that these LLMs face challenges in generating successful code for more complex problems, and tend to produce code that is shorter yet more complicated as compared to canonical solutions. Additionally, we developed a taxonomy of bugs for incorrect codes that includes three categories and ten sub-categories, and analyzed the root cause for common bug types. To better understand the performance of LLMs in real-world projects, we also manually created a real-world benchmark RWPB. We analyzed bugs on RWPB to highlight distinct differences in bug distributions between actual scenarios and existing benchmarks. Finally, we propose a novel training-free iterative method that introduces self-critique, enabling LLMs to critique and correct their generated code based on bug types and compile},
 }
 
 @misc{xuanjing_huang_1efc4d1c406f3427,
@@ -274,7 +345,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2606.03937},
   url = {https://doi.org/10.48550/ARXIV.2606.03937},
-  howpublished = {CoRR},
+  howpublished = {EMNLP (Findings)},
   annotation = {中文辅助译名：熵还不够：通过视觉锚定令牌选择解锁有效的强化学习以进行视觉推理},
   abstract = {While token-level entropy is commonly recognized as effective for credit assignment in text-only reinforcement learning with verifiable rewards (RLVR), it remains unclear whether this mechanism still holds in visual reasoning. Our controlled study shows that this mechanism collapses in visual reasoning due to the omission of vision-sensitive tokens with naturally low entropy. Although existing multimodal RL methods increasingly acknowledge the importance of visual perception, they struggle to satisfy the inherent demand for interleaving precise perceptual grounding with semantic reasoning, either lacking systematic visual measurements or overlooking that token entropy primarily drives semantic exploration. To address this, we introduce VEPO (Vision-Entropy token-selection for Policy Optimization), an effective RL framework explicitly integrating visual sensitivity with token entropy via a principled multiplicative coupling, where VEPO redirects gradient credit toward tokens which are simultaneously visually grounded and highly informative. Extensive experiments demonstrate VEPO's leading performance, significantly outperforming the entropy-only baseline by 2.28 points at 7B-scale and 3.15 points at 3B-scale. Ablations further substantiate the soundness of our method.},
 }
@@ -320,6 +391,7 @@
   url = {https://doi.org/10.1609/AAAI.V40I13.38060},
   howpublished = {AAAI},
   annotation = {中文辅助译名：通过扩散时间步长集成进行可解释的合成图像检测},
+  abstract = {Recent advances in diffusion models have enabled the creation of deceptively real images, posing significant security risks when misused. In this study, we empirically show that different timesteps of DDIM inversion reveal varying subtle distinctions between synthetic and real images that are extractable for detection, in the forms of such as Fourier power spectrum high-frequency discrepancies and inter-pixel variance distributions. Based on these observations, we propose a novel synthetic image detection method that directly utilizes features of intermediately noised images by training an ensemble on multiple noised timesteps, circumventing conventional reconstruction-based strategies. To enhance human comprehension, we introduce a metric-grounded explanation generation and refinement module to identify and explain AI-generated flaws. Additionally, we construct the GenHard and GenExplain benchmarks to provide detection samples of greater difficulty and high-quality rationales for fake images. Extensive experiments show that our method achieves state-of-the-art performance with 98.91% and 95.89% detection accuracy on regular and challenging samples respectively, and demonstrates generalizability and robustness. Our code and datasets will be made publicly available.},
 }
 
 @misc{xuanjing_huang_ffe928c978e9d4c9,
@@ -338,7 +410,7 @@
   author = {Xiaoqing Zheng and Jingwen Xu and Xuanjing Huang and Yifei Wang and Yiyang Lu and Di Yu and Changze Lv and Xin Du and Xiaohua Wang and Zhangyanxun},
   year = {2026},
   doi = {10.48550/ARXIV.2509.20284},
-  url = {https://doi.org/10.48550/ARXIV.2509.20284},
+  url = {https://proceedings.iclr.cc/paper_files/paper/2026/hash/2b3a408f243e5bad72c19fc9db732229-Abstract-Conference.html},
   howpublished = {ICLR},
   annotation = {中文辅助译名：通过双向尖峰蒸馏进行生物学上合理的学习},
   abstract = {Developing biologically plausible learning algorithms that can achieve performance comparable to error backpropagation remains a longstanding challenge. Existing approaches often compromise biological plausibility by entirely avoiding the use of spikes for error propagation or relying on both positive and negative learning signals, while the question of how spikes can represent negative values remains unresolved. To address these limitations, we introduce Bidirectional Spike-based Distillation (BSD), a novel learning algorithm that jointly trains a feedforward and a backward spiking network. We formulate learning as a transformation between two spiking representations (i.e., stimulus encoding and concept encoding) so that the feedforward network implements perception and decision-making by mapping stimuli to actions, while the backward network supports memory recall by reconstructing stimuli from concept representations. Extensive experiments on diverse benchmarks, including image recognition, image generation, and sequential regression, show that BSD achieves performance comparable to networks trained with classical error backpropagation. These findings represent a significant step toward biologically grounded, spike-driven learning in neural networks. Our code is available at https://github.com/alden199/Bidirectional-Spike-Based-Distillation.},
@@ -352,6 +424,7 @@
   url = {https://doi.org/10.18653/V1/2026.FINDINGS-ACL.1059},
   howpublished = {ACL (Findings)},
   annotation = {中文辅助译名：通过特定于层的位置嵌入缩放来减轻 Transformer 中的位置偏差},
+  abstract = {Large Language Models (LLMs) still struggle with the "lost-in-the-middle" problem, where critical information located in the middle of long-context inputs is often underrepresented or lost. While existing methods attempt to address this by combining multi-scale rotary position embeddings (RoPE), they typically suffer from high latency or rely on suboptimal hand-crafted scaling strategies. To overcome these limitations, we introduce a layer-specific positional embedding scaling (LPES) method that assigns distinct scaling factors to each layer. LPES achieves a more balanced attention distribution without fine-tuning model parameters or increasing inference delay. A specially designed genetic algorithm is employed to efficiently select the optimal scaling factors for each layer by incorporating B’ e zier curves to significantly reduce the search space. Extensive experiments demonstrate that LPES effectively mitigates positional attention bias and delivers consistent improvements across multiple long-context benchmarks, yielding up to an 11.2% accuracy gain on the key-value retrieval dataset.},
 }
 
 @misc{xuanjing_huang_86ee35d18e571011,
@@ -362,6 +435,7 @@
   url = {https://doi.org/10.18653/V1/2026.ACL-LONG.1010},
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：通过头尾再平衡抵消 LVLM 自我改进的马太效应},
+  abstract = {Self-improvement has emerged as a mainstream paradigm for advancing the reasoning capabilities of large vision–language models (LVLMs), where models explore and learn from successful trajectories iteratively. However, we identify a critical imbalance during this process: the model readily generates high-quality trajectories for simple queries (i.e., head data) but struggles with complex ones (i.e., tail data). This bias drives the optimization to disproportionately prioritize simple reasoning skills, while inhibiting the acquisition of complex capabilities. As iterations progress, this imbalance becomes more acute—a dynamic we term the "Matthew effect", ultimately stalling performance gains. To mitigate this, we approach head-tail re-balance during the exploration-and-learning process from two perspectives: distribution-reshaping and trajectory-resampling. Extensive experiments on Qwen2-VL-7B-Instruct and InternVL2.5-4B models across visual reasoning tasks demonstrate that our methods consistently improve visual reasoning capabilities, outperforming vanilla self-improvement baselines by an average of 3.86 points.},
 }
 
 @misc{xuanjing_huang_3b71c53d4f3b3eee,
@@ -372,6 +446,7 @@
   url = {https://doi.org/10.18653/V1/2026.FINDINGS-ACL.109},
   howpublished = {ACL (Findings)},
   annotation = {中文辅助译名：通过自动化构建环境改进大型语言模型中反馈驱动的工具使用},
+  abstract = {Effective tool use is essential for large language models (LLMs) to interact with their environment. However, progress is limited by the lack of efficient reinforcement learning (RL) frameworks specifically designed for tool use, due to challenges in constructing stable training environments and designing verifiable reward mechanisms. To address this, we propose an automated environment construction pipeline, incorporating scenario decomposition, document generation, function integration, complexity scaling, and localized deployment. This enables the creation of high-quality training environments that provide detailed and measurable feedback without relying on external tools. Additionally, we introduce a verifiable reward mechanism that evaluates both the precision of tool use and the completeness of task execution. When combined with trajectory data collected from the constructed environments, this mechanism integrates seamlessly with standard RL algorithms to facilitate feedback-driven model training. Experiments on LLMs of varying scales demonstrate that our approach significantly enhances the models’ tool-use performance without degrading their general capabilities. Our analysis suggests that these gains result from improved context understanding and reasoning, driven by updates to the lower-layer MLP parameters in models. Code and data are available at https://github.com/bytedance/FTRL.},
 }
 
 @misc{xuanjing_huang_34d628d105545917,
@@ -499,6 +574,7 @@
   url = {https://doi.org/10.18653/V1/2026.ACL-LONG.2058},
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：AgentGym2：在去理想化的现实环境中对大型语言模型代理进行基准测试},
+  abstract = {Zhiheng Xi, Dingwen Yang, Jiaqi Liu, Jixuan Huang, Honglin Guo, Baodai Huang, Tinggang Chen, Qi Zhang, Zhonghang Lu, Chenyu Liu, Jiajun Sun, Jiazheng Zhang, Dingwei Zhu, Xin Guo, Junzhe Wang, Zhihao Zhang, Yuming Yang, Junjie Ye, Minghe Gao, Dongrui Liu, Jiaming Ji, Guohao Li, Tao Gui, Qi Zhang, Xuanjing Huang. Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2026.},
 }
 
 @misc{xuanjing_huang_d9477dde8596803b,
@@ -510,6 +586,17 @@
   howpublished = {CoRR},
   annotation = {中文辅助译名：AgentHPOBench：评估 LLM 智能体作为顺序超参数优化器的基准},
   abstract = {As LLMs evolve from code completion systems into autonomous scientific agents, evaluating their ability to conduct experiments has become increasingly important. Existing benchmarks typically focus on static code generation, paper replication, or final answer correctness, but do not directly assess whether agents can interpret experimental evidence and use it to guide subsequent hyperparameter decisions. To address this gap, we introduce AgentHPOBench, a sequential benchmark comprising 30 executable machine learning tasks across seven research categories. Each task begins with a validated baseline run, after which an agent performs several sequential interventions. At each step, the agent observes the accumulated configurations, metrics, and logs before proposing the next valid configuration. We evaluate 12 widely used agents and conventional HPO baselines under a unified protocol. The results show that current agents exhibit measurable experimental optimization ability across domains, but still face clear limitations in sustained iterative refinement, complex log diagnosis, and consistent progress toward reported reference performance.},
+}
+
+@misc{xuanjing_huang_fb43b8715c4e7dac,
+  title = {Agentic Harness Engineering Beta: Requirement-Centered Evolution of Agent Harnesses},
+  author = {Jiahang Lin and Jiahao Chen and Yiding Wang and Shichun Liu and Chengjun Pan and Shihan Dou and Honglin Guo and Yuyang Hu and Changhao Jiang and Zhenhua Han and Hang Yan and Qi Zhang and Tao Gui and Xuanjing Huang},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.24924},
+  url = {https://arxiv.org/abs/2611.24924},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：Agentic Harness 工程测试版：以需求为中心的代理绑定演化},
+  abstract = {Real-world harness engineering is driven by explicit and implicit user requirements, which guide development and validation. However, existing harness evolution methods often overlook implicit requirements and interaction needs, while using a single evolution agent to modify the harness and benchmark scores to select changes. This process often produces narrow patches and leads to benchmark-specific local optima. We introduce Agentic Harness Engineering Beta (AHE-Beta), a requirement-centered loop that brings real-world engineering practices into harness evolution. The loop consists of three steps: (1) User-driven evaluation lets simulated users raise their requirements as issues while they work with the harness over multiple turns. (2) Team-based modification implements those requirements as generalizable changes rather than task-specific patches. (3) Requirement-driven selection merges a change only when it resolves a verified requirement and passes review. Empirically, on held-out tasks, AHE-Beta raises pass@1 from 21.9% to 33.3% while using 40.8% fewer tokens than Base Harness, and achieves higher pass@1 than Claude Code, Meta-Harness, and AHE. In a blind human A/B test, real users prefer AHE-Beta in 31 of 48 valid pairs and rate it higher on all five dimensions, matching the directional preference of the user simulator. The human A/B results show that AHE-Beta achieves its goal of aligning harness evolution with real-world user requirements. Without further evolution, th},
 }
 
 @misc{xuanjing_huang_140e264b0765a5c2,
@@ -542,6 +629,18 @@
   url = {https://doi.org/10.18653/V1/2026.FINDINGS-ACL.1156},
   howpublished = {ACL (Findings)},
   annotation = {中文辅助译名：AgentV-RL：使用 Agentic Verifier 扩展奖励模型},
+  abstract = {Verifiers have been demonstrated to enhance LLM reasoning via test-time scaling (TTS). Yet, they face significant challenges in complex domains. Error propagation from incorrect intermediate reasoning can lead to false positives for seemingly plausible solutions, while lacking external grounding makes verifiers unreliable on computation or knowledge-intensive tasks. To address these challenges, we propose Agentic Verifier, a framework that transforms reward modeling into a multi-turn, tool-augmented deliberative process. We introduce complementary forward and backward agents: one traces solutions from premises to conclusions, while the other re-checks conclusions against their underlying premises. This bidirectional process enables a comprehensive, reliable, and interpretable assessment of solutions. To facilitate practical deployment, we propose AgentV-RL. Through proactive exploration and reinforcement learning, the verifier autonomously interleaves tool-use with internal reasoning. Extensive experiments show that Agentic Verifier yields consistent performance gains under both parallel and sequential TTS. Notably, our 4B variant surpasses state-of-the-art ORMs by 25.2%, positioning it as a promising paradigm for agentic reward modeling.},
+}
+
+@misc{xuanjing_huang_58adc49826a9cdd2,
+  title = {ARE-bench: Benchmarking Agents' Research Ability in Real-World Researcher Sessions and Workspaces},
+  author = {Jiahang Lin and Wanying Ren and Wanghan Xu and Huayu Sha and Yang Shu and 卢中杭 and Chengjun Pan and Yi Dong and Shichun Liu and Yuyang Hu and Shihan Dou and Honglin Guo and Huijie Lv and Pujun Zheng and Zhe Sun and Yuankai Ying and Yiding Wang and Jiahao Chen and Zhixiong Yang and Dingbo Yuan and Yicheng Zou and Zhecan Wang and Guoxiu He and Xiaoyu Xing and Qi Zhang and Tao Gui and Xuanjing Huang},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.14364},
+  url = {https://arxiv.org/abs/2611.14364},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：ARE-bench：在现实研究者会话和工作空间中评估代理研究能力的基准},
+  abstract = {Research agents achieve increasingly strong benchmark scores, yet these scores do not necessarily translate into reliable delivery in ongoing research projects. Many research-agent benchmarks emphasize standalone tasks and relatively self-contained workflows in clean or curated workspaces. However, researchers ask agents to complete one step within an ongoing project, where requests depend on earlier session decisions and workspaces contain unfinished files, outdated versions, and failed attempts. We introduce ARE-bench to evaluate whether research agents advance ongoing projects while respecting prior decisions and existing workspace state, grounded in real session context and in-progress workspaces. ARE-bench includes 75 tasks built on agent sessions and full workspaces from recruited researchers' own projects, spanning seven research stages, 33 requirements, and 150 sub-requirements, with 1,173 binary checklist items in total. Each task is anchored at a real user request, preserves its requirements, and summarizes the earlier requests still in effect as background. The complete workspace is replayed to that boundary without cleanup, preserving artifacts from earlier turns. Each checklist is compiled from an intent-aligned rubric and credits any valid solution. Across seven frontier models, the strongest passes every checklist item on only 66.2% of tasks, and Design and Execution rank among the hardest stages for every model. Three models pass about 69% of tasks when only d},
 }
 
 @misc{xuanjing_huang_73d465db18bf3007,
@@ -555,6 +654,28 @@
   abstract = {Test-time scaling has emerged as a transformative paradigm for enhancing the performance of large reasoning models, enabling dynamic allocation of computational resources during inference.However, as the landscape of reasoning models rapidly expands, a critical question remains: how can we systematically compare and evaluate the test-time scaling capabilities across different models?In this paper, we introduce ARISE (Adaptive Resolution-aware Inference Scaling Evaluation), a novel metric specifically designed to assess the test-time scaling effectiveness of large reasoning models.Unlike existing evaluation approaches, ARISE incorporates two key innovations: (1) sample-level awareness that effectively penalizes negative scaling behaviors where increased computation leads to performance degradation, and (2) a dynamic sampling mechanism that mitigates the impact of accuracy fluctuations and token count instability on the final assessment.We conduct comprehensive experiments evaluating state-of-the-art reasoning models across diverse domains including mathematical reasoning, code generation, and agentic tasks.Our results demonstrate that ARISE provides a reliable and fine-grained measurement of test-time scaling capabilities, revealing significant variations in scaling efficiency across models.Notably, our evaluation identifies Claude Opus as exhibiting superior scaling characteristics compared to other contemporary reasoning models.},
 }
 
+@misc{xuanjing_huang_9cee44104f12201a,
+  title = {AstroAgentBench agent run archive},
+  author = {Weiyi Wang and Xinchi Chen and Jingjing Gong and Xuanjing Huang and Xipeng Qiu},
+  year = {2026},
+  doi = {10.5281/zenodo.23084446},
+  url = {https://doi.org/10.5281/zenodo.23084446},
+  howpublished = {Zenodo (CERN European Organization for Nuclear Research)},
+  annotation = {中文辅助译名：AstroAgentBench 代理运行存档},
+  abstract = {Redacted agent run traces for the AstroAgentBench evaluation of LLM agent systems on executable space mission planning. The archive covers the main agentic evaluation matrix across seven benchmark families (AEOSSP, Regional Coverage, Relay Constellation, Revisit Constellation, SatNet, SPOT-5, Stereo Imaging) plus the procedure-injection, verifier-exposure, memory-accumulation, temporal-robustness, and solver-reference studies. It contains harness session logs, submitted planning artifacts, official verifier outputs, and aggregate metrics, and it is the evidence base for the trace-level failure analysis, hallucination metrics, and case studies reported in the paper. Contents. Distribution archives provide one compressed archive per experiment family so a reviewer can download only the runs they need. run-archive-manifest.json records a SHA-256 and byte size for every file in the staged tree and for every distribution archive, the source commit, and the complete redaction policy. Reassembling split archives. The deposit endpoint accepts a single octet-stream request per file and resets the connection for larger bodies, so the largest archives are published as ordered .part-NNNN files. Concatenate them in numeric order and verify against the SHA-256 recorded under part_of in the manifest: cat NAME.tar.zst.part-* > NAME.tar.zst After unpacking, each archive contains a single top-level directory; the manifest's source field gives its path within the run tree. Redaction. Prompts, c},
+}
+
+@misc{xuanjing_huang_dfd8051963bde7ff,
+  title = {AstroAgentBench: Evaluating Agentic Planning on Space Mission Planning Tasks},
+  author = {Xuanjing Huang and Weiyi Wang and Xinchi Chen and Jingjing Gong and Xipeng Qiu},
+  year = {2026},
+  doi = {10.18653/2026.aacl-long.72},
+  url = {https://doi.org/10.18653/2026.aacl-long.72},
+  howpublished = {IJCNLP-AACL (long papers)},
+  annotation = {中文辅助译名：AstroAgentBench：在太空任务规划任务上评估智能体规划能力},
+  abstract = {Recent LLM-for-Space systems address mission planning, scheduling, operations support, simulator control, and autonomy, but their evaluations use different task contracts, control settings, simulators, and success criteria. We introduce AstroAgentBench, a seven-family benchmark for executable space mission planning in the domains of scheduling, observation planning, constellation design, and relay support. For each case, an agent submits a planning artifact that is checked by an external verifier for schema, timing, geometry, resources, and mission value. Results report validity and normalized scores, with comparisons to task-specific solver references. Across five LLM agent systems and 35 held-out cases, the strongest systems approach or exceed solver-reference scores on several families, while weaker systems often fail to produce high-value valid plans and even strong systems lose quality on geometric, product-level, or design-heavy tasks. Trace analyses separate two failure points: task-contract misformulation and weak solution construction. Successful runs instead calibrate agent-written implementations against verifier feedback and adapt search to case-specific structure. Ablations show that procedure injection and memory accumulation help selectively, when they supply the missing formulation, calibration, or search support.},
+}
+
 @misc{xuanjing_huang_df2b4c734a114f87,
   title = {AstroReason-Bench: Evaluating Unified Agentic Planning across Heterogeneous Space Planning Problems},
   author = {Xinchi Chen and Weiyi Wang and Xuanjing Huang and Xipeng Qiu and Jingjing Gong},
@@ -563,6 +684,17 @@
   url = {https://doi.org/10.48550/ARXIV.2601.11354},
   howpublished = {CoRR},
   annotation = {中文辅助译名：AstroReason-Bench：评估跨异构空间规划问题的统一代理规划},
+  abstract = {Recent LLM-for-Space systems address mission planning, scheduling, operations support, simulator control, and autonomy, but their evaluations use different task contracts, control settings, simulators, and success criteria. We introduce AstroAgentBench, a seven-family benchmark for executable space mission planning in the domains of scheduling, observation planning, constellation design, and relay support. For each case, an agent submits a planning artifact that is checked by an external verifier for schema, timing, geometry, resources, and mission value. Results report validity and normalized scores, with comparisons to task-specific solver references. Across five LLM agent systems and 35 held-out cases, the strongest systems approach or exceed solver-reference scores on several families, while weaker systems often fail to produce high-value valid plans and even strong systems lose quality on geometric, product-level, or design-heavy tasks. Trace analyses separate two failure points: task-contract misformulation and weak solution construction. Successful runs instead calibrate agent-written implementations against verifier feedback and adapt search to case-specific structure. Ablations show that procedure injection and memory accumulation help selectively, when they supply the missing formulation, calibration, or search support.},
+}
+
+@misc{xuanjing_huang_fdc0f1db9ddcd1ea,
+  title = {AstroReason-Bench: Evaluating Agentic Planning on Space Mission Planning Tasks},
+  author = {Association for Computational Linguistics 2026 and Xinchi Chen and Jingjing Gong and Xuanjing Huang and Xipeng Qiu and Weiyi Wang},
+  year = {2026},
+  doi = {10.48448/n0x1-rc64},
+  url = {https://doi.org/10.48448/n0x1-rc64},
+  howpublished = {Underline Science Inc.},
+  annotation = {中文辅助译名：AstroReason-Bench：在太空任务规划任务上评估自主规划},
   abstract = {Recent LLM-for-Space systems address mission planning, scheduling, operations support, simulator control, and autonomy, but their evaluations use different task contracts, control settings, simulators, and success criteria. We introduce AstroAgentBench, a seven-family benchmark for executable space mission planning in the domains of scheduling, observation planning, constellation design, and relay support. For each case, an agent submits a planning artifact that is checked by an external verifier for schema, timing, geometry, resources, and mission value. Results report validity and normalized scores, with comparisons to task-specific solver references. Across five LLM agent systems and 35 held-out cases, the strongest systems approach or exceed solver-reference scores on several families, while weaker systems often fail to produce high-value valid plans and even strong systems lose quality on geometric, product-level, or design-heavy tasks. Trace analyses separate two failure points: task-contract misformulation and weak solution construction. Successful runs instead calibrate agent-written implementations against verifier feedback and adapt search to case-specific structure. Ablations show that procedure injection and memory accumulation help selectively, when they supply the missing formulation, calibration, or search support.},
 }
 
@@ -627,7 +759,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2601.21694},
   url = {https://doi.org/10.48550/ARXIV.2601.21694},
-  howpublished = {CoRR},
+  howpublished = {International Conference on Machine Learning},
   annotation = {中文辅助译名：ChartE3：端到端图表编辑的综合基准},
   abstract = {Charts are a fundamental visualization format for structured data analysis. Enabling end-to-end chart editing according to user intent is of great practical value, yet remains challenging due to the need for both fine-grained control and global structural consistency. Most existing approaches adopt pipeline-based designs, where natural language or code serves as an intermediate representation, limiting their ability to faithfully execute complex edits. We introduce ChartE$^3$, an End-to-End Chart Editing benchmark that directly evaluates models without relying on intermediate natural language programs or code-level supervision. ChartE$^3$ focuses on two complementary editing dimensions: local editing, which involves fine-grained appearance changes such as font or color adjustments, and global editing, which requires holistic, data-centric transformations including data filtering and trend line addition. ChartE$^3$ contains over 1,200 high-quality samples constructed via a well-designed data pipeline with human curation. Each sample is provided as a triplet of a chart image, its underlying code, and a multimodal editing instruction, enabling evaluation from both objective and subjective perspectives. Extensive benchmarking of state-of-the-art multimodal large language models reveals substantial performance gaps, particularly on global editing tasks, highlighting critical limitations in current end-to-end chart editing capabilities.},
 }
@@ -681,7 +813,7 @@
   author = {Xuanjing Huang and Xiaoyou Liu and Zhongyu Wei and Xinyi Mou and Liang Wang},
   year = {2026},
   doi = {10.48550/ARXIV.2602.00742},
-  url = {https://doi.org/10.48550/ARXIV.2602.00742},
+  url = {https://doi.org/10.18653/2026.emnlp-main.340},
   howpublished = {EMNLP},
   annotation = {中文辅助译名：CURP：基于密码本的连续用户表示，用于大语言模型的个性化生成},
   abstract = {User modeling characterizes individuals through their preferences and behavioral patterns to enable personalized simulation and generation with Large Language Models (LLMs) in contemporary approaches. However, existing methods, whether prompt-based or training-based methods, face challenges in balancing personalization quality against computational and data efficiency. We propose a novel framework CURP, which employs a bidirectional user encoder and a discrete prototype codebook to extract multi-dimensional user traits. This design enables plug-and-play personalization with a small number of trainable parameters (about 20M parameters, about 0.2\% of the total model size). Through extensive experiments on variant generation tasks, we show that CURP achieves superior performance and generalization compared to strong baselines, while offering better interpretability and scalability. The code are available at https://github.com/RaidonWong/CURP_code},
@@ -695,6 +827,7 @@
   url = {https://doi.org/10.18653/V1/2026.ACL-LONG.1839},
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：DARM：通过减轻低偏好上下文依赖性数据的偏差进行分配感知奖励建模},
+  abstract = {Reward models (RMs) are the surrogate objectives in reinforcement learning from human feedback (RLHF), and their scores directly steer policy optimization. We show that standard RM training is vulnerable in data subsets where response quality depends only weakly on the context: such instances encourage the RM to ignore the context, leading to context neglect and degraded accuracy. To address this failure mode, we propose Distribution-Aware Reward Modeling (DARM), which augments the RM objective with a conditional mutual information regularizer that maximizes context and the predicted reward conditioned on the response. By explicitly preserving the sensitivity of reward signals to the prompting context, DARM reduces over-reliance on response-only features and improves robustness to contextual variation. Extensive experiments across in-distribution and out-of-distribution settings show that DARM trained RMs deliver more accurate and consistent scoring than strong baselines. We further evaluate its downstream impact in RLHF, where DARM produce better aligned policies. We also demonstrate the necessity of each DARM design component and the impact of key parameters on performance through ablation experiments.},
 }
 
 @misc{xuanjing_huang_2d292b940764b686,
@@ -713,7 +846,7 @@
   author = {Danda Pani Paudel and Xuanjing Huang and Ajad Chhatkuli and Xu Zheng and Yang Miao and Deheng Zhang and Yu-Gang Jiang and Guolei Sun and Runyi Yang and Yuqian Fu and Tianwen Qian and Luc Van Gool},
   year = {2026},
   doi = {10.48550/ARXIV.2510.06218},
-  url = {https://doi.org/10.48550/ARXIV.2510.06218},
+  url = {https://proceedings.iclr.cc/paper_files/paper/2026/hash/022ca1bed6b574b962c48a2856eb207b-Abstract-Conference.html},
   howpublished = {ICLR},
   annotation = {中文辅助译名：EgoNight：以具有挑战性的基准实现夜间以自我为中心的视觉理解},
   abstract = {Most existing benchmarks for understanding egocentric vision focus primarily on daytime scenarios, overlooking the low-light conditions that are inevitable in real-world applications. To investigate this gap, we present EgoNight, the first comprehensive benchmark for nighttime egocentric vision, with visual question answering (VQA) as the core task. A key feature of EgoNight is the introduction of day-night aligned videos, which enhance night annotation quality using the daytime data and reveal clear performance gaps between lighting conditions. To achieve this, we collect both synthetic videos rendered by Blender and real-world recordings, ensuring that scenes and actions are visually and temporally aligned. Leveraging these paired videos, we construct EgoNight-VQA, supported by a novel day-augmented night auto-labeling engine and refinement through extensive human verification. Each QA pair is double-checked by annotators for reliability. In total, EgoNight-VQA contains 3658 QA pairs across 90 videos, spanning 12 diverse QA types, with more than 300 hours of human work. Evaluations of state-of-the-art multimodal large language models (MLLMs) reveal substantial performance drops when transferring from day to night, underscoring the challenges of reasoning under low-light conditions. Beyond VQA, EgoNight also introduces two auxiliary tasks, day-night correspondence retrieval and egocentric depth estimation at night, that further explore the boundaries of existing models. We b},
@@ -725,7 +858,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2606.02739},
   url = {https://doi.org/10.48550/ARXIV.2606.02739},
-  howpublished = {CoRR},
+  howpublished = {EMNLP (Findings)},
   annotation = {中文辅助译名：EntangleCodec：通过语义声学纠缠的统一离散音频分词器},
   abstract = {Audio tokenizers serve as the discrete interface between continuous audio and Audio Language Models (ALMs), but existing tokenizers often struggle to support both understanding and generation. Reconstruction-oriented codecs preserve acoustic fidelity but lack rich semantics, while semantic-aware tokenizers typically rely on separate semantic and acoustic streams, introducing redundancy or misalignment. We propose \textbfEntangleCodec, a unified discrete audio tokenizer that learns caption-aligned semantic-acoustic representations before quantization. By aligning audio with rich captions rather than ASR transcripts, EntangleCodec captures linguistic content, speaker identity, emotion, prosody, and acoustic scenes within a compact token stream. A flow-matching diffusion decoder further enables high-quality reconstruction across speech, music, and general audio. EntangleCodec achieves reconstruction quality competitive with specialized codecs, outperforms all codec-based baselines on audio understanding by up to \textbf+7.4\% on MMAR, and supports both TTS and TTA generation in a unified framework. Furthermore, EntangleCodec-based audio language models demonstrate strong scaling behavior: even at \textit0.6B parameters, the model surpasses specialized continuous-representation LLMs with over \textit13B parameters across three benchmarks using \textbf22$\times$ fewer parameters; scaling to \textit8B further establishes new state-of-the-art results on MMAR, highlightin},
 }
@@ -771,6 +904,7 @@
   url = {https://doi.org/10.18653/V1/2026.FINDINGS-ACL.746},
   howpublished = {ACL (Findings)},
   annotation = {中文辅助译名：FinToolSyn：具有动态工具检索功能的金融工具使用对话数据的正向综合框架},
+  abstract = {Tool-use capabilities are vital for Large Language Models (LLMs) in finance, a domain characterized by massive investment targets and data-intensive inquiries. However, existing data synthesis methods typically rely on a reverse synthesis paradigm, generating user queries from pre-sampled tools. This approach inevitably introduces artificial explicitness, yielding queries that fail to capture the implicit, event-driven nature of real-world needs. Moreover, its reliance on static tool sets overlooks the dynamic retrieval process required to navigate massive tool spaces. To address these challenges, we introduce FinToolSyn , a forward synthesis framework designed to generate high-quality financial dialogues. Progressing from persona instruction and atomic tool synthesis to dynamic retrieval dialogue generation, our pipeline constructs a repository of 43,066 tools and synthesizes over 148k dialogue instances, incorporating dynamic retrieval to emulate the noisy candidate sets typical of massive tool spaces. We also establish a dedicated benchmark to evaluate tool-calling capabilities in realistic financial scenarios. Extensive experiments demonstrate that models trained on FinToolSyn achieve a 21.06% improvement, providing a robust foundation for tool learning in financial scenarios.},
 }
 
 @misc{xuanjing_huang_dcd9e6783976c48e,
@@ -793,6 +927,17 @@
   annotation = {中文辅助译名：Game-RL：综合多模态可验证游戏数据以增强 VLM 的一般推理能力},
 }
 
+@misc{xuanjing_huang_37ddb19688a04d91,
+  title = {GSR-LoRA:Group-Sparse Routing-aware Low-Rank Adapter Compression for Multi-Task Mixture-of-Experts Fine-Tuning},
+  author = {Weimin Cheng and Chengyu Zhao and Xuanjing Huang and Yatian Shen},
+  year = {2026},
+  doi = {10.18653/2026.emnlp-main.1540},
+  url = {https://doi.org/10.18653/2026.emnlp-main.1540},
+  howpublished = {Conference on Empirical Methods in Natural Language Processing (EMNLP)},
+  annotation = {中文辅助译名：GSR-LoRA：用于多任务混合专家微调的群稀疏路由感知低秩适配器压缩},
+  abstract = {In multi-task mixture-of-experts parameterefficient fine-tuning, fixed-rank Low-Rank Adaptation (LoRA) adapters often struggle to accommodate the heterogeneous representation requirements across different tasks and network layers. Existing methods mainly focus on task-level expert selection, layer-wise rank allocation, or post-training parameter compression, making it difficult to jointly characterize low-rank capacity differences across tasks, layers, and modules within a unified framework. To address this issue, we propose Group-Sparse Routing-aware Low-Rank Adaptation (GSR-LoRA), a routing-aware structured rank compression method for multi-task parameterefficient fine-tuning (PEFT). Specifically, we model low-rank components as selectable rank groups and use a task-dependent router to allocate rank capacity across tasks. Furthermore, we introduce a Group Lasso structured sparsity constraint to suppress redundant rank groups during training, forming a prunable adapter structure. During compression, we select rank groups by jointly considering parameter importance and routing usage signals, and map the router to the compressed rank space to obtain compact LoRA adapters that remain consistent with task routing. Experiments on GLUE show that GSR-LoRA reduces the average adapter rank from 16 to 5.5, removing 65.6% of rank components with only a 0.1point performance degradation. These results demonstrate its ability to learn compact taskadaptive LoRA adapters while preserving mu},
+}
+
 @misc{xuanjing_huang_2eec84eaeaa546e9,
   title = {IACM-RL: Intent-Aware Context Management and Reinforcement Learning for Complex Tool Invocation under Dynamic Intent Fluctuations},
   author = {Tao Gui and Xuanjing Huang and Junjie Ye and Xin Guo and Shichun Liu and Yunke Zhang and Shihan Dou and Yajie Yang and Junlin Shang and Chenhao Huang and Zhiheng Xi and Jiazheng Zhang and Honglin Guo and Jiahang Lin and Ming Zhang and Yunxian Yang and Zhuohui Sheng and Yuhui Wang and Yunbin Zhao and Qi Zhang and Dingwei Zhu and Chengjun Pan and Jiahan Li and Zhonghang Lu and Xipeng Qiu},
@@ -810,7 +955,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2603.22978},
   url = {https://doi.org/10.48550/ARXIV.2603.22978},
-  howpublished = {CoRR},
+  howpublished = {EMNLP (Findings)},
   annotation = {中文辅助译名：JFTA-Bench：评估大语言模型使用故障树跟踪和分析故障的能力},
   abstract = {In the maintenance of complex systems, fault trees are used to locate problems and provide targeted solutions. To enable fault trees stored as images to be directly processed by large language models, which can assist in tracking and analyzing malfunctions, we propose a novel textual representation of fault trees. Building on it, we construct a benchmark for multi-turn dialogue systems that emphasizes robust interaction in complex environments, evaluating a model's ability to assist in malfunction localization, which contains $3130$ entries and $40.75$ turns per entry on average. We train an end-to-end model to generate vague information to reflect user behavior and introduce long-range rollback and recovery procedures to simulate user error scenarios, enabling assessment of a model's integrated capabilities in task tracking and error recovery, and Gemini 2.5 pro archives the best performance.},
 }
@@ -845,6 +990,7 @@
   url = {https://doi.org/10.18653/V1/2026.FINDINGS-ACL.1022},
   howpublished = {ACL (Findings)},
   annotation = {中文辅助译名：LifeSim：用于个性化助理评估的长视野用户生活模拟器},
+  abstract = {The rapid advancement of large language models (LLMs) has accelerated progress toward universal AI assistants. However, existing benchmarks for personalized assistants remain misaligned with real-world user-assistant interactions, failing to capture the complexity of external contexts and users’ cognitive states. To bridge this gap, we propose LifeSim , a user simulator that models user cognition through the Belief-Desire-Intention (BDI) model within physical environments for coherent life trajectories generation, and simulates intention-driven user interactive behaviors. Based on LifeSim, we introduce LifeSim-Eval , a comprehensive benchmark for multi-scenario, long-horizon personalized assistance. LifeSim-Eval covers 8 life domains and 1,200 diverse scenarios, and adopts a multi-turn interactive method to assess models’ abilities to complete explicit and implicit intentions, recover user profiles, and produce high-quality responses. Under both single-scenario and long-horizon settings, our experiments reveal that current LLMs face significant limitations in handling implicit intention and long-term user preference modeling.},
 }
 
 @misc{xuanjing_huang_d4965fc76b0ef3d2,
@@ -877,6 +1023,7 @@
   url = {https://doi.org/10.18653/V1/2026.ACL-LONG.972},
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：LLMEval-Fair：大型语言模型稳健和公平评估的大规模纵向研究},
+  abstract = {Existing evaluation of Large Language Models (LLMs) on static benchmarks is vulnerable to data contamination and leaderboard overfitting, critical issues that obscure true model capabilities. To address this, we introduce LLMEval-Fair, a framework for dynamic evaluation of LLMs. LLMEval-Fair is built on a proprietary bank of 220k graduate-level questions, from which it dynamically samples unseen test sets for each evaluation run. Its automated pipeline ensures integrity via contamination-resistant data curation, a novel anti-cheating architecture, and a calibrated LLM-as-a-judge process achieving 90% agreement with human experts, complemented by a relative ranking system for fair comparison. An 30-month longitudinal study of nearly 60 leading models reveals a performance ceiling on knowledge memorization and exposes data contamination vulnerabilities undetectable by static benchmarks. The framework demonstrates exceptional robustness in ranking stability and consistency, providing strong empirical validation for the dynamic evaluation paradigm. LLMEval-Fair offers a robust and credible methodology for assessing the true capabilities of LLMs beyond leaderboard scores, promoting the development of more trustworthy evaluation standards.},
 }
 
 @misc{xuanjing_huang_6ee10267df76891c,
@@ -942,6 +1089,7 @@
   url = {https://doi.org/10.18653/V1/2026.FINDINGS-ACL.1488},
   howpublished = {ACL (Findings)},
   annotation = {中文辅助译名：MM-Doc-R1：通过多轮强化学习训练长文档视觉问答的智能体},
+  abstract = {Conventional Retrieval-Augmented Generation (RAG) systems often struggle with complex multi-hop queries over long documents due to their single-pass retrieval. We introduce **MM-Doc-R1**, a novel framework that employs an agentic, vision-aware workflow to address long document visual question answering through iterative information discovery and synthesis. To incentivize the information seeking capabilities of our agents, we propose **Similarity-based Policy Optimization (SPO)**, addressing baseline estimation bias in existing multi-turn reinforcement learning (RL) algorithms like GRPO. Our core insight is that in multi-turn RL, the more semantically similar two trajectories are, the more accurate their shared baseline estimation becomes. Leveraging this, SPO calculates a more precise baseline by similarity-weighted averaging of rewards across multiple trajectories, unlike GRPO which inappropriately applies the initial state’s baseline to all intermediate states. This provides a more stable and accurate learning signal for our agents, leading to superior training performance that surpasses GRPO. Our experiments on the MMLongbench-Doc benchmark show that **MM-Doc-R1** outperforms previous baselines by **10.4%**. Furthermore, **SPO** demonstrates superior performance over **GRPO**, boosting results by **5.0%** with Qwen3-8B and **6.1%** with Qwen3-4B. These results highlight the effectiveness of our integrated framework and novel training algorithm in advancing the state-of-the},
 }
 
 @misc{xuanjing_huang_b00dcc911efdd77c,
@@ -952,6 +1100,7 @@
   url = {https://doi.org/10.18653/V1/2026.FINDINGS-ACL.99},
   howpublished = {ACL (Findings)},
   annotation = {中文辅助译名：MulDimIF：用于评估和改进大型语言模型中的指令遵循的多维约束框架},
+  abstract = {Instruction following refers to the ability of large language models (LLMs) to generate outputs that satisfy all specified constraints. Existing research has primarily focused on constraint categories, offering limited evaluation dimensions and little guidance for improving instruction-following abilities. To address this gap, we introduce MulDimIF, a multi-dimensional constraint framework encompassing three constraint patterns, four constraint categories, and four difficulty levels. Based on this framework, we design a controllable instruction generation pipeline. Through constraint expansion, conflict detection, and instruction rewriting, we construct 9,106 code-verifiable samples. We evaluate 18 LLMs from six model families and find marked performance differences across constraint settings. For instance, average accuracy decreases from 80.82% at Level I to 36.76% at Level IV. Moreover, training with data generated by our framework significantly improves instruction following without compromising general performance. In-depth analysis indicates that these gains stem largely from parameter updates in attention modules, which strengthen constraint recognition and adherence. Code and data are available in https://github.com/Junjie-Ye/MulDimIF.},
 }
 
 @misc{xuanjing_huang_ad51c05998470dff,
@@ -962,6 +1111,7 @@
   url = {https://doi.org/10.18653/V1/2026.FINDINGS-ACL.1129},
   howpublished = {ACL (Findings)},
   annotation = {中文辅助译名：Muse：通过细粒度的风格控制实现可复制的长篇歌曲生成},
+  abstract = {Recent commercial systems such as Suno demonstrate strong capabilities in long-form song generation, while academic research remains largely non-reproducible due to the lack of publicly available training data, hindering fair comparison and progress. To this end, we release a fully open-source system for long-form song generation with fine-grained style conditioning, including a licensed synthetic dataset, training and evaluation pipelines, and Muse, an easy-to-deploy song generation model. The dataset consists of 116k fully licensed synthetic songs with automatically generated lyrics and style descriptions paired with audio synthesized by SunoV5. We train Muse via single-stage supervised finetuning of a Qwen-based language model extended with discrete audio tokens using MuCodec, without task-specific losses, auxiliary objectives, or additional architectural components. Our evaluations find that although Muse is trained with a modest data scale and model size, it achieves competitive performance on phoneme error rate, text--music style similarity, and audio aesthetic quality, while enabling controllable segment-level generation across different musical structures. All data, model weights, and training and evaluation pipelines will be publicly released, paving the way for continued progress in controllable long-form song generation research. The project repository is available at https://github.com/yuhui1038/Muse.},
 }
 
 @misc{xuanjing_huang_579072678a606f28,
@@ -994,6 +1144,7 @@
   url = {https://doi.org/10.18653/V1/2026.ACL-LONG.269},
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：OctoBench：基于存储库的代理编码中跟踪支架感知指令的基准测试},
+  abstract = {Modern coding scaffolds turn LLMs into capable software agents, but their ability to follow scaffold-specified instructions remains under-examined, especially when constraints are heterogeneous and persist across interactions. To fill this gap, we introduce OctoBench, which benchmarks scaffold-aware instruction following in repository-grounded agentic coding. OctoBench includes 34 environments and 217 tasks instantiated under three scaffold types, and is paired with 7,098 objective checklist items. To disentangle solving the task from following the rules, we provide an automated observation-and-scoring toolkit that captures full trajectories and performs fine-grained checks. Experiments on eight representative models reveal a systematic gap between task-solving and scaffold-aware compliance, underscoring the need for training and evaluation that explicitly targets heterogeneous instruction following. We will release the benchmark to support reproducible benchmarking and to accelerate the development of more scaffold-aware coding agents.},
 }
 
 @misc{xuanjing_huang_6b70a9c8a9dd26de,
@@ -1016,6 +1167,17 @@
   howpublished = {CoRR},
   annotation = {中文辅助译名：OpenNovelty：一个由大语言模型驱动的代理系统，用于可验证的学术新颖性评估},
   abstract = {Evaluating novelty is critical yet challenging in peer review, as reviewers must assess submissions against a vast, rapidly evolving literature. This report presents OpenNovelty, an LLM-powered agentic system for transparent, evidence-based novelty analysis. The system operates through four phases: (1) extracting the core task and contribution claims to generate retrieval queries; (2) retrieving relevant prior work based on extracted queries via semantic search engine; (3) constructing a hierarchical taxonomy of core-task-related work and performing contribution-level full-text comparisons against each contribution; and (4) synthesizing all analyses into a structured novelty report with explicit citations and evidence snippets. Unlike naive LLM-based approaches, \textscOpenNovelty grounds all assessments in retrieved real papers, ensuring verifiable judgments. We deploy our system on 500+ ICLR 2026 submissions with all reports publicly available on our website, and preliminary analysis suggests it can identify relevant prior work, including closely related papers that authors may overlook. OpenNovelty aims to empower the research community with a scalable tool that promotes fair, consistent, and evidence-backed peer review.},
+}
+
+@misc{xuanjing_huang_dc90c11fb277b1f2,
+  title = {OViP: Online Vision-Language Preference Learning with Hallucination-Targeted Negatives},
+  author = {Xuanjing Huang and Zeng Cheng and Shujun Liu and Siyuan Wang and Zhongyu Wei and Jianxiang Wang and Zejun Li},
+  year = {2026},
+  doi = {10.18653/2026.findings-emnlp.674},
+  url = {https://doi.org/10.18653/2026.findings-emnlp.674},
+  howpublished = {EMNLP (Findings)},
+  annotation = {中文辅助译名：OViP：面向幻觉目标负样本的在线视觉-语言偏好学习},
+  abstract = {Large vision-language models (LVLMs) remain prone to hallucination. While recent visual Direct Preference Optimization (DPO) methods try to fix this by contrasting positive images with heuristic or offline negatives for the same correct response. We show that such negatives are mostly "trivial": the model already assigns near-zero probability to the correct response, so the resulting gradient is uninformative or even spuriously misdirected. We propose OViP, an on-policy framework that synthesizes negative images on the fly from the model’s own hallucinated responses via a diffusion prior, producing semantically misaligned yet still high-likelihood negatives. Across five hallucination and four general benchmarks, OViP achieves better hallucination mitigation on LLaVA-1.5 series and Qwen2.5-VL-3B, while being 2 times more compute-efficient than SIMA and incurring no degradation on general capabilities.},
 }
 
 @misc{xuanjing_huang_c1dc225fc716756e,
@@ -1050,6 +1212,17 @@
   abstract = {Recent trends in test-time scaling for reasoning models (e.g., OpenAI o1, DeepSeek-R1) have led to remarkable improvements through long Chain-of-Thought (CoT). However, existing benchmarks mainly focus on immediate, single-horizon tasks, failing to adequately evaluate models' ability to understand and respond to complex, long-horizon scenarios. To address this incomplete evaluation of Large Reasoning Models (LRMs), we propose R-HORIZON, a method designed to stimulate long-horizon reasoning behaviors in LRMs through query composition. Based on R-HORIZON, we construct a long-horizon reasoning benchmark, comprising complex multi-step reasoning tasks with interdependent problems that span long reasoning horizons. Through comprehensive evaluation of LRMs using the R-HORIZON benchmark, we find that even the most advanced LRMs suffer significant performance degradation. Our analysis reveals that LRMs exhibit limited effective reasoning length and struggle to allocate thinking budget across multiple problems appropriately. Recognizing these limitations, we use R-HORIZON to construct long-horizon reasoning data for reinforcement learning with verified rewards (RLVR). Compared to training with single-horizon data, RLVR with R-HORIZON not only substantially improves performance on the multi-horizon reasoning tasks, but also promotes accuracy on standard reasoning tasks, with an increase of 7.5 on AIME2024. These results position R-HORIZON as a scalable, controllable, and low-cost paradi},
 }
 
+@misc{xuanjing_huang_aeb685c992f63c48,
+  title = {RAR^2: Reliability-Aware Rubrics as Rewards for Reinforcement Learning},
+  author = {Zhangyue Yin and Yufei Huang and Xiong Kuang and Zongwei Li and Hao Ma and Jirui Yang and Boyang Liu and Qiushi Sun and Helena Shunhua Zhao and Ming Zhang and Shihan Dou and Tao Gui and Xuanjing Huang and Jianfeng Yan and Fengzong Lian},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.39795},
+  url = {https://arxiv.org/abs/2611.39795},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：RAR^2：面向可靠性的评分标准作为强化学习的奖励},
+  abstract = {LLMs are increasingly deployed across open-ended tasks, where high-quality outputs must satisfy multiple, task-specific criteria. Rubric-based evaluation makes these criteria explicit and is used to assess complex outputs in specialized, high-stakes domains. The Rubrics as Rewards (RaR) framework extends this approach to reinforcement learning by aggregating rubric-level verdicts into structured reward signals. We characterize rubric signals along two dimensions: discrimination across policy-generated responses and stability across repeated evaluations. The two dimensions divide rubric signals into four quadrants, with stable and discriminative signals providing the most reliable guidance for policy learning. However, standard RaR implicitly assumes noise-free rubric verdicts and therefore cannot distinguish genuine differences between responses from those induced by unstable judgments. To address this limitation, we propose Reliability-Aware Rubrics as Rewards (RAR^2). RAR^2 measures stability through within-response variance and discrimination through between-response variance. A Beta-Binomial random-effects model then assesses whether each rubric's apparent discrimination is supported by stable judgments, and a reliability gate filters out rubric signals that lack such support. Experiments show that RAR^2 achieves the best performance across models of different sizes and diverse tasks. Additional analyses demonstrate that RAR^2 delivers consistent performance gains across },
+}
+
 @misc{xiaoqing_zheng_1ffedcdc6158ca3d,
   title = {RECAST: Expanding the Boundaries of LLMs' Complex Instruction Following with Multi-Constraint Data},
   author = {Qi Qian and Jingwen Xu and Xiaoqing Zheng and Xuanjing Huang and Heda Wang and Changze Lv and Jianhan Xu and Muzhao Tian and Mingchen Xie and Muling Wu and Xiaohua Wang and Zisu Huang and Wenhao Liu and Zhengkang Guo and Yao Hu and Yuanzhe Shen},
@@ -1065,9 +1238,20 @@
   year = {2026},
   doi = {10.48550/ARXIV.2603.12011},
   url = {https://doi.org/10.48550/ARXIV.2603.12011},
-  howpublished = {CoRR},
+  howpublished = {International Conference on Machine Learning},
   annotation = {中文辅助译名：RL 可以提高 LLM 智能体的泛化能力吗？实证研究},
   abstract = {Reinforcement fine-tuning (RFT) has shown promise for training LLM agents to perform multi-turn decision-making based on environment feedback. However, most existing evaluations remain largely in-domain: training and testing are conducted in the same environment or even on the same tasks. In real-world deployment, agents may operate in unseen environments with different background knowledge, observation spaces, and action interfaces. To characterize the generalization profile of RFT under such shifts, we conduct a systematic study along three axes: (1) within-environment generalization across task difficulty, (2) cross-environment transfer to unseen environments, and (3) sequential multi-environment training to quantify transfer and forgetting. Our results show that RFT generalizes well across task difficulty within an environment, but exhibits weaker transfer to unseen environments, which correlates with shifts in both semantic priors and observation/action interfaces. In contrast, sequential training yields promising downstream gains with minimal upstream forgetting, and mixture training across environments improves the overall balance. We further provide detailed analyses and deeper insights, and hope our work helps the community develop and deploy generalizable LLM agents.},
+}
+
+@misc{xuanjing_huang_b5fb8c8ccae40bcf,
+  title = {RLPgR: Reinforcement Learning from Dependency-Aware Progress Rewards},
+  author = {Shaowen Wang and Tao Gui and Junjie Ye and Tingyi Yang and Xuanjing Huang and Huaibing Xie and Zhiheng Xi and Shaofan Liu and Guoqiang Zhang and Yuming Yang and Junlin Shang and Shihan Dou and Jiazheng Zhang and Pluto Zhou and Jiayi Chen and Qi Zhang},
+  year = {2026},
+  doi = {10.18653/2026.findings-emnlp.1745},
+  url = {https://doi.org/10.18653/2026.findings-emnlp.1745},
+  howpublished = {EMNLP (Findings)},
+  annotation = {中文辅助译名：RLPgR：基于依赖感知进展奖励的强化学习},
+  abstract = {Group-relative policy optimization (GRPO) provides a stable recipe for outcome-based RL on language model reasoning, but its credit assignment is coarse: it broadcasts a single trajectory advantage to every token, regardless of how individual steps contribute to the outcome. We call this the uniform-broadcast failure mode and address it with RLPgR, a dependency-aware rescaling of the existing GRPO advantage. RLPgR parses each rollout into a Progress Dependency Graph (PDG), where each node groups a contiguous span of steps into a milestone-level unit with a locally validatable artifact, and directed edges connect a node to the artifacts it depends on. Using the PDG, RLPgR rescales the group-relative advantage by a small, bounded, sign-preserving factor at the node level. This preserves the outcome-governed rollout direction while each step’s update better reflects its dependency role, avoiding the reward-hacking drift of densely shaped process rewards. To reduce PDG construction cost, we train an open Qwen3-8B progress annotator amortizing a one-time proprietary bootstrap. Across model families and sizes on five math reasoning benchmarks, RLPgR is competitive with strong outcome-RL and process-RL baselines under matched training budget. Three controlled studies (scaling-strength sensitivity, segment-level baselines, and PDG label perturbation) support the view that the gain comes from structured credit assignment rather than incidental tuning.},
 }
 
 @misc{xuanjing_huang_752b46bfd5541923,
@@ -1076,7 +1260,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2602.12984},
   url = {https://doi.org/10.48550/ARXIV.2602.12984},
-  howpublished = {CoRR},
+  howpublished = {International Conference on Machine Learning},
   annotation = {中文辅助译名：SciAgentGym：LLM 智能体中多步骤科学工具使用的基准测试},
   abstract = {Scientific reasoning inherently demands integrating sophisticated toolkits to navigate domain-specific knowledge. Yet, current benchmarks largely overlook agents' ability to orchestrate tools for such rigorous workflows. To bridge this gap, we introduce SciAgentGym, a scalable interactive environment featuring 1,780 domain-specific tools across four natural science disciplines, supported by a robust execution infrastructure. Complementing this, we present SciAgentBench, a tiered evaluation suite designed to stress-test agentic capabilities from elementary actions to long-horizon workflows. Our evaluation identifies a critical bottleneck: state-of-the-art models still struggle with complex scientific tool-use, and their performance degrades substantially as interaction horizons extend. To address this, we propose SciForge, a data synthesis method that models the tool action space as a dependency graph to generate logic-aware training trajectories. By fine-tuning on these trajectories, our SciAgent-8B outperforms the significantly larger Qwen3-VL-235B-Instruct while exhibiting positive cross-domain transfer of scientific tool-use capabilities. These results underscore the promising potential of next-generation autonomous scientific agents.},
 }
@@ -1122,6 +1306,7 @@
   url = {https://doi.org/10.1016/J.NEUNET.2025.108482},
   howpublished = {Neural Networks},
   annotation = {中文辅助译名：SpikeBERT：通过知识蒸馏从 BERT 学习的语言 spikformer},
+  abstract = {Spiking neural networks (SNNs) offer a promising avenue to implement deep neural networks in a more energy-efficient way. However, the network architectures of existing SNNs for language tasks are still simplistic and relatively shallow, and deep architectures have not been fully explored, resulting in a significant performance gap compared to mainstream transformer-based networks such as BERT. To this end, we improve a recently-proposed spiking Transformer (i.e., Spikformer) to make it possible to process language tasks and propose a two-stage knowledge distillation method for training it, which combines pre-training by distilling knowledge from BERT with a large collection of unlabelled texts and fine-tuning with task-specific instances via knowledge distillation again from the BERT fine-tuned on the same training examples. Through extensive experimentation, we show that the models trained with our method, named SpikeBERT, outperform state-of-the-art SNNs and even achieve comparable results to BERTs on text classification tasks for both English and Chinese with much less energy consumption. Our code is available at https://github.com/Lvchangze/SpikeBERT.},
 }
 
 @misc{xuanjing_huang_2df87f5b273667c8,
@@ -1146,6 +1331,17 @@
   abstract = {Computer Use Agents (CUAs) can act through both atomic GUI actions, such as click and type, and high-level tool calls, such as API-based file operations, but this hybrid action space often leaves them uncertain about when to continue with GUI actions or switch to tools, leading to suboptimal execution paths. This difficulty stems from the scarcity of high-quality interleaved GUI-Tool trajectories, the cost and brittleness of collecting real tool trajectories, and the lack of trajectory-level supervision for GUI-Tool path selection. In this paper, we propose ToolCUA, an end-to-end agent designed to learn optimal GUI-Tool path selection through a staged training paradigm. We first introduce an Interleaved GUI-Tool Trajectory Scaling Pipeline that repurposes abundant static GUI trajectories and synthesizes a grounded tool library, enabling diverse GUI-Tool trajectories without manual engineering or real tool-trajectory collection. We then perform Tool-Bootstrapped GUI RFT, combining warmup SFT with single-turn RL to improve decisions at critical GUI-Tool switching points. Finally, we optimize ToolCUA with Online Agentic RL in a high-fidelity GUI-Tool environment, guided by a Tool-Efficient Path Reward that encourages appropriate tool use and shorter execution paths. Experiments on OSWorld-MCP show that ToolCUA achieves 46.85% accuracy, a relative improvement of approximately 66% over the baseline, establishing a new state of the art among models of comparable scale. It also impr},
 }
 
+@misc{xuanjing_huang_395339c7ba99d4a4,
+  title = {VALIGN: A Corpus-to-Behavior Framework for Predicting Multilingual LLM Value Responses},
+  author = {Ming Zhang and Changhao Jiang and Yifei Cao and Yujiong Shen and Shunhua Zhao and Yuhui Wang and Jiayi Chen and Yueyuan Huang and Zhenghao Xiang and Mingxu Chai and Maxm Pan and Tao Gui and Qi Zhang and Xuanjing Huang},
+  year = {2026},
+  doi = {10.48550/arxiv.2612.03227},
+  url = {https://arxiv.org/abs/2612.03227},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：VALIGN：用于预测多语言大型语言模型价值响应的语料到行为框架},
+  abstract = {Can the views expressed in pretraining text predict how a language model answers questions about politics, morality, and culture? For each yes/no question, VALIGN estimates the share of passages favoring Yes among those that take a position. It combines lexical match counts with stance judgments on sampled English and Chinese passages. Across six BLOOM checkpoints, the correlation between stance in ROOTS and model responses rises from 0.602 to 0.688 with model size. On 314 questions with sufficient evidence, adding corpus stance to question text raises cross-fitted $R^2$ for BLOOM-176B from 0.389 to 0.619. When the baseline also includes estimates of public opinion from three language models, the gain is $ΔR^2=0.079$. In a controlled Pythia-410M experiment, raising the share of Yes answers in repeated training examples from 10% to 90% increases the log-odds of Yes on those questions by 2.378 relative to matched controls. Finally, we compare BLOOM-176B and an in-house model using each training corpus in turn. On 276 shared questions, the mean correlation is just 0.010 higher for matched than for crossed model-corpus pairs. Our code and data are publicly available at https://github.com/KongLongGeFDU/VALIGN},
+}
+
 @misc{xiaoqing_zheng_ff897e66332066c3,
   title = {VIB-Probe: Detecting and Mitigating Hallucinations in Vision-Language Models via Variational Information Bottleneck},
   author = {Xiaoqing Zheng and Xuanjing Huang and Changze Lv and Feiran Zhang and Zhenghua Wang and Xiaohua Wang and Yixin Wu},
@@ -1154,6 +1350,7 @@
   url = {https://doi.org/10.18653/V1/2026.ACL-LONG.1078},
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：VIB-Probe：通过变分信息瓶颈检测和减轻视觉语言模型中的幻觉},
+  abstract = {Vision-Language Models (VLMs) have demonstrated remarkable progress in multimodal tasks, but remain susceptible to hallucinations, where generated text deviates from the underlying visual content. Existing hallucination detection methods primarily rely on output logits or external verification tools, often overlooking their internal mechanisms. In this work, we investigate the outputs of internal attention heads, postulating that specific heads carry the primary signals for truthful generation. However, directly probing these high-dimensional states is challenging due to the entanglement of visual-linguistic syntax and noise. To address this, we propose VIB-Probe, a novel hallucination detection and mitigation framework leveraging the Variational Information Bottleneck (VIB) theory. Our method extracts discriminative patterns across layers and heads while filtering out semantic nuisances through the information bottleneck principle. Furthermore, by leveraging the gradients of our VIB probe, we identify attention heads with strong causal influence on hallucinations and introduce an inference-time intervention strategy for hallucination mitigation. Extensive experiments across diverse benchmarks demonstrate that VIB-Probe significantly outperforms existing baselines in both settings. Our code will be made publicly available.},
 }
 
 @misc{xuanjing_huang_b659cacc32b51481,
@@ -1164,6 +1361,7 @@
   url = {https://doi.org/10.18653/V1/2026.ACL-LONG.1103},
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：VRPO：重新思考大语言模型培训后噪音监督下鲁棒强化学习的价值建模},
+  abstract = {Reinforcement Learning (RL) in real-world environments often suffers from ambiguous or incomplete reward supervision, which undermines policy stability and generalization. Such noise may cause models to ignore key information or even collapse in advantage estimation. We find that a strong value model is essential for absorbing unstable signals and producing reliable advantages, offering denser and more robust supervision than the reward model. To better optimize noisy supervision, we propose VRPO, a framework that enhances value modeling for robust RL in LLM post-training. VRPO integrates (1) auxiliary losses guided by entropy and perplexity from a frozen language model, and (2) a variational information bottleneck, enabling the value model to filter noise and capture key words. This design allows the value model to correct noise rewards and generate more reliable advantage estimates, transforming it from a passive predictor into an active noise regulator. Experiments on multi-turn dialogue, math reasoning, and science QA with both rule-based and model-based rewards show that VRPO consistently outperforms baselines such as PPO and GRPO. Our work highlight the central role of the value model in Robust RL and provide a principled and practical approach to policy optimization under noisy supervision.},
 }
 
 @misc{xuanjing_huang_f9fb3c6e1ca5c799,
@@ -1175,6 +1373,17 @@
   howpublished = {CoRR},
   annotation = {中文辅助译名：WorkRover：通过递归环境演化扩展长期协作代理训练},
   abstract = {Scaling interactive environments is important for training long-horizon agents through reinforcement learning. These environments often require further testing and refinement after initial generation, and correcting defects in a task may also require updating its work context and verifier. However, existing construction pipelines offer limited support for such iterative refinement while keeping these components aligned. We introduce WorkRover, a framework for training long-horizon cowork agents through recursive environment evolution. Its harness-driven synthesis enables construction agents to jointly build and validate semantically aligned work contexts, executable tasks, and evidence-grounded verifiers, adapting their actions to workspace state and execution feedback rather than following a fixed construction workflow. To support environment evolution, we introduce Factorial Compatibility Replay (FCR), which uses rollout feedback to evaluate combinations of component revisions through dependency-closed replay and selects the smallest validated repair among tested candidates while preserving task requirements and evaluation constraints. To provide finer-grained training signals, we propose Verifier-to-Turn Credit Assignment (VTCA), which augments trajectory-level GRPO advantages with signals from deterministic workspace-progress checks and assigns a bounded share of positive-progress credit to prerequisite turns using recorded tool-output and artifact dependencies. Using Wor},
+}
+
+@misc{xuanjing_huang_ae8d1f4aa52625d2,
+  title = {WorldPM: Scaling Human Preference Modeling via Real-World Feedback},
+  author = {Binghai Wang and Runji Lin and Keming Lu and Le Yu and Zhenru Zhang and Fei Huang and Chujie Zheng and Kai Dang and Yang Fan and An Yang and Binyuan Hui and Dayiheng Liu and Tao Gui and Qi Zhang and Xuanjing Huang and Yu–Gang Jiang and Bowen Yu and Jingren Zhou and Junyang Lin},
+  year = {2026},
+  doi = {10.52202/087202-0620},
+  url = {https://doi.org/10.52202/087202-0620},
+  howpublished = {学术期刊/预印本},
+  annotation = {中文辅助译名：WorldPM：通过现实世界反馈扩展人类偏好建模},
+  abstract = {Motivated by scaling laws in language modeling that demonstrate how test loss scales as a power law with model and dataset sizes, we find that similar laws exist in preference modeling. We propose World Preference Modeling$ (WorldPM) to emphasize this scaling potential, where World Preference embodies a unified representation of human preferences. In this paper, we collect preference data from public forums covering diverse user communities, and conduct extensive training using 15M-scale data across models ranging from 1.5B to 72B parameters. We observe distinct patterns across different evaluation metrics: (1) Adversarial metrics (ability to identify deceptive features) consistently scale up with increased training data and base model size; (2) Objective metrics (objective knowledge with well-defined answers) show emergent behavior in larger language models, highlighting WorldPM's scalability potential; (3) Subjective metrics (subjective preferences from a limited number of humans or AI) do not demonstrate scaling trends. Further experiments validate the effectiveness of WorldPM as a foundation for preference fine-tuning. Through evaluations on 7 benchmarks with 20 subtasks, we find that WorldPM broadly improves the generalization performance across human preference datasets of varying sizes (7K, 100K and 800K samples), with performance gains exceeding 5% on many key subtasks. Integrating WorldPM into our internal RLHF pipeline, we observe significant improvements on both in},
 }
 
 @misc{xuanjing_huang_799abe14753ccd53,
@@ -1196,6 +1405,7 @@
   url = {https://doi.org/10.18653/V1/2025.ACL-LONG.908},
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：测量数据多样性以进行指令调优：系统分析和可靠指标},
+  abstract = {Data diversity is crucial for the instruction tuning of large language models. Existing studies have explored various diversity-aware data selection methods to construct high-quality datasets and enhance model performance. However, the fundamental problem of precisely defining and measuring data diversity remains underexplored, limiting clear guidance for data engineering. To address this, we systematically analyze 11 existing diversity measurement methods by evaluating their correlation with model performance through extensive fine-tuning experiments. Our results indicate that a reliable diversity measure should properly account for both inter-sample differences and the information density in the sample space. Building on this, we propose NovelSum, a new diversity metric based on sample-level “novelty.” Experiments on both simulated and real-world data show that NovelSum accurately captures diversity variations and achieves a 0.97 correlation with instruction-tuned model performance, highlighting its value in guiding data engineering practices. With NovelSum as an optimization objective, we further develop a greedy, diversity-oriented data selection strategy that outperforms existing approaches, validating both the effectiveness and practical significance of our metric.},
 }
 
 @misc{xuanjing_huang_7dde66f78580e0ab,
@@ -1215,7 +1425,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2506.02929},
   url = {https://doi.org/10.48550/ARXIV.2506.02929},
-  howpublished = {CoRR},
+  howpublished = {Science China Information Sciences},
   annotation = {中文辅助译名：处理器芯片大模型},
   abstract = {Computer System Architecture serves as a crucial bridge between software applications and the underlying hardware, encompassing components like compilers, CPUs, coprocessors, and RTL designs. Its development, from early mainframes to modern domain-specific architectures, has been driven by rising computational demands and advancements in semiconductor technology. However, traditional paradigms in computer system architecture design are confronting significant challenges, including a reliance on manual expertise, fragmented optimization across software and hardware layers, and high costs associated with exploring expansive design spaces. While automated methods leveraging optimization algorithms and machine learning have improved efficiency, they remain constrained by a single-stage focus, limited data availability, and a lack of comprehensive human domain knowledge. The emergence of large language models offers transformative opportunities for the design of computer system architecture. By leveraging the capabilities of LLMs in areas such as code generation, data analysis, and performance modeling, the traditional manual design process can be transitioned to a machine-based automated design approach. To harness this potential, we present the Large Processor Chip Model (LPCM), an LLM-driven framework aimed at achieving end-to-end automated computer architecture design. The LPCM is structured into three levels: Human-Centric; Agent-Orchestrated; and Model-Governed. This paper u},
 }
@@ -1316,6 +1526,7 @@
   url = {https://doi.org/10.18653/V1/2025.EMNLP-MAIN.869},
   howpublished = {EMNLP},
   annotation = {中文辅助译名：动态治理：宪法和人工智能模型的共同进化以实现可扩展的安全},
+  abstract = {Aligning large language models (LLMs) with human preferences is a central challenge for building reliable AI systems. Most existing alignment approaches rely on static signals, such as predefined principles or offline human annotations to guide model behavior toward a fixed approximation of human preferences. However, LLMs can exhibit distributional drift during training, and static alignment mechanisms lack the capacity to adaptively correct misaligned behaviors as they emerge. To address this limitation, we develop a two-stage framework that enables dynamic and continuous alignment. In the first stage, a constitution is continually revised based on observed model behaviors, and models are trained to comply with these evolving principles. In the second stage, this learned constitution is used to guide reinforcement learning, encouraging the model to align with the updated normative signals. We refer to this framework as COCOA: Co-evolution of Constitutions and AI Models. We show that COCOA enables a 7B model to greatly improve safety—raising StrongReject score from 0.741 to 0.935 and Safe-RLHF accuracy from 77.76% to 90.64% without human annotations, reaching performance close to much larger state-of-the-art models.},
 }
 
 @misc{xuanjing_huang_beb50c93c393e42a,
@@ -1337,6 +1548,7 @@
   url = {https://doi.org/10.18653/V1/2025.FINDINGS-NAACL.365},
   howpublished = {NAACL (Findings)},
   annotation = {中文辅助译名：多智能体模拟器驱动法律密集交互的语言模型},
+  abstract = {Large Language Models (LLMs) have significantly advanced legal intelligence, but the scarcity of scenario data impedes the progress toward interactive legal scenarios. This paper introduces a Multi-agent Legal Simulation Driver (MASER) to scalably generate synthetic data by simulating interactive legal scenarios. Leveraging real-legal case sources, MASER ensures the consistency of legal attributes between participants and introduces a supervisory mechanism to align participants’ characters and behaviors as well as addressing distractions. A Multi-stage Interactive Legal Evaluation (MILE) benchmark is further constructed to evaluate LLMs’ performance in dynamic legal scenarios. Extensive experiments confirm the effectiveness of our framework.},
 }
 
 @misc{xiaoqing_zheng_270f03ee69ee2fd0,
@@ -1433,6 +1645,18 @@
   url = {https://doi.org/10.52202/085713-3443},
   howpublished = {NeurIPS},
   annotation = {中文辅助译名：了解大型语言模型中的参数和上下文知识协调},
+  abstract = {Retrieval-Augmented Generation (RAG) provides additional contextual knowledge to complement the parametric knowledge in Large Language Models (LLMs). These two knowledge interweave to enhance the accuracy and timeliness of LLM responses. However, the internal mechanisms by which LLMs utilize these knowledge remain unclear. We propose modeling the forward propagation of knowledge as an entity flow, employing this framework to trace LLMs' internal behaviors when processing mixed-source knowledge. Linear probing utilizes a trainable linear classifier to detect specific attributes in hidden layers. However, once trained, a probe cannot adapt to dynamically specified entities. To address this challenge, we construct an entity-aware probe, which introduces special tokens to mark probing targets and employs a small trainable rank-8 lora update to process these special markers. We first verify this approach through an attribution experiment, demonstrating that it can accurately detect information about ad-hoc entities from complex hidden states. Next, we trace entity flows across layers to understand how LLMs reconcile conflicting knowledge internally. Our probing results reveal that contextual and parametric knowledge are routed between tokens through distinct sets of attention heads, supporting attention competition only within knowledge types. While conflicting knowledge maintains a residual presence across layers, aligned knowledge from multiple sources gradually accumulates, wit},
+}
+
+@misc{xuanjing_huang_12bee508aab27067,
+  title = {Two Minds Better Than One: Collaborative Reward Modeling for LLM Alignment},
+  author = {Jiazheng Zhang and Wenqing Jing and Zizhuo Zhang and Zhiheng Xi and Shihan Dou and Rongxiang Weng and Jiahuan Li and Jingang Wang and Mingxu Chai and Shibo Hong and Yuming Yang and Chenhao Huang and Tao Gui and Qi Zhang and Xuanjing Huang},
+  year = {2025},
+  doi = {10.48550/arxiv.2505.10597},
+  url = {https://arxiv.org/abs/2505.10597},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：两个头脑比一个更好：用于大语言模型对齐的协作奖励建模},
+  abstract = {Reward models (RMs) are central to aligning large language models (LLMs) with human values, yet noisy preference feedback can induce reward misgeneralization through spurious correlations and overfitting. We characterize the training dynamics of preference pairs and uncover a distinctive optimization signature of noise: persistently high losses, sharp temporal fluctuations, and irregular gradient updates. Our analyses further show that excluding such pairs improves downstream alignment. In practice, however, reliable preferences are not known a priori, and self-filtering based on a model's own training signals can amplify confirmation bias. To address this challenge, we introduce Collaborative Reward Modeling (CRM), an online framework for identifying reliable preferences. CRM couples cross-model peer review with curriculum learning: two RMs evaluate each other's sample selections, while curriculum keeps their learning progress synchronized. Across extensive experiments, CRM improves RM generalization by up to 9.94 points on RewardBench under 40% preference noise. CRM further generalizes to implicit-reward alignment, offering a robust and broadly applicable approach to learning from imperfect feedback.},
 }
 
 @misc{xuanjing_huang_b6aa549d70d94031,
@@ -1493,9 +1717,11 @@
   title = {RMB: Comprehensively benchmarking reward models in LLM alignment},
   author = {Tao Gui and Enyu Zhou and Xuanjing Huang and Guodong Zheng and Yurong Mou and Binghai Wang and Limao Xiong and Zhiheng Xi and Rui Zheng and Rong Bao and Shihan Dou and Jessica Fan and Qi Zhang and Wei Shen},
   year = {2025},
-  url = {https://dblp.org/rec/conf/iclr/ZhouZWXDBSXFMZG25},
+  doi = {10.48550/arxiv.2410.09893},
+  url = {https://proceedings.iclr.cc/paper_files/paper/2025/hash/427f20d90386fd27804f1831d6a3d48f-Abstract-Conference.html},
   howpublished = {ICLR},
   annotation = {中文辅助译名：人民币：全面对标大语言模型的奖励模式},
+  abstract = {Reward models (RMs) guide the alignment of large language models (LLMs), steering them toward behaviors preferred by humans. Evaluating RMs is the key to better aligning LLMs. However, the current evaluation of RMs may not directly correspond to their alignment performance due to the limited distribution of evaluation data and evaluation methods that are not closely related to alignment objectives. To address these limitations, we propose RMB, a comprehensive RM benchmark that covers over 49 real-world scenarios and includes both pairwise and Best-of-N (BoN) evaluations to better reflect the effectiveness of RMs in guiding alignment optimization. We demonstrate a positive correlation between our benchmark and the downstream alignment task performance. Based on our benchmark, we conduct extensive analysis on the state-of-the-art RMs, revealing their generalization defects that were not discovered by previous benchmarks, and highlighting the potential of generative RMs. Furthermore, we delve into open questions in reward models, specifically examining the effectiveness of majority voting for the evaluation of reward models and analyzing the impact factors of generative RMs, including the influence of evaluation criteria and instructing methods. Our evaluation code and datasets are available at https://github.com/Zhou-Zoey/RMB-Reward-Model-Benchmark.},
 }
 
 @misc{xuanjing_huang_514b33865ae62c77,
@@ -1515,7 +1741,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2512.06726},
   url = {https://doi.org/10.48550/ARXIV.2512.06726},
-  howpublished = {CoRR},
+  howpublished = {EMNLP (Findings)},
   annotation = {中文辅助译名：熵在视觉基础中的作用：分析和优化},
   abstract = {Recent advances in fine-tuning multimodal large language models (MLLMs) using reinforcement learning have achieved remarkable progress, particularly with the introduction of various entropy control techniques. However, the role and characteristics of entropy in perception-oriented tasks like visual grounding, as well as effective strategies for controlling it, remain largely unexplored. To address this issue, we focus on the visual grounding task and analyze the role and characteristics of entropy in comparison to reasoning tasks. Building on these findings, we introduce ECVGPO (Entropy Control Visual Grounding Policy Optimization), an interpretable algorithm designed for effective entropy regulation. Through entropy control, the trade-off between exploration and exploitation is better balanced. Experiments show that ECVGPO achieves broad improvements across various benchmarks and models.},
 }
@@ -1528,6 +1754,7 @@
   url = {https://doi.org/10.18653/V1/2025.FINDINGS-EMNLP.6},
   howpublished = {EMNLP (Findings)},
   annotation = {中文辅助译名：使用两人游戏实现最佳的大语言模型联盟},
+  abstract = {Alignment of large language models (LLM) is a process that ensures the model’s responses to user prompts align with human intentions and social values. This optimization typically relies on pre-collected prompts. The collection of these prompts often either requires careful human interventions or proves to be difficult to have a good coverage over all scenarios an LLM can improve over . To address this issue, we propose an alignment method based on a two-agent game, consisting of an adversarial agent and a defensive agent. The adversarial agent’s task is to generate prompts that expose the deficiencies of the defensive agent. At the same time, the defensive agent improves its performance on the prompts generated by the adversary based on feedback from the reward model. This iterative process is repeated to enhance the model’s performance. We theoretically demonstrate that, under mild assumptions, this iterative alignment process converges to a Nash equilibrium by both agents. Learning in this competitive environment results in policies with better generalization capabilities. We demonstrate the advantage of our framework using extensive experiments.},
 }
 
 @misc{xuanjing_huang_7bfd99fbb30f8f8a,
@@ -1755,6 +1982,7 @@
   url = {https://doi.org/10.1609/AAAI.V39I24.34772},
   howpublished = {AAAI},
   annotation = {中文辅助译名：用于知识密集型任务的具有轨迹学习的协同多智能体框架},
+  abstract = {Recent advancements in Large Language Models (LLMs) have led to significant breakthroughs in various natural language processing tasks. However, generating factually consistent responses in knowledge-intensive scenarios remains a challenge due to issues such as hallucination, difficulty in acquiring long-tailed knowledge, and limited memory expansion. This paper introduces SMART, a novel multi-agent framework that leverages external knowledge to enhance the interpretability and factual consistency of LLM-generated responses. SMART comprises four specialized agents, each performing a specific sub-trajectory action to navigate complex knowledge-intensive tasks. We propose a multi-agent co-training paradigm, Long-Short Trajectory Learning, which ensures synergistic collaboration among agents while maintaining fine-grained execution by each agent. Extensive experiments on five knowledge-intensive tasks demonstrate SMART's superior performance compared to widely adopted knowledge internalization and knowledge enhancement methods. Our framework can extend beyond knowledge-intensive tasks to more complex scenarios.},
 }
 
 @misc{xuanjing_huang_52551fbf34597b17,
@@ -1880,7 +2108,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2505.13886},
   url = {https://doi.org/10.48550/ARXIV.2505.13886},
-  howpublished = {CoRR},
+  howpublished = {International Conference on Learning Representations},
   annotation = {中文辅助译名：Code2Logic：游戏代码驱动的数据合成，用于增强 VLM 的一般推理},
   abstract = {Vision-language reinforcement learning (RL) has primarily focused on narrow domains (e.g. geometry or chart reasoning). This leaves broader training scenarios and resources underexplored, limiting the exploration and learning of Vision Language Models (VLMs) through RL. We find video games inherently provide rich visual elements and mechanics that are easy to verify. To fully use the multimodal and verifiable reward in video games, we propose Game-RL, constructing diverse game tasks for RL training to boost VLMs general reasoning ability. To obtain training data, we propose Code2Logic, a novel approach that adapts game code to synthesize game reasoning task data, thus obtaining the GameQA dataset of 30 games and 158 tasks with controllable difficulty gradation. Unexpectedly, RL training solely on GameQA enables multiple VLMs to achieve performance improvements across 7 diverse vision-language benchmarks, demonstrating the value of Game-RL for enhancing VLMs' general reasoning. Furthermore, this suggests that video games may serve as valuable scenarios and resources to boost general reasoning abilities. Our code, dataset and models are available at the GitHub repository.},
 }
@@ -1893,6 +2121,7 @@
   url = {https://doi.org/10.1609/AAAI.V39I22.34576},
   howpublished = {AAAI},
   annotation = {中文辅助译名：COSEE：通过校准样本加权机制实现一致性导向的基于信号的提前退出},
+  abstract = {Early exiting is an effective paradigm for improving the inference efficiency of pre-trained language models (PLMs) by dynamically adjusting the number of executed layers for each sample. However, in most existing works, easy and hard samples are treated equally by each classifier during training, which neglects the test-time early exiting behavior, leading to inconsistency between training and testing. Although some methods have tackled this issue under a fixed speed-up ratio, the challenge of flexibly adjusting the speed-up ratio while maintaining consistency between training and testing is still under-explored. To bridge the gap, we propose a novel Consistency-Oriented Signal-based Early Exiting (COSEE) framework, which leverages a calibrated sample weighting mechanism to enable each classifier to emphasize the samples that are more likely to exit at that classifier under various acceleration scenarios. Extensive experiments on the GLUE benchmark demonstrate the effectiveness of our COSEE across multiple exiting signals and backbones, yielding a better trade-off between performance and efficiency.},
 }
 
 @misc{xuanjing_huang_5640534171a312cd,
@@ -1900,7 +2129,7 @@
   author = {Xu Zheng and Danda Pani Paudel and Xuanjing Huang and Tianwen Qian and Yu Li and Xingyu Qiu and Yuqian Fu and Yu-Gang Jiang and Jie Chen and Yanwei Fu and Luc Van Gool},
   year = {2025},
   doi = {10.48550/ARXIV.2506.05872},
-  url = {https://doi.org/10.48550/ARXIV.2506.05872},
+  url = {https://doi.org/10.52202/085713-4935},
   howpublished = {NeurIPS},
   annotation = {中文辅助译名：Domain-RAG：用于跨域少样本目标检测的检索引导合成图像生成},
   abstract = {Cross-Domain Few-Shot Object Detection (CD-FSOD) aims to detect novel objects with only a handful of labeled samples from previously unseen domains. While data augmentation and generative methods have shown promise in few-shot learning, their effectiveness for CD-FSOD remains unclear due to the need for both visual realism and domain alignment. Existing strategies, such as copy-paste augmentation and text-to-image generation, often fail to preserve the correct object category or produce backgrounds coherent with the target domain, making them non-trivial to apply directly to CD-FSOD. To address these challenges, we propose Domain-RAG, a training-free, retrieval-guided compositional image generation framework tailored for CD-FSOD. Domain-RAG consists of three stages: domain-aware background retrieval, domain-guided background generation, and foreground-background composition. Specifically, the input image is first decomposed into foreground and background regions. We then retrieve semantically and stylistically similar images to guide a generative model in synthesizing a new background, conditioned on both the original and retrieved contexts. Finally, the preserved foreground is composed with the newly generated domain-aligned background to form the generated image. Without requiring any additional supervision or training, Domain-RAG produces high-quality, domain-consistent samples across diverse tasks, including CD-FSOD, remote sensing FSOD, and camouflaged FSOD. Extensive ex},
@@ -1914,6 +2143,7 @@
   url = {https://doi.org/10.18653/V1/2025.FINDINGS-EMNLP.284},
   howpublished = {EMNLP (Findings)},
   annotation = {中文辅助译名：EcoLANG：用于社交模拟的高效代理通信语言归纳},
+  abstract = {Large language models (LLMs) have demonstrated an impressive ability to role-play humans and replicate complex social dynamics. However, large-scale LLM-driven simulations still face significant challenges in high time and computational costs. We observe that there exists redundancy in current agent communication: when expressing the same intention, agents tend to use lengthy and repetitive language, whereas humans naturally prefer concise expressions. To this end, we propose EcoLANG: Efficient and Effective Agent Communication Language Induction for Social Simulation. Inspired by how human language evolves through interactions, we induce a more compact language by identifying and preserving core communicative concepts at the vocabulary level and evolving efficient expression patterns at the sentence level through natural selection. We apply the induced language in various social simulations. Experimental results demonstrate that EcoLANG reduces token consumption by over 20%, enhancing efficiency without sacrificing simulation accuracy.},
 }
 
 @misc{xuanjing_huang_9919a62f5a30b4da,

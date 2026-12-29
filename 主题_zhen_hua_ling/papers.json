@@ -88,7 +88,7 @@
     "abstract_en": "Ambient clinical scribes increasingly combine Automatic Speech Recognition with Large Language Models to automate documentation.However, traditional metrics like Word Error Rate mask systemic safety degradation.We present a paired acoustic stress test to isolate the causal impact of noise on clinical reasoning.For the same dialogues, we inject diverse noise types while keeping the downstream model configuration frozen.Crucially, we uncover a dangerous disconnect between signal fidelity and clinical safety.Stationary ambient noise increased the Word Error Rate by a negligible 0.71 percentage points yet nearly doubled the rate of unsafe outputs.Our analysis reveals that minor acoustic perturbations can invert clinical meaning without substantially inflating error rates.Furthermore, we demonstrate a lightweight mitigation strategy that mitigates safety degradation under noisy conditions without requiring model fine tuning.",
     "abstract_zh": "环境临床抄写员越来越多地将自动语音识别与大型语言模型结合起来以实现文档自动化。然而，字错误率等传统指标掩盖了系统安全性下降。我们提出了配对声学压力测试，以隔离噪声对临床推理的因果影响。对于相同的对话，我们注入不同的噪声类型，同时保持下游模型配置冻结。至关重要的是，我们发现信号保真度和临床安全之间存在危险的脱节。静态环境噪声使字错误率增加的幅度可以忽略不计。 0.71 个百分点，但不安全输出率几乎翻倍。我们的分析表明，轻微的声学扰动可以在没有实质性影响的情况下颠倒临床意义。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [
       "医学影像与脑疾病诊断"
     ],
@@ -157,7 +157,7 @@
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 4,
+    "cited_by_count": 5,
     "topics": [
       "医学影像与脑疾病诊断"
     ],
@@ -281,7 +281,7 @@
     "abstract_en": "This paper proposes a GRPO-based approach to enhance the performance of large language model (LLM)-based text-to-speech (TTS) models by deriving rewards from an off-the-shelf automatic speech recognition (ASR) model. Compared to previous reinforcement learning methods for LLM-based TTS, our method requires no dedicated model for reward computation or training. Moreover, we design a composite reward function that combines character error rate (CER) with negative log-likelihood (NLL) obtained from the ASR model, providing more informative and accurate reward signals. We apply GRPO fine-tuning to pre-trained LLM-based TTS models and evaluate their zero-shot TTS performance. Experimental results show that the proposed method substantially improves both the intelligibility and naturalness of synthesized speech. Ablation studies and further analyses confirm the effectiveness of integrating the two reward components.",
     "abstract_zh": "本文提出了一种基于 GRPO 的方法，通过从现成的自动语音识别 (ASR) 模型中获得奖励来增强基于大语言模型 (LLM) 的文本转语音 (TTS) 模型的性能。与之前基于 LLM 的 TTS 的强化学习方法相比，我们的方法不需要专门的模型来进行奖励计算或训练。此外，我们设计了一个复合奖励函数，将字符错误率（CER）与从 ASR 模型获得的负对数似然（NLL）相结合，提供更多信息和准确的奖励信号。我们将 GRPO 微调应用于基于 LLM 的预训练 TTS 模型，并评估其零样本 TTS 性能。实验结果表明，所提出的方法大大提高了...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 18,
+    "cited_by_count": 20,
     "topics": [
       "多模态与大语言模型",
       "强化学习与决策优化"
@@ -350,7 +350,7 @@
     "abstract_en": "The Jacobian lens (J-lens) has been proposed as a way to read verbalizable representations from language models. However, its principle and meaning lack a detailed and theoretical discussion. We provide a mathematical view of this interpretation and of its assumed causal structure. Besides treating the J-lens as a heuristic probe, we further regard it as a first-order causal transfer operator from intermediate activations to expected future readouts. We study the Jacobian matrix as the optimal local linear approximation of the downstream mapping, analyze its global approximation behavior and bias, and identify its mathematical meaning as an expectation over anticipated future readouts. Further analysis of the Jacobian energy distribution reveals that its causal geometry is highly sparse. The energy decays with depth, concentrates in an extremely small proportion, and decomposes into diagonal pathways and specific critical positions. This decomposition further resolves the expectation of the J-lens over future outputs into short-horizon and sparse concept predictions, providing a more intuitive attribution and explanation for the ability of the J-lens to visualize concepts during the thinking process. Based on the theory, we propose a simple but effective improvement strategy and decoupling method for the J-lens, which significantly enhances the ability of the J-lens to read out correct intermediate concepts.",
     "abstract_zh": "雅克比透镜（J-lens）被提议作为从语言模型中读取可言语表示的一种方法。但对其原理和意义缺乏详细的理论探讨。我们提供了这种解释及其假设的因果结构的数学观点。除了将 J 透镜视为启发式探针外，我们还进一步将其视为从中间激活到预期未来读数的一阶因果转移算子。我们研究雅可比矩阵作为下游映射的最佳局部线性近似，分析其全局近似行为和偏差，并将其数学含义确定为对预期未来读数的期望。进一步分析雅可比能量分布研究...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 3,
+    "cited_by_count": 6,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（70/5210）",
     "status": "预印本（arXiv/CoRR）",
@@ -1107,7 +1107,7 @@
     "abstract_en": "Existing speech tokenizers typically assign a fixed number of tokens per second, regardless of the varying information density or temporal fluctuations in the speech signal. This uniform token allocation mismatches the intrinsic structure of speech, where information is distributed unevenly over time. To address this, we propose VARSTok, a VAriable-frame-Rate Speech Tokenizer that adapts token allocation based on local feature similarity. VARSTok introduces two key innovations: (1) a temporal-aware density peak clustering algorithm that adaptively segments speech into variable-length units, and (2) a novel implicit duration coding scheme that embeds both content and temporal span into a single token index, eliminating the need for auxiliary duration predictors. Extensive experiments show that VARSTok significantly outperforms strong fixed-rate baselines. Notably, it achieves superior reconstruction naturalness while using up to 23% fewer tokens than a 40 Hz fixed-frame-rate baseline. VARSTok further yields lower word error rates and improved naturalness in zero-shot text-to-speech synthesis. To the best of our knowledge, this is the first work to demonstrate that a fully dynamic, variable-frame-rate acoustic speech tokenizer can be seamlessly integrated into downstream speech language models.",
     "abstract_zh": "现有的语音标记器通常每秒分配固定数量的标记，而不管语音信号中信息密度的变化或时间波动如何。这种统一的令牌分配与语音的内在结构不匹配，其中信息随着时间的推移分布不均匀。为了解决这个问题，我们提出了 VARSTok，一种可变帧速率语音标记器，它根据局部特征相似性来调整标记分配。 VARSTok 引入了两项关键创新：(1) 一种时间感知密度峰值聚类算法，可自适应地将语音分割为可变长度单元；(2) 一种新颖的隐式持续时间编码方案，可将内容和时间跨度嵌入到单个标记索引中，从而无需辅助...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 9,
+    "cited_by_count": 18,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（70/5210）",
     "status": "已索引出版/会议记录",
@@ -1166,7 +1166,7 @@
     "abstract_en": "Non-professional music recordings shared online often suffer from background noise and reverberation, degrading perceived quality and limiting reuse. This paper proposes DSME, a music enhancement model based on dual time-frequency spectral representations. Within a generative adversarial framework, DSME uses short-time Fourier transform (STFT) spectra for generation and constant-Q transform (CQT) spectra for discrimination. Leveraging STFT's fixed window, invertibility, and predictability, the generator estimates clean amplitude-phase spectra from degraded inputs and reconstructs waveforms via inverse STFT. Exploiting CQT's log-frequency, variable-window structure aligned with musical octaves, we design an octave-segmented CQT discriminator. We also introduce a chroma-spectrum loss to emphasize pitch and harmonic consistency. Experiments show DSME outperforms baselines in objective and subjective tests, validating the effectiveness of the dual-spectrum approach.",
     "abstract_zh": "在线共享的非专业音乐录音通常会受到背景噪音和混响的影响，从而降低感知质量并限制重复使用。本文提出了DSME，一种基于双时频谱表示的音乐增强模型。在生成对抗框架内，DSME 使用短时傅里叶变换 (STFT) 谱进行生成，并使用恒定 Q 变换 (CQT) 谱进行区分。利用 STFT 的固定窗口、可逆性和可预测性，发生器可以从退化的输入中估计干净的幅度-相位谱，并通过逆 STFT 重建波形。利用 CQT 的对数频率、与音乐八度音阶对齐的可变窗口结构，我们设计了一个八度音程分段的 CQT 鉴别器......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（70/5210）",
     "status": "预印本（arXiv/CoRR）",
@@ -1539,11 +1539,11 @@
     "doi": "10.1145/3803803",
     "dblp_key": "journals/tist/XuPWGL26",
     "paper_url": "https://doi.org/10.1145/3803803",
-    "pdf_url": "",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3803803",
     "source_url": "https://dblp.org/rec/journals/tist/XuPWGL26",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Large language models (LLMs) often suffer from outdated or incorrect knowledge, prompting ongoing research into efficient model editing. Existing methods, however, mainly target individual knowledge facts. When multiple facts need to be edited in a coherent sequence, they frequently lead to deviations or even breakdowns in model’s general abilities. This problem intensifies in batch-sequential editing, where multiple facts are updated simultaneously, compared to single-sequential editing. In this work, by analyzing the parameter matrix, we identify that the degradation stems from unintended modifications that should ideally remain unaffected. These changes accumulate with the number and batch size of edits, ultimately harming editing performance and general abilities. To address this, we propose Batch-Aware Editing Anchor Compression (B-EAC), a framework tailored for sequential model editing. B-EAC dynamically selects essential anchors for each edit while compressing the influence on nearby parameters. It adopts a layer-wise anchor selection strategy to prevent anchor conflicts during concurrent edits and introduces a rolling anchor refresh mechanism to enhance adaptability across batches. Experiments conducted on three LLMs across four tasks demonstrate that B-EAC effectively suppresses deviation during model editing, achieving a 36.54% performance improvement compared to the case without it. Our work offers a practical and theoretically grounded framework for updating LLMs efficiently, paving the way for continual knowledge refinement in real-world applications.",
+    "abstract_zh": "大型语言模型（LLMs）经常存在过时或不正确的知识，这促使人们对高效的模型编辑进行持续研究。然而，现有方法主要针对单个知识事实。当需要以连贯顺序编辑多个事实时，它们往往会导致模型出现偏差，甚至模型的整体能力下降。在批量顺序编辑中，即同时更新多个事实时，这一问题比单顺序编辑更加严重。在本工作中，通过分析参数矩阵，我们发现这种性能下降源于本应保持不变的意外修改。这些变化会随着编辑次数和批量大小的增加而累积，最终损害编辑性能...",
+    "abstract_source": "openalex_verified",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（70/5210）",
@@ -1798,7 +1798,7 @@
     "abstract_en": "Knowledge editing aims to efficiently modify the internal knowledge of large language models (LLMs) without compromising their other capabilities. The prevailing editing paradigm, which appends an update matrix to the original parameter matrix, has been shown by some studies to damage key numerical stability indicators (such as condition number and norm), thereby reducing editing performance and general abilities, especially in sequential editing scenario. Although subsequent methods have made some improvements, they remain within the additive framework and have not fundamentally addressed this limitation. To solve this problem, we analyze it from both statistical and mathematical perspectives and conclude that multiplying the original matrix by an orthogonal matrix does not change the numerical stability of the matrix. Inspired by this, different from the previous additive editing paradigm, a multiplicative editing paradigm termed Multiplicative Orthogonal Sequential Editing (MOSE) is proposed. Specifically, we first derive the matrix update in the multiplicative form, the new knowledge is then incorporated into an orthogonal matrix, which is multiplied by the original parameter matrix. In this way, the numerical stability of the edited matrix is unchanged, thereby maintaining editing performance and general abilities. We compared MOSE with several current knowledge editing methods, systematically evaluating their impact on both editing performance and the general abilities across three different LLMs. Experimental results show that MOSE effectively limits deviations in the edited parameter matrix and maintains its numerical stability. Compared to current methods, MOSE achieves a 12.08% improvement in sequential editing performance, while retaining 95.73% of general abilities across downstream tasks.",
     "abstract_zh": "知识编辑旨在有效地修改大型语言模型（LLM）的内部知识，而不损害其其他功能。一些研究表明，流行的编辑范式在原始参数矩阵上附加更新矩阵，会损害关键的数值稳定性指标（例如条件数和范数），从而降低编辑性能和一般能力，特别是在顺序编辑场景中。尽管后续方法做出了一些改进，但它们仍然停留在加性框架内，并没有从根本上解决这一限制。为了解决这个问题，我们从统计和数学的角度进行分析，得出的结论是，乘以原始矩阵...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（70/5210）",
     "status": "已索引出版/会议记录",
@@ -1837,6 +1837,68 @@
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "affect_dataset_eval",
     "primary_category": "情感理解数据集、评测基准与综述"
+  },
+  {
+    "title": "Linguistic fingerprinting: current status, development, and future directions",
+    "title_en": "Linguistic fingerprinting: current status, development, and future directions",
+    "title_zh": "语言指纹识别：现状、发展与未来方向",
+    "year": 2026,
+    "venue": "Language Sciences",
+    "authors": [
+      "Noé Xiu",
+      "Yuan Wang",
+      "Wenmei Li",
+      "Rudolph Sock",
+      "Béatrice Vaxelaire",
+      "Zhen-Hua Ling"
+    ],
+    "doi": "10.1016/j.langsci.2025.101789",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1016/j.langsci.2025.101789",
+    "pdf_url": "",
+    "source_url": "https://openalex.org/W7118064031",
+    "abstract_en": "",
+    "abstract_zh": "",
+    "abstract_source": "",
+    "cited_by_count": 2,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5059767940，2026-12-29更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "zhen_hua_ling_3b6411b92c3434a7",
+    "global_record_id": "3b6411b92c3434a7",
+    "scholar_id": "zhen_hua_ling",
+    "scholar_name": "凌震华",
+    "scholar_ids": [
+      "zhen_hua_ling"
+    ],
+    "scholar_names": [
+      "凌震华"
+    ],
+    "source_record_ids": [
+      "zhen_hua_ling_3b6411b92c3434a7"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "zhen_hua_ling": {
+        "category_id": "general_vision_ai",
+        "label": "视觉感知、语音信号与通用人工智能",
+        "scholar_name": "凌震华",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "凌震华：视觉感知、语音信号与通用人工智能"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "general_vision_ai",
+    "primary_category": "视觉感知、语音信号与通用人工智能"
   },
   {
     "title": "Is Semantics Enough for Speech Mean Opinion Score Prediction?",
@@ -1918,11 +1980,11 @@
     "doi": "10.21437/INTERSPEECH.2026-2346",
     "dblp_key": "conf/interspeech/LiuJCLZGL26",
     "paper_url": "https://doi.org/10.21437/INTERSPEECH.2026-2346",
-    "pdf_url": "",
+    "pdf_url": "https://www.isca-archive.org/interspeech_2026/liu26q_interspeech.pdf",
     "source_url": "https://dblp.org/rec/conf/interspeech/LiuJCLZGL26",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Voice anonymization aims to protect privacy by suppressing speaker identity while preserving linguistic content and prosody. However, residual speaker attributes in non-identity representations may still increase linkability and weaken privacy protection. To this end, this paper proposes a fine-tuning strategy with a pinhole loss for well-trained voice anonymization frameworks to further reduce residual speaker attributes. Inspired by the pinhole effect, the pinhole loss measures the linkability of anonymized utterances from the same source speaker. By minimizing this loss, linkability is reduced, thereby improving privacy protection. Experiments on multiple anonymization frameworks, pseudo-speaker generation methods, and datasets show improved privacy protection while maintaining utility. Audio samples can be found in https://anonymous.4open.science/r/Pinhole-loss-fine-tunning-4628.",
+    "abstract_zh": "语音匿名化旨在通过抑制说话人身份来保护隐私，同时保留语言内容和韵律。然而，在非身份表示中残留的说话人属性仍可能增加可关联性并削弱隐私保护。为此，本文提出了一种带孔径损失的微调策略，用于在训练良好的语音匿名化框架中进一步减少残留的说话人属性。受针孔效应启发，孔径损失用于衡量来自同一源说话人的匿名化语句的可关联性。通过最小化该损失，可降低可关联性，从而提高隐私保护。在多个匿名化框架、伪说话人生成方法和数据集上的实验证明了其效果。",
+    "abstract_source": "openalex_verified",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（70/5210）",
@@ -1960,6 +2022,64 @@
     ],
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
+    "category_id": "general_vision_ai",
+    "primary_category": "视觉感知、语音信号与通用人工智能"
+  },
+  {
+    "title": "Three Lenses on Linguistic Knowledge in Pretrained Transformers: A Phenomenon-Centered Review",
+    "title_en": "Three Lenses on Linguistic Knowledge in Pretrained Transformers: A Phenomenon-Centered Review",
+    "title_zh": "预训练变换器中语言知识的三种视角：以现象为中心的综述",
+    "year": 2026,
+    "venue": "Research Square",
+    "authors": [
+      "Yizhe Wang",
+      "Zhen-Hua Ling"
+    ],
+    "doi": "10.21203/rs.3.rs-10776566/v1",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.21203/rs.3.rs-10776566/v1",
+    "pdf_url": "https://www.researchsquare.com/article/rs-10776566/latest.pdf",
+    "source_url": "https://openalex.org/W7213319316",
+    "abstract_en": "Pretrained Transformer language models display substantial linguistic abilities, but evidence about their linguistic knowledge remains divided across representational, behavioral, and mechanistic traditions. This review compares these evidential lenses across three focal cases in English pretrained Transformers: subject--verb agreement, negation, and compositional generalization. It synthesizes a corpus of studies coded for target variable, model regime, and behavioral contrast. Three distinct configurations emerge. Agreement provides the clearest convergence. In selected matched paradigms, grammatical number can be decoded, manipulated, and linked to verb-form behavior. Negation shows a detection--application mismatch. Marker and scope information are recoverable from internal states, but model predictions do not reliably reflect the meaning of the negated proposition. Compositional generalization shows fragmentation. Positive evidence appears at each evidential level, but the studies target different forms of composition and do not support a single integrated account. We interpret these configurations through two properties: whether a relevant structure can be isolated in internal states and whether manipulating it changes matched behavior. This accessibility-and-use diagnostic identifies what current evidence establishes, where its limits lie, and which matched cross-level tests are needed next.",
+    "abstract_zh": "预训练的Transformer语言模型展示了显著的语言能力，但关于它们语言知识的证据在表征、行为和机制传统中仍存在分歧。本综述比较了这三种证据视角在英语预训练Transformer中的三个重点案例：主谓一致、否定和组合泛化。它综合了一系列研究，这些研究按目标变量、模型范式和行为对比进行了编码。三种不同的配置随之浮现。对一致性的研究显示了最明显的趋同。在选定的匹配范式中，语法数可以被解码、操控，并与动词形式行为相关联。否定显示出检测与应用的不匹配。标记和范围信息缺乏清晰的对应关系…",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5059767940，2026-12-29更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "zhen_hua_ling_537ec60aa72ca574",
+    "global_record_id": "537ec60aa72ca574",
+    "scholar_id": "zhen_hua_ling",
+    "scholar_name": "凌震华",
+    "scholar_ids": [
+      "zhen_hua_ling"
+    ],
+    "scholar_names": [
+      "凌震华"
+    ],
+    "source_record_ids": [
+      "zhen_hua_ling_537ec60aa72ca574"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "zhen_hua_ling": {
+        "category_id": "general_vision_ai",
+        "label": "视觉感知、语音信号与通用人工智能",
+        "scholar_name": "凌震华",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "凌震华：视觉感知、语音信号与通用人工智能"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_vision_ai",
     "primary_category": "视觉感知、语音信号与通用人工智能"
   },
@@ -2505,7 +2625,7 @@
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 0,
+    "cited_by_count": 2,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -2759,13 +2879,16 @@
     "doi": "10.24963/IJCAI.2026/654",
     "dblp_key": "conf/ijcai/LiuXZLL26",
     "paper_url": "https://doi.org/10.24963/IJCAI.2026/654",
-    "pdf_url": "",
+    "pdf_url": "https://www.ijcai.org/proceedings/2026/0654.pdf",
     "source_url": "https://dblp.org/rec/conf/ijcai/LiuXZLL26",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "cited_by_count": 0,
-    "topics": [],
+    "abstract_en": "Movie dubbing is the task of synthesizing speech from scripts conditioned on video scenes, requiring accurate lip sync, faithful timbre transfer, and proper modeling of character identity and emotion. However, existing methods face two major limitations: (1) high-quality multimodal dubbing datasets are limited in scale, suffer from high word error rates, contain sparse annotations, rely on costly manual labeling, and are restricted to monologue scenes, all of which hinder effective model training; (2) existing dubbing models rely solely on the lip region to learn audio-visual alignment, which limits their applicability to complex live-action cinematic scenes, and exhibit suboptimal performance in lip sync, speech quality, and emotional expressiveness. To address these issues, we propose FunCineForge, which comprises an end-to-end production pipeline for large-scale dubbing datasets and an MLLM-based dubbing model designed for diverse cinematic scenes. The pipeline enables the construction of the first television dubbing dataset, CineDub, which serves as a high-quality foundation for training and evaluation. Building on this, our dubbing model effectively captures multimodal cues and supports complex dubbing scenarios, including monologue, narration, dialogue, and multi-speaker settings. Experiments demonstrate that our approach consistently outperforms state-of-the-art methods in audio quality, word error rate, lip sync, temporal alignment, timbre transfer, and instruction following. Code and demos are available at https://funcineforge.github.io/.",
+    "abstract_zh": "电影配音是根据视频场景从脚本中合成语音的任务，要求精确的口型同步、真实的音色迁移，以及对角色身份和情感的适当建模。然而，现有方法面临两个主要限制：（1）高质量的多模态配音数据集规模有限，字错误率高，标注稀疏，依赖成本高昂的人工标注，并且仅限于独白场景，这些都阻碍了模型的有效训练；（2）现有配音模型仅依赖口唇区域来学习视听对齐，这限制了它们在复杂真人电影场景中的适用性，并且在口型同步、语音质量和情感表达方面表现不佳。",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 6,
+    "topics": [
+      "情感大模型",
+      "多模态与大语言模型"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（70/5210）",
     "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
@@ -2873,6 +2996,70 @@
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "affect_dataset_eval",
     "primary_category": "情感理解数据集、评测基准与综述"
+  },
+  {
+    "title": "IDMap: A Pseudo-Speaker Generator Framework Based on Speaker Identity Index to Vector Mapping",
+    "title_en": "IDMap: A Pseudo-Speaker Generator Framework Based on Speaker Identity Index to Vector Mapping",
+    "title_zh": "IDMap：基于说话人身份索引到向量映射的伪说话人生成框架",
+    "year": 2026,
+    "venue": "IEEE Transactions on Audio Speech and Language Processing",
+    "authors": [
+      "Zeyan Liu",
+      "Liping Chen",
+      "Kong Aik Lee",
+      "Zhen-Hua Ling"
+    ],
+    "doi": "10.1109/taslpro.2026.3685906",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1109/taslpro.2026.3685906",
+    "pdf_url": "https://arxiv.org/pdf/2511.06246",
+    "source_url": "https://openalex.org/W4416157499",
+    "abstract_en": "Facilitated by the speech generation framework that disentangles speech into content, speaker, and prosody, voice anonymization is accomplished by substituting the original speaker embedding vector with that of a pseudo-speaker. In this framework, the pseudo-speaker generation forms a fundamental challenge. Current pseudo-speaker generation methods demonstrate limitations in the uniqueness of pseudo-speakers, consequently restricting their effectiveness in voice privacy protection. Besides, existing model-based methods suffer from heavy computation costs. Especially, in the large-scale scenario where a huge number of pseudo-speakers are generated, the limitations of uniqueness and computational inefficiency become more significant. To this end, this paper proposes a framework for pseudo-speaker generation, termed IDMap. It establishes a mapping from speaker identity index to speaker vector in the feedforward architecture. Specifically, the speaker identity index is sampled into a statistically distributed vectors first. Subsequently, a mapping from the sampled vector to speaker embedding vectors is established using a feedforward neural network architecture. The framework is specified into two models: IDMap-MLP and IDMap-Diff. Experiments were conducted on both small- and large-scale evaluation datasets. Small-scale evaluations on the LibriSpeech dataset validated the effectiveness of the proposed IDMap framework in enhancing the uniqueness of pseudo-speakers, thereby improving voice privacy protection, while at a reduced computational cost. Large-scale evaluations on the MLS and Common Voice datasets further justified the superiority of the IDMap framework regarding the stability of the voice privacy protection capability as the number of pseudo-speakers increased. Audio samples and open-source code can be found in https://github.com/VoicePrivacy/IDMap.",
+    "abstract_zh": "在将语音解耦为内容、说话人和韵律的语音生成框架的推动下，通过用伪说话人的嵌入向量替换原始说话人的嵌入向量，实现了语音匿名化。在该框架中，伪说话人的生成构成了一个基本挑战。当前的伪说话人生成方法在伪说话人的独特性方面存在局限性，因此限制了其在语音隐私保护中的有效性。此外，现有的基于模型的方法计算成本较高。尤其是在需要生成大量伪说话人的大规模场景中，独特性和计算效率的局限性变得更加显著。为了解决这一...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 3,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5059767940，2026-12-29更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "zhen_hua_ling_55b7ce3894aaeec4",
+    "global_record_id": "55b7ce3894aaeec4",
+    "scholar_id": "zhen_hua_ling",
+    "scholar_name": "凌震华",
+    "scholar_ids": [
+      "zhen_hua_ling"
+    ],
+    "scholar_names": [
+      "凌震华"
+    ],
+    "source_record_ids": [
+      "zhen_hua_ling_55b7ce3894aaeec4"
+    ],
+    "resource_ids": [
+      "res_gh_af4175e4dd9f"
+    ],
+    "code_urls": [
+      "https://github.com/VoicePrivacy/IDMap"
+    ],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "zhen_hua_ling": {
+        "category_id": "multimodal_emotion",
+        "label": "多模态情感理解、面部表情与语音情绪",
+        "scholar_name": "凌震华",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "凌震华：多模态情感理解、面部表情与语音情绪"
+    ],
+    "resource_status": "已关联公开资源入口",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "multimodal_emotion",
+    "primary_category": "多模态情感理解、面部表情与语音情绪"
   },
   {
     "title": "LatentFlowSR: High-Fidelity Audio Super-Resolution via Noise-Robust Latent Flow Matching",
@@ -3143,7 +3330,7 @@
     "abstract_en": "As modern text-to-speech systems become increasingly intelligible and natural, evaluation is shifting from detecting gross synthesis failures to identifying subtle departures from lifelike human delivery. Because large-scale listening tests are costly and slow, speech reward models can serve as scalable automatic judges for comparing generated utterances, curating data, and supporting iterative TTS development. Existing speech reward models can predict scores or pairwise preferences and may generate natural-language rationales, but their supervision is typically defined at the utterance or pair level. The connection between local acoustic phenomena and the final preference therefore remains implicit. We introduce REAL, a framework for Reward modeling through Evidence-linked Analysis of Lifelikeness in generated speech. Its central idea is to supervise not only the final pairwise preference but also a structured account of its supporting observations, linking local audio spans to perceptual phenomena, affected dimensions, and the overall judgment. Specifically, REAL-Jury constructs these evidence-linked reports through timestamp alignment, multi-model analysis, and dispute-oriented deliberation. REAL-Judge learns to generate them from paired audio inputs. REAL-Eval assesses preference prediction in two tiers, from salient perceptual differences to subtle distinctions among strong TTS systems. Instantiated with MiMo-Audio, REAL-Judge improves pairwise preference accuracy over its backbone by 16.01 and 11.41 percentage points on the two tiers, respectively, and outperforms the open-source speech reward models SpeechJudge and UniSRM on both tiers.",
     "abstract_zh": "随着现代文本转语音系统变得越来越容易理解和自然，评估正在从检测总体合成失败转向识别与逼真的人类交付的细微偏差。由于大规模听力测试成本高昂且速度缓慢，因此语音奖励模型可以作为可扩展的自动判断器，用于比较生成的话语、整理数据和支持迭代 TTS 开发。现有的语音奖励模型可以预测分数或成对偏好，并可能生成自然语言原理，但它们的监督通常是在话语或配对级别定义的。因此，局部声学现象和最终偏好之间的联系仍然是隐含的。我们介绍 REAL，一个 Rewar 框架......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5059767940）",
     "status": "预印本",
@@ -3391,7 +3578,7 @@
     "abstract_en": "Large language models (LLMs) struggle with inaccurate and outdated information, driving the emergence of knowledge editing as a lightweight alternative. Despite their effectiveness in modifying structured knowledge, existing editing methods often fail to generalize to unstructured cases, particularly those involving inherently hard-to-edit knowledge, where the original facts tend to be more resistant to change. To address this, we propose a metric, TangleScore, that quantifies the intrinsic difficulty of editing a given knowledge instance. This difficulty, in turn, strongly correlates with the model’s ability to generalize the edit to paraphrased and related prompts. Building on this insight, we introduce a TangleScore-driven method termed Purge-Imprint Patch Editing (PIPE), an editing framework that adaptively modulates the purge and imprint of knowledge based on TangleScore of the target knowledge to be edited, thus adjusting the editing strength to match the instance's difficulty, thereby enabling more precise and effective model updates. Experiments applying PIPE to four LLMs of varying sizes on two unstructured knowledge editing datasets show that PIPE significantly outperforms previous editing methods by 6.49% in terms of generalization performance. Extensive evaluation show that PIPE also exhibits effectiveness in structured knowledge editing and strong robustness under batch and sequential editing.",
     "abstract_zh": "大型语言模型（LLM）在处理不准确和过时的信息时面临困难，这推动了知识编辑作为一种轻量级替代方案的出现。尽管它们在修改结构化知识方面有效，但现有的编辑方法通常难以推广到非结构化案例，尤其是那些涉及本质上难以编辑的知识的情况，其中原始事实往往更难以改变。为了解决这一问题，我们提出了一个度量指标——TangleScore，用于量化编辑给定知识实例的内在难度。反过来，这种难度与模型将编辑推广到改写和相关提示的能力强相关。基于这一洞察，我们引入了一种以TangleScore为驱动的方法，称为...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（70/5210）",
     "status": "已索引出版/会议记录",
@@ -3443,7 +3630,7 @@
       "Zhen-Hua Ling"
     ],
     "doi": "10.1109/lsp.2026.3754950",
-    "dblp_key": "",
+    "dblp_key": "journals/spl/DuAL26",
     "paper_url": "https://doi.org/10.1109/lsp.2026.3754950",
     "pdf_url": "https://arxiv.org/pdf/2611.25569",
     "source_url": "https://openalex.org/W7235750171",
@@ -3720,7 +3907,7 @@
     "abstract_en": "Phase information has a significant impact on speech perceptual quality and intelligibility. However, existing speech enhancement methods encounter limitations in explicit phase estimation due to the non-structural nature and wrapping characteristics of the phase, leading to a bottleneck in enhanced speech quality. To overcome the above issue, in this paper, we proposed MP-SENet, a novel Speech Enhancement Network that explicitly enhances Magnitude and Phase spectra in parallel. The proposed MP-SENet comprises a Transformer-embedded encoder-decoder architecture. The encoder aims to encode the input distorted magnitude and phase spectra into time-frequency representations, which are further fed into time-frequency Transformers for alternatively capturing time and frequency dependencies. The decoder comprises a magnitude mask decoder and a phase decoder, directly enhancing magnitude and wrapped phase spectra by incorporating a magnitude masking architecture and a phase parallel estimation architecture, respectively. Multi-level loss functions explicitly defined on the magnitude spectra, wrapped phase spectra, and short-time complex spectra are adopted to jointly train the MP-SENet model. A metric discriminator is further employed to compensate for the incomplete correlation between these losses and human auditory perception. Experimental results demonstrate that our proposed MP-SENet achieves state-of-the-art performance across multiple speech enhancement tasks, including speech denoising, dereverberation, and bandwidth extension. Compared to existing phase-aware speech enhancement methods, it further mitigates the compensation effect between the magnitude and phase by explicit phase estimation, elevating the perceptual quality of enhanced speech.",
     "abstract_zh": "相位信息对语音感知质量和可懂度有显著影响。然而，由于相位的非结构性特征和环绕特性，现有的语音增强方法在显式相位估计方面存在局限性，从而导致增强语音质量的瓶颈。为了解决上述问题，本文提出了 MP-SENet，一种新型语音增强网络，可并行显式地增强幅度谱和相位谱。所提出的 MP-SENet 包含一个嵌入 Transformer 的编码器-解码器架构。编码器旨在将输入的失真幅度谱和相位谱编码为时频表示，然后进一步输入到时频 Transformer 中进行交替处理...",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 96,
+    "cited_by_count": 99,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（70/5210）",
     "status": "已索引出版/会议记录",
@@ -3782,7 +3969,7 @@
     "abstract_en": "Recent breakthroughs in Automatic Speech Recognition (ASR) have enabled fully automated Alzheimer's Disease (AD) detection using ASR transcripts. Nonetheless, the impact of ASR errors on AD detection remains poorly understood. This paper fills the gap. We conduct a comprehensive study on AD detection using transcripts from various ASR models and their synthesized speech on the ADReSS dataset. Experimental results reveal that certain ASR transcripts (ASR-synthesized speech) outperform manual transcripts (manual-synthesized speech) in detection accuracy, suggesting that ASR errors may provide valuable cues for improving AD detection. Additionally, we propose a cross-attention-based interpretability model that not only identifies these cues but also achieves superior or comparable performance to the baseline. Furthermore, we utilize this model to unveil AD-related patterns within pre-trained embeddings. Our study offers novel insights into the potential of ASR models for AD detection.",
     "abstract_zh": "自动语音识别 (ASR) 领域的最新突破使得使用 ASR 转录本进行全自动阿尔茨海默病 (AD) 检测成为可能。尽管如此，ASR 错误对 AD 检测的影响仍然知之甚少。这篇论文填补了这一空白。我们使用各种 ASR 模型的转录本及其在 ADReSS 数据集上的合成语音，对 AD 检测进行了全面的研究。实验结果表明，某些 ASR 转录本（ASR 合成语音）在检测准确性方面优于手动转录本（手动合成语音），这表明 ASR 错误可能为改进 AD 检测提供有价值的线索。此外，我们提出了一种基于交叉注意力的可解释性模型，该模型不仅可以识别这些线索，还可以...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 4,
+    "cited_by_count": 5,
     "topics": [
       "医学影像与脑疾病诊断"
     ],
@@ -4216,7 +4403,7 @@
     "abstract_en": "To compare the performance of two speech generation systems, one of the most effective approaches is estimating the preference score between their generated speech. This paper proposes a novel universal preference-score-based pairwise speech quality assessment (UPPSQA) model, aimed at predicting the preference score between paired speech samples to determine which one has better quality. The model first predicts the absolute mean opinion score (MOS) for the two speech samples separately, and then aggregates them into a relative preference score using a preference function. To address the scarcity of preference data, we also construct a new pairwise speech dataset based on a MOS dataset for experiments. Experimental results confirm that, whether in training scenarios with different data types and label conditions, or in both in-domain and out-of-domain test scenarios, the prediction accuracy of UPP-SQA outperforms that of the baseline models, demonstrating its universality.",
     "abstract_zh": "为了比较两个语音生成系统的性能，最有效的方法之一是估计它们生成的语音之间的偏好分数。本文提出了一种新颖的基于通用偏好得分的成对语音质量评估（UPPSQA）模型，旨在预测成对语音样本之间的偏好得分，以确定哪一个具有更好的质量。该模型首先分别预测两个语音样本的绝对平均意见得分（MOS），然后使用偏好函数将它们聚合成相对偏好得分。为了解决偏好数据的稀缺问题，我们还基于 MOS 数据集构建了一个新的成对语音数据集进行实验。实验结果证实，当...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 9,
+    "cited_by_count": 10,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（70/5210）",
     "status": "已索引出版/会议记录",
@@ -4716,7 +4903,7 @@
     "abstract_en": "Model editing is an emerging field that focuses on updating the knowledge embedded within large language models (LLMs) without extensive retraining. However, current model editing methods significantly compromise the general abilities of LLMs as the number of edits increases, and this trade-off poses a substantial challenge to the continual learning of LLMs. In this paper, we first theoretically analyze that the factor affecting the general abilities in sequential model editing lies in the condition number of the edited matrix. The condition number of a matrix represents its numerical sensitivity, and therefore can be used to indicate the extent to which the original knowledge associations stored in LLMs are perturbed after editing. Subsequently, statistical findings demonstrate that the value of this factor becomes larger as the number of edits increases, thereby exacerbating the deterioration of general abilities. To this end, a framework termed Perturbation Restraint on Upper bouNd for Editing (PRUNE) is proposed, which applies the condition number restraints in sequential editing. These restraints can lower the upper bound on perturbation to edited models, thus preserving the general abilities. Systematically, we conduct experiments employing three editing methods on three LLMs across four downstream tasks. The results show that PRUNE can preserve general abilities while maintaining the editing performance effectively in sequential model editing. The code are available at https://github.com/mjy1111/PRUNE.",
     "abstract_zh": "模型编辑是一个新兴领域，专注于更新大型语言模型 (LLM) 中嵌入的知识，而无需进行大量的再培训。然而，随着编辑数量的增加，当前的模型编辑方法显着损害了大语言模型的一般能力，这种权衡对大语言模型的持续学习构成了巨大的挑战。本文首先从理论上分析了影响序列模型编辑综合能力的因素在于编辑矩阵的条件数。矩阵的条件数代表其数值敏感性，因此可以用来指示LLM中存储的原始知识关联在编辑后受到扰动的程度。后续...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 81,
+    "cited_by_count": 88,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（70/5210）",
     "status": "已索引出版/会议记录",
@@ -4781,7 +4968,7 @@
     "abstract_en": "Large language models (LLMs) struggle with hallucinations due to false or outdated knowledge.Given the high resource demands of retraining these models, there is an increasing focus on developing model editing.However, the general abilities of LLMs across downstream tasks are prone to significant degradation during sequential editing.This paper statistically observes that the parameter matrix after editing exhibits a significant deviation compared to its previous state as the number of edits increases.This serious deviation affects the original knowledge associations within LLMs and leads to the degradation of their general abilities.To this end, a framework termed Editing Anchor Compression (EAC) is proposed to constrain the deviation of the parameter matrix during sequential editing.It compresses the editing information by selecting editing anchors that are important in encoding new relations without deviating too much from the original matrix, thereby preserving the general abilities.Experiments of applying EAC to two popular editing methods on three LLMs across four tasks are conducted.Evaluation results show that EAC effectively minimizes unreasonable deviations caused by model editing, preserving over 70% of the general abilities while better retaining the editing knowledge compared to the original counterpart methods 1 .",
     "abstract_zh": "大型语言模型（LLM）因错误或过时的知识而陷入幻觉。鉴于重新训练这些模型的资源需求很高，人们越来越关注开发模型编辑。然而，LLM跨下游任务的通用能力在顺序编辑过程中容易出现显着下降。本文统计观察到，随着编辑次数的增加，编辑后的参数矩阵与之前的状态相比出现了显着的偏差。这种严重偏差影响了LLM内部的原始知识关联，导致模型的退化。为此，提出了一种称为编辑锚点压缩（EAC）的框架来约束...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（70/5210）",
     "status": "已索引出版/会议记录",
@@ -5219,7 +5406,7 @@
     "abstract_en": "Audio-visual representation learning is crucial for advancing multimodal speech processing tasks, such as lipreading and audio-visual speech recognition. Recently, speech foundation models (SFMs) have shown remarkable generalization capabilities across various speech-related tasks. Building on this progress, we propose an audio-visual representation learning model that leverages cross-modal knowledge distillation from SFMs. In our method, SFMs serve as teachers, from which multi-layer hidden representations are extracted using clean audio inputs. We also introduce a multi-teacher ensemble method to distill the student, which receives audio-visual data as inputs. A novel representational knowledge distillation loss is employed to train the student during pretraining, which is also applied during finetuning to further enhance the performance on downstream tasks. Our experiments utilized both a self-supervised SFM, WavLM, and a supervised SFM, iFLYTEK-speech. The results demonstrated that our proposed method achieved superior or at least comparable performance to previous state-of-the-art baselines across automatic speech recognition, visual speech recognition, and audio-visual speech recognition tasks. Additionally, comprehensive ablation studies and the visualization of learned representations were conducted to evaluate the effectiveness of our proposed method.",
     "abstract_zh": "视听表示学习对于推进多模态语音处理任务（如唇读和视听语音识别）至关重要。近年来，语音基础模型（SFMs）在各种与语音相关的任务中展示了卓越的泛化能力。在此基础上，我们提出了一种视听表示学习模型，该模型利用来自SFMs的跨模态知识蒸馏。在我们的方法中，SFMs作为教师模型，从干净的音频输入中提取多层隐藏表示。我们还引入了一种多教师集成方法来蒸馏学生模型，该学生模型接收视听数据作为输入。同时，我们采用了一种新颖的表示知识蒸馏损失来训练学生模型...",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 28,
+    "cited_by_count": 30,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -5471,12 +5658,12 @@
     "doi": "10.1109/APSIPAASC65261.2025.11249401",
     "dblp_key": "conf/apsipa/WangCLZL25",
     "paper_url": "https://doi.org/10.1109/APSIPAASC65261.2025.11249401",
-    "pdf_url": "",
+    "pdf_url": "https://arxiv.org/pdf/2510.05718",
     "source_url": "https://dblp.org/rec/conf/apsipa/WangCLZL25",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "cited_by_count": 0,
+    "abstract_en": "Given the speech generation framework that represents the speaker attribute with an embedding vector, asynchronous voice anonymization can be achieved by modifying the speaker embedding derived from the original speech. However, the inconsistency between machine and human perceptions of the speaker attribute within the speaker embedding remains unexplored, limiting its performance in asynchronous voice anonymization. To this end, this study investigates this inconsistency via modifications to speaker embedding in the speech generation process. Experiments conducted on the FACodec and Diff-HierVC speech generation models discover a subspace whose removal alters machine perception while preserving its human perception of the speaker attribute in the generated speech. With these findings, an asynchronous voice anonymization is developed, achieving 100 % human perception preservation rate while obscuring the machine perception. Audio samples can be found in https://voiceprivacy.github.io/speaker-embedding-eigen-decomposition/.",
+    "abstract_zh": "在给定的将说话人属性表示为嵌入向量的语音生成框架下，可以通过修改从原始语音中获得的说话人嵌入来实现异步语音匿名化。然而，说话人嵌入中机器和人对说话人属性感知的不一致仍未被探索，这限制了其在异步语音匿名化中的性能。为此，本研究通过在语音生成过程中修改说话人嵌入来调查这种不一致。在FACodec和Diff-HierVC语音生成模型上进行的实验发现了一个子空间，其移除会改变机器对说话人属性的感知，同时保持人类对说话人属性的感知...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 1,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（70/5210）",
     "status": "已索引出版/会议记录",
@@ -5903,7 +6090,7 @@
     "abstract_en": "State-of-the-art framework for voice anonymization involves disentangling the speaker attributes from the original speech, substituting its representation with that of a pseudo-speaker, and generating the anonymized utterance. The generation of the pseudo-speaker representation typically involves two steps: selecting a cohort of speakers from a pre-defined speaker pool and then constructing the pseudo-speaker representation based on the selected cohort speakers. This paper focuses on pseudo-speaker modeling given the cohort speakers. In this regard, we propose to model the speaker attributes with a distribution instead of the conventional point estimate. Neural networks are utilized to learn pseudo-speaker distributions, leveraging the nonlinear speaker variations among the cohort speakers. Specifically, both utterances and frames are investigated as modeling units. Experiments were conducted on the LibriSpeech and VCTK datasets. The results demonstrated the efficacy of the proposed pseudo-speaker modeling method in improving voice protection performance, especially in increasing the voice distinctiveness among the anonymized utterances. Moreover, our results also show that the pseudo-speaker model performs better when learnt from frame-level representation compared to the utterance-level counterpart. Audio samples can be found inhttps://voiceprivacy.github.io/pseudo-speaker-distribution/.",
     "abstract_zh": "最先进的语音匿名化框架涉及将说话者属性与原始语音分离，用伪说话者的表示替换其表示，并生成匿名话语。伪说话者表示的生成通常涉及两个步骤：从预定义的说话者池中选择说话者群组，然后基于所选择的群组说话者构建伪说话者表示。本文重点关注给定群组说话人的伪说话人建模。在这方面，我们建议用分布而不是传统的点估计来对说话者属性进行建模。神经网络用于学习伪说话者分布，利用非...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 11,
+    "cited_by_count": 12,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5059767940）",
     "status": "已索引出版记录",
@@ -6471,7 +6658,7 @@
     "abstract_en": "Current neural audio codecs typically use residual vector quantization (RVQ) to discretize audio signals. However, they often experience codebook collapse, which reduces the effective codebook size and leads to suboptimal performance. To address this problem, we proposeEnhancedResidualVectorQuantization (ERVQ), a novel enhancement strategy for the RVQ framework in neural audio codecs. ERVQ mitigates codebook collapse and boosts codec performance through both intra- and inter-codebook optimization. Intra-codebook optimization incorporates an online clustering strategy and a code balancing loss to ensure balanced and efficient codebook utilization. Inter-codebook optimization improves the diversity of quantized features by minimizing the similarity between successive quantizations. Our experiments show that ERVQ significantly enhances audio codec performance across different models, sampling rates, and bitrates, achieving superior quality and generalization capabilities. It also achieves 100% codebook utilization on one of the most advanced neural audio codecs. Further experiments indicate that audio codecs improved by the ERVQ strategy can improve unified speech-and-text large language models (LLMs). Specifically, there is a notable improvement in the naturalness of generated speech in downstream zero-shot text-to-speech tasks. Audio samples are available on the project page.",
     "abstract_zh": "当前的神经音频编解码器通常使用残差矢量量化（RVQ）来离散化音频信号。然而，它们经常遇到码本崩溃的情况，这会减少有效码本的大小并导致性能不佳。为了解决这个问题，我们提出了增强残差向量量化（ERVQ），这是一种神经音频编解码器中 RVQ 框架的新型增强策略。 ERVQ 通过码本内和码本间优化减轻码本崩溃并提高编解码器性能。码本内优化结合了在线聚类策略和代码平衡损失，以确保平衡和高效的码本利用。码本间优化通过最小化相似度来提高量化特征的多样性。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 22,
+    "cited_by_count": 23,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5059767940）",
     "status": "已索引出版记录",
@@ -6647,7 +6834,7 @@
     "doi": "10.1145/3711828",
     "dblp_key": "journals/talip/WangCAHL25",
     "paper_url": "https://doi.org/10.1145/3711828",
-    "pdf_url": "",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3711828",
     "source_url": "https://dblp.org/rec/journals/talip/WangCAHL25",
     "abstract_en": "Recently, fine-grained prosody representations have emerged and attracted growing attention to address the one-to-many problem in text-to-speech (TTS). In this article, we propose the PhonemeVec, a pre-trained prosody representations with considering the contextual information. To obtain the contextual prosody representations, we improve the data2vec framework according to the characteristics of prosody to extract the PhonemeVec from the low-band mel-spectrogram, and pre-train on a 960 hours Chinese corpus with high quality and diverse pronunciation. PhonemeVec is subsequently integrated into FastSpeech2, supervising the prosody modeling of the text encoder. Experiments conducted on the Blizzard Challenge 2019 dataset show that the integration of PhonemeVec results in the synthesis of more natural speech. Additionally, objective evaluations confirm that the application of PhonemeVec reduces the distortions between the generated speech and original recordings in terms of duration and F0. Audio samples can be found at http://home.ustc.edu.cn/~wsmzzz/PhonemeVec/demo.html .",
     "abstract_zh": "最近，细粒度韵律表示的出现并引起了越来越多的关注，以解决文本转语音（TTS）中的一对多问题。在本文中，我们提出了 PhonemeVec，一种考虑上下文信息的预训练韵律表示。为了获得上下文韵律表示，我们根据韵律的特点改进了data2vec框架，从低带梅尔谱图中提取PhonemeVec，并在960小时的高质量和多样化发音的中文语料库上进行预训练。 PhonemeVec 随后集成到 FastSpeech2 中，监督文本编码器的韵律建模。在 Blizzard Challenge 2019 数据集上进行的实验表明，集成...",
@@ -6714,7 +6901,7 @@
     "abstract_en": "Large Language Models (LLMs) excel in many areas but continue to face challenges with complex reasoning tasks, such as Multi-Hop Question Answering (MHQA).MHQA requires integrating evidence from diverse sources while managing intricate logical dependencies, often leads to errors in reasoning.Retrieval-Augmented Generation (RAG), widely employed in MHQA tasks, faces challenges in effectively filtering noisy data and retrieving all necessary evidence, thereby limiting its effectiveness in addressing MHQA challenges.To address these challenges, we propose RISE: Reasoning Enhancement via Iterative Self-Exploration, a novel framework designed to enhance models' reasoning capability through iterative self-exploration.Specifically, RISE involves three key steps in addressing MHQA tasks: question decomposition, retrieve-thenread, and self-critique.By leveraging continuous self-exploration, RISE identifies accurate reasoning paths, iteratively self-improving the model's capability to integrate evidence, maintain logical consistency, and enhance performance in MHQA tasks.Extensive experiments on multiple MHQA benchmarks demonstrate that RISE significantly improves reasoning accuracy and task performance.",
     "abstract_zh": "大型语言模型（LLM）在许多领域表现出色，但仍然面临复杂推理任务的挑战，例如多跳问答（MHQA）。MHQA需要整合来自不同来源的证据，同时管理复杂的逻辑依赖关系，常常导致推理错误。广泛应用于MHQA任务的检索增强生成（RAG）面临着有效过滤噪声数据和检索所有必要证据的挑战，从而限制了其应对MHQA挑战的有效性。为了应对这些挑战，我们提出了RISE：通过迭代自我探索进行推理增强，这是一个新颖的框架，旨在通过迭代自我探索来增强模型的推理能力。具体来说，RISE涉及...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 7,
+    "cited_by_count": 8,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（70/5210）",
     "status": "已索引出版/会议记录",
@@ -6962,7 +7149,7 @@
     "abstract_en": "Recent large language models (LLMs) have made great progress in the field of text-to-speech (TTS), but they still face major challenges in synthesizing fine-grained emotional speech in an interpretable manner. Traditional methods rely on discrete emotion labels to control emotion categories and intensities, which cannot capture the complexity and continuity of human emotional perception and expression. The lack of large-scale emotional speech datasets with balanced emotion distributions and fine-grained emotional annotations often causes overfitting in synthesis models and impedes effective emotion control. To address these issues, we propose UDDETTS, a universal LLM framework unifying discrete and dimensional emotions for controllable emotional TTS. This model introduces the interpretable Arousal-Dominance-Valence (ADV) space for dimensional emotion description and supports emotion control driven by either discrete emotion labels or nonlinearly quantified ADV values. Furthermore, a semi-supervised training strategy is designed to comprehensively utilize diverse speech datasets with different types of emotional annotations to train the UDDETTS. Experiments show that UDDETTS achieves linear emotion control along three interpretable dimensions, and exhibits superior end-to-end emotional speech synthesis capabilities. Code and demos are available at: https://anonymous.4open.science/w/UDDETTS.",
     "abstract_zh": "最近的大型语言模型（LLM）在文本到语音（TTS）领域取得了很大进展，但在以可解释的方式合成细粒度情感语音方面仍面临重大挑战。传统方法依赖离散的情感标签来控制情感类别和强度，这无法捕捉人类情感感知和表达的复杂性和连续性。缺乏大规模、情感分布均衡且具有细粒度情感标注的语音数据集，往往导致合成模型出现过拟合，并阻碍有效的情感控制。为了解决这些问题，我们提出了UDDETTS，一个统一离散和维度情感的通用LLM框架，用于可控情感…",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 0,
+    "cited_by_count": 6,
     "topics": [
       "情感大模型",
       "多模态与大语言模型"
@@ -7026,7 +7213,7 @@
     "abstract_en": "While recent advances in reference-based speaker cloning have significantly improved the authenticity of synthetic speech, speaker generation driven by multimodal cues such as visual appearance, textual descriptions, and other biometric signals remains in its early stages. To pioneer truly multimodal-controllable speaker generation, we propose UniSpeaker, the first framework supporting unified voice synthesis from arbitrary modality combinations. Specifically, self-distillation is firstly applied to a large-scale speech generation model for speaker disentanglement. To overcome data sparsity and one-to-many mapping challenges, a novel KV-Former based unified voice aggregator is introduced, where multiple modalities are projected into a shared latent space through soft contrastive learning to ensure accurate alignment with user-specified vocal characteristics. Additionally, to advance the field, the first Multimodal Voice Control (MVC) benchmark is established to evaluate voice suitability, diversity, and quality. When tested across five MVC tasks, UniSpeaker is shown to surpass existing modality-specific models. Speech samples and the MVC benchmark are available at https://UniSpeaker.github.io .",
     "abstract_zh": "尽管基于参考的说话者克隆技术的最新进展显著提升了合成语音的真实性，但由视觉外观、文本描述及其他生物识别信号等多模态线索驱动的说话者生成仍处于早期阶段。为开创真正多模态可控的说话人生成，我们提出了UniSpeaker，这是首个支持从任意模态组合实现统一语音合成的框架。具体来说，自蒸馏首先应用于大规模的说话者解缠语音生成模型。为克服数据稀疏和一对多映射挑战，引入了基于KV-Former的新型统一语音聚合器，将多种模态投射为一个共享......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 1,
+    "cited_by_count": 4,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -7706,7 +7893,7 @@
     "abstract_en": "Large language models (LLMs) inevitably exhibit hallucinations since the accuracy of generated texts cannot be secured solely by the parametric knowledge they encapsulate.Although retrieval-augmented generation (RAG) is a practicable complement to LLMs, it relies heavily on the relevance of retrieved documents, raising concerns about how the model behaves if retrieval goes wrong.To this end, we propose Corrective Retrieval Augmented Generation (CRAG), an autonomous agent that dynamically corrects and refines the retrieval content.Specifically, an agent core is introduced that perceives, decides, and executes in a closed loop.It dynamically selects and orchestrates tools, including internal retrieval, web search, keyword evaluators, semantic evaluators, and LLM evaluators, to perform multi-dimensional contextual quality evaluation and knowledge supplementation, thereby constructing accurate and precise retrieval content.Furthermore, because CRAG refines and corrects retrieved context without requiring modifications to the underlying system, it naturally serves as a plugand-play framework that can be seamlessly integrated with a wide range of RAG-based approaches.Experiments on five datasets demonstrate that CRAG outperforms previous approaches, while its autonomous decisionmaking capabilities improve tool-calling efficiency and retrieval context quality.",
     "abstract_zh": "大型语言模型（LLM）不可避免地会出现幻觉，因为生成文本的准确性不能仅通过它们封装的参数知识来保证。尽管检索增强生成（RAG）是 LLM 的实用补充，但它严重依赖于检索文档的相关性，引发了人们对检索出错时模型如何表现的担忧。为此，我们提出了纠正检索增强生成（CRAG），这是一种动态纠正和细化检索的自主智能体具体来说，引入了一个智能体核心，在闭环中感知、决策和执行。它动态选择和编排工具，包括内部检索、网络搜索、关键词评估器、语义...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 836,
+    "cited_by_count": 979,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -10512,7 +10699,7 @@
     "abstract_en": "Large language models (LLMs) are prone to hallucinate unintended text due to false or outdated knowledge. Since retraining LLMs is resource intensive, there has been a growing interest in model editing. Despite the emergence of benchmarks and approaches, existing unidirectional editing and evaluation paradigms have failed to explore the reversal curse. In this paper, we study bidirectional language model editing, aiming to provide a rigorous evaluation to assess if edited LLMs can recall the editing knowledge bidirectionally. A metric of reverse generalization is introduced and a benchmark dubbed Bidirectional Assessment for Knowledge Editing (BAKE) is constructed to evaluate if post-edited models can recall the edited knowledge in the reverse direction of editing. We conduct extensive experiments using a variety of editing methods and LLMs. The results show that while most editing methods are able to accurately recall editing facts along the modification direction, they exhibit substantial systematic deficiencies when evaluating in the reverse direction. To further investigate the underlying causes of reversal curse and to explore potential strategies for mitigation, a detailed analysis is conducted from three perspectives. Our findings reveal that although In-Context Learning (ICL) can mitigate the reversal curse to a certain extent, it lacks continuity, is limited by the input length, and may introduce hallucinations. Therefore, combining the advantages of ICL and other editing methods is a promising direction for developing new editing paradigms.",
     "abstract_zh": "由于错误或过时的知识，大型语言模型（LLM）很容易产生非预期文本的幻觉。由于大语言模型的再培训需要大量资源，因此人们对模型编辑的兴趣日益浓厚。尽管出现了基准和方法，但现有的单向编辑和评估范式未能探索逆转诅咒。在本文中，我们研究双向语言模型编辑，旨在提供严格的评估来评估编辑的大语言模型是否可以双向回忆编辑知识。引入了反向泛化的度量，并构建了称为知识编辑双向评估（BAKE）的基准，以评估后期编辑模型是否可以回忆起编辑后的知识。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 46,
+    "cited_by_count": 48,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（70/5210）",
     "status": "已索引出版/会议记录",
@@ -21500,13 +21687,15 @@
     "doi": "10.63317/4TPDSHEOIVGS",
     "dblp_key": "conf/lrec/WangHL26",
     "paper_url": "https://doi.org/10.63317/4TPDSHEOIVGS",
-    "pdf_url": "",
+    "pdf_url": "http://www.lrec-conf.org/proceedings/lrec2026/pdf/2026.lrec2026-1.171.pdf",
     "source_url": "https://dblp.org/rec/conf/lrec/WangHL26",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "cited_by_count": 0,
-    "topics": [],
+    "abstract_en": "Parameter-efficient fine-tuning with Low-Rank Adaptation (LoRA) often improves a large language model's in-domain performance at the cost of cross-domain generalization. We investigate the mechanistic basis for this trade-off, asking whether LoRA creates new discriminative directions in representation space (emergence) or merely reshapes pre-existing ones. Using a Word Sense Disambiguation testbed, we couple controlled behavioral evaluation with causal localization and geometric diagnostics. We find LoRA learns new, spatially localized discriminative directions in the middle layers of the network, focused at token positions critical for the task. This \"subspace extension\" account explains why LoRA-tuned models excel on in-domain data but struggle to transfer. As a proof of concept, we introduce a mechanistically informed LoRA configuration that concentrates capacity in the identified layers, promotes rank diversity, and applies light answer-token calibration. Without increasing training budget, it yields consistent improvements in both in-and cross-domain settings, demonstrating that mechanistic insight can guide more efficient adaptation.",
+    "abstract_zh": "使用低秩适配（LoRA）的参数高效微调通常可以提高大型语言模型在领域内的性能，但代价是跨领域泛化能力下降。我们研究这一权衡的机制基础，探讨 LoRA 是否在表征空间中创造了新的判别方向（涌现），或只是重塑了现有的方向。利用词义消歧测试平台，我们将受控的行为评估与因果定位和几何诊断结合起来。我们发现，LoRA 在网络的中间层学习了新的、空间上局部化的判别方向，集中在对任务关键的词元位置。这种“子空间扩展”解释了为什么 LoRA 微调的模型在领域内数据上表现出色，但在跨域表现上",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 2,
+    "topics": [
+      "多模态与大语言模型"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（70/5210）",
     "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",

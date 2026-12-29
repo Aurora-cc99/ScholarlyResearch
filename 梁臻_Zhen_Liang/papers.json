@@ -605,6 +605,70 @@
     "abstract_zh": "脑电图（EEG）为动态大脑活动提供了一个非侵入性的窗口，但由于其高时间复杂性、受试者之间的巨大变异性以及缺乏具有生物学意义的序列表示，对长视野脑电图序列进行建模仍然具有挑战性。现有的标记化策略，例如固定窗口和基于补丁的表示，根据人工时间边界离散化脑电图信号，这可能会破坏内在的大脑状态动态。在这项工作中，我们提出了 Brain-Token Learning，这是一种受神经科学启发的框架，它引入了用于长视野 EEG 序列建模的 Brain Tokenization。而不是将脑电图信号分割成..."
   },
   {
+    "title": "Few-Shot Cross-Subject Neural--Image Retrieval via Stimulus-Anchored Latent Bias Calibration",
+    "title_en": "Few-Shot Cross-Subject Neural--Image Retrieval via Stimulus-Anchored Latent Bias Calibration",
+    "title_zh": "少样本跨受试者神经-图像检索通过刺激锚定的潜在偏差校准",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": [
+      "Xizhang Yao",
+      "Li Zhang",
+      "Gan Huang",
+      "Zhen Liang"
+    ],
+    "doi": "10.48550/arxiv.2611.16257",
+    "dblp_key": "",
+    "paper_url": "https://arxiv.org/abs/2611.16257",
+    "pdf_url": "https://arxiv.org/pdf/2611.16257",
+    "source_url": "https://openalex.org/W7225993133",
+    "abstract_en": "In cross-subject neural--image retrieval, comparing the mean of a few stimulus-matched target observations with the global source mean conflates subject-specific representation shifts with stimulus-composition effects. To address this problem, we propose Stimulus-Anchored Latent Bias Calibration (SA-LBC), which estimates the first-order shift under fixed preprocessing and a frozen source-trained representation by averaging residuals between target responses and same-stimulus source-population anchors, then shrinks the correction using source-derived uncertainty. Under uniform sampling without replacement from a finite stimulus population, we derive exact finite-population MSE expressions for the unshrunk anchored and global-mean estimators, including residual--anchor cross-covariance, and establish a necessary and sufficient condition for anchoring to reduce MSE relative to global-mean estimation. In a 10-subject leave-one-subject-out evaluation on THINGS-EEG2, SA-LBC increases mean reciprocal rank (MRR) for the Attention--CLIP ViT-B/32 configuration from 0.1867 without calibration to 0.2013 and 0.2336 with M=2 and M=16 stimulus-level calibration samples, respectively. Across six neural--visual configurations and all calibration budgets, stimulus-matched anchors yield higher MRR than anchors with shuffled stimulus identities, but retrieval gains over no calibration remain representation-dependent. At (M=2), shrinkage improves MRR over the unshrunk anchored estimator in all six configurations, but its effects at larger budgets vary across representations; the relative ranking of translation and orientation corrections also depends on regularization strength. Thus, lower shift-estimation MSE does not guarantee higher retrieval performance. The source code is publicly available at: https://github.com/Xizhang-Yao/SA-LBC.",
+    "abstract_zh": "在跨受试者神经图像检索中，将少量刺激匹配的目标观测的均值与全局来源均值进行比较，会将受试者特定的表征变化与刺激组成效应混为一谈。为了解决这一问题，我们提出了刺激锚定潜在偏差校准（SA-LBC），其通过固定预处理和冻结的来源训练表征，先平均目标响应与相同刺激来源群体锚点之间的残差来估计一阶偏移，然后使用来源派生的不确定性来缩小校正。在从有限刺激群体中无替换均匀抽样的情况下，我们推导出了未缩小的锚定估计量和全局均值估计量的精确有限群体均方误差（MSE）表达式，…",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5036446937，2026-12-29更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "liang_zhen_27b2ba7d44285b43",
+    "global_record_id": "27b2ba7d44285b43",
+    "scholar_id": "liang_zhen",
+    "scholar_name": "梁臻",
+    "scholar_ids": [
+      "liang_zhen"
+    ],
+    "scholar_names": [
+      "梁臻"
+    ],
+    "source_record_ids": [
+      "liang_zhen_27b2ba7d44285b43"
+    ],
+    "resource_ids": [
+      "res_gh_392922cfd5db"
+    ],
+    "code_urls": [
+      "https://github.com/Xizhang-Yao/SA-LBC"
+    ],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "liang_zhen": {
+        "category_id": "brain_signal_methods",
+        "label": "脑信号方法与脑机接口",
+        "scholar_name": "梁臻",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "梁臻：脑信号方法与脑机接口"
+    ],
+    "resource_status": "已关联公开资源入口",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "brain_signal_methods",
+    "primary_category": "脑信号方法与脑机接口"
+  },
+  {
     "title": "Ecologically-Valid Emotion Signatures Enhance Mood Disorder Diagnostics",
     "year": 2026,
     "venue": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
@@ -1121,7 +1185,7 @@
     ],
     "openalex_id": "https://openalex.org/W4411863964",
     "openalex_author_id": "https://openalex.org/A5036446937",
-    "cited_by_count": 35,
+    "cited_by_count": 38,
     "abstract_en": "With the rapid advancement of deep learning, attention mechanisms have become indispensable in electroencephalography (EEG) signal analysis, significantly enhancing Brain-Computer Interface (BCI) applications. This paper presents a comprehensive review of traditional and Transformer-based attention mechanisms, their embedding strategies, and their applications in EEG-based BCI, with a particular emphasis on multimodal data fusion. By capturing EEG variations across time, frequency, and spatial channels, attention mechanisms improve feature extraction, representation learning, and model robustness. These methods can be broadly categorized into traditional attention mechanisms, which typically integrate with convolutional and recurrent networks, and Transformer-based multi-head self-attention, which excels in capturing long-range dependencies. Beyond single-modality analysis, attention mechanisms also enhance multimodal EEG applications, facilitating effective fusion between EEG and other physiological or sensory data. Finally, we discuss existing challenges and emerging trends in attention-based EEG modeling, highlighting future directions for advancing BCI technology. This review aims to provide valuable insights for researchers seeking to leverage attention mechanisms for improved EEG interpretation and application.",
     "abstract_source": "arxiv_api",
     "abstract_zh": "随着深度学习的快速发展，注意力机制已成为脑电图（EEG）信号分析中不可或缺的一部分，显着增强了脑机接口（BCI）的应用。本文对传统和基于 Transformer 的注意力机制、它们的嵌入策略以及它们在基于 EEG 的 BCI 中的应用进行了全面的回顾，特别强调了多模态数据融合。通过捕获脑电图在时间、频率和空间通道上的变化，注意力机制可以改善特征提取、表示学习和模型鲁棒性。这些方法可以大致分为传统的注意力机制，通常......"
@@ -1527,10 +1591,91 @@
     ],
     "openalex_id": "https://openalex.org/W4414445577",
     "openalex_author_id": "https://openalex.org/A5036446937",
-    "cited_by_count": 4,
+    "cited_by_count": 5,
     "abstract_en": "Resting-state functional magnetic resonance imaging (rs-fMRI) has been widely used in research on brain disorders due to its informative spatial and temporal resolution, and it shows growing potential as a noninvasive tool for assisting clinical diagnosis. Among various methods based on rs-fMRI, graph neural networks have received significant attention because of their inherent structural similarity to functional connectivity networks (FCNs) of the brain. However, constructing FCNs that effectively capture both spatial and temporal information from rs-fMRI remains challenging, as traditional methods often rely on static, fully connected graphs that risk redundancy and neglect dynamic patterns. Based on the information bottleneck principle, this paper proposes a graph augmentation strategy named Graph Spatial-Temporal Infomax (GraSTI) to adaptively preserve both global spatial brain-wide FCNs and local temporal dynamics. We integrate GraSTI with theoretical explanations and design a practical implementation to adapt to our graph augmentation strategy and enhance feature capture capability. Furthermore, GraSTI is incorporated into an adversarial contrastive learning framework to achieve a mutual information equilibrium between graph representation effectiveness and robustness for downstream brain disorders diagnosis tasks. The proposed method is evaluated on datasets from three different brain disorders: Alzheimer's disease (AD), major depressive disorder (MDD), and bipolar disorder (BD). Extensive experiments demonstrate that the proposed GraSTI-ACL achieves diagnostic accuracy gains of 0.13% to 23.56% for AD, 1.23% to 13.81% for MDD, and 2.53% to 24.53% for BD diagnosis over existing methods. Meanwhile, our method demonstrates strong interpretability in identifying relevant brain regions and connectivities for different brain disorders.",
     "abstract_source": "openalex_verified",
     "abstract_zh": "静息态功能磁共振成像（rs-fMRI）因其信息丰富的空间和时间分辨率而被广泛应用于脑部疾病的研究，并且作为辅助临床诊断的非侵入性工具显示出越来越大的潜力。在基于 rs-fMRI 的各种方法中，图神经网络因其与大脑功能连接网络（FCN）固有的结构相似性而受到了极大的关注。然而，构建从 rs-fMRI 中有效捕获空间和时间信息的 FCN 仍然具有挑战性，因为传统方法通常依赖静态、完全连接的图，存在冗余风险并忽略动态模式……"
+  },
+  {
+    "title": "M3CV: Multi-subject, Multi-session, Multi-task EEG Database",
+    "title_en": "M3CV: Multi-subject, Multi-session, Multi-task EEG Database",
+    "title_zh": "M3CV：多受试者、多会话、多任务的脑电数据库",
+    "year": 2026,
+    "venue": "UC San Diego",
+    "authors": [
+      "Gan Huang",
+      "Zhenxing Hu",
+      "Weize Chen",
+      "Shaorong Zhang",
+      "Zhen Liang",
+      "Linling Li",
+      "Li Zhang",
+      "Zhiguo Zhang"
+    ],
+    "doi": "10.82901/nemar.nm000166",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.82901/nemar.nm000166",
+    "pdf_url": "https://doi.org/10.82901/nemar.nm000166",
+    "source_url": "https://openalex.org/W7160821229",
+    "abstract_en": "M3CV is a multi-subject, multi-session, multi-task EEG database comprising 64-channel recordings from 95 healthy young adults across two sessions. The dataset includes 14 types of EEG signals spanning resting state, motor execution, transient sensory stimulation, steady-state visual/auditory/somatosensory evoked potentials, and P300 oddball paradigms. Originally developed for EEG-based biometric identification and verification challenges, this BIDS-formatted version reconstructs pseudo-continuous EEG from preprocessed epochs, providing a comprehensive resource for brain-computer interface and biometric research.",
+    "abstract_zh": "M3CV 是一个多受试者、多会话、多任务的 EEG 数据库，包含来自 95 名健康年轻成人在两个会话中的 64 通道记录。该数据集包括 14 种类型的 EEG 信号，涵盖静息状态、运动执行、瞬态感觉刺激、稳态视觉/听觉/体感诱发电位以及 P300 奇异范式。最初是为基于 EEG 的生物识别和验证挑战而开发的，这个 BIDS 格式版本从预处理的时期重建了伪连续 EEG，为脑-机接口和生物识别研究提供了全面的资源。",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 1,
+    "topics": [
+      "脑机接口与神经解码"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5036446937，2026-12-29更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "liang_zhen_40a08ca367f632ed",
+    "global_record_id": "40a08ca367f632ed",
+    "scholar_id": "liang_zhen",
+    "scholar_name": "梁臻",
+    "scholar_ids": [
+      "liang_zhen",
+      "panorama_9a7afcd2f866"
+    ],
+    "scholar_names": [
+      "梁臻",
+      "张治国"
+    ],
+    "source_record_ids": [
+      "liang_zhen_40a08ca367f632ed"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "liang_zhen": {
+        "category_id": "brain_signal_methods",
+        "label": "脑信号方法与脑机接口",
+        "scholar_name": "梁臻",
+        "secondary_tags": [
+          "脑机接口与神经解码"
+        ],
+        "confidence": "medium",
+        "note": ""
+      },
+      "panorama_9a7afcd2f866": {
+        "category_id": "eeg_benchmark",
+        "label": "脑电基准、数据与评测",
+        "scholar_name": "张治国",
+        "secondary_tags": [
+          "脑机接口与神经解码"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "梁臻：脑信号方法与脑机接口",
+      "张治国：脑电基准、数据与评测"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "brain_signal_methods",
+    "primary_category": "脑信号方法与脑机接口"
   },
   {
     "title": "PL-DCP: A pairwise learning framework with domain and class prototypes for EEG emotion recognition under unseen target conditions",
@@ -1663,7 +1808,7 @@
     ],
     "openalex_id": "https://openalex.org/W7125920973",
     "openalex_author_id": "https://openalex.org/A5036446937",
-    "cited_by_count": 6,
+    "cited_by_count": 12,
     "abstract_en": "Electroencephalogram (EEG) signals serve as a powerful tool in affective Brain-Computer Interfaces (aBCIs) and play a crucial role in affective computing. In recent years, the introduction of deep learning techniques has significantly advanced the development of aBCIs. However, the current emotion recognition methods based on deep transfer learning face the challenge of the dual dependence of the model on source domain and target domain, As well as being affected by label noise, which seriously affects the performance and generalization ability of the model. To overcome this limitation, we proposes a Pairwise Learning framework with Domain and Category Prototypes for EEG emotion recognition under unseen target conditions (PL-DCP), and integrating concepts of feature disentanglement and prototype inference. Here, the feature disentanglement module extracts and decouples the emotional EEG features to form domain features and class features, and further calculates the dual prototype representation. The Domain-pprototype captures the individual variations across subjects, while the class-prototype captures the cross-individual commonality of emotion categories. In addition, the pairwise learning strategy effectively reduces the noise effect caused by wrong labels. The PL-DCP framework conducts a systematic experimental evaluation on the published datasets SEED, SEED-IV and SEED-V, and the accuracy are 82.88\\%, 65.15\\% and 61.29\\%, respectively. The results show that compared with other State-of-the-Art(SOTA) Methods, the PL-DCP model still achieves slightly better performance than the deep transfer learning method that requires both source and target data, although the target domain is completely unseen during the training. This work provides an effective and robust potential solution for emotion recognition. The source code is available at https://github.com/WuCB-BCI/PL_DCP.",
     "abstract_source": "arxiv_api",
     "abstract_zh": "脑电图 (EEG) 信号是情感脑机接口 (aBCI) 的强大工具，在情感计算中发挥着至关重要的作用。近年来，深度学习技术的引入极大地促进了 aBCIs 的发展。然而，当前基于深度迁移学习的情感识别方法面临着模型对源域和目标域的双重依赖的挑战，以及受到标签噪声的影响，严重影响模型的性能和泛化能力。为了克服这一限制，我们提出了一种具有域和类别原型的配对学习框架，用于脑电图情感识别......"
@@ -1938,7 +2083,7 @@
     ],
     "openalex_id": "https://openalex.org/W4412490511",
     "openalex_author_id": "https://openalex.org/A5036446937",
-    "cited_by_count": 14,
+    "cited_by_count": 15,
     "abstract_en": "Accumulating evidence from animal and human studies suggests a fear-regulating potential of the neuropeptide oxytocin (OT), yet the clinical translation into novel interventions for pathological fear requires a behavioral and neurofunctional characterization under close-to-real-life conditions. Here, we combined a naturalistic fMRI-design that elicited strong and immersive fear experience in social and non-social contexts with a preregistered between-subjects randomized double-blind placebo-controlled intranasal OT trial (24 IU, n = 67 healthy men). OT selectively reduced subjective fear in social contexts but not in non-social contexts. On the neural level OT enhanced left middle cingulate cortex (lMCC) activation and its functional connectivity with the contralateral amygdala, with both neural indices significantly and inversely associated with subjective fear following OT. On the network level, OT enhanced communication between the dorsal attention network (DAN) with the fronto-parietal (FPN) and the default-mode network (DMN), and modulated brain-wide communication patterns. Utilizing an independent activity-connectivity neuromarker for fear in naturalistic contexts (CAFE) confirmed that OT attenuated brain-wide fear expressions. Findings indicate an ecologically valid and socially specific fear-reducing effect of OT, highlighting its promise as a treatment option for disorders characterized by excessive fear in social situations.",
     "abstract_source": "openalex_verified",
     "abstract_zh": "来自动物和人类研究的越来越多的证据表明，神经肽催产素（OT）具有调节恐惧的潜力，但临床转化为针对病理性恐惧的新型干预措施需要在接近现实生活的条件下进行行为和神经功能表征。在这里，我们将自然主义功能磁共振成像设计与预先注册的受试者间随机双盲安慰剂对照鼻内 OT 试验（24 IU，n = 67 名健康男性）相结合，在社交和非社交环境中引发强烈的沉浸式恐惧体验。 OT 有选择地减少了社会环境中的主观恐惧，但不能减少非社会环境中的主观恐惧。在神经水平上 OT 增强了左中扣带回..."
@@ -2715,7 +2860,7 @@
     ],
     "openalex_id": "https://openalex.org/W4408970812",
     "openalex_author_id": "https://openalex.org/A5036446937",
-    "cited_by_count": 25,
+    "cited_by_count": 26,
     "abstract_en": "Recent research has consistently indicated that the fusion of electroencephalography (EEG) features from multiple modalities can integrate cognitive state expressions across diverse dimensions, resulting in a substantial increase in emotion recognition accuracy. However, redundant information within the fused multimodal features could lead to the curse of dimensionality and overfitting of the learning model. In this work, we propose a multiscale EEG feature fusion and representation strategy for EEG emotion recognition named manifold of multiscale information fusion (MMIF), in which the optimal manifold of the multiscale fusion of local and global brain activation patterns can be automatically learned to realize an efficient representation of emotional EEG signals. To evaluate the performance, in this work, both off- and online EEG emotion recognition experiments were conducted, and the experimental results consistently verified the effectiveness and feasibility of the MMIF applied in real-time emotion decoding systems. Furthermore, the analytical experiments confirmed the discriminative capabilities and cognitive interpretability of the MMIF. In summary, the proposed MMIF model may provide an efficient avenue for exploring representations and enhancing the discrimination of multimodal fusion features, which may also provide a promising solution for designing online affective braincomputer interaction systems.",
     "abstract_source": "openalex_verified",
     "abstract_zh": "最近的研究一致表明，多种模式的脑电图（EEG）特征的融合可以整合不同维度的认知状态表达，从而大幅提高情绪识别的准确性。然而，融合的多模态特征中的冗余信息可能会导致维度灾难和学习模型的过度拟合。在这项工作中，我们提出了一种用于脑电情感识别的多尺度脑电特征融合和表示策略，称为多尺度信息融合流形（MMIF），其中局部和全局大脑激活模式的多尺度融合的最佳流形可以自动..."
@@ -3872,7 +4017,7 @@
     ],
     "openalex_id": "https://openalex.org/W4415537900",
     "openalex_author_id": "https://openalex.org/A5036446937",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "abstract_en": "Emotion recognition using electroencephalography (EEG) signals has attracted increasing attention in recent years. However, existing methods often lack generalization in cross-corpus settings, where a model trained on one dataset is directly applied to another without retraining, due to differences in data distribution and recording conditions. To tackle the challenge of cross-corpus EEG-based emotion recognition, we propose a novel framework termed Soft Contrastive Masked Modeling (SCMM). Grounded in the theory of emotional continuity, SCMM integrates soft contrastive learning with a hybrid masking strategy to effectively capture emotion dynamics (refer to short-term continuity). Specifically, in the self-supervised learning stage, we propose a soft weighting mechanism that assigns similarity scores to sample pairs, enabling fine-grained modeling of emotional transitions and capturing the temporal continuity of human emotions. To further enhance representation learning, we design a similarity-aware aggregator that fuses complementary information from semantically related samples based on pairwise similarities, thereby improving feature expressiveness and reconstruction quality. This dual design contributes to a more discriminative and transferable representation, which is crucial for robust cross-corpus generalization. Extensive experiments on the SEED, SEED-IV, and DEAP datasets show that SCMM achieves state-of-the-art (SOTA) performance, outperforming the second-best method by an average accuracy of 4.26% under both same-class and different-class cross-corpus settings. The source code is available at https://github.com/Kyler-RL/SCMM.",
     "abstract_source": "openalex_verified",
     "abstract_zh": "近年来，利用脑电图（EEG）信号进行情绪识别引起了越来越多的关注。然而，现有方法通常缺乏跨语料库设置的泛化能力，由于数据分布和记录条件的差异，在一个数据集上训练的模型无需重新训练即可直接应用于另一个数据集。为了应对基于跨语料库脑电图的情感识别的挑战，我们提出了一种称为软对比掩模建模（SCMM）的新颖框架。 SCMM 以情感连续性理论为基础，将软对比学习与混合掩蔽策略相结合，以有效捕获情感动态（指短期连续性）。具体..."
@@ -4178,7 +4323,7 @@
     ],
     "openalex_id": "https://openalex.org/W4411358937",
     "openalex_author_id": "https://openalex.org/A5036446937",
-    "cited_by_count": 26,
+    "cited_by_count": 28,
     "abstract_en": "Emotion decoding using Electroencephalography (EEG)-based affective brain-computer interfaces (aBCIs) is crucial for affective computing but is hindered by EEG's non-stationarity, individual variability, and the high cost of large-scale labeled data. Deep learning-based approaches, while effective, require substantial computational resources and large datasets, limiting their practicality. To address these challenges, we propose Manifold-based Domain Adaptation with Dynamic Distribution (M3D), a lightweight non-deep transfer learning framework. M3D includes four main modules: manifold feature transformation, dynamic distribution alignment, classifier learning, and ensemble learning. The data undergoes a transformation onto an optimal Grassmann manifold space, enabling dynamic alignment of the source and target domains. This process prioritizes both marginal and conditional distributions according to their significance, ensuring enhanced adaptation efficiency across various types of data. In the classifier learning, the principle of structural risk minimization is integrated to develop robust classification models. This is complemented by dynamic distribution alignment, which refines the classifier iteratively. Additionally, the ensemble learning module aggregates the classifiers obtained at different stages of the optimization process, which leverages the diversity of the classifiers to enhance the overall prediction accuracy. The proposed M3D framework is evaluated on three benchmark EEG emotion recognition datasets using two validation protocols (cross-subject single-session and cross-subject cross-session), as well as on a clinical EEG dataset of Major Depressive Disorder (MDD). Experimental results demonstrate that M3D outperforms traditional non-deep learning methods, achieving an average improvement of 6.67%, while achieving deep learning-comparable performance with significantly lower data and computational requirements. These findings highlight the potential of M3D to enhance the practicality and applicability of aBCIs in real-world scenarios.",
     "abstract_source": "openalex_verified",
     "abstract_zh": "使用基于脑电图 (EEG) 的情感脑机接口 (aBCI) 进行情感解码对于情感计算至关重要，但受到脑电图的非平稳性、个体差异性和大规模标记数据的高成本的阻碍。基于深度学习的方法虽然有效，但需要大量的计算资源和大型数据集，限制了其实用性。为了应对这些挑战，我们提出了基于流形的动态分布域适应（M3D），这是一种轻量级非深度迁移学习框架。 M3D包括四个主要模块：流形特征变换、动态分布对齐、分类器学习和集成学习。数据..."
@@ -4428,7 +4573,7 @@
     ],
     "openalex_id": "https://openalex.org/W4416281255",
     "openalex_author_id": "https://openalex.org/A5036446937",
-    "cited_by_count": 11,
+    "cited_by_count": 13,
     "abstract_en": "Recent advances in brain-inspired artificial intelligence have sought to align neural signals with visual semantics using multimodal models such as CLIP. However, existing methods often treat CLIP as a static feature extractor, overlooking its adaptability to neural representations and the inherent physiological-symbolic gap in EEG-image alignment. To address these challenges, we present NeuroCLIP, a prompt tuning framework tailored for EEG-to-image contrastive learning. Our approach introduces three core innovations: (1) We design a dual-stream visual embedding pipeline that combines dynamic filtering and token-level fusion to generate instance-level adaptive prompts, which guide the adjustment of patch embedding tokens based on image content, thereby enabling fine-grained modulation of visual representations under neural constraints; (2) We are the first to introduce visual prompt tokens into EEG-image alignment, acting as global, modality-level prompts that work in conjunction with instance-level adjustments. These visual prompt tokens are inserted into the Transformer architecture to facilitate neural-aware adaptation and parameter optimization at a global level; (3) Inspired by neuroscientific principles of human visual encoding, we propose a refined contrastive loss that better model the semantic ambiguity and cross-modal noise present in EEG signals. On the THINGS-EEG2 dataset, NeuroCLIP achieves a Top-1 accuracy of 63.2% in zero-shot image retrieval, surpassing the previous best method by +12.3%, and demonstrates strong generalization under inter-subject conditions (+4.6% Top-1), highlighting the potential of physiology-aware prompt tuning for bridging brain signals and visual semantics.",
     "abstract_source": "openalex_verified",
     "abstract_zh": "受大脑启发的人工智能的最新进展试图使用 CLIP 等多模态模型将神经信号与视觉语义结合起来。然而，现有方法通常将 CLIP 视为静态特征提取器，忽视了它对神经表征的适应性以及脑电图图像对齐中固有的生理符号间隙。为了应对这些挑战，我们推出了 NeuroCLIP，这是一个专为脑电图与图像对比学习量身定制的即时调整框架。我们的方法引入了三个核心创新：（1）我们设计了一个双流视觉嵌入管道，结合动态过滤和令牌级融合来生成实例级自适应提示，从而指导调整..."
@@ -6491,11 +6636,13 @@
     "resource_status": "本轮未关联到独立资源；不等于作者未开源，未逐篇全文穷尽检索",
     "scholar_ids": [
       "panorama_peng_xu",
-      "liang_zhen"
+      "liang_zhen",
+      "fali_li"
     ],
     "scholar_names": [
       "徐鹏",
-      "梁臻"
+      "梁臻",
+      "李发礼"
     ],
     "source_record_ids": [
       "panorama_peng_xu_caf4758b0b06"
@@ -6525,12 +6672,27 @@
         ],
         "confidence": "medium",
         "note": ""
+      },
+      "fali_li": {
+        "category_id": "eeg_affect_bench",
+        "label": "生理情感数据库、基准与综述",
+        "scholar_name": "李发礼",
+        "secondary_tags": [
+          "脑电情感计算与脑机接口",
+          "情感理解与情感智能",
+          "脑电情感识别",
+          "情感计算与情绪理解",
+          "情感理解"
+        ],
+        "confidence": "medium",
+        "note": ""
       }
     },
     "global_record_id": "4b628c1a3d5dec46",
     "primary_categories_by_scholar": [
       "徐鹏：情感脑电与多模态生理信号",
-      "梁臻：脑信号方法与脑机接口"
+      "梁臻：脑信号方法与脑机接口",
+      "李发礼：生理情感数据库、基准与综述"
     ],
     "pdf_url": "https://arxiv.org/pdf/2407.20519",
     "abstract_en": "Affective brain-computer interfaces (aBCIs) are increasingly recognized for their potential in monitoring and interpreting emotional states through electroencephalography (EEG) signals. Current EEG-based emotion recognition methods perform well with short segments of EEG data (known as segment-based emotion analysis). However, these methods encounter significant challenges in real-life scenarios where emotional states evolve over extended periods. To address this issue, we propose a novel Dual Attentive (DuA) transformer framework for long-term continuous EEG emotion analysis. Unlike segment-based approaches, our model processes an entire EEG trial as a whole, identifying emotions at the trial level, referred to as trial-based emotion analysis. This framework is designed to adapt to varying signal lengths, providing a substantial advantage over traditional methods. The DuA transformer incorporates three key modules: the spatial-spectral network module, the temporal network module, and the transfer learning module. The spatial-spectral network module simultaneously captures spatial and spectral information from EEG signals, while the temporal network module detects temporal dependencies within long-term EEG data. The transfer learning module enhances the model's adaptability across different subjects and conditions. To verify the effectiveness of the proposed DuA transformer, we construct a long-term continuous EEG emotion database and extensively evaluate our model using the self-constructed database along with two benchmark EEG emotion databases. On the basis of the trial-based leave-one-subject-out cross-subject cross-validation protocol, our experimental results demonstrate that DuA significantly outperforms existing methods in long-term continuous EEG emotion analysis, with an average improvement of 2.8%. The DuA transformer's ability to adapt to varying signal lengths and its superior performance across diverse subjects and conditions highlight its potential for real-world applications, enhancing the overall user experience and efficacy of aBCI systems.",

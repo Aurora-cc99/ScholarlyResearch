@@ -46,7 +46,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2605.25693},
   url = {https://doi.org/10.48550/ARXIV.2605.25693},
-  howpublished = {CoRR},
+  howpublished = {EMNLP (Findings)},
   annotation = {中文辅助译名：从事实到见解：角色扮演代理的角色驱动双记忆框架和数据集},
   abstract = {While role-playing agents excel in short-term interactions, long-term conversations overwhelm context windows, motivating external memory frameworks. Current systems typically rely on persona-agnostic summarization, which records facts without persona-specific interpretation, yielding generic responses that compromise persona fidelity. To bridge this gap, we introduce RoleMemo, a dataset featuring four reasoning tasks where the factual fragments must be interpreted through the persona to reach the correct answer. Evaluation on RoleMemo exposes critical limitations of persona-agnostic frameworks. We thus propose DualMem, which decouples memory into two streams: factual cognition and persona-conditioned insight. Trained through Supervised Fine-Tuning (SFT) and Reinforcement Learning (RL), our framework with a 4B-parameter model outperforms zero-shot persona-agnostic frameworks powered by DeepSeek-V3.2 for sustained persona fidelity. Our resources are available at https://github.com/Collab-Gen/RoleMemo.},
 }
@@ -93,6 +93,17 @@
   howpublished = {CoRR},
   annotation = {中文辅助译名：感知、判决和进化：用于人工智能生成图像检测的后见之明驱动的自我完善取证代理},
   abstract = {The rapid advancement of generative models presents a significant challenge to existing deepfake detection methods, particularly given the widespread dissemination of highly realistic AI-generated images. Although Multimodal Large Language Models (MLLMs) show strong potential for this task, existing approaches suffer from two key limitations: insufficient sensitivity to fine-grained forensic artifacts and reliance on static synthetic supervision from frontier models, leading to limited flexibility and high-cost. To address these issues, we propose ForeAgent, an agentic forensics framework for AI-generated image detection with iterative self-evolution. First, ForeAgent adopts a Perception-Verdict architecture that aggregates multi-view cues spanning semantic, spatial, and frequency-domain features, and leverages an MLLM as a verdict module to fuse these signals for a logical-grounded verdict. Second, to enable continual self-improvement, we introduce a Hindsight-Driven Self-Refining strategy following a Sampling-Reflection-Evolution paradigm. The agent performs inference rollouts on training instances. Guided by ground-truth labels as hindsight, it reflects on failure cases and low-quality reasoning trajectories to regenerate higher-quality reasoning traces. These synthesized samples are then strictly filtered through a dual-expert quality gating module. ForeAgent continuously evolves via fine-tuning on self-curated high-quality samples. Extensive experiments demonstrate that },
+}
+
+@misc{zhou_zhao_36a4a5b2d1d72b97,
+  title = {Audio Editing in the Era of Foundation Models: A Survey},
+  author = {Association for Computational Linguistics 2026 and Yifu Chen and Yifei Fan and Wenxiang Guo and Shengpeng Ji and Ke Lei and Jingyu Lu and Changhao Pan and Chenyuhao Wen and Jiayang Xu and Xiaoda Yang and Rui Yang and Yu Zhang and Zhou Zhao and Zhiyuan Zhu and Fan Zhuo},
+  year = {2026},
+  doi = {10.48448/t98x-qa87},
+  url = {https://doi.org/10.48448/t98x-qa87},
+  howpublished = {Underline Science Inc.},
+  annotation = {中文辅助译名：基础模型时代的音频编辑：一项调查},
+  abstract = {Audio editing aims to modify a given synthetic or real-world audio signal to satisfy specific user needs. As a promising yet challenging direction in AIGC, it has attracted increasing attention. Recent advances in audio generation have made powerful generative models central to modern audio editing systems. This rapid progress has created a growing need to organize emerging tasks, methods, and resources into a coherent view. In this survey, we provide a comprehensive review of audio editing in the era of foundation models. We first present a unified taxonomy of existing editing tasks and then summarize the major foundation-model paradigms that support modern audio editing, covering representative approaches from both training-based and training-free perspectives. We further discuss related resources, including datasets, evaluation protocols, and data construction tools. Finally, we identify open challenges in this field and outline promising directions for future research. The accompanying repository is released at https://github.com/MM-Speech/AudioEditSurvey.},
 }
 
 @misc{zhou_zhao_415a9394ca6dc7c1,
@@ -159,6 +170,17 @@
   howpublished = {ACL (Findings)},
   annotation = {中文辅助译名：弥合姿势语义差距：基于文本的人体异常搜索的级联框架},
   abstract = {Text-based person anomaly search retrieves specific behavioral events from surveillance archives using natural-language queries.Although recent pose-aware methods align geometric structures well, they face a fundamental Pose-Semantic Gap: semantically different actions can share similar skeletal geometries.While Multimodal Large Language Models (MLLMs) can reduce this ambiguity, using them for large-scale retrieval is computationally prohibitive.We propose the Structure-Semantic Decoupled Cascade (SSDC) framework, which decouples retrieval into two stages:(1) Structure-Aware Coarse Retrieval, where a lightweight model quickly filters candidates by skeletal similarity; and (2) Detective Squad Interaction, a multi-agent semantic verification module.The squad consists of a Detective for fast binary filtering, an Analyst for evidence extraction, and a Writer for semantic synthesis.Finally, we re-rank candidates by fusing the synthesized captions with structural priors.Experiments on the PAB benchmark show that SSDC achieves state-of-theart performance by balancing efficiency and semantic reasoning.Our code is available},
+}
+
+@misc{zhou_zhao_615f6da50ecc6060,
+  title = {Dual-Stream Agentic Memory Construction and Evaluation for Long-Term Persona-Driven Conversational Systems},
+  author = {Rongsheng Zhang and Ruofan Hu and Weijie Chen and Jiji Tang and Shengyang Xu and Junnan Ren and Tangjie Lv and Tao Jin and Zhou Zhao},
+  year = {2026},
+  doi = {10.48550/arxiv.2612.06745},
+  url = {https://arxiv.org/abs/2612.06745},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：面向长期个性化对话系统的双流代理记忆构建与评估},
+  abstract = {In long-term persona-driven dialogue, interaction histories often exceed the context window of large language models. External agentic memory frameworks are therefore used to retain past information. Existing frameworks predominantly store objective facts while deferring persona-specific interpretation to response generation, during which role cues are easily diluted across long retrieved contexts. This article contributes a dialogue dataset, a dual-stream memory framework, and systematic evaluation. First, RoleMemo is constructed across 2,052 personas in 23 domains and histories up to 256k tokens, with separate training and evaluation splits over four reasoning tasks and separate retrieval metrics for objective facts and persona-conditioned interpretations (termed insights). Second, a dual-stream framework, DualMem, is proposed to derive persona-conditioned insights during memory construction. It builds linked factual and insight streams inside a unified memory bank, with a 4-billion-parameter constructor trained via supervised fine-tuning and reinforcement learning on RoleMemo. On the RoleMemo evaluation split, zero-shot baselines driven by 685-billion-parameter models capture factual details but rarely retain persona-conditioned insights. In contrast, DualMem outperforms all eight memory baselines in factual and insight retrieval as well as dialogue quality at lower estimated construction cost. Further analyses demonstrate 7.20x history compression and consistent gains acr},
 }
 
 @misc{zhou_zhao_e4865bfc1ca29306,
@@ -260,6 +282,17 @@
   abstract = {Despite impressive progress in high-fidelity image synthesis, generative models still struggle with logic-intensive instruction following, exposing a persistent reasoning--execution gap. Meanwhile, closed-source systems (e.g., Nano Banana) have demonstrated strong reasoning-driven image generation, highlighting a substantial gap to current open-source models. We argue that closing this gap requires not merely better visual generators, but executable reasoning: decomposing high-level intents into grounded, verifiable plans that directly steer the generative process. To this end, we propose \textbfUnified Thinker, a task-agnostic reasoning architecture for general image generation, designed as a unified planning core that can plug into diverse generators and workflows. Unified Thinker decouples a dedicated Thinker from the image Generator, enabling modular upgrades of reasoning without retraining the entire generative model. We further introduce a two-stage training paradigm: we first build a structured planning interface for the Thinker, then apply reinforcement learning to ground its policy in pixel-level feedback, encouraging plans that optimize visual correctness over textual plausibility. Extensive experiments on text-to-image generation and image editing show that Unified Thinker substantially improves image reasoning and generation quality.},
 }
 
+@misc{zhou_zhao_5035a4f5bed75f7d,
+  title = {Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models},
+  author = {Changhao Pan and Xueyi Pu and Yifu Chen and Ruiqi Li and Yu Zhang and Tianxiang Li and Chun Wang and Shengpeng Ji and Zhuan Zhou and Ke Lei and Zhou Zhao},
+  year = {2026},
+  doi = {10.48550/arxiv.2612.22854},
+  url = {https://arxiv.org/abs/2612.22854},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：文本型大型语言模型能直接读取和书写音频吗？前沿模型的跨领域听觉检查},
+  abstract = {Frontier large language models (LLMs) possess rich acoustic knowledge, yet can they truly read and write sound? We introduce AudioGram, a benchmark with 618 cases across 12 tasks in speech, general audio, and music. Through a unified text-only interface, LLMs read spectrograms and write executable programs to synthesize sound without additional training or specialized audio models at inference time. Our automated evaluation uses human-verified annotations for understanding and combines specialist audio evaluators with rubric-based judging to separately assess perceptual quality and instruction adherence. Among 23 frontier LLMs, GPT~6.3 Astra leads in both generation and understanding. We observe domain-dependent asymmetries in reading and writing sound. The vast majority of models perform better at speech synthesis than at speech transcription, while the opposite trend emerges in music. These asymmetries reveal a broader capability gap: LLMs exhibit promising acoustic modeling abilities yet struggle to recover semantic content. Further experiments reveal that specialized renderers improve acoustic quality but can compromise content fidelity. Surprisingly, higher-resolution spectrogram images underperform numerical spectrograms, while native audio improves speech perception at the expense of fine-grained acoustic sensitivity. Our findings highlight the need for more general and balanced auditory intelligence in LLMs.},
+}
+
 @misc{zhou_zhao_dd4579bb561fcc11,
   title = {Learning Multi-aspect Item Palette: A Semantic Tokenization Framework for Generative Recommendation},
   author = {Qijiong Liu and Jieming Zhu and Zhaocheng Du and Lu Fan and Xiao-Ming Wu and Zhou Zhao},
@@ -277,7 +310,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2609.04975},
   url = {https://doi.org/10.48550/ARXIV.2609.04975},
-  howpublished = {CoRR},
+  howpublished = {EMNLP (Findings)},
   annotation = {中文辅助译名：一级多任务指令引导 3D 空间音频编辑},
   abstract = {Spatial audio editing modifies an existing soundfield according to a user's instruction while preserving the rest of the scene. Unlike conventional audio editing, it must reason jointly about audio events, spatial information, dynamic changes, and environmental information in first-order Ambisonic (FOA) waveforms. Existing language-guided editors mainly target conventional audio or rely on sequential operations, and therefore do not directly support one-stage editing for complex 3D spatial instructions. We present SwanWeave, the first one-stage multi-task framework for instruction-guided 3D FOA spatial audio editing. We build paired FOA supervision from open-source speech and sound-effect corpora using controllable room simulation, covering more than ten single-operation and compound tasks across the four editing axes. To handle this heterogeneous edit space, SwanWeave uses Spatial Edit Mixture-of-Experts (SE-MoE) with dual-level routing, selecting task-aware expert combinations for compound instructions and frame-level routed/null experts for local edit decisions. We further introduce Spatial Preference Optimization (SPO), a Direct Preference Optimization (DPO)-based alignment objective with edit-specific negative targets, and adopt staged training to improve natural-language grounding. Experiments show that SwanWeave achieves better editing quality than existing general audio editors and spatial audio baselines across all tasks. Spatial audio editing demos can be found at h},
 }
@@ -291,6 +324,28 @@
   howpublished = {CoRR},
   annotation = {中文辅助译名：以分配为中心的政策优化主导探索-利用权衡},
   abstract = {The exploration-exploitation (EE) trade-off is a central challenge in reinforcement learning (RL) for large language models (LLMs). With Group Relative Policy Optimization (GRPO), training tends to be exploitation driven: entropy decreases monotonically, samples convergence, and exploration fades. Most existing fixes are \textbfsample-centric: they seek or bonus rare samples, assuming exploration comes from novel trajectories and tokens. These heuristics depend on the "luck" of informative samples, lack principled control of the policy, and often yield limited or inconsistent gains. In this work, we are the first to introduce a \textbfdistribution-centric perspective for RL, in which exploration is always guided by a "better" target distribution, and reveal that a policy's ability to resist entropy collapse is governed by the distribution itself rather than individual samples. Building on this insight, we propose Distribution-Centric Policy Optimization (DCPO), which reformulates entropy regulation as distribution-level regularization. DCPO achieves controllable entropy fully on-policy without sampling from external distributions, enabling efficient exploration while maintaining training stability. Across multiple models and seven benchmarks, DCPO improves over GRPO by about 20\% on average. Overall, DCPO replaces sample-level heuristics with distribution-level principles, offering a theoretically grounded and flexible framework for controllable exploration and a stronger},
+}
+
+@misc{zhou_zhao_4dcdef2a69a1a259,
+  title = {Intelligent Interaction System for Art Image Creation: Challenges, Methodologies, and Future Prospects},
+  author = {Huanghuang Deng and Aoran Sun and Zhan Meng and Yongwei Wang and Luyang Chen and Dunhan Li and Zhiyu Li and Yue Han and Zejian Li and Kun Kuang and Zemin Liu and Ning Zou and Zhou Zhao and Kejun Zhang and Lingyun Sun and Yu Zhao and Fei Wu and PANYunhe},
+  year = {2026},
+  doi = {10.1631/eng.itee.2026.0124},
+  url = {https://doi.org/10.1631/eng.itee.2026.0124},
+  howpublished = {ENGINEERING Information Technology & Electronic Engineering},
+  annotation = {中文辅助译名：艺术图像创作的智能交互系统：挑战、方法论与未来展望},
+  abstract = {Graphic visual art is undergoing a profound transformation driven by generative artificial intelligence (AI). This transformation extends beyond technological innovation, reshaping the paradigms of artistic image creation. This paper examines human-centered interactive systems for artistic image creation, aiming to bridge the gap between technology-oriented and art-oriented research. We identify three core challenges in interactive generative art creation: controllability, integrity, and creativity, and analyze in depth the underlying trade-offs among them. Building on this analysis, we systematically review the evolution of generative models, approaches to integrating artistic knowledge, and the emergence of collaborative agentic AI systems. Looking ahead, we emphasize the need to develop human-AI collaborative frameworks that offer greater controllability, preserve human creative agency, and ensure regulatory compliance, while exploring a wide range of potential applications. This study proposes a unified analytical framework that connects AI technologies, human-AI interaction processes, and the integration and innovation of artistic image creation. It further outlines a task-oriented roadmap to guide future research and the development of collaborative systems for artistic image creation.},
+}
+
+@misc{zhou_zhao_c4a55c26a134ea81,
+  title = {Sparse Attention for Visual Generation: Toward Algorithm-System Co-Design},
+  author = {Majun Zhang and Yuan Guo and Decheng Wu and Jiayang Xu and Changhao Pan and Fan Zhuo and Xiaoda Yang and Zhengxuan Gu and Chenyuhao Wen and Zhou Zhao},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.21029},
+  url = {https://arxiv.org/abs/2611.21029},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：用于视觉生成的稀疏注意力：走向算法与系统的协同设计},
+  abstract = {Rapid advances in image and video generation have enabled high-fidelity synthesis at higher resolutions and longer durations, making the quadratic cost of dense self-attention a major bottleneck as visual token sequences grow. Sparse attention seeks to preserve generation quality at lower computational cost by retaining sparse informative query-key interactions, with end-to-end gains depending on the cost of constructing sparse support and the efficiency with which the system maps the resulting workload to hardware. We survey sparse attention for visual generation through a $4 + 1 + 3$ analytical framework that links algorithmic design to system implementation. The framework examines how static and dynamic methods use source information and the evidence derived from it to decide which interactions to retain and at what granularity, while accounting for the roles of reuse in reducing repeated computation and correction in compensating for omitted contributions. We relate these algorithmic choices to their implementation on hardware through the framework's three system dimensions of data organization, execution, and dataflow. We summarize common evaluation metrics, analyze the quantitative gap between sparsity, speedup and generation quality, and discuss open challenges and research directions, providing researchers and practitioners with a reference for the joint design of sparse attention algorithms and systems. A curated list of papers on sparse attention for visual generati},
 }
 
 @misc{zhou_zhao_604ba33a6b926844,
@@ -319,9 +374,10 @@
   title = {AlignSep: Temporally-Aligned Video-Queried Sound Separation with Flow Matching},
   author = {Rongjie Huang and Zehan Wang and Yongqi Wang and Xize Cheng and Slytherin Wang and Chenyuhao Wen and Zhou Zhao and Tao Jin},
   year = {2026},
-  url = {https://dblp.org/rec/conf/iclr/ChengWWWWHJZ26},
+  url = {https://proceedings.iclr.cc/paper_files/paper/2026/hash/5e4308d58f95c0d0d39d1f19e074a2ac-Abstract-Conference.html},
   howpublished = {ICLR},
   annotation = {中文辅助译名：AlignSep：具有流匹配的时间对齐视频查询声音分离},
+  abstract = {Video Query Sound Separation (VQSS) aims to isolate target sounds conditioned on visual queries while suppressing off-screen interference—a task central to audiovisual understanding. However, existing methods often fail under conditions of homogeneous interference and overlapping soundtracks, due to limited temporal modeling and weak audiovisual alignment. We propose \textbfAlignSep, the first generative VQSS model based on flow matching, designed to address common issues such as spectral holes and incomplete separation. To better capture cross-modal correspondence, we introduce a series of temporal consistency mechanisms that guide the vector field estimator toward learning robust audiovisual alignment, enabling accurate and resilient separation in complex scenes. As a \textitmulti-conditioned generation task, VQSS presents unique challenges that differ fundamentally from traditional flow matching setups. We provide an in-depth analysis of these differences and their implications for generative modeling. To systematically evaluate performance under realistic and difficult conditions, we further construct \textbfVGGSound-Hard, a challenging benchmark composed entirely of separation cases with homogeneous interference and strong reliance on temporal visual cues. Extensive experiments across multiple benchmarks demonstrate that AlignSep achieves state-of-the-art performance both quantitatively and perceptually, validating its practical value for real-world applications. M},
 }
 
 @misc{zhou_zhao_84ed858e25e074e2,
@@ -353,6 +409,17 @@
   url = {https://dblp.org/rec/conf/emnlp/ZhuWGZPYZ26},
   howpublished = {EMNLP},
   annotation = {中文辅助译名：CSAVocoder：一种面向实时空间音频生成的因果空间音频声码器},
+}
+
+@misc{zhou_zhao_c7b9a40a1ce365d0,
+  title = {DexMem: Powering Dexterity with Visual and Tactile Memory},
+  author = {Haiyang Sun and Haoxiao Wang and Junming Chen and Jingkun Yi and Minrui Huang and Wenyou Yi and Tianle Liang and Hao Chen and Zhou Zhao},
+  year = {2026},
+  doi = {10.48550/arxiv.2612.21537},
+  url = {https://arxiv.org/abs/2612.21537},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：DexMem：用视觉和触觉记忆增强灵活性},
+  abstract = {Dexterous manipulation requires retaining visual cues and contact events as finger motion hides objects and contact signals are no longer available. Existing robotic memory benchmarks mainly evaluate visual recall and procedural tracking, providing limited coverage of memory during finger interaction and the use of tactile history. We introduce DexMemArena, a benchmark that evaluates visual and tactile memory through 18 simulated tasks across four hand embodiments, supported by 720 demonstration episodes. The tasks cover seven patterns across state, sequence, and identity memory, requiring policies to retain earlier evidence and update remembered information as interactions progress. Standard and Ground Truth Memory settings compare task success with and without explicit text describing the required memory. We also introduce DexMemer, a lightweight policy that combines visual history with sampled fingertip forces or contact interval summaries to predict dexterous actions. DexMemer outperforms all five baselines in average success, reaching 34.6% in simulation and 37.1% on seven physical tasks. Across five baseline policies, the best average success rates are 30.7% in simulation and 32.4% on the seven physical tasks, with tactile counting and object identity tracking remaining particularly difficult. DexMemArena provides a systematic test of visual and tactile memory, and DexMemer improves dexterous control with a lightweight design. We plan to release the code and benchmark.},
 }
 
 @misc{zhou_zhao_972c9d4667731244,
@@ -394,7 +461,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2605.29256},
   url = {https://doi.org/10.48550/ARXIV.2605.29256},
-  howpublished = {CoRR},
+  howpublished = {EMNLP (Findings)},
   annotation = {中文辅助译名：DynSess：角色扮演代理的动态会话级评估和优化框架},
   abstract = {Role-playing with large language models is fundamentally a session-level task, requiring agents to sustain character identity and interaction quality across extended multi-turn conversations. Yet existing evaluation and optimization methods remain largely turn-level, failing to capture long-horizon quality. We propose DynSess, a unified session-level framework for role-playing agents. DynSess-Eval scores complete dialogue sessions via rubrics targeting long-horizon behaviors. Leveraging its session-level rewards, we construct high-quality training trajectories through multi-turn lookahead search and train DynSess-Character with two complementary variants: DSPO (off-policy) and GSRPO (on-policy). Experiments show that DynSess-Eval aligns with human judgments substantially better than prior evaluators, and blind human evaluation further shows that DynSess-Character matches the strongest character model despite using substantially fewer parameters, while maintaining strong role consistency and interactive ability. Our dataset and code will be released to facilitate future research.},
 }
@@ -408,6 +475,28 @@
   howpublished = {CoRR},
   annotation = {中文辅助译名：Easy-3Dfy：用于单图像3D场景构建的对象级几何组合},
   abstract = {Single-image 3D scene construction is a fundamental problem in 3D vision. Recent methods such as SAM-3Dfy enable end-to-end reconstruction of 3D assets and their scene layouts, but still struggle with fine-grained scene geometry and asset quality. Meanwhile, specialized 3D object generators provide detailed object geometry, while 3D foundation models offer strong and generalizable spatial understanding. We propose Easy-3Dfy, a compositional workflow that decouples object generation from scene layout estimation, allowing specialized models to fully exploit their respective strengths. An RPF-based aligner then bridges these capabilities by establishing geometric correspondence between object-local meshes and partial scene pointmaps, recovering object layout for scene composition. Without requiring complete scene-level supervision, the proposed workflow consistently outperforms SAM-3Dfy across multiple geometric metrics on Scene-Maker and 3D-FUTURE200. Our results demonstrate that explicit geometric composition can effectively combine high-quality object generation with strong spatial understanding, while enabling the workflow to benefit independently from advances in both 3D object generation and foundation models.},
+}
+
+@misc{zhou_zhao_c33f76e66043738b,
+  title = {EchoMem: Evaluating Implicit Associations in Long-Term Conversational Assistants},
+  author = {Ruofan Hu and Weijie Chen and Rongsheng Zhang and Yidan Lin and Shengyang Xu and Tangjie Lv and Tao Jin and Zhou Zhao},
+  year = {2026},
+  doi = {10.48550/arxiv.2612.05380},
+  url = {https://arxiv.org/abs/2612.05380},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：EchoMem：评估长期对话助手中的隐性关联},
+  abstract = {Memory systems help conversational assistants personalize responses using past interactions. However, the connection between a past memory and the current request is often unstated. This unstated connection is known as an implicit association. Existing benchmarks cover a limited range of implicit association types. They also provide limited evaluation across the memory pipeline. To address these gaps, we introduce EchoMem, a benchmark of 1,309 instances with conversation histories up to 193K tokens. Drawing on regulatory focus theory, EchoMem organizes implicit associations into constraint-oriented (C) and optimization-oriented (O) categories across nine subtypes. Each instance pairs a current request with a target memory and a bridging relation that explains why the memory should inform the response. For evaluation, instance-specific rubrics score end-to-end responses, while stage-wise metrics assess memory retention, delivery, and utilization. We evaluate 11 systems spanning four memory architecture families. On average, systems retain 98.1% of eligible target memories in the store but achieve an effective delivery rate of only 52.4%. Even after full delivery, memories are not always effectively utilized, with C associations achieving higher utilization than O associations. Our code and benchmark are available at https://github.com/Collab-Gen/EchoMem.},
+}
+
+@misc{zhou_zhao_ce36c717a049f5fe,
+  title = {EviCraft: Can Minecraft Agents Find What They Cannot See?},
+  author = {Wenyou Yi and Lantian Zhang and Guanlin Chen and Xingqiu Xu and Haiyang Sun and Minrui Huang and Tianle Liang and Hao Chen and Haorui Xu and Zhou Zhao},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.32765},
+  url = {https://arxiv.org/abs/2611.32765},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：EviCraft：Minecraft 代理能找到他们看不见的东西吗？},
+  abstract = {In Minecraft, a common testbed for embodied agents, semantic tools such as mineBlock pick targets from the simulator's loaded world state without a visibility test, so a buried ore the agent has never seen is one call away, and scores cannot show whether the agent searched. We formalize the missing requirement as evidence closure: every decision of an agent system, including those inside its tools, may depend on the world only through facts for which the agent holds evidence. EviCraft is a runtime and benchmark that enforces closure below the agent and makes the admission rule an experimental variable: a perception-grounded regime (G) admits only what is in line of sight or returned by the agent's own actions, and a loaded-state regime (L) reproduces standard tool stacks, with agents, tools, and worlds held fixed. On Survival, the regime effect exceeds the strongest agent's lead: under G, three mid-sized agents reach the diamond in 32%-40% of runs, against 76%-94% under L, and the strongest agent under G scores below each of them under L. In two models, removing only the line-of-sight test closes 93%-96% of the score gap, and loading state only inside tools recovers 70%-98%, so safeguards on observations and queries leave most of the leak open. In open-ended acquisition, the gain from L concentrates in items that depend on buried resources or mobs. Code and benchmark are available at https://github.com/AllenReder/EviCraft},
 }
 
 @misc{zhou_zhao_f2766d705646f869,
@@ -454,12 +543,23 @@
   abstract = {Current video editing models often rely on expensive paired video data, which limits their practical scalability. In essence, most video editing tasks can be formulated as a decoupled spatiotemporal process, where the temporal dynamics of the pretrained model are preserved while spatial content is selectively and precisely modified. Based on this insight, we propose ImVideoEdit, an efficient framework that learns video editing capabilities entirely from image pairs. By freezing the pre-trained 3D attention modules and treating images as single-frame videos, we decouple the 2D spatial learning process to help preserve the original temporal dynamics. The core of our approach is a Predict-Update Spatial Difference Attention module that progressively extracts and injects spatial differences. Rather than relying on rigid external masks, we incorporate a Text-Guided Dynamic Semantic Gating mechanism for adaptive and implicit text-driven modifications. Despite training on only 13K image pairs for 5 epochs with exceptionally low computational overhead, ImVideoEdit achieves editing fidelity and temporal consistency comparable to larger models trained on extensive video datasets.},
 }
 
+@misc{zhou_zhao_7dc7eb105054fd34,
+  title = {LedgerSVG: Requirement-Ledger Evaluation for Broad-Coverage SVG Generation and Stateful Editing},
+  author = {Minrui Huang and MiuYi Chan and Jiaxin Li and Zhimeng Zhang and Haiyang Sun and Wenyou Yi and Hao Chen and Zhou Zhao},
+  year = {2026},
+  doi = {10.48550/arxiv.2612.18432},
+  url = {https://arxiv.org/abs/2612.18432},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：LedgerSVG：面向广覆盖SVG生成和有状态编辑的需求账本评估},
+  abstract = {Multimodal large language models can generate Scalable Vector Graphics (SVG) from text or images and edit existing designs. In real design work, however, each new instruction must be applied without breaking the existing design or the requests made before it. Current SVG benchmarks focus on icons and single-turn tasks, and their similarity metrics and holistic scores can obscure unmet requirements. It therefore remains unclear whether models can satisfy new requests while preserving earlier ones. To fill this gap, we present LedgerSVG, a benchmark of 168 source designs from six families and 600 test tasks with 2,840 atomic goals over five task cells, including sequential editing on the model's own outputs. Scoring follows a requirement ledger that accepts a submission only when it meets every current goal and keeps every previously met requirement still in force. For affordable evaluation, we distill our human-validated teacher judge into a 4B student for single-request tasks. Across 20 methods, we find that even the strongest frontier models fail a large share of requests, open-weight models up to 31B parameters lag far behind, and few sequential-editing trajectories pass every step. Moreover, self-revision often breaks already accepted drafts. As a proof of concept, we use the student as the reward for reinforcement learning under teacher audits, which yields a small gain on Qwen3.8-27B. By constructing this requirement-grounded benchmark, we provide a testbed for evaluatin},
+}
+
 @misc{zhou_zhao_988eb270162bf4ef,
   title = {MARS-Sep: Multimodal-Aligned Reinforced Sound Separation},
   author = {Zihan Zhang and Jingyuan Chen and Dongjie Fu and Zhennan Jiang and Xize Cheng and Zhou Zhao and Tao Jin},
   year = {2026},
   doi = {10.48550/ARXIV.2510.10509},
-  url = {https://doi.org/10.48550/ARXIV.2510.10509},
+  url = {https://proceedings.iclr.cc/paper_files/paper/2026/hash/86bd650f85480c595ecab29081a3774e-Abstract-Conference.html},
   howpublished = {ICLR},
   annotation = {中文辅助译名：MARS-Sep：多模态强化声音分离},
   abstract = {Universal sound separation faces a fundamental misalignment: models optimized for low-level signal metrics often produce semantically contaminated outputs, failing to suppress perceptually salient interference from acoustically similar sources. We introduce a preference alignment perspective, analogous to aligning LLMs with human intent. To address this, we introduce MARS-Sep, a reinforcement learning framework that reformulates separation as decision making. Instead of simply regressing ground-truth masks, MARS-Sep learns a factorized Beta mask policy that is steered by a preference reward model and optimized by a stable, clipped trust-region surrogate. The reward, derived from a progressively-aligned audio-text-vision encoder, directly incentivizes semantic consistency with query prompts. Extensive experiments on multiple benchmarks demonstrate consistent gains in Text-, Audio-, and Image-Queried separation, with notable improvements in signal metrics and semantic quality. Our code is available at https://github.com/mars-sep/MARS-Sep. Sound separation samples are available at https://mars-sep.github.io/.},
@@ -471,9 +571,20 @@
   year = {2026},
   doi = {10.48550/ARXIV.2609.07047},
   url = {https://doi.org/10.48550/ARXIV.2609.07047},
-  howpublished = {CoRR},
+  howpublished = {EMNLP (Findings)},
   annotation = {中文辅助译名：MEMOBench：机器人操作的进程级内存基准},
   abstract = {Robotic manipulation often requires acting on information that is no longer visible, yet Vision-Language-Action policies are usually evaluated when the current observation largely determines the next action. Existing robotic memory benchmarks expose this gap, but they still rely mainly on final task success and therefore conflate forgetting with manipulation failure. We present \textbfMEMOBench, a benchmark for process level memory evaluation in robotic manipulation. MEMOBench includes 30 history dependent tasks, 1,500 expert demonstrations, and 4,200 executable checkpoint instances from 84 templates. Each checkpoint pairs coarse to fine language with a simulator predicate and labels one memory operation: Storage, Update, or Compression. These annotations define Memory Storage Rate, Memory Update Rate, and Memory Compression Rate, which measure memory fidelity alongside task success. Across standard and memory augmented VLA policies, the strongest memory module baseline reaches only 31.9\% average success rate, and high storage often coexists with weak update and compression. Checkpoint language also supervises semantic, contrastive, and framewise memory alignment objectives, yielding modest gains across different memory operations. MEMOBench provides a diagnostic evaluation suite and training supervision for memory grounded robotic policies. The project page is available at https://github.com/Collab-Gen/MEMOBench.},
+}
+
+@misc{zhou_zhao_f253023a677c9d3e,
+  title = {MSESpace: Benchmarking Multi-Shot Video Editing},
+  author = {Jiayang Xu and Majun Zhang and Xiaoda Yang and Jinting Wang and Sashuai Zhou and Zehan Wang and Siyu Chen and Changhao Pan and Chenyuhao Wen and Fan Zhuo and Zhou Zhao},
+  year = {2026},
+  doi = {10.48550/arxiv.2612.10998},
+  url = {https://arxiv.org/abs/2612.10998},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：MSESpace：多镜头视频编辑基准测试},
+  abstract = {Multi-shot video editing requires models to identify the intended edit scope, propagate changes across discontinuous target occurrences, and preserve unrelated content---capabilities not isolated by existing clip-level benchmarks. We introduce MSESpace, a benchmark comprising 560 human-verified source-video--instruction pairs across nine task families, spanning per-entity, global, and shot-specific complex edits. We further construct a real-source split with 270 annotated editing pairs to examine source-domain effects for a selected subset of systems. MSESpace provides shot-level annotations and a diagnostic protocol covering shot-count reliability, frame-level visual quality, edit success, cross-shot propagation, content preservation, and temporal-anchor fidelity. Evaluations of open- and closed-source systems show that visually plausible outputs often mask weak structural control: stronger edits can compromise preservation, while conservative edits remain incomplete or inconsistently propagated. MSESpace supports systematic diagnosis and development of more controllable multi-shot video editors. Project repository: https://github.com/1339354001/MSESpace.},
 }
 
 @misc{zhou_zhao_8c3107da8c4f034f,
@@ -509,6 +620,17 @@
   abstract = {We present Pumpire, a unified benchmark for evaluating metric point-pair distance estimation capability of both image- and video-level 3D foundation models, with or without depth priors. In contrast to previous approaches that normally evaluate depth and camera intrinsics separately or evaluate point-clouds with geometric similarity metrics, which cannot directly reflect models' point-to-point distance estimation capability, Pumpire directly assesses point-to-point distances from the reconstructed geometry. To this end, we collect a large-scale and diverse dataset (pumpire-6k) comprising 100 real-world scenes, each annotated with physically measured point-pair distances and containing 64 frames, for a total of 6,400 frames. Building on this dataset, we establish a holistic evaluation protocol that covers both image- and video-level 3D foundation models and enables direct assessment of point-pair distance errors and cross-setting comparison. We conduct extensive experiments across 29 baseline configurations of representative 3D foundation models and provide a comprehensive analysis of the results. By offering this benchmark, we target the more fundamental ability to perceive and estimate physical scale in the reconstructed 3D space, which prior evaluation protocols have largely overlooked. The project page can be found at https://pumpire.github.io/},
 }
 
+@misc{zhou_zhao_1d746905dd7b7ac5,
+  title = {Reveris: Adaptive Reference Conditioning for Few-Step Visual Effect Transfer},
+  author = {Jiayang Xu and Majun Zhang and Siyu Chen and Changhao Pan and Zehan Wang and Xiaoda Yang and Fan Zhuo and Chenyuhao Wen and Zhou Zhao},
+  year = {2026},
+  doi = {10.48550/arxiv.2612.30295},
+  url = {https://arxiv.org/abs/2612.30295},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：Reveris：少步视觉效果迁移的自适应参考调节},
+  abstract = {Advances in visual generative models have expanded digital content creation, where creators seek to reuse distinctive effects across subjects and scenes. Reference videos provide concrete demonstrations of transformations that are difficult to specify through text alone, but also entangle the intended effect with reference-specific content. Faithful visual effect transfer therefore requires capturing the relevant change evidence while adapting its influence to the target. We introduce Reveris, a four-stage training framework spanning reference adaptation, modulation calibration, multi-source guidance, and few-step distillation. Within a shared image-to-video backbone, we combine clean-reference temporal variation with caption-conditioned content matching and target-conditioned modulation to adapt reference evidence to new content. We further coordinate target and reference conditions through multi-source classifier-free guidance, and distill this guided behavior through distribution matching into a four-step generator. We also construct a curated dataset of 49,194 videos spanning 350 effect types in 13 families to support learning shared effect behavior across diverse subjects and scenes. Experiments demonstrate strong overall transfer performance, with consistent improvements in effect fidelity, source preservation, and visual quality. Our project demo is available at https://reveris123.github.io/reveris/.},
+}
+
 @misc{zhou_zhao_49fe5fbc9d7b3e3f,
   title = {SDiaReward: Modeling and Benchmarking Spoken Dialogue Rewards with Modality and Colloquialness},
   author = {Yifu Chen and Jingyu Lu and Fan Zhuo and Xize Cheng and Changhao Pan and Chenyuhao Wen and Xueyi Pu and Yuhan Wang and Tianle Liang and Zhou Zhao},
@@ -535,9 +657,10 @@
   title = {SpatialHand: Generative Object Manipulation from 3D Prespective},
   author = {Zehan Wang and Luping Liu and Hengshuang Zhao and Siyu Chen and Xize Cheng and Jialei Wang and Kaihang Pan and Ziang Zhang and Zhou Zhao},
   year = {2026},
-  url = {https://dblp.org/rec/conf/iclr/WangWCZLCPZZ26},
+  url = {https://proceedings.iclr.cc/paper_files/paper/2026/hash/76163d0ce21077a783c9f8d42ed63303-Abstract-Conference.html},
   howpublished = {ICLR},
   annotation = {中文辅助译名：SpatialHand：从 3D 角度进行生成对象操作},
+  abstract = {We introduce SpatialHand, a novel framework for generative object insertion with precise 3D control. Current generative object manipulation methods primarily operate within the 2D image plane, but often fail to grasp 3D scene complexities, leading to ambiguities in an object's 3D position, orientation, and occlusion relations. SpatialHand addresses this by conceptualizing object insertion from a true ``3D perspective," enabling manipulation with a complete 6 Degrees-of-Freedom (6DoF) controllability. Specifically, our solution naturally and implicitly encodes the 6DoF pose condition by decomposing it into 2D location (via masked image), depth (via composited depth map), and 3D orientation (embedded into latent features). To overcome the scarcity of paired training data, we develop an automated data construction pipeline using synthetic 3D assets, rendering, and subject-driven generation, complemented by visual foundation models for pose estimation. We further design a multi-stage training scheme to progressively drive SpatialHand to robustly follow multiple complex conditions. Extensive experiments reveal our approach's superiority over existing alternatives and its great potential for enabling more versatile and intuitive AR/VR-like object manipulation within images.},
 }
 
 @misc{zhou_zhao_eb969a5fd56a3863,
@@ -679,6 +802,17 @@
   howpublished = {CoRR},
   annotation = {中文辅助译名：WavBench：端到端口语对话模型的推理、口语和副语言学基准测试},
   abstract = {With the rapid integration of advanced reasoning capabilities into spoken dialogue models, the field urgently demands benchmarks that transcend simple interactions to address real-world complexity. However, current evaluations predominantly adhere to text-generation standards, overlooking the unique audio-centric characteristics of paralinguistics and colloquialisms, alongside the cognitive depth required by modern agents. To bridge this gap, we introduce WavBench, a comprehensive benchmark designed to evaluate realistic conversational abilities where prior works fall short. Uniquely, WavBench establishes a tripartite framework: 1) Pro subset, designed to rigorously challenge reasoning-enhanced models with significantly increased difficulty; 2) Basic subset, defining a novel standard for spoken colloquialism that prioritizes "listenability" through natural vocabulary, linguistic fluency, and interactive rapport, rather than rigid written accuracy; and 3) Acoustic subset, covering explicit understanding, generation, and implicit dialogue to rigorously evaluate comprehensive paralinguistic capabilities within authentic real-world scenarios. Through evaluating five state-of-the-art models, WavBench offers critical insights into the intersection of complex problem-solving, colloquial delivery, and paralinguistic fidelity, guiding the evolution of robust spoken dialogue models. The benchmark dataset and evaluation toolkit are available at https://naruto-2024.github.io/wavbench.git},
+}
+
+@misc{zhou_zhao_98cd40cbc7eea0d6,
+  title = {WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models},
+  author = {Tianle Liang and Chong Deng and Yifu Chen and Shengpeng Ji and Yijun Chen and Jingyu Lu and Qian Chen and Xiangang Li and Xiaoda Yang and Changhao Pan and Yangzhuo Li and Fan Zhuo and Zhou Zhao},
+  year = {2026},
+  doi = {10.48550/arxiv.2612.18324},
+  url = {https://arxiv.org/abs/2612.18324},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：WaveRL：用于大规模音频语言模型中表达性语音蒸馏的强化学习},
+  abstract = {Large Audio Language Models (LALMs) must not only generate semantically correct responses but also produce natural, appropriate, and expressive speech. However, compared with specialized text-to-speech (TTS) models, current LALMs still lag in acoustic expressiveness. Transferring specialized TTS capabilities to LALMs is therefore an important direction for improving speech expressiveness. On-policy distillation (OPD) offers a promising approach to this transfer by leveraging teacher feedback on the student's outputs. However, conventional token-level OPD relies on compatible output representations between teacher and student models. Since LALMs and specialized TTS models often employ different speech tokenizers and codebook structures, directly matching their output distributions is challenging. We propose WaveRL, a reinforcement learning framework that uses waveforms as a common interface to distill expressive speech generation capabilities from specialized TTS models into LALMs without requiring shared speech vocabularies or explicit token alignment. Specifically, WaveRL decodes student-generated speech into waveforms and encodes them using a frozen TTS teacher. Given the response text and target expressive conditions, the teacher computes the candidate speech's conditional log likelihood as an acoustic reward. We combine this reward with semantic rewards and speech quality constraints, and employ Group Relative Policy Optimization (GRPO) to optimize the student policy. Exp},
 }
 
 @misc{zhou_zhao_18a57f98b29780d4,
@@ -1013,9 +1147,10 @@
   title = {Dataflow-Guided Neuro-Symbolic Language Models for Type Inference},
   author = {Yao Wan and Ge Li and Hongyu Zhang and Xuanhua Shi and Hai Jin and Wenbin Jiang and Zheng Wang and Zhou Zhao},
   year = {2025},
-  url = {https://dblp.org/rec/conf/icml/00010000S0025},
+  url = {https://proceedings.mlr.press/v267/li25cj.html},
   howpublished = {ICML},
   annotation = {中文辅助译名：用于类型推断的数据流引导神经符号语言模型},
+  abstract = {Language Models (LMs) are increasingly used for type inference, aiding in error detection and software development. Some real-world deployments of LMs require the model to run on local machines to safeguard the intellectual property of the source code. This setting often limits the size of the LMs that can be used. We present Nester, the first neuro-symbolic approach that enhances LMs for type inference by integrating symbolic learning without increasing model size. Nester breaks type inference into sub-tasks based on the data and control flow of the input code, encoding them as a modular high-level program. This program executes multi-step actions, such as evaluating expressions and analyzing conditional branches of the target code, combining static typing with LMs to infer potential types. Evaluated on the ManyTypes4Py dataset in Python, Nester outperforms two state-of-the-art type inference methods (HiTyper and TypeGen), achieving 70.7% Top-1 Exact Match, which is 18.3% and 3.6% higher than HiTyper and TypeGen, respectively. For complex type annotations like typing. Optional and typing. Union, Nester achieves 51.0% and 16.7%, surpassing TypeGen by 28.3% and 5.8%.},
 }
 
 @misc{panorama_e298ea16b5bc_6036de6d8637e59f,
@@ -1059,6 +1194,7 @@
   url = {https://doi.org/10.52202/085713-0398},
   howpublished = {NeurIPS},
   annotation = {中文辅助译名：AHa-Bench：大型音频语言模型中的音频幻觉基准测试},
+  abstract = {Hallucinations present a significant challenge in the development and evaluation of large language models (LLMs), directly affecting their reliability and accuracy. While notable advancements have been made in research on textual and visual hallucinations, there is still a lack of a comprehensive benchmark for evaluating auditory hallucinations in large audio language models (LALMs). To fill this gap, we introduce AHa-Bench , a systematic and comprehensive benchmark for audio hallucinations. Audio data, in particular, uniquely combines the multi-attribute complexity of visual data with the semantic richness of textual data, leading to auditory hallucinations that share characteristics with both visual and textual hallucinations. Based on the source of these hallucinations, AHa-Bench categorizes them into semantic hallucinations, acoustic hallucinations, and semantic-acoustic confusion hallucinations. In addition, we systematically evaluate seven open-source local perception language models (LALMs), demonstrating the challenges these models face in audio understanding, especially when it comes to jointly understanding semantic and acoustic information. Through the development of a comprehensive evaluation framework, AHa-Bench aims to enhance the robustness and stability of LALMs, fostering more reliable and nuanced audio understanding in LALMs. The benchmark dataset is available at \urlhttps://huggingface.co/datasets/ahabench/AHa-Bench.},
 }
 
 @misc{zhou_zhao_fb6769349e038455,
@@ -1069,6 +1205,7 @@
   url = {https://doi.org/10.52202/085713-2332},
   howpublished = {NeurIPS},
   annotation = {中文辅助译名：AnomalyCoT：多模态大型语言模型的多场景思想链数据集},
+  abstract = {Industrial Anomaly Detection (IAD) is an indispensable quality control technology in modern production processes. Recently, on account of the outstanding visual comprehension and cross-domain knowledge transfer capabilities of multimodal large language models (MLLMs), existing studies have explored the application of MLLMs in the IAD domain and established some multimodal IAD datasets. However, although the latest datasets contain various fundamental IAD tasks, they formulate tasks in a general question-and-answer format lacking a rigorous reasoning process, and they are relatively limited in the diversity of scenarios, which restricts their reliability in practical applications. In this paper, we propose AnomalyCoT, a multimodal Chain-of-Thought (CoT) dataset for multi-scenario IAD tasks. It consists of 37,565 IAD samples with the CoT data and is defined by challenging composite IAD tasks. Meanwhile, the CoT data for each sample provides precise coordinates of anomaly regions, thereby improving visual comprehension of defects across different types. AnomalyCoT is constructed through a systematic pipeline and involves multiple manual operations. Based on AnomalyCoT, we conducted a comprehensive evaluation of various mainstream MLLMs and fine-tuned representative models in different ways. The final results show that Gemini-2.0-flash achieved the best performance in the direct evaluation with an accuracy rate of 59.6\%, while Llama 3.2-Vision achieves the best performance after},
 }
 
 @misc{zhou_zhao_330e2e9268c749a2,
@@ -1163,9 +1300,10 @@
   title = {EcoFace: Audio-Visual Emotional Co-Disentanglement Speech-Driven 3D Talking Face Generation},
   author = {Mengze Li and Shengyu Zhang and Jiajian Xie and Chengfei Lv and Zhou Zhao and Fei Wu},
   year = {2025},
-  url = {https://dblp.org/rec/conf/iclr/XieZLLZW25},
+  url = {https://proceedings.iclr.cc/paper_files/paper/2025/hash/fc014449bb7cf2d2add0f734cbb40006-Abstract-Conference.html},
   howpublished = {ICLR},
   annotation = {中文辅助译名：EcoFace：视听情感共解纠缠语音驱动的 3D 说话人脸生成},
+  abstract = {Speech-driven 3D facial animation has attracted significant attention due to its wide range of applications in animation production and virtual reality. Recent research has explored speech-emotion disentanglement to enhance facial expressions rather than manually assigning emotions. However, this approach face issues such as feature confusion, emotions weakening and mean-face. To address these issues, we present EcoFace, a framework that (1) proposes a novel collaboration objective to provide a explicit signal for emotion representation learning from the speaker's expressive movements and produced sounds, constructing an audio-visual joint and coordinated emotion space that is independent of speech content. (2) constructs a universal facial motion distribution space determined by speech features and implement speaker-specific generation. Extensive experiments show that our method achieves more generalized and emotionally realistic talking face generation compared to previous methods.},
 }
 
 @misc{zhou_zhao_de7dc4a90270d536,
@@ -1448,7 +1586,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2509.04379},
   url = {https://doi.org/10.48550/ARXIV.2509.04379},
-  howpublished = {CoRR},
+  howpublished = {ICME},
   annotation = {中文辅助译名：SSGaussian：语义感知和结构保留 3D 风格迁移},
   abstract = {Recent advancements in neural representations, such as Neural Radiance Fields and 3D Gaussian Splatting, have increased interest in applying style transfer to 3D scenes. While existing methods can transfer style patterns onto 3D-consistent neural representations, they struggle to effectively extract and transfer high-level style semantics from the reference style image. Additionally, the stylized results often lack structural clarity and separation, making it difficult to distinguish between different instances or objects within the 3D scene. To address these limitations, we propose a novel 3D style transfer pipeline that effectively integrates prior knowledge from pretrained 2D diffusion models. Our pipeline consists of two key stages: First, we leverage diffusion priors to generate stylized renderings of key viewpoints. Then, we transfer the stylized key views onto the 3D representation. This process incorporates two innovative designs. The first is cross-view style alignment, which inserts cross-view attention into the last upsampling block of the UNet, allowing feature interactions across multiple key views. This ensures that the diffusion model generates stylized key views that maintain both style fidelity and instance-level consistency. The second is instance-level style transfer, which effectively leverages instance-level consistency across stylized key views and transfers it onto the 3D representation. This results in a more structured, visually coherent, and artistic},
 }
@@ -1505,6 +1643,7 @@
   url = {https://doi.org/10.52202/085713-2630},
   howpublished = {NeurIPS},
   annotation = {中文辅助译名：ThinkSound：用于音频生成和编辑的多模式大语言模型的思想链推理},
+  abstract = {While end-to-end video-to-audio generation has greatly improved, producing high-fidelity audio that authentically captures the nuances of visual content remains challenging. Like professionals in the creative industries, this generation requires sophisticated reasoning about items such as visual dynamics, acoustic environments, and temporal relationships. We present ThinkSound, a novel framework that leverages Chain-of-Thought (CoT) reasoning to enable stepwise, interactive audio generation and editing for videos. Our approach decomposes the process into three complementary stages: foundational foley generation that creates semantically coherent soundscapes, interactive object-centric refinement through precise user interactions, and targeted editing guided by natural language instructions. At each stage, a multimodal large language model generates contextually aligned CoT reasoning that guides a unified audio foundation model. Furthermore, we introduce AudioCoT, a comprehensive dataset with structured reasoning annotations that establishes connections between visual content, textual descriptions, and sound synthesis. Experiments demonstrate that ThinkSound achieves state-of-the-art performance in video-to-audio generation across both audio metrics and CoT metrics, and excels in the out-of-distribution Movie Gen Audio benchmark. The project page is available at https://ThinkSound-Project.github.io.},
 }
 
 @misc{zhou_zhao_be438b8e3c60dc6e,
@@ -1526,15 +1665,17 @@
   url = {https://doi.org/10.52202/085713-5322},
   howpublished = {NeurIPS},
   annotation = {中文辅助译名：Vinci：使用强化学习的统一模型进行文本到图像生成的深度思考},
+  abstract = {With the continuous development of large language models and reasoning chain technologies, the potential of deep reasoning based on reinforcement learning has shown remarkable promise in multi-task scenarios. However, existing unified models have yet to achieve end-to-end integration in image generation and understanding tasks, limiting the model’s self-reflection ability and the realization of cross-modal reasoning chains. To address this, we propose Vinic, a novel framework designed to enable interleaved image generation and understanding through deep reasoning capabilities. We leverage a small amount of multimodal chain-of-thought (MCoT) data for cold-start and employ reinforcement learning to guide the integration of image generation and understanding tasks. Additionally, we introduce a momentum-based reward function, which dynamically adjusts the reward distribution by considering historical improvements, ensuring the stability of the model across multiple generations. Experimental results demonstrate that integrating MCoT can achieve a +22% improvement over the base model on Geneval, effectively enhancing both image generation quality and instruction alignment capabilities.},
 }
 
 @misc{zhou_zhao_537c9c5121180ccc,
   title = {VoxDialogue: Can Spoken Dialogue Systems Understand Information Beyond Words?},
   author = {Zehan Wang and Rongjie Huang and Dongjie Fu and Jingyu Lu and Shengpeng Ji and Boyang Zhang and Xize Cheng and Ruofan Hu and Xiaoda Yang and Zhou Zhao and Tao Jin},
   year = {2025},
-  url = {https://dblp.org/rec/conf/iclr/ChengHYLF0J0Z0025},
+  url = {https://proceedings.iclr.cc/paper_files/paper/2025/hash/011df158529ddceb5f2f7a65f2732a5a-Abstract-Conference.html},
   howpublished = {ICLR},
   annotation = {中文辅助译名：VoxDialogue：口语对话系统能否理解言语之外的信息？},
+  abstract = {With the rapid advancement of large models, voice assistants are gradually acquiring the ability to engage in open-ended daily conversations with humans. However, current spoken dialogue systems often overlook multi-modal information in audio beyond text, such as speech rate, volume, emphasis, and background sounds. Relying solely on Automatic Speech Recognition (ASR) can lead to the loss of valuable auditory cues, thereby weakening the system’s ability to generate contextually appropriate responses. To address this limitation, we propose \textbfVoxDialogue, a comprehensive benchmark for evaluating the ability of spoken dialogue systems to understand multi-modal information beyond text. Specifically, we have identified 12 attributes highly correlated with acoustic information beyond words and have meticulously designed corresponding spoken dialogue test sets for each attribute, encompassing a total of 4.5K multi-turn spoken dialogue samples. Finally, we evaluated several existing spoken dialogue models, analyzing their performance on the 12 attribute subsets of VoxDialogue. Experiments have shown that in spoken dialogue scenarios, many acoustic cues cannot be conveyed through textual information and must be directly interpreted from the audio input. In contrast, while direct spoken dialogue systems excel at processing acoustic signals, they still face limitations in handling complex dialogue tasks due to their restricted context understanding capabilities. All data and code},
 }
 
 @misc{zhou_zhao_584359d84a3a6c28,

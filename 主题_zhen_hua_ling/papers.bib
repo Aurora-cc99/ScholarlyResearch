@@ -264,6 +264,7 @@
   url = {https://doi.org/10.1145/3803803},
   howpublished = {ACM Trans. Intell. Syst. Technol.},
   annotation = {中文辅助译名：通过增强的编辑锚压缩进行可靠的批量顺序模型编辑},
+  abstract = {Large language models (LLMs) often suffer from outdated or incorrect knowledge, prompting ongoing research into efficient model editing. Existing methods, however, mainly target individual knowledge facts. When multiple facts need to be edited in a coherent sequence, they frequently lead to deviations or even breakdowns in model’s general abilities. This problem intensifies in batch-sequential editing, where multiple facts are updated simultaneously, compared to single-sequential editing. In this work, by analyzing the parameter matrix, we identify that the degradation stems from unintended modifications that should ideally remain unaffected. These changes accumulate with the number and batch size of edits, ultimately harming editing performance and general abilities. To address this, we propose Batch-Aware Editing Anchor Compression (B-EAC), a framework tailored for sequential model editing. B-EAC dynamically selects essential anchors for each edit while compressing the influence on nearby parameters. It adopts a layer-wise anchor selection strategy to prevent anchor conflicts during concurrent edits and introduces a rolling anchor refresh mechanism to enhance adaptability across batches. Experiments conducted on three LLMs across four tasks demonstrate that B-EAC effectively suppresses deviation during model editing, achieving a 36.54% performance improvement compared to the case without it. Our work offers a practical and theoretically grounded framework for updating LLMs },
 }
 
 @misc{zhen_hua_ling_ac4d671d3db62abc,
@@ -309,6 +310,16 @@
   abstract = {Knowledge editing aims to efficiently modify the internal knowledge of large language models (LLMs) without compromising their other capabilities. The prevailing editing paradigm, which appends an update matrix to the original parameter matrix, has been shown by some studies to damage key numerical stability indicators (such as condition number and norm), thereby reducing editing performance and general abilities, especially in sequential editing scenario. Although subsequent methods have made some improvements, they remain within the additive framework and have not fundamentally addressed this limitation. To solve this problem, we analyze it from both statistical and mathematical perspectives and conclude that multiplying the original matrix by an orthogonal matrix does not change the numerical stability of the matrix. Inspired by this, different from the previous additive editing paradigm, a multiplicative editing paradigm termed Multiplicative Orthogonal Sequential Editing (MOSE) is proposed. Specifically, we first derive the matrix update in the multiplicative form, the new knowledge is then incorporated into an orthogonal matrix, which is multiplied by the original parameter matrix. In this way, the numerical stability of the edited matrix is unchanged, thereby maintaining editing performance and general abilities. We compared MOSE with several current knowledge editing methods, systematically evaluating their impact on both editing performance and the general abilities },
 }
 
+@misc{zhen_hua_ling_3b6411b92c3434a7,
+  title = {Linguistic fingerprinting: current status, development, and future directions},
+  author = {Noé Xiu and Yuan Wang and Wenmei Li and Rudolph Sock and Béatrice Vaxelaire and Zhen-Hua Ling},
+  year = {2026},
+  doi = {10.1016/j.langsci.2025.101789},
+  url = {https://doi.org/10.1016/j.langsci.2025.101789},
+  howpublished = {Language Sciences},
+  annotation = {中文辅助译名：语言指纹识别：现状、发展与未来方向},
+}
+
 @misc{zhen_hua_ling_d2dc221c26d76ff1,
   title = {Is Semantics Enough for Speech Mean Opinion Score Prediction?},
   author = {Tianyu Lan and Yufei Shi and Hui-Peng Du and Yang Ai and Hong-Hao Sun and Zhen-Hua Ling},
@@ -328,6 +339,18 @@
   url = {https://doi.org/10.21437/INTERSPEECH.2026-2346},
   howpublished = {INTERSPEECH},
   annotation = {中文辅助译名：语音匿名化中考虑针孔效应减少说话人残留},
+  abstract = {Voice anonymization aims to protect privacy by suppressing speaker identity while preserving linguistic content and prosody. However, residual speaker attributes in non-identity representations may still increase linkability and weaken privacy protection. To this end, this paper proposes a fine-tuning strategy with a pinhole loss for well-trained voice anonymization frameworks to further reduce residual speaker attributes. Inspired by the pinhole effect, the pinhole loss measures the linkability of anonymized utterances from the same source speaker. By minimizing this loss, linkability is reduced, thereby improving privacy protection. Experiments on multiple anonymization frameworks, pseudo-speaker generation methods, and datasets show improved privacy protection while maintaining utility. Audio samples can be found in https://anonymous.4open.science/r/Pinhole-loss-fine-tunning-4628.},
+}
+
+@misc{zhen_hua_ling_537ec60aa72ca574,
+  title = {Three Lenses on Linguistic Knowledge in Pretrained Transformers: A Phenomenon-Centered Review},
+  author = {Yizhe Wang and Zhen-Hua Ling},
+  year = {2026},
+  doi = {10.21203/rs.3.rs-10776566/v1},
+  url = {https://doi.org/10.21203/rs.3.rs-10776566/v1},
+  howpublished = {Research Square},
+  annotation = {中文辅助译名：预训练变换器中语言知识的三种视角：以现象为中心的综述},
+  abstract = {Pretrained Transformer language models display substantial linguistic abilities, but evidence about their linguistic knowledge remains divided across representational, behavioral, and mechanistic traditions. This review compares these evidential lenses across three focal cases in English pretrained Transformers: subject--verb agreement, negation, and compositional generalization. It synthesizes a corpus of studies coded for target variable, model regime, and behavioral contrast. Three distinct configurations emerge. Agreement provides the clearest convergence. In selected matched paradigms, grammatical number can be decoded, manipulated, and linked to verb-form behavior. Negation shows a detection--application mismatch. Marker and scope information are recoverable from internal states, but model predictions do not reliably reflect the meaning of the negated proposition. Compositional generalization shows fragmentation. Positive evidence appears at each evidential level, but the studies target different forms of composition and do not support a single integrated account. We interpret these configurations through two properties: whether a relevant structure can be isolated in internal states and whether manipulating it changes matched behavior. This accessibility-and-use diagnostic identifies what current evidence establishes, where its limits lie, and which matched cross-level tests are needed next.},
 }
 
 @misc{zhen_hua_ling_624c8e526637aac4,
@@ -469,6 +492,7 @@
   url = {https://doi.org/10.24963/IJCAI.2026/654},
   howpublished = {IJCAI/ECAI},
   annotation = {中文辅助译名：FunCineForge：用于不同电影场景中零镜头电影配音的统一数据集管道和模型},
+  abstract = {Movie dubbing is the task of synthesizing speech from scripts conditioned on video scenes, requiring accurate lip sync, faithful timbre transfer, and proper modeling of character identity and emotion. However, existing methods face two major limitations: (1) high-quality multimodal dubbing datasets are limited in scale, suffer from high word error rates, contain sparse annotations, rely on costly manual labeling, and are restricted to monologue scenes, all of which hinder effective model training; (2) existing dubbing models rely solely on the lip region to learn audio-visual alignment, which limits their applicability to complex live-action cinematic scenes, and exhibit suboptimal performance in lip sync, speech quality, and emotional expressiveness. To address these issues, we propose FunCineForge, which comprises an end-to-end production pipeline for large-scale dubbing datasets and an MLLM-based dubbing model designed for diverse cinematic scenes. The pipeline enables the construction of the first television dubbing dataset, CineDub, which serves as a high-quality foundation for training and evaluation. Building on this, our dubbing model effectively captures multimodal cues and supports complex dubbing scenarios, including monologue, narration, dialogue, and multi-speaker settings. Experiments demonstrate that our approach consistently outperforms state-of-the-art methods in audio quality, word error rate, lip sync, temporal alignment, timbre transfer, and instruction fo},
 }
 
 @misc{zhen_hua_ling_21cc9992ffc5b5f2,
@@ -480,6 +504,17 @@
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：GenesisFunc：多智能体数据生成，用于准确且可泛化的函数调用},
   abstract = {Large Language Models (LLMs) extend their capabilities through function-calling (FC), which relies on training data with high quality, diversity, and broad coverage of scenario. However, obtaining and annotating real function-calling data is challenging, while synthetic data from existing pipelines often suffers from unreliable APIs, limited tool scalability, insufficient diversity, and weak quality control. To address these, we present GenesisFunc, an automated pipeline for generating FC training data. Starting from reliable tools in widely used public benchmarks, our GenesisFunc employs a multi-agent framework to support a dialogue generation system that produces conversations spanning diverse scenarios, while maintaining both diversity and quality throughout the process. The accuracy of the data is further reinforced through a multi-stage evaluation system. We fine-tune an 8B LLM on the synthetic dataset and show through extensive experiments that it outperforms similarly sized open-source models in in-domain FC performance and out-of-domain generalization, while reaching FC capabilities comparable to some of the latest API-based models. In addition, our method demonstrates strong potential to scale effectively across downstream tools, underscoring its real-world applicability.},
+}
+
+@misc{zhen_hua_ling_55b7ce3894aaeec4,
+  title = {IDMap: A Pseudo-Speaker Generator Framework Based on Speaker Identity Index to Vector Mapping},
+  author = {Zeyan Liu and Liping Chen and Kong Aik Lee and Zhen-Hua Ling},
+  year = {2026},
+  doi = {10.1109/taslpro.2026.3685906},
+  url = {https://doi.org/10.1109/taslpro.2026.3685906},
+  howpublished = {IEEE Transactions on Audio Speech and Language Processing},
+  annotation = {中文辅助译名：IDMap：基于说话人身份索引到向量映射的伪说话人生成框架},
+  abstract = {Facilitated by the speech generation framework that disentangles speech into content, speaker, and prosody, voice anonymization is accomplished by substituting the original speaker embedding vector with that of a pseudo-speaker. In this framework, the pseudo-speaker generation forms a fundamental challenge. Current pseudo-speaker generation methods demonstrate limitations in the uniqueness of pseudo-speakers, consequently restricting their effectiveness in voice privacy protection. Besides, existing model-based methods suffer from heavy computation costs. Especially, in the large-scale scenario where a huge number of pseudo-speakers are generated, the limitations of uniqueness and computational inefficiency become more significant. To this end, this paper proposes a framework for pseudo-speaker generation, termed IDMap. It establishes a mapping from speaker identity index to speaker vector in the feedforward architecture. Specifically, the speaker identity index is sampled into a statistically distributed vectors first. Subsequently, a mapping from the sampled vector to speaker embedding vectors is established using a feedforward neural network architecture. The framework is specified into two models: IDMap-MLP and IDMap-Diff. Experiments were conducted on both small- and large-scale evaluation datasets. Small-scale evaluations on the LibriSpeech dataset validated the effectiveness of the proposed IDMap framework in enhancing the uniqueness of pseudo-speakers, thereby improvi},
 }
 
 @misc{zhen_hua_ling_36b0809462e0d43b,
@@ -938,6 +973,7 @@
   url = {https://doi.org/10.1109/APSIPAASC65261.2025.11249401},
   howpublished = {APSIPA},
   annotation = {中文辅助译名：异步语音匿名化说话者嵌入感知不一致的研究},
+  abstract = {Given the speech generation framework that represents the speaker attribute with an embedding vector, asynchronous voice anonymization can be achieved by modifying the speaker embedding derived from the original speech. However, the inconsistency between machine and human perceptions of the speaker attribute within the speaker embedding remains unexplored, limiting its performance in asynchronous voice anonymization. To this end, this study investigates this inconsistency via modifications to speaker embedding in the speech generation process. Experiments conducted on the FACodec and Diff-HierVC speech generation models discover a subspace whose removal alters machine perception while preserving its human perception of the speaker attribute in the generated speech. With these findings, an asynchronous voice anonymization is developed, achieving 100 % human perception preservation rate while obscuring the machine perception. Audio samples can be found in https://voiceprivacy.github.io/speaker-embedding-eigen-decomposition/.},
 }
 
 @misc{zhen_hua_ling_6ea2bc1ce3d3eaa2,
@@ -3728,6 +3764,7 @@
   url = {https://doi.org/10.63317/4TPDSHEOIVGS},
   howpublished = {LREC},
   annotation = {中文辅助译名：从行为到几何：基于 LoRA 的域适应的因果和几何分析},
+  abstract = {Parameter-efficient fine-tuning with Low-Rank Adaptation (LoRA) often improves a large language model's in-domain performance at the cost of cross-domain generalization. We investigate the mechanistic basis for this trade-off, asking whether LoRA creates new discriminative directions in representation space (emergence) or merely reshapes pre-existing ones. Using a Word Sense Disambiguation testbed, we couple controlled behavioral evaluation with causal localization and geometric diagnostics. We find LoRA learns new, spatially localized discriminative directions in the middle layers of the network, focused at token positions critical for the task. This "subspace extension" account explains why LoRA-tuned models excel on in-domain data but struggle to transfer. As a proof of concept, we introduce a mechanistically informed LoRA configuration that concentrates capacity in the identified layers, promotes rank diversity, and applies light answer-token calibration. Without increasing training budget, it yields consistent improvements in both in-and cross-domain settings, demonstrating that mechanistic insight can guide more efficient adaptation.},
 }
 
 @misc{zhen_hua_ling_2063a440e33059fb,

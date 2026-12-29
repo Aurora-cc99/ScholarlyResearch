@@ -61,6 +61,17 @@
   abstract = {Electroencephalography (EEG) provides a non-invasive window into dynamic brain activity, yet modeling long-horizon EEG sequences remains challenging due to their high temporal complexity, substantial variability across subjects, and the lack of biologically meaningful sequence representations. Existing tokenization strategies, such as fixed-window and patch-based representations, discretize EEG signals according to artificial temporal boundaries, which may disrupt intrinsic brain-state dynamics. In this work, we propose Brain-Token Learning, a neuroscience-inspired framework that introduces Brain Tokenization for long-horizon EEG sequence modeling. Instead of partitioning EEG signals into predefined temporal segments, Brain Tokenization represents EEG as sequences of recurrent microstate-derived brain tokens, where each token corresponds to a quasi-stable large-scale brain state with variable temporal duration. Based on these biologically grounded tokens, we further develop a multi-scale token interaction module consisting of Latent State Aggregation and State Transition Modeling to jointly capture global brain-state context and local microstate transitions. We evaluate Brain-Token on five heterogeneous EEG datasets, including the newly collected long-horizon NeuroLong dataset and four affective or clinical EEG datasets (SEED, DEAP, MDD, and NSSI). Extensive experiments demonstrate that Brain-Token consistently outperforms conventional CNN/LSTM architectures, Transformer-base},
 }
 
+@misc{liang_zhen_27b2ba7d44285b43,
+  title = {Few-Shot Cross-Subject Neural--Image Retrieval via Stimulus-Anchored Latent Bias Calibration},
+  author = {Xizhang Yao and Li Zhang and Gan Huang and Zhen Liang},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.16257},
+  url = {https://arxiv.org/abs/2611.16257},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：少样本跨受试者神经-图像检索通过刺激锚定的潜在偏差校准},
+  abstract = {In cross-subject neural--image retrieval, comparing the mean of a few stimulus-matched target observations with the global source mean conflates subject-specific representation shifts with stimulus-composition effects. To address this problem, we propose Stimulus-Anchored Latent Bias Calibration (SA-LBC), which estimates the first-order shift under fixed preprocessing and a frozen source-trained representation by averaging residuals between target responses and same-stimulus source-population anchors, then shrinks the correction using source-derived uncertainty. Under uniform sampling without replacement from a finite stimulus population, we derive exact finite-population MSE expressions for the unshrunk anchored and global-mean estimators, including residual--anchor cross-covariance, and establish a necessary and sufficient condition for anchoring to reduce MSE relative to global-mean estimation. In a 10-subject leave-one-subject-out evaluation on THINGS-EEG2, SA-LBC increases mean reciprocal rank (MRR) for the Attention--CLIP ViT-B/32 configuration from 0.1867 without calibration to 0.2013 and 0.2336 with M=2 and M=16 stimulus-level calibration samples, respectively. Across six neural--visual configurations and all calibration budgets, stimulus-matched anchors yield higher MRR than anchors with shuffled stimulus identities, but retrieval gains over no calibration remain representation-dependent. At (M=2), shrinkage improves MRR over the unshrunk anchored estimator in all si},
+}
+
 @misc{liang_zhen_44602297edbb,
   title = {Ecologically-Valid Emotion Signatures Enhance Mood Disorder Diagnostics},
   author = {Shuyue Xu and Linling Li and Ting Luo and Gan Huang and Li Zhang and Benjamin Becker and Zhen Liang},
@@ -156,6 +167,17 @@
   howpublished = {Medical Image Anal.},
   annotation = {中文辅助译名：GraSTI-ACL：利用图时空信息最大化与对抗对比学习进行静息态功能磁共振脑病诊断},
   abstract = {Resting-state functional magnetic resonance imaging (rs-fMRI) has been widely used in research on brain disorders due to its informative spatial and temporal resolution, and it shows growing potential as a noninvasive tool for assisting clinical diagnosis. Among various methods based on rs-fMRI, graph neural networks have received significant attention because of their inherent structural similarity to functional connectivity networks (FCNs) of the brain. However, constructing FCNs that effectively capture both spatial and temporal information from rs-fMRI remains challenging, as traditional methods often rely on static, fully connected graphs that risk redundancy and neglect dynamic patterns. Based on the information bottleneck principle, this paper proposes a graph augmentation strategy named Graph Spatial-Temporal Infomax (GraSTI) to adaptively preserve both global spatial brain-wide FCNs and local temporal dynamics. We integrate GraSTI with theoretical explanations and design a practical implementation to adapt to our graph augmentation strategy and enhance feature capture capability. Furthermore, GraSTI is incorporated into an adversarial contrastive learning framework to achieve a mutual information equilibrium between graph representation effectiveness and robustness for downstream brain disorders diagnosis tasks. The proposed method is evaluated on datasets from three different brain disorders: Alzheimer's disease (AD), major depressive disorder (MDD), and bipolar dis},
+}
+
+@misc{liang_zhen_40a08ca367f632ed,
+  title = {M3CV: Multi-subject, Multi-session, Multi-task EEG Database},
+  author = {Gan Huang and Zhenxing Hu and Weize Chen and Shaorong Zhang and Zhen Liang and Linling Li and Li Zhang and Zhiguo Zhang},
+  year = {2026},
+  doi = {10.82901/nemar.nm000166},
+  url = {https://doi.org/10.82901/nemar.nm000166},
+  howpublished = {UC San Diego},
+  annotation = {中文辅助译名：M3CV：多受试者、多会话、多任务的脑电数据库},
+  abstract = {M3CV is a multi-subject, multi-session, multi-task EEG database comprising 64-channel recordings from 95 healthy young adults across two sessions. The dataset includes 14 types of EEG signals spanning resting state, motor execution, transient sensory stimulation, steady-state visual/auditory/somatosensory evoked potentials, and P300 oddball paradigms. Originally developed for EEG-based biometric identification and verification challenges, this BIDS-formatted version reconstructs pseudo-continuous EEG from preprocessed epochs, providing a comprehensive resource for brain-computer interface and biometric research.},
 }
 
 @misc{liang_zhen_113440dc96d5,

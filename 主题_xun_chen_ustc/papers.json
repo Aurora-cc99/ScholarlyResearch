@@ -643,7 +643,7 @@
     "abstract_en": "Electroencephalography (EEG) is a pivotal tool for exploring brain functions. However, the low amplitude of EEG signals renders them inherently susceptible to contamination from diverse physiological and environmental artifacts, including electromyogram artifacts, electrocardiogram interference, and electrical noise from power lines. These contaminants significantly hinder the analysis and interpretation of EEG data, posing substantial challenges for signal processing. Recently, deep learning paradigms have catalyzed significant progress in EEG denoising, with many studies reporting competitive reconstruction fidelity and artifact suppression in benchmarked settings. Despite this progress, there remains a notable gap in the literature regarding comprehensive reviews of deep learning-based EEG denoising strategies. To bridge this gap, we use the end-to-end denoising pipeline as an analytical framework, examining how data/target construction, input representation, modular architecture, objective design, and evaluation strategies influence model assumptions, the interpretation of model performance, and practical utility. We further discuss selective and multi-task denoising strategies, downstream validation, and model deployment as key issues for translating reconstruction performance into usable EEG applications. Finally, we identify future research directions aimed at developing more reliable, interpretable, and practically useful EEG denoising systems, thereby enhancing the utility of EEG technologies in broader applications.",
     "abstract_zh": "脑电图（EEG）是探索大脑功能的关键工具。然而，脑电图信号的低振幅使其本身容易受到各种生理和环境伪影的污染，包括肌电图伪影、心电图干扰和电源线的电噪声。这些污染物严重阻碍了脑电图数据的分析和解释，给信号处理带来了巨大的挑战。最近，深度学习范式促进了脑电图去噪方面的重大进展，许多研究报告了基准设置中的竞争性重建保真度和伪影抑制。尽管取得了这些进展，但在文献方面仍然存在显着差距......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 1,
+    "cited_by_count": 2,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5100451602）",
     "status": "已索引出版记录",
@@ -1428,7 +1428,7 @@
     "abstract_en": "Predicting seizures using electroencephalogram (EEG) data offers significant potential to enhance patient safety and quality of life. Despite recent advancements in prediction accuracy, most current studies rely on target-patient data, imposing a substantial data burden on target patients and making it difficult to meet the requirements of clinical cold-start scenarios. To this end, we propose a balanced graph convolutional adversarial (BGCA) domain generalization (DG) model, termed BGCA, which predicts seizures in new patients using a model trained on existing patient data, thereby eliminating the data burden of new patients. In particular, BGCA constructs an instance graph from time–frequency features and employs a graph convolutional network to integrate structural information with spectrogram features, enabling multidimensional generalizable feature learning. A balanced domain–class alignment loss is designed to explicitly model domain–class pairs, enhance the similarity of same-class representations across patients, separate different-class representations, and alleviate both interpatient and class imbalance during knowledge transfer. Moreover, the proposed method incorporates multidomain adversarial learning to suppress patient-specific information and promote the construction of domain-invariant representations. Experiments on the Children’s Hospital Boston-Massachusetts Institute of Technology (CHB-MIT) scalp EEG database and Freiburg databases show that BGCA improves the area under the curve (AUC) by 7.6% and 5.8% on CHB-MIT and Freiburg, respectively, compared with the strongest baseline method, while achieving a better balance between sensitivity (Sens) and false positive rate (FPR). These results demonstrate the effectiveness and practical potential of BGCA for patient-independent seizure prediction.",
     "abstract_zh": "使用脑电图 (EEG) 数据预测癫痫发作为提高患者安全和生活质量提供了巨大的潜力。尽管最近在预测准确性方面取得了进步，但目前大多数研究依赖于目标患者数据，给目标患者带来了巨大的数据负担，并且难以满足临床冷启动场景的要求。为此，我们提出了一种平衡图卷积对抗（BGCA）域泛化（DG）模型，称为BGCA，该模型使用根据现有患者数据训练的模型来预测新患者的癫痫发作，从而消除新患者的数据负担。特别是，BGCA 从时频特征构建实例图，并采用图卷积网络......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [
       "医学影像与脑疾病诊断"
     ],
@@ -1553,14 +1553,14 @@
       "Xun Chen"
     ],
     "doi": "10.1109/taffc.2026.3717634",
-    "dblp_key": "",
+    "dblp_key": "journals/taffco/MuLCC26",
     "paper_url": "https://doi.org/10.1109/taffc.2026.3717634",
     "pdf_url": "https://doi.org/10.1109/taffc.2026.3717634",
     "source_url": "https://openalex.org/W7171563951",
     "abstract_en": "Due to substantial individual differences, cross-subject electroencephalography (EEG)-based emotion recognition presents significant challenges. By extracting domain-invariant features from multiple source domains, domain generalization techniques enhance model performance on unseen target data and offer a practical remedy for this problem. However, existing approaches typically align the feature space by adding additional regularization terms, which may distort the original feature distribution and impair discriminative ability for emotional categories. Instead of altering feature distribution, in this work we introduce a Domain-Sensitive Spatio-Temporal Feature Dropout (DSTFdrop) model which proactively detects and removes features highly sensitive to domain shifts, thereby guiding the feature extractor to learn a more robust feature subset while maintaining the feature space unchanged. The model uses graph convolutional networks (GCN) to extract spatial domain features and gated recurrent units (GRU) to extract temporal domain features. Two domain discriminators are deployed to detect spatial and temporal features that are sensitive to domain shifts. Weight scores generated by these two discriminators pinpoint unstable features across specific time steps or EEG channels. These unstable features are dynamically dropped during training, which effectively prunes domain-specific variations without distorting the overall feature space. Extensive assessments verify the effectiveness of the proposed method, which achieves the highest reported average accuracy among the compared methods, with 92.59% on the SEED dataset, 79.35% on SEED-IV, and 61.10% on THU-EP.",
     "abstract_zh": "由于个体差异巨大，基于跨学科脑电图（EEG）的情绪识别面临着巨大的挑战。通过从多个源域中提取域不变特征，域泛化技术增强了未见过的目标数据上的模型性能，并为该问题提供了实用的补救措施。然而，现有的方法通常通过添加额外的正则化项来对齐特征空间，这可能会扭曲原始特征分布并削弱情感类别的辨别能力。在这项工作中，我们引入了域敏感时空特征丢失（DSTFdrop）模型，而不是改变特征分布，该模型可以主动检测并删除高度特征......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [
       "脑电情感识别",
       "情感理解",
@@ -1678,6 +1678,75 @@
     "primary_category": "脑电基础大模型与自监督预训练"
   },
   {
+    "title": "A Prior-Guided Multi-View Evidential Fusion Framework for Sleep Staging",
+    "title_en": "A Prior-Guided Multi-View Evidential Fusion Framework for Sleep Staging",
+    "title_zh": "先验引导的多视角证据融合睡眠分期框架",
+    "year": 2026,
+    "venue": "IEEE Journal of Biomedical and Health Informatics",
+    "authors": [
+      "Jiye Tang",
+      "Aiping Liu",
+      "Shengcai Duan",
+      "Chun‐Ren Phang",
+      "Chang Li",
+      "Feng Wan",
+      "Xun Chen"
+    ],
+    "doi": "10.1109/jbhi.2026.3767893",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1109/jbhi.2026.3767893",
+    "pdf_url": "",
+    "source_url": "https://openalex.org/W7254245905",
+    "abstract_en": "Sleep staging plays a critical role in understanding sleep patterns and diagnosing sleep disorders. The emergence of multi-view deep learning methods has significantly enhanced the performance of electroencephalography (EEG)-based sleep staging. However, current multi-view approaches primarily focus on waveform and spectral features, while overlooking the sophisticated nonlinear dynamics of EEG and the complementary synergy of cross-view interactions. In this work, we propose a prior-guided Multi-View Evidential Fusion framework (MVEF) for sleep staging. MVEF effectively characterizes distinctive sleep patterns by integrating prior knowledge into a designed inter-view interaction framework. Specifically, the EEG waveform and spectrogram are utilized as primary views, while Permutation Entropy (PE) and Phase-Amplitude Coupling (PAC) are incorporated as prior-informed auxiliary views. These auxiliary views quantify signal uncertainty and cross-frequency coupling, thereby capturing the intrinsic nonlinear and cross-frequency dynamics of EEG. Subsequently, we develop a hierarchical interaction architecture incorporating cascaded Multi-View Fusion Blocks (MVFBs). Guided by prior-informed auxiliary views, this architecture refines primary view representations into multi-scale cross-view features. To effectively aggregate these features, a Multi-View Cross-Scale Evidential Transition-Aware Module (MCET) is designed leveraging gated weighting and evidential fusion, thereby achieving more deterministic classification. Results of extensive experiments on three public benchmarks (SleepEDF-20, SleepEDF-78, and MASS-SS3) demonstrate that MVEF achieves superior classification performance, with accuracies of 87.1%, 84.3%, and 87.6%, respectively. By incorporating prior knowledge as auxiliary views within a tailored interaction architecture, MVEF provides discriminative representations, showing significant potential for clinical sleep assessment.",
+    "abstract_zh": "睡眠分期在理解睡眠模式和诊断睡眠障碍中起着关键作用。多视角深度学习方法的出现显著提升了基于脑电图（EEG）的睡眠分期性能。然而，目前的多视角方法主要关注波形和频谱特征，而忽略了EEG的复杂非线性动态以及跨视角交互的互补协同。在本研究中，我们提出了一种基于先验指导的多视角证据融合框架（MVEF）用于睡眠分期。MVEF通过将先验知识整合到设计的视角间交互框架中，有效表征了独特的睡眠模式。具体来说，EEG波形和频谱图被...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "医学影像与脑疾病诊断"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5100451602，2026-12-29更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "xun_chen_ustc_3dfd226f6d0294c0",
+    "global_record_id": "3dfd226f6d0294c0",
+    "scholar_id": "xun_chen_ustc",
+    "scholar_name": "陈勋",
+    "scholar_ids": [
+      "xun_chen_ustc"
+    ],
+    "scholar_names": [
+      "陈勋"
+    ],
+    "source_record_ids": [
+      "xun_chen_ustc_3dfd226f6d0294c0"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [
+      "https://physionet.org/content/sleep-edfx/1.0.0/"
+    ],
+    "model_urls": [],
+    "scholar_categories": {
+      "xun_chen_ustc": {
+        "category_id": "eeg_foundation",
+        "label": "脑电基础大模型与自监督预训练",
+        "scholar_name": "陈勋",
+        "secondary_tags": [
+          "医学影像与脑疾病诊断"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "陈勋：脑电基础大模型与自监督预训练"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_foundation",
+    "primary_category": "脑电基础大模型与自监督预训练"
+  },
+  {
     "title": "A post-training quantization framework for EEG-based sleep stage classification",
     "title_en": "A post-training quantization framework for EEG-based sleep stage classification",
     "title_zh": "用于基于 EEG 的睡眠阶段分类的训练后量化框架",
@@ -1777,7 +1846,7 @@
     "abstract_en": "Electroencephalogram (EEG) signals are inherently non-stationary and exhibit significant inter-subject variability, leading to pronounced cross-subject distribution shifts that hinder accurate emotion recognition. Although graph convolutional networks (GCNs) and domain adaptation (DA) methods have made progress in mitigating individual differences, existing approaches still face two fundamental limitations: (1) traditional GCNs rely on static functional connectivity graphs, which fail to capture the dynamic temporal evolution of neural interactions during emotional processes, and (2) most DA-based methods only emphasize global feature alignment while overlooking emotion-specific semantic structures, thereby impairing both fine-grained discriminability and cross-subject generalization. To overcome these challenges, we propose the Prototypical Contrastive Learning with Temporal Dynamic Graph Convolutional Network (PCL-TDGCN) for EEG-based emotion recognition. Specifically, we construct an adaptive global EEG pattern memory mechanism to model temporally dynamic brain networks, thereby facilitating spatiotemporal neural interactions essential for emotion representation learning. Furthermore, we design a prototypical contrastive learning strategy that incorporates: (i) intra-domain contrastive learning to enhance the discriminability of emotional state representations, and (ii) inter-domain contrastive learning to mitigate distribution shifts across domains via semantic-aware prototypical alignment. Extensive experiments on three public datasets demonstrate that the proposed PCL-TDGCN outperforms state-of-the-art methods, achieving accuracy improvements of 1.08% (SEED), 6.53% (HIED), and 0.98% (SEED-IV) in subject-dependent experiments, and 1.08% (SEED), 7.51% (HIED), and 1.99% (SEED-IV) in subject-independent scenarios, respectively.",
     "abstract_zh": "脑电图 (EEG) 信号本质上是非平稳的，并且表现出显着的受试者间变异性，导致明显的跨受试者分布变化，从而阻碍准确的情绪识别。尽管图卷积网络（GCN）和领域适应（DA）方法在减轻个体差异方面取得了进展，但现有方法仍然面临两个基本限制：（1）传统的 GCN 依赖于静态功能连接图，无法捕获情感过程中神经交互的动态时间演化；（2）大多数基于 DA 的方法只强调全局特征对齐，而忽略了情感特定的语义结构，从而损害了细粒度的判别能力。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "topics": [
       "脑电情感识别",
       "情感理解"
@@ -2114,6 +2183,68 @@
     "primary_category": "脑电基础大模型与自监督预训练"
   },
   {
+    "title": "ACE: Affective Continuous Editing via Object-Atmospheric Control for Fine-Grained Image Editing",
+    "title_en": "ACE: Affective Continuous Editing via Object-Atmospheric Control for Fine-Grained Image Editing",
+    "title_zh": "ACE：通过对象-大气控制的连续情感编辑用于精细图像编辑",
+    "year": 2026,
+    "venue": "EMNLP (Findings)",
+    "authors": [
+      "Jingyang Jia",
+      "Xun Chen",
+      "Hao Li",
+      "Aiping Liu",
+      "Gang Yang",
+      "Kai Shu"
+    ],
+    "doi": "",
+    "dblp_key": "conf/emnlp/LiSYJCL26",
+    "paper_url": "",
+    "pdf_url": "",
+    "source_url": "https://dblp.org/rec/conf/emnlp/LiSYJCL26",
+    "abstract_en": "",
+    "abstract_zh": "",
+    "abstract_source": "",
+    "cited_by_count": 0,
+    "topics": [],
+    "verification": "DBLP官方SPARQL作者PID核验（34/6795-1，2026-12-29更新）",
+    "status": "已索引出版/会议记录",
+    "source_kind": "dblp_sparql_verified",
+    "record_id": "xun_chen_ustc_4964cfb9d72bc7a7",
+    "global_record_id": "4964cfb9d72bc7a7",
+    "scholar_id": "xun_chen_ustc",
+    "scholar_name": "陈勋",
+    "scholar_ids": [
+      "xun_chen_ustc"
+    ],
+    "scholar_names": [
+      "陈勋"
+    ],
+    "source_record_ids": [
+      "xun_chen_ustc_4964cfb9d72bc7a7"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "xun_chen_ustc": {
+        "category_id": "eeg_bci_decode",
+        "label": "脑机接口、神经解码与情感脑电",
+        "scholar_name": "陈勋",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "陈勋：脑机接口、神经解码与情感脑电"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_bci_decode",
+    "primary_category": "脑机接口、神经解码与情感脑电"
+  },
+  {
     "title": "DAINet: Dual-alignment implicit network for accelerated multi-contrast MRI reconstruction",
     "title_en": "DAINet: Dual-alignment implicit network for accelerated multi-contrast MRI reconstruction",
     "title_zh": "DAINet：用于加速多对比 MRI 重建的双对准隐式网络",
@@ -2414,7 +2545,7 @@
     "abstract_en": "Numerous strategies have been demonstrated to enhance the mechanical stretchability of electromechanical sensors for widespread applications in wearable electronics. However, ranging from composite to microstructural materials, their electromechanical sensing performances are usually vulnerable to large stretching deformations due to the low-ductility of the infilled conductive components and the modulus mismatch between the flexible polymer substrate and conductive fillers. Here, a novel design strategy is proposed to fabricate ultra-stretchable electromechanical composites constructed by a triple-level interaction conductive network (Tri-LICN) in buckled-TPU microfibers for strain sensors. The Tri-LICN is established by bridging one-dimensional cellulose nanocrystals (CNC) with zero-dimensional gold-nanoparticles (AuNPs) and two-dimensional MXene sheets using interface self-assembly and ultrasound-assisted anchoring to eliminate the modulus mismatching between the conductive material and polymer substrate. The buckled-TPU microfibers are introduced to improve the mechanical stretchability of composites by the external-stimuli-induced imbalance of the stretching conformation of TPU macromolecules. The Tri-LICN MXene/CNC/AuNPs@TPU composite sensor displays an enhanced strain sensitivity (GF~2514) with a fast response time (~150 ms) over a wide operational strain up to 200% and excellent durability over 1000 tensile cycles. Our finding offers a promising approach to enhancing the performance of stretchable sensors based on polymer materials, providing new opportunities for the development of next-generation electronics.",
     "abstract_zh": "已经证明了许多策略可以增强机电传感器的机械拉伸性，以广泛应用于可穿戴电子产品。然而，从复合材料到微结构材料，由于填充的导电成分的延展性低以及柔性聚合物基底和导电填料之间的模量不匹配，它们的机电传感性能通常容易受到大的拉伸变形的影响。在此，提出了一种新颖的设计策略，用于制造由三级相互作用导电网络（Tri-LICN）在用于应变传感器的屈曲TPU微纤维中构建的超可拉伸机电复合材料。 Tri-LICN 是通过桥接一维...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 3,
+    "cited_by_count": 4,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5100451602）",
     "status": "已索引出版记录",
@@ -2545,7 +2676,7 @@
     "abstract_en": "Electroencephalogram (EEG) decoding remains a critical challenge in brain-computer interfaces (BCIs) due to the high-dimensional spatial complexity, task-dependent spectral variations, and non-stationary temporal dynamics of EEG signals. To address these challenges, we propose the SSM-Transformer-based Dual-Scale Convolutional Neural Network (STDCNN), a novel hybrid architecture that integrates a dual-scale convolutional module, a state-space model (SSM), and a Transformer module. The dual-scale convolutional module effectively captures spatial and spectral features at multiple scales, providing a rich representation of EEG signals. The SSM models dynamic temporal variations with linear-time complexity, offering efficient sequence processing. To compensate for the SSMs limited ability to capture long-range dependencies, the Transformer module applies selfattention to explicitly model global temporal relationships, thereby further enhancing the quality of temporal feature representations. Comprehensive evaluations across four EEG datasets - BCI-IV 2a and 2b (motor imagery tasks), SEED (emotion recognition task), and a collected dataset (motor intention task) - demonstrate STDCNN’s superior performance. STDCNN achieves state-of-the-art classification accuracy of 86.73% and 91.02% on the BCI-IV2a and 2b datasets, respectively, 98.80% on the SEED dataset, and 92.06% on the collected dataset, significantly outperforming existing models. These results highlight STDCNN’s potential robust and scalable solution for highperformance EEG decoding in diverse BCI applications.",
     "abstract_zh": "由于脑电图 (EEG) 信号的高维空间复杂性、任务相关的光谱变化和非平稳时间动态，脑电图 (EEG) 解码仍然是脑机接口 (BCI) 中的一个关键挑战。为了应对这些挑战，我们提出了基于 SSM-Transformer 的双尺度卷积神经网络（STDCNN），这是一种集成了双尺度卷积模块、状态空间模型（SSM）和 Transformer 模块的新型混合架构。双尺度卷积模块有效捕获多个尺度的空间和光谱特征，提供丰富的脑电信号表示。 SSM 以线性时间复杂度对动态时间变化进行建模，提供高效的序列处理...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "topics": [
       "脑电情感识别",
       "情感理解",
@@ -2630,7 +2761,7 @@
     "abstract_en": "In recent years, advancements in wearable device technology have facilitated the shift from clinical epilepsy monitoring units to home-based EEG systems. This transition has driven the increasing demand for personalized precision treatments in ultra-long-term dynamic EEG data. However, existing EEG decoding models employ static architectures (with fixed parameters after training), which struggle to adapt to data distribution shifts caused by physiological, pharmacological, and environmental factors, limiting their applicability in long-term monitoring. To address this issue, we propose SAR-LTS, a novel incremental learning framework for seizure detection. Based on the significant similarity exhibited in short-term neural activity, SAR-LTS utilizes the similarity-aware mechanism with local temporal sampling to construct an experience pool for dynamically storing representative EEG samples. These samples are then replayed periodically via stratified random (SR) retrieval to reinforce historical knowledge. Experimental results on CHB-MIT and Siena datasets demonstrate that SAR-LTS significantly outperforms baseline models in patient-specific incremental learning scenarios. Compared to frozen models, it achieves an average accuracy improvement of 9.0-20.8%. This study provides a promising technical solution for long-term personalized epilepsy management. Source codes are available at: https://github.com/kaixindamaoxian/Incremental-Learning-for-Patient-Specific-EEG-Based-Seizure-Detection.",
     "abstract_zh": "近年来，可穿戴设备技术的进步促进了从临床癫痫监测装置向家用脑电图系统的转变。这种转变推动了对超长期动态脑电图数据的个性化精准治疗的需求不断增长。然而，现有的脑电图解码模型采用静态架构（训练后参数固定），难以适应生理、药理和环境因素引起的数据分布变化，限制了其在长期监测中的适用性。为了解决这个问题，我们提出了 SAR-LTS，一种用于癫痫检测的新型增量学习框架。基于短期神经活动表现出的显着相似性，SAR-LTS u...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 4,
+    "cited_by_count": 5,
     "topics": [
       "脑机接口与神经解码",
       "医学影像与脑疾病诊断"
@@ -2840,7 +2971,7 @@
     "openalex_author_id": "",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 178,
+    "cited_by_count": 199,
     "publication_types": "",
     "candidate_source": true,
     "source_kind": "中国985/211高校情感计算与脑电方向全景名单（2026-11-15）",
@@ -3708,7 +3839,7 @@
     "abstract_en": "Multi-contrast MRI super-resolution (SR) aims to restore high-resolution target image from low-resolution one, where reference image from another contrast is used to promote this task. To better meet clinical needs, current studies mainly focus on developing arbitrary-scale MRI SR solutions rather than fixed-scale ones. However, existing arbitrary-scale SR methods still suffer from the following two issues: 1) They typically rely on fixed convolutions to learn multi-contrast features, struggling to handle the feature transformations under varying scales and input image pairs, thus limiting their representation ability. 2) They simply combine the multi-contrast features as prior information, failing to fully exploit the complementary information in the texture-rich reference images. To address these issues, we propose a Dynamic Implicit Network (DINet) for multi-contrast MRI arbitrary-scale SR. DINet offers several key advantages. First, the scale-adaptive dynamic convolution facilitates dynamic feature learning based on scale factors and input image pairs, significantly enhancing the representation ability of multi-contrast features. Second, the dual-branch implicit attention enables arbitrary-scale upsampling of MR images through implicit neural representation. Following this, we propose the modulation-then-fusion block to adaptively align and fuse multi-contrast features, effectively incorporating complementary details from reference images into the target images. By jointly combining the above-mentioned modules, our proposed DINet achieves superior MRI SR performance at arbitrary scales. Extensive experiments on three datasets demonstrate that DINet significantly outperforms state-of-the-art methods, highlighting its potential for clinical applications. The code is available athttps://github.com/weijinbao1998/DINet.",
     "abstract_zh": "多对比 MRI 超分辨率（SR）旨在从低分辨率目标图像中恢复高分辨率目标图像，其中来自另一对比的参考图像用于促进这一任务。为了更好地满足临床需求，目前的研究主要集中在开发任意尺度的MRI SR解决方案，而不是固定尺度的解决方案。然而，现有的任意尺度SR方法仍然存在以下两个问题：1）它们通常依赖固定卷积来学习多对比度特征，难以处理不同尺度和输入图像对下的特征变换，从而限制了它们的表示能力。 2）他们只是简单地将多重对比特征结合起来作为先验信息，未能充分利用互补信息……",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 36,
+    "cited_by_count": 38,
     "topics": [
       "医学影像与脑疾病诊断"
     ],
@@ -3780,7 +3911,7 @@
     "abstract_en": "Objective. With the advancement of deep learning technologies, more and more researchers have begun developing end-to-end automatic sleep stage classification frameworks. However, these frameworks typically require access to large electroencephalogram (EEG) datasets for training, which imposes a significant computational burden. Furthermore, EEG data contains patient privacy information, and using such data for training raises concerns about privacy infringement. To address these issues, we propose a hybrid data distillation method. We aim to enable single-channel EEG sleep stage classification with less training cost and privacy risk by distilling large real datasets into a tiny, privacy-preserving synthetic set for training from scratch. Approach. We first apply the gradient matching method to optimize the randomly initialized synthetic dataset. The gradient changes in the early stages of model training can quickly reduce the performance gap between the synthetic dataset and the source dataset. Subsequently, to avoid oscillations near the optimal solution during gradient matching, we switch to distribution matching to further optimize the synthetic dataset. This method aligns the data distribution at a global level, enhancing overall consistency. In addition, we adopt a novel mini-batch iteration method to assist the synthetic dataset in learning temporal dependencies. Main results. We validated our framework on three public datasets and achieved robust results. Significance. This study proposes an efficient and robust hybrid data distillation algorithm, providing a feasible approach for implementing sleep stage staging based on privacy protection.",
     "abstract_zh": "客观。随着深度学习技术的进步，越来越多的研究人员开始开发端到端的自动睡眠阶段分类框架。然而，这些框架通常需要访问大型脑电图 (EEG) 数据集进行训练，这会带来巨大的计算负担。此外，脑电图数据包含患者隐私信息，使用此类数据进行训练会引发侵犯隐私的担忧。为了解决这些问题，我们提出了一种混合数据蒸馏方法。我们的目标是通过将大型真实数据集提炼成微小的、保护隐私的合成集来从头开始训练，从而以更少的训练成本和隐私风险实现单通道脑电图睡眠阶段分类。 ...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 3,
+    "cited_by_count": 4,
     "topics": [
       "脑电基础大模型"
     ],
@@ -4451,7 +4582,7 @@
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 7,
+    "cited_by_count": 8,
     "topics": [
       "医学影像与脑疾病诊断"
     ],
@@ -4842,7 +4973,7 @@
     "abstract_en": "Medical image synthesis is crucial in clinical workflows, enabling the generation of missing modalities from available imaging data. While recent diffusion-based models show promise in medical image synthesis, they face two key limitations: progressive distribution drift from coarse intermediate samples and structural granularity loss due to missing high-frequency constraints. To address these challenges, we propose Dual Diffusion Bridge (DualDB), a framework integrating implicit distribution alignment and explicit structural constraints within a unified diffusion bridge paradigm. First, implicit distribution alignment employs optimal transport-guided adversarial learning to minimize statistical discrepancies between intermediate and target distributions, mitigating global distribution drift. Second, explicit structural alignment applies gradient-driven constraints to preserve high-frequency anatomical features, preventing structural degradation during reverse diffusion. This complementary design ensures both global statistical consistency and local anatomical precision in the synthesized results. Extensive experiments on multi-contrast MRI and MRI-CT translation show that DualDB outperforms state-of-the-art methods in quantitative performance and visual fidelity, maintaining superior anatomical accuracy even under noisy conditions.",
     "abstract_zh": "医学图像合成在临床工作流程中至关重要，可以从可用的成像数据中生成缺失的模式。虽然最近的基于扩散的模型在医学图像合成方面显示出前景，但它们面临两个关键限制：粗糙中间样本的渐进分布漂移以及由于缺少高频约束而导致的结构粒度损失。为了应对这些挑战，我们提出了双扩散桥（DualDB），这是一个在统一扩散桥范式中集成隐式分布对齐和显式结构约束的框架。首先，隐式分布对齐采用最佳传输引导的对抗性学习来最小化中间和目标之间的统计差异......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "topics": [
       "医学影像与脑疾病诊断"
     ],
@@ -4973,7 +5104,7 @@
     "abstract_en": "Decoding fine motor movements, such as finger trajectories, from brain signals poses a critical challenge for brain-computer interface (BCI) systems, particularly when employing electrocorticography (ECoG) because of its inherent signal complexity and inter-subject variability. Although traditional machine learning and deep learning methods have advanced coarse motor control, they often fall short in capturing and generalizing. To address these limitations, we propose DeepFingerNet– a novel architecture based on nested U-Nets designed specifically for ECoG-based finger trajectory prediction. DeepFingerNet enhances feature extraction and fusion by leveraging nested skip connections, which effectively integrate low-level spatial details with high-level abstract representations. We employ a hybrid loss function, combining cosine similarity and mean squared error, to optimize the direction and magnitude of the decoded trajectories. Evaluations on two publicly available ECoG datasets demonstrate the model’s effectiveness, achieving correlation coefficients of 0.69 (a 17% improvement over baseline methods) on BCI Competition IV Dataset 4 and 0.54 (a 5% improvement) on the Stanford University dataset, respectively. These results underscore DeepFingerNet’s potential to significantly improve the reliability and precision of fine finger predictions from ECoG measurements, thereby supporting advanced applications in neuroprosthetics and human-machine interaction.",
     "abstract_zh": "从大脑信号中解码精细运动（例如手指轨迹）对脑机接口（BCI）系统提出了严峻的挑战，特别是在采用皮层电图描记术（ECoG）时，因为其固有的信号复杂性和受试者间的变异性。尽管传统的机器学习和深度学习方法具有先进的粗略运动控制，但它们在捕获和泛化方面往往存在不足。为了解决这些限制，我们提出了 DeepFingerNet——一种基于嵌套 U-Net 的新颖架构，专为基于 ECoG 的手指轨迹预测而设计。 DeepFingerNet 通过利用嵌套跳跃连接来增强特征提取和融合，有效地将低级空间细节与......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 3,
+    "cited_by_count": 4,
     "topics": [
       "脑机接口与神经解码"
     ],
@@ -5304,7 +5435,7 @@
     "abstract_en": "Generalized zero-shot learning (GZSL) networks offer promising avenues for the development of user-friendly steady-state visual evoked potential (SSVEP) based brain-computer interfaces (BCIs), aiming to alleviate the training burden on users. These networks only require the user to provide training data from partial classes during training, yet they demonstrate the capability to classify all classes during testing. However, these GZSL networks have a large number of trainable parameters, resulting in long training times and difficulty to practicalize. In this study, we proposed a dual-attention structure to construct a lightweight GZSL network, termed GZSL-Lite. We first embedded the input training data-constructed class templates, manually constructed sine templates, and electroencephalogram (EEG) signals using convolution-based networks. The embedding part uses the same network weights to embed the features across different stimulus frequencies while reducing the depth of the network. After embedding, two branches of the dual-attention use class and sine templates to guide the feature extraction of the EEG signal with the attention mechanism, respectively. Compared to the networks that extract all features equally, dual-attention focuses only on EEG features relative to templates, which helps classification with fewer parameters. Finally, we used depthwise convolutional blocks to output classification results. Experimental evaluations conducted on two publicly available datasets demonstrate the efficacy of the proposed network. Comparative analysis reveals a remarkable reduction in trainable parameters to less than 1% of the SOTA counterpart, concurrently showing significant performance improvement.",
     "abstract_zh": "广义零样本学习（GZSL）网络为开发基于用户友好的稳态视觉诱发电位（SSVEP）的脑机接口（BCI）提供了有前景的途径，旨在减轻用户的训练负担。这些网络仅要求用户在训练期间提供部分类别的训练数据，但它们在测试期间展示了对所有类别进行分类的能力。然而，这些GZSL网络具有大量可训练参数，导致训练时间长且难以实用。在本研究中，我们提出了一种双注意力结构来构建轻量级 GZSL 网络，称为 GZSL-Lite。我们首先手动嵌入输入训练数据构建的类模板......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 1,
+    "cited_by_count": 3,
     "topics": [
       "脑机接口与神经解码"
     ],
@@ -5636,7 +5767,7 @@
     "abstract_en": "Source-free domain adaptation (SFDA) facilitates knowledge transfer from source models to unlabeled target data with in-accessible source data. Auxiliary task-based self-training paradigm is typically employed to update source models by selecting appropriate auxiliary tasks (e.g., consistency constraints). However, these approaches face several problems: (1) Objective discrepancies between auxiliary tasks and segmentation tasks can cause gradient deviation of source models, leading to dramatic performance degradation. (2) Significant class imbalance in medical images often causes gradient optimization biased towards majority classes, resulting in misclassification of minority classes. In this paper, we propose a novel RectIfy-tO-match Gradient framework (namely RIOG) for SFDA medical image segmentation. First, we develop the gradient rectification network to effectively learn the gradient deviation, thereby bridging the gap between auxiliary tasks and desirable segmentation tasks during the target domain adaptation. Second, we introduce a class-balance optimization strategy that matches the gradient magnitude and direction between majority and minority classes to mitigate class imbalance. Extensive experiments on fundus image and brain tumor segmentation tasks demonstrate the effectiveness of the proposed RIOG, establishing its superiority over state-of-the-art SFDA methods. The code will be available at https://github.com/dogeONE-bit/RIOG.",
     "abstract_zh": "无源域适应（SFDA）有助于将知识从源模型转移到具有不可访问源数据的未标记目标数据。基于辅助任务的自训练范例通常用于通过选择适当的辅助任务（例如一致性约束）来更新源模型。然而，这些方法面临几个问题：（1）辅助任务和分割任务之间的客观差异可能会导致源模型的梯度偏差，导致性能急剧下降。 (2)医学图像中严重的类别不平衡常常导致梯度优化偏向多数类别，从而导致少数类别的错误分类。在本文中，我们提出了一种新颖的 RectIfy-to-match Gradi...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "topics": [
       "医学影像与脑疾病诊断"
     ],

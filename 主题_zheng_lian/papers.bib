@@ -222,6 +222,7 @@
   url = {https://doi.org/10.1007/978-981-95-5676-2_3},
   howpublished = {PRCV (7)},
   annotation = {中文辅助译名：MLLM 是否被困在可视室中？},
+  abstract = {Can multi-modal large models (MLMs) that can ``see'' an image be said to ``understand'' it? Drawing inspiration from Searle's Chinese Room, we propose the \textbfVisual Room argument: a system may process and describe every detail of visual inputs by following algorithmic rules, without genuinely comprehending the underlying intention. This dilemma challenges the prevailing assumption that perceptual mastery implies genuine understanding. In implementation, we introduce a two-tier evaluation framework spanning perception and cognition. The perception component evaluates whether MLMs can accurately capture the surface-level details of visual contents, where the cognitive component examines their ability to infer sarcasm polarity. To support this framework, We further introduce a high-quality multi-modal sarcasm dataset comprising both 924 static images and 100 dynamic videos. All sarcasm labels are annotated by the original authors and verified by independent reviewers to ensure clarity and consistency. We evaluate eight state-of-the-art (SoTA) MLMs. Our results highlight three key findings: (1) MLMs demonstrate high accuracy in visual perception; (2) even with correct perception, MLMs exhibit an average error rate of ~17.1\% in sarcasm understanding, revealing a significant gap between seeing and understanding; (3) this gap stems from weaknesses in context integration, emotional reasoning, and pragmatic inference. This work provides empirical grounding for the proposed Visu},
 }
 
 @misc{zheng_lian_e8337a839a90,
@@ -338,9 +339,11 @@
   title = {STARK: Strategic Advantage Reinforcement with Confidence-Driven Exploration for Long-Horizon Agentic Learning},
   author = {Jinyang Wu and Xinan Chang and Yuhao Shen and Zhengxi Lu and Shuo Yang and Mingkuan Feng and Jiangyan Yi and Shuai Zhang and Zheng Lian and Zhengqi Wen and Jianhua Tao},
   year = {2026},
+  doi = {10.18653/2026.emnlp-main.126},
   url = {https://aclanthology.org/2026.emnlp-main.126/},
   howpublished = {EMNLP},
   annotation = {中文辅助译名：STARK：通过信心驱动的长期代理学习探索来强化战略优势},
+  abstract = {Reinforcement learning (RL) for long-horizon agents faces two key challenges. First, parallel linear rollouts tend to converge toward homogeneous reasoning patterns, leading to cognitive-mode collapse. Second, existing methods refine credit assignment along only a single dimension, making it difficult to simultaneously achieve state-aligned comparison and meta-reasoning discrimination. We propose STARK (**S**trategic and **T**actical **A**dvantage **R**einforcement via Confidence Guided **K**eypoint Exploration) to resolve both issues. STARK performs corrective exploration through confidence-driven branching at uncertain decision points and injects reflection into new branches. To empower these keypoint-expanded trajectories, STARK introduces a dual-track strategic and tactical advantage estimator: The strategic track compares reasoning modes under shared environmental observations, while the tactical track evaluates execution quality within each meta-reasoning tag group. Extensive experiments on ALFWorld, ScienceWorld, and WebShop show that STARK consistently outperforms strong baselines across model scales and task domains, and enables a 1.5B model to surpass GPT-5 on the out-of-domain settings.},
 }
 
 @misc{zheng_lian_204cf5e489cb27f7,
@@ -485,6 +488,17 @@
   abstract = {Multimodal Large Language Models (MLLMs) have revolutionized numerous research fields, including computer vision and affective computing. As a pivotal challenge in this interdisciplinary domain, facial expression recognition (FER) has evolved from separate, domain-specific models to more unified approaches. One promising avenue to unify FER tasks is converting conventional FER datasets into visual question-answering (VQA) formats, enabling the direct application of powerful generalist MLLMs for inference. However, despite the success of cutting-edge MLLMs in various tasks, their performance on FER tasks remains largely unexplored. To address this gap, we provide FERBENCH, a systematic benchmark that incorporates 20 state-of-the-art MLLMs across four widely used FER datasets. Our results reveal that, while MLLMs exhibit good classification performance, they still face significant limitations in reasoning and interpretability. To this end, we introduce post-training strategies aimed at enhancing the facial expression reasoning capabilities of MLLMs. Specifically, we curate UNIFER-RLVR-360K for reinforcement learning with verifiable rewards (RLVR) and UNIFER-CoT-230K for cold-start initialization, and further construct a rigorously filtered UNIFER-CoT-220K variant. Building upon these resources, we develop a unified and interpretable FER model termed UNIFER-7B. The original 230K model achieves 68.84% accuracy and 55.32% macro-F1 on FERBENCH, while the filtered 220K variant reach},
 }
 
+@misc{jianhua_tao_d96268670613,
+  title = {AffectGPT-R1: Leveraging Reinforcement Learning for Open-Vocabulary Multimodal Emotion Recognition},
+  author = {Zheng Lian and Fan Zhang and Yazhou Zhang and Jianhua Tao and Rui Liu and Haoyu Chen and Xiaobai Li and Bin He},
+  year = {2025},
+  doi = {10.48550/arxiv.2508.01318},
+  url = {https://arxiv.org/abs/2508.01318v3},
+  howpublished = {arXiv preprint},
+  annotation = {中文辅助译名：AffectGPT-R1：利用强化学习进行开放词汇多模态情绪识别},
+  abstract = {Open-Vocabulary Multimodal Emotion Recognition (OV-MER) aims to predict emotions without being constrained by label spaces, enabling fine-grained emotion understanding. Unlike traditional discriminative methods, OV-MER leverages generative models to capture the full spectrum of emotions and employs emotion wheels (EWs) for metric calculation. Previous approaches (e.g., AffectGPT) primarily rely on token-level loss during training. However, this objective is misaligned with the metrics used in OV-MER, while these metrics cannot be optimized via gradient backpropagation. To address this limitation, we propose AffectGPT-R1, a reinforcement learning framework that treats EW-based metrics as a reward function and applies policy optimization to maximize this reward. Additionally, we introduce an explicit reasoning process and examine its necessity in OV-MER. To further guide model behavior, we incorporate auxiliary rewards that regularize both emotion reasoning and emotion prediction. We also apply length penalties to mitigate reward hacking. Experimental results demonstrate that AffectGPT-R1 yields significant performance improvements on OV-MER. Moreover, our approach enhances generalized emotion understanding, achieving state-of-the-art results on MER-UniBench. Our code is provided in the supplementary material and will be released to facilitate future research.},
+}
+
 @misc{licai_sun_9d098495a468,
   title = {AffectGPT: A New Dataset, Model, and Benchmark for Emotion Understanding with Multimodal Large Language Models},
   author = {Zheng Lian and Haoyu Chen and Lan Chen and Haiyang Sun and Licai Sun and Yong Ren and Zebang Cheng and Bin Liu and Rui Liu and Xiaojiang Peng and Jiangyan Yi and Jianhua Tao},
@@ -524,7 +538,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2507.04278},
   url = {https://doi.org/10.48550/ARXIV.2507.04278},
-  howpublished = {CoRR},
+  howpublished = {International Conference on Learning Representations},
   annotation = {中文辅助译名：EMER-Ranker：学习在缺乏基本事实的情况下对情感描述进行排名},
   abstract = {Descriptive Multimodal Emotion Recognition (DMER) has garnered increasing research attention. Unlike traditional discriminative paradigms that rely on predefined emotion taxonomies, DMER aims to describe human emotional state using free-form natural language, enabling finer-grained and more interpretable emotion representations. However, this free-form prediction paradigm introduces new challenges regarding its evaluation. Previous works depend on ground-truth descriptions, but emotions are inherently tied to diverse human behaviors, and generating a comprehensive and accurate description is inherently demanding. Other researchers reformulate this problem into a more tractable human preference learning task, but pairwise preference annotation involves substantial manual effort. This leads to a question: can we leverage multimodal LLMs (MLLMs) to achieve more cost-efficient preference annotation? To answer this, we propose EmoPrefer, a pioneering work exploring the potential of LLMs in decoding human emotion preferences. Specifically, we construct the first emotion preference dataset, EmoPrefer-Data, featuring high-quality preference annotations from experts. Additionally, we introduce EmoPrefer-Bench, which evaluates the performance of various MLLMs and prompting techniques in preference prediction, while also revealing new strategies to enhance their performance. To the best of our knowledge, this is the first work exploring the capabilities of LLMs in understanding human em},
 }
@@ -535,7 +549,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2502.04424},
   url = {https://emo-gml.github.io/},
-  howpublished = {arXiv / ACM Multimedia 2026 project},
+  howpublished = {ACM International Conference on Multimedia (ACM MM)},
   annotation = {中文辅助译名：EmoBench-M：多模态大语言模型情感智能评测},
   abstract = {With the integration of multimodal large language models (MLLMs) into robotic systems and AI applications, embedding emotional intelligence (EI) capabilities is essential for enabling these models to perceive, interpret, and respond to human emotions effectively in real-world scenarios. Existing static, text-based, or text-image benchmarks overlook the multimodal complexities of real interactions and fail to capture the dynamic, context-dependent nature of emotional expressions, rendering them inadequate for evaluating MLLMs' EI capabilities. To address these limitations, we introduce EmoBench-M, a systematic benchmark grounded in established psychological theories, designed to evaluate MLLMs across 13 evaluation scenarios spanning three hierarchical dimensions: foundational emotion recognition (FER), conversational emotion understanding (CEU), and socially complex emotion analysis (SCEA). Evaluation was conducted on 27 state-of-the-art MLLMs, using both objective task-specific metrics and LLM-based evaluation, revealing a substantial performance gap relative to human-level competence. Even the best performing models, Gemini-3.0-Pro and GPT-5.2, achieve the highest scores on EmoBench-M, 70.5 and 66.5 points respectively. Specialized models such as AffectGPT exhibit uneven performance across EmoBench-M, demonstrating strengths in certain scenarios but generally lacking comprehensive emotional intelligence. By providing a comprehensive, multimodal evaluation framework, EmoBench},
 }
@@ -644,6 +658,17 @@
   howpublished = {CoRR},
   annotation = {中文辅助译名：P2Mark：用于神经语音生成的即插即用参数固有水印},
   abstract = {Neural speech generation (NSG) has rapidly advanced as a key component of artificial intelligence-generated content, enabling the generation of high-quality, highly realistic speech for diverse applications. This development increases the risk of technique misuse and threatens social security. Audio watermarking can embed imperceptible marks into generated audio, providing a promising approach for secure NSG usage. However, current audio watermarking methods are mainly applied at the audio-level or feature-level, which are not suitable for open-sourced scenarios where source codes and model weights are released. To address this limitation, we propose a Plug-and-play Parameter-level WaterMarking (P2Mark) method for NSG. Specifically, we embed watermarks into the released model weights, offering a reliable solution for proactively tracing and protecting model copyrights in open-source scenarios. During training, we introduce a lightweight watermark adapter into the pre-trained model, allowing watermark information to be merged into the model via this adapter. This design ensures both the flexibility to modify the watermark before model release and the security of embedding the watermark within model parameters after model release. Meanwhile, we propose a gradient orthogonal projection optimization strategy to ensure the quality of the generated audio and the accuracy of watermark preservation. Experimental results on two mainstream waveform decoders in NSG (i.e., vocoder and co},
+}
+
+@misc{ziyu_jia_775fb2213b3d,
+  title = {REFED: A Subject Real-time Dynamic Labeled EEG-fNIRS Synchronized Recorded Emotion Dataset},
+  author = {Xiaojun Ning and Jing Wang and Zhiyang Feng and Tianzuo Xin and Shuo Zhang and Shaoqi Zhang and Zheng Lian and Yi Ding and Youfang Lin and Ziyu Jia},
+  year = {2025},
+  doi = {10.52202/085713-1026},
+  url = {https://openreview.net/pdf?id=C4IqLzavel},
+  howpublished = {The Thirty-ninth Annual Conference on Neural Information Processing Systems Datasets and Benchmarks Track ( NeurIPS ), 2025 [PDF]},
+  annotation = {中文辅助译名：REFED：主题实时动态标记EEG-fNIRS同步记录情绪数据集},
+  abstract = {Affective brain-computer interfaces (aBCIs) play a crucial role in personalized human–computer interaction and neurofeedback modulation. To develop practical and effective aBCI paradigms and to investigate the spatial-temporal dynamics of brain activity under emotional inducement, portable electroencephalography (EEG) signals have been widely adopted. To further enhance spatial-temporal perception, functional near-infrared spectroscopy (fNIRS) has attracted increasing interest in the aBCI field and has been explored in combination with EEG. However, existing datasets typically provide only static fixation labels, overlooking the dynamic changes in subjects' emotions. Notably, some studies have attempted to collect continuously annotated emotional data, but they have recorded only peripheral physiological signals without directly observing brain activity, limiting insight into underlying neural states under different emotions. To address these challenges, we present the Real-time labeled EEG-fNIRS Dataset (REFED). To the best of our knowledge, this is the first EEG-fNIRS dataset with real-time dynamic emotional annotations. REFED simultaneously records brain signals from both EEG and fNIRS modalities while providing continuous, real-time annotations of valence and arousal. The results of the data analysis demonstrate the effectiveness of emotion inducement and the reliability of real-time annotation. This dataset offers the possibility for studying the neurovascular coupling m},
 }
 
 @misc{zheng_lian_fb054307fd5cd223,
