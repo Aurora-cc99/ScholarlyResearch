@@ -22,7 +22,7 @@
     "abstract_en": "Self-evolving agents convert interaction feedback into persistent artifacts, such as memories or skills, which in turn guide subsequent decisions. As these artifacts are iteratively updated throughout an experience stream, the capabilities they support may evolve. Consequently, endpoint performance alone offers an incomplete view of self-evolution. Process-level evaluation is therefore essential to identify when a target capability emerges and whether later updates strengthen, preserve, or weaken it. Motivated by this, we propose \\textsc{EvoPathBench}, a benchmark that tracks individual capabilities during artifact-level self-evolution. EvoPathBench fixes the base model, tools, freezes evolving artifacts at successive checkpoints, and evaluates the target capability on held-out episodes. This benchmark evaluates agent self-evolution using public trading data and calibrated trajectories. It tests three capabilities: generalization to unseen tasks, retention after unrelated learning, and rule adaptation to new evidence. Experimental results show that gains on similar unseen tasks often weaken under distribution shift, retention losses are concentrated in a minority of evolution paths, and no method achieves reliable rule adaptation. Moreover, while self-evolution enables agents to generate candidate artifacts with substantial held-out gains, the selected updates consistently fall short of realizing this potential. Together, these findings establish capability-level process evaluation as a foundation for analyzing self-evolution, identifying candidate evaluation and selection as key targets for improvement.",
     "abstract_zh": "自我进化代理将交互反馈转化为持久的工件，例如记忆或技能，从而指导后续决策。随着这些工件在整个体验流中迭代更新，它们支持的功能可能会不断发展。因此，端点性能本身无法提供自我进化的完整视图。因此，过程级评估对于确定目标能力何时出现以及后续更新是否加强、保留或削弱它至关重要。受此启发，我们提出了 \\textsc{EvoPathBench}，这是一个在工件级自我进化过程中跟踪个体能力的基准。 EvoPathBench 修复了基本模型、工具，在连续检查点冻结不断演变的工件，并评估...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 13,
+    "cited_by_count": 15,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（16/5702）",
     "status": "预印本（arXiv/CoRR）",
@@ -1195,7 +1195,7 @@
     "abstract_en": "Animal pose estimation is often constrained by the scarcity of annotations and the diversity of scenarios and species. The pseudo-label generation based unsupervised domain adaptation paradigm, which discriminates the predicted keypoints of unlabeled data based on the skeleton position consistency, has demonstrated effectiveness for such problems. However, existing methods generate pseudo-labels with massive false positives, because they cannot effectively distinguish sample pairs with the same errors. In this study, we propose a cross-domain animal pose estimation model from a novel perspective of skeleton anomaly learning. We construct a graph contrastive learning mechanism to acquire the skeleton anomaly-aware knowledge, which enables the generation of accurate pseudo-labels for target domain and imposes graph constraint on unlabeled data. And a skeleton anomaly-feedback based domain adaptation framework is designed to facilitate implicit alignment of object-specific features and joint training of cross-domain. Besides, we propose a novel rat pose dataset named UDARP-9.4K to address the gap of small-sized animal pose datasets encompassing diverse experimental scenarios. The related datasets are reviewed and evaluated in detail. Extensive experiments are conducted on UDARP-9.4K and two public datasets to demonstrate the superiority of the proposed model in cross-scenarios and cross-species animal pose estimation tasks. Further analysis reveals the effectiveness of the proposed model for skeleton structure feature learning.The UDARP-9.4K dataset is available here.",
     "abstract_zh": "动物姿态估计通常受到注释的缺乏以及场景和物种的多样性的限制。基于伪标签生成的无监督域适应范式，根据骨架位置一致性来区分未标记数据的预测关键点，已经证明了解决此类问题的有效性。然而，现有方法会生成具有大量误报的伪标签，因为它们无法有效地区分具有相同错误的样本对。在这项研究中，我们从骨骼异常学习的新角度提出了一种跨领域的动物姿势估计模型。我们构建了一种图对比学习机制来获取骨架异常感知知识，这使得......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 13,
+    "cited_by_count": 14,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（16/5702）",
     "status": "已索引出版/会议记录",
@@ -1396,7 +1396,7 @@
     "abstract_en": "Emerging demand in soft bioelectronic systems poses critical challenges in stiffness control and end-to-end connections due to the huge modulus difference in various components. Here, a bidirectional electrical interface of hydrogel and metal electrodes to bridge soft skin/tissue and data collection circuits is enabled by coordination interactions. The dual-mode chelation including internal chelation and surface chelation effectively configures the cross-linking structure of hydrogel, as well as enhances the binding interface of metal–hydrogel complex surfaces. Internally, strong chelation competes with esterification, yielding tissue-like softness of hydrogel with an ultra-low modulus of ∼339.9 Pa. Externally, the hydrogel passivates the combined metal surfaces, promoting the formation of interlocked structures between metal oxide nanoislands, achieving a high binding strength of ∼1.95 MPa without compromising electrical conductivity. The stable electrical interconnections via hybrid interfacial bonding enable high signal-to-noise ratio signal recordings from the skin, neural surfaces and brain, maintaining reliable performance, even under mechanical disturbances. This work provides an effective strategy for achieving mechanically and electrically robust hybrid bioelectronic interfaces, advancing their applications in capturing both in vitro and in vivo electrical signals.",
     "abstract_zh": "由于各种组件的巨大模量差异，软生物电子系统的新兴需求对刚度控制和端到端连接提出了严峻的挑战。在这里，通过协调相互作用实现了水凝胶和金属电极的双向电接口，以桥接软皮肤/组织和数据收集电路。内部螯合和表面螯合的双模式螯合有效地配置了水凝胶的交联结构，并增强了金属-水凝胶复合物表面的结合界面。在内部，强螯合作用与酯化竞争，产生组织般柔软的水凝胶，具有~339.9 Pa的超低模量。在外部，水凝胶钝化了...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 17,
+    "cited_by_count": 18,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5040143894）",
     "status": "已索引出版记录",
@@ -1456,7 +1456,7 @@
     "abstract_en": "Few-shot learning (FSL) aims to learn novel concepts with very limited labeled data. The popular FSL methods typically rely on metric learning to measure image similarity in a learned feature space. However, existing approaches often overlook the synergy between the similarity metric and feature representation, and fail to fully exploit the combination of global and local features for effective similarity measurement. In this work, we propose a novel FSL method, AdptGL-CA, which adaptively uses global and local features to boost the discrimination capability of similarity metric, while improving feature representation and generalization through attention mechanism and contrastive learning, respectively. Specifically, we design a learnable adaptive fusion strategy that uses global similarity to represent task-specific status to adaptively determine the fusion weight of local similarity, thus effectively fusing the dual similarities for better classification. Besides, the salient parts of features are highlighted using channel and spatial attentions to improve feature representation while adjusting the importance of local descriptors. As the input to the similarity metric, these more informative features further boost its discriminative ability. Moreover, a contrastive learning loss is introduced to overcome the potential overfit to base classes and learn more generic features. Additionally, we extend the PAC-Bayes-Bernstein bound to FSL setting, introducing a theoretically grounded measure for assessing generalization. Theoretical analysis validates the generalization improvement of AdptGL-CA. Comprehensive experiments indicate that AdptGL-CA achieves competitive performance with few extra parameters on multiple standard and fine-grained few-shot benchmarks, showing the effectiveness.",
     "abstract_zh": "少样本学习（FSL）旨在利用非常有限的标记数据学习新概念。流行的 FSL 方法通常依赖于度量学习来测量学习特征空间中的图像相似性。然而，现有的方法常常忽视相似性度量和特征表示之间的协同作用，并且无法充分利用全局和局部特征的组合来进行有效的相似性测量。在这项工作中，我们提出了一种新的 FSL 方法 AdptGL-CA，它自适应地使用全局和局部特征来提高相似性度量的辨别能力，同时分别通过注意机制和对比学习来改进特征表示和泛化。具体来说，我们设计了一个可学习的...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 8,
+    "cited_by_count": 10,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（16/5702）",
     "status": "已索引出版/会议记录",
@@ -1642,11 +1642,13 @@
     "paper_url": "https://doi.org/10.1109/ICCV51701.2025.01915",
     "pdf_url": "",
     "source_url": "https://dblp.org/rec/conf/iccv/LiuJZ25",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "cited_by_count": 0,
-    "topics": [],
+    "abstract_en": "Extracting tubular structures from images is a widespread and challenging task in computer vision. To explore these continuous structures, iterative tracing methods offer a promising direction. However, in scenes with dense and blurred branches, existing tracing methods tend to jump to adjacent branches during the tracing process, leading to a significant topological mistake. The reason for this shortcoming is that the tracing model only focuses on the estimation of discrete nodes and ignores their connection attribution. To solve this problem, we introduce NETracer, a topology-aware iterative tracing method to improve the continuity and topological accuracy. In our approach, a node-edge estimation network with local connectivity loss is trained to produce the future nodes and their connective edges. Then, a geodesic distance-based search strategy is employed with the help of predicted edge cues to trace the future branches more accurately. Additionally, to comprehensively assess the effect of the tracing model, a new tracing metric is proposed to evaluate the local accuracy, continuity, and topological correctness of the traced branches. We demonstrate that our method outperforms existing segmentation and tracing methods on five 2D road, vessel, and 3D neuron datasets. The code of NETracer is available at https://github.com/CSDLLab/NETracer.",
+    "abstract_zh": "从图像中提取管状结构是计算机视觉中一个广泛而具有挑战性的任务。为了探索这些连续结构，迭代追踪方法提供了一个有前景的方向。然而，在枝条密集且模糊的场景中，现有的追踪方法在追踪过程中往往会跳到相邻的枝条，导致重大的拓扑错误。这一缺点的原因是追踪模型仅关注离散节点的估计，而忽略了它们的连接属性。为了解决这个问题，我们引入了 NETracer，一种拓扑感知的迭代追踪方法，以提高连续性和拓扑准确性。在我们的方法中，具有局部连接损失的节点-边估计网络被 tr...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 6,
+    "topics": [
+      "医学影像与脑疾病诊断"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（16/5702）",
     "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
@@ -1663,8 +1665,12 @@
     "source_record_ids": [
       "nenggan_zheng_4a5635aa7d782a27"
     ],
-    "resource_ids": [],
-    "code_urls": [],
+    "resource_ids": [
+      "res_gh_5a083c582527"
+    ],
+    "code_urls": [
+      "https://github.com/CSDLLab/NETracer"
+    ],
     "data_urls": [],
     "model_urls": [],
     "scholar_categories": {
@@ -1680,7 +1686,7 @@
     "primary_categories_by_scholar": [
       "郑能干：通用模式识别、临床脑科学与跨领域应用"
     ],
-    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "resource_status": "已关联公开资源入口",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_ml_biomed",
     "primary_category": "通用模式识别、临床脑科学与跨领域应用"

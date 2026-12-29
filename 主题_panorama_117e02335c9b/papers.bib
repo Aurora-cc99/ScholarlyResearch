@@ -45,7 +45,7 @@
   year = {2026},
   doi = {10.48550/arxiv.2608.24163},
   url = {https://arxiv.org/abs/2608.24163},
-  howpublished = {arXiv (Cornell University)},
+  howpublished = {IEEE Signal Processing Letters},
   annotation = {中文辅助译名：非语言发声合成的偏好优化},
   abstract = {Non-verbal vocalizations (NVs), such as laughter, coughs, and sighs, are essential for expressive TTS, but the effectiveness of preference optimization for NV generation remains poorly understood. We systematically study preference optimization for NV-capable TTS, focusing on preference signals, preference-pair construction, and DPO-based optimization objectives. We formulate an NV-aware character error rate (NV-CER) by treating NV tags as distinct output symbols and computing a weighted pinyin-based CER over both verbal and non-verbal content, enabling controllable optimization of NV realization without modifying the underlying optimization algorithm. Experiments on Emilia-NV and the augmented NV-Bench covering 18 NV types reveal how different design choices affect NV realization and lexical fidelity, and establish an effective setup using standard DPO. Objective, LLM-based, and human evaluations provide converging evidence for our findings, offering practical insights into NV-aware post-training for expressive TTS. \copyright 20XX IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained for all other uses, in any current or future media, including reprinting/republishing this material for advertising or promotional purposes, creating new collective works, for resale or redistribution to servers or lists, or reuse of any copyrighted component of this work in other works.},
 }
@@ -114,6 +114,16 @@
   howpublished = {arXiv (Cornell University)},
   annotation = {中文辅助译名：AudioX-Turbo：高效生成任何内容的统一框架},
   abstract = {Audio and music generation based on flexible multimodal control signals is a widely applicable topic, with the following key challenges: 1) a unified multimodal modeling framework, 2) large-scale, high-quality training data, and 3) the prohibitive inference cost of multi-step diffusion sampling. As such, we propose AudioX-Turbo, a unified and efficient framework for anything-to-audio generation that integrates varied multimodal conditions (i.e., text, video, and audio signals) in this work. AudioX-Turbo follows a teacher-student paradigm. The teacher AudioX-Base is built on a Multimodal Diffusion Transformer with a Multimodal Adaptive Fusion module that aligns diverse multimodal inputs for high-fidelity synthesis, and is then distilled into the few-step student AudioX-Turbo via Distribution Matching Distillation adapted to flow matching, complemented by a diffusion-based discriminator for high-quality few-step generation. To support the training of AudioX-Turbo, we construct a large-scale, high-quality dataset, IF-caps-Pro, comprising approximately 9.2M samples curated through a two-stage data collection and annotation pipeline. We benchmark AudioX-Turbo across a wide range of tasks, finding that our model achieves superior performance, especially on text-to-audio and text-to-music generation, while operating at only 4 sampling steps and requiring approximately 25x fewer function evaluations (NFE) than multi-step baselines. These results demonstrate that our method is capable},
+}
+
+@misc{panorama_117e02335c9b_c911239098e65a2b,
+  title = {Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents},
+  author = {Yangzhuo Li and Yifu Chen and Shengpeng Ji and Shiyao Jia and Hanzhao Pan and Changhao Pan and Jingyu Lu and Tianle Liang and Haorong Ying and Wenrui Liu and Fei Liu and Sitong Cheng and Liumeng Xue and Lin Li and Qingyang Hong},
+  year = {2026},
+  url = {https://arxiv.org/abs/2612.41890},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：Chronicle：用于实时双脑语音代理的统一数据、后训练及评估框架},
+  abstract = {We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots and 258 end-to-end tasks) across code and generalist domains; through a harness-agnostic design, it enables decoupled evaluation of standalone front-brains, single-harness cross-model generalization, and full system performance across direct chat, local tool use, and asynchronous delegation. For data construction, we build a live-execution closed-loop collection pipeline that decouples offline user behavior specifications encoding task constraints, knowledge boundaries, and dependency-gated nodes from an online agentic user simulator equipped with read-only environment perception, asynchronous timing decisions, and first-person appraisal to generate real-time spoken instructions in live sandboxes, while further exploring a node-free simulated back-brain for low-resource training. We also explore a multi-stage post-training pipeline spanning mixed SFT and online RL, combining Predicate Graph process rewards with Sibling Branching counterfactual replay to address sparse terminal credit assignment, node-criticality differentiation, and fatal delegation error attribution across heterogeneous harnesses. Post-trained models substantially outperform their base models and match frontier c},
 }
 
 @misc{panorama_117e02335c9b_6fbb1044a7681f82,
@@ -196,6 +206,17 @@
   year = {2026},
   howpublished = {论文/预印本页面},
   annotation = {中文辅助译名：MINT-Bench：用于指令跟踪文本转语音的综合多语言基准。第34届ACM国际多媒体会议论文集},
+}
+
+@misc{panorama_117e02335c9b_18c96a71112f02d2,
+  title = {Muguet: Precise Audio Editing - Change What You Want, Preserve the Rest},
+  author = {Hao Liang and Shiyao Jia and Xu Shen and Shiyu Lou and Siyu Chen and Jingru Ma and Enze Zhao and Wenhao Li and Lijian Yang and Yike Zhu and Jingbin Hu and Huakang Chen and Xupeng Liu and Yunxiang Chen and Houdun Liu and Su Feng and Lei Xie and Liumeng Xue},
+  year = {2026},
+  doi = {10.48550/arxiv.2612.29252},
+  url = {https://arxiv.org/abs/2612.29252},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：Muguet：精确音频编辑 - 更改你想改变的内容，保留其余部分},
+  abstract = {A key challenge in audio editing is to accurately follow natural-language instructions while preserving the content and acoustic attributes of non-target audio. To address this challenge, we propose Muguet, an audio editing system that combines supervised fine-tuning with reinforcement learning guided by fine-grained rubrics. In the ICASSP 2027 Audio Editing Challenge, Muguet achieves an exact match rate of 21.13%, ranking second in the single-model track. Demos are available at https://nju-aslp.github.io/Muguet/.},
 }
 
 @misc{panorama_117e02335c9b_79c4176fde467997,
@@ -324,6 +345,17 @@
   howpublished = {arXiv (Cornell University)},
   annotation = {中文辅助译名：SpeechAnnotator：上下文感知多智能体框架和多维语音注释基准},
   abstract = {Recent controllable speech generation requires training data with fine-grained annotations of speaker traits, prosody, emotion, paralinguistic cues, acoustic scenes, and context. Existing workflows often rely on manual correction, paid hosted multimodal services, or fixed processing chains, which limits large-scale data processing through annotation cost, external-service dependence, or weak cross-stage recovery. We introduce SpeechAnnotator, a locally deployable, context-aware multi-agent framework built entirely from open-source models and tools. Supporting frontend modules first obtain speaker-aware segments and final segment transcripts, while prior evidence extractors attach heterogeneous segment-level cues. Three specialist agents then collaborate through shared state: the Planning Agent converts local audio evidence, speaker history, neighboring segments, and recording-level context into field-specific contracts; the Labeling Agent performs contract-guided multimodal prediction for directly observable attributes; and the Review Agent runs a bounded review loop that checks evidence support and cross-segment consistency, triggering relabeling only for unsupported or inconsistent fields. To address the fragmentation of existing evaluation resources across isolated tasks and narrow-domain test sets, we introduce SpeechAnnotator-Bench (SA-Bench), containing 8.87 hours of human-annotated audio across nine source formats, together with SpeechAnnotator-Eval (SA-Eval), which se},
+}
+
+@misc{panorama_117e02335c9b_76266e640be8c26d,
+  title = {VoiceJudge: Human-Aligned Reward Models for Multidimensional Speech Evaluation and Post-Training},
+  author = {Jingbin Hu and Wenkang Hou and Jianguo Zheng and Haoyu Zhang and Qirui Zhan and Xiaming Ren and Zihang Yang and Shengming Ling and Bengu Wu and Guirong Chang and Yingying Sun and Yunxiang Chen and Houdun Liu and Su Feng and Liumeng Xue and Lei Xie},
+  year = {2026},
+  doi = {10.48550/arxiv.2612.18832},
+  url = {https://arxiv.org/abs/2612.18832},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：VoiceJudge：用于多维语音评估与后训练的人类对齐奖励模型},
+  abstract = {An utterance can reproduce the intended words and speaker identity yet sound unnatural. We present VoiceJudge, a family of audio-only reward models for nine perceptual dimensions of Chinese synthesized speech. We construct 90,667 unique audio pairs by comparing candidates generated for the same text and reference voice, both within and across synthesis systems. Each model learns a dimension-specific scalar reward from pairwise preferences. On 3,256 internal naturalness comparisons, VoiceJudge agrees with listeners on 67.35\% of pairs, with higher accuracy across systems (76.40\%) than within a system (55.80\%). On 158 external pairs, it predicts 94 preferences correctly (59.49\%), compared with 91 for SpeechJudge-GRM, and selects the same utterance on every input-order reversal. In an A/B naturalness test on Qwen3-TTS, the mean listener preference for the model trained with VoiceJudge-guided group relative policy optimization was 59.2\%, with stronger preferences on difficult phrasing and narrative material. Our model will be open-sourced.},
 }
 
 @misc{panorama_117e02335c9b_cd8d15ac2e9bebad,

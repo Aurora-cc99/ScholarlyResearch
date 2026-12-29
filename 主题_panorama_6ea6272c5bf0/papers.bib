@@ -174,6 +174,17 @@
   abstract = {Asynchronous Video Interviews (AVIs) allow candidates to record responses to predefined questions using digital devices, offering flexibility and enabling remote assessments. Evaluating personality traits and cognitive ability through AVIs provides organizations with valuable insights into candidates' profiles and helps predicting future job performance. Building on this, we successfully organized the AVI Challenge 2025 at ACM Multimedia, which established a high-fidelity benchmark by grounding assessments in Trait Activation Theory and employing Behaviorally Anchored Rating Scales (BARS). However, the 2025 iteration primarily focused on observer-reported personality, which captures ascribed traits susceptible to human perceptual bias and candidates' impression management, while bypassing cognitive ability, a key predictor of job performance. To address these gaps, we introduce the AVI Challenge 2026, featuring a novel dataset of mock AVIs (3,876 videos from 646 subjects). This iteration introduces two major shifts: (a) transitioning from social perception to true personality by utilizing validated self-reported inventories as ground truth, and (b) inaugurating a new track for cognitive ability estimation through semantic and paralinguistic analysis. By aligning multimedia analytics with the gold standards of psychology, this challenge aims to decode authentic professional potential.},
 }
 
+@misc{wenming_zheng_fc7371b4f69c,
+  title = {ChameleonVoice: A Contextual Prosody Perception Network for Emotional Voice Conversion},
+  author = {Tianhua Qi and Cheng Lu and Yuan Zong and Wenming Zheng and Björn Wolfgang Schuller},
+  year = {2026},
+  doi = {10.1109/TAFFC.2026.3735290},
+  url = {https://doi.org/10.1109/TAFFC.2026.3735290},
+  howpublished = {IEEE Transactions on Affective Computing},
+  annotation = {中文辅助译名：ChameleonVoice：用于情感语音转换的语境韵律感知网络},
+  abstract = {Emotional voice conversion (EVC) has progressed rapidly, yet generating speech with natural prosody remains a core unsolved problem. The primary reason is that existing approaches rely heavily on static emotion categories, pseudo-labeled prosodic attributes, or reference-driven transfer mechanisms, which fail to model emotional prosody in a contextually aligned manner. Consequently, current systems often exhibit over-templated rhythmic patterns, misplaced emphasis, and limited perceptual naturalness. To address these challenges, we propose ChameleonVoice, a contextual prosody perception network that models emotional prosody as a temporally evolving process jointly shaped by linguistic structure and continuous affective state. The framework incorporates a contextual prosody perception mechanism that learns how rhythm, stress, and intonation unfold across the utterance based on semantic cues, and integrates valence-arousal emotion descriptors to capture intra-category variability and support fine-grained prosody modulation without requiring additional attributes or reference utterances. This design enables ChameleonVoice to adaptively reshape prosodic contours while preserving intelligibility and speaker identity. Comprehensive experiments across multiple emotions, speakers, and languages demonstrate that ChameleonVoice substantially improves prosodic naturalness, emotional expressiveness, and contextual coherence over state-of-the-art EVC systems.},
+}
+
 @misc{panorama_6ea6272c5bf0_3b3aec221fc78a7f,
   title = {FAME: Frequency and motion extrapolation for robust multimodal facial action unit detection},
   author = {Mengxin Shi and Cheng Lu and Zhangfeng Hu and Hongli Chang and Jinghua Zhang and Yuan Zong},
@@ -201,6 +212,17 @@
   howpublished = {IEEE Journal of Biomedical and Health Informatics},
   annotation = {中文辅助译名：HRA-Former：具有结构保持多阶段学习功能的分层区域感知Transformer，用于基于脑电图的驾驶员疲劳检测},
   abstract = {Driver fatigue is associated with changes in neural rhythms and interregional coordination. However, most EEG-based fatigue detection methods model dense inter-electrode dependencies with limited attention to the electrode-to-region hierarchy. Conventional classification objectives may also favor discriminative patterns while inadequately preserving EEG spatial and spectral structure. To address these limitations, this study proposes a hierarchical region-aware Transformer with structure-preserving multi-stage learning for EEG-based driver fatigue detection. The proposed framework first aggregates electrode-level features into region-level features using prototypeattention aggregation and incorporates two-dimensional scalp positional encoding to retain spatial topology. A region-aware attention mask regulates information propagation based on predefined region assignments, preserving electrode-to-region interactions and global communication among regions. Furthermore, a two-stage learning strategy is developed. In the first stage, masked EEG feature reconstruction and fatigue classification are jointly optimized to learn structure-preserving and taskrelevant representations. In the second stage, the pretrained encoder is transferred to a dedicated classifier for supervised fatigue recognition. Experiments on SEED-VIG and an independently collected dataset achieved subject-dependent accuracies of 95.18% and 86.67%, respectively, outperforming representative methods. Ablation st},
+}
+
+@misc{panorama_6ea6272c5bf0_4afba7141fbe7b54,
+  title = {MGSF-Net: A Multi-Granularity Scored Fusion Network for Micro-Expression Recognition},
+  author = {Yuhan LIU and Zheng Li and Bowei Shuai and Cheng LU and Feng ZHOU and Chuangao Tang and Yuan Zong},
+  year = {2026},
+  doi = {10.1587/transinf.2026edl8021},
+  url = {https://doi.org/10.1587/transinf.2026edl8021},
+  howpublished = {IEICE Transactions on Information and Systems},
+  annotation = {中文辅助译名：MGSF-Net：一种用于微表情识别的多粒度评分融合网络},
+  abstract = {Micro-expression recognition (MER) is challenging because micro-expressions (MEs) exhibit subtle temporal dynamics and substantial frame redundancy. Existing methods often compute optical flow between key frames (e.g., onset and apex) to amplify weak motion cues so that deep neural networks can effectively learn discriminative features. However, these approaches either incur high computational cost or rely on subjective annotations. To address this, we propose the Multi-Granularity Scored Fusion Network (MGSF-Net), which employs a multi-granularity temporal downsampling scheme to capture hierarchical motion patterns and an adaptive frame-scoring module that automatically weights frames without manual frame annotations. Extensive experiments on the MEGC2019 dataset show that MGSF-Net surpasses numerous state-of-the-art methods, achieving UF1/UAR of 0.9065/0.9054, thereby demonstrating its effectiveness for MER.},
 }
 
 @misc{panorama_6ea6272c5bf0_bbb5f1e75baa,
@@ -356,6 +378,16 @@
   howpublished = {IEEE Trans. Image Process.},
   annotation = {中文辅助译名：用于跨域面部动作单元检测的解耦双重对比学习},
   abstract = {Despite the impressive performance of current vision-based facial action unit (AU) detection approaches, they are heavily susceptible to the variations across different domains and the cross-domain AU detection methods are under-explored. In response to this challenge, we propose a decoupled doubly contrastive adaptation (D$^2$CA) approach to learn a purified AU representation that is semantically aligned for the source and target domains. Specifically, we decompose latent representations into AU-relevant and AU-irrelevant components, with the objective of exclusively facilitating adaptation within the AU-relevant subspace. To achieve the feature decoupling, D$^2$CA is trained to disentangle AU and domain factors by assessing the quality of synthesized faces in cross-domain scenarios when either AU or domain attributes are modified. To further strengthen feature decoupling, particularly in scenarios with limited AU data diversity, D$^2$CA employs a doubly contrastive learning mechanism comprising image and feature-level contrastive learning to ensure the quality of synthesized faces and mitigate feature ambiguities. This new framework leads to an automatically learned, dedicated separation of AU-relevant and domain-relevant factors, and it enables intuitive, scale-specific control of the cross-domain facial image synthesis. Extensive experiments demonstrate the efficacy of D$^2$CA in successfully decoupling AU and domain factors, yielding visually pleasing cross-domain synthe},
+}
+
+@misc{panorama_173db248ed1f_99076b04742d20c9,
+  title = {AMGCN: An adaptive multi-graph convolutional network for speech emotion recognition},
+  author = {Hailun Lian and Cheng Lu and Hongli Chang and Yan Zhao and Sunan Li and Yang Li and Yuan Zong},
+  year = {2025},
+  doi = {10.1016/J.SPECOM.2024.103184},
+  url = {https://doi.org/10.1016/J.SPECOM.2024.103184},
+  howpublished = {Speech Commun.},
+  annotation = {中文辅助译名：AMGCN：用于语音情感识别的自适应多图卷积网络},
 }
 
 @misc{xin_liu_c998cce59892b7d5,

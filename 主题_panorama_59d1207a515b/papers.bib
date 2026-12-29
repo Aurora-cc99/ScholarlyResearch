@@ -34,9 +34,11 @@
   title = {Debate-aware Learning Makes LLMs Genuine Debaters},
   author = {Bibo Cai and Yufei Zhang and Xiao Ding and Kai Xiong and Yuxiong Yan and Ting Liu and Bing Qin},
   year = {2026},
-  url = {https://dblp.org/rec/conf/emnlp/ZhangXYCDQL26},
+  doi = {10.18653/2026.emnlp-main.1907},
+  url = {https://doi.org/10.18653/2026.emnlp-main.1907},
   howpublished = {EMNLP},
   annotation = {中文辅助译名：辩论感知学习使大语言模型成为真正的辩论者},
+  abstract = {Multi-agent debate systems are used to competitively discuss and resolve complex tasks. However, existing approaches often exhibit pseudo-debate behavior: agents either ignore opponents’ arguments or compromise too readily without critical evaluation. To address this, we propose a three-stage debate framework grounded in abstract argumentation theory. First, Debate Structuring uses principled prompts to elicit well-formed debate interactions. Second, Debate Imitation filters high-quality debates to fine-tune LLMs on proper argumentative conduct. Third, Debate Internalization employs a debate-aware reinforcement learning objective to instill adversarial reasoning patterns. To better quantify debate capability, we introduce two novel metrics: Rebuttal Engagement Score (RES), assessing how thoroughly models engage with opposing arguments, and Belief Governance Score (BGS), evaluating whether models appropriately retain or revise beliefs based on argument strength. Extensive evaluations across six benchmarks show that our framework not only improves task performance but also cultivates more authentic and robust debate behavior in LLMs. Our work contributes a theory-inspired training framework and evaluation suite for advancing multi-agent debate systems.},
 }
 
 @misc{panorama_59d1207a515b_f759c5a2502e9a2d,
@@ -45,7 +47,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2604.01840},
   url = {https://doi.org/10.48550/ARXIV.2604.01840},
-  howpublished = {CoRR},
+  howpublished = {EMNLP (Findings)},
   annotation = {中文辅助译名：并非所有Token的看法都是一样的：大型视觉语言模型的基于感知的策略优化},
   abstract = {While Reinforcement Learning from Verifiable Rewards (RLVR) has advanced reasoning in Large Vision-Language Models (LVLMs), prevailing frameworks suffer from a foundational methodological flaw: by distributing identical advantages across all generated tokens, these methods inherently dilute the learning signals essential for optimizing the critical, visually-grounded steps of multimodal reasoning. To bridge this gap, we formulate \textitToken Visual Dependency, quantifying the causal information gain of visual inputs via the Kullback-Leibler (KL) divergence between visual-conditioned and text-only predictive distributions. Revealing that this dependency is highly sparse and semantically pivotal, we introduce Perception-Grounded Policy Optimization (PGPO), which is a novel fine-grained credit assignment framework that dynamically reshapes advantages at the token level. Through a threshold-gated, mass-conserving mechanism, PGPO actively amplifies learning signals for visually-dependent tokens while suppressing gradient noise from linguistic priors. Extensive experiments based on the Qwen2.5-VL series across seven challenging multimodal reasoning benchmarks demonstrate that PGPO boosts models by 18.7% on average. Both theoretical and empirical analyses confirm that PGPO effectively reduces gradient variance, prevents training collapse, and acts as a potent regularizer for robust, perception-grounded multimodal reasoning. Code will be released on https://github.com/Yzk1114/PGPO},
 }
@@ -392,7 +394,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2605.18512},
   url = {https://doi.org/10.48550/ARXIV.2605.18512},
-  howpublished = {CoRR},
+  howpublished = {International Conference on Machine Learning},
   annotation = {中文辅助译名：判断比查找容易：预测示范选择的情境学习成功},
   abstract = {In-context learning (ICL) is highly sensitive to which demonstrations appear in the prompt, but selecting them is expensive because the space of possible demonstration contexts and combinations is enormous. We argue that demonstration selection is \empheasier to judge than to find: predicting whether a specific query--context pair $(q,D)$ will succeed is cheaper and more general than searching for an optimal $D^\star$. Based on this insight, we propose DiSP, a sample-and-judge framework that stratifies queries by difficulty. DiSP runs random demonstration trials to estimate success rate of each training query, trains a lightweight router to predict difficulty from the query, and trains level-specific judges for sampled demonstrations. At inference, DiSP performs stop-on-acceptance judging under an explicit budget, emitting diagnostic risk tags when no suitable context is found. Across five classification datasets with Llama~3--8B and Qwen~2.5--7B, DiSP achieves the best average accuracy, improving over strong learned selection baselines by up to 3.4\%, while achieving up to $23\times$ end-to-end wall-clock speedup.},
 }
@@ -471,6 +473,17 @@
   howpublished = {CoRR},
   annotation = {中文辅助译名：通过感知不确定性塌缩视角揭示视频强化学习与虚拟现实中的捷径放大现象},
   abstract = {Reinforcement learning with verifiable rewards (RLVR) has emerged as an effective post-training paradigm for enhancing the video reasoning capability of Large Multimodal Models (LMMs). Despite its empirical effectiveness, we show that outcome-level optimization can introduce an undesirable shortcut amplification effect, whereby models increasingly favor text-prior answers even when they are not supported by the visual evidence. To characterize this behavior, we investigate the training dynamics of video RLVR through the lens of perceptual uncertainty, analyzing how predictive uncertainty evolves under video-conditioned and text-only contexts. Our analysis identifies a perceptual uncertainty collapse phenomenon, in which RL training continuously sharpens the model's answer distribution while the uncertainty reduction attributable to visual evidence progressively diminishes. A further gradient-direction analysis reveals that such confidence enhancement becomes increasingly less aligned with visually grounded uncertainty reduction and is instead dominated by text-prior compression. Motivated by these findings, we propose Bifocal Self-distillation Policy Optimization (BSPO), a self-distillation framework that regulates policy updates with two complementary distributional signals. Specifically, BSPO derives empirical reasoning principles from intra-group correct and incorrect rollouts to identify reasoning-sensitive tokens, and introduces shortcut-aware visual perturbation to pena},
+}
+
+@misc{panorama_59d1207a515b_7c1144284359be13,
+  title = {Unlocking Latent Medical Reasoning in LLMs via Inference-Time Representation and Prefix Interventions},
+  author = {Ming Ma and Jiayun Li and Sendong Zhao and Yanrui Du and Yuzheng Fan and Danyang Zhao and Bing Qin and Ting Liu},
+  year = {2026},
+  doi = {10.18653/2026.findings-emnlp.727},
+  url = {https://doi.org/10.18653/2026.findings-emnlp.727},
+  howpublished = {Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)},
+  annotation = {中文辅助译名：通过推理时表示和前缀干预解锁大型语言模型中的潜在医学推理},
+  abstract = {Large language models (LLMs) have acquired substantial medical knowledge and reasoning skills during pretraining, yet eliciting these capabilities typically requires scarce rationales or costly post-training. To address this gap, we introduce **RIPT**, a lightweight framework for data-efficient endogenous capability activation. It explicitly decomposes this objective into two complementary components: reasoning enhancement and medical knowledge elicitation. For the former, we extract steering vectors from hidden activations on a small set of high-quality paired reasoning and vanilla responses to shape LLMs’ reasoning behavior. For the latter, we obtain prefix vectors via prefix tuning on simple medical QA pairs to elicit domain-specific knowledge. At inference, RIPT freezes the backbone LLM and combines steering-vector injection with prefix-vector conditioning. Rather than injecting external knowledge, RIPT aims to unlock medical reasoning capabilities already acquired by LLMs during pretraining. Experiments under limited-resource settings show that RIPT consistently improves diverse backbone LLMs and benchmarks, suggesting a generalizable pathway for lightweight medical reasoning enhancement.},
 }
 
 @misc{panorama_59d1207a515b_75485be61529c778,
@@ -878,6 +891,17 @@
   abstract = {Effective memory management is essential for large language model agents to navigate longhorizon tasks.Recent research has explored using Reinforcement Learning to develop specialized memory manager agents.However, existing approaches rely on final task performance as the primary reward, which results in severe reward sparsity and ineffective credit assignment, providing insufficient guidance for individual memory operations.To this end, we propose Fine-Mem, a unified framework designed for fine-grained feedback alignment.First, we introduce a Chunk-level Step Reward to provide immediate step-level supervision via auxiliary chunk-specific question answering tasks.Second, we devise Evidence-Anchored Reward Attribution to redistribute global rewards by anchoring credit to key memory operations, based on the specific memory items utilized as evidence in reasoning.Together, these components enable stable policy optimization and align local memory operations with the long-term utility of memory.Experiments on Memalpha and MemoryAgentBench demonstrate that Fine-Mem consistently outperforms strong baselines, achieving superior success rates across various sub-tasks.Further analysis reveals its adaptability and strong generalization capabilities across diverse model configurations and backbones 1 . * Work done during internship at Meituan.},
 }
 
+@misc{panorama_59d1207a515b_fcff4ae0d06bdce6,
+  title = {Fine-MFA: Towards Fine-grained Failure Attribution for Multimodal Agents},
+  author = {Weixiang Zhao and Yuhao Gu and Xingyu Sui and De Hua and Qiming Yu and Yanyan Zhao and Bing Qin and Ting Liu},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.35768},
+  url = {https://arxiv.org/abs/2611.35768},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：Fine-MFA：面向多模态智能体的细粒度故障归因},
+  abstract = {Understanding why multimodal agents fail is essential for improving their reliability in complex interactive environments. However, existing failure attribution studies largely focus on locating and classifying errors, overlooking the multimodal evidence underlying failures and how errors propagate through subsequent interactions. This limits the verifiability of failure diagnoses and leaves their utility for downstream recovery unclear. To bridge these gaps, we introduce Fine-MFA, a unified evaluation framework for fine-grained multimodal failure attribution. Fine-MFA extends conventional error diagnoses with multimodal evidence grounding and cross-modal error propagation reasoning, supported by annotated real-world failure trajectories from GUI and embodied environments. Through systematic evaluations, we reveal that current agents struggle with fine-grained attribution, particularly in reconstructing error propagation, despite their ability to generate plausible, evidence-supported explanations. We further demonstrate the importance of visual evidence in accurately diagnosing cross-modal failures. Beyond attribution accuracy, we investigate whether fine-grained diagnoses facilitate downstream recovery. Our results reveal greater recovery benefits for cross-modal failures, with multimodal evidence providing particularly valuable guidance. Further analysis shows that these benefits depend on how agents utilize different diagnostic components, highlighting the need for adapti},
+}
+
 @misc{panorama_59d1207a515b_a1ce76be870c91a4,
   title = {GR-Ben: A General Reasoning Benchmark for Evaluating Process Reward Models},
   author = {Zhouhao Sun and Xuan Zhang and Xiao Ding and Bibo Cai and Li Du and Kai Xiong and Xinran Dai and Fei Zhang and Weidi Tang and Zhiyuan Kan and Yang Zhao and Bing Qin and Ting Liu},
@@ -895,7 +919,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2608.27142},
   url = {https://doi.org/10.48550/ARXIV.2608.27142},
-  howpublished = {CoRR},
+  howpublished = {Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)},
   annotation = {中文辅助译名：GRAIN：通过不变性奖励代理强化学习在现实世界图推理中桥接名称和叙述转变},
   abstract = {Despite their potential in standardized graph tasks, Large Language Models (LLMs) remain brittle to real-world shifts in node identifiers and task formulation. While deterministic graph tools are invariant to such shifts, extracting topological structures from noisy text is highly fragile for LLMs, which often overfit to surface patterns. Moreover, mitigating these parsing failures via multi-agent systems incurs prohibitive latency. To address this, we propose GRAIN, a single-agent framework optimized via reinforcement learning. GRAIN models reasoning as a semantic parsing and tool-execution pipeline, guided by a Structure Invariance Reward. By validating extracted intermediate graphs against ground-truth topologies, this reward forces the LLM to learn robust text-to-structure mappings rather than memorizing linguistic artifacts. We also introduce GRIT, a benchmark evaluating sensitivity to such linguistic shifts. GRAIN outperforms multi-agent baselines by 16.45\% in accuracy with approximately 24\% lower latency. Furthermore, it demonstrates superior structural generalization, halving the out-of-distribution (OOD) gap of SFT models (from 15.77\% to 7.80\%) and maintaining robustness on large-scale graphs beyond the training distribution.},
 }
@@ -908,7 +932,7 @@
   url = {https://aclanthology.org/2026.emnlp-main.507/},
   howpublished = {EMNLP},
   annotation = {中文辅助译名：GSEM：基于图的自我进化记忆，用于经验增强临床推理},
-  abstract = {Clinical decision-making agents can benefit from reusing prior decision experience. However, many memory-augmented methods store experiences as independent records without explicit relational structure, which may introduce noisy retrieval, unreliable reuse, and in some cases even hurt performance compared to direct LLM inference. We propose GSEM (Graph-based Self-Evolving Memory), a clinical memory framework that organizes clinical experiences into a dual-layer memory graph, capturing both the decision structure within each experience and the relational dependencies across experiences, and supporting applicability-aware retrieval and online feedback-driven calibration of node quality and edge weights. Across MedR-Bench and MedAgentsBench with two LLM backbones, GSEM achieves the highest average accuracy among all baselines, reaching 70.90\% and 69.24\% with DeepSeek-V3.2 and Qwen3.5-35B, respectively. Code is available at https://github.com/xhan1022/gsem.},
+  abstract = {Clinical decision-making agents can benefit from structured reuse of prior decision experience. Motivated by illness scripts, we study how to organize clinical experiences with explicit applicability conditions and inter-experience relations. However, many memory-augmented methods store experiences as independent records without conditional or relational structure, which may introduce noisy retrieval, unreliable reuse, and in some cases even hurt performance compared to direct LLM inference. We propose GSEM (Graph-based Self-Evolving Memory), a clinical memory framework that formalizes experiences as indications and contraindications and organizes them into a dual-layer memory graph. GSEM captures both intra-experience decision structure and inter-experience dependencies, supporting applicability-aware retrieval and feedback-driven calibration of node quality and edge weights. Across MedR-Bench and MedAgentsBench with two LLM backbones, GSEM achieves the highest average accuracy among all baselines, reaching 70.90% and 69.24% with DeepSeek-V3.2 and Qwen3.5-35B, respectively. Code is available at https://github.com/unname797/gsem.},
 }
 
 @misc{panorama_59d1207a515b_362555e6119f652f,
@@ -961,7 +985,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2603.22862},
   url = {https://doi.org/10.48550/ARXIV.2603.22862},
-  howpublished = {CoRR},
+  howpublished = {Artificial Intelligence Review},
   annotation = {中文辅助译名：LLM智能体中工具使用的演变：从单一工具调用到多工具编排},
   abstract = {Tool use enables large language models (LLMs) to access external information, invoke software systems, and act in digital environments beyond what can be solved from model parameters alone. Early research mainly studied whether a model could select and execute a correct single tool call. As agent systems evolve, however, the central problem has shifted from isolated invocation to multi-tool orchestration over long trajectories with intermediate state, execution feedback, changing environments, and practical constraints such as safety, cost, and verifiability. We comprehensively review recent progress in multi-tool LLM agents and analyzes the state of the art in this rapidly developing area. First, we unify task formulations and distinguish single-call tool use from long-horizon orchestration. Then, we organize the literature around six core dimensions: inference-time planning and execution, training and trajectory construction, safety and control, efficiency under resource constraints, capability completeness in open environments, and benchmark design and evaluation. We further summarize representative applications in software engineering, enterprise workflows, graphical user interfaces, and mobile systems. Finally, we discuss major challenges and outline future directions for building reliable, scalable, and verifiable multi-tool agents.},
 }
@@ -1038,7 +1062,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2601.05027},
   url = {https://doi.org/10.48550/ARXIV.2601.05027},
-  howpublished = {CoRR},
+  howpublished = {Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)},
   annotation = {中文辅助译名：OptiSet：检索增强生成的统一优化集选择和排序},
   abstract = {Retrieval-Augmented Generation (RAG) improves generation quality by incorporating evidence retrieved from large external corpora. However, most existing methods rely on statically selecting top-k passages based on individual relevance, which fails to exploit combinatorial gains among passages and often introduces substantial redundancy. To address this limitation, we propose OptiSet, a set-centric framework that unifies set selection and set-level ranking for RAG. OptiSet adopts an "Expand-then-Refine" paradigm: it first expands a query into multiple perspectives to enable a diverse candidate pool and then refines the candidate pool via re-selection to form a compact evidence set. We then devise a self-synthesis strategy without strong LLM supervision to derive preference labels from the set conditional utility changes of the generator, thereby identifying complementary and redundant evidence. Finally, we introduce a set-list wise training strategy that jointly optimizes set selection and set-level ranking, enabling the model to favor compact, high-gain evidence sets. Extensive experiments demonstrate that OptiSet improves performance on complex combinatorial problems and makes generation more efficient. The source code is publicly available.},
 }
@@ -1108,6 +1132,17 @@
   abstract = {Social intelligence, the ability to navigate complex interpersonal interactions, presents a fundamental challenge for language agents. Training such agents via reinforcement learning requires solving the credit assignment problem: determining how individual utterances contribute to multi-turn dialogue outcomes. Existing approaches directly employ language models to distribute episode-level rewards, yielding attributions that are retrospective and lack theoretical grounding. We propose SAVOIR (ShApley Value fOr SocIal RL), a novel principled framework grounded in cooperative game theory. Our approach combines two complementary principles: expected utility shifts evaluation from retrospective attribution to prospective valuation, capturing an utterance’s strategic potential for enabling favorable future trajectories; Shapley values ensure fair credit distribution with axiomatic guarantees of efficiency, symmetry, and marginality. Experiments on the SOTOPIA benchmark demonstrate that SAVOIR achieves new state-of-the-art performance across all evaluation settings, with our 7B model matching or exceeding proprietary models including GPT-4o and Claude-3.5-Sonnet. Notably, even large reasoning models consistently underperform, suggesting social intelligence requires qualitatively different capabilities than analytical reasoning.},
 }
 
+@misc{xiaocheng_feng_6b5e384650a6b535,
+  title = {What Should SFT Learn? Conditional Information Gain for Generalizable Post-Training},
+  author = {Xiaocheng Feng and Yuxuan Gu and Yiqiao Yang and Kequan Niu and Bing Qin and Yun Li},
+  year = {2026},
+  doi = {10.48550/ARXIV.2610.12995},
+  url = {https://doi.org/10.48550/ARXIV.2610.12995},
+  howpublished = {CoRR},
+  annotation = {中文辅助译名：SFT应该学什么？可推广训练后的条件信息增益},
+  abstract = {Supervised fine-tuning (SFT) remains a widely used approach for post-training large language models, because fixed demonstrations can directly introduce desired reasoning strategies and behavioral patterns. Yet forcing a model to imitate externally provided trajectories may also interfere with behaviors already supported by pretraining, limiting generalization beyond the training distribution. Recent dynamic SFT methods mitigate this issue by reweighting token-level supervision according to model-side signals such as predictive probability, prior support, or distributional compatibility. However, model compatibility is not equivalent to learning value: a token that is weakly supported by the current model may either be an undesirable mismatch or precisely the task-specific decision that the demonstration is intended to teach. We propose CIG-SFT, an information-theoretic framework that estimates the task-conditioned information carried by each demonstrated token. Under teacher forcing, we compare the token likelihood from a frozen reference model with and without access to the task input while keeping the gold solution prefix fixed. The resulting conditional information gain quantifies how much the task itself reduces uncertainty about the demonstrated decision. We then convert this information into a KL-regularized projection of the current policy and derive an equivalent scalar-weighted SFT objective whose logit gradient exactly matches that of the projected target. Across m},
+}
+
 @misc{panorama_59d1207a515b_e14de3681c9d1950,
   title = {SL-BiLEM: Structured Learnable Behavior-in-the-Loop Epidemic Modeling for Forecasting and Policy Evaluation},
   author = {Haochun Wang and Sendong Zhao and Jingbo Wang and Yanrui Du and Bing Qin and Ting Liu},
@@ -1130,6 +1165,17 @@
   abstract = {Personalized language-model assistants are often evaluated through a memory lens: can a model recall preferences users have explicitly stated in dialogue? More comprehensive personalization demands a harder capability -- inferring what users care about from the multimodal traces they naturally leave behind. We introduce SocialPersona, a benchmark for evaluating whether multimodal large language models (MLLMs) can recover revealed preferences from longitudinal social-media timelines and use them in dialogue. Built from longitudinal timelines of 171 everyday, non-promotional social-media users, SocialPersona contains text, images, timestamps, and 2,597 human-verified preference tags across seven interest domains, separating stable interests from recent interests. It supports two tasks: constructing structured user profiles from multimodal context and generating responses aligned with inferred profiles. Experiments with proprietary and open-weight MLLMs show that models can identify broad interest domains, yet their performance drops on fine-grained and recent interests and degrades further when inferred profiles must be used to personalize dialogue. Together with evidence that text and images provide complementary preference signals, these results indicate that robust cross-modal, long-horizon user modeling remains a key challenge, and that SocialPersona can help measure and advance progress toward assistants that infer and act on revealed preferences.},
 }
 
+@misc{panorama_59d1207a515b_c76fa6ab200ce8a9,
+  title = {ST-DAG: Verified State-Transition DAG for Efficient Agentic Reinforcement Learning Rollouts},
+  author = {Haoyuan Xu and Xinyan Ma and Xiaohan Wang and Chang Li and Rongchuan Mu and Jiajun Chai and Wei Lin and Ming Liu and Bing Qin},
+  year = {2026},
+  doi = {10.48550/arxiv.2612.21412},
+  url = {https://arxiv.org/abs/2612.21412},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：ST-DAG：用于高效智能体强化学习展开的已验证状态转移DAG},
+  abstract = {Execution of stateful tools across multiple rollouts for the same task is a major serving cost in agentic reinforcement learning (RL). Existing caching methods either restrict reuse to stateless calls or require identical tool-call histories, missing reuse opportunities when different histories reach equivalent tool-relevant states. We present ST-DAG, a tool-serving system that accelerates agentic RL rollouts by organizing sibling rollouts into a shared directed acyclic graph of verified state transitions. For each tool call, ST-DAG reuses a recorded transition only when the current environment satisfies its state conditions. ST-DAG combines directly indexed full-state records with local-state records derived through runtime read/write tracking and merges concurrent requests for the same transition, allowing one execution to serve multiple rollouts. It stores a transition for reuse only after a verification run on an isolated state copy reproduces the tool result and updated state produced by the real execution. Across six benchmarks, ST-DAG achieves tool-serving speedups of up to 3.958x over no cache and 1.697x over exact-history caching baseline, with no degradation in RL rewards. Scaling experiments further show that both replay rate and tool-serving speedup increase with the number of sibling rollouts, indicating that ST-DAG delivers greater efficiency gains as rollout generation scales.},
+}
+
 @misc{panorama_59d1207a515b_e87823d30edce9a8,
   title = {STAR-S: Improving Safety Alignment through Self-Taught Reasoning on Safety Rules},
   author = {Di Wu and Yanyan Zhao and Xin Lu and Mingzhe Li and Bing Qin},
@@ -1139,6 +1185,17 @@
   howpublished = {CoRR},
   annotation = {中文辅助译名：STAR-S：通过自学安全规则推理来提高安全一致性},
   abstract = {Defending against jailbreak attacks is crucial for the safe deployment of Large Language Models (LLMs). Recent research has attempted to improve safety by training models to reason over safety rules before responding. However, a key issue lies in determining what form of safety reasoning effectively defends against jailbreak attacks, which is difficult to explicitly design or directly obtain. To address this, we propose \textbfSTAR-S (\textbfSelf-\textbfTAught \textbfReasoning based on \textbfSafety rules), a framework that integrates the learning of safety rule reasoning into a self-taught loop. The core of STAR-S involves eliciting reasoning and reflection guided by safety rules, then leveraging fine-tuning to enhance safety reasoning. Repeating this process creates a synergistic cycle. Improvements in the model's reasoning and interpretation of safety rules allow it to produce better reasoning data under safety rule prompts, which is then utilized for further training. Experiments show that STAR-S effectively defends against jailbreak attacks, outperforming baselines. Code is available at: https://github.com/pikepokenew/STAR_S.git.},
+}
+
+@misc{panorama_59d1207a515b_5fd571550c9aa17a,
+  title = {TandemBench: Benchmarking Decision Models for Multi-Agent Collaboration},
+  author = {Baohang Li and Xiaocheng Feng and Bing Qin},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.05827},
+  url = {https://arxiv.org/abs/2611.05827},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：TandemBench：多智能体协作决策模型的基准测试},
+  abstract = {Decision models choose among predefined options in tasks such as routing and action selection. In multi-agent collaboration, a decision determines how members divide work, exchange resources, and act in parallel. We introduce TandemBench, a benchmark of 1,200 questions in multi-agent cooking scenarios where coordination choices affect goal completion. Models receive complete global information and candidate team plans, with reference answers established through execution and exact search. Models select an optimal team plan and, in paired variants that retain or remove it, judge whether better arrangements exist beyond the supplied options. We evaluate 40 native decision models and compare them with 10 general-purpose language models. The best native decision model achieves 62.50% decision accuracy. Native decision models remain close to chance in optimality verification. Paired tests reveal that some report better alternatives regardless of whether an optimal plan is already present. These findings show that team-plan decision accuracy alone can conceal systematic errors in judging whether the supplied options contain an optimal arrangement. The dataset and evaluation code are publicly available at https://github.com/lililibaohang/TandemBench.},
 }
 
 @misc{panorama_59d1207a515b_9e4b726ac8feb6eb,
@@ -1193,7 +1250,7 @@
   url = {https://doi.org/10.18653/V1/2025.ACL-LONG.741},
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：本体引导逆向思维让大型语言模型在知识图问答上更强},
-  abstract = {Runxuan Liu, Luobei Luobei, Jiaqi Li, Baoxin Wang, Ming Liu, Dayong Wu, Shijin Wang, Bing Qin. Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2025.},
+  abstract = {Large language models (LLMs) have shown remarkable capabilities in natural language processing. However, in knowledge graph question answering tasks (KGQA), there remains the issue of answering questions that require multi-hop reasoning. Existing methods rely on entity vector matching, but the purpose of the question is abstract and difficult to match with specific entities. As a result, it is difficult to establish reasoning paths to the purpose, which leads to information loss and redundancy. To address this issue, inspired by human reverse thinking, we propose Ontology-Guided Reverse Thinking (ORT), a novel framework that constructs reasoning paths from purposes back to conditions. ORT operates in three key phases: (1) using LLM to extract purpose labels and condition labels, (2) constructing label reasoning paths based on the KG ontology, and (3) using the label reasoning paths to guide knowledge retrieval. Experiments on the WebQSP and CWQ datasets show that ORT achieves state-of-the-art performance and significantly enhances the capability of LLMs for KGQA.},
 }
 
 @misc{panorama_59d1207a515b_07a853a8329d0ee7,
@@ -1593,7 +1650,7 @@
   url = {https://doi.org/10.18653/V1/2025.NAACL-LONG.60},
   howpublished = {NAACL (Long Papers)},
   annotation = {中文辅助译名：平衡遗忘质量和模型实用性：一种反向 KL 散度知识蒸馏方法，可帮助大语言模型更好地忘却学习},
-  abstract = {Bichen Wang, Yuzhe Zi, Yixin Sun, Yanyan Zhao, Bing Qin. Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers). 2025.},
+  abstract = {As concern for privacy rights has grown and the size of language model training datasets has expanded, research into machine unlearning for large language models (LLMs) has become crucial. Before the era of LLMs, research on machine unlearning mainly focused on classification tasks in small parameter models. However, as parameter sizes have grown and unlearning targets have become more complex, unlearning has become more challenging, especially in scenarios involving generation instead of classification, as the output space of such models is significantly larger and more diverse. Existing methods based on gradient ascent and its variants often struggle with balancing forget quality and model utility, leading to either over unlearning or partial unlearning. To address this challenge, we propose Reverse KL-Divergence based Knowledge Distillation for Unlearning (RKLU), a novel unlearning method for LLMs. RKLU focuses on precisely unlearning the components of the token distribution related to the unlearning target, allowing us to achieve significant forget quality while maintaining model utility in our experiments.},
 }
 
 @misc{panorama_59d1207a515b_8e5888fafecb2ea7,
@@ -1637,6 +1694,16 @@
   howpublished = {CoRR},
   annotation = {中文辅助译名：人工智能遇见大脑：从认知神经科学到自主智能体的记忆系统},
   abstract = {Memory serves as the pivotal nexus bridging past and future, providing both humans and AI systems with invaluable concepts and experience to navigate complex tasks. Recent research on autonomous agents has increasingly focused on designing efficient memory workflows by drawing on cognitive neuroscience. However, constrained by interdisciplinary barriers, existing works struggle to assimilate the essence of human memory mechanisms. To bridge this gap, we systematically synthesizes interdisciplinary knowledge of memory, connecting insights from cognitive neuroscience with LLM-driven agents. Specifically, we first elucidate the definition and function of memory along a progressive trajectory from cognitive neuroscience through LLMs to agents. We then provide a comparative analysis of memory taxonomy, storage mechanisms, and the complete management lifecycle from both biological and artificial perspectives. Subsequently, we review the mainstream benchmarks for evaluating agent memory. Additionally, we explore memory security from dual perspectives of attack and defense. Finally, we envision future research directions, with a focus on multimodal memory systems and skill acquisition.},
+}
+
+@misc{panorama_59d1207a515b_4bcece9a52acc9bc,
+  title = {Few-Shot Fine-Grained Ship Detection},
+  author = {Jiayin Lan and Zexin Wang and Ming Liu and Bing Qin},
+  year = {2025},
+  doi = {10.1007/978-981-96-1809-5_20},
+  url = {https://doi.org/10.1007/978-981-96-1809-5_20},
+  howpublished = {Communications in Computer and Information Science},
+  annotation = {中文辅助译名：少量示例下的精细船舶检测},
 }
 
 @misc{panorama_59d1207a515b_423b7b125a5a1631,
@@ -2105,6 +2172,7 @@
   url = {https://ceur-ws.org/Vol-4038/paper_134.pdf},
   howpublished = {CLEF (Working Notes)},
   annotation = {中文辅助译名：HIT-SCIR@eRisk2025：探索可学习筛查模型和基于风险后缓冲的框架的潜力，用于社交媒体上抑郁症的情境化早期预测},
+  abstract = {Task 2 of the eRisk lab at CLEF 2025 focuses on the contextualized early detection of depression using user posts from Reddit. The HIT-SCIR team participate in this task, submitting five runs based on different configurations of our proposed Learnable Screening Model and Risk Post Buffer-Based Framework. Our approach involves several key components: contextual data augmentation using Large Language Models (LLMs) to simulate social interactions and generate summaries for training data; a core end-to-end learnable risky post screening model guided by symptom descriptions from established psychiatric scales; and a depression risk detector utilizing MentalBERT for classification. The official results on the test data demonstrate that our framework ranked first across several evaluation metrics, notably F1-score, ERDE50, Flatency, and various ranking-based measures. This note describes the architecture, experimental setup, and performance analysis of our system, highlighting the value of integrating psychiatric knowledge into a learnable, context-aware model.},
 }
 
 @misc{panorama_59d1207a515b_54b7c128324c10df,
@@ -2135,9 +2203,9 @@
   year = {2025},
   doi = {10.48550/ARXIV.2512.01512},
   url = {https://doi.org/10.48550/ARXIV.2512.01512},
-  howpublished = {CoRR},
+  howpublished = {IEEE Transactions on Audio Speech and Language Processing},
   annotation = {中文辅助译名：MCAT：使用 MLLM 将多对多语音到文本翻译扩展到 70 种语言},
-  abstract = {Multimodal Large Language Models (MLLMs) have achieved great success in Speech-to-Text Translation (S2TT) tasks. However, current research is constrained by two key challenges: language coverage and efficiency. Most of the popular S2TT datasets are substantially English-centric, which restricts the scaling-up of MLLMs' many-to-many translation capabilities. Moreover, the inference speed of MLLMs degrades dramatically when the speech is converted into long sequences (e.g., 750 tokens). To address these limitations, we propose a Multilingual Cost-effective Accelerated Speech-to-Text Translator (MCAT) framework, which includes two innovations. First, a language scaling method that leverages curriculum learning and a data balancing strategy is introduced to extend the language coverage supported by MLLMs to 70 languages and achieve mutual translation among these languages. Second, an optimized speech adapter module is designed to reduce the length of the speech sequence to only 30 tokens. Extensive experiments were conducted on MLLMs of different scales (9B and 27B). The experimental results demonstrate that MCAT not only surpasses state-of-the-art end-to-end models on the FLEURS dataset across 70x69 directions but also enhances inference efficiency. The code and models are released at https://github.com/yxduir/m2m-70.},
+  abstract = {Multimodal Large Language Models (MLLMs) have achieved great success in Speech-to-Text Translation (S2TT) tasks. However, current research is constrained by two key challenges: language coverage and efficiency. Most of the popular S2TT datasets are substantially English-centric, which restricts the scaling-up of MLLMs' many-to-many translation capabilities. Moreover, the inference speed of MLLMs degrades dramatically when the speech is converted into long sequences (e.g., 750 tokens). To address these limitations, we propose a Multilingual Cost-effective Accelerated Speech-to-Text Translator (MCAT) framework, which includes two innovations. First, a language scaling method that leverages curriculum learning and a data balancing strategy are introduced to extend the language coverage supported by MLLMs to 70 languages and achieve mutual translation among these languages. Second, an optimized speech adapter module is designed to reduce the length of the speech sequence to only 30 tokens. Extensive experiments were conducted on MLLMs of different scales (9B and 27B). The experimental results demonstrate that MCAT not only surpasses state-of-theart end-to-end models on the FLEURS dataset across 70 × 69 directions but also enhances batch inference efficiency. This is achieved with only $\sim$ 100M trainable parameters and by using only 10 hours of S2TT data per language. Furthermore, we have released MCAT as open-source to promote the development of MLLMs for robust S2TT capabilit},
 }
 
 @misc{panorama_59d1207a515b_1f334d9a426b75fb,
@@ -2527,9 +2595,9 @@
   year = {2024},
   doi = {10.48550/ARXIV.2412.18139},
   url = {https://doi.org/10.48550/ARXIV.2412.18139},
-  howpublished = {CoRR},
+  howpublished = {Mathematics},
   annotation = {中文辅助译名：确保图像内翻译的一致性},
-  abstract = {The in-image machine translation task involves translating text embedded within images, with the translated results presented in image format. While this task has numerous applications in various scenarios such as film poster translation and everyday scene image translation, existing methods frequently neglect the aspect of consistency throughout this process. We propose the need to uphold two types of consistency in this task: translation consistency and image generation consistency. The former entails incorporating image information during translation, while the latter involves maintaining consistency between the style of the text-image and the original image, ensuring background integrity. To address these consistency requirements, we introduce a novel two-stage framework named HCIIT (High-Consistency In-Image Translation) which involves text-image translation using a multimodal multilingual large language model in the first stage and image backfilling with a diffusion model in the second stage. Chain of thought learning is utilized in the first stage to enhance the model's ability to leverage image information during translation. Subsequently, a diffusion model trained for style-consistent text-image generation ensures uniformity in text style within images and preserves background details. A dataset comprising 400,000 style-consistent pseudo text-image pairs is curated for model training. Results obtained on both curated test sets and authentic image test sets validate t},
+  abstract = {The in-image machine translation task involves translating text embedded within images, with the translated results presented in image format. While this task has numerous applications in various scenarios such as film poster translation and everyday scene image translation, existing methods frequently neglect the aspect of consistency throughout this process. We propose the need to uphold two types of consistency in this task: translation consistency and image generation consistency. The former entails incorporating image information during translation, while the latter involves maintaining consistency between the style of the text image and the original image, ensuring background coherence. To address these consistency requirements, we introduce a novel two-stage framework named HCIIT (High-Consistency In-Image Translation), which involves text image translation using a multimodal multilingual large language model in the first stage and image backfilling with a diffusion model in the second stage. Chain-of-thought learning is employed in the first stage to enhance the model’s ability to effectively leverage visual information during translation. Subsequently, a diffusion model trained for style-consistent text–image generation is adopted. We further modify the structural network of the conventional diffusion model by introducing a style latent module, which ensures uniformity of text style within images while preserving fine-grained background details. The results obtained },
 }
 
 @misc{panorama_59d1207a515b_77cd3433f5167eac,
