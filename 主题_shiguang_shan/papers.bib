@@ -232,7 +232,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2604.10541},
   url = {https://doi.org/10.48550/ARXIV.2604.10541},
-  howpublished = {CoRR},
+  howpublished = {IEEE Trans. Affect. Comput.},
   annotation = {中文辅助译名：通过跨异构数据集的结构化语义映射双向学习面部动作单元和表情},
   abstract = {Facial action unit (AU) detection and facial expression (FE) recognition can be jointly viewed as affective facial behavior tasks, representing fine-grained muscular activations and coarse-grained holistic affective states, respectively. Despite their inherent semantic correlation, existing studies predominantly focus on knowledge transfer from AUs to FEs, while bidirectional learning remains insufficiently explored. In practice, this challenge is further compounded by heterogeneous data conditions, where AU and FE datasets differ in annotation paradigms (frame-level vs.\ clip-level), label granularity, and data availability and diversity, hindering effective joint learning. To address these issues, we propose a Structured Semantic Mapping (SSM) framework for bidirectional AU--FE learning under different data domains and heterogeneous supervision. SSM consists of three key components: (1) a shared visual backbone that learns unified facial representations from dynamic AU and FE videos; (2) semantic mediation via a Textual Semantic Prototype (TSP) module, which constructs structured semantic prototypes from fixed textual descriptions with learnable context prompts for supervision and cross-task alignment in a shared semantic space; and (3) a Dynamic Prior Mapping (DPM) module that incorporates FACS-derived prior knowledge and learns data-adaptive bidirectional association matrices in the textual semantic space for explicit knowledge transfer. Extensive experiments on popular A},
 }
@@ -267,6 +267,7 @@
   url = {https://doi.org/10.1109/tmm.2026.3761070},
   howpublished = {IEEE Transactions on Multimedia},
   annotation = {中文辅助译名：通过示范搜索对组合视觉-语言模型进行黑箱优化},
+  abstract = {Compositional vision–language models have recently emerged as a powerful paradigm for addressing complex visual reasoning tasks. In these frameworks, Large Language Models (LLMs) decompose a complex task into simpler sub–tasks, which are then solved by specialist modules. Despite their promising performance, optimizing such frameworks remains challenging, primarily due to the black–box nature of LLMs and the nondifferentiable execution of specialist modules. To address these limitations, we propose Demonstration Search (DeSearch), a novel black-box optimization framework designed to enhance compositional models with using a few labeled samples. Specifically, DeSearch employs an evolutionary procedure to iteratively optimize in-context demonstrations, alternating between LLMdriven candidate generation and fitness-driven evaluation. This process enables the iterative generation of high–quality demonstrations to improve the task decomposition capability of LLMs. Extensive experiments across multiple benchmarks highlight that DeSearch consistently improves both effectiveness and efficiency across diverse datasets and code-generating LLMs.},
 }
 
 @misc{shiguang_shan_b98be04c1dd86dff,
@@ -421,6 +422,17 @@
   abstract = {Although appearance-based point-of-gaze (PoG) estimation has improved, the estimators still struggle to generalize across individuals due to personal differences. Therefore, person-specific calibration is required for accurate PoG estimation. However, calibrated PoG estimators are often sensitive to head pose variations. To address this, we investigate the key factors influencing calibrated estimators and explore pose-robust calibration strategies. Specifically, we first construct a benchmark, MobilePoG, which includes facial images from 32 individuals focusing on designated points under either fixed or continuously changing head poses. Using this benchmark, we systematically analyze how the diversity of calibration points and head poses influences estimation accuracy. Our experiments show that introducing a wider range of head poses during calibration improves the estimator's ability to handle pose variation. Building on this insight, we propose a dynamic calibration strategy in which users fixate on calibration points while moving their phones. This strategy naturally introduces head pose variation during a user-friendly and efficient calibration process, ultimately producing a better calibrated PoG estimator that is less sensitive to head pose variations than those using conventional calibration strategies. Codes and datasets are available at our project page.},
 }
 
+@misc{shiguang_shan_91c10ce57a291b6c,
+  title = {Enhanced Spatial and Temporal Disruption for Universal Adversarial Attack on SAM2},
+  author = {Kexin Bao and Zhongqi Wang and Jie Zhang and Shiguang Shan and Xilin Chen},
+  year = {2026},
+  doi = {10.48550/arxiv.2612.23786},
+  url = {https://arxiv.org/abs/2612.23786},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：用于SAM2通用对抗攻击的增强空间和时间扰动},
+  abstract = {Universal adversarial attacks against Segment Anything Model 2 (SAM2) aim to induce segmentation failures across video frames using an input-agnostic perturbation. However, our analysis reveals that existing methods achieve limited attack effectiveness due to two limitations. First, existing attacks do not sufficiently disperse cross-attention away from the target object in the mask decoder, leaving spatial localization functional. Second, they do not fully corrupt the target information stored in the object pointers that SAM2 uses for temporal propagation. Based on these observations, we propose an Enhanced Spatial and Temporal Disruption for Universal Adversarial Attack on SAM2, namely ESTD. It decorrelates cross-attention maps to weaken prompt-guided localization and deviates object pointers to disrupt cross-frame propagation. Experiments show that ESTD achieves state-of-the-art attack performance. It attains the lowest average mIoU of 34.15%, much lower than the 50.85% achieved by the strongest baseline. It also improves cross-dataset and cross-model transferability. Our code will be publicly available soon.},
+}
+
 @misc{shiguang_shan_bf9123832a4d9894,
   title = {Toward Transferable Defense Against Malicious Image Edits},
   author = {Shuai Dong and Jie Zhang and Xilin Chen and Shiguang Shan},
@@ -432,10 +444,22 @@
   abstract = {Recent approaches employing imperceptible perturbations in input images have demonstrated promising potential to counter malicious manipulations in diffusion-based image editing systems. However, existing methods suffer from limited transferability in cross-model evaluations. To address this, we propose Transferable Defense Against Malicious Image Edits (TDAE), a novel bimodal framework that enhances image immunity against malicious edits through coordinated image-text optimization. Specifically, at the visual defense level, we introduce FlatGrad Defense Mechanism (FDM), which incorporates gradient regularization into the adversarial objective. By explicitly steering the perturbations toward flat minima, FDM amplifies immune robustness against unseen editing models. For textual enhancement protection, we propose an adversarial optimization paradigm named Dynamic Prompt Defense (DPD), which periodically refines text embeddings to align the editing outcomes of immunized images with those of the original images, then updates the images under optimized embeddings. Through iterative adversarial updates to diverse embeddings, DPD enforces the generation of immunized images that seek a broader set of immunity-enhancing features, thereby achieving cross-model transferability. Extensive experimental results demonstrate that our TDAE achieves state-of-the-art performance in mitigating malicious edits under both intra- and cross-model evaluations.},
 }
 
+@misc{shiguang_shan_deb74fa63cec774d,
+  title = {Poison Detection and Purification: Face-Centric Backdoor Defense for Face Forgery Detection},
+  author = {Zonghui Guo and Yingjie Liu and Wenqing Ge and Dongrui Wu and Zhenwei Du and Jie Zhang and Haiyong Zheng and Shiguang Shan},
+  year = {2026},
+  doi = {10.1109/tpami.2026.3766990},
+  url = {https://doi.org/10.1109/tpami.2026.3766990},
+  howpublished = {IEEE Transactions on Pattern Analysis and Machine Intelligence},
+  annotation = {中文辅助译名：中毒检测与净化：面向人脸伪造检测的以人脸为中心的后门防御},
+  abstract = {Face Forgery Detection (FFD) serves as a critical safeguard for facial information security. Despite superior detection performance, deep FFD models remain highly vulnerable to backdoor attacks, particularly when poisoned models classify trigger-embedded fake faces as real, circumventing forgery detection and posing severe security threats. While existing backdoor benchmarks primarily focus on general multi-class image classification, the absence of a dedicated benchmark for binary FFD hinders systematic backdoor defense research. To this end, we construct DeFFD-Bench, a comprehensive benchmark comprising 64 poisoned FFD models generated by applying 16 attack methods to 4 FFD backbones, along with 16 general defense methods. Furthermore, we propose an FFD-tailored defense framework combining Face-Centric Poisoned Image Detection (FC-PID) and Pseudo-Poisoning and Clean-Guided Trigger Purification (PPCGTP). FC-PID detects poisoned images by exploiting discrepancies between facial representations and trigger-related features extracted by poisoned FFD models. Subsequently, PP-CGTP suppresses trigger-related patterns through pseudo-poisoning and clean-guided reconstruction while preserving real/fake discriminative information. Extensive experiments demonstrate that FCPID and PP-CGTP, deployed independently or in cascade, achieve state-of-the-art backdoor defense performance while maintaining high clean forgery detection performance.},
+}
+
 @misc{shiguang_shan_4e195ae661e63ee7,
   title = {Revisiting Visual Corruptions in LVLMs: A Shape-Texture Perspective on Model Failures},
   author = {Zhenliang He and Meina Kan and Yongbin Zhou and Xinkuan Qiu and Shiguang Shan},
   year = {2026},
+  doi = {10.1109/cvpr54509.2026.03806},
   url = {https://openaccess.thecvf.com/content/CVPR2026/html/Qiu_Revisiting_Visual_Corruptions_in_LVLMs_A_Shape-Texture_Perspective_on_Model_CVPR_2026_paper.html},
   howpublished = {CVPR},
   annotation = {中文辅助译名：重新审视 LVLM 中的视觉损坏：模型失败的形状纹理视角},
@@ -642,6 +666,7 @@
   title = {HAPE: Hybrid Alignment of Pretrained Encoders for Face-Voice Association Across Languages and Gender},
   author = {Shuokun Cheng and Shuang Yang and Yuheng Fan and Shiguang Shan},
   year = {2026},
+  doi = {10.48550/arxiv.2612.08687},
   url = {https://arxiv.org/abs/2612.08687},
   howpublished = {arXiv},
   annotation = {中文辅助译名：HAPE：跨语言与性别的人脸-声音关联预训练编码器混合对齐},
@@ -707,7 +732,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2610.12067},
   url = {https://doi.org/10.48550/ARXIV.2610.12067},
-  howpublished = {CoRR},
+  howpublished = {International Conference on Machine Learning},
   annotation = {中文辅助译名：MAST：用于光谱分子结构解析的带搜索树的动机增强扩散},
   abstract = {Elucidating molecular structures from spectra is a foundational problem in chemical and materials characterization, yet remains challenging due to spectral ambiguity and the vast molecular space. Although recent diffusion-based generators show strong promise for spectra-conditioned elucidation, existing methods struggle to learn robust spectra-structure relationships from limited paired data when relying solely on global spectral representation. Moreover, the repeated full sampling inference strategy incurs substantial computation overhead. To address these limitations, we propose \textbfMAST, a \textbfMotif-\textbfAugmented diffusion framework with \textbfSearch \textbfTree, for joint 2D-3D spectroscopic molecular structure elucidation. MAST introduces explicit, interpretable \emphmotif priors as intermediate evidences throughout denoising, reducing conditional ambiguity and facilitating spectra-conditioned optimization. We further cast diffusion sampling as \emphreward-guided tree search to prioritize high-reward denoising trajectories, yielding a compact set of spectra-consistent candidates under limited budgets. On the QM9S multi-spectra benchmark, MAST achieves \textbf94.89\% exact recovery and improves 3D fidelity, while preserving high chemical validity and stability. Code is available at https://github.com/Jia040223/MAST.},
 }
@@ -718,7 +743,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2610.11966},
   url = {https://doi.org/10.48550/ARXIV.2610.11966},
-  howpublished = {CoRR},
+  howpublished = {International Conference on Machine Learning},
   annotation = {中文辅助译名：MindFlow：思维超网驱动的研究理念创新思维流程},
   abstract = {Research idea innovation is a fundamental engine of scientific progress, yet it remains difficult to generate and evaluate in a scalable and controllable way. This challenge lies in its inherently open-ended and multi-objective nature, where ideas should balance novelty, plausibility and feasibility. While recent LLM-based approaches have made progress through carefully designed prompts or agent pipelines, they are constrained by predefined, static ideation workflows. To address this limitation, we propose MindFlow, a framework that explicitly formulates ideation as a graph-structured Flow in Mind, which is composed of modular thinking operators and modeled by a probabilistic mind supernet. Given a research topic, a controller dynamically samples thinking flows to generate candidate ideas. This open-ended problem is optimized using a tournament-based relative ranking, enabling the controller to progressively favor higher-quality thinking flows. We further introduce an evaluation protocol that jointly assesses problem finding and problem solving, going beyond title- or abstractonly judgments. Across diverse topics, MindFlow shows its superiority as an explicit, controllable and optimizable research idea innovator.},
 }
@@ -868,10 +893,22 @@
   title = {UniPercept: A Unified Diffusion Model for Generalizable Visual Perception},
   author = {Meina Kan and Zhenliang He and Zuyan Zhao and Xilin Chen and Shiguang Shan},
   year = {2026},
+  doi = {10.1109/cvpr54509.2026.04024},
   url = {https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_UniPercept_A_Unified_Diffusion_Model_for_Generalizable_Visual_Perception_CVPR_2026_paper.html},
   howpublished = {CVPR},
   annotation = {中文辅助译名：UniPercept：通用视觉感知的统一扩散模型},
   abstract = {Diffusion models have shown impressive performance in generative tasks, demonstrating their ability to capture detailed structural and semantic information. Recently, these capabilities have been extended to visual understanding, with studies employing diffusion models as the backbone for various perception tasks. However, existing diffusion-based perception models are generally restricted to a single task or a fixed set of predefined tasks, lacking an efficient mechanism to generalize to novel tasks. To overcome this limitation, we propose a unified DiT-based perception framework called UniPercept, which introduces a novel foundation-adapter paradigm for general visual perception. In this framework, a shared diffusion-based foundation model is trained to capture common and generalizable visual knowledge across diverse perception tasks, with task-specific adapters integrated for each individual task. Leveraging its superior generalization ability, the foundation model can be efficiently adapted to novel domains through lightweight adapters, requiring as few as **1,000** training samples and less than **1%** of trainable parameters. Furthermore, UniPercept demonstrates strong performance across various perception tasks, outperforming state-of-the-art generalist models in most cases and achieving accuracy comparable to specialist models. Project page: https://VIPL-GENUN.github.io/Project-UniPercept.},
+}
+
+@misc{shiguang_shan_f4f1323321fe2b64,
+  title = {UniSurgBench: Benchmarking Surgical Video Understanding with Step-wise Reasoning and Workflow Aligned Evaluation},
+  author = {Zhenxin Lei and Xilin Chen and Hu Han and Zhimin Zhao and Mengyang Li and Haozhe Cui and Shiguang Shan and Qian Li},
+  year = {2026},
+  doi = {10.18653/2026.findings-emnlp.1650},
+  url = {https://doi.org/10.18653/2026.findings-emnlp.1650},
+  howpublished = {EMNLP (Findings)},
+  annotation = {中文辅助译名：UniSurgBench：基于分步推理和工作流对齐评估的外科手术视频理解基准测试},
+  abstract = {Multimodal large language models have made substantial progress in medical visual understanding, but temporal reasoning and knowledge-guided reasoning over real surgical videos remain underexplored. Existing surgical benchmarks mainly focus on static frames, single procedures, or simple questions, which limits their ability to capture the complexity of real clinical workflows. To address this gap, we introduce UniSurgBench, a unified benchmark for open-ended surgical video reasoning, comprising 2,302 question-answer samples collected from real surgical videos spanning 45 procedures and 29 anatomical structures. Each sample is annotated with temporally grounded evidence and structured reasoning steps. We also propose SurgExpEval, a two-stage evaluation protocol that extracts structured reasoning components from free-form model outputs and jointly assesses answer accuracy, reasoning quality, and temporal grounding. Evaluations with 23 proprietary, open-source, and medical-related MLLMs show that MLLMs can produce clinically reasonable and causally coherent responses. However, they often fail to associate these responses with fine-grained visual evidence, highlighting evidence-level visual grounding as a key bottleneck for reliable surgical intelligence.},
 }
 
 @misc{shiguang_shan_764304b51111c160,
@@ -1575,7 +1612,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2512.23953},
   url = {https://doi.org/10.48550/ARXIV.2512.23953},
-  howpublished = {CoRR},
+  howpublished = {SSRN Electronic Journal},
   annotation = {中文辅助译名：T2VAtack：对文本到视频扩散模型的对抗性攻击},
   abstract = {The rapid evolution of Text-to-Video (T2V) diffusion models has driven remarkable advancements in generating high-quality, temporally coherent videos from natural language descriptions. Despite these achievements, their vulnerability to adversarial attacks remains largely unexplored. In this paper, we introduce T2VAttack, a comprehensive study of adversarial attacks on T2V diffusion models from both semantic and temporal perspectives. Considering the inherently dynamic nature of video data, we propose two distinct attack objectives: a semantic objective to evaluate video-text alignment and a temporal objective to assess the temporal dynamics. To achieve an effective and efficient attack process, we propose two adversarial attack methods: (i) T2VAttack-S, which identifies semantically or temporally critical words in prompts and replaces them with synonyms via greedy search, and (ii) T2VAttack-I, which iteratively inserts optimized words with minimal perturbation to the prompt. By combining these objectives and strategies, we conduct a comprehensive evaluation on the adversarial robustness of several state-of-the-art T2V models, including ModelScope, CogVideoX, Open-Sora, and HunyuanVideo. Our experiments reveal that even minor prompt modifications, such as the substitution or insertion of a single word, can cause substantial degradation in semantic fidelity and temporal dynamics, highlighting critical vulnerabilities in current T2V diffusion models.},
 }

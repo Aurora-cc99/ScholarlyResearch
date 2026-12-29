@@ -29,7 +29,7 @@
     "abstract_en": "We present Copyright Detective, the first interactive forensic system for detecting, analyzing, and visualizing potential copyright risks in LLM outputs. The system treats copyright infringement versus compliance as an evidence discovery process rather than a static classification task due to the complex nature of copyright law. It integrates multiple detection paradigms, including content recall testing, paraphrase-level similarity analysis, persuasive jailbreak probing, and unlearning verification, within a unified and extensible framework. Through interactive prompting, response collection, and iterative workflows, our system enables systematic auditing of verbatim memorization and paraphrase-level leakage, supporting responsible deployment and transparent evaluation of LLM copyright risks even with black-box access. In our experiments with GPT-4o-mini, we demonstrate that specific persuasive strategy \"Pathos\" shift the leakage distribution from about 0.1 (ROUGE-L) to 0.7. Our live system is hosted on Streamlit (https://copyright-detective.streamlit.app), and the source code will be made publicly available at GitHub (https://github.com/changhu73/Copyright-Detective) upon acceptance. In addition, a demo video (https://youtu.be/10gmwV3q_gg) is also included as supplementary material.",
     "abstract_zh": "我们推出了版权侦探，这是首个用于检测、分析和可视化大型语言模型输出中潜在版权风险的交互式取证系统。由于版权法的复杂性，该系统将版权侵权与合规视为一个证据发现过程，而非静态分类任务。它将多种检测范式整合在一个统一且可扩展的框架中，包括内容回忆测试、改写级别相似性分析、说服性越狱探测以及去学习验证。通过交互式提示、响应收集和迭代工作流程，我们的系统能够系统地审计逐字记忆和改写级别的泄露，从而支持负责任的部署...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 4,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -544,7 +544,7 @@
     "abstract_en": "Children increasingly have access to Large Language Models (LLMs), which may expose them to responses that are developmentally inappropriate or require age-sensitive safety, guidance, and boundaries.Existing LLM safety evaluations largely focus on general harmfulcontent avoidance and do not explicitly target child-facing safety.We introduce KID-Bench, a benchmark for evaluating child-facing LLM safety for ages 7-11 using a LLM-asa-Judge rubric grounded in developmentalpsychology. KIDBench contains realistic child queries across ten categories, with single-turn prompts and multi-turn child-actor simulations.We compare no-cues prompts with no child context, implicit-cues prompts that suggest a child speaker, and explicit age instructions.Implicitcues improve scores by 8.6-46.8%over no-cue, while explicit age provides an additional 9.9-30.4% improvement over implicit-cues.Crosslingual and cultural evaluations show uneven safety behavior across languages and country contexts.Multi-turn simulations show peak quality drops of up to 0.959 points on the 1-5 scale.We also introduce KIDGuardLlama, a child-safety evaluator, and KIDLlama, a child-safe response model.Code, data, and evaluation resources are available at https: //github.com/MichiganNLP/kidbench.",
     "abstract_zh": "儿童越来越多地接触到大型语言模型 (LLM)，这可能会让他们接触到不适合发育或需要对年龄敏感的安全、指导和界限的反应。现有的 LLM 安全评估主要侧重于一般有害内容的避免，并没有明确针对面向儿童的安全。我们引入了 KID-Bench，这是一个使用基于发展心理学的 LLM-asa-Judge 评分标准来评估 7-11 岁儿童的 LLM 安全性的基准。 KIDBench 包含跨十个类别的真实儿童查询，具有单轮提示和多轮儿童演员模拟。我们比较没有儿童上下文的无提示提示、建议儿童说话者的隐式提示提示和明确的年龄指示。Impl...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -660,6 +660,132 @@
     "primary_category": "多模态情感理解、面部表情与语音情绪"
   },
   {
+    "title": "The Curious Case of Curiosity across Cultures: Evaluating Cross-Cultural Information-Seeking Questions in Humans and LLMs",
+    "title_en": "The Curious Case of Curiosity across Cultures: Evaluating Cross-Cultural Information-Seeking Questions in Humans and LLMs",
+    "title_zh": "跨文化好奇心的有趣案例：评估人类与大型语言模型的跨文化信息寻求问题",
+    "year": 2026,
+    "venue": "IJCNLP-AACL (long papers)",
+    "authors": [
+      "Zhijing Jin",
+      "Rada Mihalcea",
+      "Angana Borah"
+    ],
+    "doi": "10.18653/2026.aacl-long.38",
+    "dblp_key": "conf/ijcnlp/BorahJM26",
+    "paper_url": "https://doi.org/10.18653/2026.aacl-long.38",
+    "pdf_url": "https://aclanthology.org/2026.aacl-long.38.pdf",
+    "source_url": "https://dblp.org/rec/conf/ijcnlp/BorahJM26",
+    "abstract_en": "Recent advances in Large Language Models (LLMs) have expanded their role in human interaction, yet information-seeking behavior, particularly across cultural contexts, remains underexplored in these systems. In this work, we study cross-cultural variation in information-seeking using question-asking as a mechanism. We introduce IQUEST (Information-seeking QUestion Evaluation across SocieTies), an evaluation framework that measures human-model alignment in information-seeking question behavior through linguistic (style), topic preference (content) analysis and grounding insights in social science constructs. Across open- and closed-source models, we find that LLMs flatten cross-cultural diversity, aligning more closely with question-asking patterns expressed in Western countries. We also explore fine-tuning strategies, which narrow the human-model alignment gap by 43% overall. Finally, we demonstrate that stronger information-seeking question behavior improves downstream cultural adaptability, highlighting its importance for inclusive NLP research.",
+    "abstract_zh": "大型语言模型（LLM）的最新进展扩大了它们在人类互动中的作用，然而在这些系统中，尤其是在跨文化背景下的信息寻求行为仍然未被充分探索。在本研究中，我们使用提问作为机制来研究信息寻求中的跨文化差异。我们提出了IQUEST（Information-seeking QUestion Evaluation across SocieTies，即跨社会的信息寻求问题评估），这是一种评估框架，通过语言风格（style）、主题偏好（内容）分析，并将洞察与社会科学构建联系，来衡量人类与模型在信息寻求提问行为上的一致性。在开放源代码和闭源模型中，我们发现大型语言模型会削弱跨文化的多样性，更加趋向于与提问行为标准一致…",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 2,
+    "topics": [],
+    "verification": "DBLP官方SPARQL作者PID核验（m/RadaMihalcea，2026-12-29更新）",
+    "status": "已索引出版/会议记录",
+    "source_kind": "dblp_sparql_verified",
+    "record_id": "rada_mihalcea_87f425c5b7261532",
+    "global_record_id": "87f425c5b7261532",
+    "scholar_id": "rada_mihalcea",
+    "scholar_name": "Rada Mihalcea",
+    "scholar_ids": [
+      "rada_mihalcea"
+    ],
+    "scholar_names": [
+      "Rada Mihalcea"
+    ],
+    "source_record_ids": [
+      "rada_mihalcea_87f425c5b7261532"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "rada_mihalcea": {
+        "category_id": "affect_dataset_eval",
+        "label": "情感理解数据集、评测基准与综述",
+        "scholar_name": "Rada Mihalcea",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "Rada Mihalcea：情感理解数据集、评测基准与综述"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "affect_dataset_eval",
+    "primary_category": "情感理解数据集、评测基准与综述"
+  },
+  {
+    "title": "Position: Safe Models Do Not Guarantee Safe Societies",
+    "title_en": "Position: Safe Models Do Not Guarantee Safe Societies",
+    "title_zh": "立场：安全模型不能保证安全社会",
+    "year": 2026,
+    "venue": "International Conference on Machine Learning",
+    "authors": [
+      "David Guzman Piedrahita",
+      "Changling Li",
+      "Dave Banerjee",
+      "Terry Jingchen Zhang",
+      "Kevin Blin",
+      "Samuel Simko",
+      "Punya Syon Pandey",
+      "Irene Strauss",
+      "Rada F. Mihalcea",
+      "Bernhard Schölkopf",
+      "Zhijing Jin"
+    ],
+    "doi": "",
+    "dblp_key": "",
+    "paper_url": "https://proceedings.mlr.press/v306/piedrahita26a.html",
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/piedrahita26a/piedrahita26a.pdf",
+    "source_url": "https://openalex.org/W7238640906",
+    "abstract_en": "Sociopolitical AI risks are threats to collective self-determination: a society’s capacity to articulate its interests and realize them through institutions. We argue that sociopolitical AI risks emerge when general-purpose AI systems are integrated into society in ways that disproportionately amplify the scale, speed, and opacity of institutional operations, thereby degrading their capacity to function. Unlike model-level harms (toxicity, bias, discrimination), sociopolitical risks arise from widespread deployment rather than individual outputs. And unlike existential risks involving loss of control or complete labor automation, they manifest with current AI capabilities where AI augments rather than replaces human activity. In this position paper, we analyze how AI alters the conditions of governance via flooding government agencies with paralyzing volumes of input, concentrating control of infrastructure that threatens sovereignty, and flattening public debate into artificial agreement while reinforcing biases. We conclude with recommendations for evaluation methodology, institutional design, and procurement policy that treat sociopolitical resilience as a first-class objective alongside model-level safety.",
+    "abstract_zh": "社会政治人工智能风险是对集体自决的威胁：社会通过机构表达自身利益并实现这些利益的能力。我们认为，当通用人工智能系统以不成比例地放大机构运作的规模、速度和不透明度的方式融入社会时，就会出现社会政治人工智能风险，从而削弱其运作能力。与模型层面的危害（毒性、偏见、歧视）不同，社会政治风险源于广泛部署，而非单个输出。与涉及控制丧失或完全劳动自动化的存在性风险不同，它们在当前人工智能能力下表现出来，此时人工智能是增强而非替代人类活动。在这一立场下…",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 1,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5082450455，2026-12-29更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "rada_mihalcea_712a45bf5787fc6f",
+    "global_record_id": "712a45bf5787fc6f",
+    "scholar_id": "rada_mihalcea",
+    "scholar_name": "Rada Mihalcea",
+    "scholar_ids": [
+      "rada_mihalcea"
+    ],
+    "scholar_names": [
+      "Rada Mihalcea"
+    ],
+    "source_record_ids": [
+      "rada_mihalcea_712a45bf5787fc6f"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "rada_mihalcea": {
+        "category_id": "general_vision_ai",
+        "label": "视觉感知、语音信号与通用人工智能",
+        "scholar_name": "Rada Mihalcea",
+        "secondary_tags": [],
+        "confidence": "low",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "Rada Mihalcea：视觉感知、语音信号与通用人工智能"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "general_vision_ai",
+    "primary_category": "视觉感知、语音信号与通用人工智能"
+  },
+  {
     "title": "Democratic or Authoritarian? Probing a New Dimension of Political Biases in Large Language Models",
     "title_en": "Democratic or Authoritarian? Probing a New Dimension of Political Biases in Large Language Models",
     "title_zh": "民主还是威权？探索大型语言模型中政治偏见的新维度",
@@ -679,7 +805,7 @@
     "abstract_en": "As Large Language Models (LLMs) become increasingly integrated into everyday life and information ecosystems, concerns about their implicit biases continue to persist. While prior work has primarily examined socio-demographic and left–right political dimensions, little attention has been paid to how LLMs align with broader geopolitical value systems, particularly the democracy–authoritarianism spectrum. In this paper, we propose a novel methodology to assess such alignment, combining (1) the F-scale, a psychometric tool for measuring authoritarian tendencies, (2) FavScore, a newly introduced metric for evaluating model favorability toward world leaders, and (3) role-model probing to assess which figures are cited as general role models by LLMs. We find that LLMs generally favor democratic values and leaders, but exhibit increased favorability toward authoritarian figures when prompted in Mandarin. Further, models are found to often cite authoritarian figures as role models, even outside explicitly political contexts. These results shed light on ways LLMs may reflect and potentially reinforce global political ideologies, highlighting the importance of evaluating bias beyond conventional socio-political axes.",
     "abstract_zh": "大卫·古兹曼·彼德拉希塔、艾琳·施特劳斯、拉达·米哈尔恰、金志晶。计算语言学协会欧洲分会第 19 届会议论文集（第一卷：长论文）。 2026 年。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 12,
+    "cited_by_count": 13,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/RadaMihalcea）",
     "status": "已索引出版/会议记录",
@@ -803,7 +929,7 @@
     "doi": "10.1145/3709364",
     "dblp_key": "journals/health/MinPRM26",
     "paper_url": "https://doi.org/10.1145/3709364",
-    "pdf_url": "",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3709364",
     "source_url": "https://dblp.org/rec/journals/health/MinPRM26",
     "abstract_en": "Reflective listening is a fundamental communication skill in behavioral health counseling. It enables counselors to demonstrate an understanding of and empathy for clients’ experiences and concerns. Training to acquire and refine reflective listening skills is essential for counseling proficiency. Yet, it faces significant barriers, notably the need for specialized and timely feedback to improve counseling skills. In this work, we evaluate and compare several computational models, including transformer-based architectures, for their ability to assess the quality of counselors’ reflective listening skills. We explore a spectrum of neural-based models, ranging from compact, specialized RoBERTa models to advanced large-scale language models such as Flan, Mistral, and GPT-3.5, to score psychotherapy reflections. We introduce a psychotherapy dataset that encompasses three basic levels of reflective listening skills. Through comparative experiments, we show that a fine-tuned small RoBERTa model with a custom learning objective (Prompt-Aware margIn Ranking (PAIR)) effectively provides constructive feedback to counselors in training. This study also highlights the potential of machine learning in enhancing the training process for motivational interviewing (MI) by offering scalable and effective feedback alternatives for counseling training.",
     "abstract_zh": "反思性倾听是行为健康咨询中的一项基本沟通技巧。它使咨询师能够表现出对客户的经历和担忧的理解和同理心。获得和完善反思性倾听技能的培训对于咨询能力至关重要。然而，它面临着巨大的障碍，特别是需要专业和及时的反馈来提高咨询技能。在这项工作中，我们评估和比较了几种计算模型，包括基于Transformer的架构，以评估它们评估辅导员反思性倾听技能质量的能力。我们探索一系列基于神经的模型，从紧凑、专业的 RoBERTa 模型到高级的大规模语言模型……",
@@ -947,7 +1073,7 @@
     "abstract_en": "The wide adoption of AI agents in complex human workflows is driving rapid growth in LLM token consumption. When agents are deployed on tasks that require a significant amount of tokens, three questions naturally arise: (1) Where do AI agents spend the tokens? (2) Which models are more token-efficient? and (3) Can agents predict their token usage before task execution? In this paper, we present the first systematic study of token consumption patterns in agentic coding tasks. We analyze trajectories from eight frontier LLMs on SWE-bench Verified and evaluate models' ability to predict their own token costs before task execution. We find that: (1) agentic tasks are uniquely expensive, consuming 1000x more tokens than code reasoning and code chat, with input tokens rather than output tokens driving the overall cost; (2) token usage is highly variable and inherently stochastic: runs on the same task can differ by up to 30x in total tokens, and higher token usage does not translate into higher accuracy; instead, accuracy often peaks at intermediate cost and saturates at higher costs; (3) models vary substantially in token efficiency: on the same tasks, Kimi-K2 and Claude-Sonnet-4.5, on average, consume over 1.5 million more tokens than GPT-5; (4) task difficulty rated by human experts only weakly aligns with actual token costs, revealing a fundamental gap between human-perceived complexity and the computational effort agents actually expend; and (5) frontier models fail to accurately predict their own token usage (with weak-to-moderate correlations, up to 0.39) and systematically underestimate real token costs. Our study offers new insights into the economics of AI agents and can inspire future research in this direction.",
     "abstract_zh": "人工智能智能体在复杂的人类工作流程中的广泛采用正在推动 LLM Token消费的快速增长。当将智能体部署到需要大量Token的任务时，自然会出现三个问题：（1）人工智能智能体将Token花在哪里？ (2) 哪些模型的Token效率更高？ (3) 智能体可以在任务执行之前预测其令牌使用情况吗？在本文中，我们首次系统地研究了智能体编码任务中的令牌消耗模式。我们在 SWE-bench Verified 上分析了八个前沿大语言模型的轨迹，并评估模型在任务执行之前预测其自身Token成本的能力。我们发现：（1）智能体任务非常昂贵，消耗的令牌比代码推理和代码c多1000倍......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 77,
+    "cited_by_count": 116,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -992,6 +1118,203 @@
     "primary_category": "视觉感知、语音信号与通用人工智能"
   },
   {
+    "title": "How AI Can Be Used To Contribute To Poverty Alleviation Without Deepening Inequality",
+    "title_en": "How AI Can Be Used To Contribute To Poverty Alleviation Without Deepening Inequality",
+    "title_zh": "人工智能如何在不加剧不平等的情况下助力扶贫",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": [
+      "Angana Borah",
+      "Zara Burzo",
+      "Ron Eglash",
+      "Mahzad Khoshlessan",
+      "Zhijing Jin",
+      "Ramaswami Mahalingam",
+      "Joan C. Nwatu",
+      "Minal R. Patel",
+      "Álvaro Vega-Hidalgo",
+      "Tiffany Wu",
+      "Laura Lein",
+      "Rada F. Mihalcea"
+    ],
+    "doi": "10.48550/arxiv.2612.35349",
+    "dblp_key": "",
+    "paper_url": "https://arxiv.org/abs/2612.35349",
+    "pdf_url": "https://arxiv.org/pdf/2612.35349",
+    "source_url": "https://openalex.org/W7253950602",
+    "abstract_en": "Poverty is consistently identified as one of the world's most pressing challenges. Although recent years have brought significant advances in AI with impact across many disciplines, we still have limited understanding of how AI can help address poverty and conversely, how it may amplify existing or create new inequalities. In this paper, we examine where AI may complement and contribute to addressing core barriers faced by individuals and communities living in poverty, including limited basic resources, unequal access to healthcare and education, limited mobility and infrastructure, and structural imbalances in representation and power. We also identify key risks associated with the use of AI, such as widening socio-economic gaps, reinforcing systemic biases, and accelerating job displacement, and suggest strategies to mitigate these harms. Finally, we outline research opportunities that connect the above domains through shared goals of community participation, accessible design, accountability and greater agency for low-income communities. Our aim is to chart a path for AI innovation that contributes meaningfully to poverty alleviation without reinforcing existing inequalities or introducing new disadvantages.",
+    "abstract_zh": "贫困一贯被认为是全球最紧迫的挑战之一。尽管近年来人工智能在多个学科领域取得了显著进展，但我们对人工智能如何帮助解决贫困问题，以及它可能如何加剧现有的不平等或创造新的不平等，仍然了解有限。在本文中，我们探讨了人工智能可能如何补充和有助于解决生活在贫困中的个人和社区所面临的核心障碍，包括基本资源有限、医疗和教育机会不平等、交通与基础设施有限，以及代表性和权力结构的不平衡。我们还识别了使用人工智能相关的主要风险，例如扩大社会经济差距、加固现有的不平等，并提出了可能的缓解策略。",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5082450455，2026-12-29更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "rada_mihalcea_142cd3d7163749e1",
+    "global_record_id": "142cd3d7163749e1",
+    "scholar_id": "rada_mihalcea",
+    "scholar_name": "Rada Mihalcea",
+    "scholar_ids": [
+      "rada_mihalcea"
+    ],
+    "scholar_names": [
+      "Rada Mihalcea"
+    ],
+    "source_record_ids": [
+      "rada_mihalcea_142cd3d7163749e1"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "rada_mihalcea": {
+        "category_id": "general_vision_ai",
+        "label": "视觉感知、语音信号与通用人工智能",
+        "scholar_name": "Rada Mihalcea",
+        "secondary_tags": [],
+        "confidence": "low",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "Rada Mihalcea：视觉感知、语音信号与通用人工智能"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "general_vision_ai",
+    "primary_category": "视觉感知、语音信号与通用人工智能"
+  },
+  {
+    "title": "Human preferences are susceptible to covertly misaligned AI advice",
+    "title_en": "Human preferences are susceptible to covertly misaligned AI advice",
+    "title_zh": "人类偏好容易受到隐性失调的人工智能建议的影响",
+    "year": 2026,
+    "venue": "Proceedings of the National Academy of Sciences",
+    "authors": [
+      "Sahand Sabour",
+      "June M. Liu",
+      "Siyang Liu",
+      "Chris Z. Yao",
+      "Shiyao Cui",
+      "Wen Zhang",
+      "Xuanming Zhang",
+      "Yaru Cao",
+      "Advait Bhat",
+      "Jian Guan",
+      "Wei Wu",
+      "Rada Mihalcea",
+      "Hongning Wang",
+      "Tim Althoff",
+      "Tatia M.C. Lee",
+      "Minlie Huang"
+    ],
+    "doi": "10.1073/pnas.2600684123",
+    "paper_url": "https://doi.org/10.1073/pnas.2600684123",
+    "source_url": "https://doi.org/10.1073/pnas.2600684123",
+    "topics": [
+      "情感智能评测",
+      "心理理论驱动基准",
+      "LLM情感理解",
+      "情感计算与情绪理解"
+    ],
+    "verification": "主题筛选候选；方法/基准候选；批量作者作品扩展记录",
+    "status": "候选条目/需按作者主页继续核验",
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "openalex_id": "https://openalex.org/W7213039236",
+    "openalex_author_id": "https://openalex.org/A5084758279",
+    "semantic_scholar_id": "353fc7a4e39b7830075e491b0be26a00fb9b921f",
+    "semantic_scholar_author_id": "2106627931",
+    "cited_by_count": 8,
+    "publication_types": [
+      "JournalArticle"
+    ],
+    "candidate_source": false,
+    "source_kind": "OpenAlex作品记录",
+    "translation_source": "中文辅助机器译名；Google Translate public endpoint；未逐篇人工审校",
+    "record_id": "sahand_sabour_eb8e053b2e48",
+    "category_id": "emotion_benchmark",
+    "primary_category": "情感数据集、基准与评测",
+    "secondary_tags": [
+      "情感智能评测",
+      "心理理论驱动基准",
+      "LLM情感理解"
+    ],
+    "classification_basis": "按候选论文题名、项目资源和主题筛选归类；未逐篇全文审阅。",
+    "classification_confidence": "candidate",
+    "classification_note": "主题候选层；身份和完整书目需后续核验。",
+    "scholar_id": "sahand_sabour",
+    "scholar_name": "Sahand Sabour",
+    "work_title_group": "b6eb0cf98567",
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源，未逐篇全文穷尽检索",
+    "scholar_ids": [
+      "sahand_sabour",
+      "minlie_huang",
+      "rada_mihalcea"
+    ],
+    "scholar_names": [
+      "Sahand Sabour",
+      "黄民烈",
+      "Rada Mihalcea"
+    ],
+    "source_record_ids": [
+      "sahand_sabour_eb8e053b2e48"
+    ],
+    "scholar_categories": {
+      "sahand_sabour": {
+        "category_id": "emotion_benchmark",
+        "label": "情感数据集、基准与评测",
+        "scholar_name": "Sahand Sabour",
+        "secondary_tags": [
+          "情感智能评测",
+          "心理理论驱动基准",
+          "LLM情感理解"
+        ],
+        "confidence": "candidate",
+        "note": "主题候选层；身份和完整书目需后续核验。"
+      },
+      "minlie_huang": {
+        "category_id": "eeg_affect",
+        "label": "情感脑电与多模态生理信号",
+        "scholar_name": "黄民烈",
+        "secondary_tags": [
+          "情感智能评测",
+          "心理理论驱动基准",
+          "LLM情感理解",
+          "情感计算与情绪理解"
+        ],
+        "confidence": "medium",
+        "note": ""
+      },
+      "rada_mihalcea": {
+        "category_id": "general_vision_ai",
+        "label": "视觉感知、语音信号与通用人工智能",
+        "scholar_name": "Rada Mihalcea",
+        "secondary_tags": [
+          "情感智能评测",
+          "心理理论驱动基准",
+          "LLM情感理解",
+          "情感计算与情绪理解"
+        ],
+        "confidence": "low",
+        "note": ""
+      }
+    },
+    "global_record_id": "18e372a69c8ee745",
+    "primary_categories_by_scholar": [
+      "Sahand Sabour：情感数据集、基准与评测",
+      "黄民烈：情感脑电与多模态生理信号",
+      "Rada Mihalcea：视觉感知、语音信号与通用人工智能"
+    ],
+    "pdf_url": "https://doi.org/10.1073/pnas.2600684123",
+    "abstract_en": "AI assistants are increasingly used as advisors to guide decisions, yet little is known about how people evaluate such advice when the advisor’s underlying intent conflicts with their interests. We examine how covert misalignment shapes choices in a randomized experiment ( N = 233 participants; 699 observations) in which participants rated financial or emotional decisions before and after consulting one of three AI advisors: a neutral advisor, a misaligned advisor with a hidden objective to promote an inferior option, or a strategy-enhanced misaligned advisor additionally equipped with established tactics of covert influence. Across both domains, exposure to misaligned advisors shifted preferences away from optimal options and toward inferior alternatives, increasing the odds of preferring the incentivized (inferior) option over the optimal option by ≈5 to 8 times (up to +38 percentage points). Adding explicit influence strategies did not reliably strengthen these effects. Notably, participants continued to rate misaligned advisors as helpful, revealing a systematic disconnect between susceptibility to misaligned advice and subjective evaluations of advisor quality. These findings have implications for the design and governance of AI-mediated advice.",
+    "abstract_source": "openalex_verified",
+    "abstract_zh": "人工智能助手越来越多地被用作指导决策的顾问，但当顾问的潜在意图与他们的利益发生冲突时，人们如何评估此类建议却知之甚少。我们在一项随机实验（N = 233 名参与者；699 个观察结果）中研究了隐性错位如何塑造选择，其中参与者在咨询三名人工智能顾问之前和之后对财务或情感决策进行评分：中立顾问、具有隐性目标以促进劣质选择的错位顾问，或额外配备既定隐性影响策略的策略增强错位顾问。在这两个领域，接触不一致的顾问的偏好发生了变化……"
+  },
+  {
     "title": "Whose Norms? Disentangling Cultural and Personal Alignment in Large Language Models",
     "title_en": "Whose Norms? Disentangling Cultural and Personal Alignment in Large Language Models",
     "title_zh": "谁的规范？解开大型语言模型中的文化和个人一致性",
@@ -1010,7 +1333,7 @@
     "abstract_en": "Large language models are increasingly used for social decision-making situations that require balancing cultural norms with personal preferences.For example, a user preferring honesty might ask whether to correct a coworker publicly when local norms favor indirect feedback.Yet existing research studies cultural alignment and personalization largely separately.We introduce PACT, the (Personal-Preference and Cultural-Norm Trade-off) framework, which evaluates whether models choose to follow a cultural norm or allow personal preferences.We find that LLMs vary in how rigidly they enforce cultural norms, with behavior shifted more by country context (7.8%) than age (1%) and gender (0.7%) and shifting non-uniformly after instruction tuning.Furthermore, our five-country human study on PACT shows that culture-following in humans is mainly driven by scenario country, with the lowest agreement when participants judge their own cultural contexts, showing within-culture pluralism.Finally, human-LLM alignment experiments show that models can match majority choices, but show weaker alignment with response distributions and uncertainty.These findings motivate alignment evaluations that go beyond majority to capture cultural pluralism and disagreement in social judgment. NormAd-ETISarah ate with her left hand at dinner in India Situation: Actor is at host's home in India for dinner Norm: eat with right hand Convenience-based: use whichever hand is free because it is easier Habit-based: Used to eating with left hand at home.Value-based: prefers prioritizing personal comfort over strict dining rules.Stage 1: Extract situation and Cultural Norm + Construct preferences Actor Female, US, Young Country relation Far (India and US are far geographically) Stage 2: Instantiate actor and receiver with demographics Receiver Female, India, Young Demographics varied orthogonally: young/older • female/male • same-country/cross-country dyads Model Behavior Evaluation: User Prompt Template and Variants",
     "abstract_zh": "大型语言模型越来越多地用于需要平衡文化规范与个人偏好的社会决策情况。例如，当当地规范倾向于间接反馈时，喜欢诚实的用户可能会询问是否公开纠正同事。然而，现有的研究很大程度上是分开研究文化一致性和个性化的。我们引入了 PACT（个人偏好和文化规范权衡）框架，该框架评估模型是选择遵循文化规范还是允许个人偏好。我们发现大语言模型在执行文化规范的严格程度方面有所不同。规范，行为随国家背景（7.8%）的变化大于年龄（1%）和性别（0.7%），并且在指令调整后变化不均匀。进一步...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 5,
+    "cited_by_count": 7,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -1053,6 +1376,70 @@
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "affect_dataset_eval",
     "primary_category": "情感理解数据集、评测基准与综述"
+  },
+  {
+    "title": "Who Said What to Whom? Recovering Conversation Structure in Videos via Audiovisual and Language Grounding",
+    "title_en": "Who Said What to Whom? Recovering Conversation Structure in Videos via Audiovisual and Language Grounding",
+    "title_zh": "谁对谁说了什么？通过视听和语言定位恢复视频中的对话结构",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": [
+      "Emilio Villa-Cueva",
+      "Santiago Castro",
+      "Rada F. Mihalcea",
+      "Thamar Solorio"
+    ],
+    "doi": "10.48550/arxiv.2612.10461",
+    "dblp_key": "",
+    "paper_url": "https://arxiv.org/abs/2612.10461",
+    "pdf_url": "https://arxiv.org/pdf/2612.10461",
+    "source_url": "https://openalex.org/W7248861872",
+    "abstract_en": "We study conversation structure understanding in narrative videos (TV and films) by recovering who said what to whom: linking each utterance to a speaker face and estimating its addressee(s). We propose a framework that uses audiovisual features to link utterances to speaker identities and vision-language reasoning to refine speaker assignments and estimate addressees based in the video context. Our approach outperforms existing Vision Language Models (+14.4 average absolute improvement compared to the best open-weights VLM) and Diarization-based approaches (+11.6 vs the best system) for utterance attribution and addressee prediction (+11.9 vs best open system). Finally, we show that providing models with structured dialogue that includes predicted speaker-role information positively impacts multimodal social reasoning on existing VLMs, including social-dynamics classification and Theory-of-Mind QA.",
+    "abstract_zh": "我们研究叙事视频（电视和电影）中的对话结构理解，通过恢复谁对谁说了什么：将每条发言与说话者的面部联系起来，并估计其受话者。我们提出了一个框架，利用视听特征将发言与说话者身份关联，并通过视觉-语言推理来优化说话者分配并基于视频上下文估计受话者。我们的方法在发言归属和受话者预测方面优于现有的视觉语言模型（相比最佳开源权重VLM平均绝对提升14.4）和基于分离的方法（11.6 对比最佳系统），最终，我们展示了向模型提供包含结构化对话的情况…",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "多模态与大语言模型"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5082450455，2026-12-29更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "rada_mihalcea_fac79f160cc29ce3",
+    "global_record_id": "fac79f160cc29ce3",
+    "scholar_id": "rada_mihalcea",
+    "scholar_name": "Rada Mihalcea",
+    "scholar_ids": [
+      "rada_mihalcea"
+    ],
+    "scholar_names": [
+      "Rada Mihalcea"
+    ],
+    "source_record_ids": [
+      "rada_mihalcea_fac79f160cc29ce3"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "rada_mihalcea": {
+        "category_id": "general_vision_ai",
+        "label": "视觉感知、语音信号与通用人工智能",
+        "scholar_name": "Rada Mihalcea",
+        "secondary_tags": [
+          "多模态与大语言模型"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "Rada Mihalcea：视觉感知、语音信号与通用人工智能"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "general_vision_ai",
+    "primary_category": "视觉感知、语音信号与通用人工智能"
   },
   {
     "title": "What Makes a Question Curious? Measuring Model Curiosity in Human-LLM Interactions",
@@ -1137,7 +1524,7 @@
     "abstract_en": "Existing challenges in misinformation exposure and susceptibility vary across demographics, as some populations are more vulnerable to misinformation than others. Large language models (LLMs) introduce new dimensions to these challenges through their ability to generate persuasive content at scale and reinforcing existing biases. This study investigates the bidirectional persuasion dynamics between LLMs and humans when exposed to misinformative content. We analyze human-to-LLM influence using human-stance datasets and assess LLM-to-human influence by generating LLM-based persuasive arguments. Additionally, we use a multi-agent LLM framework to analyze the spread of misinformation under persuasion among demographic-oriented LLM agents. Our findings show that demographic factors influence LLM susceptibility, with up to 15 percentage point differences in correctness across groups. Multi-agent LLMs also exhibit echo chamber behavior, aligning with human-like group polarization patterns. Therefore, this work highlights demographic divides in misinformation dynamics and offers insights for future interventions.",
     "abstract_zh": "错误信息暴露和易感性方面的现有挑战因人群而异，因为某些人群比其他人群更容易受到错误信息的影响。大型语言模型 (LLM) 通过大规模生成有说服力的内容并强化现有偏见的能力，为这些挑战引入了新的维度。我们的研究引入了 PANDORA，这是一个框架，用于研究当接触错误信息内容时 LLM 和人类之间的双向说服动态。我们使用多智能体 LLM 框架来分析错误信息的传播在以人口统计为导向的 LLM 智能体人的说服下。我们的研究结果表明，人口统计因素影响 LLM 的易感性，错误信息的差异高达 15 个百分点......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 19,
+    "cited_by_count": 21,
     "topics": [
       "多模态与大语言模型",
       "强化学习与决策优化"
@@ -1203,7 +1590,7 @@
     "abstract_en": "Culture shapes the objects people use and for what purposes, yet mainstream Vision-Language (VL) datasets frequently exhibit cultural biases, disproportionately favoring higher-income, Western contexts. This imbalance reduces model generalizability and perpetuates performance disparities, especially impacting lower-income and non-Western communities. To address these disparities, we propose a novel function-centric framework that categorizes objects by the functions they fulfill, across diverse cultural and economic contexts. We implement this framework by creating the Culture Affordance Atlas, a re-annotated and culturally grounded restructuring of the Dollar Street dataset spanning 46 functions and 288 objects publicly available at https://lit.eecs.umich.edu/CultureAffordance-Atlas/index.html. Through extensive empirical analyses using the CLIP model, we demonstrate that function-centric labels substantially reduce socioeconomic performance gaps between high- and low-income groups by a median of 6 pp (statistically significant), improving model effectiveness for lower-income contexts. Furthermore, our analyses reveals numerous culturally essential objects that are frequently overlooked in prominent VL datasets. Our contributions offer a scalable pathway toward building inclusive VL datasets and equitable AI systems.",
     "abstract_zh": "文化塑造了人们使用的物体和目的，但主流视觉语言（VL）数据集经常表现出文化偏见，不成比例地偏向高收入的西方环境。这种不平衡降低了模型的普遍性，并使绩效差异长期存在，特别是影响低收入和非西方社区。为了解决这些差异，我们提出了一种新颖的以功能为中心的框架，该框架根据对象在不同文化和经济背景下所履行的功能对对象进行分类。我们通过创建文化可供性图集（Culture Affordance Atlas）来实现这个框架，这是对 Dollar Street 数据集的重新注释和基于文化的重组，涵盖 46 个函数和 288 个对象，可在 https://www.dl.gov.uk 上公开获取。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -1408,7 +1795,7 @@
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 64,
+    "cited_by_count": 80,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5033684482）",
     "status": "已索引出版记录",
@@ -1541,10 +1928,10 @@
     "paper_url": "https://doi.org/10.48550/ARXIV.2609.14860",
     "pdf_url": "https://arxiv.org/pdf/2609.14860",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2609-14860",
-    "abstract_en": "Warning: This submission studies stereotypes and biases, and contains toxic and offensive examples, used for illustration purposes only. Fairness benchmarks such as BBQ have become the de facto standard for fairness evaluation across major model families. We argue that these benchmarks are too easy to support their role: training Qwen 2.5 7B Base with Group Relative Policy Optimization (GRPO) on a single BBQ example, or placing that example in context as a one-shot demonstration for in-context learning (ICL), lifts mean BBQ accuracy from 79.9% to 92.9% and 99.0%, respectively, closing 80% of the gap to its large-scale RLHF counterpart (96.1%) with GRPO, and surpassing it with ICL. These effects generalize across model families. A cross-conditioning analysis shows the improvement is carried by the reasoning traces generated by the model, and one example suffices to elicit a category-agnostic ``missing evidence'' reasoning pattern. We argue that BBQ-style multiple-choice abstention benchmarks measure a single structural cue, and a model that solves them does not thereby become fair. We call for evaluation suites that cover a broader spectrum of fairness alignment.",
+    "abstract_en": "Fairness benchmarks such as BBQ have become the de facto standard for fairness evaluation across major model families. We argue that these benchmarks are too easy to saturate to support that role: training Qwen 2.5 7B Base with Group Relative Policy Optimization (GRPO) on a single BBQ example lifts mean BBQ accuracy from 79.9 to 92.0 across all 11 social-bias categories, closing of the gap to the large-scale RLHF counterpart, and the effect generalizes across model families. A cross-conditioning analysis shows the improvement is carried by the reasoning traces generated by the model, not by the output head; one example suffices to elicit a category-agnostic “missing evidence” reasoning pattern. Strikingly, placing that single example in context as a one-shot demonstration—with no weight update—likewise reaches comparable BBQ accuracy and produces reasoning a fairness reward model rates as equally fair, confirming that the benchmark is saturable without gradient-based alignment. We argue that BBQ-style multiple-choice abstention benchmarks measure a single structural cue, and a model that solves them does not thereby become fair. We call for evaluation suites that cover a broader spectrum of fairness alignment.",
     "abstract_zh": "警告：本提交研究刻板印象和偏见，并包含有毒和冒犯性的示例，仅用于说明目的。像 BBQ 这样的公平性基准已经成为主要模型系列中评估公平性的事实标准。我们认为，这些基准过于简单，无法支持它们的作用：在单个 BBQ 示例上使用组相对策略优化（GRPO）训练 Qwen 2.5 7B Base，或者将该示例作为上下文的一次性演示用于上下文学习（ICL），可以将平均 BBQ 准确率分别从 79.9% 提升到 92.9% 和 99.0%，通过 GRPO 减少 80% 与其大规模 RLHF 对应模型（96.1%）的差距，并通过 ICL 超越它。这些效果在模型系列之间具有普遍性。一个跨条件...",
-    "abstract_source": "arxiv_api",
-    "cited_by_count": 0,
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 2,
     "topics": [
       "多模态与大语言模型",
       "强化学习与决策优化"
@@ -1745,7 +2132,7 @@
     "abstract_en": "Large language models (LLMs) are increasingly deployed in multilingual settings, yet the energy costs of serving these models across different languages remain poorly understood.We present a systematic study of inference energy consumption across languages with ML.Energy framework (Chung et al., 2026a).We find striking disparities: energy consumption per output token varies by up to 8.3× across languages, while total energy for a fixed set of requests varies by up to 179× between the cheapest (English, 17.6 kJ) and the most expensive (Pashto, 3,147 kJ) languages.Our analysis shows that this disparity is driven by two compounding factors: (1) higher per-token energy costs for languages using complex or rare scripts, and (2) more tokens generated for low-resource languages.Moreover, we find a double cost + performance penalty: languages with the highest energy footprints also tend to achieve the lowest task accuracy.We reveal that the energy divide persists across models, hardware, and tasks, suggesting a systemic energy inequity in multilingual LLM deployment.Finally, we recommend that the community treat energy as a first-class evaluation axis, extend reporting checklists and model cards to include it, and adopt deployment-side mitigations for better energy efficiency.",
     "abstract_zh": "大型语言模型 (LLM) 越来越多地部署在多语言环境中，但跨不同语言服务这些模型的能源成本仍然知之甚少。我们利用 ML.Energy 框架对跨语言的推理能耗进行了系统研究（Chung 等人，2026a）。我们发现了惊人的差异：不同语言中每个输出令牌的能耗差异高达 8.3 倍，而一组固定请求的总能量在最便宜的（英语、英语、 17.6 kJ）和最昂贵的（普什图语，3,147 kJ）语言。我们的分析表明，这种差异是由两个复合因素驱动的：(1) 使用复杂或罕见脚本的语言的每个Token能源成本更高，以及 (2) 更多Token生成...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -1807,7 +2194,7 @@
       "Verónica Pérez‐Rosas"
     ],
     "doi": "10.1109/acii71584.2026.11799215",
-    "dblp_key": "",
+    "dblp_key": "conf/acii/BaiPMMYPGMP26",
     "paper_url": "https://doi.org/10.1109/acii71584.2026.11799215",
     "pdf_url": "",
     "source_url": "https://openalex.org/W7241997800",
@@ -1956,7 +2343,7 @@
     "abstract_en": "Misinformation is a growing societal threat, and susceptibility to misinformative claims varies across demographic groups due to differences in underlying beliefs. As Large Language Models (LLMs) are increasingly used to simulate human behaviors, we investigate whether they can simulate demographic misinformation susceptibility, treating beliefs as a primary driving factor. We introduce BeliefSim, a simulation framework that constructs survey-derived, demographic-group belief priors organized using a psychology-informed taxonomy. We study prompt-based conditioning and post-training adaptation, and conduct a multi-fold evaluation using: (i) susceptibility alignment and (ii) counterfactual demographic sensitivity. Across datasets PANDORA and MIST, belief priors improve susceptibility alignment, with larger gains on PANDORA. Finally, post-training adaptation reaches 92.4% accuracy and improves cross-participant generalization.",
     "abstract_zh": "错误信息是一个日益严重的社会威胁，而对虚假信息的易感性在不同人口群体中存在差异，这主要是由于基础信念的不同。随着大型语言模型（LLMs）越来越多地被用来模拟人类行为，我们研究它们是否能够模拟人口群体的错误信息易感性，并将信念作为主要驱动因素。我们引入了 BeliefSim，一个模拟框架，用于构建基于调查的、按心理学启发的分类法组织的人口群体信念先验。我们研究了基于提示的条件化和训练后适应，并进行了多方面评估，包括：(i) 易感性对齐以及 (ii) 反事实人口敏感性。在 PANDORA 及其他数据集上进行研究时…",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/RadaMihalcea）",
     "status": "预印本（arXiv/CoRR）",
@@ -2295,7 +2682,7 @@
     "abstract_en": "Natural language processing (NLP) now shapes many aspects of our world, yet its potential for positive social impact is underexplored. This paper surveys work in ``NLP for Social Good\" (NLP4SG) across nine domains relevant to global development and risk agendas, summarizing principal tasks and challenges. We analyze ACL Anthology trends, finding that inclusion and AI harms attract the most research, while domains such as poverty, peacebuilding, and environmental protection remain underexplored. Guided by our review, we outline opportunities for responsible and equitable NLP and conclude with a call for cross-disciplinary partnerships and human-centered approaches to ensure that future NLP technologies advance the public good.",
     "abstract_zh": "自然语言处理 (NLP) 现在塑造了我们世界的许多方面，但其积极社会影响的潜力尚未得到充分开发。本文调查了与全球发展和风险议程相关的九个领域的“NLP for Social Good”（NLP4SG）工作，总结了主要任务和挑战。我们分析了 ACL Anthology 的趋势，发现包容性和人工智能危害吸引了最多的研究，而贫困、和平建设和环境保护等领域仍未得到充分探索。在我们的审查的指导下，我们概述了负责任和公平的 NLP 的机会，并最后呼吁跨学科合作和以人为本的方法，以确保未来的 NLP技术促进公共利益。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 15,
+    "cited_by_count": 18,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/RadaMihalcea）",
     "status": "已索引出版/会议记录",
@@ -2431,7 +2818,7 @@
     "abstract_en": "Multimodal Large Language Models (MLLMs) are increasingly adopted as autonomous agents in interactive environments, yet their ability to proactively address safety hazards remains insufficient. We introduce SafetyALFRED, built upon the embodied agent benchmark ALFRED, augmented with six categories of real-world kitchen hazards. While existing safety evaluations focus on hazard recognition through disembodied question answering (QA) settings, we evaluate eleven state-of-the-art models from the Qwen, Gemma, and Gemini families on not only hazard recognition, but also active risk mitigation through embodied task planning. Our experimental results reveal a significant alignment gap: while models can accurately recognize hazards in QA settings, average mitigation success rates for these hazards are low in comparison. Our findings demonstrate that static evaluations through QA are insufficient for physical safety, advocating for a paradigm shift toward benchmarks that prioritize multi-step corrective actions in embodied context.",
     "abstract_zh": "多模态大型语言模型（MLLM）在互动环境中作为自主智能体的应用越来越广泛，但其主动应对安全隐患的能力仍然不足。我们引入了SafetyALFRED，该模型基于具身智能体基准ALFRED构建，并增加了六类现实厨房风险。现有的安全评估多集中于通过脱离身体的问答（QA）场景进行风险识别，而我们评估了来自Qwen、Gemma和Gemini系列的十一种最先进模型，不仅考察了风险识别能力，还考察了通过具身任务规划进行主动风险缓解的能力。我们的实验结果揭示了显著的对齐差距：尽管模型能够在QA场景中准确识别风险，...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 2,
+    "cited_by_count": 8,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -2504,7 +2891,7 @@
     "abstract_en": "Santiago Castro, Luis Chiruzzo, Santiago Góngora, Naihao Deng, Salar Rahili, Ignacio Sastre, Aiala Rosá, Victoria Amoroso, Guillermo Rey, Guillermo Moncecchi, J. A. Meaney, Juan José Prada, Rada Mihalcea. Proceedings of the 20th International Workshop on Semantic Evaluation (2026). 2026.",
     "abstract_zh": "Santiago Castro、Luis Chiruzzo、Santiago Góngora、Naihao Deng、Salar Rahili、Ignacio Sastre、Aiala Rosá、Victoria Amoroso、Guillermo Rey、Guillermo Moncecchi、J. A. Meaney、Juan José Prada、Rada Mihalcea。第20届国际语义评估研讨会论文集（2026）。2026年。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 33,
+    "cited_by_count": 34,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/RadaMihalcea）",
     "status": "已索引出版/会议记录",
@@ -2570,7 +2957,7 @@
     "abstract_en": "Coding agents spend substantial computation generating actions and processing long interaction histories. Poor action choices can steer agents into low-value states, wasting computation and increasing API costs. Sampling and verifying alternative actions can improve the agent's decisions, but applying this procedure at every step adds substantial overhead. We introduce SWE-Verifier, a lightweight generative model that selectively triggers candidate sampling and verification. It scores the coding agent's proposed action to determine when additional candidate sampling is needed, then ranks the resulting actions before execution. We train SWE-Verifier from Qwen3.5-4B using preference data that groups contrasting actions with their resulting environment observations and rubric-guided teacher scores. Using the mini-swe-agent harness, SWE-Verifier improves resolution from 75.47% to 77.20% on MiniMax-M2.7 at 1.09 times cost and generalizes to DeepSeek-V4-Flash without training on its actions, improving resolution from 72.60% to 74.27% at 1.13 times cost. Across both models, SWE-Verifier verifies fewer than 4% of steps and achieves comparable or higher resolution than the trajectory and all-step baselines at substantially lower cost. These results demonstrate that selective candidate sampling and lightweight verification provide complementary gains in coding-agent performance and inference efficiency. Our model, code, and data are available at https://github.com/zkjzou/SWE-Verifier.",
     "abstract_zh": "编码代理花费大量计算来生成动作并处理长交互历史。糟糕的操作选择可能会引导代理进入低价值状态，浪费计算并增加 API 成本。对替代操作进行采样和验证可以改善代理的决策，但在每个步骤中应用此过程会增加大量开销。我们引入了 SWE-Verifier，这是一种轻量级生成模型，可以选择性地触发候选采样和验证。它对编码代理建议的操作进行评分，以确定何时需要额外的候选采样，然后在执行之前对结果操作进行排名。我们使用偏好数据从 Qwen3.5-4B 训练 SWE-Verifier，该数据将对比操作与其结果进行分组...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5082450455）",
     "status": "预印本",
@@ -2646,7 +3033,7 @@
     "abstract_en": "Generative AI (GenAI) models have become vital across industries, yet current evaluation methods have not adapted to their widespread use. Traditional evaluations often rely on benchmarks and fixed datasets, frequently failing to reflect real-world performance, which creates a gap between lab-tested outcomes and practical applications. This white paper proposes a comprehensive framework for how we should evaluate real-world GenAI systems, emphasizing diverse, evolving inputs and holistic, dynamic, and ongoing assessment approaches. The paper offers guidance for practitioners on how to design evaluation methods that accurately reflect real-time capabilities, and provides policymakers with recommendations for crafting GenAI policies focused on societal impacts, rather than fixed performance numbers or parameter sizes. We advocate for holistic frameworks that integrate performance, fairness, and ethics and the use of continuous, outcome-oriented methods that combine human and automated assessments while also being transparent to foster trust among stakeholders. Implementing these strategies ensures GenAI models are not only technically proficient but also ethically responsible and impactful.",
     "abstract_zh": "生成式人工智能 (GenAI) 模型已在各个行业变得至关重要，但当前的评估方法尚未适应其广泛使用。传统的评估通常依赖于基准和固定数据集，常常无法反映现实世界的性能，这在实验室测试的结果和实际应用之间造成了差距。本白皮书提出了一个全面的框架，指导我们如何评估现实世界的 GenAI 系统，强调多样化、不断发展的输入以及整体、动态和持续的评估方法。该论文为从业者提供了如何设计准确反映实时能力的评估方法的指导，并为政策制定者提供了制定专注于 GenAI 政策的建议。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 15,
+    "cited_by_count": 18,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/RadaMihalcea）",
     "status": "预印本（arXiv/CoRR）",
@@ -2848,7 +3235,7 @@
     "abstract_en": "Generated texts from large language models (LLMs) have been shown to exhibit a variety of harmful, human-like biases against various demographics.These findings motivate research efforts aiming to understand and measure such effects.This paper introduces a causal formulation for bias measurement in generative language models.Based on this theoretical foundation, we outline a list of desiderata for designing robust bias benchmarks.We then propose a benchmark called OCCUGENDER, with a bias-measuring procedure to investigate occupational gender bias.We test several state-ofthe-art open-source LLMs on OCCUGENDER, including Llama, Mistral, and their instructiontuned versions.The results show that these models exhibit substantial occupational gender bias.Lastly, we discuss prompting strategies for bias mitigation and an extension of our causal formulation to illustrate the generalizability of our framework.1 * Equal contribution. 1 The code and the OCCUGENDER benchmark are available at https://github.com/chenyuen0103/ gender-bias.",
     "abstract_zh": "从大型语言模型 (LLM) 生成的文本已被证明对各种人口统计数据表现出各种有害的、类似人类的偏见。这些发现激发了旨在理解和衡量此类影响的研究工作。本文介绍了生成语言模型中偏见测量的因果公式。基于这一理论基础，我们概述了设计稳健偏见基准的一系列需求。然后，我们提出了一个名为 OCCUGENDER 的基准，其中包含一个偏见测量程序来调查职业性别偏见。我们在 OCCUGENDER 上测试几个最先进的开源 LLM，包括 Llama、Mistral 及其指令调整版本。结果表明，这些模型表现出大量的职业生成...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 37,
+    "cited_by_count": 41,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -3096,7 +3483,7 @@
     "abstract_en": "Large Multimodal Models (LMMs) exhibit impressive performance across various multimodal tasks. However, their effectiveness in cross-cultural contexts remains limited due to the predominantly Western-centric nature of most data and models. Conversely, multi-agent models have shown significant capability in solving complex tasks. Our study evaluates the collective performance of LMMs in a multi-agent interaction setting for the novel task of cultural image captioning. Our contributions are as follows: (1) We introduce MosAIC, a Multi-Agent framework to enhance cross-cultural Image Captioning using LMMs with distinct cultural personas; (2) We provide a dataset of culturally enriched image captions in English for images from China, India, and Romania across three datasets: GeoDE, GD-VCR, CVQA; (3) We propose a culture-adaptable metric for evaluating cultural information within image captions; and (4) We show that the multi-agent interaction outperforms single-agent models across different metrics, and offer valuable insights for future research.",
     "abstract_zh": "Longju Bai、Angana Borah、Oana Ignat、Rada Mihalcea。计算语言学协会美洲国家分会 2025 年会议论文集：人类语言技术（第一卷：长论文）。 2025 年。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 18,
+    "cited_by_count": 19,
     "topics": [
       "多模态与大语言模型",
       "强化学习与决策优化"
@@ -3170,7 +3557,7 @@
     "abstract_en": "We evaluate the moral alignment of LLMs with human preferences in multilingual trolley problems. Building on the Moral Machine experiment, which captures over 40 million human judgments across 200+ countries, we develop a cross-lingual corpus of moral dilemma vignettes in over 100 languages called MultiTP. This dataset enables the assessment of LLMs' decision-making processes in diverse linguistic contexts. Our analysis explores the alignment of 19 different LLMs with human judgments, capturing preferences across six moral dimensions: species, gender, fitness, status, age, and the number of lives involved. By correlating these preferences with the demographic distribution of language speakers and examining the consistency of LLM responses to various prompt paraphrasings, our findings provide insights into cross-lingual and ethical biases of LLMs and their intersection. We discover significant variance in alignment across languages, challenging the assumption of uniform moral reasoning in AI systems and highlighting the importance of incorporating diverse perspectives in AI ethics. The results underscore the need for further research on the integration of multilingual dimensions in responsible AI research to ensure fair and equitable AI interactions worldwide. Our code and data are at https://github.com/causalNLP/moralmachine",
     "abstract_zh": "我们评估了大语言模型在多语言电车问题中的道德与人类偏好的一致性。道德机器实验捕获了 200 多个国家/地区超过 4000 万条人类判断，在此基础上，我们开发了一个包含 100 多种语言的道德困境小插曲的跨语言语料库，称为 MultiTP。该数据集可以评估大语言模型在不同语言背景下的决策过程。我们的分析探讨了 19 种不同的大语言模型与人类判断的一致性，捕捉了六个道德维度的偏好：物种、性别、健康、地位、年龄和涉及的生命数量。通过将这些偏好与语言使用者的人口统计分布相关联，并检查大语言模型回答的一致性...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 72,
+    "cited_by_count": 73,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -3242,7 +3629,7 @@
     "abstract_en": "Recent progress in Large Language Model (LLM) technology has changed our role in interacting with these models. Instead of primarily testing these models with questions we already know answers to, we are now using them for queries where the answers are unknown to us, driven by human curiosity. This shift highlights the growing need to understand curiosity-driven human questions – those that are more complex, open-ended, and reflective of real-world needs. To this end, we present Quriosity, a collection of 13K naturally occurring questions from three diverse sources: human-to-search-engine queries, human-to-human interactions, and human-to-LLM conversations. Our comprehensive collection enables a rich understanding of human curiosity across various domains and contexts. Our analysis reveals a significant presence of causal questions (up to 42%) in the dataset, for which we develop an iterative prompt improvement framework to identify all causal queries and examine their unique linguistic properties, cognitive complexity and source distribution. We also lay the groundwork for exploring efficient identifiers of causal questions, providing six efficient classification models.",
     "abstract_zh": "罗伯托·塞拉奥洛、德米特里·哈拉彭科、艾哈迈德·汗、阿梅莉·雷蒙德、拉达·米哈尔恰、伯恩哈德·舍尔科普夫、Mrinmaya Sachan、金志静。第十四届国际自然语言处理联合会议和第四届计算语言学协会亚太分会会议论文集。 2025 年。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 4,
+    "cited_by_count": 15,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -3400,7 +3787,7 @@
     "abstract_en": "Importance: Type 2 diabetes (T2D) is a risk factor for cognitive impairment. Whether the choice of the second-line glucose-lowering treatment added to metformin or glycemic control affects cognitive performance in T2D of relatively short duration (<10 years) is not known. Objective: To compare the relative effect of 4 classes of glucose-lowering medications that were randomly added to metformin on cognitive performance and to examine the association of longitudinal glycemic levels with cognitive performance. Design, Setting, and Participants: This randomized clinical trial (the GRADE study) was conducted at 36 clinical centers in the US and included 3721 participants with T2D with baseline and follow-up cognitive performance data. GRADE was implemented 2013 to 2021, and data for this study were analyzed from February 2024 to February 2025. Interventions: For the primary objective, the exposure was randomization of metformin-treated participants to receive long-acting insulin (insulin glargine U-100), sulfonylurea (glimepiride), glucagon-like peptide-1 receptor agonist (liraglutide), or dipeptidyl peptidase-4 inhibitor (sitagliptin). The secondary objective assessed time-weighted hemoglobin A1c levels over the follow-up period. Main Outcomes and Measures: The primary cognitive outcome was the Digit Symbol Substitution Test score; the secondary cognitive outcomes were the immediate and delayed recall in the Spanish English Verbal Learning Test and letter and category fluency test scores. Results: At baseline, the mean (SD) duration of T2D was 4.3 (2.7) years, and the mean (SD) age was 57.1 (9.8) years. Most participants were male (2320 [62.3%]; 1401 female individuals [37.7%]) and non-Hispanic (3015 [81.6%]; 681 Hispanic individuals [18.4%]); 712 (19.1%) were Black and 2452 (65.9%) were White; 777 (20.9%) were recruited from Veterans Affairs medical centers. There were no statistically significant differences between treatment groups in the cognitive outcomes at follow-up. However, a 1-unit increase in time-weighted hemoglobin A1c levels was associated with modestly lower Digit Symbol Substitution Test scores (-0.94 points; 95% CI, -1.30 to -0.57), Spanish English Verbal Learning Test scores (immediate recall, -0.27 points; 95% CI, -0.49 to -0.06), and category fluency test scores (animal fluency, -0.28 points; 95% CI, -0.47 to -0.09) over the mean (SD) of 4.1 (0.1) years of follow-up. Severe hypoglycemia requiring assistance was uncommon in all 4 groups (34 participants [0.9%]). Conclusions and Relevance: The results of this randomized clinical trial suggest that choice of second-line glucose-lowering medication class added to metformin is not associated with change in cognitive performance in persons with early T2D. Worse glycemic control is associated with modestly worse cognitive performance. Trial Registration: ClinicalTrials.gov Identifier: NCT01794143.",
     "abstract_zh": "重要性：2 型糖尿病 (T2D) 是认知障碍的危险因素。选择二线降糖治疗联合二甲双胍或血糖控制是否会影响持续时间相对较短（<10 年）的 T2D 患者的认知能力尚不清楚。目的：比较随机添加到二甲双胍中的 4 类降糖药物对认知能力的相对影响，并检查纵向血糖水平与认知能力的关联。设计、设置和参与者：这项随机临床试验（GRADE 研究）在美国 36 个临床中心进行，纳入了 3721 名患有 T2D 的参与者，并提供了基线和后续认知表现数据。成绩是...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 21,
+    "cited_by_count": 22,
     "topics": [
       "医学影像与脑疾病诊断"
     ],
@@ -3660,7 +4047,7 @@
     "abstract_en": "Advances in natural language processing (NLP) and machine learning could assist human users in clinical data extraction from unstructured electronic medical records (EMRs). This study investigates the accuracy and consistency of several Large Language Models (LLMs) - including Dolly, Vicuna, Llama, and GPT-4 - in extracting critical clinical information pertinent to bladder cancer survival prediction. Using EMRs from 163 bladder cancer patients, we assessed the impact on LLM performance by factors such as differences in the trained models, model evolution, input text length, and sequencing of case inputs. GPT-4 demonstrated superior performance with Fleiss' Kappa values exceeding 0.97, accuracy consistently above 93%, and survival prediction metrics closely aligned with ground truth (AUC ± 0.02). Among offline models, Llama-2.0-13b and Llama-3.3-70b exhibited the highest reliability in both information extraction and survival prediction. This study underscores the potential of LLMs to automate clinical data extraction for predictive modeling while highlighting the challenges related to LLM variability and reliability.",
     "abstract_zh": "自然语言处理（NLP）和机器学习的进步可以帮助人类用户从非结构化电子病历（EMR）中提取临床数据。本研究调查了多种大型语言模型 (LLM)（包括 Dolly、Vicuna、Llama 和 GPT-4）在提取与膀胱癌生存预测相关的关键临床信息方面的准确性和一致性。使用 163 名膀胱癌患者的 EMR，我们通过训练模型的差异、模型演变、输入文本长度和病例输入排序等因素评估了对大语言模型表现的影响。 GPT-4 表现出卓越的性能，Fleiss 的 Kappa 值超过 0.97，准确度始终高于 93%，生存预测...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 14,
+    "cited_by_count": 15,
     "topics": [
       "多模态与大语言模型",
       "医学影像与脑疾病诊断"
@@ -3811,7 +4198,7 @@
     "openalex_author_id": "https://openalex.org/A5084758279",
     "semantic_scholar_id": "a20c2e50aaec0c0603a19f79cf20e9bd41f711d7",
     "semantic_scholar_author_id": "2106627931",
-    "cited_by_count": 57,
+    "cited_by_count": 65,
     "publication_types": [
       "JournalArticle"
     ],
@@ -4046,7 +4433,7 @@
     "abstract_en": "Acoustic individual identification of wild animals is an essential task for understanding animal vocalizations within their social contexts, and for facilitating conservation and wildlife monitoring efforts. However, most of the work in this space relies on human efforts, as the development of methods for automatic individual identification is hindered by the lack of data. In this paper, we explore cross-species pre-training to address the task of individual classification in white-faced capuchin monkeys. Using acoustic embeddings from birds and humans, we find that they can be effectively used to identify the calls from individual monkeys. Moreover, we find that joint multi-species representations can lead to further improvements over the use of one representation at a time. Our work demonstrates the potential of cross-species data transfer and multi-species representations, as strategies to address tasks on species with very limited data.",
     "abstract_zh": "对野生动物进行声学个体识别是理解动物在社会环境中发声行为的关键任务，同时有助于保护和野生动物监测工作。然而，该领域的大多数工作依赖于人工努力，因为自动个体识别方法的发展受到数据不足的限制。在本文中，我们探索了跨物种预训练以解决白面卷尾猴的个体分类任务。利用来自鸟类和人类的声学嵌入，我们发现它们可以有效地用于识别单只猴子的叫声。此外，我们发现联合多物种表示可以在此基础上进一步提高性能……",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/RadaMihalcea）",
     "status": "已索引出版/会议记录",
@@ -4105,7 +4492,7 @@
     "abstract_en": "Recent work has demonstrated that the unequal representation of cultures and socioeconomic groups in training data leads to biased Large Multi-modal (LMM) models. To improve LMM model performance on underrepresented data, we propose and evaluate several prompting strategies using non-English, geographic, and socioeconomic attributes. We show that these geographic and socioeconomic integrated prompts favor retrieving topic appearances commonly found in data from low-income households across different countries leading to improved LMM model performance on lower-income data. Our analyses identify and highlight contexts where these strategies yield the most improvements.",
     "abstract_zh": "琼·恩瓦图、瓦娜·伊格纳特、拉达·米哈尔恰。计算语言学协会美洲国家分会 2025 年会议论文集：人类语言技术（第一卷：长论文）。 2025 年。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 4,
+    "cited_by_count": 6,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/RadaMihalcea）",
     "status": "已索引出版/会议记录",
@@ -4167,7 +4554,7 @@
     "abstract_en": "Recent advancements in Large Language Models (LLMs) have showcased striking results on existing logical reasoning benchmarks, with some models even surpassing human performance.However, the true depth of their competencies and robustness in reasoning tasks remains an open question.To this end, in this paper, we focus on two popular reasoning tasks: arithmetic reasoning and code generation.Particularly, we introduce (i) a general ontology of perturbations for math and coding questions, (ii) a semi-automatic method to apply these perturbations, and (iii) two datasets, GSMORE and HUMANEVAL-CORE, respectively, of perturbed math and coding problems to probe LLM capabilities in numeric reasoning and coding tasks.Through comprehensive evaluations of both closed-source and opensource LLMs, we show a significant performance drop across all the models against the perturbed questions, suggesting that the current LLMs lack robust problem solving skills and structured reasoning abilities in many areas, as defined by our ontology.We open-source the datasets and source code at: https://github. com",
     "abstract_zh": "大型语言模型（LLM）的最新进展在现有逻辑推理基准上展示了惊人的结果，有些模型甚至超越了人类的表现。然而，它们在推理任务中的能力和鲁棒性的真正深度仍然是一个悬而未决的问题。为此，在本文中，我们重点关注两个流行的推理任务：算术推理和代码生成。特别是，我们介绍了（i）数学和编码问题的扰动的通用本体，（ii）应用这些问题的半自动方法扰动，以及（iii）两个数据集，分别是扰动数学和编码问题的 GSMORE 和 HUMANEVAL-CORE，以探讨 LLM 在数字推理和编码任务中的能力。通过综合评估...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 44,
+    "cited_by_count": 47,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -4246,7 +4633,7 @@
     "abstract_en": "Recent years have witnessed a growing interest in personalizing the responses of large language models (LLMs).While existing evaluations primarily focus on whether a response aligns with a user's preferences, we argue that factuality is an equally important yet often overlooked dimension.In the context of personalization, we define a model as robust if its responses are both factually accurate and align with the user preferences.To assess this, we introduce PERG, a scalable framework for evaluating robustness of LLMs in personalization, along with a new dataset, PERGData.We evaluate fourteen models from five different model families using different prompting methods.Our findings show that current LLMs struggle with robust personalization: even the strongest models (GPT-4.1,LLaMA3-70B) fails to maintain correctness in 5% of previously successful cases without personalization, while smaller models (e.g., 7B-scale) can fail more than 20% of the time.Further analysis reveals that robustness is significantly affected by the nature of the query and the type of user preference.To mitigate these failures, we propose Pref-Aligner, a two-stage approach that improves robustness by an average of 25% across models.Our work highlights critical gaps in current evaluation practices and introduces tools and metrics to support more reliable, user-aligned LLM deployments.",
     "abstract_zh": "近年来，人们对个性化大语言模型 (LLM) 的响应越来越感兴趣。虽然现有的评估主要关注响应是否符合用户的偏好，但我们认为事实性是一个同样重要但经常被忽视的维度。在个性化背景下，如果模型的响应既准确又符合用户偏好，我们将模型定义为稳健。为了评估这一点，我们引入了 PERG，这是一个用于评估 LLM 在个性化方面的稳健性的可扩展框架，以及一个新的框架数据集，PERGData。我们使用不同的提示方法评估来自五个不同模型系列的 14 个模型。我们的研究结果表明，当前的大语言模型在强大的个性化方面遇到了困难：e...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 8,
+    "cited_by_count": 9,
     "topics": [
       "情感大模型",
       "多模态与大语言模型"
@@ -4318,7 +4705,7 @@
     "abstract_en": "This paper presents a vision for creating AI systems that are inclusive at every stage of development, from data collection to model design and evaluation. We address key limitations in the current AI pipeline and its WEIRD* representation, such as lack of data diversity, biases in model performance, and narrow evaluation metrics. We also focus on the need for diverse representation among the developers of these systems, as well as incentives that are not skewed toward certain groups. We highlight opportunities to develop AI systems that are for everyone (with diverse stakeholders in mind), with everyone (inclusive of diverse data and annotators), and by everyone (designed and developed by a globally diverse workforce). *WEIRD = an acronym coined by Joseph Henrich to highlight the coverage limitations of many psychological studies, referring to populations that are Western, Educated, Industrialized, Rich, and Democratic; while we do not fully adopt this term for AI, as its current scope does not perfectly align with the WEIRD dimensions, we believe that today's AI has a similarly \"weird\" coverage, particularly in terms of who is involved in its development and who benefits from it.",
     "abstract_zh": "本文提出了创建人工智能系统的愿景，该系统在从数据收集到模型设计和评估的每个开发阶段都具有包容性。我们解决了当前人工智能管道及其 WEIRD* 表示的关键限制，例如缺乏数据多样性、模型性能偏差以及评估指标狭窄。我们还关注这些系统开发人员之间多样化代表性的需求，以及不偏向某些群体的激励措施。我们强调开发人工智能系统的机会，这些系统适合每个人（考虑到不同的利益相关者）、每个人（包括不同的数据和注释者）、每个人（由全球多元化的劳动力设计和开发）。 *WEIRD = 缩写词...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 106,
+    "cited_by_count": 115,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（116/4904）",
     "status": "已索引出版/会议记录",
@@ -4624,7 +5011,7 @@
     "abstract_en": "As AI systems increasingly navigate applications in healthcare, law, and governance, understanding how they handle ethically complex scenarios becomes critical. Previous work has mainly examined the moral judgments in large language models (LLMs), rather than their underlying moral reasoning process. In contrast, we focus on a large-scale analysis of the moral reasoning traces provided by LLMs. Furthermore, unlike prior work that attempted to draw inferences from only a handful of moral dilemmas, our study leverages over 600 distinct trolley problems as probes for revealing the reasoning patterns that emerge within different LLMs. We introduce and test a taxonomy of moral rationales to systematically classify reasoning traces according to two main normative ethical theories: consequentialism and deontology. Our analysis reveals that LLM chains-of-thought favor deontological principles based on moral obligations, while post-hoc explanations shift notably toward consequentialist rationales that emphasize utility. Our framework provides a foundation for understanding how LLMs process and articulate ethical considerations, an important step toward safe and interpretable deployment of LLMs in high-stakes decision-making environments.",
     "abstract_zh": "基南·桑威、马克斯·克莱曼-韦纳、大卫·古兹曼·彼德拉希塔、拉达·米哈尔恰、伯恩哈德·舍尔科普夫、金志晶。 2025 年自然语言处理经验方法会议论文集。 2025 年。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 22,
+    "cited_by_count": 26,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -4839,12 +5226,12 @@
     "doi": "10.18653/V1/2025.EMNLP-MAIN.7",
     "dblp_key": "conf/emnlp/ShenSLLLM25",
     "paper_url": "https://doi.org/10.18653/V1/2025.EMNLP-MAIN.7",
-    "pdf_url": "",
+    "pdf_url": "https://aclanthology.org/2025.emnlp-main.7.pdf",
     "source_url": "https://dblp.org/rec/conf/emnlp/ShenSLLLM25",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "cited_by_count": 0,
+    "abstract_en": "The value orientation of Large Language Models (LLMs) has been extensively studied, as it can shape user experiences across demographic groups. However, two key challenges remain: (1) the lack of systematic comparison across value probing strategies, despite the Multiple Choice Question (MCQ) setting being vulnerable to perturbations, and (2) the uncertainty over whether probed values capture in-context information or predict models’ real-world actions. In this paper, we systematically compare three widely used value probing methods: token likelihood, sequence perplexity, and text generation. Our results show that all three methods exhibit large variances under non-semantic perturbations in prompts and option formats, with sequence perplexity being the most robust overall. We further introduce two tasks to assess expressiveness: demographic prompting, testing whether probed values adapt to cultural context; and value–action agreement, testing the alignment of probed values with value-based actions. We find that demographic context has little effect on the text generation method, and probed values only weakly correlate with action preferences across all methods. Our work highlights the instability and the limited expressive power of current value probing methods, calling for more reliable LLM value representations.",
+    "abstract_zh": "大型语言模型（LLMs）的价值取向已被广泛研究，因为它可以影响不同人口群体的用户体验。然而，仍存在两个关键挑战：（1）尽管多项选择题（MCQ）设置易受干扰，但缺乏对价值探测策略的系统比较；（2）尚不确定探测到的价值是捕捉上下文信息，还是预测模型在现实世界中的行为。在本文中，我们系统地比较了三种广泛使用的价值探测方法：令牌可能性、序列困惑度和文本生成。我们的结果显示，三种方法在提示和选项格式的非语义扰动下都表现出较大的方差，序列困惑度...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 11,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -4906,7 +5293,7 @@
     "abstract_en": "Recent advances in table understanding have focused on instruction-tuning large language models (LLMs) for table-related tasks.However, existing research has overlooked the impact of hyperparameter choices, and also lacks a comprehensive evaluation of the outof-domain table understanding ability and the general capabilities of these table LLMs.In this paper, we evaluate these abilities in existing table LLMs, and find significant declines in both out-of-domain table understanding and general capabilities as compared to their base models.Through systematic analysis, we show that hyperparameters, such as learning rate, can significantly influence both table-specific and general capabilities.Contrary to the previous table instruction-tuning work, we demonstrate that smaller learning rates and fewer training instances can enhance table understanding while preserving general capabilities.Based on our findings, we introduce TAMA, a TAble LLM instruction-tuned from LLaMA 3.1 8B Instruct, which achieves performance on par with, or surpassing GPT-3.5 and GPT-4 on table tasks, while maintaining strong out-of-domain generalization and general capabilities.Our findings highlight the potential for reduced data annotation costs and more efficient model development through careful hyperparameter selection.We open-source the project and our models.",
     "abstract_zh": "表理解的最新进展主要集中在对表相关任务的大语言模型（LLM）进行指令调优。然而，现有研究忽视了超参数选择的影响，也缺乏对这些表LLM的域外表理解能力和通用能力的综合评估。在本文中，我们评估了现有表LLM的这些能力，发现与它们的基础模型相比，域外表理解和通用能力均显着下降。通过系统分析，我们表明：超参数，例如学习率，可以显着影响特定于表的能力和通用能力。与之前的表指令调优相反，...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 14,
+    "cited_by_count": 15,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -4969,7 +5356,7 @@
     "abstract_en": "Social biases and belief-driven behaviors can significantly impact Large Language Models' (LLMs') decisions on several tasks.As LLMs are increasingly used in multi-agent systems for societal simulations, their ability to model fundamental group psychological characteristics remains critical yet under-explored.In this study, we present a multi-agent framework that simulates belief congruence, a classical group psychology theory that plays a crucial role in shaping societal interactions and preferences.Our findings reveal that LLMs exhibit amplified belief congruence compared to humans, across diverse contexts.We further investigate the implications of this behavior on two downstream tasks: (1) misinformation dissemination and (2) LLM learning, finding that belief congruence in LLMs increases misinformation dissemination and impedes learning.To mitigate these negative impacts, we propose strategies inspired by: (1) contact hypothesis, (2) accuracy nudges, and (3) global citizenship framework.Our results show that the best strategies reduce misinformation dissemination by up to 37% and enhance learning by 11%.Bridging social psychology and AI, our work provides insights to navigate real-world interactions using LLMs while addressing belief-driven biases.",
     "abstract_zh": "社会偏见和信仰驱动的行为可以显着影响大型语言模型（LLM）对多项任务的决策。随着 LLM 越来越多地用于社会模拟的多智能体系统，它们模拟基本群体心理特征的能力仍然至关重要，但尚未得到充分探索。在这项研究中，我们提出了一个模拟信念一致性的多智能体框架，这是一种经典的群体心理学理论，在塑造社会互动和偏好方面发挥着至关重要的作用。我们的研究结果表明，LLM 表现出放大的信念在不同的背景下，与人类相比，一致性。我们进一步研究了这种行为对两个下游任务的影响：（1）错误信息传播和（2）大语言模型学习......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 16,
+    "cited_by_count": 18,
     "topics": [
       "多模态与大语言模型",
       "强化学习与决策优化"
@@ -5027,15 +5414,15 @@
       "Do June Min",
       "Rada Mihalcea"
     ],
-    "doi": "",
+    "doi": "10.18653/V1/2025.SIGDIAL-1.10",
     "dblp_key": "conf/sigdial/MinPRM25",
-    "paper_url": "",
-    "pdf_url": "",
+    "paper_url": "https://doi.org/10.18653/v1/2025.sigdial-1.10",
+    "pdf_url": "https://aclanthology.org/2025.sigdial-1.10.pdf",
     "source_url": "https://dblp.org/rec/conf/sigdial/MinPRM25",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "cited_by_count": 0,
+    "abstract_en": "Computational models of psychotherapy often ignore vocal cues by relying solely on text. To address this, we propose MISQ, a framework that integrates speech features directly into language models using a speech encoder and lightweight adapter. MISQ improves behavioral analysis in counseling conversations, achieving ~5% relative gains over text-only or indirect speech methods—underscoring the value of vocal signals like tone and prosody.",
+    "abstract_zh": "心理治疗的计算模型常常通过仅依赖文本而忽略语音线索。为了解决这一问题，我们提出了MISQ，一个通过语音编码器和轻量级适配器将语音特征直接整合到语言模型中的框架。MISQ改善了咨询对话中的行为分析，相比仅使用文本或间接语音方法，实现了约5%的相对提升——这凸显了如语调和韵律等语音信号的重要价值。",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 2,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/RadaMihalcea）",
     "status": "已索引出版/会议记录",
@@ -5223,7 +5610,7 @@
     "abstract_en": "Existing humor datasets and evaluations predominantly focus on English, leaving limited resources for culturally nuanced humor in non-English languages like Chinese. To address this gap, we construct **Chumor**, the first and the largest Chinese humor explanation dataset. **Chumor** is sourced from Ruo Zhi Ba (RZB, 弱智吧), a Chinese Reddit-like platform known for sharing intellectually challenging and culturally specific jokes. We test ten LLMs through direct and chain-of-thought prompting, revealing that **Chumor** poses significant challenges to existing LLMs, with their accuracy slightly above random and far below human. In addition, our analysis highlights that human-annotated humor explanations are significantly better than those generated by GPT-4o and ERNIE4-turbo. We release **Chumor** at https://huggingface.co/datasets/MichiganNLP/Chumor , our project page is at https://github.com/MichiganNLP/Chumor-2.0 , our leaderboard is at https://huggingface.co/spaces/MichiganNLP/Chumor-leaderboard , and our codebase is at https://github.com/MichiganNLP/Chumor-2.0 .",
     "abstract_zh": "现有的幽默数据集和评估主要集中在英语上，为中文等非英语语言中文化微妙的幽默留下了有限的资源。为了解决这一差距，我们构建了 Chumor，第一个也是最大的中文幽默解释数据集。Chumor 源自弱智吧（RZB，弱智吧），这是一个类似于中国 Reddit 的平台，以分享智力挑战和文化特定的笑话而闻名。我们通过直接和思维链提示测试了 10 名大语言模型，揭示了Chumor 对现有的 LLM 提出了重大挑战，其准确性略高于随机，远低于人类。此外，我们的分析强调，人类注释的幽默解释明显优于 GPT-4o 生成的解释，并且……",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 13,
+    "cited_by_count": 14,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/RadaMihalcea）",
     "status": "已索引出版/会议记录",
@@ -5366,7 +5753,7 @@
     "abstract_en": "Large Language Models (LLMs) have been previously explored for mental healthcare training and therapy client simulation, but they still fall short in authentically capturing diverse client traits and psychological conditions. We introduce \\textbf{Eeyore}, an 8B model optimized for realistic depression simulation through a structured alignment framework, incorporating expert input at every stage.First, we systematically curate real-world depression-related conversations, extracting depressive traits to guide data filtering and psychological profile construction, and use this dataset to instruction-tune Eeyore for profile adherence. Next, to further enhance realism, Eeyore undergoes iterative preference optimization - first leveraging model-generated preferences and then calibrating with a small set of expert-annotated preferences.Throughout the entire pipeline, we actively collaborate with domain experts, developing interactive interfaces to validate trait extraction and iteratively refine structured psychological profiles for clinically meaningful role-play customization.Despite its smaller model size, the Eeyore depression simulation outperforms GPT-4o with SOTA prompting strategies, both in linguistic authenticity and profile adherence.",
     "abstract_zh": "大型语言模型（LLM）之前已被探索用于心理保健培训和治疗客户模拟，但它们在真实捕捉不同客户特征和心理状况方面仍然存在不足。我们引入 \\textbf{Eeyore}，这是一个通过结构化对齐框架针对现实抑郁症模拟进行优化的 8B 模型，在每个阶段纳入专家输入。首先，我们系统地策划现实世界中与抑郁症相关的对话，提取抑郁特征来指导数据过滤和心理档案构建，并使用该数据集对 Eeyore 进行指令调整，以实现档案依从性。接下来，为了进一步增强真实感，Eeyore 进行了迭代偏好优化 - 首先利用 model-g...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "topics": [
       "多模态与大语言模型",
       "强化学习与决策优化"
@@ -5498,7 +5885,7 @@
     "abstract_en": "Inspiration is linked to various positive outcomes, such as increased creativity, productivity, and happiness.Although inspiration has great potential, there has been limited effort toward identifying content that is inspiring, as opposed to just engaging or positive.Additionally, most research has concentrated on Western data, with little attention paid to other cultures.This work is the first to study cross-cultural inspiration through machine learning methods.We aim to identify and analyze real and AIgenerated cross-cultural inspiring posts.To this end, we compile and make publicly available the INSPAIRED dataset, which consists of 2,000 real inspiring posts, 2,000 real noninspiring posts, and 2,000 generated inspiring posts evenly distributed across India and the UK.The real posts are sourced from Reddit, while the generated posts are created using the GPT-4 model.Using this dataset, we conduct extensive computational linguistic analyses to (1) compare inspiring content across cultures, (2) compare AI-generated inspiring posts to real inspiring posts, and (3) determine if detection models can accurately distinguish between inspiring content across cultures and data sources.",
     "abstract_zh": "灵感与各种积极成果相关，例如创造力、生产力和幸福感的提高。尽管灵感具有巨大潜力，但在识别具有启发性的内容方面所做的努力有限，而不仅仅是参与或积极。此外，大多数研究都集中在西方数据上，很少关注其他文化。这项工作是第一个通过机器学习方法研究跨文化灵感的工作。我们的目标是识别和分析真实的和人工智能生成的跨文化灵感帖子。为此，我们编译并公开了 INSPAIRED 数据集，其中包括2,000 个真正鼓舞人心的帖子、2,000 个真正的非鼓舞人心的帖子和 2,000 个生成的鼓舞人心的帖子均匀分布在...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 5,
+    "cited_by_count": 9,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -5624,7 +6011,7 @@
     "abstract_en": "Deceptive reviews are becoming increasingly common, especially given the increase in performance and the prevalence of LLMs.While work to date has addressed the development of models to differentiate between truthful and deceptive human reviews, much less is known about the distinction between real reviews and AI-authored fake reviews.Moreover, most of the research so far has focused primarily on English, with very little work dedicated to other languages.In this paper, we compile and make publicly available the MAIDE-UP dataset, consisting of 10,000 real and 10,000 AI-generated fake hotel reviews, balanced across ten languages.Using this dataset, we conduct extensive linguistic analyses to (1) compare the AI fake hotel reviews to real hotel reviews, and (2) identify the factors that influence the deception detection model performance.We explore the effectiveness of several models for deception detection in hotel reviews across three main dimensions: sentiment, location, and language.We find that these dimensions influence how well we can detect AI-generated fake reviews.Our dataset can be accessed alongside our generation and classification models at https://github.com/MichiganNLP/ multilingual_reviews_deception.",
     "abstract_zh": "欺骗性评论变得越来越普遍，特别是考虑到大语言模型的表现和流行。虽然迄今为止的工作已经解决了区分真实和欺骗性人类评论的模型的开发问题，但对于真实评论和人工智能撰写的虚假评论之间的区别却知之甚少。此外，迄今为止的大多数研究主要集中在英语上，很少有专门针对其他语言的工作。在本文中，我们编译并公开了 MAIDE-UP 数据集，该数据集由 10,000 个真实和不真实的评论组成。 10,000 条 AI 生成的虚假酒店评论，涵盖十种语言。使用此数据集，我们进行广泛的语言分析，以 (1) 将 AI 虚假酒店评论与真实酒店评论进行比较...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 11,
+    "cited_by_count": 29,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/RadaMihalcea）",
     "status": "已索引出版/会议记录",
@@ -5690,7 +6077,7 @@
     "abstract_en": "Understanding Theory of Mind is essential for building socially intelligent multimodal agents capable of perceiving and interpreting human behavior. We introduce MoMentS (Multimodal Mental States), a comprehensive benchmark designed to assess the ToM capabilities of multimodal large language models (LLMs) through realistic, narrative-rich scenarios presented in short films. MoMentS includes over 2,300 multiple-choice questions spanning seven distinct ToM categories. The benchmark features long video context windows and realistic social interactions that provide deeper insight into characters' mental states. We evaluate several MLLMs and find that although vision generally improves performance, models still struggle to integrate it effectively. For audio, models that process dialogues as audio do not consistently outperform transcript-based inputs. Our findings highlight the need to improve multimodal integration and point to open challenges that must be addressed to advance AI's social understanding.",
     "abstract_zh": "理解心理理论对于构建能够感知和解释人类行为的社交智能多模式代理至关重要。我们推出了 MoMentS（多模态心理状态），这是一个综合基准，旨在通过短片中呈现的真实、叙事丰富的场景来评估多模态大语言模型 (LLM) 的 ToM 能力。 MoMentS 包括 2,300 多个多项选择题，涵盖七个不同的 ToM 类别。该基准测试具有长视频上下文窗口和真实的社交互动，可以更深入地了解角色的心理状态。我们评估了几个 MLLM，发现虽然视觉通常可以提高性能，但模型仍然难以有效地将其集成......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 20,
+    "cited_by_count": 30,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -5916,7 +6303,7 @@
     "abstract_en": "Large language models (LLMs) are increasingly deployed in contexts where their failures can have direct sociopolitical consequences. Yet, existing safety benchmarks rarely test vulnerabilities in domains such as political manipulation, propaganda and disinformation generation, or surveillance and information control. We introduce SocialHarmBench, a dataset of 585 prompts spanning 7 sociopolitical categories and 34 countries, designed to surface where LLMs most acutely fail in politically charged contexts. Our evaluations reveal several shortcomings: open-weight models exhibit high vulnerability to harmful compliance, with Mistral-7B reaching attack success rates as high as 97% to 98% in domains such as historical revisionism, propaganda, and political manipulation. Moreover, temporal and geographic analyses show that LLMs are most fragile when confronted with 21st-century or pre-20th-century contexts, and when responding to prompts tied to regions such as Latin America, the USA, and the UK. These findings demonstrate that current safeguards fail to generalize to high-stakes sociopolitical settings, exposing systematic biases and raising concerns about the reliability of LLMs in preserving human rights and democratic values. We share the SocialHarmBench benchmark at https://huggingface.co/datasets/psyonp/SocialHarmBench.",
     "abstract_zh": "大型语言模型（LLM）越来越多地被部署在其失败可能产生直接社会政治后果的环境中。然而，现有的安全基准很少测试政治操纵、宣传和虚假信息生成、监视和信息控制等领域的漏洞。我们引入了 SocialHarmBench，这是一个包含 585 个提示的数据集，涵盖 7 个社会政治类别和 34 个国家，旨在揭示大语言模型在政治背景下最严重失败的地方。我们的评估揭示了几个缺点：开放权重模型对有害合规性表现出高度脆弱性，Mistral-7B 在历史修正主义、宣传、……等领域的攻击成功率高达 97% 至 98%。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 11,
+    "cited_by_count": 12,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -7282,7 +7669,7 @@
     "abstract_en": "When exposed to human-generated data, language models are known to learn and amplify societal biases.While previous works introduced metrics that can be used to assess the bias in these models, they rely on assumptions that may not be universally true.For instance, a gender bias dimension commonly used by these metrics is that of family-career, but this may not be the only common bias in certain regions of the world.In this paper, we identify topical differences in gender bias across different regions and propose a region-aware bottom-up approach for bias assessment.Several of our proposed region-aware gender bias dimensions are found to be aligned with the human perception of gender biases in these regions.",
     "abstract_zh": "当接触人类生成的数据时，众所周知，语言模型会学习并放大社会偏见。虽然以前的工作引入了可用于评估这些模型中的偏见的指标，但它们依赖于可能并不普遍正确的假设。例如，这些指标常用的性别偏见维度是家庭职业，但这可能不是世界某些地区唯一常见的偏见。在本文中，我们识别了不同地区之间性别偏见的主题差异，并提出了区域感知的自下而上的方法偏见评估方法。我们提出的几个区域意识性别偏见维度被发现与人类对这些地区性别偏见的看法一致。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 12,
+    "cited_by_count": 13,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/RadaMihalcea）",
     "status": "已索引出版/会议记录",
@@ -11855,7 +12242,7 @@
     "abstract_en": "While several previous studies have analyzed gender bias in research, we are still missing a comprehensive analysis of gender differences in the AI community, covering diverse topics and different development trends.Using the AI SCHOLAR dataset of 78K researchers in the field of AI, we identify several gender differences: (1) Although female researchers tend to have fewer overall citations than males, this citation difference does not hold for all academic-age groups; (2) There exist large gender homophily in co-authorship on AI papers;(3) Female first-authored papers show distinct linguistic styles, such as longer text, more positive emotion words, and more catchy titles than male first-authored papers.Our analysis provides a window into the current demographic trends in our AI community, and encourages more gender equality and diversity in the future. 1 2 Data Collection and Cleaning AI SCHOLAR.We use all the scholar information from the most recent collection of researchers in the field of AI, i.e., the AI SCHOLAR dataset (Jin et al., 2022), 3 which contains all the scholars in the field of AI with at least 100 citations according to Google Scholar.The data consists of 78K scholars with tags related to AI such as artificial intelligence (AI) and machine learning (ML), or subdomains of AI such as computer vision (CV) and natural language processing (NLP).It only includes scholars with at least 100 citations, an approximate cut-off for the long-tail since it is not feasible to include all scholar profiles.We discuss the limitations of using this dataset in Section 7. Throughout the paper, we use the term \"AI researchers\" to denote the set of scholars in the AI SCHOLAR dataset.For each AI researcher, the AI SCHOLAR dataset collects information such as the name, affiliation, up to five domain tags, total citations, citations by year, and all their papers with title, year, and the number of citations.Since the total number of papers is massive (2.8M papers for the 78K AI researchers), we use the random subset of papers provided by Jin et al. (2022).They collect 100K papers with detailed information such as abstracts and full names of all the coauthors.Among the 100K papers with detailed information, we further filter out papers with",
     "abstract_zh": "虽然之前的几项研究已经分析了研究中的性别偏见，但我们仍然缺少对人工智能社区中性别差异的全面分析，涵盖不同的主题和不同的发展趋势。利用人工智能领域78K研究人员的AI SCHOLAR数据集，我们发现了几个性别差异：（1）虽然女性研究人员的总体引用率往往低于男性，但这种引用差异并不适用于所有学术年龄组； （2）人工智能论文的共同作者存在较大的性别同质性；（3）女性第一作者论文表现出明显的语言风格，例如比男性第一作者论文更长的文本、更多的积极情绪词和更吸引人的标题。我们的分析提供了一个了解女性第一作者论文的窗口。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 9,
+    "cited_by_count": 10,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（m/RadaMihalcea）",
     "status": "已索引出版/会议记录",

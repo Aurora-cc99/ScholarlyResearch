@@ -9,6 +9,17 @@
   abstract = {Multimodal large language models (MLLMs) have advanced rapidly in recent years. However, existing approaches for vision tasks often rely on indirect representations, such as generating coordinates as text for detection, which limits performance and prevents dense prediction tasks like segmentation. To overcome these challenges, we introduce Patch-as-Decodable Token (PaDT), a unified paradigm that enables MLLMs to directly generate both textual and diverse visual outputs. Central to PaDT are Visual Reference Tokens (VRTs), derived from visual patch embeddings of query images and interleaved seamlessly with LLM's output textual tokens. A lightweight decoder then transforms LLM's outputs into detection, segmentation, and grounding predictions. Unlike prior methods, PaDT processes VRTs independently at each forward pass and dynamically expands the embedding table, thus improving localization and differentiation among similar objects. We further tailor a training strategy for PaDT by randomly selecting VRTs for supervised fine-tuning and introducing a robust per-token cross-entropy loss. Our empirical studies across four visual perception and understanding tasks suggest PaDT consistently achieving state-of-the-art performance, even compared with significantly larger MLLM models. The code is available at https://github.com/Gorilla-Lab-SCUT/PaDT.},
 }
 
+@misc{panorama_xiaofen_xing_bf0b84a227faf64b,
+  title = {Learning to Act from Unified Visual Experience},
+  author = {Bo Yue and Wenlve Zhou and Hengyan Liu and Ruixiang Wang and Yongyi Su and Guanren Qiao and Shuliang He and Wei Gao and Xiaofen Xing and Guiliang Liu and Kui Jia},
+  year = {2026},
+  doi = {10.48550/arxiv.2612.13253},
+  url = {https://arxiv.org/abs/2612.13253},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：从统一视觉体验中学习行动},
+  abstract = {While natural language provides a compact interface for task specification, it depends on aligned text annotations and leaves scene-specific geometry and interaction dynamics implicit. Visual inputs, by contrast, naturally capture these cues across execution histories, demonstrations, and future frames; yet existing methods often restrict visual context to a fixed semantic role (e.g., demonstration, execution history, or goal images) or require action-labeled trajectories, fragmenting how heterogeneous experience is accumulated for visuomotor control. Rather than engineering separate modules per visual role or source, we reframe task and state conditioning around a unified, purely image-based interface and hypothesize that supervising target action prediction over it induces interaction representations that transfer across information sources, conditioning roles, and embodiments. We serialize current views and task-relevant visual experience into a sequential visual experience stream and propose the Visual Experience Transformer (VET), which combines shared per-frame DINO encoding, causal temporal aggregation, and streaming key--value caching. Preliminary evaluations of our 0.5B VET-Policy across manipulation, perturbation, and memory-oriented benchmarks show promising multi-task competence and early-evidence memory retrieval. Pretraining on VITRA egocentric experience demonstrates representation transfer through both faster downstream adaptation and transfer across policy ar},
+}
+
 @misc{panorama_xiaofen_xing_8530c3ddb45a12ef,
   title = {Can Large Language Models Extend Their Agentic Capabilities to Goal Pursuit in Open-Ended Multi-Turn Interaction?},
   author = {Mingyu Chen and Jingkai Lin and Xiaofen Xing and Liankai Huang and Ruiqi Xiong and Xiangmin Xu},
@@ -58,6 +69,17 @@
   url = {https://doi.org/10.1016/J.NEUCOM.2026.133367},
   howpublished = {Neurocomputing},
   annotation = {中文辅助译名：基于随机图构造的分层注意力多任务图卷积网络用于sEEG SOZ识别},
+}
+
+@misc{panorama_xiaofen_xing_b6e6ef7a95395c3f,
+  title = {Surface Similarity Alone Is Insufficient for Simulation Fidelity: Stable Factor Alignment for Mental Health User Simulation},
+  author = {Jingkai Lin and Mingyu Chen and Xiaofen Xing and Liankai Huang and Lin Wang and Xiangmin Xu},
+  year = {2026},
+  doi = {10.48550/arxiv.2612.07594},
+  url = {https://arxiv.org/abs/2612.07594},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：仅凭表面相似性不足以保证模拟的真实性：心理健康用户模拟的稳定因子对齐},
+  abstract = {Mental-health user simulation requires plausible responses that reflect the dialogue history, yet counseling datasets typically provide only one observed continuation. Treating this continuation as the unique target can favor incidental wording over alternative expressions of compatible affective and behavioral states. We propose Stable Factor Alignment (SFA), which discovers recurring response factors through exploratory factor analysis and screens them for cross-validated predictability from profiles and dialogue histories. The retained factors define a weighted space for ranking candidate responses against the observation and constructing preferences for iterative direct preference optimization. Blind same-history comparisons indicate that surface-divergent, factor-close responses can remain relatively plausible. On a Chinese counseling corpus, SFA improves stable-factor alignment relative to the untuned backbone. In multi-turn interactions, SFA achieves the highest mean LLM-judged responsiveness and non-repetition among the evaluated systems. Text-similarity and specificity-continuity rankings favor other systems, while SFA's general-capability benchmark scores remain close to the backbone. These results support history-predictable response structure as an alignment target for one-to-many mental-health user simulation.},
 }
 
 @misc{panorama_xiaofen_xing_9e23e0c586bd9042,
@@ -167,13 +189,26 @@
   annotation = {中文辅助译名：用于野外人脸表情识别的双重不确定性感知融合框架},
 }
 
+@misc{panorama_xiaofen_xing_3ea717ac36e5b054,
+  title = {ChunkingVDR: Bridging Page-Level and Token-Level Visual Document Retrieval with Structured Page Chunks},
+  author = {Zeliang Li and Xiaofen Xing and Kailing Guo and JinChen Tang and Xiangmin Xu},
+  year = {2026},
+  doi = {10.48550/arxiv.2612.07150},
+  url = {https://arxiv.org/abs/2612.07150},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：ChunkingVDR：通过结构化页面块桥接页面级和令牌级视觉文档检索},
+  abstract = {Visual Document Retrieval (VDR) builds retrieval systems by encoding page image into embedding with vision-language models. Existing methods face a fundamental trade-off. Token-level multi-vector models enable fine-grained evidence matching through late interaction, but require substantial storage and incur high retrieval latency. Page-level single-vector models are more efficient, but compress the entire page into a single global representation, causing local evidence to be overlooked. To address this issue, we propose **ChunkingVDR**, a chunk-level multi-vector VDR framework. It first constructs an axial chunk pyramid by partitioning pages along horizontal and vertical reading axes. A lightweight residual alignment adapter then calibrates query and chunk representations through multi-node contrastive learning. Finally, a two-route multi-scale retrieval algorithm aggregates query-relevant evidence across scales. Without costly token-level late interaction, ChunkingVDR enables local-evidence-aware retrieval. Experiments on the ViDoRe v3 benchmark show that ChunkingVDR consistently improves mainstream single-vector backbones, with average gains of $2.10$ and $3.09$ points under the $8$B and $2$B settings, respectively. ChunkingVDR-8B achieves $96\%$ of the retrieval performance of the best token-level multi-vector model while using only $1.99\%$ of its storage and $12.05\%$ of its latency, achieving a better balance between performance and efficiency.},
+}
+
 @misc{panorama_xiaofen_xing_dd62999db4e0aa9c,
   title = {CLEX: Complementary Label Exchange Learning for Noisy Facial Expression Recognition},
   author = {Lin Wang and Fang Liu and Xiaofen Xing and Kailing Guo and Xiangmin Xu},
   year = {2026},
+  doi = {10.1109/cvpr54509.2026.00990},
   url = {https://openaccess.thecvf.com/content/CVPR2026/html/Wang_CLEX_Complementary_Label_Exchange_Learning_for_Noisy_Facial_Expression_Recognition_CVPR_2026_paper.html},
   howpublished = {CVPR},
   annotation = {中文辅助译名：CLEX：用于嘈杂面部表情识别的补充标签交换学习},
+  abstract = {Facial expression recognition (FER) in the wild is severely hampered by label noise and annotation ambiguity. Existing methods, including sample selection, label ensembling, and consistency regularization, primarily rely on ordinary label supervision and offer limited control over non-target predictions, leading to spurious activations and overfitting to noisy labels. To address this limitation, we propose a novel learning framework, named Complementary Label Exchange Learning (CLEX), to enhance robustness by exchanging knowledge from non-target predictions across augmented views. Specifically, CLEX comprises three synergistic components. First, Stochastic Non-Target Logit Exchange randomly swaps a subset of non-target logits between original and augmented views to couple error-prone predictions, creating robust consistency constraints. Second, Scale-Invariant Logit Normalization eliminates magnitude artifacts through Lp-norm normalization, ensuring that regularization operates over geometrically meaningful directions rather than being dominated by arbitrary scales. Third, Complementary Suppression Loss selectively penalizes spurious activations over a randomly retained subset of non-target classes, avoiding the uniform shrinkage that hampers discriminative learning. To further stabilize training, we incorporate attention consistency regularization that enforces spatial alignment between augmented views, while retaining auxiliary cross-entropy to preserve semantic localizatio},
 }
 
 @misc{panorama_xiaofen_xing_a19b276bd5c3d847,

@@ -141,6 +141,27 @@
   abstract = {Increasing EEG pretraining data scale or model capacity does not consistently improve downstream performance. We identify a persistent low-frequency bias in representations learned by diverse EEG foundation models, which remains across dataset scales, model capacities, and pretraining objectives. Our analysis links this bias to the interaction between EEG's $1/f^α$-like spectral structure and neural networks' tendency to preferentially learn low-frequency components. In masked autoencoders, the $\ell_2$ reconstruction objective further amplifies this imbalance: under comparable relative reconstruction errors, high-power low-frequency components contribute disproportionately to the loss. To address this issue, we introduce FAME, a frequency-balanced masked autoencoding framework that reconstructs time--frequency activity in predefined EEG bands from masked EEG inputs. FAME independently standardizes the reconstruction targets within each band and assigns equal weight to all band-specific losses, thereby balancing supervision across the EEG spectrum. Evaluated on 41 downstream tasks in OmniEEG-Bench, FAME learns more spectrally balanced representations and achieves state-of-the-art performance on 24 of them. These results underscore the importance of balanced spectral supervision for learning transferable EEG representations.},
 }
 
+@misc{quanying_liu_55f966e53663d91c,
+  title = {Harnessing Spectrum Video for Subject-Level Few-Shot and Cross-Montage EEG Generalization},
+  author = {Wei Wang and Fang He and Yifan Li and Wanying Qu and Yawei Li and Quanying Liu and Yanwei Fu},
+  year = {2026},
+  url = {https://proceedings.mlr.press/v306/wang26bt.html},
+  howpublished = {International Conference on Machine Learning},
+  annotation = {中文辅助译名：利用光谱视频进行个体级少样本及跨拼接脑电图泛化},
+  abstract = {Existing EEG models are limited by electrode heterogeneity and rigid "channel-first" architectures that treat sensors as independent features. We propose Brain Signal Rendering (BSR), which reinterprets EEG as a physical projection of neural activity and transforms raw signals into structured spatiotemporal tensors (termed Spectrum Videos), enabling the transfer of rich priors from video foundation models. By utilizing VideoMAE for self-supervised pre-training, BSR learns robust, layout-agnostic spatiotemporal representations that preserve neural topology. We further employ subject-level few-shot learning and introduce cross-montage fine-tuning to rigorously evaluate generalization across subjects and electrode configurations. Experiments show that VideoMAE model integrated with the BSR framework significantly outperforms state-of-the-art spectrum based methods, providing a scalable and data-efficient foundation for generalizable EEG modeling. Our code is available at https://github.com/yanweifu-sii/BSR-VideoMAE.},
+}
+
+@misc{quanying_liu_94a3e7dad27d9d9c,
+  title = {A continuous cost–efficiency trade-off spectrum governs brain-wide communication and cognitive reconfiguration},
+  author = {Kaining Peng and Zixiang Luo and Zhu Zhuo and Shengyuan Cai and Yinuo Zhang and Quanying Liu},
+  year = {2026},
+  doi = {10.1073/pnas.2612026123},
+  url = {https://doi.org/10.1073/pnas.2612026123},
+  howpublished = {Proceedings of the National Academy of Sciences},
+  annotation = {中文辅助译名：连续的成本–效率权衡谱支配全脑通信和认知重构},
+  abstract = {Flexible cognition requires the brain to balance efficient information transfer across distributed regions against communication cost, but how this balance is dynamically reconfigured as cognitive demand changes remains unclear. Here, we inferred whole-brain effective connectivity from fMRI within a framework that generates a family of data-consistent network solutions. This revealed a continuous cost-efficiency spectrum spanning distributed, high-efficiency regimes and localized, low-cost regimes. Resting-state effective connectivity lay near a knee of this spectrum and close to the best attainable cost-efficiency boundary, indicating an operating point with low cost and high efficiency while preserving additional communication properties that may be advantageous under complex functional demands. During cognitive tasks, brain networks shifted along the same spectrum toward higher-cost, higher-efficiency regimes, driven mainly by stronger between-network communication. In major depressive disorder, this task-evoked shift was attenuated, suggesting reduced access to efficient communication regimes under cognitive demand. Together, these findings identify a continuous cost-efficiency spectrum underlying large-scale brain communication and advance the study of brain cost-efficiency trade-offs from static descriptions of single networks to dynamic positioning and reconfiguration along a common spectrum.},
+}
+
 @misc{quanying_liu_de0479dccb630868,
   title = {A continuous cost–efficiency spectrum governs brain-wide communication and cognitive reconfiguration},
   author = {Kaining Peng and Zixiang Luo and Zhu Zhuo and Shengyuan Cai and Yinuo Zhang and Quanying Liu},
@@ -216,6 +237,17 @@
   howpublished = {AAAI},
   annotation = {中文辅助译名：无声放大器：上下文中的例子助长了大型语言模型中的偏见},
   abstract = {In-context learning (ICL) has proven to be adept at adapting large language models (LLMs) to downstream tasks without parameter updates, based on a few demonstration examples. Prior work has found that the ICL performance is susceptible to the selection of examples in prompt and made efforts to stabilize it. However, existing example selection studies ignore the ethical risks behind the examples selected, such as gender and race bias. In this work, we conduct extensive experiments and discover that (1) example selection with high accuracy does not mean low bias; (2) example selection for ICL may amplify the biases of LLMs; (3) example selection exacerbates some spurious correlations of LLMs. To mitigate the bias amplification caused by selected examples, we propose Remind with Bias-aware Embedding (ReBE), which disrupts spurious correlations through contrastive learning and learns bias-aware embedding for LLMs via prompt tuning. Finally, we demonstrate that ReBE effectively mitigates biases of LLMs without significantly compromising accuracy and is highly compatible with existing example selection methods.},
+}
+
+@misc{quanying_liu_b7e0949dbedc8b69,
+  title = {Behavior-Guided EEG Multimodal Learning for Enhanced Addiction Diagnosis},
+  author = {Song Wang and Ti-Fei Yuan and Yichen Yang and Xinyu Fu and Yinte Zhang and Quanying Liu and Yinuo Zhang and Kexin Lou and Yi Zhang},
+  year = {2026},
+  doi = {10.1109/ICME66108.2026.11791575},
+  url = {https://doi.org/10.1109/ICME66108.2026.11791575},
+  howpublished = {ICME},
+  annotation = {中文辅助译名：行为引导的 EEG 多模态学习以增强成瘾诊断},
+  abstract = {Substance Use Disorders (SUDs) are highly heterogeneous and impose a substantial burden on individuals and society. However, current diagnostic pipelines still rely heavily on subjective clinical self-reports and coarse EEG indices, offering limited insight into how neural dynamics relate to multidimensional behavioral phenotypes. We introduce a behavior-guided contrastive multimodal learning framework that explicitly aligns resting-state EEG signals with behavioral metrics to learn a shared, interpretable EEG–behavior embedding space. The EEG network is used as a plug-and-play backbone, and a crossmodal InfoNCE objective with regularization shapes behavior-aligned EEG embeddings that can be deployed using EEG alone at inference. On a multi-center dataset of N = 744 subjects (healthy controls, methamphetamine use disorder, heroin use disorder), our framework achieves 94.1% accuracy on a three-way cross-disease classification task, outperforming functional connectivity features and strong unimodal deep learning baselines. Furthermore, clustering on the multimodal embeddings reveals robust EEG–behavior subgroups and provides a modality-agnostic scaffold for integrating additional neural readouts via lightweight mapping networks.},
 }
 
 @misc{quanying_liu_fc10ffb2e0d80192,
@@ -313,7 +345,7 @@
   url = {https://doi.org/10.48550/ARXIV.2606.17742},
   howpublished = {CoRR},
   annotation = {中文辅助译名：BrainWorld：全脑 4D fMRI 动力学的结构先验生成模型},
-  abstract = {Whole-brain 4D fMRI generation is valuable for modeling functional brain dynamics, yet existing fMRI foundation models mainly target representation learning and downstream prediction rather than conditional predictive generation. We introduce BrainWorld, a structural-prior-conditioned generative model for whole-brain 4D fMRI dynamics. BrainWorld uses sMRI as subject-level anatomical context to guide future fMRI generation, integrating structural information into the denoising process rather than treating it as a parallel modality. Evaluated on 22 datasets spanning diverse cohorts and brain states, BrainWorld generates stable 4D fMRI trajectories up to 400 frames, improves downstream performance through generated-example augmentation, and learns transferable multimodal representations that outperform baselines. Together, these results establish BrainWorld as a condition-aware generative framework for long-horizon brain dynamics modeling and multimodal representation learning.},
+  abstract = {Whole-brain four-dimensional functional magnetic resonance imaging (4D fMRI) generation is valuable for modeling functional brain dynamics, yet existing fMRI foundation models mainly target representation learning and downstream prediction rather than conditional predictive generation. We introduce BrainWorld, a structural-prior-conditioned generative model for whole-brain 4D fMRI dynamics. BrainWorld uses structural magnetic resonance imaging (sMRI) as subject-level anatomical context and past functional connectivity as recent dynamic context to guide future fMRI generation, integrating both structural and functional conditions into the denoising process. Using 22 datasets for model development and evaluation, BrainWorld supports autoregressive generation of up to 400 frames, improves downstream performance through generated-example augmentation, and learns transferable multimodal representations that outperform baselines. Together, these results establish BrainWorld as a condition-aware generative framework for long-horizon brain dynamics modeling and multimodal representation learning.},
 }
 
 @misc{xinke_shen_bc6af74b2cb2,
@@ -324,6 +356,17 @@
   url = {https://doi.org/10.1016/j.neucom.2026.134353},
   howpublished = {Neurocomputing},
   annotation = {中文辅助译名：CBP：学习跨认知任务大脑动力学建模的共享认知基础空间和连接模式},
+}
+
+@misc{xinke_shen_180fe6c76eb1b31a,
+  title = {ChineseEEG-2:An EEG Dataset for Multimodal Semantic Alignment and Neural Decoding during Reading and Listening},
+  author = {Sitong Chen and Beiqianyi Li and Cuilin He and Dongyang Li and MeiLing Wu and Xinke Shen and Song Wang and Xuetao Wei and Xindi Wang and Haiyan Wu and Quanying Liu},
+  year = {2026},
+  doi = {10.82901/nemar.nm001331},
+  url = {https://doi.org/10.82901/nemar.nm001331},
+  howpublished = {UC San Diego},
+  annotation = {中文辅助译名：ChineseEEG-2：一个用于阅读和聆听时多模态语义对齐和神经解码的脑电数据集},
+  abstract = {ChineseEEG-2 is a BIDS conversion of raw 128-channel scalp EEG recordings from 12 participants who either listened to (8 participants) or read aloud (4 participants) two Chinese literary works, The Little Prince and Garnett Dream. The dataset supports research on multimodal semantic alignment and neural decoding during reading and listening. It contains 427 continuous BrainVision runs recorded with an EGI HydroCel Geodesic Sensor Net, with per-session 3D electrode positions.},
 }
 
 @misc{quanying_liu_72dd14a13526a272,
@@ -346,6 +389,17 @@
   howpublished = {AAAI},
   annotation = {中文辅助译名：DCHO：用于预测高阶大脑连接以增强多样化下游应用的分解组合框架},
   abstract = {Higher-order brain connectivity (HOBC), which captures interactions among three or more brain regions, provides richer organizational information than traditional pairwise functional connectivity (FC). Recent studies have begun to infer latent HOBC from noninvasive imaging data, but they mainly focus on static analyses, limiting their applicability in dynamic prediction tasks. To address this gap, we propose DCHO, a unified approach for modeling and forecasting the temporal evolution of HOBC based on a Decomposition-Composition framework, which is applicable to both non-predictive tasks (state classification) and predictive tasks (brain dynamics forecasting). DCHO adopts a decomposition-composition strategy that reformulates the prediction task into two manageable subproblems: HOBC inference and latent trajectory prediction. In the inference stage, we propose a dual-view encoder to extract multiscale topological features and a latent combinatorial learner to capture high-level HOBC information. In the forecasting stage, we introduce a latent-space prediction loss to enhance the modeling of temporal trajectories. Extensive experiments on multiple neuroimaging datasets demonstrate that DCHO achieves superior performance in both non-predictive tasks (state classification) and predictive tasks (brain dynamics forecasting), significantly outperforming existing methods.},
+}
+
+@misc{quanying_liu_a59146653cde1f8a,
+  title = {EEG-World: Context-Conditioned Dynamics of the Watching Brain},
+  author = {Junxiang Zhang and Jiayu Zuo and Wenhao Ye and Junfeng Xia and Xiang Chen and Mo Wang and Quanying Liu},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.32825},
+  url = {https://arxiv.org/abs/2611.32825},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：EEG-世界：观看脑的情境条件动态},
+  abstract = {Brain encoding models predict neural responses from audiovisual input, but typically overlook how ongoing brain activity shapes an individual's response. We introduce EEG-World, a recurrent world model that forecasts 10 seconds of EEG band-power dynamics from 6 seconds of preceding EEG and the subsequent audiovisual stimulus. Pretrained on continuous EEG, EEG-World learns shared neural dynamics and adapts to unseen individuals through lightweight subject-specific readouts. Using 2,584 hours of EEG from 78 participants, we show that nonlinear recurrent forecasting surpasses strong history-aware linear baselines at scale. EEG-World achieves a forecasting correlation of 0.261 versus 0.233 for the strongest history-and-video linear model, with a 3.3-second forecasting-horizon advantage. Its learned dynamics transfer to unseen participants, outperforming the linear baseline in 23 of 24 individuals after calibration. While ongoing EEG history accounts for most predictive performance, controlled stimulus analyses reveal an additional video-dependent component. This component also enables evaluation of visual representations, with V-JEPA 2 improving clip-locked prediction by 35% over combined CLIP and DINOv2 features. Our results demonstrate the value of transferable neural dynamics for individual EEG forecasting and highlight the importance of separating state-driven from stimulus-driven predictability.},
 }
 
 @misc{dan_zhang_thu_620df8f35eec4d3c,
@@ -962,7 +1016,7 @@
   url = {https://doi.org/10.48550/ARXIV.2512.21881},
   howpublished = {arXiv preprint},
   annotation = {中文辅助译名：SLIM-Brain：用于 fMRI 数据分析的数据和训练高效的基础模型},
-  abstract = {Foundation models are emerging as a powerful paradigm for fMRI analysis, but current approaches face a dual bottleneck of data- and training-efficiency. Atlas-based methods aggregate voxel signals into fixed regions of interest, reducing data dimensionality but discarding fine-grained spatial details, and requiring extremely large cohorts to train effectively as general-purpose foundation models. Atlas-free methods, on the other hand, operate directly on voxel-level information - preserving spatial fidelity but are prohibitively memory- and compute-intensive, making large-scale pre-training infeasible. We introduce SLIM-Brain (Sample-efficient, Low-memory fMRI Foundation Model for Human Brain), a new atlas-free foundation model that simultaneously improves both data- and training-efficiency. SLIM-Brain adopts a two-stage adaptive design: (i) a lightweight temporal extractor captures global context across full sequences and ranks data windows by saliency, and (ii) a 4D hierarchical encoder (Hiera-JEPA) learns fine-grained voxel-level representations only from the top-$k$ selected windows, while deleting about 70% masked patches. Extensive experiments across seven public benchmarks show that SLIM-Brain establishes new state-of-the-art performance on diverse tasks, while requiring only 4 thousand pre-training sessions and approximately 30% of GPU memory comparing to traditional voxel-level methods.},
+  abstract = {Foundation models are emerging as a powerful paradigm for fMRI analysis; however, current approaches are hindered by a dual bottleneck in data and computational efficiency. Atlas-based methods aggregate voxel signals into fixed regions of interest (ROIs), which reduces dimensionality but discards fine-grained spatial details and necessitates massive cohorts for effective pre-training. Conversely, atlas-free methods operate directly on voxel-level data to preserve spatial fidelity, but their memory and compute requirements often make end-to-end voxel-level processing of full-length fMRI sequences impractical. In this work, we introduce SLIM-Brain, an atlas-free foundation model that uses a lightweight global encoder to score temporal windows from long fMRI recordings while applying voxel-level computation only to the selected windows. SLIM-Brain adopts a two-stage adaptive design: (i) a lightweight temporal extractor ranks windows by how well they represent the remainder of the recording, and (ii) a 4D hierarchical encoder (Hiera-JEPA) learns fine-grained voxel-level representations only from the top-$k$ representative windows while pruning approximately 70% of non-brain or masked units. The downstream predictor uses the voxel-level descriptor; the global encoder is used only for routing. Extensive experiments across external public benchmarks show that SLIM-Brain achieves strong performance on diverse tasks while requiring only about 4 thousand pre-training sessions and appro},
 }
 
 @misc{quanying_liu_b974b16b1f621f7f,

@@ -107,7 +107,7 @@
     "abstract_en": "Multimodal Emotion Recognition (MER) systems often suffer from missing modalities in real-world scenarios. Existing methods usually generate, align, or distill missing modalities as a whole, overlooking the heterogeneous nature of the information carried by each modality. Such holistic treatment mixes inferable shared semantics with uncertain modality-specific details, yielding unstable representations and degrading robustness. To address this issue, we propose the Primitive Memory Distillation (PriMD) framework. Unlike existing methods, PriMD takes an intra-modal perspective and focuses on how different types of information within a modality differ in recoverability within each modality. PriMD first disentangles cross-modal shared semantics from modality-specific representations, and then discretizes the latter into learnable semantic primitives to construct modality-specific memory banks. When modalities are missing, PriMD is a teacher–student framework that the student model uses the shared semantics of available modalities as queries to dynamically retrieve primitives. It compensates for missing modality-specific information within a constrained memory space and aligns with the teacher model. Extensive experiments on IEMOCAP, CMU-MOSI, and CMU-MOSEI demonstrate that PriMD achieves state-of-the-art performance and consistently stronger robustness across a wide range of missing-modality settings, while mitigating the instability caused by holistic feature inference. Our code and project website are available at https://github.com/JiaqiZhang-Sengoku/PriMD and https://jiaqizhang-sengoku.github.io/PriMD/, respectively.",
     "abstract_zh": "多模态情感识别（MER）系统在现实场景中经常会遇到模态缺失的问题。现有的方法通常将缺失的模态作为一个整体生成、对齐或提取，而忽略了每种模态所携带信息的异构性。这种整体处理将可推断的共享语义与不确定的模态特定细节混合在一起，产生不稳定的表示并降低鲁棒性。为了解决这个问题，我们提出了原始记忆蒸馏（PriMD）框架。与现有方法不同， PriMD 采用模态内的视角，重点关注模态内不同类型的信息在可恢复性方面的差异。PriMD 首先将跨模态共享语义与模态特定的关系分开...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 7,
+    "cited_by_count": 8,
     "topics": [
       "情感理解",
       "多模态与大语言模型"
@@ -329,7 +329,7 @@
     "abstract_en": "Optical circuit switch (OCS) can reconfigure physical connectivity to match the predictable communication schedules of large language model (LLM) training. Although each OCS light path is physically simplex, existing demand-aware OCS schedulers allocate capacity in duplex-port pairs, forcing equal bandwidth in both directions and stranding capacity under asymmetric node-pair traffic. This paper present LACE, the first offline OCS schedule compiler that independently allocates transmit (TX) and receive (RX) lanes for LLM training. Without changing the selected collective algorithms, operation order, or rank placement, LACE reconstructs directed node-level demand, jointly determines which consecutive operations share a configuration and how many simplex circuits serve each direction, and realizes these allocations as physical lane bindings and optical paths under per-node lane-inventory and multi-OCS fabric constraints. Software acknowledgments carry feedback over independently provisioned return paths, while coordinated link configuration and recovery verify each configuration before communication resumes. On a separate three-server testbed using fixed topologies and matched per-port rate limits, LACE's asymmetric connectivity achieves $1.80\\times$ speedup for communication replay and $1.27\\times$ for GPT-2 training over a symmetric-topology baseline. At larger scale, simulations of LLaMA-3.1 70B and 405B schedules with sixteen 400-Gb/s ports per server show that LACE achieves $1.21$--$2.04\\times$ communication speedup over the latest duplex OCS scheduler.",
     "abstract_zh": "光电路交换机 (OCS) 可以重新配置物理连接，以匹配大语言模型 (LLM) 训练的可预测通信时间表。尽管每个 OCS 光路在物理上都是单工的，但现有的需求感知 OCS 调度程序以双工端口对的形式分配容量，强制两个方向上的带宽相等，并在不对称节点对流量下搁置容量。本文介绍了 LACE，这是第一个离线 OCS 调度编译器，它为 LLM 训练独立分配发送 (TX) 和接收 (RX) 通道。在不改变选定的集体算法、操作顺序或排名位置的情况下，LACE 重构定向节点级需求，共同确定哪些连续操作共享配置以及如何...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 1,
+    "cited_by_count": 2,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -845,7 +845,7 @@
       "Xinbo Gao"
     ],
     "doi": "10.1109/tip.2026.3744695",
-    "dblp_key": "",
+    "dblp_key": "journals/tip/KeHJHLZDG26",
     "paper_url": "https://doi.org/10.1109/tip.2026.3744695",
     "pdf_url": "https://doi.org/10.1109/tip.2026.3744695",
     "source_url": "https://openalex.org/W7225143976",
@@ -979,11 +979,11 @@
     "doi": "10.1609/AAAI.V40I16.38350",
     "dblp_key": "conf/aaai/ZhengYZX26",
     "paper_url": "https://doi.org/10.1609/AAAI.V40I16.38350",
-    "pdf_url": "",
+    "pdf_url": "https://doi.org/10.48448/k1f6-ey53",
     "source_url": "https://dblp.org/rec/conf/aaai/ZhengYZX26",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Recent advances in multi-instance learning (MIL) have demonstrated impressive performance in whole slide image (WSI) analysis. However, current methods search for cues and draw conclusions from all instances or regions, resulting in excessive redundant computation and suboptimal representation quality due to irrelevant and uninformative feature interference. To address these issues, we propose CICS, an efficient and general framework that performs compact information compression and selection for high-efficiency WSI analysis. In particular, CICS features two key components: (1) context-aware compression (CAC), which partitions the instance space into sub-regions and applies learnable compression to discard irrelevant components, reduce computational complexity while facilitating information selection, and (2) global-proximity selective attention (GPSA), which cherry-picks the most informative representation with a proximity-assisted global dynamic selection strategy. Building upon these innovations, CICS forms a plug-and-play module that reduces computational complexity through compact instance representations while improving feature quality by preserving the most informative cues. Extensive experiments on six WSI classification and survival prediction datasets show that CICS consistently improves the performance of multiple representative MIL methods. It achieves 2.5%, 7.7%, and 3.9% accuracy gain over the state-of-the-art Transformer-based TransMIL, Mamba-based MambaMIL, and graph-based WIKG methods on the ESCA dataset.",
+    "abstract_zh": "最近在多实例学习（MIL）方面的进展在全切片图像（WSI）分析中显示出了显著的性能。然而，目前的方法会从所有实例或区域中搜索线索并得出结论，导致过多的冗余计算，并且由于无关和无信息特征的干扰，表示质量不佳。为了解决这些问题，我们提出了CICS，这是一个高效且通用的框架，用于高效WSI分析中的紧凑信息压缩与选择。具体来说，CICS具有两个关键组件：（1）上下文感知压缩（CAC），它将实例空间划分为子区域，并应用可学习压缩来丢弃无关成分，减少计算…",
+    "abstract_source": "openalex_verified",
     "cited_by_count": 0,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（65/10574）",
@@ -1407,7 +1407,7 @@
     "abstract_en": "Humans infer emotions by integrating observed multimodal cues with expectations about how affective states may unfold. Existing multimodal large language models (MLLMs), however, often treat emotion recognition as static fusion over complete audiovisual-text inputs, leaving affective dynamics implicit. We propose AffectVerse, a Qwen2.5-Omni-based model equipped with an Emotion World Module (EWM), an action-free representation-level module for short-horizon latent affective prediction. \\rev{EWM contains three modules: 1) Cross-Modal Temporal Imagination predicts future video/audio representations from past tokens with multi-step rollout. 2) MAMA(Modality-Aware Multi-step Attention) Belief Aggregation compresses imagined tokens into modality-aware belief tokens. 3) Belief Injection inserts these belief tokens into the LLM for affective reasoning.} AffectVerse uses future prediction as a past-conditioned self-supervised signal: it does not replace modeling observed history or require unseen signals at inference, but forces the current belief state to encode transition cues that are predictive of subsequent affective change. Across nine benchmarks, AffectVerse improves at least 2.57\\% over other models, while controlled ablations show additive gains from temporal imagination, cross-modal rollout, and belief aggregation. These results suggest predictive belief-state modeling is a practical alternative for affective computing.",
     "abstract_zh": "人类通过将观察到的多模态线索与对情感状态如何展开的预期整合来推断情绪。然而，现有的多模态大型语言模型（MLLMs）往往将情绪识别视为对完整视听文本输入的静态融合，将情感动力学隐含。我们提出了 AffectVerse，这是一个基于 Qwen2.5 全能的模型，配备了情感世界模块（EWM），这是一个用于短期潜在情感预测的无动作表征级模块。\\rev{EWM 包含三个模块：1）跨模态时间想象通过多步展开预测过去的词元预测未来的视频/音频表现。2）MAMA（模态感知多步注意力）信念聚合将想象的词元压缩为模态-...",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 0,
+    "cited_by_count": 9,
     "topics": [
       "情感智能",
       "多模态与大语言模型",
@@ -1566,7 +1566,7 @@
     "abstract_en": "Vision Transformers (ViTs) have emerged as state-of-the-art models for various vision tasks recently. However, their heavy computation costs remain daunting for resource-limited devices. To address this, researchers have dedicated themselves to compressing redundant information in ViTs for acceleration. However, existing approaches generally sparsely drop redundant image tokens by token pruning or brutally remove channels by channel pruning, leading to a sub-optimal balance between model performance and inference speed. Moreover, they struggle when transferring compressed models to downstream vision tasks that require the spatial structure of images, such as semantic segmentation. To tackle these issues, we propose CAIT, a joint compression method for ViTs that achieves a harmonious blend of high accuracy, fast inference speed, and favorable transferability to downstream tasks. Specifically, we introduce an asymmetric token merging (ATME) strategy to effectively integrate neighboring tokens. It can successfully compress redundant token information while preserving the spatial structure of images. On top of it, we further design a consistent dynamic channel pruning (CDCP) strategy to dynamically prune unimportant channels in ViTs. Thanks to CDCP, insignificant channels in multi-head self-attention modules of ViTs can be pruned uniformly, significantly enhancing the model compression. Extensive experiments on multiple benchmark datasets show that our proposed method can achieve state-of-the-art performance across various ViTs.",
     "abstract_zh": "视觉Transformer（ViT）最近已成为各种视觉任务的最先进模型。然而，对于资源有限的设备来说，其繁重的计算成本仍然令人望而生畏。为了解决这个问题，研究人员致力于压缩 ViT 中的冗余信息以实现加速。然而，现有的方法通常通过令牌剪枝稀疏地丢弃冗余图像令牌，或者通过通道剪枝残酷地删除通道，导致模型性能和推理速度之间的次优平衡。此外，当将压缩模型转移到需要图像空间结构的下游视觉任务（例如语义分割）时，他们会遇到困难。为了解决这些问题，我们提出了 CAIT，一种联合压缩......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 20,
+    "cited_by_count": 22,
     "topics": [
       "医学影像与脑疾病诊断"
     ],
@@ -1700,7 +1700,7 @@
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 0,
+    "cited_by_count": 3,
     "topics": [
       "医学影像与脑疾病诊断"
     ],
@@ -1741,6 +1741,67 @@
     ],
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
+    "category_id": "general_vision_ai",
+    "primary_category": "视觉感知、语音信号与通用人工智能"
+  },
+  {
+    "title": "DAF: Dynamic Anchor Frame Network for Temporal Video Localization",
+    "title_en": "DAF: Dynamic Anchor Frame Network for Temporal Video Localization",
+    "title_zh": "DAF：用于时序视频定位的动态锚框网络",
+    "year": 2026,
+    "venue": "ACM Transactions on Multimedia Computing Communications and Applications",
+    "authors": [
+      "Tingting Han",
+      "Hanqing Yan",
+      "Min Tan",
+      "Yu Zhou",
+      "Sicheng Zhao"
+    ],
+    "doi": "10.1145/3874856",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1145/3874856",
+    "pdf_url": "",
+    "source_url": "https://openalex.org/W7254776630",
+    "abstract_en": "With the rapid growth of video content across various platforms, Temporal Sentence Localization (TSL)—which aims to identify the most relevant temporal segments within untrimmed videos based on textual descriptions—has become an increasingly urgent and essential task. However, most existing methods rely on uniform frame sampling, which often misses crucial semantic cues and leads to inefficiencies in computation and representation. To overcome these limitations, we propose the Dynamic Anchor Frame (DAF) network, which introduces a text-guided anchor frame sampling strategy. Instead of fixed-interval sampling, our method dynamically selects semantically relevant frames as anchors within video segments, effectively reducing redundancy while preserving essential visual cues. To further capture temporal dynamics, we design a Dynamic Anchor Frame Enhancement module that incorporates an Improved Trilinear Attention mechanism. This mechanism effectively fuses textual features, static anchor frame information, and dynamic motion cues, enriching the anchor frame representations with motion-aware semantics aligned with the query. Additionally, we propose a novel density-concentrative loss function, inspired by kernel density estimation, to improve boundary prediction precision. This loss encourages spatially compact and discriminative predictions through smooth boundary confidence distributions. Extensive experiments on multiple benchmark datasets demonstrate that our method significantly outperforms existing approaches in accuracy while reducing the number of downstream frames. Furthermore, the proposed anchor frame selection strategy generalizes well across different TSL models, highlighting its versatility and effectiveness.",
+    "abstract_zh": "随着各类平台上视频内容的快速增长，时序句子定位（Temporal Sentence Localization, TSL）——旨在根据文本描述识别未剪辑视频中最相关的时间片段——已成为一个日益紧迫且必不可少的任务。然而，大多数现有方法依赖于均匀帧采样，这往往会错过关键的语义线索，并导致计算和表示上的低效率。为克服这些局限性，我们提出了动态锚帧（Dynamic Anchor Frame, DAF）网络，该网络引入了文本引导的锚帧采样策略。与固定间隔采样不同，我们的方法动态地在视频片段中选择语义相关的帧作为锚点，有效地减少了冗余，同时 p...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5051149140，2026-12-29更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "sicheng_zhao_981b691160a040a3",
+    "global_record_id": "981b691160a040a3",
+    "scholar_id": "sicheng_zhao",
+    "scholar_name": "赵思成",
+    "scholar_ids": [
+      "sicheng_zhao"
+    ],
+    "scholar_names": [
+      "赵思成"
+    ],
+    "source_record_ids": [
+      "sicheng_zhao_981b691160a040a3"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "sicheng_zhao": {
+        "category_id": "general_vision_ai",
+        "label": "视觉感知、语音信号与通用人工智能",
+        "scholar_name": "赵思成",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "赵思成：视觉感知、语音信号与通用人工智能"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_vision_ai",
     "primary_category": "视觉感知、语音信号与通用人工智能"
   },
@@ -1835,7 +1896,7 @@
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（65/10574）",
     "status": "已索引出版/会议记录",
@@ -1946,6 +2007,111 @@
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_vision_ai",
     "primary_category": "视觉感知、语音信号与通用人工智能"
+  },
+  {
+    "title": "EmotionReasoner: Emotion-Explanation-Oriented Reinforcement Learning for Explainable Multimodal Emotion Recognition",
+    "title_en": "EmotionReasoner: Emotion-Explanation-Oriented Reinforcement Learning for Explainable Multimodal Emotion Recognition",
+    "title_zh": "EmotionReasoner：面向情感解释的强化学习，用于可解释的多模态情感识别",
+    "year": 2026,
+    "venue": "IEEE Transactions on Affective Computing",
+    "authors": [
+      "Dongrui Wu"
+    ],
+    "doi": "10.1109/TAFFC.2026.3700274",
+    "paper_url": "",
+    "source_url": "",
+    "topics": [
+      "脑电解码与脑机接口",
+      "脑电情感计算",
+      "脑电情感计算与脑机接口",
+      "情感理解与情感智能",
+      "情感大模型与多模态基础模型",
+      "情感计算与情绪理解",
+      "多模态与大语言模型",
+      "强化学习与决策优化",
+      "情感理解",
+      "情感智能"
+    ],
+    "verification": "主题筛选候选；已核验：官方机构/个人主页与论文页；批量作者作品扩展记录",
+    "status": "候选条目/需按作者主页继续核验",
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "openalex_id": "",
+    "openalex_author_id": "",
+    "semantic_scholar_id": "",
+    "semantic_scholar_author_id": "",
+    "cited_by_count": 0,
+    "publication_types": "",
+    "candidate_source": true,
+    "source_kind": "中国985/211高校情感计算与脑电方向全景名单（2026-11-15）",
+    "translation_source": "Google Translate 批量中文辅助译名；非作者官方中文题名",
+    "record_id": "dongrui_wu_ae70ed0059ee",
+    "category_id": "eeg_affect",
+    "primary_category": "情感脑电与多模态生理信号",
+    "secondary_tags": [
+      "脑电解码与脑机接口",
+      "脑电情感计算",
+      "脑电情感计算与脑机接口",
+      "情感理解与情感智能",
+      "情感大模型与多模态基础模型"
+    ],
+    "classification_basis": "按候选论文题名、项目资源和主题筛选归类；未逐篇全文审阅。",
+    "classification_confidence": "candidate",
+    "classification_note": "主题候选层；身份和完整书目需后续核验。",
+    "scholar_id": "dongrui_wu",
+    "scholar_name": "伍冬睿",
+    "work_title_group": "044be4f6f5d7",
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源，未逐篇全文穷尽检索",
+    "scholar_ids": [
+      "dongrui_wu",
+      "sicheng_zhao"
+    ],
+    "scholar_names": [
+      "伍冬睿",
+      "赵思成"
+    ],
+    "source_record_ids": [
+      "dongrui_wu_ae70ed0059ee"
+    ],
+    "scholar_categories": {
+      "dongrui_wu": {
+        "category_id": "eeg_affect",
+        "label": "情感脑电与多模态生理信号",
+        "scholar_name": "伍冬睿",
+        "secondary_tags": [
+          "脑电解码与脑机接口",
+          "脑电情感计算",
+          "脑电情感计算与脑机接口",
+          "情感理解与情感智能",
+          "情感大模型与多模态基础模型"
+        ],
+        "confidence": "candidate",
+        "note": "主题候选层；身份和完整书目需后续核验。"
+      },
+      "sicheng_zhao": {
+        "category_id": "multimodal_emotion",
+        "label": "多模态情感理解、面部表情与语音情绪",
+        "scholar_name": "赵思成",
+        "secondary_tags": [
+          "脑电解码与脑机接口",
+          "脑电情感计算",
+          "脑电情感计算与脑机接口",
+          "情感理解与情感智能",
+          "情感大模型与多模态基础模型",
+          "情感计算与情绪理解"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "global_record_id": "572dcba74ccaadc4",
+    "primary_categories_by_scholar": [
+      "伍冬睿：情感脑电与多模态生理信号",
+      "赵思成：多模态情感理解、面部表情与语音情绪"
+    ],
+    "dblp_key": "journals/taffco/ZhaoZWHHSCZD26"
   },
   {
     "title": "FastOCR: Dynamic Visual Fixation via KV Cache Pruning for Efficient Document Parsing",
@@ -2368,6 +2534,79 @@
     "primary_category": "视觉感知、语音信号与通用人工智能"
   },
   {
+    "title": "PaCoLA: Guiding Low-Rank Adaptation with Paired-Prototype Completion for Visual Recognition with Missing Modalities",
+    "title_en": "PaCoLA: Guiding Low-Rank Adaptation with Paired-Prototype Completion for Visual Recognition with Missing Modalities",
+    "title_zh": "PaCoLA：通过配对原型补全指导低秩适应，用于缺失模态的视觉识别",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": [
+      "Yuqi Ji",
+      "Junjie Ke",
+      "Kaifan Zhang",
+      "Jun Liu",
+      "Bo Han",
+      "Lihuo He",
+      "Yu Zheng",
+      "Jie Li",
+      "Sicheng Zhao"
+    ],
+    "doi": "10.48550/arxiv.2612.10402",
+    "dblp_key": "",
+    "paper_url": "https://arxiv.org/abs/2612.10402",
+    "pdf_url": "https://arxiv.org/pdf/2612.10402",
+    "source_url": "https://openalex.org/W7248790280",
+    "abstract_en": "Pretrained vision-language models (VLMs) align images and text within a shared feature space to exploit complementary cues, yet their downstream recognition performance degrades under missing-modality conditions in real-world scenarios. Although existing methods encode cross-modal knowledge into shared reconstruction or adaptation parameters, they rarely retain paired correspondences from complete-modality samples for sample-adaptive recovery. To address this limitation, we propose PaCoLA, a low-rank adaptation framework that leverages paired prototypes for missing-modality recognition. The Complete-to-Missing Prototype Bank (C2MPB) first clusters complete-modality samples into paired visual-textual prototypes to preserve diverse local correspondences. The missing-modality samples then retrieve relevant prototype pairs and aggregate their counterpart prototypes for sample-adaptive modality completion. To preserve recognition consistency after modality completion, Counterfactual Modality Calibration (CMC) constructs artificial missing cases and calibrates their completed predictions through original-prediction consistency and ground-truth supervision. Shared-Specific Branch Decoupling (SSBD) further leverages retrieval similarities to promote semantic compactness in modality-shared responses while decoupling them from modality-specific ones, clarifying branch roles and enabling more effective use of the low-rank adaptation space. Extensive experiments on three representative datasets under diverse missing-modality settings demonstrate the effectiveness of PaCoLA. The code is available at https://github.com/Jandsome/PaCoLA.",
+    "abstract_zh": "预训练的视觉-语言模型（VLMs）在共享特征空间中对图像和文本进行对齐，以利用互补信息，但在现实场景下缺少模态的情况下，其下游识别性能会下降。尽管现有方法将跨模态知识编码到共享的重建或适应参数中，它们很少保留完整模态样本的成对对应关系以进行样本自适应恢复。为了解决这一限制，我们提出了PaCoLA，一种利用成对原型进行缺模识别的低秩适应框架。完整到缺失原型库（C2MPB）首先将完整模态样本聚类为成对的视觉-文本原型，以保留多样的局部相关性...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "多模态与大语言模型"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5051149140，2026-12-29更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "sicheng_zhao_d8bcf0528afc5e22",
+    "global_record_id": "d8bcf0528afc5e22",
+    "scholar_id": "sicheng_zhao",
+    "scholar_name": "赵思成",
+    "scholar_ids": [
+      "sicheng_zhao"
+    ],
+    "scholar_names": [
+      "赵思成"
+    ],
+    "source_record_ids": [
+      "sicheng_zhao_d8bcf0528afc5e22"
+    ],
+    "resource_ids": [
+      "res_gh_019353e0f775"
+    ],
+    "code_urls": [
+      "https://github.com/Jandsome/PaCoLA"
+    ],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "sicheng_zhao": {
+        "category_id": "general_vision_ai",
+        "label": "视觉感知、语音信号与通用人工智能",
+        "scholar_name": "赵思成",
+        "secondary_tags": [
+          "多模态与大语言模型"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "赵思成：视觉感知、语音信号与通用人工智能"
+    ],
+    "resource_status": "已关联公开资源入口",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "general_vision_ai",
+    "primary_category": "视觉感知、语音信号与通用人工智能"
+  },
+  {
     "title": "RALoRA: Rank-adaptive LoRA for incomplete multi-view classification with vision-language foundation models",
     "title_en": "RALoRA: Rank-adaptive LoRA for incomplete multi-view classification with vision-language foundation models",
     "title_zh": "RALoRA：使用视觉语言基础模型进行不完整多视图分类的排名自适应 LoRA",
@@ -2751,10 +2990,12 @@
       "sicheng_zhao_cf5bf664007441c4"
     ],
     "resource_ids": [
-      "res_gh_dd083da7f5bc"
+      "res_gh_dd083da7f5bc",
+      "res_gh_a72a23bfc2aa"
     ],
     "code_urls": [
-      "https://github.com/GingerCohle/TCFMADNote"
+      "https://github.com/GingerCohle/TCFMADNote",
+      "https://github.com/GingerCohle/TCFMAD"
     ],
     "data_urls": [],
     "model_urls": [],
@@ -2775,6 +3016,77 @@
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_vision_ai",
     "primary_category": "视觉感知、语音信号与通用人工智能"
+  },
+  {
+    "title": "TMHG: Threefold Multi-focal Heterogeneous Graphs for Conversational Aspect-based Sentiment Quadruple Analysis",
+    "title_en": "TMHG: Threefold Multi-focal Heterogeneous Graphs for Conversational Aspect-based Sentiment Quadruple Analysis",
+    "title_zh": "TMHG：用于对话式基于方面的情感四元组分析的三重多焦异构图",
+    "year": 2026,
+    "venue": "ACM Transactions on Information Systems",
+    "authors": [
+      "Qizhi Wan",
+      "Wei Wan",
+      "Yuxin Shuai",
+      "Rong Hu",
+      "Sicheng Zhao",
+      "Yuxin Chen",
+      "Changxuan Wan"
+    ],
+    "doi": "10.1145/3875573",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1145/3875573",
+    "pdf_url": "",
+    "source_url": "https://openalex.org/W7253979385",
+    "abstract_en": "Conversational Aspect-based Sentiment Quadruple Analysis (DiaASQ) aims to extract sentiment quadruples, consisting of target, aspect, opinion, and sentiment polarity, from multi-turn conversations. Unlike single-sentence texts, sentiment elements in conversations are often distributed across multiple utterances, resulting in highly dispersed structural dependencies that pose significant challenges for extraction. Existing methods suffer from three major limitations in modeling structural semantics across utterances, sentences, and tokens: (1) failing to capture the semantic dependencies underlying topic evolution in multi-thread conversations; (2) neglecting sentence-level semantic associations both within and across threads; and (3) overlooking token-level semantic associations across utterances within each thread. To address these limitations, we propose Threefold Multi-focal Heterogeneous Graphs for DiaASQ, which comprehensively models structural semantics from hierarchical, structural, and fine-grained perspectives. Specifically, we first construct a Multi-Thread Utterance Evolution Association Graph (MUEAG) by introducing utterance background nodes and common-prefix edges to model semantic dependencies between utterances and topics, topic evolution trajectories, and branching transitions across different threads. Next, we design a Multi-Dimensional Intra- and Inter-Thread Sentence Focus Graph (MISFG), where speaker nodes act as semantic bridges to connect different threads and capture cross-thread semantic consistency at the sentence level. Finally, we construct an Intra-Thread Cross-Utterance Token Focus Graph (ICTFG) to explicitly model token-level associations across utterances within each thread, thereby improving the modeling of dispersed sentiment expressions. In addition, we introduce a Hierarchical Weighting Mechanism to emphasize low-depth utterances, which typically contain richer sentiment information, and further propose an Element Logit-based LLM Correction Mechanism to alleviate the decision hesitation phenomenon. Extensive experiments on Chinese and English benchmark datasets demonstrate that the proposed model consistently outperforms state-of-the-art methods across multiple evaluation metrics.",
+    "abstract_zh": "基于对话的方面情感四元组分析（DiaASQ）旨在从多轮对话中提取情感四元组，包括目标、方面、观点和情感极性。与单句文本不同，对话中的情感元素往往分布在多次发言中，导致高度分散的结构依赖，从而给提取带来重大挑战。现有方法在跨发言、句子和词元建模结构语义方面存在三个主要局限性：（1）未能捕捉多线程对话中主题演变的语义依赖；（2）忽视线程内部及跨线程的句子级语义关联；（3）过度…",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "情感大模型",
+      "情感理解",
+      "多模态与大语言模型"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5051149140，2026-12-29更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "sicheng_zhao_9803ddc293eddf1a",
+    "global_record_id": "9803ddc293eddf1a",
+    "scholar_id": "sicheng_zhao",
+    "scholar_name": "赵思成",
+    "scholar_ids": [
+      "sicheng_zhao"
+    ],
+    "scholar_names": [
+      "赵思成"
+    ],
+    "source_record_ids": [
+      "sicheng_zhao_9803ddc293eddf1a"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "sicheng_zhao": {
+        "category_id": "sentiment_nlp",
+        "label": "文本情感分析、情绪原因与认知语义",
+        "scholar_name": "赵思成",
+        "secondary_tags": [
+          "情感大模型",
+          "情感理解",
+          "多模态与大语言模型"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "赵思成：文本情感分析、情绪原因与认知语义"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "sentiment_nlp",
+    "primary_category": "文本情感分析、情绪原因与认知语义"
   },
   {
     "title": "From Easy to Hard: Progressive Active Learning Framework for Infrared Small Target Detection with Single Point Supervision",
@@ -2798,7 +3110,7 @@
     "abstract_en": "Recently, single-frame infrared small target (SIRST) detection with single point supervision has drawn wide-spread attention. However, the latest label evolution with single point supervision (LESPS) framework suffers from instability, excessive label evolution, and difficulty in exerting embedded network performance. Inspired by organisms gradually adapting to their environment and continuously accumulating knowledge, we construct an innovative$\\underline{\\boldsymbol{P}}$rogressive$\\underline{\\boldsymbol{A}}$ctive$\\underline{\\boldsymbol{L}}$earning (PAL) framework, which drives the existing SIRST detection networks progressively and actively recognizes and learns harder samples. Specifically, to avoid the early low-performance model leading to the wrong selection of hard samples, we propose a model pre-start concept, which focuses on automatically selecting a portion of easy samples and helping the model have basic task-specific learning capabilities. Meanwhile, we propose a refined dual-update strategy, which can promote reasonable learning of harder samples and continuous refinement of pseudo-labels. In addition, to alleviate the risk of excessive label evolution, a decay factor is reasonably introduced, which helps to achieve a dynamic balance between the expansion and contraction of target annotations. Extensive experiments show that existing SIRST detection networks equipped with our PAL framework have achieved state-of-the-art (SOTA) results on multiple public datasets. Furthermore, our PAL framework can build an efficient and stable bridge between full supervision and single point supervision tasks. Our code is available at https://github.com/YuChuang1205/PAL",
     "abstract_zh": "近年来，单点监督的单帧红外小目标（SIRST）检测引起了广泛的关注。然而，最新的单点监督标签演化（LESPS）框架存在不稳定、标签演化过度、难以发挥嵌入式网络性能等问题。受生物体逐渐适应环境和不断积累知识的启发，我们构建了创新的渐进式主动学习（PAL）框架，驱动现有的SIRST检测网络逐步主动地识别和学习更难的样本。具体来说，为了避免早期的低性能模型导致硬样本的错误选择，我们提出了模型预启动的概念......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 43,
+    "cited_by_count": 46,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（65/10574）",
     "status": "已索引出版/会议记录",
@@ -2863,7 +3175,7 @@
     "abstract_en": "Accurate three-dimensional (3D) modelling of glacier surfaces is technically challenging due to specular reflections and weak texture. This paper presents a rigorous empirical comparison of two different Structure-from-Motion (SfM) pipelines-COLMAP and OpenMVG-and a recent deep learning-based method ACEZero (ACE0), when confronted with such adverse imaging conditions. Using a high-resolution RGB images dataset representative of typical glacier scenes, we quantify reconstruction quality through point-cloud density, root-mean-square reprojection error (RMSE), and Chamfer distance to ground-truth geometry, while profiling computational efficiency in terms of run-time and hardware utilisation (CPU, GPU, RAM, VRAM). OpenMVG achieves the densest point cloud (1.48 M points) and the lowest RMSE (0.68 px), but suffers from substantial global shape deviation (Chamfer distance 429 px) and the longest execution time (7.2 h). ACEZero delivers an order-of-magnitude speed-up (0.8 h) with moderate GPU usage, yet reconstructs the fewest points (0.10 M) and exhibits the highest RMSE (3.58 px). COLMAP offers the most balanced performance, combining competitive density (0.52 M points), low Chamfer distance (28 px) and moderate resource demand (3.2 h). The results delineate clear trade-offs among accuracy, completeness, and computational cost, furnishing practical guidance for selecting an appropriate pipeline under varying operational and hardware constraints.",
     "abstract_zh": "由于镜面反射和微弱的纹理，冰川表面的精确三维 (3D) 建模在技术上具有挑战性。本文对两种不同的运动结构 (SfM) 流程（COLMAP 和 OpenMVG）以及最近基于深度学习的方法 ACEZero (ACE0) 在面对此类不利成像条件时进行了严格的实证比较。使用代表典型冰川场景的高分辨率 RGB 图像数据集，我们通过点云密度、均方根重投影误差 (RMSE) 和与地面实况几何体的倒角距离来量化重建质量，同时分析运行时和硬件利用率（CPU、GPU、RAM、VRAM）方面的计算效率。 OpenMVG 实现了最密集...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5051149140）",
     "status": "已索引出版记录",
@@ -3146,7 +3458,7 @@
     "abstract_en": "Multimodal recommendation faces an issue of the performance degradation that the uni-modal recommendation sometimes achieves the better performance. A possible reason is that the unreliable item modality data hurts the fusion result. Several existing studies have introduced weights for different modalities to reduce the contribution of the unreliable modality data in predicting the final user rating. However, they fail to provide appropriate supervisions for learning the modality weights, making the learned weights imprecise. Therefore, we propose a modality reliability guided multimodal recommendation framework that uniquely learns the modality weights supervised by the modality reliability. Considering that there is no explicit label provided for modality reliability, we resort to automatically identify it through the BPR recommendation objective. In particular, we define a modality reliability vector as the supervision label by the difference between modality-specific user ratings to positive and negative items, where a larger difference indicates a higher reliability of the modality as the BPR objective is better satisfied. Furthermore, to enhance the effectiveness of the supervision, we calculate the confidence level for the modality reliability vector, which dynamically adjusts the supervision strength and eliminates the harmful supervision. Extensive experiments on three real-world datasets show the effectiveness of the proposed method.",
     "abstract_zh": "多模态推荐面临性能下降的问题，而单模态推荐有时会获得更好的性能。一个可能的原因是不可靠的项目模态数据损害了融合结果。一些现有的研究已经引入了不同模态的权重，以减少不可靠模态数据在预测最终用户评分中的贡献。然而，他们未能为学习模态权重提供适当的监督，使得学习到的权重不精确。因此，我们提出了一种模态可靠性引导的多模态推荐框架，该框架独特地学习由模态可靠性监督的模态权重。考虑到没有明确的标签提供...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 7,
+    "cited_by_count": 8,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -3274,7 +3586,7 @@
     "doi": "10.1145/3746027.3755666",
     "dblp_key": "conf/mm/ZhuZTJ0Y25",
     "paper_url": "https://doi.org/10.1145/3746027.3755666",
-    "pdf_url": "",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3746027.3755666",
     "source_url": "https://dblp.org/rec/conf/mm/ZhuZTJ0Y25",
     "abstract_en": "Visual emotion recognition (VER), which aims to understand human emotional reactions to different visual stimuli, has garnered increasing attention. However, the inherent ambiguity of emotional features presents significant challenges for data annotation in supervised learning paradigms. To address this limitation, emotion domain adaptation (EDA) facilitates knowledge transfer from labeled source domains to unlabeled target domains. Recently, large visual-language models such as CLIP have demonstrated impressive transfer performance on traditional UDA tasks. However, when generalizing to more abstract concepts such as emotion, the misalignment between CLIP and emotion spaces greatly affects the model performance. To address these challenges, we propose a CLIP-based emotion disentanglement (EmoD) framework designed for EDA. Leveraging perspectives from information bottleneck theory, EmoD implements a disentangler network that extracts emotion-specific features while removing redundant emotion-agnostic information. It also incorporates cross-domain feature alignment to reduce the affective gap between domains. Experimental evaluations in six EDA settings demonstrate that EmoD achieves state-of-the-art performance, surpassing traditional CLIP-based UDA methods by an average of 2.53%.",
     "abstract_zh": "视觉情感识别（VER）旨在了解人类对不同视觉刺激的情感反应，已引起越来越多的关注。然而，情感特征固有的模糊性给监督学习范式中的数据注释带来了重大挑战。为了解决这个限制，情感域适应（EDA）促进知识从标记的源域到未标记的目标域的转移。最近，诸如 CLIP 之类的大型视觉语言模型在传统 UDA 任务上表现出了令人印象深刻的传输性能。然而，当推广到情感等更抽象的概念时，CLIP 和情感空间之间的错位会极大地影响模型性能。为了应对这些挑战...",
@@ -3347,7 +3659,7 @@
     "abstract_en": "Visual emotion recognition (VER), which aims at understanding humans' emotional reactions toward different visual stimuli, has attracted increasing attention. Given the subjective and ambiguous characteristics of emotion, annotating a reliable large-scale dataset is hard. For reducing reliance on data labeling, domain adaptation offers an alternative solution by adapting models trained on labeled source data to unlabeled target data. Conventional domain adaptation methods require access to source data. However, due to privacy concerns, source emotional data may be inaccessible. To address this issue, we propose an unexplored task: source-free domain adaptation (SFDA) for VER, which does not have access to source data during the adaptation process. To achieve this, we propose a novel framework termed Bridge then Begin Anew (BBA), which consists of two steps: domain-bridged model generation (DMG) and target-related model adaptation (TMA). First, the DMG bridges cross-domain gaps by generating an intermediate model, avoiding direct alignment between two VER datasets with significant differences. Then, the TMA begins training the target model anew to fit the target structure, avoiding the influence of source-specific knowledge. Extensive experiments are conducted on six SFDA settings for VER. The results demonstrate the effectiveness of BBA, which achieves remarkable performance gains compared with state-of-the-art SFDA methods and outperforms representative unsupervised domain adaptation approaches.",
     "abstract_zh": "视觉情感识别（VER）旨在理解人类对不同视觉刺激的情感反应，引起了越来越多的关注。考虑到情感的主观性和模糊性特征，注释可靠的大规模数据集是很困难的。为了减少对数据标记的依赖，领域适应通过将标记源数据训练的模型调整为未标记目标数据，提供了一种替代解决方案。传统的领域适应方法需要访问源数据。然而，出于隐私考虑，源情感数据可能无法访问。为了解决这个问题，我们提出了一项尚未探索的任务：VER的无源域适应（SFDA），它在适应过程中无法访问源数据......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 10,
+    "cited_by_count": 11,
     "topics": [
       "情感理解"
     ],
@@ -3406,12 +3718,12 @@
     "doi": "10.1109/CVPR52734.2025.02756",
     "dblp_key": "conf/cvpr/XiaJZY25",
     "paper_url": "https://doi.org/10.1109/CVPR52734.2025.02756",
-    "pdf_url": "",
+    "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Xia_Seek_Common_Ground_While_Reserving_Differences_Semi-Supervised_Image-Text_Sentiment_Recognition_CVPR_2025_paper.pdf",
     "source_url": "https://dblp.org/rec/conf/cvpr/XiaJZY25",
     "abstract_en": "Multimodal sentiment analysis has attracted extensive research attention as increasing numbers of users share images and texts to express their emotions and opinions on social media. Collecting large amounts of labeled sentiment data is an expensive and challenging task due to the high cost of labeling and unavoidable label ambiguity. Semi-supervised learning (SSL) is explored to utilize the extensive unlabeled data to alleviate the demand for annotation. However, unlike typical multimodal tasks, sentiment inconsistency between image and text degrades the performance of SSL algorithms. To address the issue, we propose SCRD, the first semi-supervised framework for image-text sentiment recognition. To better utilize the discriminative features of each modality, we decouple features into common and private parts. We then use the private features to train unimodal classifiers for enhanced modality-specific sentiment representation. Considering the complex relationships between modalities, we devise a modal selection-based attention module that adaptively identifies the dominant sentiment modality at the sample level to guide multimodal fusion. Furthermore, to prevent model predictions from over-relying on common features under the guidance of multimodal labels, we design a pseudo-label filtering strategy based on the matching degree of prediction and dominant modality. Extensive experiments and comparisons on five publicly available datasets demonstrate that SCRD outperforms state-of-the-art methods. Our code is released on https://github.com/wuyou-xia/Seek-Common-Ground-While-Reserving-Differences.",
     "abstract_zh": "随着越来越多的用户在社交媒体上分享图像和文本来表达他们的情感和观点，多模态情感分析引起了广泛的研究关注。由于标签成本高昂和不可避免的标签模糊性，收集大量带标签的情感数据是一项昂贵且具有挑战性的任务。半监督学习（SSL）被探索利用大量未标记数据来减轻注释需求。然而，与典型的多模态任务不同，图像和文本之间的情感不一致会降低 SSL 算法的性能。为了解决这个问题，我们提出了 SCRD，这是第一个用于图像文本情感识别的半监督框架。 To better utilize the discriminative feature...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 9,
+    "cited_by_count": 11,
     "topics": [
       "情感理解",
       "多模态与大语言模型"
@@ -3501,7 +3813,7 @@
     "abstract_en": "Unsupervised domain adaptation methods for panoramic semantic segmentation utilize real pinhole images or low-cost synthetic panoramic images to transfer segmentation models to real panoramic images. However, these methods struggle to understand the panoramic structure using only real pinhole images and lack real-world scene perception with only synthetic panoramic images. Therefore, in this paper, we propose a new task, Multi-source Domain Adaptation for Panoramic Semantic Segmentation (MSDA4PASS), which leverages both real pinhole and synthetic panoramic images to improve segmentation on unlabeled real panoramic images. There are two key issues in the MSDA4PASS task: (1) distortion gaps between the pinhole and panoramic domains -- panoramic images exhibit global and local distortions absent in pinhole images; (2) texture gaps between the source and target domains -- scenes and styles differ across domains. To address these two issues, we propose a novel framework, Deformation Transform Aligner for Panoramic Semantic Segmentation (DTA4PASS), which converts all pinhole images in the source domains into distorted images and aligns the source distorted and panoramic images with the target panoramic images. Specifically, DTA4PASS consists of two main components: Unpaired Semantic Morphing (USM) and Distortion Gating Alignment (DGA). First, in USM, the Dual-view Discriminator (DvD) assists in training the diffeomorphic deformation network at the image and pixel level, enabling the effective deformation transformation of pinhole images without paired panoramic views, alleviating distortion gaps. Second, DGA assigns pinhole-like (pin-like) and panoramic-like (pan-like) features to each image by gating, and aligns these two features through uncertainty estimation, reducing texture gaps.",
     "abstract_zh": "用于全景语义分割的无监督域自适应方法利用真实针孔图像或低成本的合成全景图像将分割模型迁移到真实全景图像上。然而，这些方法仅使用真实针孔图像难以理解全景结构，仅使用合成全景图像又缺乏对真实场景的感知。因此，本文提出了一项新任务——全景语义分割的多源域自适应（MSDA4PASS），该方法利用真实针孔图像和合成全景图像，提高对无标注真实全景图像的分割性能。MSDA4PASS任务存在两个关键问题：(1) 针孔域与全景域之间的畸变差距——全景...",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 32,
+    "cited_by_count": 33,
     "topics": [
       "医学影像与脑疾病诊断"
     ],
@@ -3630,7 +3942,7 @@
     "abstract_en": "Temporal modeling plays an important role in the effective adaption of the powerful pretrained text-image foundation model into text-video retrieval. However, existing methods often rely on additional heavy trainable modules, such as transformer or BiLSTM, which are inefficient. In contrast, we avoid introducing such heavy components by leveraging frozen foundation models. To this end, we propose temporal modeling with frozen vision-language foundation models (TFVL) to model the temporal dynamics with fixed encoders. Specifically, text encoder temporal modeling (TextTemp) and image encoder temporal modeling (ImageTemp) apply frozen text and image encoders within the video head and video backbone, respectively. TextTemp uses a frozen text encoder to interpret frame representations as \"visual words\" within a temporal \"sentence,\" capturing temporal dependencies. On the other hand, ImageTemp uses a frozen image encoder to treat all frame tokens as a unified visual entity, learning spatiotemporal information. The total trainable parameters of our method, comprising a lightweight projection and several prompt tokens, are significantly fewer than those in other existing methods. We evaluate the effectiveness of our method on MSR-VTT, DiDeMo, ActivityNet, and LSMDC. Compared with full fine-tuning on MSR-VTT, our TFVL achieves an average 3.25% gain in R@1 with merely 0.35% of the parameters. Extensive experiments demonstrate that the proposed TFVL outperforms state-of-the-art methods with significantly fewer parameters.",
     "abstract_zh": "时间建模在将强大的预训练文本图像基础模型有效应用于文本视频检索中发挥着重要作用。然而，现有方法通常依赖于额外的重型可训练模块，例如 Transformer 或 BiLSTM，效率低下。相比之下，我们通过利用冻结的基础模型来避免引入如此重的组件。为此，我们提出使用冻结视觉语言基础模型（TFVL）进行时间建模，以使用固定编码器对时间动态进行建模。具体来说，文本编码器时间建模 (TextTemp) 和图像编码器时间建模 (ImageTemp) 分别在视频头和视频主干内应用冻结文本和图像编码器。 TextTemp 使用冻结文本...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 8,
+    "cited_by_count": 9,
     "topics": [
       "脑电基础大模型",
       "多模态与大语言模型"
@@ -3717,7 +4029,7 @@
     "openalex_author_id": "https://openalex.org/A5112613657",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 15,
+    "cited_by_count": 16,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -4156,7 +4468,7 @@
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 9,
+    "cited_by_count": 10,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（65/10574）",
     "status": "已索引出版/会议记录",
@@ -4417,7 +4729,7 @@
     "abstract_en": "Embodied learning for object-centric robotic manipulation is a rapidly developing and challenging area in embodied AI. It is crucial for advancing next-generation intelligent robots and has garnered significant interest recently. Unlike data-driven machine learning methods, embodied learning focuses on robot learning through physical interaction with the environment and perceptual feedback, making it especially suitable for robotic manipulation. In this paper, we provide a comprehensive survey of the latest advancements in this field and categorize the existing work into three main branches: 1) Embodied perceptual learning, which aims to predict object pose and affordance through various data representations; 2) Embodied policy learning, which focuses on generating optimal robotic decisions using methods such as reinforcement learning and imitation learning; 3) Embodied task-oriented learning, designed to optimize the robot’s performance based on the characteristics of different tasks in object grasping and manipulation. In addition, we offer an overview and discussion of public datasets, evaluation metrics, representative applications, current challenges, and potential future research directions. A project associated with this survey has been established at https://github.com/RayYoh/OCRM_survey .",
     "abstract_zh": "以对象为中心的机器人操作的具身学习是具身人工智能中快速发展且充满挑战的领域。它对于推进下一代智能机器人至关重要，并且最近引起了人们的极大兴趣。与数据驱动的机器学习方法不同，体现学习侧重于通过与环境的物理交互和感知反馈来进行机器人学习，使其特别适合机器人操作。在本文中，我们对该领域的最新进展进行了全面的调查，并将现有工作分为三个主要分支：1）具身感知学习，旨在通过各种数据表示来预测物体姿态和可供性； 2）体现政策学习，...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 97,
+    "cited_by_count": 107,
     "topics": [
       "强化学习与决策优化"
     ],
@@ -4615,7 +4927,7 @@
     "abstract_en": "Blind Image Quality Assessment (BIQA) aims to evaluate image quality in line with human perception, without reference benchmarks. Currently, deep learning BIQA methods typically depend on using features from high-level tasks for transfer learning. However, the inherent differences between BIQA and these high-level tasks inevitably introduce noise into the quality-aware features. In this paper, we take an initial step toward exploring the diffusion model for feature denoising in BIQA, namely Perceptual Feature Diffusion for IQA (PFD-IQA), which aims to remove noise from quality-aware features. Specifically, 1) we propose a Perceptual Prior Discovery and Aggregation module to establish two auxiliary tasks to discover potential low-level features in images that are used to aggregate perceptual textual prompt conditions for the diffusion model. 2) we propose a Perceptual Conditional Feature Refinement strategy, which matches noisy features to predefined denoising trajectories and then performs exact feature denoising based on textual prompt conditions. By incorporating a lightweight denoiser and requiring only a few feature denoising steps (e.g., just five iterations), our PFD-IQA framework achieves superior performance across eight standard BIQA datasets, validating its effectiveness.",
     "abstract_zh": "盲图像质量评估（BIQA）旨在评估符合人类感知的图像质量，无需参考基准。目前，深度学习 BIQA 方法通常依赖于使用高级任务的特征进行迁移学习。然而，BIQA 和这些高级任务之间的固有差异不可避免地会给质量感知功能带来噪音。在本文中，我们迈出了探索 BIQA 中特征去噪的扩散模型的第一步，即 IQA 感知特征扩散（PFD-IQA），其目的是消除质量感知特征中的噪声。具体来说，1）我们提出了一个感知先验发现和聚合模块来建立两个辅助任务来发现潜在的低级特征...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 13,
+    "cited_by_count": 16,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（65/10574）",
     "status": "已索引出版/会议记录",
@@ -5037,7 +5349,7 @@
     "abstract_en": "Video Large Language Models have demonstrated strong video understanding capabilities, yet their practical deployment is hindered by substantial inference costs caused by redundant video tokens. Existing pruning techniques fail to effectively exploit the spatiotemporal redundancy present in video data. To bridge this gap, we perform a systematic analysis of video redundancy from two perspectives: temporal context and visual context. Leveraging these insights, we propose Dynamic Density Pruning for Fast Video LLMs termed FastVID. Specifically, FastVID dynamically partitions videos into temporally ordered segments to preserve temporal structure and applies a density-based token pruning strategy to maintain essential spatial and temporal information. Our method significantly reduces computational overhead while maintaining temporal and visual integrity. Extensive evaluations show that FastVID achieves state-of-the-art performance across various short- and long-video benchmarks on leading Video LLMs, including LLaVA-OneVision, LLaVA-Video, Qwen2-VL, and Qwen2.5-VL. Notably, on LLaVA-OneVision-7B, FastVID effectively prunes $\\textbf{90.3%}$ of video tokens, reduces FLOPs to $\\textbf{8.3%}$, and accelerates the LLM prefill stage by $\\textbf{7.1}\\times$, while maintaining $\\textbf{98.0%}$ of the original accuracy. The code is available at https://github.com/LunarShen/FastVID.",
     "abstract_zh": "视频大语言模型已经表现出了强大的视频理解能力，但其实际部署却受到冗余视频令牌造成的大量推理成本的阻碍。现有的修剪技术无法有效地利用视频数据中存在的时空冗余。为了弥补这一差距，我们从两个角度对视频冗余进行了系统分析：时间上下文和视觉上下文。利用这些见解，我们提出了快速视频 LLM 的动态密度修剪，称为 FastVID。具体来说，FastVID 动态地将视频划分为按时间排序的片段以保留时间结构，并应用基于密度的令牌修剪策略来维护基本的空间和时间信息...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 144,
+    "cited_by_count": 165,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -5167,7 +5479,7 @@
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 33,
+    "cited_by_count": 34,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（65/10574）",
     "status": "已索引出版/会议记录",
@@ -5359,12 +5671,12 @@
     "doi": "10.1109/CVPR52734.2025.01454",
     "dblp_key": "conf/cvpr/ZhengJ0ZY25",
     "paper_url": "https://doi.org/10.1109/CVPR52734.2025.01454",
-    "pdf_url": "",
+    "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Zheng_M3amba_Memory_Mamba_is_All_You_Need_for_Whole_Slide_CVPR_2025_paper.pdf",
     "source_url": "https://dblp.org/rec/conf/cvpr/ZhengJ0ZY25",
     "abstract_en": "Multi-instance learning (MIL) has demonstrated impressive performance in whole slide image (WSI) analysis. However, existing approaches struggle with undesirable results and unbearable computational overhead due to the quadratic complexity of Transformers. Recently, Mamba has offered a feasible solution for modeling long-range dependencies with linear complexity. However, vanilla Mamba inherently suffers from contextual forgetting issues, making it ill-suited for capturing global dependencies across instances in large-scale WSIs. To address this, we propose a memory-driven Mamba network, dubbed M3amba, to fully explore the global latent relations among instances. Specifically, M3amba retains and iteratively updates historical information with a dynamic memory bank (DMB), thus overcoming the catastrophic forgetting defects of Mamba for long-term context representation. For better feature representation, M3amba involves an intra-group bidirectional Mamba (BiMamba) block to refine local interactions within groups. Meanwhile, we additionally perform cross-attention fusion to incorporate relevant historical information across groups, facilitating richer inter-group connections. The joint learning of inter- and intra-group representations with memory merits enables M3amba with a more powerful capability for achieving accurate and comprehensive WSI representation. Extensive experiments on four datasets demonstrate that M3amba outperforms the state-of-the-art by 6.2% and 7.0% in accuracy on the TCGA BRCA and TCGA Lung datasets while maintaining low computational costs.",
     "abstract_zh": "多实例学习 (MIL) 在整个幻灯片图像 (WSI) 分析中表现出了令人印象深刻的性能。然而，由于 Transformer 的二次复杂度，现有方法面临着不良结果和难以承受的计算开销。最近，Mamba 提供了一种可行的解决方案，用于对具有线性复杂度的远程依赖关系进行建模。然而，vanilla Mamba 本质上存在上下文遗忘问题，这使得它不适合捕获大规模 WSI 中实例之间的全局依赖关系。为了解决这个问题，我们提出了一个内存驱动的 Mamba 网络，称为 M3amba，以充分探索实例之间的全局潜在关系。具体来说，M3amba 保留并迭代更新历史信息......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 35,
+    "cited_by_count": 36,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（65/10574）",
     "status": "已索引出版/会议记录",
@@ -5514,7 +5826,7 @@
     "openalex_author_id": "https://openalex.org/A5112613657",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 31,
+    "cited_by_count": 33,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",

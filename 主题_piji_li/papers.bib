@@ -208,7 +208,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2608.29623},
   url = {https://doi.org/10.48550/ARXIV.2608.29623},
-  howpublished = {CoRR},
+  howpublished = {EMNLP (Findings)},
   annotation = {中文辅助译名：MI-蒸馏：从模型插值指令推理数据谱中进行选择以进行思想链蒸馏},
   abstract = {Recent advances in large reasoning models (LRMs) have shown strong performance on complex problems through long chain-of-thought (Long CoT) reasoning. However, distilling such trajectories into smaller student models remains challenging: direct Long CoT supervision often provides limited gains and can be less effective than concise Short CoT rationales. In this work, we investigate this phenomenon from a gradient-centric perspective. Our analysis shows that Long CoT induces larger gradient magnitudes and more concentrated update directions than Short CoT, with this effect becoming more pronounced as student model capacity increases. These findings suggest that effective Long CoT distillation requires balancing the reasoning information density of reasoning trajectories with their distributional alignment to the student model. Motivated by this insight, we propose \textbfModel \textbfInterporlation \textbfDistillation (\textbfMI-Distillation), a framework that constructs a continuous Instruct-Reasoning data spectrum through model interpolation. To select suitable trajectories from this spectrum, we further introduce \textbfSequential \textbfLearnable \textbfSurprisal \textbfScore (\textbfSeqLSS), which favors reasoning paths that are both informative and learnable for the student. Extensive experiments on reasoning benchmarks show that MI-Distillation consistently improves small model CoT distillation over strong Long CoT baselines.},
 }
@@ -368,9 +368,11 @@
   title = {Brain-Inspired fMRI-to-Text Decoding via Incremental and Wrap-Up Language Modeling},
   author = {Xuyun Wen and Pengcheng Xue and Dong Nie and Daoqiang Zhang and Wentao Lu and Zheng Cui and Piji Li},
   year = {2025},
-  url = {https://dblp.org/rec/conf/nips/LuNXCLZW25},
+  doi = {10.52202/085713-5015},
+  url = {https://doi.org/10.52202/085713-5015},
   howpublished = {NeurIPS},
   annotation = {中文辅助译名：通过增量和总结语言模型进行受大脑启发的 fMRI 到文本解码},
+  abstract = {Decoding natural language text from non-invasive brain signals, such as functional magnetic resonance imaging (fMRI), remains a central challenge in brain-computer interface research. While recent advances in large language models (LLMs) have enabled open-vocabulary fMRI-to-text decoding, existing frameworks typically process the entire fMRI sequence in a single step, leading to performance degradation when handling long input sequences due to memory overload and semantic drift. To address this limitation, we propose a brain-inspired sequential fMRI-to-text decoding framework that mimics the human cognitive strategy of segmented and inductive language processing. Specifically, we divide long fMRI time series into consecutive segments aligned with optimal language comprehension length. Each segment is decoded incrementally, followed by a wrap-up mechanism that summarizes the semantic content and incorporates it as prior knowledge into subsequent decoding steps. This sequence-wise approach alleviates memory burden and ensures semantic continuity across segments. In addition, we introduce a text-guided masking strategy integrated with a masked autoencoder (MAE) framework for fMRI representation learning. This method leverages attention distributions over key semantic tokens to selectively mask the corresponding fMRI time points, and employs MAE to guide the model toward focusing on neural activity at semantically salient moments, thereby enhancing the capability of fMRI embeddin},
 }
 
 @misc{piji_li_65a732128af36471,

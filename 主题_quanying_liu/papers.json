@@ -331,7 +331,7 @@
     "abstract_en": "Deep neural networks often generalize well despite heavy over-parameterization, challenging classical parameter-based analyses. We study generalization from a representation-centric perspective and analyze how the geometry of learned embeddings controls predictive performance for a fixed trained model. We show that population risk can be bounded by two factors: (i) the intrinsic dimension of the embedding distribution, which determines the convergence rate of empirical embedding distribution to the population distribution in Wasserstein distance, and (ii) the sensitivity of the downstream mapping from embeddings to predictions, characterized by Lipschitz constants. Together, these yield an embedding-dependent error bound that does not rely on parameter counts or hypothesis class complexity. At the final embedding layer, architectural sensitivity vanishes and the bound is dominated by embedding dimension, explaining its strong empirical correlation with generalization performance. Experiments across architectures and datasets validate the theory and demonstrate the utility of embedding-based diagnostics.",
     "abstract_zh": "尽管存在严重的过度参数化，但深度神经网络通常具有良好的泛化能力，这对经典的基于参数的分析提出了挑战。我们从以表示为中心的角度研究泛化，并分析学习嵌入的几何形状如何控制固定训练模型的预测性能。我们表明，群体风险可以受到两个因素的限制：（i）嵌入分布的内在维度，它决定了经验嵌入分布与 Wasserstein 距离中的群体分布的收敛速度；（ii）从嵌入到预测的下游映射的敏感性，以 Lipschitz 常数为特征。这些共同产生了一个依赖于嵌入的误差界限，该误差界限不依赖于......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（30/8420）",
     "status": "已索引出版/会议记录",
@@ -588,7 +588,7 @@
     "abstract_en": "Objective. Personalized transcranial electrical stimulation (tES) has gained growing attention due to the substantial inter-individual variability in brain anatomy and physiology. While previous reviews have discussed the physiological mechanisms and clinical applications of tES, there remains a critical gap in up-to-date syntheses focused on the computational modeling frameworks that enable individualized stimulation optimization. Approach. This review presents a comprehensive overview of recent advances in computational techniques supporting personalized tES. We systematically examine developments in forward modeling for simulating individualized electric fields, as well as inverse modeling approaches for optimizing stimulation parameters. We critically evaluate progress in head modeling pipelines, optimization algorithms, and the integration of multimodal brain data. Main results. Recent advances have substantially accelerated the construction of subject-specific head conductor models and expanded the landscape of optimization methods, including multi-objective optimization and brain network-informed optimization. These advances allow for dynamic and individualized stimulation planning, moving beyond empirical trial-and-error approaches.Significance. By integrating the latest developments in computational modeling for personalized tES, this review highlights current challenges, emerging opportunities, and future directions for achieving precision neuromodulation in both research and clinical contexts.",
     "abstract_zh": "客观。由于大脑解剖学和生理学的巨大个体差异，个性化经颅电刺激（tES）越来越受到关注。虽然之前的评论已经讨论了 tES 的生理机制和临床应用，但在专注于实现个性化刺激优化的计算建模框架的最新合成中仍然存在关键差距。方法。这篇综述全面概述了支持个性化 tES 的计算技术的最新进展。我们系统地研究了用于模拟个性化电场的正向建模以及用于优化刺激参数的逆向建模方法的进展......",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 4,
+    "cited_by_count": 6,
     "topics": [
       "多模态与大语言模型",
       "医学影像与脑疾病诊断"
@@ -779,7 +779,7 @@
     "openalex_author_id": "https://openalex.org/A5038486986",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 7,
+    "cited_by_count": 8,
     "publication_types": "article",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -980,6 +980,143 @@
     ],
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_foundation",
+    "primary_category": "脑电基础大模型与自监督预训练"
+  },
+  {
+    "title": "Harnessing Spectrum Video for Subject-Level Few-Shot and Cross-Montage EEG Generalization",
+    "title_en": "Harnessing Spectrum Video for Subject-Level Few-Shot and Cross-Montage EEG Generalization",
+    "title_zh": "利用光谱视频进行个体级少样本及跨拼接脑电图泛化",
+    "year": 2026,
+    "venue": "International Conference on Machine Learning",
+    "authors": [
+      "Wei Wang",
+      "Fang He",
+      "Yifan Li",
+      "Wanying Qu",
+      "Yawei Li",
+      "Quanying Liu",
+      "Yanwei Fu"
+    ],
+    "doi": "",
+    "dblp_key": "",
+    "paper_url": "https://proceedings.mlr.press/v306/wang26bt.html",
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26bt/wang26bt.pdf",
+    "source_url": "https://openalex.org/W7238723064",
+    "abstract_en": "Existing EEG models are limited by electrode heterogeneity and rigid \"channel-first\" architectures that treat sensors as independent features. We propose Brain Signal Rendering (BSR), which reinterprets EEG as a physical projection of neural activity and transforms raw signals into structured spatiotemporal tensors (termed Spectrum Videos), enabling the transfer of rich priors from video foundation models. By utilizing VideoMAE for self-supervised pre-training, BSR learns robust, layout-agnostic spatiotemporal representations that preserve neural topology. We further employ subject-level few-shot learning and introduce cross-montage fine-tuning to rigorously evaluate generalization across subjects and electrode configurations. Experiments show that VideoMAE model integrated with the BSR framework significantly outperforms state-of-the-art spectrum based methods, providing a scalable and data-efficient foundation for generalizable EEG modeling. Our code is available at https://github.com/yanweifu-sii/BSR-VideoMAE.",
+    "abstract_zh": "现有的 EEG 模型受到电极异质性和僵硬的“通道优先”架构的限制，这些架构将传感器视为独立特征。我们提出了脑信号渲染（BSR），它将 EEG 重新解释为神经活动的物理投影，并将原始信号转换为结构化的时空张量（称为频谱视频），使得可以从视频基础模型中转移丰富的先验知识。通过利用 VideoMAE 进行自监督预训练，BSR 学习稳健的、布局无关的时空表示，保留神经拓扑结构。我们进一步采用受试者级少样本学习，并引入跨蒙版微调，以严格评估不同受试者和电极配置之间的泛化能力。实验结果表明...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "脑电基础大模型"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5078854583，2026-12-29更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "quanying_liu_55f966e53663d91c",
+    "global_record_id": "55f966e53663d91c",
+    "scholar_id": "quanying_liu",
+    "scholar_name": "刘泉影",
+    "scholar_ids": [
+      "quanying_liu"
+    ],
+    "scholar_names": [
+      "刘泉影"
+    ],
+    "source_record_ids": [
+      "quanying_liu_55f966e53663d91c"
+    ],
+    "resource_ids": [
+      "res_gh_9095a748c609"
+    ],
+    "code_urls": [
+      "https://github.com/yanweifu-sii/BSR-VideoMAE"
+    ],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "quanying_liu": {
+        "category_id": "eeg_foundation",
+        "label": "脑电基础大模型与自监督预训练",
+        "scholar_name": "刘泉影",
+        "secondary_tags": [
+          "脑电基础大模型"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "刘泉影：脑电基础大模型与自监督预训练"
+    ],
+    "resource_status": "已关联公开资源入口",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_foundation",
+    "primary_category": "脑电基础大模型与自监督预训练"
+  },
+  {
+    "title": "A continuous cost–efficiency trade-off spectrum governs brain-wide communication and cognitive reconfiguration",
+    "title_en": "A continuous cost–efficiency trade-off spectrum governs brain-wide communication and cognitive reconfiguration",
+    "title_zh": "连续的成本–效率权衡谱支配全脑通信和认知重构",
+    "year": 2026,
+    "venue": "Proceedings of the National Academy of Sciences",
+    "authors": [
+      "Kaining Peng",
+      "Zixiang Luo",
+      "Zhu Zhuo",
+      "Shengyuan Cai",
+      "Yinuo Zhang",
+      "Quanying Liu"
+    ],
+    "doi": "10.1073/pnas.2612026123",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1073/pnas.2612026123",
+    "pdf_url": "https://doi.org/10.1073/pnas.2612026123",
+    "source_url": "https://openalex.org/W7127066585",
+    "abstract_en": "Flexible cognition requires the brain to balance efficient information transfer across distributed regions against communication cost, but how this balance is dynamically reconfigured as cognitive demand changes remains unclear. Here, we inferred whole-brain effective connectivity from fMRI within a framework that generates a family of data-consistent network solutions. This revealed a continuous cost-efficiency spectrum spanning distributed, high-efficiency regimes and localized, low-cost regimes. Resting-state effective connectivity lay near a knee of this spectrum and close to the best attainable cost-efficiency boundary, indicating an operating point with low cost and high efficiency while preserving additional communication properties that may be advantageous under complex functional demands. During cognitive tasks, brain networks shifted along the same spectrum toward higher-cost, higher-efficiency regimes, driven mainly by stronger between-network communication. In major depressive disorder, this task-evoked shift was attenuated, suggesting reduced access to efficient communication regimes under cognitive demand. Together, these findings identify a continuous cost-efficiency spectrum underlying large-scale brain communication and advance the study of brain cost-efficiency trade-offs from static descriptions of single networks to dynamic positioning and reconfiguration along a common spectrum.",
+    "abstract_zh": "灵活的认知要求大脑在分布式区域之间高效传递信息与通信成本之间取得平衡，但随着认知需求的变化，这种平衡如何被动态重新配置仍不清楚。在这里，我们在一个能够生成一系列数据一致网络解的框架下，从fMRI中推断了全脑有效连接。这揭示了一个连续的成本-效率谱，横跨分布式高效率状态和局部低成本状态。静息状态下的有效连接位于这一谱的拐点附近，并接近可实现的最佳成本-效率边界，这表明其操作点具有低成本、高效率，同时保持额外的通信特性……",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "医学影像与脑疾病诊断"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5078854583，2026-12-29更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "quanying_liu_94a3e7dad27d9d9c",
+    "global_record_id": "94a3e7dad27d9d9c",
+    "scholar_id": "quanying_liu",
+    "scholar_name": "刘泉影",
+    "scholar_ids": [
+      "quanying_liu"
+    ],
+    "scholar_names": [
+      "刘泉影"
+    ],
+    "source_record_ids": [
+      "quanying_liu_94a3e7dad27d9d9c"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "quanying_liu": {
+        "category_id": "eeg_foundation",
+        "label": "脑电基础大模型与自监督预训练",
+        "scholar_name": "刘泉影",
+        "secondary_tags": [
+          "医学影像与脑疾病诊断"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "刘泉影：脑电基础大模型与自监督预训练"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
     "category_id": "eeg_foundation",
     "primary_category": "脑电基础大模型与自监督预训练"
   },
@@ -1272,7 +1409,7 @@
     "abstract_en": "Offline meta-reinforcement learning leverages static datasets to enable agents to generalize to unseen environments by combining offline efficiency with meta-learning adaptability, yet it faces key challenges from context and policy distribution shifts. These issues hinder agents from adapting to online environments, and are further exacerbated under sparse-reward settings. As a result, agents often become trapped in an inherent pattern dilemma, failing to achieve robust generalization. In this work, we propose a novel framework that integrates information-theoretic task representation learning with a Transformer-based stochastic world model. Our approach extracts task-defining latent variables that are invariant to behavior policy, thereby effectively mitigating the context distribution shift. To further handle policy shift and model exploitation, we apply a conservative value penalty to imagination-based rollouts, preventing the policy from exploiting model inaccuracies while maintaining robust adaptation. Extensive evaluations demonstrate that our method outperforms state-of-the-art approaches, with superior stability and generalization under out-of-distribution and sparse-reward settings.",
     "abstract_zh": "离线元强化学习利用静态数据集，通过将离线效率与元学习适应性相结合，使智能体能够泛化到未见过的环境，但它面临着来自上下文和策略分配变化的关键挑战。这些问题阻碍了智能体适应在线环境，并且在稀疏奖励设置下进一步加剧。结果，智能体经常陷入固有的模式困境，无法实现稳健的泛化。在这项工作中，我们提出了一种新颖的框架，它将信息论任务表示学习与基于 Transformer 的随机世界模型相结合。我们的方法提取对行为策略不变的任务定义潜在变量，从而......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 1,
+    "cited_by_count": 2,
     "topics": [
       "强化学习与决策优化"
     ],
@@ -1336,7 +1473,7 @@
     "abstract_en": "Epileptic seizure forecasting is a clinically important yet challenging problem in epilepsy research. Existing approaches predominantly rely on neural signals such as electroencephalography (EEG), which require specialized equipment and limit long-term deployment in real-world settings. In contrast, video data provide a non-invasive and accessible alternative, yet existing video-based studies mainly focus on post-onset seizure detection, leaving seizure forecasting largely unexplored. In this work, we formulate a novel task of video-based epileptic seizure forecasting, where short pre-ictal video segments (3-10 seconds) are used to predict whether a seizure will occur within the subsequent 5 seconds. To address the scarcity of annotated human epilepsy videos, we propose a cross-species transfer learning framework that leverages large-scale rodent video data for auxiliary pretraining. This enables the model to capture seizure-related behavioral dynamics that generalize across species. Experimental results demonstrate that our approach achieves over 70% prediction accuracy under a strictly video-only setting and outperforms existing baselines. These findings highlight the potential of cross-species learning for building non-invasive, scalable early-warning systems for epilepsy.",
     "abstract_zh": "癫痫发作预测是癫痫研究中临床上重要但具有挑战性的问题。现有方法主要依赖于脑电图（EEG）等神经信号，这需要专门的设备并限制在现实环境中的长期部署。相比之下，视频数据提供了一种非侵入性且易于访问的替代方案，但现有的基于视频的研究主要集中于发作后癫痫发作检测，而癫痫发作预测在很大程度上尚未得到探索。在这项工作中，我们制定了一项基于视频的癫痫发作预测的新颖任务，其中使用短的发作前视频片段（3-10 秒）来预测接下来的 5 秒内是否会发生癫痫发作。为了解决注释嗡嗡声的稀缺问题......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [
       "脑电基础大模型",
       "医学影像与脑疾病诊断"
@@ -1443,6 +1580,77 @@
     ],
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_foundation",
+    "primary_category": "脑电基础大模型与自监督预训练"
+  },
+  {
+    "title": "Behavior-Guided EEG Multimodal Learning for Enhanced Addiction Diagnosis",
+    "title_en": "Behavior-Guided EEG Multimodal Learning for Enhanced Addiction Diagnosis",
+    "title_zh": "行为引导的 EEG 多模态学习以增强成瘾诊断",
+    "year": 2026,
+    "venue": "ICME",
+    "authors": [
+      "Song Wang",
+      "Ti-Fei Yuan",
+      "Yichen Yang",
+      "Xinyu Fu",
+      "Yinte Zhang",
+      "Quanying Liu",
+      "Yinuo Zhang",
+      "Kexin Lou",
+      "Yi Zhang"
+    ],
+    "doi": "10.1109/ICME66108.2026.11791575",
+    "dblp_key": "conf/icmcs/ZhangZWFYZYLL26",
+    "paper_url": "https://doi.org/10.1109/ICME66108.2026.11791575",
+    "pdf_url": "",
+    "source_url": "https://dblp.org/rec/conf/icmcs/ZhangZWFYZYLL26",
+    "abstract_en": "Substance Use Disorders (SUDs) are highly heterogeneous and impose a substantial burden on individuals and society. However, current diagnostic pipelines still rely heavily on subjective clinical self-reports and coarse EEG indices, offering limited insight into how neural dynamics relate to multidimensional behavioral phenotypes. We introduce a behavior-guided contrastive multimodal learning framework that explicitly aligns resting-state EEG signals with behavioral metrics to learn a shared, interpretable EEG–behavior embedding space. The EEG network is used as a plug-and-play backbone, and a crossmodal InfoNCE objective with regularization shapes behavior-aligned EEG embeddings that can be deployed using EEG alone at inference. On a multi-center dataset of N = 744 subjects (healthy controls, methamphetamine use disorder, heroin use disorder), our framework achieves 94.1% accuracy on a three-way cross-disease classification task, outperforming functional connectivity features and strong unimodal deep learning baselines. Furthermore, clustering on the multimodal embeddings reveals robust EEG–behavior subgroups and provides a modality-agnostic scaffold for integrating additional neural readouts via lightweight mapping networks.",
+    "abstract_zh": "物质使用障碍（SUDs）具有高度异质性，对个人和社会造成了重大负担。然而，当前的诊断流程仍然在很大程度上依赖主观的临床自我报告和粗略的脑电图（EEG）指标，对神经动态如何与多维行为表型相关的理解有限。我们提出了一种行为指导的对比多模态学习框架，该框架明确将静息态脑电信号与行为指标对齐，以学习共享且可解释的EEG–行为嵌入空间。脑电网络被用作可插拔的骨干网络，并通过带正则化的跨模态InfoNCE目标形成与行为对齐的EEG嵌入，这些嵌入在推理时可以仅使用EEG进行部署。在一个多...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "多模态与大语言模型",
+      "医学影像与脑疾病诊断"
+    ],
+    "verification": "DBLP官方SPARQL作者PID核验（30/8420，2026-12-29更新）",
+    "status": "已索引出版/会议记录",
+    "source_kind": "dblp_sparql_verified",
+    "record_id": "quanying_liu_b7e0949dbedc8b69",
+    "global_record_id": "b7e0949dbedc8b69",
+    "scholar_id": "quanying_liu",
+    "scholar_name": "刘泉影",
+    "scholar_ids": [
+      "quanying_liu"
+    ],
+    "scholar_names": [
+      "刘泉影"
+    ],
+    "source_record_ids": [
+      "quanying_liu_b7e0949dbedc8b69"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "quanying_liu": {
+        "category_id": "eeg_foundation",
+        "label": "脑电基础大模型与自监督预训练",
+        "scholar_name": "刘泉影",
+        "secondary_tags": [
+          "多模态与大语言模型",
+          "医学影像与脑疾病诊断"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "刘泉影：脑电基础大模型与自监督预训练"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
     "category_id": "eeg_foundation",
     "primary_category": "脑电基础大模型与自监督预训练"
   },
@@ -2065,7 +2273,7 @@
     "paper_url": "https://doi.org/10.48550/ARXIV.2606.17742",
     "pdf_url": "https://arxiv.org/pdf/2606.17742",
     "source_url": "https://dblp.org/rec/journals/corr/abs-2606-17742",
-    "abstract_en": "Whole-brain 4D fMRI generation is valuable for modeling functional brain dynamics, yet existing fMRI foundation models mainly target representation learning and downstream prediction rather than conditional predictive generation. We introduce BrainWorld, a structural-prior-conditioned generative model for whole-brain 4D fMRI dynamics. BrainWorld uses sMRI as subject-level anatomical context to guide future fMRI generation, integrating structural information into the denoising process rather than treating it as a parallel modality. Evaluated on 22 datasets spanning diverse cohorts and brain states, BrainWorld generates stable 4D fMRI trajectories up to 400 frames, improves downstream performance through generated-example augmentation, and learns transferable multimodal representations that outperform baselines. Together, these results establish BrainWorld as a condition-aware generative framework for long-horizon brain dynamics modeling and multimodal representation learning.",
+    "abstract_en": "Whole-brain four-dimensional functional magnetic resonance imaging (4D fMRI) generation is valuable for modeling functional brain dynamics, yet existing fMRI foundation models mainly target representation learning and downstream prediction rather than conditional predictive generation. We introduce BrainWorld, a structural-prior-conditioned generative model for whole-brain 4D fMRI dynamics. BrainWorld uses structural magnetic resonance imaging (sMRI) as subject-level anatomical context and past functional connectivity as recent dynamic context to guide future fMRI generation, integrating both structural and functional conditions into the denoising process. Using 22 datasets for model development and evaluation, BrainWorld supports autoregressive generation of up to 400 frames, improves downstream performance through generated-example augmentation, and learns transferable multimodal representations that outperform baselines. Together, these results establish BrainWorld as a condition-aware generative framework for long-horizon brain dynamics modeling and multimodal representation learning.",
     "abstract_zh": "全脑 4D fMRI 生成对于功能性大脑动力学建模很有价值，但现有的 fMRI 基础模型主要针对表征学习和下游预测，而不是条件预测生成。我们介绍 BrainWorld，一种用于全脑 4D fMRI 动力学的结构先验生成模型。 BrainWorld 使用 sMRI 作为受试者级解剖背景来指导未来的 fMRI 生成，将结构信息集成到去噪过程中，而不是将其视为并行模态。 BrainWorld 对涵盖不同群体和大脑状态的 22 个数据集进行了评估，生成多达 400 帧的稳定 4D fMRI 轨迹，通过生成示例增强来提高下游性能，并让...",
     "abstract_source": "openalex_verified",
     "cited_by_count": 11,
@@ -2212,6 +2420,93 @@
     "dblp_key": "journals/ijon/LiLYYSTL26"
   },
   {
+    "title": "ChineseEEG-2:An EEG Dataset for Multimodal Semantic Alignment and Neural Decoding during Reading and Listening",
+    "title_en": "ChineseEEG-2:An EEG Dataset for Multimodal Semantic Alignment and Neural Decoding during Reading and Listening",
+    "title_zh": "ChineseEEG-2：一个用于阅读和聆听时多模态语义对齐和神经解码的脑电数据集",
+    "year": 2026,
+    "venue": "UC San Diego",
+    "authors": [
+      "Sitong Chen",
+      "Beiqianyi Li",
+      "Cuilin He",
+      "Dongyang Li",
+      "MeiLing Wu",
+      "Xinke Shen",
+      "Song Wang",
+      "Xuetao Wei",
+      "Xindi Wang",
+      "Haiyan Wu",
+      "Quanying Liu"
+    ],
+    "doi": "10.82901/nemar.nm001331",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.82901/nemar.nm001331",
+    "pdf_url": "https://doi.org/10.82901/nemar.nm001331",
+    "source_url": "https://openalex.org/W7250394657",
+    "abstract_en": "ChineseEEG-2 is a BIDS conversion of raw 128-channel scalp EEG recordings from 12 participants who either listened to (8 participants) or read aloud (4 participants) two Chinese literary works, The Little Prince and Garnett Dream. The dataset supports research on multimodal semantic alignment and neural decoding during reading and listening. It contains 427 continuous BrainVision runs recorded with an EGI HydroCel Geodesic Sensor Net, with per-session 3D electrode positions.",
+    "abstract_zh": "ChineseEEG-2 是一项将 12 名参与者的原始 128 通道头皮脑电图 (EEG) 记录转换为 BIDS 格式的数据集。这些参与者中有 8 人听读，4 人朗读两部中文文学作品：《小王子》和《加内特的梦想》。该数据集支持在阅读和听觉过程中对多模态语义对齐和神经解码的研究。它包含 427 次连续的 BrainVision 记录，这些记录是使用 EGI HydroCel 地球仪传感网记录的，并提供每次实验的 3D 电极位置。",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "脑机接口与神经解码",
+      "多模态与大语言模型"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5038486986，2026-12-29更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "xinke_shen_180fe6c76eb1b31a",
+    "global_record_id": "180fe6c76eb1b31a",
+    "scholar_id": "xinke_shen",
+    "scholar_name": "沈新科",
+    "scholar_ids": [
+      "xinke_shen",
+      "quanying_liu"
+    ],
+    "scholar_names": [
+      "沈新科",
+      "刘泉影"
+    ],
+    "source_record_ids": [
+      "xinke_shen_180fe6c76eb1b31a"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "xinke_shen": {
+        "category_id": "eeg_benchmark",
+        "label": "脑电基准、数据与评测",
+        "scholar_name": "沈新科",
+        "secondary_tags": [
+          "脑机接口与神经解码",
+          "多模态与大语言模型"
+        ],
+        "confidence": "medium",
+        "note": ""
+      },
+      "quanying_liu": {
+        "category_id": "eeg_foundation",
+        "label": "脑电基础大模型与自监督预训练",
+        "scholar_name": "刘泉影",
+        "secondary_tags": [
+          "脑机接口与神经解码",
+          "多模态与大语言模型"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "沈新科：脑电基准、数据与评测",
+      "刘泉影：脑电基础大模型与自监督预训练"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_benchmark",
+    "primary_category": "脑电基准、数据与评测"
+  },
+  {
     "title": "CoFlu-Brain: An fMRI Connectivity Foundation Model with Cofluctuation-Based Pretraining",
     "title_en": "CoFlu-Brain: An fMRI Connectivity Foundation Model with Cofluctuation-Based Pretraining",
     "title_zh": "CoFlu-Brain：具有基于共波动的预训练的 fMRI 连接基础模型",
@@ -2334,6 +2629,73 @@
     ],
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_foundation",
+    "primary_category": "脑电基础大模型与自监督预训练"
+  },
+  {
+    "title": "EEG-World: Context-Conditioned Dynamics of the Watching Brain",
+    "title_en": "EEG-World: Context-Conditioned Dynamics of the Watching Brain",
+    "title_zh": "EEG-世界：观看脑的情境条件动态",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": [
+      "Junxiang Zhang",
+      "Jiayu Zuo",
+      "Wenhao Ye",
+      "Junfeng Xia",
+      "Xiang Chen",
+      "Mo Wang",
+      "Quanying Liu"
+    ],
+    "doi": "10.48550/arxiv.2611.32825",
+    "dblp_key": "",
+    "paper_url": "https://arxiv.org/abs/2611.32825",
+    "pdf_url": "https://arxiv.org/pdf/2611.32825",
+    "source_url": "https://openalex.org/W7239737284",
+    "abstract_en": "Brain encoding models predict neural responses from audiovisual input, but typically overlook how ongoing brain activity shapes an individual's response. We introduce EEG-World, a recurrent world model that forecasts 10 seconds of EEG band-power dynamics from 6 seconds of preceding EEG and the subsequent audiovisual stimulus. Pretrained on continuous EEG, EEG-World learns shared neural dynamics and adapts to unseen individuals through lightweight subject-specific readouts. Using 2,584 hours of EEG from 78 participants, we show that nonlinear recurrent forecasting surpasses strong history-aware linear baselines at scale. EEG-World achieves a forecasting correlation of 0.261 versus 0.233 for the strongest history-and-video linear model, with a 3.3-second forecasting-horizon advantage. Its learned dynamics transfer to unseen participants, outperforming the linear baseline in 23 of 24 individuals after calibration. While ongoing EEG history accounts for most predictive performance, controlled stimulus analyses reveal an additional video-dependent component. This component also enables evaluation of visual representations, with V-JEPA 2 improving clip-locked prediction by 35% over combined CLIP and DINOv2 features. Our results demonstrate the value of transferable neural dynamics for individual EEG forecasting and highlight the importance of separating state-driven from stimulus-driven predictability.",
+    "abstract_zh": "脑编码模型能够根据视听输入预测神经反应，但通常忽略了持续脑活动如何影响个体的反应。我们介绍了 EEG-World，一种递归的世界模型，它可以根据前 6 秒的 EEG 以及随后呈现的视听刺激，预测 10 秒的 EEG 频段功率动态。EEG-World 在连续 EEG 数据上进行预训练，学习共享的神经动态，并通过轻量级的个体特定读出适应未见过的个体。利用 78 名参与者的 2,584 小时 EEG 数据，我们展示了非线性递归预测在大规模数据上超越了强有力的历史感知线性基线。EEG-World 的预测相关系数达到 0.261，而最强的历史和视频线性模型为 0.233，...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "脑电基础大模型"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5078854583，2026-12-29更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "quanying_liu_a59146653cde1f8a",
+    "global_record_id": "a59146653cde1f8a",
+    "scholar_id": "quanying_liu",
+    "scholar_name": "刘泉影",
+    "scholar_ids": [
+      "quanying_liu"
+    ],
+    "scholar_names": [
+      "刘泉影"
+    ],
+    "source_record_ids": [
+      "quanying_liu_a59146653cde1f8a"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "quanying_liu": {
+        "category_id": "eeg_foundation",
+        "label": "脑电基础大模型与自监督预训练",
+        "scholar_name": "刘泉影",
+        "secondary_tags": [
+          "脑电基础大模型"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "刘泉影：脑电基础大模型与自监督预训练"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
     "category_id": "eeg_foundation",
     "primary_category": "脑电基础大模型与自监督预训练"
   },
@@ -2598,7 +2960,7 @@
     "abstract_en": "Stochastic differential equations (SDEs) are effective tools for modelling various real-world phenomena, ranging from chemical reactions to neural dynamics. In this paper, we propose a flow-matching-based SDE learning framework, called FlowSDE, to model the non-equilibrium dynamics and identify its critical state transitions. FlowSDE combines conditional flow matching and physical constraints to construct data-driven representations of the system's evolution, capturing mean-field potentials and detecting transition points. We validate FlowSDE with various dynamical systems, demonstrating its ability to uncover latent transition points and predict transitions with greater accuracy. We also compare FlowSDE with traditional early warning signals (e.g. variance, lag-1 autocorrelation (lag-1 AC)) in epileptor models, highlighting the robustness of our approach under non-stationary or noisy conditions. Overall, the FlowSDE framework offers an interpretable, flexible and robust solution to characterize and forecast complex dynamics, with a wide range of potential applications in neuroscience and other fields. This article is part of the theme issue 'Critical transitions and intelligent control in complex systems'.",
     "abstract_zh": "随机微分方程 (SDE) 是模拟各种现实世界现象（从化学反应到神经动力学）的有效工具。在本文中，我们提出了一种基于流匹配的 SDE 学习框架，称为 FlowSDE，用于对非平衡动力学进行建模并识别其关键状态转换。 FlowSDE 结合了条件流匹配和物理约束来构建系统演化的数据驱动表示，捕获平均场势并检测转变点。我们使用各种动态系统验证 FlowSDE，展示其发现潜在转变点并更准确地预测转变的能力。我们还将 FlowSDE 与传统的预警信号进行了比较...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "topics": [
       "医学影像与脑疾病诊断"
     ],
@@ -2734,7 +3096,7 @@
     "abstract_en": "Functional near-infrared spectroscopy (fNIRS) provides portable and spatially localized measurements of cortical hemodynamics, but differences in channel count, probe layout, signal distribution, and task type hinder joint pretraining across datasets. We introduce GeoNIRS, a geometry-aware framework that uses source-detector locations as a shared spatial reference across heterogeneous probe layouts. GeoNIRS compresses variable-size channel sets into a fixed-size latent representation and employs bidirectional HbO/HbR cross-reconstruction with contiguous temporal masking. GeoNIRS-base is pretrained on eight heterogeneous datasets, while GeoNIRS-large scales to 22 datasets. Neither downstream data nor labels are used during pretraining, enabling evaluation under a strict cross-task setting. To our knowledge, GeoNIRS is the first fNIRS framework to explicitly model physical channel geometry during joint pretraining across heterogeneous channel configurations, and the first to provide complete source code and downloadable pretrained checkpoints. We evaluate GeoNIRS on eight held-out tasks spanning clinical and auditory assessment, pain and affective processing, semantic decoding, and motor function. GeoNIRS achieves the highest task-averaged balanced accuracy among the evaluated conventional machine-learning, fNIRS-specific, general time-series, and fNIRS pretraining baselines. Compared with random initialization, pretraining improves average balanced accuracy by 4.12 percentage points under linear probing and 3.30 points under full fine-tuning, with larger benefits when labels are scarce. GeoNIRS also remains robust to missing input channels. Geometry perturbations and pretraining ablations further show that both channel geometry and cross-chromophore reconstruction contribute to the learned representations.",
     "abstract_zh": "功能性近红外光谱（fNIRS）提供了皮层血流动力学的便携式和空间定位测量，但通道数量、探头布局、信号分布和任务类型的差异阻碍了跨数据集的联合预训练。我们介绍了GeoNIRS，一种几何感知框架，它使用光源-探测器位置作为异构探头布局之间的共享空间参考。GeoNIRS将可变大小的通道集合压缩为固定大小的潜在表示，并采用双向HbO/HbR交叉重建与连续时间掩码。GeoNIRS-base在八个异构数据集上进行预训练，而GeoNIRS-large扩展到22个数据集。预训练期间不使用下游数据或标签，从而使…",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 0,
+    "cited_by_count": 2,
     "topics": [
       "脑机接口与神经解码",
       "医学影像与脑疾病诊断"
@@ -2943,7 +3305,7 @@
     "abstract_en": "Self-supervised fMRI foundation models have shown promising transfer performance, yet most rely on predefined region-level parcellations that discard fine-grained voxel information and introduce atlas-dependent biases. We propose Omni-fMRI, an atlas-free foundation model that operates directly on voxel-level signals. To enable scalable pretraining on 49,497 fMRI sessions across nine datasets, Omni-fMRI introduces a dynamic patching mechanism that substantially reduces computational cost while preserving informative spatial structure. To support reproducibility and fair comparison, we establish a comprehensive benchmark suite spanning 11 datasets and a diverse set of resting-state and task-based fMRI tasks. Experimental results demonstrate that Omni-fMRI consistently outperforms existing foundation models, providing a scalable and reproducible framework for atlas-free brain representation learning. Code and logs are available.",
     "abstract_zh": "自监督功能磁共振成像基础模型已经显示出有希望的传输性能，但大多数依赖于预定义的区域级分割，这些分割会丢弃细粒度的体素信息并引入依赖于图谱的偏差。我们提出了 Omni-fMRI，这是一种直接对体素级信号进行操作的无图谱基础模型。为了对跨 9 个数据集的 49,497 个 fMRI 会话进行可扩展的预训练，Omni-fMRI 引入了动态修补机制，可大幅降低计算成本，同时保留信息丰富的空间结构。为了支持可重复性和公平比较，我们建立了一个全面的基准套件，涵盖 11 个数据集以及一组不同的静息状态和基于任务的 fMRI 任务。实验结果表明...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 18,
+    "cited_by_count": 21,
     "topics": [
       "医学影像与脑疾病诊断"
     ],
@@ -3038,7 +3400,7 @@
     "openalex_author_id": "https://openalex.org/A5038486986",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 13,
+    "cited_by_count": 16,
     "publication_types": "preprint",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -3403,7 +3765,7 @@
     "abstract_en": "Neuromorphic devices are designed to replicate the energy-efficient information processing advantages found in biological neural networks by emulating the working mechanisms of neurons and synapses. However, most existing neuromorphic devices focus primarily on functionally mimicking biological synapses, with insufficient emphasis on ion transport mechanisms. This limitation makes it challenging to achieve the complexity and connectivity inherent in biological systems, such as ephaptic coupling. Here, an ionic biomimetic synaptic device based on a flexible ion-gel nanofiber network is proposed, which transmits information and enables ephaptic coupling through capacitance formation by ion transport with an extremely low energy consumption of just 6 femtojoules. The hysteretic ion transport behavior endows the device with synaptic-like memory effects, significantly enhancing the performance of the reservoir computing system for classifying the MNIST handwritten digit dataset and demonstrating high efficiency in edge learning. More importantly, the devices in an array establish communication connections, exhibiting global oscillatory behaviors similar to ephaptic coupling in biological neural networks. This connectivity enables the array to perform working memory tasks, paving the way for developing brain-like systems characterized by high complexity and vast connectivity.",
     "abstract_zh": "神经形态设备旨在通过模拟神经元和突触的工作机制来复制生物神经网络中的节能信息处理优势。然而，大多数现有的神经形态设备主要关注功能模仿生物突触，而对离子传输机制的重视不够。这种限制使得实现生物系统固有的复杂性和连接性（例如触觉耦合）变得具有挑战性。这里，提出了一种基于柔性离子凝胶纳米纤维网络的离子仿生突触装置，该装置通过离子传输形成的电容来传输信息并实现触觉耦合，且能耗极低。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 44,
+    "cited_by_count": 48,
     "topics": [
       "脉冲神经网络与类脑计算"
     ],
@@ -3610,7 +3972,7 @@
     "abstract_en": "Retrieval-Augmented Generation (RAG) has been proven to be an effective approach to address the hallucination problem in large language models (LLMs). In current RAG systems, LLMs typically need to synthesize knowledge provided by two main external sources (user prompts and an external database) to generate a final answer. When the knowledge provided by the user conflicts with that retrieved from the database, a critical question arises: Does the LLM favor one knowledge source over the other when generating the answer? In this paper, we are the first to unveil a new phenomenon, Authority Bias, where the LLMs tend to favor the knowledge provided by the user even when it deviates from the facts; this new phenomenon is rigorously evidenced via our novel and comprehensive characterization of Authority Bias in six widely used LLMs and across diverse task scenarios. We propose a novel dataset specifically designed for detecting Authority Bias, called the Authority Bias Detection Dataset (ABDD), and introduce new, detailed metrics to measure Authority Bias. To mitigate Authority bias, we finally propose the Conflict Detection Enhanced Query (CDEQ) framework. We identify the sentences and atomic information that generate conflicts, perform a credibility assessment on the conflicting paragraphs, and ultimately enhance the query to detect perturbed text, thereby reducing Authority bias. Comparative experiments with widely used mitigation methods demonstrate that CDEQ exhibits both effectiveness and advancement, significantly enhancing the robustness of RAG systems.",
     "abstract_zh": "李宇轩，郭新伟，高嘉世，陈冠华，赵翔宇，张嘉欣，刘全英，吴海燕，姚鑫，魏雪涛。计算语言学协会第 63 届年会论文集（第一卷：长论文）。 2025 年。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 25,
+    "cited_by_count": 27,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -3747,12 +4109,12 @@
     "doi": "10.1038/s41380-025-02892-7",
     "dblp_key": "",
     "paper_url": "https://doi.org/10.1038/s41380-025-02892-7",
-    "pdf_url": "",
+    "pdf_url": "https://doi.org/10.17605/osf.io/g9bct",
     "source_url": "https://openalex.org/W4406614868",
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 29,
+    "cited_by_count": 30,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5078854583）",
     "status": "已索引出版记录",
@@ -3832,7 +4194,7 @@
     "openalex_author_id": "https://openalex.org/A5038486986",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 11,
+    "cited_by_count": 12,
     "publication_types": "data-paper",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -4129,7 +4491,7 @@
     "openalex_author_id": "",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 10,
+    "cited_by_count": 11,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "代表论文/官方页面",
@@ -4291,7 +4653,7 @@
     "abstract_en": "Human decision-making in cognitive tasks and daily life exhibits considerable variability, shaped by factors such as task difficulty, individual preferences, and personal experiences. Understanding this variability across individuals is essential for uncovering the perceptual and decision-making mechanisms that humans rely on when faced with uncertainty and ambiguity. We present a computational framework BAM (Boundary Alignment & Manipulation framework) that combines perceptual boundary sampling in ANNs and human behavioral experiments to systematically investigate this phenomenon. Our perceptual boundary sampling algorithm generates stimuli along ANN decision boundaries that intrinsically induce significant perceptual variability. The efficacy of these stimuli is empirically validated through large-scale behavioral experiments involving 246 participants across 116,715 trials, culminating in the variMNIST dataset containing 19,943 systematically annotated images. Through personalized model alignment and adversarial generation, we establish a reliable method for simultaneously predicting and manipulating the divergent perceptual decisions of pairs of participants. This work bridges the gap between computational models and human individual difference research, providing new tools for personalized perception analysis.",
     "abstract_zh": "人类在认知任务和日常生活中的决策表现出相当大的可变性，受到任务难度、个人偏好和个人经历等因素的影响。了解个体之间的这种差异对于揭示人类在面对不确定性和模糊性时所依赖的感知和决策机制至关重要。我们提出了一个计算框架 BAM（边界对齐和操纵框架），它结合了 ANN 中的感知边界采样和人类行为实验来系统地研究这种现象。我们的感知边界采样算法沿着 ANN 决策边界生成刺激，本质上会引起显着的感知变化。效率...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 4,
+    "cited_by_count": 5,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（30/8420）",
     "status": "已索引出版/会议记录",
@@ -4373,7 +4735,7 @@
     "openalex_author_id": "https://openalex.org/A5038486986",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 39,
+    "cited_by_count": 46,
     "publication_types": "article",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -4487,7 +4849,7 @@
     "abstract_en": "Text-to-Image (T2I) diffusion models exhibit concerning tendencies to generate harmful imagery that perpetuates social biases and stereotypes, posing significant ethical risks in real-world applications. While existing mitigation approaches predominantly employ black-box methodologies through dataset augmentation or constrained fine-tuning, they face critical limitations, including high data acquisition costs and potential exacerbation of stereotypes during model retraining. Inspired by neuroscience principles where neurological dysfunction often stems from aberrant neural activation patterns, we propose a novel framework, StereoClinic, targeting the root cause of stereotype generation through direct neural intervention. Our solution introduces two synergistic components: Diffusion Deep Taylor Decomposition (DDTD) for precisely localizing stereotype-related neurons via Layer-wise Relevance Propagation (LRP) attribution analysis, and Stereotype Neuron Suppression (SNS) implementing targeted activation damping to neutralize bias propagation. Through extensive empirical evaluations across multiple bias dimensions, we demonstrate that our method achieves significant stereotype mitigation without compromising image quality or requiring additional training data. This neuro-inspired approach establishes a new paradigm for model interpretability and ethical alignment in generative AI systems.",
     "abstract_zh": "文本到图像（T2I）传播模型表现出产生有害图像的倾向，这些图像会延续社会偏见和刻板印象，在现实世界的应用中带来重大的道德风险。虽然现有的缓解方法主要通过数据集扩充或受限微调来采用黑盒方法，但它们面临着关键的限制，包括高昂的数据获取成本和模型再训练期间刻板印象的潜在加剧。受神经科学原理的启发，神经功能障碍通常源于异常的神经激活模式，我们提出了一个新的框架，StereoClinic，通过直接神经干预来针对刻板印象生成的根本原因。我们的解决方案介绍...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 1,
+    "cited_by_count": 2,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（30/8420）",
     "status": "已索引出版/会议记录",
@@ -4990,7 +5352,7 @@
     "abstract_en": "Predators attack across diverse spatiotemporal scales, prompting prey to respond through simple motor reactions (e.g., fleeing) or more complex cognitive processes (e.g., strategic planning). Recent studies suggest that escape relies on two distinct circuits: the reactive and cognitive fear circuits. However, their specific roles in different stages of escaping remain unclear. In this study, we recorded SEEG from epilepsy patients while they performed a modified flight initiation distance task. We identified cognitive fear regions, including the vmPFC and hippocampus, that encoded threat levels during the information processing stage. In the actual escaping stage, especially under rapid attack, the reactive fear circuit, including the midcingulate cortex and amygdala, was prominently activated. Notably, under rapid attack, we observed significant theta-band information flow from the amygdala to the vmPFC, suggesting dynamic communication between the reactive and cognitive fear circuits. These findings illuminate the distinct and complementary roles of the reactive and cognitive fear circuits in facilitating successful human escape.",
     "abstract_zh": "作者在虚拟逃生任务中使用人类 SEEG 记录来识别认知和反应性恐惧回路分别在威胁评估和逃生决策中的作用。他们进一步揭示了快速攻击过程中从杏仁核到 vmPFC 的 Theta 带流。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 3,
+    "cited_by_count": 4,
     "topics": [
       "脑机接口与神经解码",
       "医学影像与脑疾病诊断"
@@ -5250,7 +5612,7 @@
     "openalex_author_id": "https://openalex.org/A5038486986",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "publication_types": "conference-paper",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -5429,7 +5791,7 @@
     "abstract_en": "Effective connectivity (EC), indicative of the causal interactions between brain regions, is fundamental to understanding information processing in the brain. Traditional approaches, which infer EC from neural responses to stimulations, are not suited for mapping whole-brain EC in humans due to being invasive and having limited spatial coverage of stimulations. To address this gap, we present Neural Perturbational Inference (NPI), a data-driven framework designed to map EC across the entire brain. NPI employs an artificial neural network trained to learn large-scale neural dynamics as a computational surrogate of the brain. NPI maps EC by perturbing each region of the surrogate brain and observing the resulting responses in all other regions. NPI captures the directionality, strength, and excitatory/inhibitory properties of brain-wide EC. Our validation of NPI, using models having ground-truth EC, shows its superiority over Granger causality and dynamic causal modeling. Applying NPI to resting-state fMRI data from diverse datasets reveals consistent and structurally supported EC. Further validation using a cortico-cortical evoked potentials dataset reveals a significant correlation between NPI-inferred EC and real stimulation propagation pathways. By transitioning from correlational to causal understandings of brain functionality, NPI marks a stride in decoding the brain's functional architecture and facilitating both neuroscience research and clinical applications.",
     "abstract_zh": "有效连接（EC）表示大脑区域之间的因果相互作用，是理解大脑信息处理的基础。传统方法根据对刺激的神经反应推断 EC，但由于具有侵入性且刺激的空间覆盖范围有限，因此不适合绘制人类全脑 EC。为了解决这一差距，我们提出了神经扰动推理（NPI），这是一种数据驱动的框架，旨在绘制整个大脑的 EC 地图。 NPI 采用经过训练的人工神经网络来学习大规模神经动力学，作为大脑的计算替代品。 NPI 通过扰乱替代大脑的每个区域并观察所有其他区域的反应来绘制 EC 地图......",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 56,
+    "cited_by_count": 58,
     "topics": [
       "医学影像与脑疾病诊断"
     ],
@@ -5575,7 +5937,7 @@
     "openalex_author_id": "https://openalex.org/A5038486986",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 21,
+    "cited_by_count": 23,
     "publication_types": "data-paper",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -6102,7 +6464,7 @@
     "abstract_en": "Understanding how the brain represents visual information is a fundamental challenge in neuroscience and artificial intelligence. While AI-driven decoding of neural data has provided insights into the human visual system, integrating multimodal neuroimaging signals, such as EEG, MEG, and fMRI, remains a critical hurdle due to their inherent spatiotemporal misalignment. Current approaches often analyze these modalities in isolation, limiting a holistic view of neural representation. In this study, we introduce BrainFLORA, a unified framework for integrating cross-modal neuroimaging data to construct a shared neural representation. Our approach leverages multimodal large language models (MLLMs) augmented with modality-specific adapters and task decoders, achieving state-of-the-art performance in joint-subject visual retrieval task and has the potential to extend multitasking. Combining neuroimaging analysis methods, we further reveal how visual concept representations align across neural modalities and with real world object perception. We demonstrate that the brain's structured visual concept representations exhibit an implicit mapping to physical-world stimuli, bridging neuroscience and machine learning from different modalities of neural imaging. Beyond methodological advancements, BrainFLORA offers novel implications for cognitive neuroscience and brain-computer interfaces (BCIs). Our code is available at https://github.com/ncclab-sustech/BrainFLORA.",
     "abstract_zh": "了解大脑如何表示视觉信息是神经科学和人工智能的基本挑战。虽然人工智能驱动的神经数据解码提供了对人类视觉系统的洞察，但由于其固有的时空错位，集成多模态神经影像信号（例如脑电图、脑磁图和功能磁共振成像）仍然是一个关键障碍。当前的方法通常单独分析这些模式，限制了神经表征的整体视图。在这项研究中，我们引入了 BrainFLORA，这是一个统一的框架，用于整合跨模式神经影像数据以构建共享的神经表示。我们的方法利用多模态大语言模型（MLLM），并通过特定模态的适配器和任务进行增强...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 23,
+    "cited_by_count": 25,
     "topics": [
       "脑机接口与神经解码",
       "多模态与大语言模型",
@@ -6548,7 +6910,7 @@
     "openalex_author_id": "",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 17,
+    "cited_by_count": 20,
     "publication_types": "",
     "candidate_source": true,
     "source_kind": "中国985/211高校情感计算与脑电方向全景名单（2026-11-15）",
@@ -6620,8 +6982,8 @@
       "刘泉影：脑电基础大模型与自监督预训练"
     ],
     "dblp_key": "journals/corr/abs-2512-21881",
-    "abstract_en": "Foundation models are emerging as a powerful paradigm for fMRI analysis, but current approaches face a dual bottleneck of data- and training-efficiency. Atlas-based methods aggregate voxel signals into fixed regions of interest, reducing data dimensionality but discarding fine-grained spatial details, and requiring extremely large cohorts to train effectively as general-purpose foundation models. Atlas-free methods, on the other hand, operate directly on voxel-level information - preserving spatial fidelity but are prohibitively memory- and compute-intensive, making large-scale pre-training infeasible. We introduce SLIM-Brain (Sample-efficient, Low-memory fMRI Foundation Model for Human Brain), a new atlas-free foundation model that simultaneously improves both data- and training-efficiency. SLIM-Brain adopts a two-stage adaptive design: (i) a lightweight temporal extractor captures global context across full sequences and ranks data windows by saliency, and (ii) a 4D hierarchical encoder (Hiera-JEPA) learns fine-grained voxel-level representations only from the top-$k$ selected windows, while deleting about 70% masked patches. Extensive experiments across seven public benchmarks show that SLIM-Brain establishes new state-of-the-art performance on diverse tasks, while requiring only 4 thousand pre-training sessions and approximately 30% of GPU memory comparing to traditional voxel-level methods.",
-    "abstract_source": "arxiv_api",
+    "abstract_en": "Foundation models are emerging as a powerful paradigm for fMRI analysis; however, current approaches are hindered by a dual bottleneck in data and computational efficiency. Atlas-based methods aggregate voxel signals into fixed regions of interest (ROIs), which reduces dimensionality but discards fine-grained spatial details and necessitates massive cohorts for effective pre-training. Conversely, atlas-free methods operate directly on voxel-level data to preserve spatial fidelity, but their memory and compute requirements often make end-to-end voxel-level processing of full-length fMRI sequences impractical. In this work, we introduce SLIM-Brain, an atlas-free foundation model that uses a lightweight global encoder to score temporal windows from long fMRI recordings while applying voxel-level computation only to the selected windows. SLIM-Brain adopts a two-stage adaptive design: (i) a lightweight temporal extractor ranks windows by how well they represent the remainder of the recording, and (ii) a 4D hierarchical encoder (Hiera-JEPA) learns fine-grained voxel-level representations only from the top-$k$ representative windows while pruning approximately 70% of non-brain or masked units. The downstream predictor uses the voxel-level descriptor; the global encoder is used only for routing. Extensive experiments across external public benchmarks show that SLIM-Brain achieves strong performance on diverse tasks while requiring only about 4 thousand pre-training sessions and approximately 30\\% of the GPU memory used by Swin-based voxel-level models.",
+    "abstract_source": "openalex_verified",
     "pdf_url": "https://arxiv.org/pdf/2512.21881.pdf",
     "abstract_zh": "基础模型正在成为功能磁共振成像分析的强大范例，但当前的方法面临数据和训练效率的双重瓶颈。基于图集的方法将体素信号聚合到固定的感兴趣区域，降低了数据维度，但丢弃了细粒度的空间细节，并且需要非常大的队列才能有效地训练为通用基础模型。另一方面，无图集方法直接对体素级信息进行操作 - 保留空间保真度，但内存和计算密集度极高，使得大规模预训练不可行。我们推出 SLIM-Brain（用于人类大脑的样本高效、低内存 fMRI 基础模型..."
   },
@@ -7843,7 +8205,7 @@
     "abstract_en": "Active inference integrates perception, decision-making, and learning into a united theoretical framework, providing an efficient way to trade off exploration and exploitation by minimizing (expected) free energy. In this study, we asked how the brain represents values and uncertainties (novelty and variability), and resolves these uncertainties under the active inference framework in the exploration-exploitation trade-off. Twenty-five participants performed a contextual two-armed bandit task, with electroencephalogram (EEG) recordings. By comparing the model evidence for active inference and reinforcement learning models of choice behavior, we show that active inference better explains human decision-making under novelty and variability, which entails exploration or information seeking. The EEG sensor-level results show that the activity in the frontal, central, and parietal regions is associated with novelty, while the activity in the frontal and central brain regions is associated with variability. The EEG source-level results indicate that the expected free energy is encoded in the frontal pole and middle frontal gyrus and uncertainties are encoded in different brain regions but with overlap. Our study dissociates the expected free energy and uncertainties in active inference theory and their neural correlates, speaking to the construct validity of active inference in characterizing cognitive processes of human decisions. It provides behavioral and neural evidence of active inference in decision processes and insights into the neural mechanism of human decisions under uncertainties.",
     "abstract_zh": "主动推理将感知、决策和学习整合到一个统一的理论框架中，提供了一种通过最小化（预期）自由能来权衡探索和利用的有效方法。在这项研究中，我们询问大脑如何表示价值和不确定性（新颖性和可变性），并在探索-利用权衡的主动推理框架下解决这些不确定性。 25 名参与者执行了情境双臂老虎机任务，并记录了脑电图 (EEG)。通过比较主动推理和选择行为的强化学习模型的模型证据，我们表明主动推理更好地解释了人类在新颖性和可变性下的决策，w...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 13,
+    "cited_by_count": 14,
     "topics": [
       "强化学习与决策优化"
     ],
