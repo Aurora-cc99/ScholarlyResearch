@@ -281,6 +281,7 @@
   url = {https://doi.org/10.1093/COMJNL/BXAG002},
   howpublished = {Comput. J.},
   annotation = {中文辅助译名：针对稀疏点云的循环场景流估计的密集结构蒸馏},
+  abstract = {Scene flow, a key representation of motion information in 3D space, plays a critical role in numerous downstream tasks. However, existing point cloud scene flow estimation methods often experience significant performance degradation due to insufficient feature expressiveness or mismatching under sparse point cloud conditions. To alleviate these problems, we propose a novel dense structure distillation towards recurrent scene flow estimation method for sparse point clouds, significantly enhancing performance under low-density point cloud conditions through a dense structure distillation strategy. This module addresses the information loss caused by point cloud sparsity by leveraging high-quality point cloud features to effectively guide the learning of sparse point cloud feature extractors. To further refine the estimation results, a recurrent update strategy is adopted to gradually improve the accuracy and stability of scene flow estimation. Experimental results demonstrate that the proposed method achieves state-of-the-art performance on both the public FlyingThings3D and KITTI datasets, particularly under sparse point cloud conditions, and outperforms existing methods.},
 }
 
 @misc{panorama_yingming_gao_24d93e7aef86,
@@ -302,6 +303,7 @@
   url = {https://doi.org/10.1016/J.ARRAY.2026.101129},
   howpublished = {Array},
   annotation = {中文辅助译名：自适应运动位置编码的低共可见度特征匹配方法},
+  abstract = {Feature matching is a fundamental and critical problem in many computer vision applications. However, matching in scenarios with low co-visibility remains challenging. Positional changes in perspective between adjacent frames typically lead to consistent movements of features across frames which remains true even for low co-visibility scenarios. Based on this consistency, we propose a low co-visibility feature matching method with adaptive motion positional encoding. Beyond the traditional focus on texture information extraction and similarity evaluation, our approach emphasizes the importance of positional information as a key source for supporting feature point similarity. The proposed method divides the matching process into two stages: coarse matching and fine matching. Starting with coarse matching, we iteratively update the positional encodings of existing features, allowing the encodings to gradually align under a data-driven approach. This ensures that features corresponding to the same point exhibit similar positional encoding information. Finally, in the fine matching process, we will refine the matches to achieve sub-pixel accuracy. As a result, both the robustness of coarse matching and the precision of fine matching are improved. Experiments demonstrate that the proposed method provides competitive results on public datasets with fast-moving cameras and large viewpoint changes, where the limited frame rate or large temporal gap reduces the overlapping field of vi},
 }
 
 @misc{wanzeng_kong_4a4db62c1b58e28e,
@@ -334,6 +336,17 @@
   howpublished = {IEEE Journal of Biomedical and Health Informatics},
   annotation = {中文辅助译名：CoDrag：通过置信感知估计耦合标签和特征原型拖动，实现基于脑电图的情绪解码},
   abstract = {Electroencephalogram (EEG) signals have been extensively investigated as a non-invasive modality with high temporal resolution for human emotion recognition. However, a fundamental challenge lies in the inherent mismatch between EEG features and emotional labels, a phenomenon we refer to as feature-label inconsistency. Such inconsistency primarily arises from the intrinsic non-stationarity of EEG data and their high susceptibility to noise. In addition, the instability of human emotional states, such as transition lags or insufficient immersion, further exacerbates the mismatch. To address this problem, we propose a discriminative regression framework termed coupled label and feature prototype dragging (CoDrag), which jointly refines soft-label assignment and latent feature structure through confidence-aware estimation. Specifically, CoDrag constructs label distributions via positive enhancement and negative suppression, promoting inter-class separability. Meanwhile, it adaptively learns emotion-specific prototypes guided by high-confidence samples while suppressing noisy or ambiguous ones. Extensive experiments on the SEED-IV, SEED-V, and MPED datasets demonstrate that CoDrag consistently outperforms existing methods in terms of classification accuracy, particularly under challenging cross-subject settings, while maintaining robustness against noisy labels and low-quality EEG data. Moreover, the proposed framework identifies a data-driven emotional prototype structure within},
+}
+
+@misc{wanzeng_kong_d5032aa02348c4b5,
+  title = {CPM-EA-Net: A CPM-Guided Edge Adapter Network for EEG-Based Depression Detection},
+  author = {Lingfei Zeng and Hao Liu and Hiromitsu Nishizaki and Yong Kang Peng and Wanzeng Kong},
+  year = {2026},
+  doi = {10.1109/lsp.2026.3768126},
+  url = {https://doi.org/10.1109/lsp.2026.3768126},
+  howpublished = {IEEE Signal Processing Letters},
+  annotation = {中文辅助译名：CPM-EA-Net：一种用于基于EEG的抑郁症检测的CPM引导边缘适配网络},
+  abstract = {EEG has attracted increasing attention in depression detection due to its non-invasive nature, low cost, and high temporal resolution. However, existing methods usually focus on temporal feature extraction or implicit channel relationship modeling, while depression-related functional connectivity edges are not explicitly explored. To this end, this paper proposes a connectome predictive modeling-guided edge adapter network (CPM-EA-Net) for depression detection from EEG data. Specifically, positive and negative label-correlated connectome priors are constructed from alpha-band functional connectivity to capture the depression-related patterns. These priors are introduced into a learnable channel graph attention module as structural biases, enabling sample-adaptive modeling of channel connectivity. A signed edge adapter is then designed to contrast the representations respectively guided by positive and negative CPM priors, enabling the model to capture discriminative connectivity patterns. Moreover, a multi-scale grouped Transformer is used to capture EEG temporal dynamics at different granularities. The resulting temporal representation is then fused with the CPM-guided edge contexts for final classification. Experimental results on the TDBrain three-class dataset and the HUSM binary-classification dataset demonstrate that the proposed method achieves competitive performance and provides interpretable depression-related connectivity patterns.},
 }
 
 @misc{wanzeng_kong_c44bd85716bfb522,
@@ -442,13 +455,23 @@
   abstract = {Multimodal emotion recognition (MER) is essential across numerous research domains, yet real-world noise significantly degrades its performance. Existing methods rely on implicit noise adaptation, failing to explicitly disentangle emotional signals from structured noise, thus limiting robustness and generalization. To address this challenge, we propose NeuroSIFT, a biologically-inspired framework for explicit signal-noise separation based on selective inhibition mechanisms in hippocampal-prefrontal circuits. NeuroSIFT employs a semantic-mimicry noise generator to synthesize realistic noise references aligned with input semantics. A neural-circuit selective inhibition module then uses these references to explicitly decompose raw inputs into clean emotional signals and structured noise. The separated streams are processed through a dual-stream adversarial training strategy, where purified signals improve classification while suppressed noise patterns enhance adversarial robustness. Extensive experiments on multiple MER benchmarks demonstrate that NeuroSIFT consistently outperforms state-of-the-art methods, achieving up to 5.44% F1 improvement on CH-SIMSv2. These results validate the effectiveness and generalizability of our biologically-inspired design for robust MER.},
 }
 
+@misc{wanzeng_kong_b9694a2bd8a96a69,
+  title = {SMoE-GL: Hierarchical Brain-Region and Spectral-Spatial Modeling via a Sparse Mixture of Experts for Cross-Subject EEG Decoding},
+  author = {Kaiyin Lian and Zhewei Fang and Xiaoxiao Gong and Yong Kang Peng and Wanzeng Kong},
+  year = {2026},
+  doi = {10.1109/lsp.2026.3768130},
+  url = {https://doi.org/10.1109/lsp.2026.3768130},
+  howpublished = {IEEE Signal Processing Letters},
+  annotation = {中文辅助译名：SMoE-GL：通过稀疏专家混合进行的层次化脑区和频谱-空间建模，用于跨受试者EEG解码},
+}
+
 @misc{wanzeng_kong_ae296a0e3b4f7b8d,
   title = {VFM-Recon: Unlocking Cross-Domain Scene-Level Neural Reconstruction with Scale-Aligned Foundation Priors},
   author = {Wanzeng Kong and Xingrui Yang and Yuhang Ming and Tingkang Xi and Yong Peng and Cewu Lu and Lixin Yang},
   year = {2026},
   doi = {10.48550/ARXIV.2603.12657},
   url = {https://doi.org/10.48550/ARXIV.2603.12657},
-  howpublished = {CoRR},
+  howpublished = {IEEE Robotics and Automation Letters},
   annotation = {中文辅助译名：VFM-Recon：利用尺度对齐的基础先验解锁跨域场景级神经重建},
   abstract = {Scene-level neural volumetric reconstruction from monocular videos remains challenging, especially under severe domain shifts. Although recent advances in vision foundation models (VFMs) provide transferable generalized priors learned from large-scale data, their scale-ambiguous predictions are incompatible with the scale consistency required by volumetric fusion. To address this gap, we present VFM-Recon, the first attempt to bridge transferable VFM priors with scale-consistent requirements in scene-level neural reconstruction. Specifically, we first introduce a lightweight scale alignment stage that restores multi-view scale coherence. We then integrate pretrained VFM features into the neural volumetric reconstruction pipeline via lightweight task-specific adapters, which are trained for reconstruction while preserving the cross-domain robustness of pretrained representations. We train our model on ScanNet train split and evaluate on both in-distribution ScanNet test split and out-of-distribution TUM RGBD and Tanks and Temples datasets. The results demonstrate that our model achieves state-of-the-art performance across all dataset domains. In particular, on the challenging outdoor Tanks and Temples dataset, our model achieves an F1 score of 73.5 in reconstructed mesh evaluation, substantially outperforming the closest neural volumetric reconstruction competitor, SimpleRecon, with an F1 score of 35.7, as well as the closest VFM competitor, $π^3$, with an F1 score of 67.0.},
 }
@@ -769,7 +792,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2502.08373},
   url = {https://doi.org/10.48550/ARXIV.2502.08373},
-  howpublished = {CoRR},
+  howpublished = {Cognitive Neurodynamics},
   annotation = {中文辅助译名：伪装物体检测中的不确定性感知人机协作},
   abstract = {Camouflaged Object Detection (COD), the task of identifying objects concealed within their environments, has seen rapid growth due to its wide range of practical applications. A key step toward developing trustworthy COD systems is the estimation and effective utilization of uncertainty. In this work, we propose a human-machine collaboration framework for classifying the presence of camouflaged objects, leveraging the complementary strengths of computer vision (CV) models and noninvasive brain-computer interfaces (BCIs). Our approach introduces a multiview backbone to estimate uncertainty in CV model predictions, utilizes this uncertainty during training to improve efficiency, and defers low-confidence cases to human evaluation via RSVP-based BCIs during testing for more reliable decision-making. We evaluated the framework in the CAMO dataset, achieving state-of-the-art results with an average improvement of 4.56\% in balanced accuracy (BA) and 3.66\% in the F1 score compared to existing methods. For the best-performing participants, the improvements reached 7.6\% in BA and 6.66\% in the F1 score. Analysis of the training process revealed a strong correlation between our confidence measures and precision, while an ablation study confirmed the effectiveness of the proposed training policy and the human-machine collaboration strategy. In general, this work reduces human cognitive load, improves system reliability, and provides a strong foundation for advancements in real-world },
 }

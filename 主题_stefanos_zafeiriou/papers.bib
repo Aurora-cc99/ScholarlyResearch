@@ -17,6 +17,7 @@
   url = {https://doi.org/10.1007/978-3-032-31663-9_42},
   howpublished = {ICPR (4)},
   annotation = {中文辅助译名：PRISM：真实感重建和内在场景建模的统一框架},
+  abstract = {We present PRISM, a unified framework that enables multiple image generation and editing tasks in a single foundational model. Starting from a pre-trained text-to-image diffusion model, PRISM proposes an effective fine-tuning strategy to produce RGB images along with intrinsic maps (referred to as X layers) simultaneously. Unlike previous approaches, which infer intrinsic properties individually or require separate models for decomposition and conditional generation, PRISM maintains consistency across modalities by generating all intrinsic layers jointly. It supports diverse tasks, including text-to-RGBX generation, RGB-to-X decomposition, and X-to-RGBX conditional generation. Additionally, PRISM enables both global and local image editing through conditioning on selected intrinsic layers and text prompts. Extensive experiments demonstrate the competitive performance of PRISM both for intrinsic image decomposition and conditional image generation while preserving the base model's text-to-image generation capability.},
 }
 
 @misc{stefanos_zafeiriou_06e835a98cf280a3,
@@ -83,6 +84,17 @@
   howpublished = {CVPR},
   annotation = {中文辅助译名：你看到我指的是什么了吗？基于手势的以自我为中心的视频问答},
   abstract = {Understanding and answering questions based on a user's pointing gesture is essential for next-generation egocentric AI assistants. However, current Multimodal Large Language Models (MLLMs) struggle with such tasks due to the lack of gesture-rich data and their limited ability to infer fine-grained pointing intent from egocentric video. To address this, we introduce EgoPointVQA, a dataset and benchmark for gesture-grounded egocentric question answering, comprising 4000 synthetic and 400 real-world videos across multiple deictic reasoning tasks. Built upon it, we further propose Hand Intent Tokens (HINT), which encodes tokens derived from 3D hand keypoints using an off-the-shelf reconstruction model and interleaves them with the model input to provide explicit spatial and temporal context for interpreting pointing intent. We show that our model outperforms others in different backbones and model sizes. In particular, HINT-14B achieves 68.1% accuracy, on average over 6 tasks, surpassing the state-of-the-art, InternVL3-14B, by 6.6%. To further facilitate the open research, we will release the code, model, and dataset. Project page: https://yuuraa.github.io/papers/choi2026egovqa},
+}
+
+@misc{stefanos_zafeiriou_fcf3f771eb73b072,
+  title = {Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs},
+  author = {Daniel Sanchez and Tolga Birdal and Stefanos P. Zafeiriou and Simone Foti and Massimiliano Esposito},
+  year = {2026},
+  doi = {10.48550/arxiv.2612.19029},
+  url = {https://arxiv.org/abs/2612.19029},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：拟微分神经算子：非线性偏微分方程的Bony方法更优},
+  abstract = {Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in data-driven AI for Science requires models capable of rigorously resolving complex non-linear interactions. To address this, we introduce ParaNO, a Fourier-based neural operator grounded in paradifferential calculus. Crucially, ParaNO leverages Bony's decomposition to efficiently learn the cross-scale frequency interactions caused by non-linearities. Alongside our method, we introduce The Non-Linear Six (The NL6), a curated benchmark designed to systematically isolate distinct classes of algebraic non-linearities without geometric confounding. ParaNO improves over SotA baselines by $23\%$ on Navier-Stokes, by $13\%$ and $22\%$ on two benchmarks from The Well, and reduces errors by factors of $1.6\times$ to $3.7\times$ on five of the six PDEs in the NL6. Project page at circle-group.github.io/research/ParaNO.},
 }
 
 @misc{stefanos_zafeiriou_02bb650d3a50d7eb,
@@ -228,6 +240,17 @@
   abstract = {Sign language generation (SLG) aims to translate written texts into expressive sign motions, bridging communication barriers for the Deaf and Hard-of-Hearing communities. Recent studies formulate SLG within the language modeling framework using autoregressive language models, which suffer from unidirectional context modeling and slow token-by-token inference. To address these limitations, we present MaDiS, a masked-diffusion-based language model for SLG that captures bidirectional dependencies and supports efficient parallel multi-token generation. We further introduce a tri-level cross-modal pretraining scheme that jointly learns from token-, latent-, and 3D physical-space objectives to leverage complementary, multi-level sign representations. To accelerate model convergence in the fine-tuning stage, we design a novel unmasking strategy with temporal checkpoints, which restructures generation in a coarse-to-fine manner and reduces the combinatorial complexity of unmasking orders by over $10^41$ times. In addition, a mixture-of-parts embedding layer is developed to effectively fuse information stored in different part-wise sign tokens through a learnable gate and well-optimized codebooks. Extensive experiments on CSL-Daily, Phoenix-2014T, and How2Sign demonstrate that MaDiS achieves superior performance across multiple metrics, including DTW error and two newly introduced metrics, SiBLEU and SiCLIP, while delivering a 40\% higher throughput. Code and models will be publicly},
 }
 
+@misc{stefanos_zafeiriou_f38b826b81c5d22c,
+  title = {MyoBench: Benchmarking Surface Electromyography Foundation Models},
+  author = {William Raftery and Pranav Mamidanna and Konstantinos Barmpas and Stefanos P. Zafeiriou and Dario Farina},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.08199},
+  url = {https://arxiv.org/abs/2611.08199},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：MyoBench：表面肌电基础模型基准测试},
+  abstract = {sEMG foundation models have recently emerged as a promising framework for training neuromotor decoding models that transfer across users and tasks. However, they have not been compared under a single protocol that assesses transfer across tasks, electrode setups and subjects, while isolating the impact of pretraining. We introduce MyoBench, a benchmark of three pretrained sEMG foundation models (PhysioWave, TinyMyo and NeuroRVQ) on five downstream tasks across four datasets, under both intra-session and inter-subject splits. To isolate the contribution of pretraining, we compared full fine-tuning, linear probing and from-scratch training of each architecture. NeuroRVQ performed best overall, but all models degrade sharply on unseen subjects, especially on regression and high class-count classification tasks. Pretraining provided only modest gains that varied across models, tasks and splits, and were negligible for inter-subject regression. Intra-session scores therefore substantially overstated generalisation, and we recommend that future evaluations report inter-subject results and include from-scratch baselines. We release MyoBench at https://github.com/willraf/myo-bench.},
+}
+
 @misc{stefanos_zafeiriou_d495862e84c33653,
   title = {ReasonX: MLLM-Guided Intrinsic Image Decomposition},
   author = {Tuanfeng Y. Wang and Duygu Ceylan and Stefanos Zafeiriou and Anna Frühstück and Alara Dirik},
@@ -254,6 +277,7 @@
   title = {SemanticVLA: Towards Semantic Reasoning over Action Memorization via Synergistic Explicit Trace and Latent Action Planning},
   author = {Jiankang Deng and Fei Ni and Jianye Hao and Yifu Yuan and Stefanos Zafeiriou and Xianze Yao and Zibin Dong and Zhuo Chen and Shan Luo},
   year = {2026},
+  doi = {10.1109/cvpr54509.2026.01143},
   url = {https://openaccess.thecvf.com/content/CVPR2026/html/Ni_SemanticVLA_Towards_Semantic_Reasoning_over_Action_Memorization_via_Synergistic_Explicit_CVPR_2026_paper.html},
   howpublished = {CVPR},
   annotation = {中文辅助译名：SemanticVLA：通过协同显式跟踪和潜在动作规划实现动作记忆的语义推理},

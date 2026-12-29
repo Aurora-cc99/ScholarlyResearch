@@ -42,8 +42,11 @@
   title = {The Lagrangian Brain: A Constraint Mechanics of Mind and Machine},
   author = {Si Wu},
   year = {2026},
+  doi = {10.66977/xsci.2611.0012},
+  url = {https://doi.org/10.66977/xsci.2611.0012},
   howpublished = {arXiv preprint},
   annotation = {中文辅助译名：拉格朗日大脑：思维和机器的约束机制},
+  abstract = {A brain is in one state at a time, yet most of what decides its next state is absent from it: the patterns its world never produces, the statistics of a lifetime, a goal that lies ahead. In mechanics a wire acts on a bead only through a force that appears when the bead presses on it, and Lagrange computed such forces with one multiplier for each constraint. We propose that a brain follows the same mechanics. Everything a circuit knows, is told or wants is a constraint on its single state and acts through its own multiplier, which accumulates the violation and pushes the state back. Neurons and synapses carry the multipliers, each with its own time constant: inhibitory interneurons carry what never happens, adaptation the cost of staying in one state, synapses the statistics of experience, and feedback to apical dendrites the future. From this hypothesis follow Dale's law, the reciprocal wiring and balance of excitation and inhibition, the paradoxical responses of cortex and the frequencies of brain rhythms. Belief becomes the time one trajectory spends in each state, learning becomes sleep proposing laws and waking refuting the false ones, and planning becomes a wave from the goal meeting a wave from the present. Connectionism and symbolism are the limits of frozen and of instantaneous multipliers, and between them the time a circuit runs becomes the depth of its computation. A machine built on these principles, trained without gradients on 1000 solved puzzles, solves all 422},
 }
 
 @misc{wu_si_3c3d21ed71bcc00d,
@@ -90,6 +93,28 @@
   abstract = {Natural environments often change gradually, making it adaptive to bias decisions on the basis of the recent past — a phenomenon known as serial dependence1–3. Large-scale recordings during behaviour have identified that serial dependence is a common motif for decision-making, with neural representations of past experiences found throughout the brain4–11. However, it remains unclear whether this bias arises from dedicated neural circuits with history-specific computations. Using whole-brain, cellular-resolution imaging in zebrafish performing memory-guided evasive manoeuvres12–14, we identified a hierarchical circuit that maintains past information and biases future choices. Discrete attractors in the dorsal thalamus encoded the position of the most recent obstacle, maintaining a categorical memory via persistent activity lasting 10–20 s. Optogenetic manipulation of the dorsal thalamus abolished or imposed serial bias. A downstream hindbrain integrator received input from the thalamus and combined it with current sensory cues to produce graded responses reflecting multi-trial history. Leveraging a comprehensive brain atlas in zebrafish15, we constructed a whole-brain computational model that recapitulated behaviour and also predicted a key role for heterogeneous inhibitory subtypes in enabling flexible state transitions. This attractor–integrator architecture reveals a hierarchical and modular computation that unifies robust memory retention with flexible sensory integration,},
 }
 
+@misc{wu_si_6ee0b018548d39b5,
+  title = {Neural strategy of cognitive map representation informs position encoding in visual transformer},
+  author = {Tianhao Chu and Sichao He and Yuling Wu and Shutian Liang and Si Wu},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.35686},
+  url = {https://arxiv.org/abs/2611.35686},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：认知地图表示的神经策略为视觉变换器中的位置编码提供信息},
+  abstract = {Background. Band cells and grid cells coexist in the cognitive map of both biological navigation circuits and optimization-based artificial intelligence (AI) models, yet their distinct computational functions and division of labour in spatial cognition remain unclear. Methods. We combine numerical circuit simulations, theoretical analysis and neural network optimization to dissect this division of labour and to carry the resulting spatial metric into transformer position encoding. Results. Band cells perform neuron-efficient path integration, whereas grid cells form an isotropic metric representation of two-dimensional Euclidean space. Projecting two-dimensional velocity onto one-dimensional band attractors avoids the quadratic neuronal cost of tiling a two-dimensional manifold, whereas preserving isotropic Euclidean (L2) rather than axis-aligned Manhattan (L1) distances between locations requires the hexagonal symmetry of grid cells. Viewed from this cognitive-map perspective, standard positional encodings in visual transformers adopt a band-cell-like axial factorization that distorts Euclidean distances. Introducing grid-cell Euclidean metric representation into positional encoding reduces directional anisotropy more than eightfold and consistently improves recognition across five visual tasks. Conclusions. These results distill a general neural encoding principle for spatial cognition that directly advances AI vision models.},
+}
+
+@misc{wu_si_9389a0e50ab41740,
+  title = {Cognitive Map as Reference Path Measure: The Hippocampus as a Schrödinger Bridge Sampler},
+  author = {Yuhang He and Chenyu Wu and Boyu Pan and 张晓 and Dingzhou Cai and Fang Fang and Si Wu},
+  year = {2026},
+  doi = {10.48550/arxiv.2612.02373},
+  url = {https://arxiv.org/abs/2612.02373},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：认知地图作为参考路径度量：海马体作为薛定谔桥采样器},
+  abstract = {A cognitive map enables animals to recall past journeys, plan future routes, and imagine unexperienced paths. How a single neural circuit generates such diverse sequential experiences from learned knowledge remains a fundamental open question. We propose that a cognitive map defines a reference path measure, a probability distribution over sequence spaces, and that the hippocampus constructs goal-directed episodes by solving a Schrödinger bridge problem under endpoint constraints. In this framework, present cues and terminal evidence modulate sequence generation through a continuation field that evaluates path reachability to target outcomes. We demonstrate that this computation is naturally realized by hippocampal circuit dynamics: recurrent relaxation computes the continuation field, dendritic gain modulates assembly transitions, and inhibitory competition governs event completion. Furthermore, offline replay supplies internal endpoint expectations, enabling contrastive calibration of boundary representations against waking experience. Across network simulations and large-scale hippocampal electrophysiological recordings (HC-3, HC-11, and DANDI 000978), our model recovers exact path laws, reveals reusable temporal structure, accurately predicts complete-event trajectories and durations under boundary conditioning, and accounts for experience-dependent shifts in sleep replay. This work unifies attractor dynamics with conditional generative modeling, providing a shared comput},
+}
+
 @misc{wu_si_df281a26fdf91a75,
   title = {Dynamical modulation of hippocampal replay through firing rate adaptation},
   author = {Zilong Ji and Tianhao Chu and Xingsi Dong and Changmin Yu and Daniel Bush and Neil Burgess and Si Wu},
@@ -112,12 +137,26 @@
   abstract = {Decision-making requires accumulation of evidence over time, yet exactly how neural circuits implement this computation remains debated. Classical models posit that evidence accumulation is realized by ramping neural activity, whereas recent experimental findings suggest an alternative mechanism in which neural activity remains largely silent before abruptly transitioning into an active decision state. This mechanism leaves a fundamental question unanswered: how is evidence accumulated during the neural activity-silent period? To address this question, we trained excitatory–inhibitory recurrent neural networks (RNNs) with short-term synaptic plasticity (STP) on a reaction-time decision task. We found that after training, the networks learned to leverage STP to make decisions in an activity-silent manner. Disrupting STP impaired decision performance, and decoding revealed a trace of accumulated sensory evidence in synaptic efficacy. Choice-tuning analysis revealed a clear functional organization of the network, and connection-pruning analysis uncovered the coupling between choice-selective excitatory and inhibitory neural groups. Guided by the architecture of trained RNNs, we constructed a minimal neural circuit model, in which evidence accumulates in facilitated synaptic efficacy that progressively reshapes the circuit’s phase portrait, eventually driving the network state across the stability boundary and triggering a rapid transition to a choice state. We further compared a},
 }
 
+@misc{wu_si_ac0d8b8116c59a67,
+  title = {Learning Latent Skills for Hierarchical World Models},
+  author = {Muyang Lyu and Tianqiu Zhang and Fang Fang and Si Wu},
+  year = {2026},
+  doi = {10.48550/arxiv.2612.16244},
+  url = {https://arxiv.org/abs/2612.16244},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：为分层世界模型学习潜在技能},
+  abstract = {Skills provide reusable behavioral templates that humans draw on to guide their behavior while adapting their movements to different contexts. Learning such skills from videos without action labels remains challenging because latent actions capture local visual transitions, while task instructions describe goals over longer time horizons. Existing approaches often require action labels or learn skills without jointly grounding them in language and action dynamics. We introduce a latent skill model that aligns a bottom-up encoder of video-derived latent action sequences with a top-down policy conditioned on instructions. This alignment jointly learns instruction-aligned latent skills and variable-length segmentation. We integrate the learned policy with a latent action world model to build $\textbfWISH$, a hierarchical $\textbfW$orld model with $\textbfI$nstruction-aligned latent $\textbfS$kills for $\textbfH$ierarchical generation of videos through instructions, skills, and latent actions. Experiments on human and robot manipulation datasets show that $\textbfWISH$ enables skill-controlled and language-conditioned generation, improves human-to-robot video transfer, and yields stronger downstream policies on held-out datasets. These results suggest that latent skills bridge language and detailed dynamics, enabling temporally extended, transferable control of world-model generation.},
+}
+
 @misc{wu_si_8e07c92330f1,
   title = {How Finite Brains Generalize Without Bound: Spatial Memory as a Universal Computer},
   author = {Si Wu},
   year = {2026},
+  doi = {10.66977/xsci.2611.0011},
+  url = {https://doi.org/10.66977/xsci.2611.0011},
   howpublished = {arXiv preprint},
   annotation = {中文辅助译名：有限大脑如何无界泛化：空间记忆作为通用计算机},
+  abstract = {A child who has learned to add small numbers adds numbers of any length. LSTMs and Transformers trained on short sequences fail on longer ones. We trace the difference to what a learner reads when it decides. A position, a count or a time keeps taking new values as the input grows: it is a coordinate, and a learner that reads one meets in every long input values its experience never covered. Whether two things are the same has the same two answers at every size: it is a coincidence, and a learner that reads only coincidences finds in a long input nothing that short inputs lacked, so finite experience fixes its rule for every size. The memory carries the size of the input and the rule stays finite, and this determines the memory a generalizing brain can have: a memory that grows while what the learner reads of it stays finite has to look the same from every place, so it is made of cycles, and the past is reached by asking what happened when the cycles last stood where they stand now. The cycles are the grid modules, the cells that detect their return the place cells, the records the hippocampal index; a prefrontal controller moves the cycles and never sees them. Reading only coincidences costs no power: what finite experience fixes in such a learner is what Turing machines compute in step with their input, which is why a circuit that evolved to find the way home can learn arithmetic and grammar. In a network of neurons this machine of cycles is the dynamics seen through its sy},
 }
 
 @misc{wu_si_23eb392b3899e8fc,

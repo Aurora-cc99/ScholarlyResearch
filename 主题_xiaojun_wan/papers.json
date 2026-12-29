@@ -72,14 +72,14 @@
       "Xiaojun Wan"
     ],
     "doi": "10.18653/2026.findings-emnlp.1539",
-    "dblp_key": "",
+    "dblp_key": "conf/emnlp/LiYHPYW26",
     "paper_url": "https://doi.org/10.18653/2026.findings-emnlp.1539",
     "pdf_url": "https://aclanthology.org/2026.findings-emnlp.1539.pdf",
     "source_url": "https://openalex.org/W7224228577",
     "abstract_en": "AI-generated-text detectors are evaluated as classifiers, yet consequential deployments use detector outputs as evidence that people inspect, trust, contest, or use to escalate decisions.We call this mismatch the classificationevidence gap.The gap makes scalar detector scores a weak deployment interface: they hide the basis of a judgment, invite overtrust, and can turn false positives into accusations.We argue that AI-text detection should be evaluated as evidence-grounded decision support rather than as authorship proof.We introduce AGENT-XTrust, a guideline-expert detector that returns direct MetaAgent labels without target-domain scalar-cutoff calibration and converts each document-level judgment into inspectable evidence records containing local labels, rationales, confidence estimates, and linked spans.Across three domains and four generators, AGENT-XTrust preserves strong binary accuracy while producing inspectable, contestable evidence.In a controlled fixedstimulus user study, participants assigned to the full AGENT-XTrust system-and-interface package achieved 19.8 and 11.3 points higher decision accuracy than those assigned to the score-only and score-plus-explanation packages, respectively; overtrust on each condition's detector-wrong cases was 17.8 and 18.3 points lower.These results suggest a broader evaluation target for AI-text detection: not only whether a detector is correct, but whether complete detector-and-evidence packages support reliable human decisions under uncertainty.• We introduce AGENT-XTrust, which converts document-level detection into structured ev-idence records linking guideline cues, local labels, confidence estimates, rationales, and spans. 1• We evaluate classification quality, evidence quality, and human reliance quality, showing that AGENT-XTrust preserves strong detector accuracy, produces inspectable evidence, and that participants assigned to its complete assistance package achieve higher decision accuracy and lower overtrust than participants assigned to the two baseline packages.",
     "abstract_zh": "人工智能生成的文本检测器被评估为分类器，但随后的部署使用检测器输出作为人们检查、信任、竞争或升级决策的证据。我们称这种不匹配为分类证据差距。这种差距使标量检测器得分成为一个薄弱的部署界面：它们隐藏了判断的基础，导致过度信任，并可能将误报变成指控。我们认为人工智能文本检测应该被评估为基于证据的决策支持，而不是作者身份证明。我们介绍AGENT-XTrust 是一种指南专家检测器，无需目标域标量截止校准即可返回直接 MetaAgent 标签，并将每个文档级判断转换为可检查的证据记录，其中包含...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5029568096）",
     "status": "已索引出版记录",
@@ -133,12 +133,12 @@
     "doi": "10.1609/AAAI.V40I41.40793",
     "dblp_key": "conf/aaai/ZhangHW26",
     "paper_url": "https://doi.org/10.1609/AAAI.V40I41.40793",
-    "pdf_url": "",
+    "pdf_url": "https://ojs.aaai.org/index.php/AAAI/article/download/40793/44754",
     "source_url": "https://dblp.org/rec/conf/aaai/ZhangHW26",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "cited_by_count": 0,
+    "abstract_en": "Large language models sometimes inadvertently reproduce passages that are copyrighted, exposing downstream applications to legal risk. Most existing studies for inference-time defences focus on surface-level token matching and rely on external blocklists or filters, which add deployment complexity and may overlook semantically paraphrased leakage. In this work, we reframe copyright infringement mitigation as intrinsic semantic-space control and introduce SCOPE, an inference-time method that requires no parameter updates or auxiliary filters. Specifically, the sparse autoencoder (SAE) projects hidden states into a high-dimensional, near-monosemantic space; benefiting from this representation, we identify a copyright-sensitive subspace and clamp its activations during decoding. Experiments on widely recognized benchmarks show that SCOPE mitigates copyright infringement without degrading general utility. Further interpretability analyses confirm that the isolated subspace captures high-level semantics.",
+    "abstract_zh": "大型语言模型有时会无意中复制受版权保护的内容，使下游应用面临法律风险。现有的大多数推理时防护研究主要关注表层的词元匹配，并依赖外部黑名单或过滤器，这增加了部署的复杂性，且可能忽略语义上的改写泄露。在本工作中，我们将版权侵犯缓解重新定义为内在语义空间控制，并引入了 SCOPE，一种在推理时无需参数更新或辅助过滤器的方法。具体而言，稀疏自编码器（SAE）将隐藏状态投射到高维、近单义的空间；受益于这种表示，我们能够识别版权敏感子空间并进行 cl...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 4,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -196,12 +196,12 @@
     "doi": "10.18653/V1/2026.FINDINGS-ACL.273",
     "dblp_key": "conf/acl/ZhengWW26a",
     "paper_url": "https://doi.org/10.18653/V1/2026.FINDINGS-ACL.273",
-    "pdf_url": "",
+    "pdf_url": "https://aclanthology.org/2026.findings-acl.273.pdf",
     "source_url": "https://dblp.org/rec/conf/acl/ZhengWW26a",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "cited_by_count": 0,
+    "abstract_en": "The proliferation of Large Vision-Language Models (LVLMs) has exacerbated concerns regarding model misappropriation and license violations. Malicious users may deploy open-source models as black boxes and falsely claim ownership, sparking significant community interest in fingerprinting techniques for copyright authentication. Current fingerprinting methods largely follow a backdoor-based paradigm, employing specific inputs to elicit predetermined abnormal text outputs. However, such direct distortion of the model’s original predictions compromises modality alignment and inevitably degrades multimodal capabilities, leading to an inherent trade-off between robustness and harmlessness. To address these challenges, we investigate whether it is possible to embed robust fingerprints while maximally preserving the original normal outputs of the model. We propose a Synonym-Aware Logit Shaping Fingerprint (SALSF). The core insight of SALSF lies in reshaping the probability distribution of semantically similar long-tail tokens within the logits space while ensuring the original top-1 prediction token and its probability remain approximately invariant. By elevating the overall prediction probability of the semantic cluster to a level distinctly higher than the natural baseline, our approach stealthily embeds the fingerprint and mitigates the disruption to modality alignment. Experimental results demonstrate that SALSF maintains multimodal performance and substantially enhances fingerprint robustness, offering a novel paradigm for the intellectual property protection of LVLMs.",
+    "abstract_zh": "大型视觉-语言模型（LVLMs）的普及加剧了关于模型滥用和许可证违规的担忧。恶意用户可能将开源模型作为黑箱部署，并虚假宣称所有权，这引发了社区对版权认证指纹技术的强烈兴趣。目前的指纹识别方法在很大程度上遵循基于后门的范式，使用特定输入来引发预定的异常文本输出。然而，这种对模型原始预测的直接扭曲会破坏模态对齐，并不可避免地降低多模态能力，从而导致稳健性与无害性之间的固有权衡。为了解决这些挑战，我们研究是否能够……",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 3,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -244,6 +244,66 @@
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "category_id": "general_nlp_ai",
     "primary_category": "自然语言处理、多模态学习与通用方法"
+  },
+  {
+    "title": "Direct Trajectory Optimization for Inference-Time Alignment of Text-to-Image Diffusion Models",
+    "title_en": "Direct Trajectory Optimization for Inference-Time Alignment of Text-to-Image Diffusion Models",
+    "title_zh": "用于文本到图像扩散模型推理时对齐的直接轨迹优化",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": [
+      "Huixuan Zhang",
+      "Li Lin",
+      "Junzhe Zhang",
+      "Xiaojun Wan"
+    ],
+    "doi": "10.48550/arxiv.2611.11821",
+    "dblp_key": "",
+    "paper_url": "https://arxiv.org/abs/2611.11821",
+    "pdf_url": "https://arxiv.org/pdf/2611.11821",
+    "source_url": "https://openalex.org/W7225757860",
+    "abstract_en": "Alignment of text-to-image diffusion models with reward functions is a key challenge in controllable generation. Existing approaches typically rely on optimizing model inputs or fine-tuning denoising networks, which requires computationally expensive backpropagation through large denoising models. In this work, we propose Direct Trajectory Optimization (DTO), a training-free framework that performs alignment by directly optimizing the sampling trajectory of diffusion models. Specifically, DTO treats intermediate denoising scores and sampled noise as the optimization variables, eliminating the need for gradients through the denoising network. To mitigate the out-of-distribution problem, we introduce Reward-Optimized Score Guidance, which interpolates between the optimized scores and the pretrained model predictions to stabilize sampling, while providing a provable theoretical guarantee of reward improvement under constrained distributions. Empirically, DTO improves alignment performance across three diffusion models on two benchmarks, outperforming existing inference-time alignment methods while maintaining high efficiency. These results suggest that trajectory-level optimization is a promising direction for efficient and effective diffusion model alignment.",
+    "abstract_zh": "将文本到图像扩散模型与奖励函数对齐是可控生成中的一个关键挑战。现有方法通常依赖于优化模型输入或微调去噪网络，这需要通过大型去噪模型进行计算代价高昂的反向传播。在这项工作中，我们提出了直接轨迹优化（DTO），这是一种无需训练的框架，通过直接优化扩散模型的采样轨迹来实现对齐。具体来说，DTO 将中间去噪评分和采样噪声作为优化变量，从而消除了通过去噪网络计算梯度的需求。为了缓解分布外问题，我们引入了奖励优化评分引导（Reward-Optimized Score Guidance），它...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5029568096，2026-12-29更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "xiaojun_wan_5e99a8b7c9963047",
+    "global_record_id": "5e99a8b7c9963047",
+    "scholar_id": "xiaojun_wan",
+    "scholar_name": "万小军",
+    "scholar_ids": [
+      "xiaojun_wan"
+    ],
+    "scholar_names": [
+      "万小军"
+    ],
+    "source_record_ids": [
+      "xiaojun_wan_5e99a8b7c9963047"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "xiaojun_wan": {
+        "category_id": "affect_int_llm",
+        "label": "情感大模型、知识推理与评测基准",
+        "scholar_name": "万小军",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "万小军：情感大模型、知识推理与评测基准"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "affect_int_llm",
+    "primary_category": "情感大模型、知识推理与评测基准"
   },
   {
     "title": "PROS: Towards Compute-Efficient RLVR via Rollout Prefix Reuse",
@@ -318,13 +378,15 @@
     "doi": "10.18653/V1/2026.ACL-LONG.1900",
     "dblp_key": "conf/acl/LiW26",
     "paper_url": "https://doi.org/10.18653/V1/2026.ACL-LONG.1900",
-    "pdf_url": "",
+    "pdf_url": "https://aclanthology.org/2026.acl-long.1900.pdf",
     "source_url": "https://dblp.org/rec/conf/acl/LiW26",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "cited_by_count": 0,
-    "topics": [],
+    "abstract_en": "While large language models have achieved remarkable success in various natural language processing tasks, their potential in grammatical error correction remains underexplored. Recent work has applied reinforcement learning with rule-based rewards to CGEC, but these approaches rely on coarse-grained binary signals (exact match or not) that fail to capture fine-grained quality distinctions among correction candidates. In this paper, we propose Edit-Aware Reward Model (EARM) , a novel reward modeling framework that explicitly incorporates edit-awareness into preference learning for CGEC. EARM introduces a dual-granularity training objective that jointly optimizes sentence-level and token-level weighted Bradley-Terry ranking losses, where edit tokens receive higher importance weights. When integrated with GRPO, our approach achieves 61.29/63.08 on FCGEC/NaCGEC (single output), and 65.04/64.59 with best-of-16 reranking, surpassing previous best by 5.41 and 1.80 points. Extensive experiments demonstrate that learned edit-aware rewards significantly outperform rule-based alternatives for CGEC preference optimization.",
+    "abstract_zh": "虽然大型语言模型在各种自然语言处理任务中取得了显著成功，但其在语法错误纠正方面的潜力仍未得到充分探索。近期的研究将基于规则的奖励与强化学习应用于连续语法错误纠正（CGEC），但这些方法依赖于粗粒度的二元信号（完全匹配或不匹配），无法捕捉纠正候选项之间的细粒度质量差异。在本文中，我们提出了编辑感知奖励模型（Edit-Aware Reward Model, EARM），这是一种新颖的奖励建模框架，它将编辑感知明确地融入到CGEC的偏好学习中。EARM 引入了双粒度训练目标，同时优化句子级和词元级加权的Bradley-Terry排序损失，其中edi...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 2,
+    "topics": [
+      "强化学习与决策优化"
+    ],
     "verification": "DBLP官方SPARQL作者PID核验（07/1521）",
     "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
@@ -444,14 +506,15 @@
     "doi": "10.18653/V1/2026.FINDINGS-ACL.982",
     "dblp_key": "conf/acl/HuHWFLLSZW26",
     "paper_url": "https://doi.org/10.18653/V1/2026.FINDINGS-ACL.982",
-    "pdf_url": "",
+    "pdf_url": "https://aclanthology.org/2026.findings-acl.982.pdf",
     "source_url": "https://dblp.org/rec/conf/acl/HuHWFLLSZW26",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "cited_by_count": 0,
+    "abstract_en": "Automatic evaluation is crucial yet challenging for open-ended natural language generation, especially when rule-based metrics are infeasible. Compared with traditional methods, the recent LLM-as-a-Judge paradigms enable better and more flexible evaluation, and show promise as generative reward models for reinforcement learning. However, prior work has revealed a notable gap between their seemingly impressive benchmark performance and actual effectiveness in RL practice. We attribute this issue to some limitations in existing studies, including the dominance of pairwise evaluation and inadequate optimization of evaluation criteria. Therefore, we propose **CE-RM-4B**, a pointwise generative reward model trained with a dedicated two-stage rollout method, and adopting unified query-based criteria. Using only about 5.7K high-quality data curated from the open-source preference dataset, our CE-RM-4B achieves superior performance on diverse reward model benchmarks, especially in Best-of-N scenarios, and delivers more effective improvements in downstream RL practice.",
+    "abstract_zh": "自动评估对于开放式自然语言生成至关重要，但也具有挑战性，尤其是在基于规则的指标不可行时。与传统方法相比，最近的“以大模型作为评审”范式能够提供更好且更灵活的评估，并显示出作为强化学习生成奖励模型的潜力。然而，先前的工作揭示了其表面上令人印象深刻的基准表现与在强化学习实践中的实际效果之间存在显著差距。我们将这一问题归因于现有研究中的一些局限性，包括成对评估的主导地位以及评估标准优化不足。因此，我们提出了**CE-RM-4B**，一种使用专门的两阶段方法训练的点式生成奖励模型...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 5,
     "topics": [
-      "强化学习与决策优化"
+      "强化学习与决策优化",
+      "多模态与大语言模型"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（07/1521）",
     "status": "已索引出版/会议记录",
@@ -507,12 +570,12 @@
     "doi": "10.18653/V1/2026.ACL-LONG.545",
     "dblp_key": "conf/acl/XuZW26",
     "paper_url": "https://doi.org/10.18653/V1/2026.ACL-LONG.545",
-    "pdf_url": "",
+    "pdf_url": "https://aclanthology.org/2026.acl-long.545.pdf",
     "source_url": "https://dblp.org/rec/conf/acl/XuZW26",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "cited_by_count": 0,
+    "abstract_en": "Diffusion Large Language Models (DLLMs) generate text via iterative masked-token denoising, supporting parallel prediction and bidirectional context modeling. Despite these advantages, decoding remains challenging: many tokens appear predictable early, yet single-step predictions are often unstable, exhibiting temporal oscillations or overconfidence, making it difficult to determine which tokens can be safely committed. To address these challenges, we propose DecoCal , a Decoding framework that explicitly performs Calibration of token-level confidence across diffusion steps and leverages the calibrated results to guide decoding decisions. Specifically, DecoCal aggregates historical predictions to maintain calibrated confidence, triggering unmasking only when a token is sufficiently stable, while a remasking mechanism allows revision of premature commitments. This calibration-based design enables early decoding of reliably converged tokens while deferring or correcting unstable ones, balancing reliability and speed. Experiments on multiple DLLMs and benchmarks show that DecoCal improves generation accuracy compared to existing strategies. Our results highlight the importance of temporal calibration in unlocking the full potential of diffusion-based language generation.",
+    "abstract_zh": "扩散大型语言模型（DLLMs）通过迭代掩码标记去噪生成文本，支持并行预测和双向上下文建模。尽管具有这些优势，解码仍然具有挑战性：许多标记在早期看似可预测，但单步预测往往不稳定，表现为时间振荡或过度自信，使得难以确定哪些标记可以安全提交。为了解决这些挑战，我们提出了DecoCal，一种解码框架，它在扩散步骤中显式执行标记级置信度校准，并利用校准结果指导解码决策。具体来说，DecoCal汇总历史预测以保持校准后的置信度，从而触发...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 1,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -580,7 +643,7 @@
     "abstract_en": "With the rapid advancement of multimodal large language models (MLLMs), models have demonstrated increasingly powerful multimodal capabilities. However, whether MLLMs trained through statistical learning can truly understand the causal relationships underlying the real world remains a key research question. In recent years, numerous multimodal causal reasoning datasets have been proposed. Nevertheless, these datasets are either limited in scale or constructed from synthetic images and videos, cartoon-based content, or other non-realistic multimodal sources. To address these limitations, we collect real-world videos and construct DMC-CF-Static, a large-scale benchmark for multimodal causal counterfactual reasoning. Furthermore, to mitigate issues such as data contamination in traditional static evaluation, we represent causal events using causal graphs and propose the Dynamic Graph Intervention (DGI) framework to build the dynamic evaluation benchmark DMC-CF-Dynamic from DMC-CF-Static. Experimental results on the overall DMC-CF, which includes both static and dynamic evaluation benchmarks, demonstrate that the multimodal causal reasoning capabilities of current multimodal large language models in real-world scenarios still require substantial improvement.",
     "abstract_zh": "随着多模态大型语言模型（MLLMs）的快速发展，这些模型表现出了越来越强大的多模态能力。然而，通过统计学习训练的MLLMs是否能够真正理解现实世界背后的因果关系仍然是一个关键的研究问题。近年来，已经提出了大量的多模态因果推理数据集。然而，这些数据集要么规模有限，要么由合成图像和视频、基于卡通的内容或其他非现实的多模态资源构建。为了解决这些限制，我们收集了真实世界的视频，并构建了DMC-CF-Static，这是一个用于多模态因果反事实推理的大规模基准。此外，为了减轻i...",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -639,12 +702,12 @@
     "doi": "10.1145/3801548",
     "dblp_key": "journals/tomccap/ZhangZYW26",
     "paper_url": "https://doi.org/10.1145/3801548",
-    "pdf_url": "",
+    "pdf_url": "https://doi.org/10.1145/3801548",
     "source_url": "https://dblp.org/rec/journals/tomccap/ZhangZYW26",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "cited_by_count": 0,
+    "abstract_en": "News image captioning requires model to generate an informative caption rich in entities, with the news image and the associated news article. Current MLLMs still bear limitations in handling entity information in news image captioning tasks. Besides, generating high-quality news image captions requires a tradeoff between sufficiency and conciseness of textual input information. To explore the potential of MLLMs, we propose an Entity-Aware Multimodal Alignment (EAMA) based approach for News Image Captioning. Our approach first aligns the MLLM with two extra alignment tasks: Entity-Aware Sentence Selection task and Entity Selection task, together with News Image Captioning task. The aligned MLLM will utilize the additional entity-related information extracted by itself to supplement the textual input while generating news image captions. Our approach achieves better results than all previous models on two mainstream news image captioning datasets.",
+    "abstract_zh": "新闻图像字幕生成要求模型利用新闻图像及相关的新闻文章生成包含丰富实体信息的有信息量的字幕。目前，多模态大型语言模型（MLLMs）在处理新闻图像字幕生成任务中的实体信息方面仍存在局限性。此外，生成高质量的新闻图像字幕需要在文本输入信息的充分性和简洁性之间进行权衡。为了探索MLLM的潜力，我们提出了一种基于实体感知多模态对齐（EAMA）的新闻图像字幕生成方法。我们的方法首先通过两个额外的对齐任务：实体感知句子选择任务和实体选择任务，与新闻图像字幕生成任务一起，对MLLM进行对齐。经对齐的MLLM将利用额外的实体相关信息...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 4,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -834,7 +897,7 @@
     "abstract_en": "Current large language models (LLMs) often suffer from hallucination issues, i,e, generating content that appears factual but is actually unreliable.A typical hallucination detection pipeline involves response decomposition (i.e., claim extraction), query generation, evidence collection (i.e., search or retrieval), and claim verification.However, existing methods exhibit limitations in the first two stages, such as context loss during claim extraction and low specificity in query generation, resulting in degraded performance across the hallucination detection pipeline.In this work, we introduce JointCQ 1 , a joint claim-and-query generation framework designed to construct an effective and efficient claim-query generator.Our framework leverages elaborately designed evaluation criteria to filter synthesized training data, and finetunes a language model for joint claim extraction and query generation, providing reliable and informative inputs for downstream search and verification.Experimental results demonstrate that our method outperforms previous methods on multiple open-domain QA hallucination detection benchmarks, advancing the goal of more trustworthy and transparent language model systems.",
     "abstract_zh": "当前的大语言模型（LLM）经常遭受幻觉问题，即生成看似事实但实际上不可靠的内容。典型的幻觉检测流程涉及响应分解（即声明提取）、查询生成、证据收集（即搜索或检索）和声明验证。然而，现有方法在前两个阶段表现出局限性，例如声明提取期间的上下文丢失和查询生成时的特异性较低，导致整个幻觉检测的性能下降在这项工作中，我们介绍了 JointCQ 1，这是一个联合声明和查询生成框架，旨在构建有效且高效的声明查询生成器。我们的框架利用...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 1,
+    "cited_by_count": 2,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（07/1521）",
     "status": "已索引出版/会议记录",
@@ -1082,12 +1145,12 @@
     "doi": "10.18653/V1/2026.ACL-LONG.1025",
     "dblp_key": "conf/acl/ZhangW26",
     "paper_url": "https://doi.org/10.18653/V1/2026.ACL-LONG.1025",
-    "pdf_url": "",
+    "pdf_url": "https://aclanthology.org/2026.acl-long.1025.pdf",
     "source_url": "https://dblp.org/rec/conf/acl/ZhangW26",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "cited_by_count": 0,
+    "abstract_en": "As large language models (LLMs) demonstrate remarkable capabilities across a wide range of tasks, ensuring the safety of their outputs is increasingly critical. To mitigate the risk of policy-violating responses, numerous guardrail models have been developed for harmful-content detection. While effective on short outputs, existing guardrails degrade on long-form responses, reflecting limited semantic understanding and weak robustness to contextual noise. To address these limitations, we propose RST-Guarder, an inference-time method that improves harmful-content detection for long-form inputs without additional data curation or model training. RST-Guarder first applies a RST parser to long-form inputs to get discourse-level semantic relations among segments, and subsequently performs hierarchical probabilistic inference to aggregate segment-level safety scores produced by pre-trained guardrail models. We evaluate RST-Guarder across multiple benchmarks and a diverse set of widely used guardrail models. Experimental results demonstrate that RST-Guarder consistently improves harmful-content detection on long-form inputs, while significantly reducing false positives that incorrectly classify benign content as harmful.",
+    "abstract_zh": "随着大型语言模型（LLM）在广泛任务中展示出卓越的能力，确保其输出的安全性变得越来越重要。为了降低政策违规响应的风险，已经开发了许多用于有害内容检测的防护模型。虽然这些防护措施在短文本输出中有效，但在长文本响应中表现下降，这反映出其语义理解有限且对上下文噪声的鲁棒性较弱。为了解决这些局限性，我们提出了RST-Guarder，这是一种推理阶段方法，可在无需额外数据整理或模型训练的情况下改善长文本输入的有害内容检测。RST-Guarder首先对长文本输入应用RST解析器，以获得话语层面的语义关系...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 1,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（07/1521）",
     "status": "已索引出版/会议记录",
@@ -1145,7 +1208,7 @@
     "abstract_en": "NVFP4 is a recently introduced hardware-supported FP4 format that improves the fidelity of 4-bit quantization through fine-grained block scales. However, existing NVFP4 scale initialization methods still primarily rely on AbsMax initialization, which leaves a noticeable gap to the optimal solution. To address this, we propose ScaleSweep, a simple and efficient scale optimization method that sweeps over feasible block scale candidates and selects the candidate that minimizes a target objective. We further provide a theoretical analysis of NVFP4 quantization and derive both lower and upper bounds for the required sweep range under mean square error (MSE) and weighted mean square error (WMSE) between the original tensor and the quantized reconstructed tensor. The proposed bounds substantially reduce the sweep space while preserving the optimal candidate, enabling negligible overhead compared with the baseline quantization operators. Experiments on Llama and Qwen models demonstrate that ScaleSweep consistently improves quantization performance over existing initialization methods and further narrows the gap to full precision. In particular, under aggressive end-to-end quantization of weights, activations, KV cache, and query states, ScaleSweep preserves more than 93% of the full-precision performance.",
     "abstract_zh": "NVFP4 是一种近期推出的硬件支持的 FP4 格式，它通过细粒度的块尺度提高了 4 位量化的精度。然而，现有的 NVFP4 尺度初始化方法仍主要依赖 AbsMax 初始化，这与最优解之间存在明显差距。为了解决这一问题，我们提出了 ScaleSweep，一种简单高效的尺度优化方法，它在可行的块尺度候选值中进行扫描，并选择能够最小化目标函数的候选值。我们进一步提供了 NVFP4 量化的理论分析，并推导了在原始张量与量化重构之间的均方误差（MSE）和加权均方误差（WMSE）下所需扫描范围的下界和上界。",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 0,
+    "cited_by_count": 5,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -1271,7 +1334,7 @@
     "abstract_en": "The remarkable visual fidelity of recent commercial video generative models, such as Sora and Veo, renders robust AI-generated video detection increasingly essential to prevent synthetic content from being indistinguishable from real videos and exploited for disinformation. However, existing detectors often fail due to an over-reliance on increasingly realistic semantic features, neglecting subtle spectral artifacts. In this paper, we propose SpecSem-Net, the first framework to introduce a semantic-guided spectral denoising mechanism specifically for high-fidelity AI-generated video detection. Specifically, we design a spectral module to extract high-frequency features via Fourier-Transform based filtering. Furthermore, to reduce misjudgments arising from spectral noise, we employ a Gated Merging Mechanism to adaptively fuse semantic context, effectively mitigating spectral noise. Additionally, to evaluate detector performance on the latest top-tier generative models, we construct a comprehensive benchmark comprising 5 SOTA commercial generators. Extensive experiments demonstrate that SpecSem-Net outperforms existing methods, achieving accuracies of 87.25% and 95.59% on our benchmark and public datasets, respectively.",
     "abstract_zh": "最近商业视频生成模型（如 Sora 和 Veo）在视觉保真度方面的卓越表现，使得稳健的 AI 生成视频检测变得愈发重要，以防止合成内容与真实视频无法区分并被用于虚假信息。然而，由于现有检测器过度依赖日益逼真的语义特征而忽视微妙的频谱伪影，因此常常检测失败。在本文中，我们提出了 SpecSem-Net，这是首个引入语义引导频谱去噪机制专门用于高保真 AI 生成视频检测的框架。具体而言，我们设计了一个频谱模块，通过基于傅里叶变换的滤波提取高频特征。此外，为了减少误判...",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 0,
+    "cited_by_count": 3,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（07/1521）",
     "status": "预印本（arXiv/CoRR）",
@@ -1325,12 +1388,12 @@
     "doi": "10.18653/V1/2026.ACL-LONG.429",
     "dblp_key": "conf/acl/ZhengWW26",
     "paper_url": "https://doi.org/10.18653/V1/2026.ACL-LONG.429",
-    "pdf_url": "",
+    "pdf_url": "https://aclanthology.org/2026.acl-long.429.pdf",
     "source_url": "https://dblp.org/rec/conf/acl/ZhengWW26",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "cited_by_count": 0,
+    "abstract_en": "Training Large Vision-Language Models (LVLMs) is costly and resource-intensive, making them valuable assets. To prevent malicious users from unauthorized commercialization of these artificial intelligence assets through fine-tuning and black-box deployment, model fingerprinting techniques aimed at verifying the ownership of LVLMs are receiving widespread attention. Existing fingerprinting techniques rely on adversarial attacks or backdoor attacks to construct trigger images for specific outputs, attributing model ownership by comparing whether the output of trigger images on suspected models matches the predetermined output. However, these methods depend on fixed-form triggers as explicit model fingerprints, which have limitations in terms of stealthiness and robustness. Inspired by unlearning research, we propose Unlearning-based Multimodal Memorization Fingerprint (UMMF). UMMF strengthens the overfitting characteristics of training samples by unlearning neighboring samples of the training samples, thereby introducing detectable regions of poor generalization in the data manifold. Compared with previous methods, our approach leverages the differences in memorization strength of LVLMs on neighboring samples as implicit model fingerprints, rather than relying on specific input-output pairs as explicit triggers. This endows it with stronger stealthiness, robustness, and adaptability. To simulate real application scenarios, we conduct extensive experiments using multiple strategies and different datasets, further demonstrating its superiority in protecting LVLM ownership.",
+    "abstract_zh": "训练大型视觉-语言模型（LVLMs）成本高且资源密集，使其成为宝贵资产。为了防止恶意用户通过微调和黑箱部署未授权地商业化这些人工智能资产，旨在验证LVLMs所有权的模型指纹技术正受到广泛关注。现有的指纹技术依赖对抗攻击或后门攻击来构建特定输出的触发图像，通过比较可疑模型对触发图像的输出是否与预定输出匹配来归属模型所有权。然而，这些方法依赖固定形式的触发器作为显式模型指纹，在...方面存在局限性",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 4,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -1453,7 +1516,7 @@
     "abstract_en": "The correlation between NLG automatic evaluation metrics and human evaluation is often regarded as a critical criterion for assessing the capability of an evaluation metric. However, different grouping methods and correlation coefficients result in various types of correlation measures used in meta-evaluation. In specific evaluation scenarios, prior work often directly follows conventional measure settings, but the characteristics and differences between these measures have not gotten sufficient attention. Therefore, this paper analyzes 12 common correlation measures using a large amount of real-world data from six widely-used NLG evaluation datasets and 32 evaluation metrics, revealing that different measures indeed impact the meta-evaluation results. Furthermore, we propose three perspectives that reflect the capability of meta-evaluation: discriminative power, ranking consistency, and sensitivity to score granularity. We find that the measure using global grouping and Pearson correlation coefficient exhibits the best performance in both discriminative power and ranking consistency. Besides, the measures using system-level grouping or Kendall correlation are the least sensitive to score granularity.",
     "abstract_zh": "高明奇，胡新宇，林莉，万晓军。计算语言学协会美洲国家分会 2025 年会议论文集：人类语言技术（第一卷：长论文）。 2025 年。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 9,
+    "cited_by_count": 10,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（07/1521）",
     "status": "已索引出版/会议记录",
@@ -1515,7 +1578,7 @@
     "abstract_en": "The rapid advancement of large language models (LLMs) has significantly enhanced the capabilities of agents across various tasks.However, existing agentic systems, whether based on fixed pipeline algorithms or pre-defined meta-learning frameworks, cannot search the whole agent design space due to the restriction of human-designed components, and thus might miss the more optimal agent design.In this paper, we introduce Gödel Agent, a selfevolving framework inspired by the Gödel machine, enabling agents to recursively improve themselves without relying on predefined routines or fixed optimization algorithms.Gödel Agent leverages LLMs to dynamically modify its own logic and behavior, guided solely by high-level objectives through prompting.Experimental results on multiple domains demonstrate that implementation of Gödel Agent can achieve continuous self-improvement, surpassing manually crafted agents in performance, efficiency, and generalizability.",
     "abstract_zh": "大语言模型（LLM）的快速发展显着增强了智能体跨各种任务的能力。然而，现有的智能体系统，无论是基于固定管道算法还是预定义的元学习框架，由于人为设计的组件的限制，无法搜索整个智能体设计空间，从而可能错过更优化的智能体设计。在本文中，我们介绍了哥德尔智能体，一个受哥德尔机启发的自进化框架，使智能体能够在不依赖预定义例程或固定的情况下递归地改进自己优化算法。Gödel Agent 利用 LLM 动态修改自己的逻辑和行为，仅通过提示由高级目标引导。Exp...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 233,
+    "cited_by_count": 306,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（07/1521）",
     "status": "已索引出版/会议记录",
@@ -1700,7 +1763,7 @@
     "abstract_en": "Current exploration on creative generation focuses mainly on short stories, poetry, and scripts.With the expansion of Large Language Models (LLMs) context windows, \"novel\" 1 avenues emerge.This study aims to extend the boundaries of Natural Language Generation (NLG) evaluation by exploring LLMs' capabilities in more challenging long-form fiction.We propose a new multi-level evaluation framework that incorporates ten metrics across the Macro, Meso, and Micro levels.An annotated fiction dataset, sourced from human authors, LLMs, and human-AI collaborations in both English and Chinese is then constructed.Human evaluation reveals notable disparities between LLM-generated and human-authored fictions, particularly the \"high-starting, lowending\" pattern in LLM outputs.We further probe ten high-performing LLMs through different prompt templates, achieving moderate correlations by strategically utilizing diverse LLMs tailored to different levels, as an initial step towards better automatic fiction evaluation.Finally, we offer a fine-grained analysis of LLMs capabilities through six issues, providing promising insights for future advancements.Our dataset and code are publicly available 2 .",
     "abstract_zh": "目前对创意生成的探索主要集中在短篇小说、诗歌和剧本。随着大型语言模型（LLM）上下文窗口的扩展，“小说”1途径出现。本研究旨在通过探索大语言模型在更具挑战性的长篇小说中的能力来扩展自然语言生成（NLG）评估的界限。我们提出了一个新的多层次评估框架，包含宏观、中观和微观层面的十个指标。一个带注释的小说数据集，来自人类作者、大语言模型和然后构建了英语和中文的人类与人工智能的协作。人类的评估揭示了大语言模型生成的小说与人类创作的小说之间的显着差异，特别是“高起点，低终点”的小说。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 12,
+    "cited_by_count": 14,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -1834,11 +1897,13 @@
     "scholar_name": "万小军",
     "scholar_ids": [
       "xiaojun_wan",
-      "zhou_zhao"
+      "zhou_zhao",
+      "guoying_zhao"
     ],
     "scholar_names": [
       "万小军",
-      "赵洲"
+      "赵洲",
+      "赵国英"
     ],
     "source_record_ids": [
       "xiaojun_wan_e1ffd5585e20de3e"
@@ -1863,11 +1928,20 @@
         "secondary_tags": [],
         "confidence": "low",
         "note": ""
+      },
+      "guoying_zhao": {
+        "category_id": "emotion_understanding",
+        "label": "情感理解与多模态推理",
+        "scholar_name": "赵国英",
+        "secondary_tags": [],
+        "confidence": "low",
+        "note": ""
       }
     },
     "primary_categories_by_scholar": [
       "万小军：自然语言处理、多模态学习与通用方法",
-      "赵洲：通用预训练大模型、视听生成与基础方法"
+      "赵洲：通用预训练大模型、视听生成与基础方法",
+      "赵国英：情感理解与多模态推理"
     ],
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
@@ -1892,7 +1966,7 @@
     "abstract_en": "The rise of Large Language Models (LLMs) necessitates accurate AI-generated text detection. However, current approaches largely overlook the influence of author characteristics. We investigate how sociolinguistic attributes-gender, CEFR proficiency, academic field, and language environment-impact state-of-the-art AI text detectors. Using the ICNALE corpus of human-authored texts and parallel AI-generated texts from diverse LLMs, we conduct a rigorous evaluation employing multi-factor ANOVA and weighted least squares (WLS). Our results reveal significant biases: CEFR proficiency and language environment consistently affected detector accuracy, while gender and academic field showed detector-dependent effects. These findings highlight the crucial need for socially aware AI text detection to avoid unfairly penalizing specific demographic groups. We offer novel empirical evidence, a robust statistical framework, and actionable insights for developing more equitable and reliable detection systems in real-world, out-of-domain contexts. This work paves the way for future research on bias mitigation, inclusive evaluation benchmarks, and socially responsible LLM detectors.",
     "abstract_zh": "大型语言模型 (LLM) 的兴起需要准确的 AI 生成文本检测。然而，当前的方法在很大程度上忽视了作者特征的影响。我们研究社会语言学属性（性别、CEFR 熟练程度、学术领域和语言环境）如何影响最先进的人工智能文本检测器。使用人类创作文本的 ICNALE 语料库和来自不同大语言模型的并行人工智能生成文本，我们采用多因素方差分析和加权最小二乘法 (WLS) 进行严格评估。我们的结果揭示了显着的偏差：CEFR 熟练程度和语言环境持续影响检测器的准确性，而性别和学术领域则显示出依赖于检测器的影响。这些发现凸显了关键...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 8,
+    "cited_by_count": 9,
     "topics": [
       "情感大模型",
       "多模态与大语言模型"
@@ -1959,7 +2033,7 @@
     "abstract_en": "Large language models (LLMs) have achieved remarkable success in various tasks, yet they remain vulnerable to faithfulness hallucinations, where the output does not align with the input. In this study, we investigate whether social bias contributes to these hallucinations, a causal relationship that has not been explored. A key challenge is controlling confounders within the context, which complicates the isolation of causality between bias states and hallucinations. To address this, we utilize the Structural Causal Model (SCM) to establish and validate the causality and design bias interventions to control confounders. In addition, we develop the Bias Intervention Dataset (BID), which includes various social biases, enabling precise measurement of causal effects. Experiments on mainstream LLMs reveal that biases are significant causes of faithfulness hallucinations, and the effect of each bias state differs in direction. We further analyze the scope of these causal effects across various models, specifically focusing on unfairness hallucinations, which are primarily targeted by social bias, revealing the subtle yet significant causal effect of bias on hallucination generation.",
     "abstract_zh": "大型语言模型（LLM）在各种任务中取得了显着的成功，但它们仍然容易受到忠实幻觉的影响，即输出与输入不一致。在这项研究中，我们调查了社会偏见是否会导致这些幻觉，这种因果关系尚未被探索。一个关键的挑战是控制背景中的混杂因素，这使得偏见状态和幻觉之间因果关系的分离变得复杂。为了解决这个问题，我们利用结构因果模型（SCM）来建立和验证因果关系并设计偏差干预措施来控制混杂因素。此外，我们开发了偏见干预数据集（BID），其中包含各种社会偏见，可以精确测量...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（07/1521）",
     "status": "已索引出版/会议记录",
@@ -2146,7 +2220,7 @@
     "abstract_en": "Watermarking is a promising defense against the misuse of large language models (LLMs), yet it remains vulnerable to scrubbing and spoofing attacks. This vulnerability stems from an inherent trade-off governed by watermark window size: smaller windows resist scrubbing better but are easier to reverse-engineer, enabling low-cost statistics-based spoofing attacks. This work breaks this trade-off by introducing a novel mechanism, equivalent texture keys, where multiple tokens within a watermark window can independently support the detection. Based on the redundancy, we propose a novel watermark scheme with Sub-vocabulary decomposed Equivalent tExture Key (SEEK). It achieves a Pareto improvement, increasing the resilience against scrubbing attacks without compromising robustness to spoofing. Experiments demonstrate SEEK's superiority over prior method, yielding spoofing robustness gains of +88.2%/+92.3%/+82.0% and scrubbing robustness gains of +10.2%/+6.4%/+24.6% across diverse dataset settings.",
     "abstract_zh": "水印是防止滥用大型语言模型 (LLM) 的一种很有前途的防御方法，但它仍然容易受到擦除和欺骗攻击。此漏洞源于受水印窗口大小控制的固有权衡：较小的窗口可以更好地抵抗擦洗，但更容易进行逆向工程，从而实现低成本的基于统计的欺骗攻击。这项工作通过引入一种新颖的机制（等效纹理键）打破了这种权衡，其中水印窗口内的多个令牌可以独立支持检测。基于冗余，我们提出了一种具有子词汇分解等效纹理密钥（SEEK）的新型水印方案。它实现了帕累托改进，提高了抵抗擦洗攻击的能力...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 11,
+    "cited_by_count": 13,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -2208,7 +2282,7 @@
     "abstract_en": "With the rapid development of text-to-vision generation diffusion models, classifier-free guidance has emerged as the most prevalent method for conditioning. However, this approach inherently requires twice as many steps for model forwarding compared to unconditional generation, resulting in significantly higher costs. While previous study has introduced the concept of adaptive guidance, it lacks solid analysis and empirical results, making previous method unable to be applied to general diffusion models. In this work, we present another perspective of applying adaptive guidance and propose Step AG, which is a simple, universally applicable adaptive guidance strategy. Our evaluations focus on both image quality and image-text alignment. whose results indicate that restricting classifier-free guidance to the first several denoising steps is sufficient for generating high-quality, well-conditioned images, achieving an average speedup of 20% to 30%. Such improvement is consistent across different settings such as inference steps, and various models including video generation models, highlighting the superiority of our method.",
     "abstract_zh": "随着文本到视觉生成扩散模型的快速发展，无分类器引导已成为最流行的调节方法。然而，与无条件生成相比，这种方法本质上需要两倍的模型转发步骤，从而导致成本显着升高。以往的研究虽然引入了自适应制导的概念，但缺乏扎实的分析和实证结果，使得以往的方法无法应用于一般的扩散模型。在这项工作中，我们提出了应用自适应引导的另一个视角，并提出了 Step AG，这是一种简单、普遍适用的自适应引导策略。我们的评估重点关注图像质量和图像文本对齐。谁...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 7,
+    "cited_by_count": 8,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（07/1521）",
     "status": "已索引出版/会议记录",
@@ -2270,7 +2344,7 @@
     "abstract_en": "Evaluating and ranking the capabilities of different LLMs is crucial for understanding their performance and alignment with human preferences.Due to the high cost and timeconsuming nature of human evaluations, an automatic LLM bencher (i.e., an automatic evaluation framework that aims to rank LLMs based on their alignment with human preferences) is indispensable.An automatic LLM bencher consists of four components: the input set (e.g., a user instruction), the evaluation model (e.g., an LLM), the evaluation type (e.g., pairwise comparison), and the aggregation method (e.g., the ELO rating system).However, previous work has not thoroughly explored how to select these components or how their different combinations influence the results.In this work, through controlled experiments, we provide a series of recommendations on how to choose each component to better automate the evaluation of LLMs.Furthermore, we discovered that when evaluating LLMs with similar performance, the performance of the automatic LLM bencher declines sharply, underscoring the limitations of current benchers and calling for future work.Lastly, we found that the evaluation models' performance at the instance level (e.g., the accuracy of selecting the best output) does not always align with their effectiveness when used as a component of a bencher, highlighting the importance of dedicated system-level evaluation of benchers.",
     "abstract_zh": "对不同LLM的能力进行评估和排名对于了解他们的表现以及与人类偏好的一致性至关重要。由于人类评估的高成本和耗时性，自动LLM基准测试仪（即旨在根据LLM与人类偏好的一致性对LLM进行排名的自动评估框架）是必不可少的。自动LLM基准测试仪由四个部分组成：输入集（例如用户指令）、评估模型（例如LLM）、评估类型（例如，成对比较）和聚合方法（例如，ELO 评级系统）。然而，以前的工作尚未彻底探索如何选择这些组件或它们的不同组合如何影响结果。在这...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 28,
+    "cited_by_count": 29,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -2708,7 +2782,7 @@
     "abstract_en": "Humor plays a significant role in daily language communication. With the rapid development of large language models (LLMs), natural language processing has made significant strides in understanding and generating various genres of texts. However, most LLMs exhibit poor performance in generating and processing Chinese humor. In this study, we introduce a comprehensive Chinese humor-related dataset, the Chinese Fun Set (CFunSet). This dataset aggregates existing Chinese humor datasets and includes over 20,000 jokes collected from Tieba-JokeBar, a Chinese online platform known for joke sharing. The resulting corpus comprises more than 160,000 entries. Leveraging CFunSet, we developed the Chinese Fun Model (CFunModel), the first large language model designed to handle various Chinese humor-related tasks including Crosstalk Response Selection, Humor Recognition, Joke Generation, etc. Experimental results demonstrate that CFunModel outperforms popular large language models in these tasks. Our CFunSet is available at https://huggingface.co/datasets/ZhenghanYU/CFunSet and CFunModel is available at https://huggingface.co/ZhenghanYU/CFunModel. A demostration video of our work is available at https://youtu.be/MOsISOJ66Ms.",
     "abstract_zh": "幽默在日常语言交流中发挥着重要作用。随着大型语言模型（LLM）的快速发展，自然语言处理在理解和生成各种类型的文本方面取得了重大进展。然而，大多数大语言模型在生成和处理中国幽默方面表现不佳。在这项研究中，我们引入了一个全面的中国幽默相关数据集，Chinese Fun Set（CFunSet）。该数据集聚合了现有的中国幽默数据集，包括从贴吧笑话吧（一个以笑话分享而闻名的中国在线平台）收集的 20,000 多个笑话。由此产生的语料库包含超过 160,000 个条目。利用CFunSet，我们开发了中文趣味模型（CFunModel），第一个大型语言...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 7,
+    "cited_by_count": 8,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -2906,7 +2980,7 @@
     "abstract_en": "Large language models (LLMs) excel at various natural language processing tasks, but their tendency to generate hallucinations undermines their reliability.Existing hallucination detection methods leveraging hidden states predominantly focus on static and isolated representations, overlooking their dynamic evolution across layers, which limits efficacy.To address this limitation, we shift the focus to the hidden state update process and introduce a novel metric, the ICR Score (Information Contribution to Residual Stream), which quantifies the contribution of modules to the hidden states' update.We empirically validate that the ICR Score is effective and reliable in distinguishing hallucinations.Building on these insights, we propose a hallucination detection method, the ICR Probe, which captures the cross-layer evolution of hidden states.Experimental results show that the ICR Probe achieves superior performance with significantly fewer parameters.Furthermore, ablation studies and case analyses offer deeper insights into the underlying mechanism of this method, improving its interpretability.",
     "abstract_zh": "大语言模型（LLM）擅长各种自然语言处理任务，但它们产生幻觉的倾向破坏了其可靠性。现有的利用隐藏状态的幻觉检测方法主要关注静态和孤立的表示，忽视了它们跨层的动态演化，这限制了功效。为了解决这一限制，我们将重点转移到隐藏状态更新过程，并引入一种新的指标，ICR分数（对残余流的信息贡献），它量化模块对隐藏状态的贡献更新。我们凭经验验证 ICR 评分在区分幻觉方面是有效且可靠的。基于这些见解，我们提出了幻觉...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 75,
+    "cited_by_count": 76,
     "topics": [
       "多模态与大语言模型"
     ],
@@ -3410,7 +3484,7 @@
     "abstract_en": "Text-to-image models frequently fail to achieve perfect alignment with textual prompts, particularly in maintaining proper semantic binding between semantic elements in the given prompt. Existing approaches typically require costly retraining or focus on only correctly generating the attributes of entities (entity-attribute binding), ignoring the cruciality of correctly generating the relations between entities (entity-relation-entity binding), resulting in unsatisfactory semantic binding performance. In this work, we propose a novel training-free method R-Bind that simultaneously improves both entity-attribute and entity-relation-entity binding. Our method introduces three inference-time optimization losses that adjust attention maps during generation. Comprehensive evaluations across multiple datasets demonstrate our approach’s effectiveness, validity, and flexibility in enhancing semantic binding without additional training.",
     "abstract_zh": "文本到图像模型经常无法与文本提示完美对齐，特别是在保持给定提示中语义元素之间的正确语义绑定方面。现有方法通常需要昂贵的重新训练，或者只关注正确生成实体的属性（实体-属性绑定），而忽略了正确生成实体之间关系（实体-关系-实体绑定）的重要性，导致语义绑定性能不尽如人意。在本工作中，我们提出了一种全新的无需训练的方法 R-Bind，它能够同时改善实体-属性绑定和实体-关系-实体绑定。我们的方法引入了三个推理时优化损失，用于在推理过程中调整注意力图……",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（07/1521）",
     "status": "已索引出版/会议记录",
@@ -3588,7 +3662,7 @@
     "abstract_en": "Watermarking is a prominent technique to trace the usage of specific large language models (LLMs) by injecting patterns into model-generated content. An ideal watermark should be imperceptible, easily detectable, and robust to text alterations, yet existing methods typically face trade-offs among these properties. This paper utilizes a key-centered scheme to unify existing methods by decomposing a watermark into two components: a key module and a mark module. We show that the trade-off issue is the reflection of the conflict between the scale of the key sampling space during generation and the complexity of key restoration during detection within the key module. To this end, we introduce WaterPool, a simple yet effective key module that preserves a complete key sampling space for imperceptibility while utilizing semantics-based search to improve the key restoration process. WaterPool can integrate seamlessly with existing watermarking techniques, significantly enhancing their performance, achieving near-optimal imperceptibility, and markedly improving their detection efficacy and robustness (+12.73% for KGW, +20.27% for EXP, +7.27% for ITS).",
     "abstract_zh": "黄柏舟，万晓军.计算语言学协会美洲国家分会 2025 年会议论文集：人类语言技术（第一卷：长论文）。 2025 年。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 12,
+    "cited_by_count": 13,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（07/1521）",
     "status": "已索引出版/会议记录",
@@ -3959,7 +4033,7 @@
     "abstract_en": "Evaluating natural language generation (NLG) is a vital but challenging problem in natural language processing. Traditional evaluation metrics mainly capturing content (e.g., n-gram) overlap between system outputs and references are far from satisfactory, and large language models (LLMs) such as ChatGPT have demonstrated great potential in NLG evaluation in recent years. Various automatic evaluation methods based on LLMs have been proposed, including metrics derived from LLMs, prompting LLMs, fine-tuning LLMs, and human–LLM collaborative evaluation. In this survey, we first give a taxonomy of LLM-based NLG evaluation methods, and discuss their pros and cons, respectively. Lastly, we discuss several open problems in this area and point out future research directions.",
     "abstract_zh": "评估自然语言生成（NLG）是自然语言处理中一个至关重要但具有挑战性的问题。传统的评估指标主要捕获系统输出和参考之间的内容（例如，n-gram）重叠，这远远不能令人满意，而诸如 ChatGPT 之类的大型语言模型（LLM）近年来在 NLG 评估中表现出了巨大的潜力。人们提出了各种基于LLM的自动评估方法，包括LLM衍生的指标、提示LLM、微调LLM以及人与LLM协作评估。在本次调查中，我们首先对基于LLM的NLG评估方法进行了分类，并分别讨论了它们的优缺点。最后，我们讨论了该领域的几个悬而未决的问题，并指出了...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 356,
+    "cited_by_count": 366,
     "topics": [
       "多模态与大语言模型"
     ],

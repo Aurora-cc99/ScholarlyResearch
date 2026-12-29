@@ -26,18 +26,21 @@
       "Jian Liu",
       "Qiuqiang Kong"
     ],
-    "doi": "",
+    "doi": "10.48550/arxiv.2509.21060",
     "dblp_key": "conf/iclr/HeDSDXYZLLLWHLC26",
     "paper_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/b2fbf1c9bc92e7ef2f6cab2e8a3e09af-Abstract-Conference.html",
-    "pdf_url": "",
+    "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/b2fbf1c9bc92e7ef2f6cab2e8a3e09af-Paper-Conference.pdf",
     "source_url": "https://dblp.org/rec/conf/iclr/HeDSDXYZLLLWHLC26.html",
     "openalex_id": "",
     "openalex_author_id": "",
-    "cited_by_count": 0,
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "topics": [],
+    "cited_by_count": 38,
+    "abstract_en": "Large Audio Language Models (LALMs) represent an important frontier in multimodal AI, addressing diverse audio tasks. Recently, post-training of LALMs has received increasing attention due to significant performance improvements over foundation models. While single-stage post-training such as reinforcement learning (RL) has demonstrated promising results, multi-stage approaches such as supervised fine-tuning (SFT) followed by RL remain suboptimal. The allocation of data across multiple training stages to maximize LALM capabilities has not been fully explored, and large-scale, high-quality datasets for such research are also lacking. To address these problems, we firstly present AudioMCQ, a comprehensive audio multiple-choice question dataset comprising 571k samples with two kinds of chain-of-thought annotations. Secondly, we investigate the prevalent zero audio-contribution phenomenon in LALMs, where models derive correct answers solely from textual information without processing audio content. We propose Audio-Contribution Filtering to partition data into weak and strong audio-contribution subsets. Based on these insights, we develop two effective post-training paradigms: Weak-to-Strong (SFT on weak audio-contribution data followed by RL on strong audio-contribution data) and Mixed-to-Strong (SFT on mixed audio-contribution data followed by RL on strong audio-contribution data). We achieve first place in the DCASE 2025 Audio-Question-Answering challenge by using AudioMCQ. Additionally, leveraging our dataset with different training strategies, we achieve 78.2\\% on MMAU-test-mini, 75.6\\% on MMAU, 67.1\\% on MMAR, and 70.7\\% on MMSU, establishing new state-of-the-art performance.",
+    "abstract_zh": "大型音频语言模型（LALMs）代表了多模态人工智能的重要前沿领域，能够处理各种音频任务。最近，LALMs 的后训练受到了越来越多的关注，因为相比基础模型，其性能有了显著提升。虽然单阶段后训练方法（如强化学习，RL）已显示出良好的效果，但多阶段方法（如先进行监督微调，SFT，再进行 RL）的表现仍不理想。关于如何在多阶段训练中分配数据以最大化 LALM 的能力尚未得到充分探讨，同时用于此类研究的大规模高质量数据集也相对缺乏。为了解决这些问题，我们首先提出了 AudioMCQ，这是一个全面的音频多项选择题数据集...",
+    "abstract_source": "openalex_verified",
+    "topics": [
+      "多模态与大语言模型",
+      "强化学习与决策优化"
+    ],
     "verification": "DBLP官方SPARQL作者身份核验记录（PID: 150/4150）",
     "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql",
@@ -100,7 +103,7 @@
     "source_url": "https://dblp.org/rec/journals/corr/abs-2605-00814.html",
     "openalex_id": "https://openalex.org/W7160217514",
     "openalex_author_id": "https://openalex.org/A5056335002",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "abstract_en": "While autoregressive Large Vision-Language Models (LVLMs) demonstrate remarkable proficiency in multimodal tasks, they face a \"Visual Signal Dilution\" phenomenon, where the accumulation of textual history expands the attention partition function, causing visual attention to decay inversely with generated sequence length. To counteract this, we propose Persistent Visual Memory (PVM), a lightweight learnable module designed to strengthen sustained, on-demand access to visual evidence. Integrated as a parallel branch alongside the Feed-Forward Network (FFN) in LVLMs, PVM establishes a distance-agnostic retrieval pathway that directly provides visual embeddings for enhanced visual perception, thereby structurally mitigating the signal suppression inherent to deep generation. Extensive experiments on Qwen3-VL models demonstrate that PVM brings notable improvements with negligible parameter overhead, delivering consistent average accuracy gains across both 4B and 8B scales, particularly in complex reasoning tasks that demand persistent visual perception. Furthermore, in-depth analysis reveals that PVM shows improved robustness in longer generations and accelerates internal prediction convergence.",
     "abstract_zh": "虽然自回归大型视觉语言模型（LVLM）在多模态任务中表现出出色的熟练程度，但它们面临着“视觉信号稀释”现象，即文本历史的积累扩大了注意力分配函数，导致视觉注意力与生成的序列长度成反比衰减。为了解决这个问题，我们提出了持久视觉记忆（PVM），这是一个轻量级的可学习模块，旨在加强对视觉证据的持续、按需访问。 PVM 作为并行分支与 LVLM 中的前馈网络 (FFN) 集成，建立了一个与距离无关的检索路径，直接提供视觉嵌入以增强视觉感知，从而从结构上减轻信号抑制...",
     "abstract_source": "openalex_verified",
@@ -253,7 +256,8 @@
       "EEG大模型",
       "数据/模型扩展",
       "多任务基准",
-      "脑电基础大模型"
+      "脑电基础大模型",
+      "多模态与大语言模型"
     ],
     "resource_ids": [
       "lu_baoliang__LU_CODE_LU26-LaBraM-Scale",
@@ -387,8 +391,8 @@
       "论文主页/PDF",
       "GitHub 代码仓库"
     ],
-    "abstract_en": "LaBraM, an early EEG foundation model, demonstrated that large-scale EEG pretraining can yield strong representations for diverse downstream tasks. Building on this foundation, we expand pretraining data and model capacity while retaining its core encoder and objective. We train ten encoders with 5.8 million to 1.97 billion parameters on three EEG collections spanning 25,067 to 79,910 hours, adapting signal preparation and training to heterogeneous recordings. Across 23 tasks, Atom-L* reaches 59.05% mean balanced accuracy at its best evaluated full fine-tuning (Full-FT) checkpoint, 3.61 percentage points above the strongest baseline EEG foundation model. Quark-G leads linear probing (LP) at 54.33%, a 1.24-point margin. Both also lead average task rank. At the last evaluated checkpoints, larger encoders improve Full-FT more consistently than LP, and stronger LP does not guarantee stronger Full-FT. Preserving patch structure improves LP over average pooling. Data-fraction experiments suggest capacity-dependent saturation, while checkpoint trajectories show that downstream performance can decline as pretraining loss falls. Joint classification with a shared Qwen3 readout reaches 50.50% with Molecule-H and Qwen3-8B; increasing language-model size provides no consistent gain. These results demonstrate the value of scaling LaBraM and the importance of matching pretraining scale to downstream adaptation.",
-    "abstract_source": "arxiv_api",
+    "abstract_en": "Large-scale self-supervised pretraining has emerged as a central paradigm for EEG foundation models, yet how far a fixed architecture scales across orders of magnitude in data and parameters, and where its gains break down, remains poorly understood. Holding LaBraM's Transformer encoder and masked neural-token objective fixed, we train ten models (5.8M-1.97B parameters) across three progressively broader corpora (25,067-79,910 hours, over 500 datasets) and evaluate them on 23 tasks against 16 pretrained baselines and three supervised models. Scaling this fixed architecture delivers consistent gains: scaled LaBraM achieves the strongest overall performance in both full fine-tuning (58.02% last checkpoint with Molecule-H; 59.05% along Atom-L's trajectory) and linear probing (54.33% with Quark-G), with margins widening on overlap-free subsets (+3.15 pp FT-9, +3.56 pp LP-9). At the macro level, pretraining loss obeys a Chinchilla-form power law on same-tokenizer Atom endpoints ($R^2 = 0.994$) and closely predicts cross-model Full-FT gains ($R^2 = 0.914$, $ρ= -0.975$). Diagnostic analyses, however, identify three structural factors governing how EEG scale translates into transfer: (i) corpus breadth outweighs raw duration and requires matched capacity ($H_* \\propto P^{0.292}$); (ii) in contrast to cross-model alignment, prolonged within-run optimization decouples from downstream transfer and specializes the final layer away from intermediate semantic features; and (iii) readout geometry determines whether frozen scale is accessible, as spatial averaging bottlenecks linear probing. To further investigate scaling, we introduce LLM size as an additional dimension and evaluate unified 23-task EEG-Qwen3 (0.6B-32B) decoding across pretraining data and EEG encoder scales, finding that scaling and preserving EEG representations matter more than enlarging the language backbone.",
+    "abstract_source": "openalex_verified",
     "abstract_zh": "LaBraM 是一种早期的脑电图基础模型，它证明了大规模脑电图预训练可以为不同的下游任务产生强有力的表征。在此基础上，我们扩展了预训练数据和模型容量，同时保留其核心编码器和目标。我们在跨越 25,067 至 79,910 小时的三个脑电图集合上训练了 10 个编码器，其中包含 580 万至 19.7 亿个参数，使信号准备和训练适应异构记录。在 23 项任务中，Atom-L* 在其最佳评估的完全微调 (Full-FT) 检查点上达到了 59.05% 的平均平衡准确度，比最强基线 EEG 基础模型高出 3.61 个百分点。 Quark-G 领先于线性探测 (LP) ..."
   },
   {
@@ -988,6 +992,79 @@
     "primary_category": "脑电基准、数据与评测"
   },
   {
+    "title": "Temporal Aggregation of Hourly EEG Features for Delayed Cerebral Ischemia Prediction After Subarachnoid Hemorrhage",
+    "title_en": "Temporal Aggregation of Hourly EEG Features for Delayed Cerebral Ischemia Prediction After Subarachnoid Hemorrhage",
+    "title_zh": "延迟性脑缺血预测的每小时脑电特征时间聚合——蛛网膜下腔出血后",
+    "year": 2026,
+    "venue": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+    "authors": [
+      "Zhong-Wei Jin",
+      "Wei‐Long Zheng",
+      "David Vargas",
+      "Rachel Choi",
+      "Rafael Maarek",
+      "Jessica R. Magid-Bernstein",
+      "Lena M. O’Keefe",
+      "Charles Christian Matouk",
+      "Ryan Matthew Hebert",
+      "Nils Petersen",
+      "Emily J. Gilmore",
+      "Brandon Westover",
+      "Jennifer A. Kim"
+    ],
+    "doi": "10.1109/embc60369.2026.11837409",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1109/embc60369.2026.11837409",
+    "pdf_url": "",
+    "source_url": "https://openalex.org/W7254153204",
+    "abstract_en": "Delayed cerebral ischemia (DCI) is a major cause of secondary injury after subarachnoid hemorrhage (SAH), and continuous electroencephalography (cEEG) offers a promising avenue for dynamic bedside monitoring. However, translating noisy ICU EEG recordings into reliable time-resolved DCI risk estimates remains challenging due to the evolving and heterogeneous nature of ischemic brain dysfunction. We systematically evaluated causal temporal aggregation strategies for hourly quantitative EEG features in 195 patients with SAH, comparing single-hour baselines with multiple look-back windows (6, 12, and 24 hours) under repeated patient-level cross-validation. Structured ablation analyses were further performed using global, vascular territory-specific, hemispheric asymmetry, and clinical feature sets. Temporal aggregation consistently improved robustness and reduced temporal variability relative to single-hour EEG representations. Longer temporal windows yielded more stable discriminative performance across anchor times, whereas shorter and intermediate windows occasionally achieved higher peak discrimination during specific post-SAH periods. No single temporal scale uniformly dominated across all time points, suggesting that DCI-related EEG dynamics evolve across multiple characteristic timescales. Together, these findings establish a causally grounded framework for temporally structured EEG modeling in DCI prediction and highlight the importance of multiscale temporal representations for future neurocritical care monitoring systems.",
+    "abstract_zh": "延迟性脑缺血（DCI）是蛛网膜下腔出血（SAH）后继发性损伤的主要原因，而连续脑电图（cEEG）为动态床边监测提供了有前景的途径。然而，由于缺血性脑功能障碍的演变性和异质性，将嘈杂的ICU脑电图记录转化为可靠的时间分辨DCI风险估计仍然具有挑战性。我们系统评估了195例SAH患者的每小时定量脑电图特征的因果时间聚合策略，比较了单小时基线与多回顾窗口（6、12和24小时），并在患者级重复交叉验证下进行分析。进一步使用全局、血管区划特异性结构消融分析。",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "医学影像与脑疾病诊断"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5056335002，2026-12-29更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "wei_long_zheng_25c855ed10f29577",
+    "global_record_id": "25c855ed10f29577",
+    "scholar_id": "wei_long_zheng",
+    "scholar_name": "郑伟龙",
+    "scholar_ids": [
+      "wei_long_zheng"
+    ],
+    "scholar_names": [
+      "郑伟龙"
+    ],
+    "source_record_ids": [
+      "wei_long_zheng_25c855ed10f29577"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "wei_long_zheng": {
+        "category_id": "eeg_benchmark",
+        "label": "脑电基准、数据与评测",
+        "scholar_name": "郑伟龙",
+        "secondary_tags": [
+          "医学影像与脑疾病诊断"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "郑伟龙：脑电基准、数据与评测"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_benchmark",
+    "primary_category": "脑电基准、数据与评测"
+  },
+  {
     "title": "Dual-Branch Cross-Temporal Graph Neural Network for EEG-based Depression Detection",
     "title_en": "Dual-Branch Cross-Temporal Graph Neural Network for EEG-based Depression Detection",
     "title_zh": "用于基于 EEG 的抑郁检测的双分支跨时图神经网络",
@@ -1583,7 +1660,7 @@
     "openalex_author_id": "https://openalex.org/A5056335002",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 3,
+    "cited_by_count": 4,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "中国985/211高校情感计算与脑电方向全景名单（2026-11-15）；Crossref exact title/year",
@@ -2222,7 +2299,7 @@
     "openalex_author_id": "https://openalex.org/A5056335002",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 1,
+    "cited_by_count": 2,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "代表论文/官方页面",
@@ -2451,7 +2528,7 @@
     "openalex_author_id": "https://openalex.org/A5040440605",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 9,
+    "cited_by_count": 11,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "official institutional profile or publication list",
@@ -2818,7 +2895,7 @@
     "openalex_author_id": "https://openalex.org/A5075803600",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 4,
+    "cited_by_count": 5,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "official institutional profile or publication list",
@@ -3299,7 +3376,7 @@
     "openalex_author_id": "https://openalex.org/A5040440605",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 23,
+    "cited_by_count": 24,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "official institutional profile or publication list",
@@ -3592,7 +3669,7 @@
     "openalex_author_id": "https://openalex.org/A5040440605",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 10,
+    "cited_by_count": 11,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "official institutional profile or publication list",
@@ -3933,7 +4010,7 @@
     "source_url": "https://openalex.org/W4416961601",
     "openalex_id": "https://openalex.org/W4416961601",
     "openalex_author_id": "https://openalex.org/A5056335002",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "abstract_en": "Olfactory stimuli, due to their unique neural connections with the amygdala and hippocampus, demonstrate significant potential for emotion research. However, compared to visual-auditory stimuli, they remain relatively underexplored. To address this gap, we designed a cross-stimulus transfer learning task involving two datasets. One dataset contains emotion EEG data induced by olfactory stimuli, while the other, the SEED dataset, contains EEG signals recorded during video-induced emotional experiences. Both datasets focus on three emotional categories: positive, neutral, and negative. To minimize differences between stimulus types and handle individual variability, we employed domain adaptation (DA) and domain generalization (DG) techniques. A Transformer-based Domain-Adversarial Neural Network (DANN) achieved average accuracies of 50.7% and 44.0% in cross-subject and cross-stimulus emotion recognition, respectively, outperforming conventional methods. The study validated the feasibility of cross-stimulus transfer in emotion recognition and provided the experimental support for further exploration of stimulus-independent emotion patterns.",
     "abstract_zh": "嗅觉刺激由于其与杏仁核和海马体的独特神经联系，在情感研究中表现出巨大的潜力。然而，与视觉听觉刺激相比，它们的研究相对较少。为了解决这一差距，我们设计了一个涉及两个数据集的交叉刺激迁移学习任务。一个数据集包含由嗅觉刺激引起的情绪脑电图数据，而另一个数据集 SEED 数据集包含在视频引发的情绪体验期间记录的脑电图信号。这两个数据集都关注三种情绪类别：积极、中性和消极。为了最大限度地减少刺激类型之间的差异并处理个体差异，我们采用了域适应（DA）和域泛化（DG）技术......",
     "abstract_source": "openalex_verified",
@@ -4029,7 +4106,7 @@
     "source_url": "https://dblp.org/rec/conf/iclr/LiHLWAWD0ZPE25.html",
     "openalex_id": "https://openalex.org/W4404355267",
     "openalex_author_id": "https://openalex.org/A5056335002",
-    "cited_by_count": 96,
+    "cited_by_count": 101,
     "abstract_en": "When learning an input-output mapping from very few examples, is it better to first infer a latent function that explains the examples, or is it better to directly predict new test outputs, e.g. using a neural network? We study this question on ARC by training neural models for induction (inferring latent functions) and transduction (directly predicting the test output for a given test input). We train on synthetically generated variations of Python programs that solve ARC training tasks. We find inductive and transductive models solve different kinds of test problems, despite having the same training problems and sharing the same neural architecture: Inductive program synthesis excels at precise computations, and at composing multiple concepts, while transduction succeeds on fuzzier perceptual concepts. Ensembling them approaches human-level performance on ARC.",
     "abstract_zh": "当从很少的示例中学习输入输出映射时，是首先推断解释示例的潜在函数更好，还是直接预测新的测试输出更好，例如使用神经网络？我们通过训练归纳（推断潜在函数）和转导（直接预测给定测试输入的测试输出）的神经模型来研究 ARC 上的这个问题。我们使用综合生成的 Python 程序变体进行训练，以解决 ARC 训练任务。我们发现归纳和转导模型解决了不同类型的测试问题，尽管具有相同的训练问题并共享相同的神经架构：归纳程序综合擅长精确计算，并擅长组合多个con...",
     "abstract_source": "openalex_verified",
@@ -4583,7 +4660,8 @@
     ],
     "abstract_en": "With the advancement of Artificial Intelligence Generated Content (AIGC) technology, digital human representations are increasingly appearing in multimedia interactions. This trend is particularly prominent in news broadcasting. The uniformity of news anchors' appearances and broadcasting environments has facilitated the widespread adoption of AI-powered news anchors. With high accuracy in news reporting and advancements in technology, AI anchors have been increasingly implemented in various news programs. However, there is currently a lack of objective analysis regarding the cognitive impact of digital human news broadcasting on audiences and its corresponding effects on brain signals. In this work, we investigate the differences in electroencephalography (EEG) responses when subjects watch news broadcasts delivered by digital humans versus real human anchors under various conditions. Our contributions are threefold: 1) We develop a dataset recording EEG signals from 32 subjects while they were watching news broadcasts. According to the presentation format (human/AI anchor) and the level of attention (high/normal), we categorize the dataset into four groups. 2) We utilize EEG signals to analyze the perceptual differences of subjects when watching news presented in different formats and in varying attention states. In addition, we investigate the cognitive differences of the subjects in perceived authenticity and importance of the news under these different conditions. 3) We propose an asymmetric multi-representation learning framework to better utilize and analyze the data. The code and data are available at https://github.com/Arcee-LYK/EEG-News.",
     "abstract_source": "openalex_verified",
-    "abstract_zh": "随着人工智能生成内容（AIGC）技术的进步，数字人类表征越来越多地出现在多媒体交互中。这种趋势在新闻广播中尤为突出。新闻主播的外貌和播出环境的统一性，促进了人工智能新闻主播的广泛采用。随着新闻报道的准确性和技术的进步，人工智能主播越来越多地应用于各种新闻节目中。然而，目前缺乏关于数字人类新闻广播对受众认知影响及其对大脑信号的相应影响的客观分析。在..."
+    "abstract_zh": "随着人工智能生成内容（AIGC）技术的进步，数字人类表征越来越多地出现在多媒体交互中。这种趋势在新闻广播中尤为突出。新闻主播的外貌和播出环境的统一性，促进了人工智能新闻主播的广泛采用。随着新闻报道的准确性和技术的进步，人工智能主播越来越多地应用于各种新闻节目中。然而，目前缺乏关于数字人类新闻广播对受众认知影响及其对大脑信号的相应影响的客观分析。在...",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3746027.3755301"
   },
   {
     "title": "Double Domain Converter Transformer For Improving EEG-Based Emotion Recognition from Video to Game Scenarios",
@@ -5734,7 +5812,7 @@
     "openalex_author_id": "https://openalex.org/A5082301986",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 21,
+    "cited_by_count": 23,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "Crossref ORCID exact-match record",
@@ -6098,7 +6176,7 @@
     "openalex_author_id": "https://openalex.org/A5029771864",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 13,
+    "cited_by_count": 14,
     "publication_types": "",
     "candidate_source": true,
     "source_kind": "中国985/211高校情感计算与脑电方向全景名单（2026-11-15）",
@@ -6214,7 +6292,7 @@
     "openalex_author_id": "https://openalex.org/A5029771864",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 6,
+    "cited_by_count": 8,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "代表论文/官方页面",
@@ -6337,7 +6415,7 @@
     "openalex_author_id": "https://openalex.org/A5040440605",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 8,
+    "cited_by_count": 10,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "official institutional profile or publication list",
@@ -7078,7 +7156,7 @@
     "openalex_author_id": "https://openalex.org/A5040440605",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "official institutional profile or publication list",

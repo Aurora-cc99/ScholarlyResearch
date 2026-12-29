@@ -182,6 +182,17 @@
   abstract = {Video understanding requires identifying and reasoning over semantically discriminative visual objects across frames, yet existing object-agnostic solutions struggle to effectively handle substantial object variations over time. To address this, we introduce Chain-of-Glimpse, a search-guided progressive object-grounded reasoning framework that explicitly anchors each reasoning step to specific visual evidence regions, enabling compositional and multi-step decision-making. Formally, Chain-of-Glimpse formulates video reasoning as a step-by-step process that incrementally builds spatially grounded traces around task-relevant visual objects, thereby mitigating over-reliance on saliency-driven cues. Specifically, Chain-of-Glimpse features a search-guided controller, optimized via reinforcement learning with a format reward that significantly incentivizes grounding capability, to iteratively ground visual evidence regions and form reliable reasoning trajectories, yielding accurate and interpretable multi-step decisions. Extensive evaluations on both in domain NExTQA and out-of-domain Video-Holmes, CG-Bench Reasoning, and VRBench benchmarks demonstrate consistent performance gains, robustness and generalization of Chain-of-Glimpse across diverse video reasoning tasks.},
 }
 
+@misc{soujanya_poria_794fcfe60a98c4d0,
+  title = {DECANT What You Distill: Trait-Agnostic Removal of Subliminal Traits via Drift-Guided Adapter Pruning},
+  author = {Kingshuk Gupta and Varun Gumma and Navonil Majumder and Soujanya Poria},
+  year = {2026},
+  doi = {10.48550/arxiv.2612.40394},
+  url = {https://arxiv.org/abs/2612.40394},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：DECANT你蒸馏的内容：通过漂移引导适配器剪枝进行潜在特征无关移除},
+  abstract = {Subliminal learning allows language models to inherit unwanted traits through semantically unrelated training data, rendering data-level defenses ineffective. However, suppressing these traits in a student's outputs need not remove the learning associated with their transfer. To address this, we propose DECANT, a training-time, trait-agnostic defense that periodically prunes low-rank adapter entries, driving activation drift from the base model on neutral inputs. Across three model families, DECANT reduces the average animal trait rate from $78.9\%$ to $3.9\%$ (base: $3.3\%$), removing nearly five times as much teacher-specific learning as liminal training, with comparable results on political traits. This mitigation extends to mathematical reasoning distillation, where DECANT suppresses inherited traits without compromising skill acquisition. Tracing subliminal transfer throughout training, we find that earlier layers drive the drift through which the trait manifests in later layers, and that DECANT eliminates the detectable trait-aligned shift in the setting studied.},
+}
+
 @misc{soujanya_poria_c6f5b49739abe038,
   title = {DialogXpert: Driving Intelligent and Emotion-Aware Conversations Through Online Value-Based Reinforcement Learning with LLM Priors},
   author = {Soujanya Poria and Ambuj Mehrish and Wern Han Lim and Tazeek Bin Abdur Rakib and Lay-Ki Soon},
@@ -594,7 +605,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2507.20880},
   url = {https://doi.org/10.48550/ARXIV.2507.20880},
-  howpublished = {CoRR},
+  howpublished = {EMNLP (Findings)},
   annotation = {中文辅助译名：JAM：一种基于微小流的歌曲生成器，具有细粒度的可控性和审美一致性},
   abstract = {Diffusion and flow-matching models have revolutionized automatic text-to-audio generation in recent times. These models are increasingly capable of generating high quality and faithful audio outputs capturing to speech and acoustic events. However, there is still much room for improvement in creative audio generation that primarily involves music and songs. Recent open lyrics-to-song models, such as, DiffRhythm, ACE-Step, and LeVo, have set an acceptable standard in automatic song generation for recreational use. However, these models lack fine-grained word-level controllability often desired by musicians in their workflows. To the best of our knowledge, our flow-matching-based JAM is the first effort toward endowing word-level timing and duration control in song generation, allowing fine-grained vocal control. To enhance the quality of generated songs to better align with human preferences, we implement aesthetic alignment through Direct Preference Optimization, which iteratively refines the model using a synthetic dataset, eliminating the need or manual data annotations. Furthermore, we aim to standardize the evaluation of such lyrics-to-song models through our public evaluation dataset JAME. We show that JAM outperforms the existing models in terms of the music-specific attributes.},
 }
@@ -682,7 +693,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2503.23274},
   url = {https://doi.org/10.48550/ARXIV.2503.23274},
-  howpublished = {CoRR},
+  howpublished = {INLG},
   annotation = {中文辅助译名：PromptDistill：中间层中基于查询的选择性令牌保留，用于高效的大型语言模型推理},
   abstract = {As large language models (LLMs) tackle increasingly complex tasks and longer documents, their computational and memory costs during inference become a major bottleneck. To address this, we propose PromptDistill, a novel, training-free method that improves inference efficiency while preserving generation quality. PromptDistill identifies and retains the most informative tokens by leveraging attention interactions in early layers, preserving their hidden states while reducing the computational burden in later layers. This allows the model to focus on essential contextual information without fully processing all tokens. Unlike previous methods such as H2O and SnapKV, which perform compression only after processing the entire input, or GemFilter, which selects a fixed portion of the initial prompt without considering contextual dependencies, PromptDistill dynamically allocates computational resources to the most relevant tokens while maintaining a global awareness of the input. Experiments using our method and baseline approaches with base models such as LLaMA 3.1 8B Instruct, Phi 3.5 Mini Instruct, and Qwen2 7B Instruct on benchmarks including LongBench, InfBench, and Needle in a Haystack demonstrate that PromptDistill significantly improves efficiency while having minimal impact on output quality compared to the original models. With a single-stage selection strategy, PromptDistill effectively balances performance and efficiency, outperforming prior methods like GemFilter, H2O,},
 }

@@ -28,6 +28,7 @@
   url = {https://doi.org/10.1609/AAAI.V40I41.40793},
   howpublished = {AAAI},
   annotation = {中文辅助译名：范围：减少大语言模型版权侵权的内在语义空间控制},
+  abstract = {Large language models sometimes inadvertently reproduce passages that are copyrighted, exposing downstream applications to legal risk. Most existing studies for inference-time defences focus on surface-level token matching and rely on external blocklists or filters, which add deployment complexity and may overlook semantically paraphrased leakage. In this work, we reframe copyright infringement mitigation as intrinsic semantic-space control and introduce SCOPE, an inference-time method that requires no parameter updates or auxiliary filters. Specifically, the sparse autoencoder (SAE) projects hidden states into a high-dimensional, near-monosemantic space; benefiting from this representation, we identify a copyright-sensitive subspace and clamp its activations during decoding. Experiments on widely recognized benchmarks show that SCOPE mitigates copyright infringement without degrading general utility. Further interpretability analyses confirm that the isolated subspace captures high-level semantics.},
 }
 
 @misc{xiaojun_wan_63037a554b581bfb,
@@ -38,6 +39,18 @@
   url = {https://doi.org/10.18653/V1/2026.FINDINGS-ACL.273},
   howpublished = {ACL (Findings)},
   annotation = {中文辅助译名：攻壳机动队：用于大视觉语言模型版权保护的同义词感知 Logit 整形指纹},
+  abstract = {The proliferation of Large Vision-Language Models (LVLMs) has exacerbated concerns regarding model misappropriation and license violations. Malicious users may deploy open-source models as black boxes and falsely claim ownership, sparking significant community interest in fingerprinting techniques for copyright authentication. Current fingerprinting methods largely follow a backdoor-based paradigm, employing specific inputs to elicit predetermined abnormal text outputs. However, such direct distortion of the model’s original predictions compromises modality alignment and inevitably degrades multimodal capabilities, leading to an inherent trade-off between robustness and harmlessness. To address these challenges, we investigate whether it is possible to embed robust fingerprints while maximally preserving the original normal outputs of the model. We propose a Synonym-Aware Logit Shaping Fingerprint (SALSF). The core insight of SALSF lies in reshaping the probability distribution of semantically similar long-tail tokens within the logits space while ensuring the original top-1 prediction token and its probability remain approximately invariant. By elevating the overall prediction probability of the semantic cluster to a level distinctly higher than the natural baseline, our approach stealthily embeds the fingerprint and mitigates the disruption to modality alignment. Experimental results demonstrate that SALSF maintains multimodal performance and substantially enhances fingerpr},
+}
+
+@misc{xiaojun_wan_5e99a8b7c9963047,
+  title = {Direct Trajectory Optimization for Inference-Time Alignment of Text-to-Image Diffusion Models},
+  author = {Huixuan Zhang and Li Lin and Junzhe Zhang and Xiaojun Wan},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.11821},
+  url = {https://arxiv.org/abs/2611.11821},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：用于文本到图像扩散模型推理时对齐的直接轨迹优化},
+  abstract = {Alignment of text-to-image diffusion models with reward functions is a key challenge in controllable generation. Existing approaches typically rely on optimizing model inputs or fine-tuning denoising networks, which requires computationally expensive backpropagation through large denoising models. In this work, we propose Direct Trajectory Optimization (DTO), a training-free framework that performs alignment by directly optimizing the sampling trajectory of diffusion models. Specifically, DTO treats intermediate denoising scores and sampled noise as the optimization variables, eliminating the need for gradients through the denoising network. To mitigate the out-of-distribution problem, we introduce Reward-Optimized Score Guidance, which interpolates between the optimized scores and the pretrained model predictions to stabilize sampling, while providing a provable theoretical guarantee of reward improvement under constrained distributions. Empirically, DTO improves alignment performance across three diffusion models on two benchmarks, outperforming existing inference-time alignment methods while maintaining high efficiency. These results suggest that trajectory-level optimization is a promising direction for efficient and effective diffusion model alignment.},
 }
 
 @misc{xiaojun_wan_656a94becf90cf35,
@@ -58,6 +71,7 @@
   url = {https://doi.org/10.18653/V1/2026.ACL-LONG.1900},
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：中文语法纠错的编辑感知奖励模型},
+  abstract = {While large language models have achieved remarkable success in various natural language processing tasks, their potential in grammatical error correction remains underexplored. Recent work has applied reinforcement learning with rule-based rewards to CGEC, but these approaches rely on coarse-grained binary signals (exact match or not) that fail to capture fine-grained quality distinctions among correction candidates. In this paper, we propose Edit-Aware Reward Model (EARM) , a novel reward modeling framework that explicitly incorporates edit-awareness into preference learning for CGEC. EARM introduces a dual-granularity training objective that jointly optimizes sentence-level and token-level weighted Bradley-Terry ranking losses, where edit tokens receive higher importance weights. When integrated with GRPO, our approach achieves 61.29/63.08 on FCGEC/NaCGEC (single output), and 65.04/64.59 with best-of-16 reranking, surpassing previous best by 5.41 and 1.80 points. Extensive experiments demonstrate that learned edit-aware rewards significantly outperform rule-based alternatives for CGEC preference optimization.},
 }
 
 @misc{xiaojun_wan_3e98f0496914aaf9,
@@ -79,6 +93,7 @@
   url = {https://doi.org/10.18653/V1/2026.FINDINGS-ACL.982},
   howpublished = {ACL (Findings)},
   annotation = {中文辅助译名：CE-RM：通过两阶段部署和统一标准优化的逐点生成奖励模型},
+  abstract = {Automatic evaluation is crucial yet challenging for open-ended natural language generation, especially when rule-based metrics are infeasible. Compared with traditional methods, the recent LLM-as-a-Judge paradigms enable better and more flexible evaluation, and show promise as generative reward models for reinforcement learning. However, prior work has revealed a notable gap between their seemingly impressive benchmark performance and actual effectiveness in RL practice. We attribute this issue to some limitations in existing studies, including the dominance of pairwise evaluation and inadequate optimization of evaluation criteria. Therefore, we propose **CE-RM-4B**, a pointwise generative reward model trained with a dedicated two-stage rollout method, and adopting unified query-based criteria. Using only about 5.7K high-quality data curated from the open-source preference dataset, our CE-RM-4B achieves superior performance on diverse reward model benchmarks, especially in Best-of-N scenarios, and delivers more effective improvements in downstream RL practice.},
 }
 
 @misc{xiaojun_wan_a2c85b40d6e43feb,
@@ -89,6 +104,7 @@
   url = {https://doi.org/10.18653/V1/2026.ACL-LONG.545},
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：DecoCal：扩散大语言模型中的校准解码},
+  abstract = {Diffusion Large Language Models (DLLMs) generate text via iterative masked-token denoising, supporting parallel prediction and bidirectional context modeling. Despite these advantages, decoding remains challenging: many tokens appear predictable early, yet single-step predictions are often unstable, exhibiting temporal oscillations or overconfidence, making it difficult to determine which tokens can be safely committed. To address these challenges, we propose DecoCal , a Decoding framework that explicitly performs Calibration of token-level confidence across diffusion steps and leverages the calibrated results to guide decoding decisions. Specifically, DecoCal aggregates historical predictions to maintain calibrated confidence, triggering unmasking only when a token is sufficiently stable, while a remasking mechanism allows revision of premature commitments. This calibration-based design enables early decoding of reliably converged tokens while deferring or correcting unstable ones, balancing reliability and speed. Experiments on multiple DLLMs and benchmarks show that DecoCal improves generation accuracy compared to existing strategies. Our results highlight the importance of temporal calibration in unlocking the full potential of diffusion-based language generation.},
 }
 
 @misc{xiaojun_wan_6b3b1a7020f431cd,
@@ -110,6 +126,7 @@
   url = {https://doi.org/10.1145/3801548},
   howpublished = {ACM Trans. Multim. Comput. Commun. Appl.},
   annotation = {中文辅助译名：EAMA：基于实体感知多模态对齐的新闻图像字幕方法},
+  abstract = {News image captioning requires model to generate an informative caption rich in entities, with the news image and the associated news article. Current MLLMs still bear limitations in handling entity information in news image captioning tasks. Besides, generating high-quality news image captions requires a tradeoff between sufficiency and conciseness of textual input information. To explore the potential of MLLMs, we propose an Entity-Aware Multimodal Alignment (EAMA) based approach for News Image Captioning. Our approach first aligns the MLLM with two extra alignment tasks: Entity-Aware Sentence Selection task and Entity Selection task, together with News Image Captioning task. The aligned MLLM will utilize the additional entity-related information extracted by itself to supplement the textual input while generating news image captions. Our approach achieves better results than all previous models on two mainstream news image captioning datasets.},
 }
 
 @misc{xiaojun_wan_5ee6b3eab0434c5c,
@@ -184,6 +201,7 @@
   url = {https://doi.org/10.18653/V1/2026.ACL-LONG.1025},
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：RST-Guarder：通过 RST 解析和概率推理增强保障措施的长上下文鲁棒性},
+  abstract = {As large language models (LLMs) demonstrate remarkable capabilities across a wide range of tasks, ensuring the safety of their outputs is increasingly critical. To mitigate the risk of policy-violating responses, numerous guardrail models have been developed for harmful-content detection. While effective on short outputs, existing guardrails degrade on long-form responses, reflecting limited semantic understanding and weak robustness to contextual noise. To address these limitations, we propose RST-Guarder, an inference-time method that improves harmful-content detection for long-form inputs without additional data curation or model training. RST-Guarder first applies a RST parser to long-form inputs to get discourse-level semantic relations among segments, and subsequently performs hierarchical probabilistic inference to aggregate segment-level safety scores produced by pre-trained guardrail models. We evaluate RST-Guarder across multiple benchmarks and a diverse set of widely used guardrail models. Experimental results demonstrate that RST-Guarder consistently improves harmful-content detection on long-form inputs, while significantly reducing false positives that incorrectly classify benign content as harmful.},
 }
 
 @misc{xiaojun_wan_972403ec9f47297d,
@@ -227,6 +245,7 @@
   url = {https://doi.org/10.18653/V1/2026.ACL-LONG.429},
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：UMMF：通过基于遗忘的多模态记忆指纹保护大视觉语言模型的版权},
+  abstract = {Training Large Vision-Language Models (LVLMs) is costly and resource-intensive, making them valuable assets. To prevent malicious users from unauthorized commercialization of these artificial intelligence assets through fine-tuning and black-box deployment, model fingerprinting techniques aimed at verifying the ownership of LVLMs are receiving widespread attention. Existing fingerprinting techniques rely on adversarial attacks or backdoor attacks to construct trigger images for specific outputs, attributing model ownership by comparing whether the output of trigger images on suspected models matches the predetermined output. However, these methods depend on fixed-form triggers as explicit model fingerprints, which have limitations in terms of stealthiness and robustness. Inspired by unlearning research, we propose Unlearning-based Multimodal Memorization Fingerprint (UMMF). UMMF strengthens the overfitting characteristics of training samples by unlearning neighboring samples of the training samples, thereby introducing detectable regions of poor generalization in the data manifold. Compared with previous methods, our approach leverages the differences in memorization strength of LVLMs on neighboring samples as implicit model fingerprints, rather than relying on specific input-output pairs as explicit triggers. This endows it with stronger stealthiness, robustness, and adaptability. To simulate real application scenarios, we conduct extensive experiments using multiple strateg},
 }
 
 @misc{xiaojun_wan_d42b2eef93b4aff5,

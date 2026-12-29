@@ -164,7 +164,7 @@
     "source_url": "https://dblp.org/rec/journals/tip/YuanYLXZXSS26.html",
     "openalex_id": "https://openalex.org/W7140691596",
     "openalex_author_id": "https://openalex.org/A5058509635",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "abstract_en": "Facial expressions (FEs) and action units (AUs) are facial emotional representations at different levels of granularity. In the past, recognizing them has often been treated as two separate tasks. There are also some methods that use the knowledge of one to aid in recognizing the other, but currently, unified models capable of recognizing both FEs and AUs simultaneously remain rare. In this paper, we construct a unified model with strong generalization capability to jointly perform facial expression recognition (FER) and action unit detection (AUD). Considering the extremely limited training samples annotated with both FEs and AUs, we introduce a large amount of unlabeled facial data from the wild. We carefully design category-specific confidence margins and leverage the correspondences between FEs and AUs to assign credible pseudo-labels to the unlabeled facial data. Furthermore, we incorporate semantically richer textual descriptions as supervision and refine them through visual perception, leveraging the inherent correlations between AUs and between FEs and AUs to enhance their precision. Extensive experiments demonstrate the superiority of the proposed method from various perspectives, including a unified zero-shot benchmark for exploring the model's comprehensive generalization capability to recognize facial emotional representations across multiple datasets, as well as within-domain and cross-domain evaluations after fine-tuning. The code for the proposed method is available at https://github.com/yuankaishen2001/MGFER.",
     "abstract_zh": "Facial expressions (FEs) and action units (AUs) are facial emotional representations at different levels of granularity.过去，识别它们通常被视为两项独立的任务。还有一些方法利用其中一个的知识来帮助识别另一个，但目前，能够同时识别 FE 和 AU 的统一模型仍然很少。在本文中，我们构建了一个具有强大泛化能力的统一模型来联合执行面部表情识别（FER）和动作单元检测（AUD）。考虑到用 FE 和 AU 注释的训练样本极其有限，我们引入了来自 FE 和 AU 的大量未标记的面部数据。",
     "abstract_source": "openalex_verified",
@@ -182,11 +182,13 @@
     "scholar_name": "刘鑫",
     "scholar_ids": [
       "xin_liu",
-      "bjorn_schuller"
+      "bjorn_schuller",
+      "zitong_yu"
     ],
     "scholar_names": [
       "刘鑫",
-      "Björn W. Schuller"
+      "Björn W. Schuller",
+      "于子桐"
     ],
     "source_record_ids": [
       "xin_liu_268500e421f93e73"
@@ -220,11 +222,23 @@
         ],
         "confidence": "medium",
         "note": ""
+      },
+      "zitong_yu": {
+        "category_id": "general_vision_ai",
+        "label": "视觉感知、语音信号与通用人工智能",
+        "scholar_name": "于子桐",
+        "secondary_tags": [
+          "情感计算与情绪理解",
+          "情感理解"
+        ],
+        "confidence": "medium",
+        "note": ""
       }
     },
     "primary_categories_by_scholar": [
       "刘鑫：情感数据集、基准与评测",
-      "Björn W. Schuller：自然语言处理、多模态学习与通用方法"
+      "Björn W. Schuller：自然语言处理、多模态学习与通用方法",
+      "于子桐：视觉感知、语音信号与通用人工智能"
     ],
     "resource_status": "已关联公开资源入口",
     "category_id": "emotion_benchmark",
@@ -271,7 +285,7 @@
     "openalex_author_id": "",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 0,
+    "cited_by_count": 3,
     "publication_types": "",
     "candidate_source": true,
     "source_kind": "中国985/211高校情感计算与脑电方向全景名单（2026-11-15）",
@@ -295,11 +309,13 @@
     "resource_status": "本轮未关联到独立资源；不等于作者未开源，未逐篇全文穷尽检索",
     "scholar_ids": [
       "fu_xiaolan",
-      "xin_liu"
+      "xin_liu",
+      "guoying_zhao"
     ],
     "scholar_names": [
       "傅小兰",
-      "刘鑫"
+      "刘鑫",
+      "赵国英"
     ],
     "source_record_ids": [
       "fu_xiaolan_36b4efd7139a"
@@ -333,12 +349,28 @@
         ],
         "confidence": "medium",
         "note": ""
+      },
+      "guoying_zhao": {
+        "category_id": "emotion_understanding",
+        "label": "情感理解与多模态推理",
+        "scholar_name": "赵国英",
+        "secondary_tags": [
+          "情感理解与社会认知",
+          "心理计算与情绪研究",
+          "脑电情感计算与脑机接口",
+          "情感理解与情感智能",
+          "情感大模型与多模态基础模型",
+          "情感计算与情绪理解"
+        ],
+        "confidence": "low",
+        "note": ""
       }
     },
     "global_record_id": "c73903f5be1f71d1",
     "primary_categories_by_scholar": [
       "傅小兰：情感脑电与多模态生理信号",
-      "刘鑫：情感理解与多模态推理"
+      "刘鑫：情感理解与多模态推理",
+      "赵国英：情感理解与多模态推理"
     ],
     "dblp_key": "journals/corr/abs-2609-34742",
     "abstract_en": "Recent studies suggest that large language models encode emotion concepts as structured internal representations, but most existing work focuses on text and a single architecture. Therefore, we ask, do emotion concepts generalize across sources, modalities, and architectures in vision--language models (VLMs)? To address this, we construct CMES (Cross-Modal Emotion Stimuli), a multi-source collection of emotion-conditioned stories, real facial expressions, synthetic portraits, and synthetic emotion-evoking scenes. For each stimulus source, we extract a separate set of six Ekman emotion vectors from each of three VLMs. We report four main findings as follows: 1) Image-derived emotion vectors form a low-dimensional geometry similar to that of text-derived vectors. Valence is relatively stable across sources, while arousal varies more. 2) Text- and image-derived emotion vectors have modest cosine similarity but still show held-out cross-modal correspondence. Text-derived vectors can also steer image interpretation. 3) Cross-architecture correspondence remains even when native cosine is near zero. Transformations estimated from generic ImageNet activations recover both correspondence and causal transfer without using the six emotion vectors or their labels. 4) After aligning representations across architectures, we construct a shared emotion subspace that preserves affective geometry and selective steering effects. The corresponding consensus emotion vectors also generalize to a held-out fourth architecture at two model sizes. These results suggest that emotion representations can share relational structure and causal effects across sources, modalities, and architectures, even when individual vector directions differ.",
@@ -365,7 +397,7 @@
     "source_url": "https://openalex.org/W7215741935",
     "openalex_id": "https://openalex.org/W7215741935",
     "openalex_author_id": "https://openalex.org/A5058509635",
-    "cited_by_count": 1,
+    "cited_by_count": 3,
     "abstract_en": "ABSTRACT Background The integration of Generative Artificial Intelligence (GenAI) into creative writing is a growing trend. However, few studies have examined primary school students' interactions with GenAI alongside their writing experiences and resulting writing products. Objectives This study compared creative writing performance, writing self‐efficacy, and flow state across GenAI‐supported, peer‐collaborative and individual writing conditions. It also descriptively examined patterns of student–AI interaction during the writing activity. Methods An experiment involved 78 primary school students in China assigned to three conditions: GenAI‐supported writing ( n = 20), peer collaboration ( n = 38; 19 pairs), and individual writing ( n = 20). Results and Conclusions Students in the GenAI‐supported writing group obtained higher creative writing performance scores than those in the peer‐collaborative and individual writing groups. Interaction analysis showed that students mainly used GenAI to generate and elaborate ideas. Among episodes with observable uptake, adapted or selective incorporation was more common than direct incorporation, and no complete GenAI response was reproduced verbatim. In addition, students in the GenAI‐supported writing group also reported higher writing self‐efficacy than those in the individual writing group, although the difference from the peer‐collaborative writing group was not significant. However, they reported the lowest flow state. Writing self‐efficacy was positively associated with creative writing performance, whereas no significant association between flow state and creative writing performance was observed in this sample. These findings suggest that GenAI may serve as a resource for developing ideas in primary school creative writing.",
     "abstract_zh": "摘要背景 将生成人工智能（GenAI）融入创意写作是一种日益增长的趋势。然而，很少有研究考察小学生与 GenAI 的互动以及他们的写作体验和由此产生的写作产品。目标 本研究比较了 GenAI 支持、同伴协作和个人写作条件下的创意写作表现、写作自我效能和心流状态。它还描述性地检查了写作活动期间学生与人工智能交互的模式。方法 一项涉及中国 78 名小学生的实验被分配到三种条件：GenAI 支持的写作（n = 20）、同伴协作（...",
     "abstract_source": "openalex_verified",
@@ -559,7 +591,7 @@
     "source_url": "https://dblp.org/rec/journals/taffco/GaoLXYSK26.html",
     "openalex_id": "https://openalex.org/W7127630109",
     "openalex_author_id": "",
-    "cited_by_count": 23,
+    "cited_by_count": 25,
     "abstract_en": "In this work, we focus on a special group of human body language — themicro-gesture (MG), which differs from the range of ordinary illustrative gestures in that they are not intentional behaviors performed to convey information to others, but rather unintentional behaviors driven by inner feelings. This characteristic introduces two novel challenges regarding micro-gestures that are worth rethinking. The first is whether strategies designed for other action recognition are entirely applicable to micro-gestures. The second is whether micro-gestures, as supplementary data, can provide additional insights for emotional understanding. In recognizing micro-gestures, we explore various augmentation strategies that take into account the subtle spatial and brief temporal characteristics of micro-gestures, often accompanied by repetitiveness, to determine more suitable augmentation methods. Considering the significance of temporal domain information for micro-gestures, we introduce a simple and efficient spatiotemporal balancing fusion method. We not only study our method on the considered micro-gesture dataset but also conduct experiments on mainstream gesture/action datasets. The results show that our approach performs well in micro-gesture recognition and on other datasets, achieving state-of-the-art performance compared to previous micro-gesture recognition methods. For emotional understanding based on micro-gestures, we construct complex emotional reasoning scenarios. Our evaluation, conducted with large language models, shows that micro-gestures play a significant and positive role in enhancing comprehensive emotional understanding. We confirm that our new insights contribute to advancing research in micro-gesture and emotional artificial intelligence.",
     "abstract_zh": "In this work, we focus on a special group of human body language — themicro-gesture (MG), which differs from the range of ordinary illustrative gestures in that they are not intentional behaviors performed to convey information to others, but rather unintentional behaviors driven by inner feelings.这一特性带来了关于微手势的两个值得重新思考的新挑战。首先是为其他动作识别设计的策略是否完全适用于微手势。第二个问题是微手势作为补充数据是否可以为情感理解提供额外的见解。在识别微手势时，我们探索了各种增强...",
     "abstract_source": "openalex_doi",
@@ -664,7 +696,7 @@
     "openalex_author_id": "https://openalex.org/A5027316177",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "official institutional publication list",
@@ -1075,7 +1107,7 @@
     "openalex_author_id": "https://openalex.org/A5058509635",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 27,
+    "cited_by_count": 29,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "代表论文/官方页面",
@@ -1524,7 +1556,7 @@
     "source_url": "https://openalex.org/W4413868468",
     "openalex_id": "https://openalex.org/W4413868468",
     "openalex_author_id": "https://openalex.org/A5058509635",
-    "cited_by_count": 23,
+    "cited_by_count": 26,
     "abstract_en": "Human action recognition (HAR) is crucial for the development of efficient computer vision, where bioinspired neuromorphic perception visual systems have emerged as a vital solution to address transmission bottlenecks across sensor-processor interfaces. However, the absence of interactions among versatile biomimicking functionalities within a single device, which was developed for specific vision tasks, restricts the computational capacity, practicality, and scalability of in-sensor vision computing. Here, we propose a bioinspired vision sensor composed of a GaN/AlN-based ultrathin quantum-disks-in-nanowires (QD-NWs) array to mimic not only Parvo cells for high-contrast vision and Magno cells for dynamic vision in the human retina but also the synergistic activity between the two cells for in-sensor vision computing. By simply tuning the applied bias voltage on each QD-NW-array-based pixel, we achieve two biosimilar photoresponse characteristics with slow and fast reactions to light stimuli that enhance the in-sensor image quality and HAR efficiency, respectively. Strikingly, the interplay and synergistic interaction of the two photoresponse modes within a single device markedly increased the HAR recognition accuracy from 51.4% to 81.4% owing to the integrated artificial vision system. The demonstration of an intelligent vision sensor offers a promising device platform for the development of highly efficient HAR systems and future smart optoelectronics.",
     "abstract_zh": "人类动作识别 (HAR) 对于高效计算机视觉的发展至关重要，其中受生物启发的神经形态感知视觉系统已成为解决传感器-处理器接口之间传输瓶颈的重要解决方案。然而，针对特定视觉任务开发的单个设备内的多功能仿生功能之间缺乏交互，限制了传感器内视觉计算的计算能力、实用性和可扩展性。在这里，我们提出了一种仿生视觉传感器，由基于 GaN/AlN 的超薄纳米线量子盘 (QD-NW) 阵列组成，不仅可以模拟用于高对比度视觉的 Parvo 细胞，还可以模拟 Magno 细胞……",
     "abstract_source": "openalex_verified",
@@ -1733,7 +1765,7 @@
     "source_url": "https://openalex.org/W4415330316",
     "openalex_id": "https://openalex.org/W4415330316",
     "openalex_author_id": "https://openalex.org/A5058509635",
-    "cited_by_count": 36,
+    "cited_by_count": 42,
     "abstract_en": "Large language models (LLMs) deployed as agents introduce significant safety risks in clinical settings due to their potential for error and single points of failure. We introduce Tiered Agentic Oversight (TAO), a hierarchical multi-agent system that enhances AI safety through layered, automated supervision. Inspired by clinical hierarchies (e.g., nurse-physician-specialist) in hospital, TAO routes tasks to specialized agents based on complexity, creating a robust safety framework through automated inter- and intra-tier communication and role-playing. Crucially, this hierarchical structure functions as an effective error-correction mechanism, absorbing up to 24% of individual agent errors before they can compound. Our experiments reveal TAO outperforms single-agent and other multi-agent systems on 4 out of 5 healthcare safety benchmarks, with up to an 8.2% improvement. Ablation studies confirm key design principles of the system: (i) its adaptive architecture is over 3% safer than static, single-tier configurations, and (ii) its lower tiers are indispensable, as their removal causes the most significant degradation in overall safety. Finally, we validated the system's synergy with human doctors in a user study where a physician, acting as the highest tier agent, provided corrective feedback that improved medical triage accuracy from 40% to 60%. Project Page: https://tiered-agentic-oversight.github.io/",
     "abstract_zh": "作为代理部署的大型语言模型（LLM）由于潜在的错误和单点故障而在临床环境中引入了重大的安全风险。我们引入分层代理监督（TAO），这是一种分层多智能体系统，可通过分层、自动监督来增强人工智能安全性。受医院临床层级（例如护士-医生-专家）的启发，TAO 根据复杂性将任务分配给专门代理，通过自动化的层间和层内通信和角色扮演创建强大的安全框架。至关重要的是，这种层次结构可以作为一种有效的纠错机制，吸收高达 24% 的个体代理错误……",
     "abstract_source": "openalex_verified",
@@ -2008,7 +2040,7 @@
     "source_url": "https://openalex.org/W4411255017",
     "openalex_id": "https://openalex.org/W4411255017",
     "openalex_author_id": "https://openalex.org/A5058509635",
-    "cited_by_count": 4,
+    "cited_by_count": 5,
     "abstract_en": "This study investigates crossmodal fear generalization, testing whether conditioned fear spreads between different sensory modalities. Participants in the unimodal group were presented with visual stimuli-images of a sparrow (CS+) and a laptop (CS-)-while the crossmodal group received auditory stimuli-sparrow calls (CS+) and keyboard typing sounds (CS-). During the generalization phase, both groups were presented with conceptually similar visual stimuli (GSs) with varying similarity to the CS+ (e.g. high: Pigeon, moderate: Duck, low: Goat). Measures included US expectancy ratings, skin conductance responses (SCR), and functional near-infrared spectroscopy (fNIRS). Results showed successful fear acquisition in both groups, with significantly higher US expectancy ratings, SCR, and mPFC HbO activity for CS+ compared to CS-. Both groups exhibited a gradient effect during the generalization phase, with GSs that were more perceptually similar to the CS+ eliciting higher US expectancy ratings. These findings support crossmodal fear generalization and offer new insights into the overgeneralization of fear in anxiety disorders.",
     "abstract_zh": "这项研究调查了跨模式恐惧泛化，测试条件性恐惧是否在不同的感觉模式之间传播。单模态组的参与者接受视觉刺激——麻雀的图像（CS+）和笔记本电脑（CS-）——而跨模态组的参与者接受听觉刺激——麻雀叫声（CS+）和键盘打字声音（CS-）。在泛化阶段，两组都呈现概念上相似的视觉刺激 (GS)，与 CS+ 具有不同的相似性（例如，高：鸽子，中：鸭，低：山羊）。衡量指标包括美国预期评级、皮肤电导反应 (SCR) 和功能性近红外光谱 (fNIRS)。结果显示成功...",
     "abstract_source": "openalex_verified",
@@ -2238,7 +2270,7 @@
     "openalex_author_id": "https://openalex.org/A5058509635",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 12,
+    "cited_by_count": 14,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "Crossref ORCID exact-match record",
@@ -2390,7 +2422,7 @@
     "source_url": "https://openalex.org/W4410175613",
     "openalex_id": "https://openalex.org/W4410175613",
     "openalex_author_id": "https://openalex.org/A5058509635",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "abstract_en": "Abstract Recent developments in deep reinforcement learning have been very successful in learning complex, previously intractable problems. Sample efficiency and local optimality, however, remain significant challenges. To address these challenges, novelty-driven exploration strategies have emerged and shown promising potential. Unfortunately, no single algorithm outperforms all others in all tasks and most of them struggle with tasks with high-dimensional and complex observations. In this work, we propose Adventurer, a novelty-driven exploration algorithm that is based on Bidirectional Generative Adversarial Networks (BiGAN), where BiGAN is trained to estimate state novelty. Intuitively, a generator that has been trained on the distribution of visited states should only be able to generate a state coming from the distribution of visited states. As a result, novel states using the generator to reconstruct input states from certain latent representations would lead to larger reconstruction errors. We show that BiGAN performs well in estimating state novelty for complex observations. This novelty estimation method can be combined with intrinsic-reward-based exploration. Our empirical results show that Adventurer produces competitive results on a range of popular benchmark tasks, including continuous robotic manipulation tasks (e.g. Mujoco robotics) and high-dimensional image-based tasks (e.g. Atari games).",
     "abstract_zh": "摘要 深度强化学习的最新发展在学习复杂的、以前棘手的问题方面非常成功。然而，样本效率和局部最优性仍然是重大挑战。为了应对这些挑战，新颖驱动的探索策略已经出现并显示出广阔的潜力。不幸的是，没有任何一种算法在所有任务中都优于所有其他算法，并且大多数算法都在处理高维和复杂观察的任务。在这项工作中，我们提出了 Adventurer，这是一种基于双向生成对抗网络 (BiGAN) 的新颖性驱动的探索算法，其中 BiGAN 被训练来估计状态新颖性。直觉上，一个...",
     "abstract_source": "openalex_verified",
@@ -2933,7 +2965,7 @@
     "source_url": "https://dblp.org/rec/journals/tip/HaoYLXYY25.html",
     "openalex_id": "https://openalex.org/W4406457466",
     "openalex_author_id": "https://openalex.org/A5058509635",
-    "cited_by_count": 140,
+    "cited_by_count": 143,
     "abstract_en": "Camouflaged object detection (COD) and salient object detection (SOD) are two distinct yet closely-related computer vision tasks widely studied during the past decades. Though sharing the same purpose of segmenting an image into binary foreground and background regions, their distinction lies in the fact that COD focuses on concealed objects hidden in the image, while SOD concentrates on the most prominent objects in the image. Building universal segmentation models is currently a hot topic in the community. Previous works achieved good performance on certain task by stacking various hand-designed modules and multi-scale features. However, these careful task-specific designs also make them lose their potential as general-purpose architectures. Therefore, we hope to build general architectures that can be applied to both tasks. In this work, we propose a simple yet effective network (SENet) based on vision Transformer (ViT), by employing a simple design of an asymmetric ViT-based encoder-decoder structure, we yield competitive results on both tasks, exhibiting greater versatility than meticulously crafted ones. To enhance the performance of universal architectures on both tasks, we propose some general methods targeting some common difficulties of the two tasks. First, we use image reconstruction as an auxiliary task during training to increase the difficulty of training, forcing the network to have a better perception of the image as a whole to help with segmentation tasks. In addition, we propose a local information capture module (LICM) to make up for the limitations of the patch-level attention mechanism in pixel-level COD and SOD tasks and a dynamic weighted loss (DW loss) to solve the problem that small target samples are more difficult to locate and segment in both tasks. Finally, we also conduct a preliminary exploration of joint training, trying to use one model to complete two tasks simultaneously. Extensive experiments on multiple benchmark datasets demonstrate the effectiveness of our method. The code is available at https://github.com/linuxsino/SENet.",
     "abstract_zh": "伪装目标检测（COD）和显着目标检测（SOD）是过去几十年来广泛研究的两个不同但密切相关的计算机视觉任务。 Though sharing the same purpose of segmenting an image into binary foreground and background regions, their distinction lies in the fact that COD focuses on concealed objects hidden in the image, while SOD concentrates on the most prominent objects in the image. Building universal segmentation models is currently a hot topic in the community.之前的作品通过堆叠各种手工设计的模块和多尺度特征，在某些任务上取得了良好的性能。 However, these careful task-specific designs also make them l...",
     "abstract_source": "openalex_verified",
@@ -3399,7 +3431,7 @@
     "source_url": "https://openalex.org/W4413309366",
     "openalex_id": "https://openalex.org/W4413309366",
     "openalex_author_id": "https://openalex.org/A5058509635",
-    "cited_by_count": 7,
+    "cited_by_count": 8,
     "abstract_en": "BACKGROUND: Electrodermal activity (EDA) is a measure of sympathetic arousal that has been linked to depression in laboratory experiments. However, the inability to measure EDA passively over time and in the real world has limited conclusions that can be drawn about EDA as an indicator of mental health status outside of controlled settings. OBJECTIVE: Recent smartwatches have begun to incorporate wrist-worn continuous EDA sensors that enable longitudinal measurement of sympathetic arousal in everyday life. This work (n=237, 4-week observation period) examines the association between passively collected, diurnal variations in EDA and symptoms of depression, anxiety and perceived stress in a large community sample. METHODS: We conducted a prospective, non-randomised study to investigate patterns and relationships between digital device use patterns, including sensor data from phones and wearables reflecting both behavioural and physiological processes, and self-reported measures of mental health and well-being. We recruited 395 participants who had a Fitbit Sense 2 device with the electrodermal sensor activated. We use a non-linear cosinor fitting method to estimate the difference in mesor, amplitude and phase, between the diurnal rhythms in heart rate (HR), heart rate variability (HRV) root mean square of successive differences, EDA, skin temperature and steps. FINDINGS: Subjects who exhibited elevated depressive and anxiety symptoms had higher tonic EDA, skin temperature and heart rate, despite not engaging in greater physical activity, compared with those that were not depressed or anxious. In contrast, subjects who exhibited elevated stress only exhibited higher skin temperature. Most strikingly, differences in EDA between those with high versus low symptoms were most prominent during the early morning. We did not observe amplitude or phase differences in the diurnal patterns. CONCLUSIONS: Results indicate that participants with elevated depressive and anxiety symptoms have different diurnal physiological patterns. Specifically, EDA differences suggest elevated sympathetic activity throughout the day and in particular in the early morning. CLINICAL IMPLICATIONS: Our work suggests that electrodermal sensors may be practical and useful in measuring the physiological correlates of mental health symptoms in free-living contexts and that recent consumer smartwatches might be a tool for doing so.",
     "abstract_zh": "背景：皮肤电活动（EDA）是衡量交感神经兴奋程度的指标，在 实验室实验中与抑郁症有关。然而，由于无法在现实世界中随着时间的推移被动测量 EDA，因此关于 EDA 作为受控环境之外心理健康状况指标的结论有限。目的：最近的智能手表已经开始采用腕戴式连续 EDA 传感器，能够纵向测量日常生活中的交感神经兴奋。这项工作（n=237，4 周观察期）检查了被动收集的 EDA 的昼夜变化与抑郁、焦虑和感知压力症状之间的关联。",
     "abstract_source": "openalex_verified",
@@ -3861,7 +3893,7 @@
     "openalex_author_id": "https://openalex.org/A5058509635",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 29,
+    "cited_by_count": 32,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "Crossref ORCID exact-match record",
@@ -3952,7 +3984,7 @@
     "source_url": "https://dblp.org/rec/journals/corr/abs-2503-00429.html",
     "openalex_id": "https://openalex.org/W4415081735",
     "openalex_author_id": "https://openalex.org/A5058509635",
-    "cited_by_count": 22,
+    "cited_by_count": 24,
     "abstract_en": "With the availability of diverse sensor modalities (i.e., RGB, Depth, Infrared) and the success of multi-modal learning, multi-modal face anti-spoofing (FAS) has emerged as a prominent research focus. The intuition behind it is that leveraging multiple modalities can uncover more intrinsic spoofing traces. However, this approach presents more risk of misalignment. We identify two main types of misalignment: (1) \\textbf{Intra-domain modality misalignment}, where the importance of each modality varies across different attacks. For instance, certain modalities (e.g., Depth) may be non-defensive against specific attacks (e.g., 3D mask), indicating that each modality has unique strengths and weaknesses in countering particular attacks. Consequently, simple fusion strategies may fall short. (2) \\textbf{Inter-domain modality misalignment}, where the introduction of additional modalities exacerbates domain shifts, potentially overshadowing the benefits of complementary fusion. To tackle (1), we propose a alignment module between modalities based on mutual information, which adaptively enhances favorable modalities while suppressing unfavorable ones. To address (2), we employ a dual alignment optimization method that aligns both sub-domain hyperplanes and modality angle margins, thereby mitigating domain gaps. Our method, dubbed \\textbf{D}ual \\textbf{A}lignment of \\textbf{D}omain and \\textbf{M}odality (DADM), achieves state-of-the-art performance in extensive experiments across four challenging protocols demonstrating its robustness in multi-modal domain generalization scenarios. The codes will be released soon.",
     "abstract_zh": "随着多种传感器模式（即 RGB、深度、红外）的出现以及多模式学习的成功，多模式人脸反欺骗（FAS）已成为一个突出的研究热点。其背后的直觉是，利用多种模式可以发现更多内在的欺骗痕迹。然而，这种方法存在更大的错位风险。我们确定了两种主要类型的错位：（1）\\textbf{域内模态错位}，其中每种模态的重要性因不同的攻击而异。例如，某些模态（例如深度）可能无法防御特定攻击（例如 3D 掩模），这表明每种模态都有独特的优点和缺点......",
     "abstract_source": "openalex_verified",
@@ -4302,7 +4334,7 @@
     "source_url": "https://dblp.org/rec/journals/corr/abs-2504-19514.html",
     "openalex_id": "https://openalex.org/W4413144703",
     "openalex_author_id": "https://openalex.org/A5058509635",
-    "cited_by_count": 20,
+    "cited_by_count": 22,
     "abstract_en": "Figure skating, known as the \"Art on Ice,\" is among the most artistic sports, challenging to understand due to its blend of technical elements (like jumps and spins) and overall artistic expression. Existing figure skating datasets mainly focus on single tasks, such as action recognition or scoring, lacking comprehensive annotations for both technical and artistic evaluation. Current sports research is largely centered on ball games, with limited relevance to artistic sports like figure skating. To address this, we introduce FSAnno, a large-scale dataset advancing artistic sports understanding through figure skating. FSAnno includes an open-access training and test dataset, alongside a benchmark dataset, FSBench, for fair model evaluation. FSBench consists of FSBench-Text, with multiple-choice questions and explanations, and FSBench-Motion, containing multimodal data and Question and Answer (QA) pairs, supporting tasks from technical analysis to performance commentary. Initial tests on FSBench reveal significant limitations in existing models’ understanding of artistic sports. We hope FSBench will become a key tool for evaluating and enhancing model comprehension of figure skating. All data, models, and more details are available at: https://github.com/Moomin-Fin/Ano.",
     "abstract_zh": "花样滑冰被称为“冰上艺术”，是最具艺术性的运动之一，由于它融合了技术元素（如跳跃和旋转）和整体艺术表现力，因此很难理解。现有的花样滑冰数据集主要集中于单一任务，例如动作识别或评分，缺乏对技术和艺术评估的全面注释。目前的体育研究主要集中在球类运动上，与花样滑冰等艺术运动的相关性有限。为了解决这个问题，我们引入了 FAnno，一个通过花样滑冰促进艺术运动理解的大型数据集。 FAnno 包括一个开放访问的训练和测试数据集，以及一个工作台......",
     "abstract_source": "openalex_verified",
@@ -4482,7 +4514,7 @@
     "source_url": "https://openalex.org/W4416076746",
     "openalex_id": "https://openalex.org/W4416076746",
     "openalex_author_id": "https://openalex.org/A5058509635",
-    "cited_by_count": 48,
+    "cited_by_count": 53,
     "abstract_en": "Foundation models, a cornerstone of recent advancements in machine learning, have predominantly thrived on complete and well-structured data. Wearable sensor data frequently suffers from significant missingness, posing a substantial challenge for self-supervised learning (SSL) models that typically assume complete data inputs. This paper introduces the second generation of Large Sensor Model (LSM-2) with Adaptive and Inherited Masking (AIM), a novel SSL approach that learns robust representations directly from incomplete data without requiring explicit imputation. AIM's core novelty lies in its use of learnable mask tokens to model both existing (\"inherited\") and artificially introduced missingness, enabling it to robustly handle fragmented real-world data during inference. Pre-trained on an extensive dataset of 40M hours of day-long multimodal sensor data, our LSM-2 with AIM achieves the best performance across a diverse range of tasks, including classification, regression and generative modeling. Furthermore, LSM-2 with AIM exhibits superior scaling performance, and critically, maintains high performance even under targeted missingness scenarios, reflecting clinically coherent patterns, such as the diagnostic value of nighttime biosignals for hypertension prediction. This makes AIM a more reliable choice for real-world wearable data applications.",
     "abstract_zh": "基础模型是机器学习最新进展的基石，主要依靠完整且结构良好的数据而蓬勃发展。可穿戴传感器数据经常存在严重缺失，这对通常假设完整数据输入的自监督学习 (SSL) 模型构成了重大挑战。本文介绍了具有自适应和继承掩蔽 (AIM) 的第二代大型传感器模型 (LSM-2)，这是一种新颖的 SSL 方法，可以直接从不完整的数据中学习稳健的表示，而无需显式插补。 AIM 的核心新颖之处在于它使用可学习的掩码标记来对现有（“继承”）和人为引入的缺失进行建模......",
     "abstract_source": "openalex_verified",
@@ -4593,7 +4625,7 @@
     "openalex_author_id": "https://openalex.org/A5058509635",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 82,
+    "cited_by_count": 95,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -5045,7 +5077,7 @@
     "source_url": "https://dblp.org/rec/conf/cvpr/ZhangLHWYLW25.html",
     "openalex_id": "https://openalex.org/W4413145946",
     "openalex_author_id": "https://openalex.org/A5058509635",
-    "cited_by_count": 19,
+    "cited_by_count": 20,
     "abstract_en": "Periodic or quasi-periodic phenomena reveal intrinsic characteristics in various natural processes, such as weather patterns, movement behaviors, traffic flows, and biological signals. Given that these phenomena span multiple modalities, the capabilities of Multimodal Large Language Models (MLLMs) offer promising potential to effectively capture and understand their complex nature. However, current MLLMs struggle with periodic tasks due to limitations in: 1) lack of temporal modelling and 2) conflict between short and long periods. This paper introduces Period-LLM, a multimodal large language model designed to enhance the performance of periodic tasks across various modalities, and constructs a benchmark of various difficulty for evaluating the cross-modal periodic capabilities of large models. Specially, We adopt an \"Easy to Hard Generalization\" paradigm, starting with relatively simple text-based tasks and progressing to more complex visual and multimodal tasks, ensuring that the model gradually builds robust periodic reasoning capabilities. Additionally, we propose a \"Resisting Logical Oblivion\" optimization strategy to maintain periodic reasoning abilities during semantic alignment. Extensive experiments demonstrate the superiority of the proposed Period-LLM over existing MLLMs in periodic tasks. The code is available at https: //github.com/keke-nice/Period-LLM.",
     "abstract_zh": "周期性或准周期性现象揭示了各种自然过程的内在特征，例如天气模式、运动行为、交通流和生物信号。鉴于这些现象跨越多种模态，多模态大型语言模型 (MLLM) 的功能为有效捕获和理解其复杂本质提供了广阔的前景。然而，由于以下限制，当前的 MLLM 难以处理周期性任务：1）缺乏时间建模；2）短期和长期之间的冲突。本文介绍了Period-LLM，这是一种多模态大语言模型，旨在增强跨各种模态的周期性任务的性能，并构建...",
     "abstract_source": "openalex_verified",
