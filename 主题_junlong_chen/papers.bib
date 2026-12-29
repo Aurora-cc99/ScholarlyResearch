@@ -1,3 +1,14 @@
+@misc{junlong_chen_139d77d44ccb99f5,
+  title = {10k Is Enough: An Ultralightweight-Binarized Network for Infrared Small-Target Detection},
+  author = {Biqiao Xin and Qianchen Mao and Bingshu Wang and Jiangbin Zheng and Yong Zhao and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.1109/tgrs.2026.3683449},
+  url = {https://doi.org/10.1109/tgrs.2026.3683449},
+  howpublished = {IEEE Transactions on Geoscience and Remote Sensing},
+  annotation = {中文辅助译名：1万足够：用于红外小目标检测的超轻量二值化网络},
+  abstract = {The widespread deployment of Infrared Small-Target Detection (IRSTD) algorithms on edge devices necessitates the exploration of model compression techniques. Binarized neural networks (BNNs) are distinguished by their exceptional efficiency in model compression. However, the small size of infrared targets introduces stringent precision requirements for the IRSTD task, while the inherent precision loss during binarization presents a significant challenge. To address this, we propose a Binarized Infrared Small-Target Detection Network (BiisNet), which preserves the core operations of binarized convolutions while integrating full-precision features into the network’s information flow. Specifically, we propose a Dot Binary Convolution to retain fine-grained semantic information in feature maps while still leveraging the binarized convolution operations. In addition, we introduce a smooth and adaptive Dynamic Softsign function, which provides more comprehensive and progressively finer gradient during backpropagation, enhancing model stability and promoting an optimal weight distribution. Experimental results demonstrate that BiisNet achieves an mIoU of 68.23% with only 10k parameters, delivering an 11.56% improvement over the previous best binary neural network while remaining competitive with state-of-the-art full-precision models. The implementation code is available at https://github.com/joeyxin-del/BiisNet.},
+}
+
 @misc{junlong_chen_e7cb6535b1315984,
   title = {Semi-Supervised Time Series Classification: Collaborative Learning of Shallow and Deep Features in Time-Frequency Domain},
   author = {Zhiwen Yu and Lizhu Wu and Guojie Li and Jane You and Kaixiang Yang and C. L. Philip Chen},
@@ -20,6 +31,17 @@
   abstract = {Deep reinforcement learning (DRL) is driving a significant transition in active suspension control from model-driven to data-driven approaches by virtue of its strong environmental adaptability and online learning capabilities. Concurrently, rapid advancements in onboard sensing and electronic chassis technologies have enabled the integration of road preview information as a critical input for state-of-the-art suspension control strategies. However, conventional DRL policies face challenges in effectively capturing the complex action distributions that arise from the combined influence of suspension states and road elevation profiles, thereby constraining further enhancements in control performance. To address this challenge, this article proposes an online DRL framework with trajectory-guided masked diffusion policy, which designs a diffusion model as the policy representation to harness its superior capability in modeling intricate probability distributions. Specifically, a mask reconstruction mechanism is embedded within the decision-making process to enable the learned policy to obtain more effective joint representations of suspension dynamics and road elevation profiles. Moreover, a diffusion trajectory guidance strategy is developed that tightly couples diffusion sampling trajectories with action-value estimation, thereby enhancing the exploration efficiency during online reinforcement learning while simultaneously ensuring the generation of high-quality control action},
 }
 
+@misc{junlong_chen_518717f1cc85cd6f,
+  title = {Container Nameplate Text Detection and Recognition Network With a Large-Scale Annotated Dataset},
+  author = {Ying Wu Xu and Xinru Li and Jiahao Pan and Wenfeng Pan and Yikui Zhai and Tianlei Wang and Pasquale Coscia and Angelo Genovese and Vincenzo Piuri and Fabio Scotti and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.1109/tmm.2026.3729122},
+  url = {https://doi.org/10.1109/tmm.2026.3729122},
+  howpublished = {IEEE Transactions on Multimedia},
+  annotation = {中文辅助译名：大型注释数据集的集装箱铭牌文本检测与识别网络},
+  abstract = {The container nameplate includes essential identification information, which is crucial for logistics management. The task of text detection and recognition on nameplates is vital for parsing information on containers, representing a critical step in container management. However, this research field lacks a large-scale annotated dataset of nameplate images. To address this issue, we propose a large-scale annotated nameplate dataset for the implementation of container nameplate detection and recognition, called CNP dataset. It comprises 84813 annotated instances from 2161 high definition nameplate images, obtained through a semi-supervised data annotation method for label acquisition. Moreover, to establish an effective benchmark pipeline for this task, we develop a two-stage Text Detection and Recognition Network (TDRNet). In the detection stage, TDRNet introduces a point-guided polygon detection design within a transformer-based framework, where uniformly distributed control points are used as polygon query points to improve geometric representation and localization robustness for dense and elongated nameplate text. In the recognition stage, TDRNet employs an existing recognition model as a reliable component of the overall pipeline. We further evaluate the dataset using representative scene text detection and recognition methods to provide benchmark results for future research.},
+}
+
 @misc{junlong_chen_f245eb9101ab1682,
   title = {Adaptive Predefined Time Output Feedback Control for Nonlinear MIMO Systems With Sensor Faults},
   author = {Liping Bai and Shuai Sui and Hao Xu and C. L. Philip Chen},
@@ -39,6 +61,17 @@
   url = {https://doi.org/10.1016/J.FSS.2026.109917},
   howpublished = {Fuzzy Sets Syst.},
   annotation = {中文辅助译名：带校正因子的多输入单输出分层模糊系统的简化实现和万能逼近},
+}
+
+@misc{junlong_chen_a0641cbe669009fa,
+  title = {Expanded Deep Embedding Clustering With Adversarial Learning and Adaptive Graph Constraint},
+  author = {Xiaoyu Zheng and Shiyuan Han and Jin Zhou and C. L. Philip Chen and Yingxu Wang and Yuehui Chen and Lin Wang and Tao Du and Cheng Yang and Bowen Liu},
+  year = {2026},
+  doi = {10.1109/tsmc.2026.3688565},
+  url = {https://doi.org/10.1109/tsmc.2026.3688565},
+  howpublished = {IEEE Transactions on Systems, Man, and Cybernetics: Systems},
+  annotation = {中文辅助译名：带有对抗学习和自适应图约束的扩展深度嵌入式聚类},
+  abstract = {The autoencoder (AE) is an efficient feature extraction tool that learns latent representations from raw data by minimizing the reconstruction loss. Building upon the AE architecture, deep clustering models are designed to jointly optimize the deep neural network and perform unsupervised clustering. However, existing methods directly impose the clustering objective on the latent features produced by the AE network, thereby neglecting the potential conflict between data clustering and data representation. Specifically, data clustering aims to enhance data aggregation, whereas data representation focuses on ensuring that latent features faithfully reflect the manifold structure of the raw data. To address this issue, this article proposes an innovative expanded deep embedding clustering (E-DEC) model, in which the AE network is employed to seek better latent representations, and a novel residual expansion module (REM) is integrated to construct an expanded feature space that better serves clustering tasks. Furthermore, adversarial learning between the soft cluster assignments and a prior one-hot distribution is adopted in lieu of the conventional Kullback–Leibler (KL) divergence, so as to enhance the discrimination of different clusters and avoid the degeneracy problem. Finally, an entropy regularization technique is incorporated to adaptively refine the affinity graph throughout the clustering process, thereby reducing the sensitivity of clustering performance to the initial a},
 }
 
 @misc{junlong_chen_7ec6605328e6b62a,
@@ -82,6 +115,17 @@
   url = {https://www2.scut.edu.cn/cs_en/2026/0324/c45160a621206/page.htm},
   howpublished = {Pattern Recognit.},
   annotation = {中文辅助译名：对比对抗性调整：增强对话中情感识别的大语言模型的可辨别性和鲁棒性},
+}
+
+@misc{junlong_chen_1db047d87de73422,
+  title = {Predefined-Time Collision-Free Formation Control for Multi-Omnidirectional Mobile Robot Systems},
+  author = {Wenkai Bi and Shuai Sui and Wei Wang and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.1109/tce.2026.3671356},
+  url = {https://doi.org/10.1109/tce.2026.3671356},
+  howpublished = {IEEE Transactions on Consumer Electronics},
+  annotation = {中文辅助译名：多全向移动机器人系统的预定义时间无碰撞队形控制},
+  abstract = {This paper investigates the problem of adaptive collision-free predefined-time formation control for multi-omnidirectional mobile robot systems (MOMRSs) with quantized input signals and unknown nonlinear dynamics. A hysteresis quantizer is adopted to quantize the input signals, and Neural Networks (NNs) are employed to approximate the unknown nonlinear dynamics. Furthermore, within the backstepping recursive framework, collision-free conditions between omnidirectional mobile robots and potential obstacles are established by combining an improved potential function. Based on these collision-free conditions and the predefined-time control technique, an adaptive collision-free predefined-time formation control strategy is proposed. This strategy achieves the predefined-time stability of the MOMRSs and ensures collision avoidance between omnidirectional mobile robots and potential obstacles. Finally, simulation results verify the effectiveness of the proposed method.},
 }
 
 @misc{junlong_chen_4b8435921d0ada02,
@@ -168,6 +212,17 @@
   annotation = {中文辅助译名：混合 EEG-fNIRS 脑机接口的解缠结多模态时空学习},
 }
 
+@misc{junlong_chen_5a8e29bdd56d2a10,
+  title = {Autoregressive Multimodal Anomaly Detection with Large Language Models for Microservice Systems},
+  author = {Yixiang Tang and Fagui Liu and Guoxiang Zhong and Xi Yao and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.48550/arxiv.2610.31722},
+  url = {https://arxiv.org/abs/2610.31722},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：基于大语言模型的自回归多模态微服务系统异常检测},
+  abstract = {Microservice systems have become a dominant architecture for large-scale cloud applications, enabling rapid deployment and elastic scaling. However, ensuring the reliability and availability of microservice systems critically relies on effective anomaly detection, as failures and performance anomalies can quickly propagate across services and severely impact end-to-end system behavior. Existing multimodal anomaly detection approaches for microservice systems often struggle with two fundamental limitations: (i) the neglect of modality-specific characteristics in favor of cross-modality fusion, and (ii) the "identity-shortcut" problem that affects the feature reconstruction process. To address these issues, we propose LLMMAD, an autoregressive multimodal anomaly detection framework for microservice systems based on Large Language Models (LLMs). Initially, to reconcile cross-modality fusion with modality-specific preservation, LLMMAD embeds and recombines multimodal data into a unified sequence for LLM processing to model inter-modality relationships, while employing modality-wise reconstruction heads to retain modality-specific information. Subsequently, to eliminate the identity-shortcut, we implement a prediction-driven autoregressive objective, under which the model predicts future states rather than copies current inputs. Finally, we conduct extensive experiments on three real-world datasets. The results demonstrate that LLMMAD consistently outperforms state-of-the-art meth},
+}
+
 @misc{tong_zhang_0e5bfaf47b17,
   title = {A dynamic graph attention network for traffic flow prediction based on multi-domain features fusion},
   author = {Yanjie Zhang and Nan Ma and Qinfen Wang and Shiyuan Han and Jie Liu and Jin Zhou and Tong Zhang and C. L. Philip Chen},
@@ -219,6 +274,17 @@
   annotation = {中文辅助译名：基于分层深度强化学习的动态时分双工自回传蜂窝网络资源分配},
 }
 
+@misc{junlong_chen_befc9ba2390418c5,
+  title = {Adaptive Memory Event-Triggered Formation Control for Multiple USVs Based on the Port-Hamiltonian Model},
+  author = {Jianhui Wang and Lixing Su and Lei Yan and C. L. Philip Chen and Zhi Liu and Guanyu Lai and Kairui Chen},
+  year = {2026},
+  doi = {10.1109/tce.2026.3764134},
+  url = {https://doi.org/10.1109/tce.2026.3764134},
+  howpublished = {IEEE Transactions on Consumer Electronics},
+  annotation = {中文辅助译名：基于港-汉密尔顿模型的多无人水面艇自适应记忆事件触发编队控制},
+  abstract = {The formation control problem for multiple unmanned surface vessels (USVs) is addressed within the port-Hamiltonian (PH) framework. First, a PH formulation of the USV dynamics is established, which explicitly captures the energy coupling among multiple vessels. This PH representation then serves as the foundation for synthesizing a distributed estimator and a predefined-time interconnection and damping assignment passivity-based control (IDA-PBC) scheme, enabling the formation errors to enter a prescribed neighbourhood of the origin within a predefined time. Second, to overcome the extra resource consumption in conventional ETM, an adaptive memory event-triggered mechanism (AMETM) is proposed. The mechanism reduces resource consumption through predictive triggering scheduling, while leveraging historical information to strengthen robustness against potential instantaneous disturbances. Finally, the stability of the closed-loop system and the effectiveness of the proposed approach are rigorously validated through Lyapunov stability theory and simulation studies.},
+}
+
 @misc{junlong_chen_b5c15c2ceeef6d37,
   title = {Observer-Based Adaptive Event-Triggered Consensus Control for Multiagent Systems Under DoS Attacks},
   author = {Meijian Tan and Zhi Liu and Yaonan Wang and C. L. Philip Chen and Yun Zhang},
@@ -263,6 +329,27 @@
   abstract = {Multimodal learning improves performance by integrating complementary information across modalities, but complex data corruption and noise raise critical concerns about its trustworthiness, especially in safety-critical applications. Despite extensive efforts on this problem, existing methods still suffer from two limitations. They implicitly assume that all samples lie within the predefined classes, even without sufficient evidence for any class, resulting in overconfident predictions. Moreover, they suffer from modality greedy, particularly in dynamic fusion methods. To address these issues, we propose Feasibility-Based Multimodal Learning (FBML), which predicts with class-wise feasibility scores instead of logits. This allows assigning uniformly low scores to all classes for low-quality modality inputs with insufficient evidence to reject any class, thus avoiding overconfident predictions. Meanwhile, such low scores naturally down-weight low-quality modalities, enabling reliable multimodal fusion and prediction without quality-aware weighting, thus avoiding exacerbated modality greedy. Accordingly, FBML introduces low-coverage class-wise feasible subspaces to compute class-wise feasibility scores for modality inputs, whose union covers only part of the feature space. A Low-Discrimination Repulsion mechanism further adaptively pushes low-quality modality inputs with low inter-class score variation away from all subspaces, yielding uniformly low prediction scores. We further},
 }
 
+@misc{junlong_chen_036cb7aa2bf52da9,
+  title = {Federated Class Incremental Learning Method With High Accuracy and Extremely Low Communication Cost Based on Broad Learning System},
+  author = {Jie Du and Wenbing Chen and Peng Liu and Chi‐Man Vong and Tianfu Wang and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.1109/tsmc.2026.3687878},
+  url = {https://doi.org/10.1109/tsmc.2026.3687878},
+  howpublished = {IEEE Transactions on Systems, Man, and Cybernetics: Systems},
+  annotation = {中文辅助译名：基于宽度学习系统的高精度极低通信开销联邦类增量学习方法},
+  abstract = {Federated Class Incremental Learning (FCIL) enables distributed clients to collaboratively train a global model based on their private sequential tasks without compromising data privacy. Currently, some FCIL methods have been proposed, and most are designed based on deep models. However, enabling these FCIL models to converge requires numerous communication rounds, significantly increasing communication costs. Recently, the Broad Learning System (BLS), an effective and efficient shallow model, was proposed and adapted for CIL tasks [i.e., BLS-Class Incremental Learning (CIL)]. BLS-CIL exhibits fast updates and high retainability. However, it requires prior knowledge of when new class data arrives and cannot be directly used in federated scenarios due to the global catastrophic forgetting in FCIL. Thus, an innovative Federated Class incremental learning method based on BLS (FedCBLS) is proposed, which extends BLS-CIL within the federated scenario and provides three advantages: 1) high accuracy from the local perspective, achieved by integrating BLS-CIL with a newly designed automatic decision-making (ADM) method to detect novel classes and learn them incrementally for local clients; 2) high accuracy from the global perspective, attained through the newly proposed local model refinement (LMR) and global model projection (GMP) methods, mitigating global catastrophic forgetting stemming from heterogeneous data across clients; and 3) extremely low communication costs due to the ne},
+}
+
+@misc{junlong_chen_afd2ec65d9da7b34,
+  title = {Deterministic Learning-Based Adaptive Neural Control for Motor Learning and Generalization With Prescribed Performance},
+  author = {Guangzhu Peng and Saozhong Tang and Tao Li and Chenguang Yang and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.1109/tsmc.2026.3747428},
+  url = {https://doi.org/10.1109/tsmc.2026.3747428},
+  howpublished = {IEEE Transactions on Systems, Man, and Cybernetics: Systems},
+  annotation = {中文辅助译名：基于确定性学习的自适应神经控制，用于具有规定性能的运动学习和泛化},
+}
+
 @misc{junlong_chen_24ffce155cbf8587,
   title = {Design and Modelling of a Two-Axis Compliant Joint Based on Flexure Leaf Springs},
   author = {Kuncheng Feng and Hasiaoqier Han and C. L. Philip Chen and Jiaxin Li and Haifei Hu and Kai Zhang and Zhenbang Xu},
@@ -272,6 +359,17 @@
   howpublished = {Machines},
   annotation = {中文辅助译名：基于柔性叶片弹簧的双轴顺应关节设计与建模},
   abstract = {In the field of parallel robots, traditional rigid joints compromise motion accuracy owing to inherent friction and backlash, thus driving the demand for high-performance compliant joints. This paper proposes a parametric design method for a two-axis compliant joint that employs flexure leaf springs (FLSs) as rigid joint alternatives. The joint configuration consists of four FLSs arranged in a revolute–revolute (RR) layout. Based on Euler–Bernoulli beam theory and the deformation superposition principle, linear analytical models for the compliance and stress characteristics of both the flexure leaf spring (FLS) and the compliant joint are derived. These models are validated through finite element analysis (FEA) and rotational motion experiments. The results indicate that the relative errors between the analytical model (AM) and finite element model (FEM) are below 8%, while the relative errors between the AM and experimental data are within 12%. The proposed parametric design method enables rapid preliminary design and the performance evaluation of the two-axis compliant joint, which is intended as a rotational joint for six degrees of freedom (6-DOF) parallel robots with typical applications in high-precision optical alignment.},
+}
+
+@misc{junlong_chen_acec730d8a08c1ac,
+  title = {Neural Networks Based Proactive Control for Human-Driven Robots in Physical Interaction With Unknown Environments},
+  author = {Guangzhu Peng and Saozhong Tang and Jinghao Tao and Haiyi Kong and Shengzheng Kang and Tao Li and Chenguang Yang and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.1109/tmech.2026.3758694},
+  url = {https://doi.org/10.1109/tmech.2026.3758694},
+  howpublished = {IEEE/ASME Transactions on Mechatronics},
+  annotation = {中文辅助译名：基于神经网络的主动控制用于与未知环境进行物理交互的人类驾驶机器人},
+  abstract = {In human–robot collaboration scenarios, such as assistive rehabilitation and object manipulation, human-driven robots often exhibit limitations in adapting to human motion intention and maintaining robust tracking performance, particularly under unknown environmental disturbances. To address these issues, this article proposes a novel control framework that improves the response of robots to human motion intention and enhances tracking performance under system uncertainty. First, a momentum-based disturbance observer is used to compensate for environmental disturbances in real time, effectively decoupling human input from external disturbances. Subsequently, the human input is incorporated into the robotic system to estimate human intention, enabling the robot to proactively follow human movements. Furthermore, to address the robust tracking problem of the uncertain robotic system, an adaptive controller combined with compensated radial basis function neural networks is designed, where adaptive phase compensation dynamically adjusts the hidden layer inputs. Particularly, an error transformation technique is adopted to constrain the tracking error between the actual trajectory of the robot and the dynamically generated reference trajectory, ensuring accurate regulation of both transient and steady performance. Finally, the effectiveness of the proposed control framework is validated through both simulation studies and experiments on multiple physical robot platforms.},
 }
 
 @misc{junlong_chen_1e594ac4a13350a1,
@@ -293,6 +391,17 @@
   howpublished = {IEEE Transactions on Industrial Electronics},
   annotation = {中文辅助译名：基于凸参数矩阵的多船舶系统无碰撞包含控制拓扑重构算法},
   abstract = {Aimed at mitigating the potential conflict between cooperative objectives and collision avoidance safety requirements in the containment control design, a convex parameter matrix (CPM)-based topology reconfiguration algorithm for collision-free containment control by dynamically adjusting the communication topology among multiple marine surface vehicles (MSVs) is devised. First, a topology reconfiguration algorithm is designed based on the proposed CPM characters that the convex parameter equals the average of its neighbors’. Second, under the well-structured topology, the repulsive potential function-based containment control protocols are thereby presented to steer all follower MSVs to strictly converge into the leaders’ interior convex hull, especially those initially driven outside the boundary. Furthermore, the stability of the closed-loop collision-free systems for MSVs is theoretically be proven via designing two Lyapunov functions. Finally, both numerical simulation and experimental results using Cybership II MSVs are reported to substantiate the effectiveness of the proposed strategy in a port environment.},
+}
+
+@misc{junlong_chen_57fedf626fc8f12a,
+  title = {Actor--Critic-Based Dynamic Event-Triggered Control for Hypersonic Flight Vehicles},
+  author = {Lei Shi and Xuesong Wang and C. L. Philip Chen and Maolong Lv and Yuhu Cheng},
+  year = {2026},
+  doi = {10.1109/tsmc.2026.3678732},
+  url = {https://doi.org/10.1109/tsmc.2026.3678732},
+  howpublished = {IEEE Transactions on Systems, Man, and Cybernetics: Systems},
+  annotation = {中文辅助译名：基于Actor-Critic的高超声速飞行器动态事件触发控制},
+  abstract = {Hypersonic flight vehicles (HFVs) exhibit complex nonlinear dynamics and time-varying uncertainties, placing stringent demands on the adaptive learning capabilities of flight control systems. Meanwhile, the limited onboard communication and computational resources further require efficient resource utilization. To address these issues, this article proposes a dynamic event-triggered control (DETC) scheme based on actor–critic framework for HFVs, achieving synergistic optimization of control performance and resource conservation. First, an optimal event-triggered controller is developed within actor–critic framework to regulate the frequency of control input updates. A static event-triggered condition is formulated, and the stability of the closed-loop system is analyzed, with Zeno behavior eliminated, ensuring both stability and feasibility. Building on this, a dynamic variable is introduced, leading to a dynamic event-triggered condition that adaptively adjusts the trigger threshold based on real-time system states. Unlike static event-triggered mechanisms with fixed thresholds, this mechanism further optimizes the frequency of control input updates, achieving more efficient resource utilization while maintaining the desired control performance. Moreover, rigorous theoretical analysis demonstrates that the closed-loop system is stable and Zeno behavior is eliminated under the DETC scheme. Finally, the effectiveness of our proposed DETC scheme is verified through a simulation},
 }
 
 @misc{junlong_chen_4f1ff1e71a99b0d9,
@@ -338,6 +447,28 @@
   abstract = {Soft sensor modeling is the task of using measurable variables to predict target ones, which may involve nonlinearity and temporally dynamics. Despite significant progress, there is a relative lack of research on soft sensor-oriented Quantum Long Short-Term Memory (QLSTM) design and application. As a novel quantum soft sensor approach, a temporally-preserving QLSTM (TP-QLSTM) is proposed by integrating with multiscale attention mechanisms. Specifically, a temporally-preserving-based adaptive variational quantum circuit is designed by establishing entanglement across temporal inputs to improve the temporally learning capability of QLSTM. Moreover, multiscale attention mechanisms are designed in the input and output parts of TP-QLSTM to learn nonlinearities and temporal dynamics from different feature dimensions and temporal ones, as well as from historical hidden states and temporal outputs. In addition, a referential attention-based autoregressive forecasting strategy is proposed as output module of TP-QLSTM to predict the target results. Experiments on two soft sensor cases demonstrate the effectiveness and practicality of our method. Note to Practitioners—In industrial processes, soft sensors are critical for achieving comprehensive state awareness and predictive management. However, practical soft sensors often struggle with complex nonlinear and time-dependent relationships in dynamic processes. As an innovative attempt to enhance soft sensing from a quantum algorithm per},
 }
 
+@misc{junlong_chen_e355893e518e3c1a,
+  title = {Consensus Control for PDE-ODE MASs With Multi Delays: A Dual-Mode Adaptive Event-Triggered Strategy and Novel Stability Analysis Criterion},
+  author = {Xiaofei Xing and Zhi Liu and C. L. Philip Chen and Yun Zhang},
+  year = {2026},
+  doi = {10.1109/tase.2026.3674739},
+  url = {https://doi.org/10.1109/tase.2026.3674739},
+  howpublished = {IEEE Transactions on Automation Science and Engineering},
+  annotation = {中文辅助译名：具有多重延迟的PDE-ODE多智能体系统的一致性控制：双模式自适应事件触发策略及新颖稳定性分析准则},
+  abstract = {Consensus in fractional-order multi-agent systems (MASs) with time delays has attracted considerable research interest in recent years. Numerous existing findings rely heavily on the stability theory of fractional-order delay systems. In these findings, however, certain stability rates remain inestimable, while others lack rigorous estimation. This paper develops enhanced Mittag-Leffler stability criterion for fractional-order systems incorporating infinite distributed and discrete delays, which provides precise characterizations of convergence rates and establish a pioneering framework for fractional-order stability analysis. Moreover, this work proposes a novel dual-mode adaptive event-triggered strategy (DMAETS) to optimize limited communication resources and enhance network utilization efficiency. The DMAETS framework features time-varying event-triggering thresholds and adaptive control gains that dynamically adjust based on real-time system states. Through innovative DMAETS-based controller designs (internal/boundary configurations) and the proposed stability criterion, the fractional-order coupled PDE-ODE MASs (FCPOMASs) achieve consensus, with corresponding consensus conditions derived as linear matrix inequalities (LMIs). Finally, two simulation examples are presented to illustrate the validity of the theoretical analysis and the feasibility of the control schemes.},
+}
+
+@misc{junlong_chen_10ff0e2c25d3cd68,
+  title = {Riemannian Acceleration for Sparse PCA With Separable Structure and Second-Order Information Exploration},
+  author = {G D Chen and Hui-Lang Xu and Xiang-Xiang Su and Min Gan and Xing Chen and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.1109/tip.2026.3684427},
+  url = {https://doi.org/10.1109/tip.2026.3684427},
+  howpublished = {IEEE Transactions on Image Processing},
+  annotation = {中文辅助译名：具有可分结构和二阶信息探索的稀疏PCA的黎曼加速},
+  abstract = {Sparse Principal Component Analysis (SPCA) is a powerful technique for dimensionality reduction and feature extraction in high-dimensional data, with applications spanning various fields such as computer vision, pattern recognition, and data mining. However, the computational intensity of SPCA presents a significant challenge, necessitating the development of efficient and robust algorithms. In this paper, we shed light on the SPCA problem and uncover intriguing structures that enable us to design an efficient algorithm, which we have named SPCA_ACC. Firstly, we identify a separable structure in this problem, which prompts us to draw on the Variable Projection (VP) strategy and generalize it to separable nonlinear problem in Stiefel manifold. This strategy projects out part of the parameters to obtain a reduced problems, allowing the SPCA_ACC algorithm to optimize in a lower-dimensional parameter space. Secondly, we resolve the coupling between different parameters of the SPCA problem in the optimization process on a fixed coordinate-sparsity manifold, which opens the way to the use of second-order Riemannian accelerated VP strategy. Moreover, we systematically analyze the advantages of using VP to solve the SPCA problem from a theoretical perspective, and confirm the local quadratic convergence of our algorithm. Numerical experiments on datasets of different sizes and types demonstrate that our method achieves rapid convergence and significantly reduces computational costs.},
+}
+
 @misc{junlong_chen_2fddfaa885f871e6,
   title = {Graph Dynamic Fusion Network with Modality Mutual Information Maximization for Multimodal Emotion Recognition in Conversation},
   author = {Lili Guo and Yanan Cui and Jie Li and Shifei Ding and C. L. Philip Chen},
@@ -347,6 +478,50 @@
   howpublished = {IEEE Transactions on Big Data},
   annotation = {中文辅助译名：具有模态互信息最大化的图动态融合网络用于对话中的多模态情感识别},
   abstract = {Multimodal Emotion Recognition in Conversation (MERC) aims to recognize emotions in conversational videos by fusing multimodal information. Current methods mainly rely on the direct fusion of emotional representations. This simple concatenation or linear combination not only fails to fully explore the deep semantic correlations and cross-modal dependencies among visual, textual, audio and other modalities, but also causes redundant feature interference due to the heterogeneity and misalignment of features from different modalities. Therefore, this paper proposes the Graph Dynamic Fusion Network with Modality Mutual Information Maximization (MMGDFN), designed to effectively exploit the complementarity among modalities in conversations. Specifically, by constructing dynamic graph networks to model the interaction relationships among features of various modalities, the method adaptively captures cross-modal dependencies through graph structures. Meanwhile, a mutual information maximization mechanism is introduced to quantify and enhance complementary information among modalities, enabling adaptive balancing of multimodal complementary information and effective filtering of redundant features. Experimental results on two publicly available datasets (i.e. IEMOCAP and MELD) demonstrate that the proposed MMGDFN significantly outperforms state-of-the-art multimodal emotion recognition methods.},
+}
+
+@misc{junlong_chen_cdb219077c3e49de,
+  title = {Event-Triggered Adaptive Neural Trajectory Tracking Control of Uncrewed Surface Vehicle With Output Constraints and Quantization},
+  author = {Jun Ning and Liangtao Jin and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.1109/tetci.2026.3692616},
+  url = {https://doi.org/10.1109/tetci.2026.3692616},
+  howpublished = {IEEE Transactions on Emerging Topics in Computational Intelligence},
+  annotation = {中文辅助译名：具有输出约束和量化的无人水面车辆事件触发自适应神经轨迹跟踪控制},
+  abstract = {This paper develops an event-triggered adaptive neural control scheme for uncrewed surface vehicle (USV) trajectory tracking control, considering input delay, time-varying output constraints, and saturated input quantization. An asymmetric Barrier Lyapunov Function (BLF) is employed within a backstepping framework to guarantee constraint satisfaction throughout the control process. To mitigate the adverse effects of input delay, the Pade approximation method and an auxiliary state variable are employed to handle the input delay effectively. The auxiliary dynamic filter is designed to compensate for the effects of input saturation. To address model uncertainties, radial basis function neural networks (RBFNNs) are utilized for accurate function approximation. In addition, an event-triggered mechanism is designed to reduce communication burden by suppressing redundant control updates. To further save communication resources, control input signals are quantized. The proposed approach is theoretically validated through Lyapunov-based stability analysis and numerically verified via simulation cases.},
+}
+
+@misc{junlong_chen_76293b73b32515ea,
+  title = {Dynamic Event-Triggered Constraint Control With Predefined-Time Convergence for Delayed Multiagent Systems},
+  author = {Zikai Hu and Jianhui Wang and C. L. Philip Chen and Zhi Liu and Zitao Chen and Kairui Chen},
+  year = {2026},
+  doi = {10.1109/jiot.2026.3670492},
+  url = {https://doi.org/10.1109/jiot.2026.3670492},
+  howpublished = {IEEE Internet of Things Journal},
+  annotation = {中文辅助译名：具有预定义时间收敛的动态事件触发约束控制用于延迟多智能体系统},
+  abstract = {For multi-agent systems (MASs) subject to input delays and time-varying state constraints, this work proposes a predefined-time consensus control scheme. The state constraints, input delays, and additional delays caused by event triggering are obstacles that affect the control performance and practicality of MASs. To achieve predefined-time consensus while strictly satisfying the state constraints, the scheme first tackles two key obstacles: input delays and unknown system nonlinearities. Specifically, the Pade approximation technique is adopted to reconstruct the input delay into a new error variable, and then adaptive neural networks (NNs) are used to compensate for both the delay-induced error and the unknown nonlinearities. Meanwhile, by leveraging an asymmetric barrier Lyapunov function (ABLF) and a predefined-time stability framework, the scheme fundamentally ensures that the MASs achieve state consensus within a predefined time and strictly satisfy the time-varying state constraints. Further, to solve the inherent communication burden problem in networked MASs and improve the applicability of the scheme, a dynamic event-triggered mechanism (DETM) is designed as a complementary optimization: based on a dynamically evolving internal variable, the DETM only triggers communication when necessary, thereby significantly reducing the number of control updates and inter-agent data transmissions. At the same time, the scheme eliminates the requirement for agents to continuously},
+}
+
+@misc{tong_zhang_9f7cababf55d,
+  title = {Decision Boundary Drift: A Security, Privacy, and Trust Risk of Continual Learning for Agentic AI in Edge Networks},
+  author = {Kaixiang Yang and Yue Xu and Zhihao Li and Jia-Nan Liu and Zhikun Zhang and Tong Zhang and C.L. Philip Chen},
+  year = {2026},
+  doi = {10.1109/tnse.2026.3720474},
+  url = {https://doi.org/10.1109/tnse.2026.3720474},
+  howpublished = {IEEE Transactions on Network Science and Engineering},
+  annotation = {中文辅助译名：决策边界漂移：边缘网络中代理人工智能持续学习的安全、隐私和信任风险},
+  abstract = {Continual learning (CL) is a key paradigm that enables intelligent agents to operate autonomously in edge networks over the long term. However, continuous model updates can lead to catastrophic forgetting and representation instability in edge deployment scenarios, which may further induce Decision Boundary Drift (DBD). We propose a DBD-based adversarial attack framework that exploits class-level drift modeling and leverages the deformation of decision boundaries caused by incremental updates. We introduce multiple statistical metrics to quantify boundary drift, based on which class-level adversarial perturbations are constructed and further optimized in the input space to generate effective adversarial examples. Extensive experiments on multiple datasets and continual learning models demonstrate that the proposed method can significantly degrade model robustness, revealing non-negligible security risks in continuously evolving learning systems. Inspired by the security and trustworthiness requirements of edge intelligent agents, we systematically study and quantify DBD and its associated security risks in continual learning. Our findings reveal a practical yet underestimated attack surface and provide a foundation for future research on secure and robust continual learning systems.},
+}
+
+@misc{junlong_chen_f085236fcbbad531,
+  title = {Event-Triggered Distributed Formation Cooperative Tracking Control of Uncrewed Surface Vehicles With Communication Delays and Output Constraints},
+  author = {Jun Ning and Liangtao Jin and C. L. Philip Chen and Shaocheng Tong},
+  year = {2026},
+  doi = {10.1109/tvt.2026.3709677},
+  url = {https://doi.org/10.1109/tvt.2026.3709677},
+  howpublished = {IEEE Transactions on Vehicular Technology},
+  annotation = {中文辅助译名：考虑通信延迟和输出约束的无人水面艇事件触发分布式队形协作跟踪控制},
+  abstract = {This paper proposes a formation cooperative tracking control strategy for uncrewed surface vehicles (USVs) considering the effects of communication delays, output constraints, and a quantization-based event-triggered mechanism. The proposed method ensures that each follower USV rapidly forms a formation and accurately tracks the desired trajectory of the virtual leader. In terms of design, a time-delayed distributed event-triggered extended state observer (ESO) is constructed to accurately estimate the position and velocity of the virtual leader under communication delays, while a reduced-order ESO is introduced to compensate for system uncertainties and external disturbances. Moreover, an asymmetric Barrier Lyapunov Function (BLF) is integrated within the backstepping scheme, guaranteeing that the output constraints remain strictly enforced during the entire control procedure. Furthermore, in view of the limited bandwidth of maritime communication, an event-triggering mechanism is designed based on input quantization. In terms of theoretical analysis, the stability of the proposed control system is rigorously established in the sense of uniform ultimate boundedness (UUB) based on Lyapunov theory and the stability properties of closed-loop systems, while the occurrence of Zeno behavior is explicitly excluded. Finally, simulation experiments demonstrate the effectiveness and feasibility of the proposed method, further highlighting its application potential in complex marine en},
 }
 
 @misc{panorama_jinyi_long_5bd4695b70da6f14,
@@ -421,6 +596,18 @@
   url = {https://doi.org/10.1109/tii.2026.3748558},
   howpublished = {IEEE Transactions on Industrial Informatics},
   annotation = {中文辅助译名：领导–跟随多智能体系统的峰值避免共识控制：一种参考生成器方案},
+  abstract = {This work investigates the peaking avoidance consensus control problem for nonlinear multiagent systems by a reference generator scheme. The majority of finite-time controllers focus on convergence speed, which may lead to peak signal phenomena that degrade transient performance and even destroy actuators. To facilitate problem solving, a scaling function with predefined time convergence and arbitrary order continuous differentiability properties is proposed. Leveraging this function, a predefined-time sliding mode reference generator (PTSMRG) is developed to customize a specific trajectory for each follower, ensuring the establishment of a steady-state tracking control process and mitigating peak phenomena. Furthermore, to eliminate the peaking effect arising from feedforward compensation, a predefined-time prescribed performance filter (PTPPF) is proposed. This filter not only handles unknown dynamics and higher order differential calculations, but primarily serves to suppress control peaking. Then, by combining PTSMRG with PTPPF, a predefined-time controller without peak phenomena is developed for multiagent systems, which strikes a balance between the convergence rate and the emergence of peak signals. Finally, the superiority of the proposed method in eliminating peaks is verified through a simulation example.},
+}
+
+@misc{junlong_chen_d1a23ec37480a0ba,
+  title = {Event-Triggered Safety-Stability Framework for Learning-Based Control of Multiagent System With Uncertain Dynamics},
+  author = {Zhanxiao Jia and Tao Zhang and Jinya Su and Dengxiu Yu and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.1109/tcyb.2026.3658873},
+  url = {https://doi.org/10.1109/tcyb.2026.3658873},
+  howpublished = {IEEE Transactions on Cybernetics},
+  annotation = {中文辅助译名：面向具有不确定动力学的多智能体系统基于学习的控制的事件触发安全稳定框架},
+  abstract = {Effective policy optimization in multiagent reinforcement learning (MARL) necessitates extensive exploration of high-dimensional state-action spaces. However, such exploration may not only trigger unsafe states but also compromise system stability, posing significant challenges for deployment in safety-critical systems. To address this challenge, this article proposes a safety-stability layer that integrates robust control barrier functions (RCBFs) and input-to-state stable control Lyapunov functions (ISS-CLFs) for multiagent systems operating in unknown environments with uncertain dynamics. Furthermore, by integrating safety-stability constraints with a MARL framework, during the training phase, we exclusively focus on goal-reaching objectives to expand the policy network's exploration space, while in the deployment phase, policy outputs are filtered through a real-time safety-stability layer. In addition, an event-triggered mechanism for action compensation calculation is designed based on safety condition assessments to conserve computational resources. Finally, the effectiveness of the proposed method is validated through simulation experiments in dynamic multiunicycle environments. The results demonstrate that our approach not only ensures strict adherence to safety constraints but also significantly enhances the task execution efficiency of multiagent systems.},
 }
 
 @misc{junlong_chen_6491579b39ac7213,
@@ -456,6 +643,17 @@
   abstract = {A memristor device exhibits multilevel resistance states with excellent endurance and retention. Arbitrary-ordered programming enables precise and flexible access to 11 well-separated program levels, advancing high-density memory applications.},
 }
 
+@misc{junlong_chen_ad6944626d277dc0,
+  title = {Multimodal Prompt Tuning With Modified Knowledge Distillation for the Joint Classification of Hyperspectral Image and LiDAR Data},
+  author = {Yi Kong and Shaocai Yu and Yuhu Cheng and C. L. Philip Chen and Xuesong Wang},
+  year = {2026},
+  doi = {10.1109/tgrs.2026.3699347},
+  url = {https://doi.org/10.1109/tgrs.2026.3699347},
+  howpublished = {IEEE Transactions on Geoscience and Remote Sensing},
+  annotation = {中文辅助译名：使用改进知识蒸馏的多模态提示调优方法用于高光谱图像和LiDAR数据的联合分类},
+  abstract = {While pre-trained foundation models (FMs) exhibit remarkable generalization across diverse tasks, their full fine-tuning under limited labeled data remains prohibitively expensive and prone to performance degradation or overfitting. To mitigate these challenges in the context of multimodal remote sensing image classification, we propose the multi-modal prompt tuning with modified knowledge distillation (MPT-MKD), a parameter-efficient learning framework enabling accurate class predictions while updating only a small fraction of model parameters. Prompt tuning is adapted to multimodal remote sensing by injecting modality-specific learnable prompts (spectral and LiDAR prompts) into a student FM, whereby cross-modal interactions are captured through self-attention. In addition, a knowledge distillation scheme is designed that leverages both limited labeled samples and abundant unlabeled data, where a teacher FM, with parameters frozen except for a learnable classifier, generates soft pseudo-labels for the student FM. To mitigate potential inaccuracies in the logits predicted by the teacher FM, a similarity-and class-consistency-based selection strategy is employed to identify a more reliable subset of unlabeled samples and to reconstruct modified soft targets, thereby alleviating the adverse effects of noisy distillation signals. Experimental results on three real HSI and LiDAR datasets demonstrate the effectiveness of the proposed method.},
+}
+
 @misc{junlong_chen_f793f51731b1e61b,
   title = {Dual Guidance of Visual and Semantic Information for Real-World Scene Text Image Super-Resolution: A Novel Approach and Benchmark Dataset},
   author = {Rui-Lin Shi and Zishu Yao and Feiyan Chen and Guangyong Chen and Min Gan and C. L. Philip Chen},
@@ -476,6 +674,28 @@
   howpublished = {IEEE Internet of Things Journal},
   annotation = {中文辅助译名：输入受限非线性多智能体系统的灵活自适应模糊最优预定性能一致性},
   abstract = {This article addresses the problem of optimal consensus tracking control for nonlinear multiagent systems (MASs), simultaneously incorporating user-prescribed-performance requirements and input saturation constraints. Existing methods based on the reference modification mechanism (RMM) are not directly applicable to consensus tracking control, as not all followers have access to the leader’s output signal. To overcome this limitation, we introduce a distributed observer-based RMM (DORMM) that generates a local reference signal for each follower. Combined with an error scaling and transformation function, we designed a flexible prescribed-performance-oriented scheme capable of preventing violations caused by input saturation. User-prescribed-performance criteria, such as steady-state accuracy and settling time, are integrated into the cost functions and minimized using the developed fuzzy integral reinforcement learning (IRL) adaptive tracking controllers. We rigorously prove that all closed-loop signals are uniformly ultimately bounded (UUB), the consensus tracking error remains within the user-prescribed-performance boundaries, and the input saturation constraints are not violated. Finally, numerical simulations demonstrate the effectiveness of the proposed scheme.},
+}
+
+@misc{junlong_chen_ba61359d76b02d74,
+  title = {Cooperative Control Framework for Dual-Arm Robot Enhanced by Vision Language Model and Reinforcement Learning},
+  author = {Guangrong Chen and Qizhe Yang and Jiehao Li and C. L. Philip Chen and Chenguang Yang},
+  year = {2026},
+  doi = {10.1109/tase.2026.3660080},
+  url = {https://doi.org/10.1109/tase.2026.3660080},
+  howpublished = {IEEE Transactions on Automation Science and Engineering},
+  annotation = {中文辅助译名：双臂机器人协作控制框架，增强视觉语言模型与强化学习},
+  abstract = {This paper presents a cooperative control framework for dual-arm robots that integrates vision-language models (VLMs) with online reinforcement learning (RL) to enhance autonomy and adaptability in complex manipulation tasks. The proposed framework adopts a hierarchical architecture: at the top level, the VLM interprets natural language instructions and visual image to generate task plans; at the middle level, an online RL module refines manipulation policies and ensures adaptive decision-making under environmental uncertainty; and at the bottom level, compliant control based on trajectory planning and impedance regulation enables safe and robust execution. In the feedback, YOLOv5 is used to detect the object, GraspNet is used to obtain the optimal grasp pose, and CLIP (Contrastive Language-Image Pre-Training) is used to judge whether task is completed. Simulations and real-world experiments validate the effectiveness of the proposed method. The dual-arm robot successfully performed various cooperative tasks such as grasping, bottle-cap unscrewing, water pouring, and box carrying, achieving an increase in the task success rate from 43% to 100% with online adaptive learning and training. These results demonstrate that the proposed framework effectively bridges high-level reasoning with low-level control, providing a scalable solution for future applications in service robotics, industrial automation, and human-robot collaboration.},
+}
+
+@misc{junlong_chen_6f813a34e4ea27e6,
+  title = {Exploring Hierarchical Cross-Modal Correlation Consistency for Partial Mismatching},
+  author = {Xiaoqing Liu and Zhiwen Yu and Jun Yu and Huanqiang Zeng and Zhuoyao Wang and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.1109/tip.2026.3666793},
+  url = {https://doi.org/10.1109/tip.2026.3666793},
+  howpublished = {IEEE Transactions on Image Processing},
+  annotation = {中文辅助译名：探索分层跨模态相关一致性以应对部分错配},
+  abstract = {Cross-modal retrieval facilitates more flexible information access and improves semantic understanding across different modalities. However, traditional cross-modal retrieval models rely on well-aligned datasets, which are often labor-intensive and costly to obtain. In real-world applications, data inevitably includes mismatched pairs, and these semantically inconsistent pairs can significantly degrade retrieval performance. Previous approaches have assumed ideal loss value distributions to optimize models for accurate semantic matching through soft-label estimation. However, the absence of hierarchical semantic correlation learning limits the effectiveness of these models in scenarios involving partial mismatches. To address these challenges, we propose Exploring Hierarchical Cross-Modal Correlation Consistency (EH3C) for cross-modal retrieval under partially mismatched conditions. Specifically, our approach first leverages neighborhood correlation distributions among samples to optimize cross-modal alignment, without assuming ideal distributions. This allows for the measurement of soft matching degrees between cross-modal data pairs and facilitates the effective learning of their positive correlations. Next, we enhance inter-class separability through intra-modal correlation learning by exploiting negative correlations between reliable negative sample pairs, thus enabling a more comprehensive exploration of cross-modal correlations. Finally, to assess the effectiveness and },
 }
 
 @misc{tong_zhang_aaafad6642a3,
@@ -576,6 +796,17 @@
   abstract = {Face Super-Resolution (FSR), aiming to improve the quality of Low-Resolution (LR) facial images, has been greatly propelled by the deep learning techniques. However, existing approaches, whether based on Convolutional Neural Networks (CNNs) or Transformers, are either inherently damaging facial structures limited by their architectures or failing to capture essential multi-scale textures due to the rigid receptive fields. To address these concerns, we propose a novel dual-domain feature interaction method called Spatial-frequency Multi-scale feature Learning Network (SMLNet) for FSR by employing a dual-branch architecture. Specifically, the frequency branch captures high-quality global structures and fine high-frequency details, while the spatial branch operates complementarily to preserve fine-grained local texture patterns. Moreover, we further introduce a Multi-scale Spatial-frequency feature Interaction Module (MSIM), which combines a Multi-scale Feature Extraction Block (MFEB) and a Spatial-Frequency feature Interaction Module (SFIM) to interact and aggregate multi-level complementary features from the dual branches. Extensive quantitative experiments and qualitative analyses across multiple datasets, together with evaluations on real-world images, demonstrate that the proposed SMLNet significantly outperforms other state-of-the-art methods.},
 }
 
+@misc{tong_zhang_5c6d23b897ef,
+  title = {Enhanced Dynamic Representation via Gradient-Motion Modeling for Micro-Expression Recognition},
+  author = {Tong Zhang and Shiting Xu and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.1109/taffc.2026.3678926},
+  url = {https://doi.org/10.1109/taffc.2026.3678926},
+  howpublished = {IEEE Transactions on Affective Computing},
+  annotation = {中文辅助译名：通过微表情识别的梯度运动建模增强动态表示},
+  abstract = {Micro-expressions (MEs) are brief, involuntary facial expressions revealing inner emotions. The unique occurrence mechanism of ME brings challenges for micro-expression recognition (MER). However, existing methods often suffer from task-irrelevant and overly localized representations, which lead to the loss of crucial discriminative information and thus limit recognition performance. In this paper, an enhanced dynamic representation via gradient-motion modeling (EDR) is proposed to obtain a complete and discriminative representation of the dynamic variations in ME. We provide theoretical support for EDR based on the complementarity of gradient and motion information in the computational rules of traditional optical flow. Specifically, a self-attentive gradient module (SAGM) is designed to enhance the sensitivity and localization of subtle motions. Inspired by the analytical solution of optical flow, we design a cross-attentive motion module (CAMM). Besides, dual-stage training is proposed to enhance fine-grained perception and generalization by first learning local-global correlations through a mask modeling strategy, followed by optimization under a standard recognition objective. Extensive experiments show that our method outperforms state-of-the-art (SOTA) methods. Ablation studies also demonstrate the effectiveness of each component.},
+}
+
 @misc{junlong_chen_ae389538e3d8,
   title = {Video-Based Cross-Domain Emotion Recognition via Sample-Graph Relations Self-Distillation},
   author = {Dongliang Chen and Guihua Wen and Pengcheng Wen and Huihui Li and Pei Yang and Chuyun Chen and Bao Wang},
@@ -598,6 +829,17 @@
   abstract = {Multimodal cross-subject emotion recognition has gained increasing attention due to the complementary nature of physiological and behavioral signals, such as electroencephalography (EEG) and eye movements (EM). However, modality heterogeneity and subject variability remain major obstacles, especially in few-shot scenarios. Existing approaches often combine increasingly complex architectures with unsupervised domain adaptation to address these issues, but they typically require large amounts of unlabeled target data and struggle to generalize when samples are scarce. To overcome these limitations, this article proposes a unified multimodal representation learning (UMRL) framework with prototype calibration under the few-shot paradigm. Specifically, the UMRL strategy is designed from an optimization perspective rather than architectural complexity to learn a compact and discriminative joint representation. It encourages compact representations by jointly minimizing cross-modal inconsistency and penalizing modality dominance, ensuring that complementary cues are effectively integrated in a unified embedding space. Nevertheless, emotional prototypes constructed from a few labeled samples of novel subjects are often unstable and sensitive to subject-dependent variability. To further alleviate this issue, this article introduces an emotional prototype calibration mechanism that aligns novel emotional prototypes with semantic priors learned from seen subjects to suppress noise and i},
 }
 
+@misc{junlong_chen_0412af83c50d5b89,
+  title = {Pseudo-Label Similarity Graph-Driven Multi-View Contrastive Clustering},
+  author = {Guojie Li and Zhiwen Yu and Kaixiang Yang and Jianming Lv and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.1109/tmm.2026.3660170},
+  url = {https://doi.org/10.1109/tmm.2026.3660170},
+  howpublished = {IEEE Transactions on Multimedia},
+  annotation = {中文辅助译名：伪标签相似性图驱动的多视角对比聚类},
+  abstract = {Multi-view clustering has exhibited exceptional performance by harnessing complementary information and extracting shared semantics across diverse views. However, existing methods still encounter substantial obstacles in exploiting high-quality consensus representation: (i) they typically lack effective guidance mechanisms under unsupervised conditions, leading to suboptimal representation learning, and (ii) they overlook the intrinsic cluster structure when forming sample pairs to align representation across views, conflicting with clustering objectives. To address these issues, we propose a contrastive-based method called Pseudo-Label Similarity Graph-driven Multi-View Clustering (PSGVC). Specifically, to uncover the potential semantic relationships between samples, we construct a pseudo-label similarity graph based on the consensus representation. Then, we design a similarity graph-based contrastive loss, which utilizes the pseudo-label similarity graph as a global supervision signal to guide the optimization of cross-view embedded representation, thereby indirectly improving the quality of consensus representation. Additionally, we propose a weighted cluster-aware contrastive loss to align the consensus representation with view-specific representation. It leverages the cluster structure contained in the pseudo-label similarity graph to achieve cluster-level contrastive learning, further enhancing the quality of the consensus representation. Extensive experimental results },
+}
+
 @misc{junlong_chen_3f8f76401da17bc1,
   title = {Robust Predefined-Time Formation Coordination Control for UAVs Over Multiple Curves: A Path-Driven Scheme},
   author = {一平 山下 and Xiangwang Hou and Zekai Zhang and Jingjing Wang and Jun Du and Yong Ren and C. L. Philip Chen},
@@ -606,6 +848,7 @@
   url = {https://doi.org/10.1109/tcyb.2026.3758249},
   howpublished = {IEEE Transactions on Cybernetics},
   annotation = {中文辅助译名：无人机多曲线稳健预定时间的队形协调控制：路径驱动方案},
+  abstract = {Path-following control supports low-altitude applications of uncrewed aerial vehicles (UAVs), including surveying, mapping, and emergency response. However, existing path-following formation control encounters challenges when tackling time-sensitive missions and ensuring timely and precise observations of unknown uncertainties. Considering these aforementioned issues, this article proposes a robust predefined-time formation control for UAVs to follow multiple open curves. By resorting to projective arc length errors, a time-irrelevant path-following design comprising an individual steering law and an intuitive velocity control is employed to achieve a uniform distribution of UAVs along desired paths at a consistent speed. Particularly, to adhere to designated time constraints and tighten transient profiles, a novel unsymmetrical predefined time prescribed performance function (UPTPPF) is designed for path-following deviations. This approach allows users to specify the time for attaining the final performance bounds, the decaying rate, and the steady-state precision, which is favorable for various low-altitude assignments with different time demands. Additionally, a novel predefined-time disturbance observer (PTDO) is designed with merely two regulating coefficients to effectively stabilize estimation errors of wind disturbances within a predefined time without hysteresis through the utilization of a predefined-time Lyapunov characterization. The prescribed-performance constra},
 }
 
 @misc{junlong_chen_cf0b904ee9a31340,
@@ -617,6 +860,17 @@
   howpublished = {IEEE Transactions on Consumer Electronics},
   annotation = {中文辅助译名：无人机移动目标防护：基于动态轨迹生成器的碰撞规避控制},
   abstract = {As pivotal consumer electronic devices, unmanned aerial vehicles (UAVs) have become indispensable for numerous daily tasks. Collision avoidance control, a profoundly significant UAV technology, is typically achieved by adding repulsive forces to the position loop controller in existing methods, which may restrict convergence and degrade performance. To address this problem, a dynamic trajectory generator (DTG) is constructed by introducing the artificial potential function into the distributed observer framework. The DTG can plan collision-free trajectories to guide UAVs to moving target fencing positions at an appointed-time. To improve control robustness and reduce computational load, an error-based adaptive signal is designed to compensate for unknown disturbances and the derivatives of the virtual control signals. Moreover, a quaternion-based controller is formulated to drive the UAVs to the generated trajectory with prescribed performance, which guarantees both control performance and safe operation for UAVs. Lastly, a simulation example is provided to demonstrate the availability and effectiveness of the proposed control method.},
+}
+
+@misc{junlong_chen_658875fc39f5d005,
+  title = {Share First, Route What Remains: A Unified Framework for Token-Adaptive MoE Computation},
+  author = {Gongli Zhang and Zhulin Liu and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.48550/arxiv.2608.10392},
+  url = {https://arxiv.org/abs/2608.10392},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：先共享，后路由：用于令牌自适应专家混合计算的统一框架},
+  abstract = {Mixture-of-experts (MoE) models have recently moved beyond routing a fixed number of complete experts. Shared-expert designs preserve reusable knowledge, fine-grained methods vary computation within experts, and dynamic routers adapt the number of active experts. Yet these decisions are usually made independently, overlooking a basic dependency: extracting reusable computation changes both what remains and how much expert capacity the remainder needs. We study this dependency by decomposing sparsely upcycled feed-forward experts into key-value channels. Co-activated experts align at a subset of value positions; removing these positions changes expert preference; and greater shared coverage is associated with lower residual expert demand. These observations lead to one principle: share first, then route what remains. We instantiate it in UniF-MoE, a unified framework for token-adaptive MoE computation. Each expert is partitioned into aligned blocks. A shared-demand score sets the shared block count and pathway weight, key prototypes select the shared content, and the complementary demand determines the residual expert count through cumulative routing mass. A Gram regularizer separates and normalizes router embeddings, promoting diverse routing directions, sparse expert overlap, and a simple routing geometry. Experiments on DomainBed and GLUE show that this unified design improves predictive performance over representative static and dynamic MoEs while reducing activated comput},
 }
 
 @misc{junlong_chen_a9cde0dfebd85772,
@@ -651,6 +905,17 @@
   annotation = {中文辅助译名：用于不平衡数据的方差约束多视图集成宽网络},
 }
 
+@misc{junlong_chen_8da77188cbc81cb9,
+  title = {Diffusion Disambiguation Models for Partial Label Learning},
+  author = {Jinfu Fan and Xiaohui Zhong and Kangrui Ren and Jiangnan Li and Linqing Huang and Min Gan and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.1109/tcsvt.2026.3703405},
+  url = {https://doi.org/10.1109/tcsvt.2026.3703405},
+  howpublished = {IEEE Transactions on Circuits and Systems for Video Technology},
+  annotation = {中文辅助译名：用于部分标签学习的扩散消歧模型},
+  abstract = {Learning from ambiguous labels is a long-standing problem in practical machine learning applications. The purpose of \emphpartial label learning (PLL) is to identify the ground-truth label from a set of candidate labels associated with a given instance. Inspired by the remarkable performance of diffusion models in various generation tasks, this paper explores their potential to denoise ambiguous labels through the reverse denoising process. Therefore, this paper reformulates the label disambiguation problem from the perspective of generative models, where labels are generated by iteratively refining initial random guesses. This perspective enables the diffusion model to learn how label information is generated stochastically. By modeling the generation uncertainty, we can use the maximum likelihood estimate of the label for classification inference. However, such ambiguous labels lead to a mismatch between instance and label, which reduces the quality of generated data. To address this issue, this paper proposes a \emphdiffusion disambiguation model for PLL (DDMP), which first uses the potential complementary information between instances and labels to construct pseudo-clean labels for initial diffusion training. Furthermore, a transition-aware matrix is introduced to estimate the potential ground-truth labels, which are dynamically updated during the diffusion generation. During training, the ground-truth label is progressively refined, improving the classifier. Experime},
+}
+
 @misc{junlong_chen_83425a8595183103,
   title = {Modeling and Analysis of Tetris-Shaped Coils for Dynamic Wireless Power Transfer Systems},
   author = {Tianlu Ma and Chaoqiang Jiang and Jiayu Zhou and C. L. Philip Chen and Yibo Wang and Ben Zhang},
@@ -662,6 +927,50 @@
   abstract = {Dynamic wireless power transfer (DWPT) can wirelessly charge devices on the move and keep the system at high working efficiency. Tetris-shaped coils are first proposed in this paper and applied to DWPT systems. Due to the structural characteristics of Tetris-shaped coils, they can ensure stable and reliable connections between adjacent coils. In addition, universal models are derived and used to analyze the features of all Tetris-shaped coils. The proposed models are suitable for any polygonal coils. The mutual inductance variations of Tetris-shaped coil arrays are proved to be quite small, which means lower output power fluctuations. Finally, Tetris-shaped and square coil arrays are established to verify the model accuracy and output performance. Results showcase that the average calculation errors of self-inductances and mutual inductances are less than 3.58% and 4.05%, respectively, and the output voltage fluctuation of T-shaped coils is 14%, which is much smaller than that of square coils at 26},
 }
 
+@misc{junlong_chen_6406bd65b2841103,
+  title = {Unsupervised Textless Prompt With LLMs for Multivariate Time Series Anomaly Detection},
+  author = {Guoxiang Zhong and Jie Liu and Fagui Liu and Jun Jiang and Bin Wang and Fan Zhang and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.1109/tcss.2025.3649202},
+  url = {https://doi.org/10.1109/tcss.2025.3649202},
+  howpublished = {IEEE Transactions on Computational Social Systems},
+  annotation = {中文辅助译名：用于多变量时间序列异常检测的无监督无文本提示大语言模型},
+  abstract = {Prompting the pre-trained large language models (LLMs) presents a novel implement to detect multivariate time series anomalies, which demonstrates strong potentiality. However, adding a textual string or embedding to numerical sequence for modeling the prompt has remained elusive due to lacking of exact word descriptions and prior information about initial time series input. In this article, we design an unsupervised textless prompt to fine-tune the LLMs and further propose the LLM-based anomaly detector (LLM-AD). The prompt approach renovates the time-stamp masked operation to variate masked operation based on the observation that the root causes variates about anomalies destroy the normal variates imputation procedure. The unmasked and masked variates are respectively confirmed as prompt input and prompt answer, which gets rid of the text-driven prompt template. Minimizing the divergence between predicted and actual prompt answers fine-tunes the LLMs which only the feedforward and normalization layers are activated. During the next testing stage, an anomaly alert will be triggered if the output answer is made far enough away from actual masked variates. Extensive experiments compared with the nine baseline algorithms reveal that our LLM-AD achieves competitive detection results, boosting the averaged f1-score of four benchmark datasets from 85.28% to 91.62%.},
+}
+
+@misc{junlong_chen_d94507a50ad78436,
+  title = {Dual-Branch Transformation Broad Learning for Multiclass Recognition},
+  author = {Tingyun Liu and Licheng Liu and Qiying Feng and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.1109/tsmc.2026.3693265},
+  url = {https://doi.org/10.1109/tsmc.2026.3693265},
+  howpublished = {IEEE Transactions on Systems, Man, and Cybernetics: Systems},
+  annotation = {中文辅助译名：用于多类识别的双分支变换广义学习},
+  abstract = {Least-squares-regression (LSRs)-based classification methods typically fail to achieve satisfactory performance due to their limited ability to learn discriminative features, while broad-learning-system (BLS)-based models are prone to overfitting as they are required to map high-dimensional features directly to rigid binary labels. To address these limitations, this article proposes a novel dual-branch transformation broad learning (DTBL) model. Concretely, DTBL incorporates two complementary transformation branches: the main branch ensures supervision fidelity by aligning feature representations with ground-truth binary labels, while the auxiliary branch adaptively constructs a relaxed label space that accommodates intraclass variations and enhances interclass separability. A learnable structural similarity constraint is employed to semantically couple the two branches, enabling the sharing of discriminative patterns without undermining their individual functional roles. To further improve model interpretability and generalization ability, we regularize the relaxed label matrix with sparsity and non-negativity constraints. Comprehensive experiments on multiple image classification benchmarks demonstrate that DTBL consistently outperforms existing LSR-based and BLS-based methods, particularly in small-sample scenarios.},
+}
+
+@misc{junlong_chen_5f081d1daf4decef,
+  title = {Cascaded Semantic-Guided Network for Surface Anomaly Localization in Steel-Cased Batteries},
+  author = {Ying Wu Xu and Dongyan Lin and Tianlei Wang and Yingwen Chen and Yikui Zhai and Jianhong Zhou and Pasquale Coscia and Angelo Genovese and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.1109/tim.2026.3699761},
+  url = {https://doi.org/10.1109/tim.2026.3699761},
+  howpublished = {IEEE Transactions on Instrumentation and Measurement},
+  annotation = {中文辅助译名：用于钢壳电池表面异常定位的级联语义引导网络},
+  abstract = {Localization of surface anomalies in steel-cased batteries remains challenging due to subtle defect textures, nonuniform illumination, and complex surface reflections. Existing methods often struggle to separate fine-grained anomalies from normal patterns, leading to incomplete or inaccurate localization. To address these challenges, this paper presents the cascaded semantic-guided network (CSG-Net) framework that performs coarse-to-fine anomaly localization through cross-stage semantic refinement. Within the cascaded architecture, each stage refines anomaly localization using semantic priors from the preceding stage. In the coarse stage, a reconstruction–discrimination subnetwork models normal appearance distributions to generate preliminary anomaly cues. In the fine stage, a semantic-guided enhancement module (SGEM) transfers semantic priors from the coarse stage to adaptively modulate encoder features, thereby strengthening semantic consistency and enhancing discriminative capability. Furthermore, a deep supervision mechanism with weighted multi-scale loss is introduced to improve sensitivity to small defects and stabilize convergence. A complete steel-cased battery surface anomaly detection system is also developed and deployed on an industrial production line to validate engineering feasibility. Experiments on the steel-cased battery surface anomaly dataset (SCBSA), together with evaluations on MVTec AD and VisA, show that CSG-Net delivers strong localization performance},
+}
+
+@misc{junlong_chen_5f43ab91bcd169bf,
+  title = {Adaptive Progressive Optimization Ensemble Approach for High-Dimensional Imbalanced Data Classification},
+  author = {Yuyang Deng and Yuhong Xu and Peijie Huang and Zhiwen Yu and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.1109/tkde.2026.3718697},
+  url = {https://doi.org/10.1109/tkde.2026.3718697},
+  howpublished = {IEEE Transactions on Knowledge and Data Engineering},
+  annotation = {中文辅助译名：用于高维不平衡数据分类的自适应渐进优化集成方法},
+  abstract = {High-dimensional imbalanced data presents the problems of massive invalid features and class imbalance, making it arduous for classifiers to gain respectable outcomes. Compared to the individual classifier, classifier ensemble has great potential to elevate the performance. In this paper, an adaptive progressive optimization ensemble approach (APOEA) is designed for high-dimensional imbalanced data classification. First, a local subview optimization (LSO) is designed, it enables each ensemble member to focus on learning information from different local regions, which helps to achieve dimensionality reduction while maintaining diversity. Then, an adaptive critical subview optimization (ACSO) is developed for supplemental learning, which can adaptively identify the suitable critical regions and execute critical subview optimization. Finally, based on the critical subview, APOEA implements an over-sampling scheme to mitigate the effect of class imbalance for base classifier. Experimental results demonstrate that our APOEA outperforms other mainstream imbalanced learning algorithms.},
+}
+
 @misc{junlong_chen_af5a53267920c0c8,
   title = {Intermittent DETC for synchronization of t-s fuzzy fractional-order networked coupled PDE-ODE systems with time delay},
   author = {Xiaofei Xing and Zhi Liu and C. L. Philip Chen and Yun Zhang},
@@ -670,6 +979,28 @@
   url = {https://doi.org/10.1016/j.ins.2026.123812},
   howpublished = {Information Sciences},
   annotation = {中文辅助译名：用于具有时滞的T-S模糊分数阶网络耦合PDE-ODE系统同步的间歇DETC},
+}
+
+@misc{tong_zhang_71662bdfdcb8,
+  title = {Test-time Adaptive Hierarchical Co-enhanced Denoising Network for reliable multimodal classification},
+  author = {Shu Shen and C. L. Philip Chen and Tong Zhang},
+  year = {2026},
+  doi = {10.1016/j.patcog.2026.114052},
+  url = {https://doi.org/10.1016/j.patcog.2026.114052},
+  howpublished = {Pattern Recognition},
+  annotation = {中文辅助译名：用于可靠多模态分类的测试时间自适应分层协同增强去噪网络},
+  abstract = {Reliable learning of multimodal data (e.g., multi-omics) is a widely concerning issue, especially in safety-critical applications such as medical diagnosis. However, low-quality data induced by multimodal noise poses a major challenge in this domain, causing existing methods to suffer from two key limitations. First, they struggle to handle heterogeneous data noise, hindering robust multimodal representation learning. Second, they exhibit limited adaptability and generalization when encountering previously unseen noise. To address these issues, we propose Test-time Adaptive Hierarchical Co-enhanced Denoising Network (TAHCD). On one hand, TAHCD introduces the Adaptive Stable Subspace Alignment and Sample-Adaptive Confidence Alignment to reliably remove heterogeneous noise. They account for noise at both global and instance levels and enable jointly removal of modality-specific and cross-modality noise, achieving robust learning. On the other hand, TAHCD introduces Test-Time Cooperative Enhancement, which adaptively updates the model in response to input noise in a label-free manner, thus improving generalization. This is achieved by collaboratively enhancing the joint removal process of modality-specific and cross-modality noise across global and instance levels according to sample noise. Experiments on multiple benchmarks demonstrate that the proposed method achieves superior classification performance, robustness, and generalization compared with state-of-the-art reliable mu},
+}
+
+@misc{junlong_chen_9dbd7f6e0843aed6,
+  title = {Consistency-Regularized GAN for Few-Shot SAR Target Recognition},
+  author = {Yikui Zhai and Shikuang Liu and Wenlve Zhou and Hongsheng Zhang and Zhiheng Zhou and Xiaolin Tian and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.1109/tgrs.2026.3657831},
+  url = {https://doi.org/10.1109/tgrs.2026.3657831},
+  howpublished = {IEEE Transactions on Geoscience and Remote Sensing},
+  annotation = {中文辅助译名：用于少样本SAR目标识别的一致性正则化GAN},
+  abstract = {Few-shot recognition in synthetic aperture radar (SAR) imagery remains a critical bottleneck for real-world applications due to extreme data scarcity. A promising strategy involves synthesizing a large dataset with a generative adversarial network (GAN), pre-training a model via self-supervised learning (SSL), and then fine-tuning on the few labeled samples. However, this approach faces a fundamental paradox: conventional GANs themselves require abundant data for stable training, contradicting the premise of few-shot learning. To resolve this, we propose the consistency-regularized generative adversarial network (Cr-GAN), a novel framework designed to synthesize diverse, high-fidelity samples even when trained under these severe data limitations. Cr-GAN introduces a dual-branch discriminator that decouples adversarial training from representation learning. This architecture enables a channel-wise feature interpolation strategy to create novel latent features, complemented by a dual-domain cycle consistency mechanism that ensures semantic integrity. Our Cr-GAN framework is adaptable to various GAN architectures, and its synthesized data effectively boosts multiple SSL algorithms. Extensive experiments on the MSTAR and SRSDD datasets validate our approach, with Cr-GAN achieving a highly competitive accuracy of 71.21% and 51.64%, respectively, in the 8-shot setting, significantly outperforming leading baselines, while requiring only ~5% of the parameters of state-of-the-art diff},
 }
 
 @misc{junlong_chen_896f8dab08dbb245,
@@ -692,6 +1023,28 @@
   howpublished = {IEEE Transactions on Multimedia},
   annotation = {中文辅助译名：用于微表情识别的运动感知表示网络},
   abstract = {Micro-expression (ME) are brief, involuntary facial motions that reveal genuine emotions. Their low intensity and short duration pose challenges for Micro-expression Recognition (MER). However, robust and precise motion representations are crucial for improving MER performance. In this paper, we propose a Motion-Aware Representation Network (MARNet). Specifically, MARNet learns feature-level motion representations from the onset and apex frames of ME samples. It innovatively learns gradient information from features to learn highly sensitive and localized ME representations. To improve data utilization and facilitate representation learning, WarpingNet is proposed using target frame reconstruction as a self-supervised guidance signal. We further design motion collaborative learning to improve motion representation correctness and emotion discriminability by introducing the explicit effect of optical flow with label-aware contrastive learning. Extensive experiments show that our proposed method outperforms the state-of-the-art method on four datasets.},
+}
+
+@misc{junlong_chen_07174ea818af2bbd,
+  title = {Spatio-Temporal Representation Enhancement for Continuous Building Change Detection from Satellite Image Time Series},
+  author = {Hongteng He and Tao Wang and Min Gan and George Papageorgiou and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.1109/tgrs.2026.3768218},
+  url = {https://doi.org/10.1109/tgrs.2026.3768218},
+  howpublished = {IEEE Transactions on Geoscience and Remote Sensing},
+  annotation = {中文辅助译名：用于卫星图像时间序列连续建筑变化检测的时空表示增强},
+  abstract = {Continuous building change detection from satellite image time series aims to identify temporal changes in builtup areas while maintaining accurate building representations across multiple timestamps. Existing methods have made progress through temporal feature aggregation and multi-task learning, but the shared feature space may still suffer from temporal ambiguity, semantic-spatial misalignment, weak intermediate constraints, and sensitivity to non-structural appearance variations. To address these issues, this paper develops a shared spatio-temporal representation enhancement framework, termed STRE-CD, for segmentation-aware continuous building change detection. First, consensus-difference temporal feature refinement separates temporal consensus from relative deviations to improve temporal consistency and change sensitivity. Second, deformable hierarchical cross-scale interaction aligns high-level semantic features with low-level structural cues. Third, intermediate-scale deep supervision directly calibrates building-aware intermediate representations. Finally, dual-view pixel prototype contrastive learning regularizes the shared feature distribution under appearance perturbations without increasing inference cost. Experiments were conducted on SpaceNet 7, WUSU, and TSCD. The results showed that enhancing shared representations benefited both building segmentation and change detection, with task-dependent contributions from each component.},
+}
+
+@misc{junlong_chen_94a7dacba064900a,
+  title = {Inverse Laplacian Pyramid for Image Generation With Limited Data},
+  author = {Zhihao Long and Yikui Zhai and Xinru Li and Ying Xu and Hufei Zhu and Xiaohua Xie and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.1109/tcsvt.2026.3694739},
+  url = {https://doi.org/10.1109/tcsvt.2026.3694739},
+  howpublished = {IEEE Transactions on Circuits and Systems for Video Technology},
+  annotation = {中文辅助译名：用于有限数据的图像生成的逆拉普拉斯金字塔},
+  abstract = {This paper demonstrates that a robust and data-efficient image generation model can be achieved by simulating the inverse Laplacian pyramid through a neural network. The key insight is that under appropriate parameterization, the score function of this neural network is approximately proportional to the negative high-frequency residuals in the forward degradation process. We refer to this framework as the Score-Matching Adversarial Model (SMAM). The model consists of two main components: the Laplacian Pyramid Discriminator (LPD) and the Inverse Laplacian Pyramid Generator (ILPG). The LPD includes a Laplacian pyramid decomposition module, which enables both the forward degradation process and multi-scale image discrimination for real and generated images. The ILPG, in turn, generates the prior of the forward degradation process as well as the high-frequency residuals needed for the inverse Laplacian pyramid reconstruction. This allows the Laplacian pyramid reconstruction module to recover a complete image from the generated data. SMAM is grounded in a solid theoretical framework and incorporates a strong coarse-to-fine inductive bias. The model’s inherent multi-scale nature and its ability to disentangle global color and shape features contribute to its superior performance in data-limited settings. SMAM significantly outperforms baseline model, and it performs on par with other leading methods in comparative experiments. Extensive experiments prove the effectiveness and super},
 }
 
 @misc{junlong_chen_0ac129e8f513dcfc,
@@ -760,6 +1113,17 @@
   abstract = {This paper aims to address the distributed safety-critical formation problem of nonholonomic mobile robots subject to denial-of-service attacks and actuator overload. In order to promptly reconstruct the leader’s information with an unreliable communication topology, an attack-resistant distributed finite-time observer is developed by resorting to a redundant channel strategy. Based on the reconstructed state, an integrated formation framework is investigated, which incorporates adaptive input constraints to mitigate actuator overload. Then, an event-based safety-critical distributed model predictive formation control scheme is proposed by combining the design of distributed model predictive control and control barrier function, which provides smooth collision-free trajectories for robots to achieve secure formation objectives. For the purpose of improving the utilization of onboard resources, an event-based detection scheme is introduced to determine whether the robot is at risk of collision and to switch the optimization method accordingly. The effectiveness of the presented safety-critical formation scheme is demonstrated by a simulation example.},
 }
 
+@misc{junlong_chen_6570f2292d04dabf,
+  title = {Adaptive Prescribed-Performance Tracking for Nonlinear CPSs Against Multiple Deception Attacks: An Actual Boundary Estimation Strategy},
+  author = {Kairui Chen and Chengzhen Yu and Zhi Liu and C. L. Philip Chen and Jianhui Wang},
+  year = {2026},
+  doi = {10.1109/tsmc.2025.3648804},
+  url = {https://doi.org/10.1109/tsmc.2025.3648804},
+  howpublished = {IEEE Transactions on Systems, Man, and Cybernetics: Systems},
+  annotation = {中文辅助译名：针对多重欺骗攻击的非线性网络物理系统自适应预设性能跟踪：实际边界估计策略},
+  abstract = {This article proposes a prescribed-time (PT) consensus strategy for a class of nonlinear cyber-physical systems (CPSs) against multiple deception attacks. Many existing methods for mitigating deception attacks rely on strong assumptions, such as known output attack or positive attacks functions. To relax the above constraints, this article introduces Nussbaum technology into backstepping process while eliminating the high-order differential problem. Furthermore, a PT prescribed performance boundary function is proposed to enhance the systems stability when suffering different attacks. By integrating an output attack estimator into controller design, the actual tracking error can be measured. The efficacy and validity of the proposed strategy are proved in the simulation section.},
+}
+
 @misc{junlong_chen_cbf69bcf55e8bb8c,
   title = {Direct Model-Free Adaptive Control for Nonlinear CPSs Against Two-Channel Attacks},
   author = {Zhenzhen Pan and Ronghu Chi and Zhongsheng Hou and C. L. Philip Chen and Shiyuan Han},
@@ -803,6 +1167,17 @@
   annotation = {中文辅助译名：准确高效的数据流分类在线广泛学习系统},
 }
 
+@misc{junlong_chen_7eb6efc9338bd392,
+  title = {Self-Supervised CLIP-Guided for Few-Shot Industrial Anomaly Detection},
+  author = {Yingwen Chen and Ying Wu Xu and Tianlei Wang and Yikui Zhai and Kanghong Tan and Jianhong Zhou and Pasquale Coscia and Angelo Genovese and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.1109/tim.2026.3661696},
+  url = {https://doi.org/10.1109/tim.2026.3661696},
+  howpublished = {IEEE Transactions on Instrumentation and Measurement},
+  annotation = {中文辅助译名：自监督CLIP引导的少样本工业异常检测},
+  abstract = {Few-shot industrial anomaly detection (FSAD) aims to identify unseen defects using only a limited number of normal samples. However, most existing approaches still rely heavily on auxiliary industrial datasets for training. In this paper, we propose a novel self-supervised contrastive language-image pretraining (CLIP)-guided for FSAD, which eliminates the need for auxiliary industrial data. Specifically, we first introduce a pseudo-anomaly generation strategy that synthesizes both structural and textural anomalies. Then, leveraging the cross-modal semantic understanding capability of CLIP, we contrast the multiscale visual features with learnable textual prompts to achieve anomaly localization grounded in language semantics. Inspired by the human cognitive process of identifying anomalies through reference comparison, we introduce a support set composed of a few normal samples and perform semantic-level feature alignment with the query set via CLIP visual (CLIP-V) encoder, thereby enhancing anomaly discrimination. Furthermore, we also introduce an adapter to alleviate the semantic offset problem between text and image modalities in industrial scenarios of CLIP, and enhance the model’s robustness to the spatial structure differences between the query set and the support set. Extensive experiments conducted on the MVTec AD, the VisA, the BTAD, and the MPDD datasets demonstrate that our method achieves competitive results under the few-shot setting. Moreover, its effectiveness a},
+}
+
 @misc{junlong_chen_998333a58f1ac1cb,
   title = {Adaptive-Slack Prescribed-Performance Control: Achieving Safe Trajectory Tracking in Cluttered Environments via Reinforcement Learning},
   author = {Kairui Chen and Chengzhen Yu and Zhi Liu and C. L. Philip Chen and Jianhui Wang},
@@ -825,6 +1200,17 @@
   abstract = {Major depressive disorder (MDD) is typically accompanied by varying topological dynamics across brain network modularity due to the influence of time-variant and subject-specific factors. Current works primarily characterize the electroencephalograms (EEG) topological relationships based on prior predefined brain regions. However, this predefined strategy cannot dynamically fit to different individuals, which may affect the adaptability of unseen individual for depression detection. This article proposes an adaptive cluster-oriented modularity graph neural network (ACM-GNN) to enhance the adaptability of individual topological interaction for depression detection. Specifically, a cluster-oriented modularity construction (CMC) module dynamically clusters EEG channels into different brain regions based on channel-pairs contrastive learning. It can adaptively construct brain modularity to fit different individual instances. Furthermore, a modularity graph interaction learning (MGIL) module performs multilayer graph information interaction between EEG globality and modularity levels. In this way, more powerful hierarchical information can be integrated by further aggregating representations at different levels. Experiments on two public datasets, MODMA and PRED+CT, demonstrate that the proposed method outperforms the state-of-the-art EEG depression detection methods. Finally, investigations on brain activities reveal the importance of dynamic modular relations for depression dete},
 }
 
+@misc{junlong_chen_22113ec8056336f3,
+  title = {AniHead: One-Shot Animatable Head Avatar via Point-Based Shape Model and UV-Guided 3D Gaussian Splatting},
+  author = {Dingwei Liu and Zhongyuan Zhao and Kanglin Liu and Qing Li and C. L. Philip Chen and Aihua Mao},
+  year = {2026},
+  doi = {10.1109/tcsvt.2026.3767929},
+  url = {https://doi.org/10.1109/tcsvt.2026.3767929},
+  howpublished = {IEEE Transactions on Circuits and Systems for Video Technology},
+  annotation = {中文辅助译名：AniHead：通过基于点的形状模型和UV引导的3D高斯溅射实现的一次性可动画头部头像},
+  abstract = {One-shot head avatar synthesis aims to generate photorealistic portrait videos given a source image for appearance and a series of driving motions (from videos) for animation. 2D-based head generation models struggle to maintain head geometry consistency under large pose variations due to a lack of 3D understanding, while mesh-based approaches are incapable of modeling non-facial regions. Neural rendering techniques allow for real-time rendering. However, the monocular video inputs pose challenges in accurately modeling the geometry and synthesizing faithful head avatars. To this end, we introduce AniHead, which utilizes discrete geometric primitives to create a parametric shape model and employs 3D Gaussians for fine detail rendering. AniHead features a point-based shape model compatible with 3D Morphable Models (3DMMs) that robustly captures head shape, ensuring both driving capability and 3D consistency. Concurrently, the 3DGS module refines the coarse geometry to accurately model high-frequency details and nonfacial regions, while the inherent structure of the template’s UV parameterization simplifies the estimation of unstructured 3D Gaussians in complex reconstruction tasks. Extensive experiments on multiple datasets show that AniHead generates high-quality head avatars with precise facial details and realistic animations.},
+}
+
 @misc{junlong_chen_6e24e0952d4079ef,
   title = {CASET: a cascaded attention-based framework for semantic explainability of toxicity in large language models},
   author = {C. L. Philip Chen and Hanyang Xia and Weidong Zhou and Chunhe Xia and Mengyao Liu and Rui Hao and Tianbo Wang},
@@ -833,6 +1219,17 @@
   url = {https://doi.org/10.1007/s10489-026-07102-7},
   howpublished = {Applied Intelligence},
   annotation = {中文辅助译名：CASET：用于大语言模型毒性语义可解释性的级联注意力框架},
+}
+
+@misc{junlong_chen_3c80d9f8442e43ac,
+  title = {CoreScaler: A Resource-Efficient Hybrid Scaling Framework for Dynamic Workloads in Cloud},
+  author = {Dinghao Zeng and F Liu and R Chen and Jingwei Tan and Dishi Xu and Qingbo Wu and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.1109/tnsm.2026.3692955},
+  url = {https://doi.org/10.1109/tnsm.2026.3692955},
+  howpublished = {IEEE Transactions on Network and Service Management},
+  annotation = {中文辅助译名：CoreScaler：一种面向云中动态工作负载的资源高效混合扩展框架},
+  abstract = {Containerized microservices face significant challenges in balancing service quality and resource efficiency under dynamic workloads. Existing approaches suffer from horizontal scaling’s cold start latency, vertical scaling’s resource ceilings, and hybrid methods’ limited adaptability. We present CoreScaler, a resource-efficient hybrid scaling framework based on analysis of CPU usage patterns revealing substantial consumption differences between working mode and waiting mode instances. This insight drives our dual-mode instance management model that distinguishes between working instances actively handling requests and waiting instances maintaining hot standby with minimal resource allocation. CoreScaler employs a primary-subordinate distributed architecture where the primary node performs capacity planning using multi-confidence interval predictions and contextual multi-armed bandit optimization, while subordinate nodes execute mode-aware CPU quota adjustments. Comprehensive evaluation on a Kubernetes cluster with a typical microservice system under four representative production workloads demonstrates that CoreScaler maintains SLO compliance while reducing CPU and memory allocation by 22.53% and 30.83% respectively compared to state-of-the-art solutions. The framework achieves substantially higher resource utilization than single-dimension scaling approaches, validating the effectiveness of coordinated hybrid scaling for dynamic cloud environments.},
 }
 
 @misc{junlong_chen_4f1a43320c1ccde4,
@@ -857,6 +1254,28 @@
   abstract = {The difficulty of extracting deep features from EEG data and effectively integrating information from multiple views presents significant challenges for developing a generalizable pretraining framework for EEG representation learning. However, most existing pre-training methods rely solely on the contextual semantics of a single view, failing to capture the complex and synergistic interactions among different perspectives, limiting the expressiveness and generalization of learned representations. To address these issues, this paper proposes CRIA, an adaptive framework that utilizes variable-length and variable-channel coding to achieve a unified representation of EEG data across different datasets. In this work, we define cross-view information as the integrated representation that emerges from the interaction among temporal, spectral, and spatial views of EEG signals. The model employs a cross-attention mechanism to fuse temporal, spectral, and spatial features effectively, and combines an attention matrix masking strategy based on the information bottleneck principle with a novel viewpoint masking pre-training scheme. Experimental results on the Temple University EEG corpus and the CHB-MIT dataset show that CRIA outperforms existing methods with the same pre-training conditions, achieving a balanced accuracy of 57.02% for multi-class event classification and 80.03% for anomaly detection, highlighting its strong generalization ability.},
 }
 
+@misc{junlong_chen_0da0a72c9f0332d8,
+  title = {DBAF-Net: Dual Branch Alignment and Fusion Network for Remote Sensing Change Detection},
+  author = {Yikui Zhai and Yuqi Li and Xueqiang Zheng and Yijun Zhou and Chaoyun Mai and Hao Xie and Xiaolin Tian and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.1109/jstars.2026.3680104},
+  url = {https://doi.org/10.1109/jstars.2026.3680104},
+  howpublished = {IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing},
+  annotation = {中文辅助译名：DBAF-Net：用于遥感变化检测的双分支对齐融合网络},
+  abstract = {The field of Remote Sensing Change Detection (RSCD) has witnessed remarkable progress. Most existing RSCD methods currently follow the encoder–feature interaction–decoder architecture. However, these methods often treat spatial details and semantic information in a combined manner during the feature interaction stage, leading to insufficient extraction of spatial and semantic features, while overlooking the distribution inconsistency between these features. Moreover, there is a lack of a unified alignment and fusion strategy. To address these issues, we propose a novel Dual Branch Alignment and Fusion Network (DBAF-Net). Specifically, the network is designed with a dual-branch structure in the feature interaction stage to achieve efficient differential feature extraction, where the Enhancement Space Difference Module (ESDM) and Semantic Aware Difference Module (SADM) separately extract spatial and semantic features from the image. To alleviate the feature distribution discrepancy between the two branches, we design a Cross Branch Alignment Fusion Decoder (CBAFD), which leverages domain adaptation and differential attention mechanisms for the deep fusion of spatial and semantic features. Finally, the refined features are progressively aggregated to generate the final change mapfrom deep to shallow layers. Comprehensive evaluations per formed on three well-established benchmark datasets—LEVIR CD, SYSU-CD, and UAV-CD, indicate that the proposed DBAF Net achieves superior change },
+}
+
+@misc{junlong_chen_51dab2a64ee3ac3c,
+  title = {DCA-YOLO: A Dynamic Cross-Attention Network for Small Vehicle Detection in UAV Aerial Imagery},
+  author = {Chaojun Dong and Yizhi Wang and Yikui Zhai and Ye Li and X M Liu and Chaoyun Mai and Jie Zhou and Pasquale Coscia and Angelo Genovese and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.1109/taes.2026.3715596},
+  url = {https://doi.org/10.1109/taes.2026.3715596},
+  howpublished = {IEEE Transactions on Aerospace and Electronic Systems},
+  annotation = {中文辅助译名：DCA-YOLO：用于无人机航拍图像小型车辆检测的动态交叉注意力网络},
+  abstract = {To address challenges in uncrewed aerial vehicle (UAV) aerial imagery, such as complex backgrounds, drastic scale variations, and partial occlusions. We propose dynamic cross-attention YOLO (DCA-YOLO), a high-performance vehicle detection framework featuring a newly designed neck architecture named the DAC path aggregation network. Our approach introduces three synergistic modules in the neck to enhance feature expressiveness for small vehicle detection: 1) dynamic weighted adaptive feature fusion; 2) cross-layer dynamic interaction; and 3) coordinate-aware dynamic attention. These modules synergistically improve multiscale representation, seamlessly integrate shallow details with deep semantics, and dynamically emphasize key object features. To this end, we leverage the efficient and powerful FasterNet as the backbone to achieve an effective balance between computational overhead and detection accuracy. Experiments on the VisDrone and uncrewed aerial vehicle high scale (UAV-HS) datasets demonstrate that DCA-YOLO achieves an optimal accuracy-efficiency tradeoff among compact detectors. On the challenging VisDrone dataset, DCA-YOLO significantly outperforms the baseline YOLOv8n, boosting mAP$_50$ from 57.2% to 60.9%, mAP$_50:95$ from 38.5% to 41.6%, and mAP$_s$ from 14.3% to 16.1%.},
+}
+
 @misc{tong_zhang_ad537de801be,
   title = {DCAL: Dual-Temporal Contrastive Adversarial Learning for Cross-Subject EEG Sleep Analysis},
   author = {Yuxin Yin and Bianna Chen and Zihua Xu and C. L. Philip Chen and Tong Zhang},
@@ -866,6 +1285,28 @@
   howpublished = {IEEE Transactions on Automation Science and Engineering},
   annotation = {中文辅助译名：DCAL：用于跨被试脑电图睡眠分析的双时间对比对抗性学习},
   abstract = {Accurate automated sleep analysis is essential for sleep health assessment, primarily comprising two key tasks: sleep staging and the detection of obstructive sleep apnea-hypopnea syndrome (OSAHS). However, cross-subject generalization remains a key challenge, as inter-individual electroencephalogram (EEG) variability introduces substantial feature shifts, while differences in sleep architecture and OSAHS event frequency give rise to label shifts. This paper proposes a Dual-Temporal Contrastive Adversarial Learning network (DCAL), a unified unsupervised domain adaptation framework designed to enhance the generalizability of both sleep staging and OSAHS detection using single-channel EEG. Specifically, DCAL holistically addresses the concomitant challenges of feature and label shifts. A Dual-contrastive Adversarial Learning (DAL) module is introduced to mitigate feature distribution discrepancies by synergizing temporal contrastive learning with an adversarial training paradigm, thereby learning robust, domain-invariant representations. Concurrently, a Learnable Re-Weighting (LRW) module is introduced to rectify the label distribution bias often induced by pseudo-labeling, proposing a novel mechanism that incorporates information gain to achieve cross-domain label consistency. Extensive experiments on a public dataset (UCDDB) and our newly collected OSAHS-PSG dataset validate the superiority of our proposed DCAL, demonstrating consistent performance improvements of 1%–7% acros},
+}
+
+@misc{tong_zhang_6cc529b42357,
+  title = {DCOS: A Dual-Task Consistency Optimization Scheme for Consumer-Oriented Chinese Pre-Training},
+  author = {Zhongyi Deng and C. L. Philip Chen and Tong Zhang},
+  year = {2026},
+  doi = {10.1109/tce.2026.3674620},
+  url = {https://doi.org/10.1109/tce.2026.3674620},
+  howpublished = {IEEE Transactions on Consumer Electronics},
+  annotation = {中文辅助译名：DCOS：面向消费者的中文预训练的双任务一致性优化方案},
+  abstract = {The proliferation of consumer electronics, such as smart speakers, in-vehicle systems, and smart homes, poses stringent demands for efficient and robust Chinese natural language understanding (NLU) on devices. However, prevailing Chinese language models, which largely adopt word-level strategies from English pre-training, struggle with colloquialisms, ambiguity, and new vocabulary. A key underlying issue is their neglect of the inherent exposure imbalance of Chinese characters, leading to uneven performance across downstream tasks. To address these challenges, we propose a Dual-task Consistency Optimization Scheme (DCOS) that integrates both word-level and structure-level representation learning. Inspired by the compositional nature of Chinese characters—built from components, strokes, and composite structures—DCOS combines a Masked Language Modeling (MLM) task with a novel Chinese Structure Recombination (CSR) task. While MLM learns word-level semantics via a one-to-one masking strategy, CSR explores structure-level semantics by deconstructing and reconstructing characters and their structural units. This dual-task approach enables DCOS to capture fine-grained Chinese representations and mitigates the limitations of imbalanced word-level pre-training through balanced structure-level learning. Implemented on the BERT architecture, our model achieves overall performance improvements on multiple Chinese NLP tasks, with average performance reaching state-of-the-art on reading co},
+}
+
+@misc{tong_zhang_ae05ea0f4d2f,
+  title = {DPS-Net: Direction-Aware Pseudo-Stereo Network for Accurate Road Surface Reconstruction},
+  author = {Shiyuan Han and Yidan Pei and Rui Wang and Tong Zhang and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.1109/tcsvt.2026.3650947},
+  url = {https://doi.org/10.1109/tcsvt.2026.3650947},
+  howpublished = {IEEE Transactions on Circuits and Systems for Video Technology},
+  annotation = {中文辅助译名：DPS-Net：用于精确路面重建的方向感知伪立体网络},
+  abstract = {The geometry of road surfaces plays a critical role in the performance of autonomous driving systems. Consequently, achieving accurate and efficient road surface reconstruction (RSR) is of paramount importance. However, due to the inherent effects of perspective projection, distant regions often exhibit geometric distortions and a long-tailed distribution, which pose significant challenges to existing reconstruction methods. To address these issues, we propose a novel framework, termed Direction-aware Pseudo-Stereo Road Reconstruction Network (DPS-Net), which incorporates two lightweight and plug-and-play modules: Direction-Aware Feature Enhancement (DFE) module and Pseudo-Stereo Fusion (PSF) module. The DFE module is designed to enhance the perception of sparse and geometry-invariant features by integrating directional context, while the PSF module captures global dependencies across spatial and channel dimensions through pseudo-stereo fusion. Both modules are constructed with an emphasis on maintaining low computational complexity. We conducted extensive experiments on the public RSRD dataset to evaluate the effectiveness and superiority of our proposed method. The code is available at https://github.com/yidanyi/DPS-Net.},
 }
 
 @misc{tong_zhang_c650aef240ac,
@@ -879,6 +1320,17 @@
   abstract = {Due to the prohibitive costs and lack of portability associated with full-channel devices, portable miniature EEG devices with only a few electrodes (few-channel) are more suitable for widespread deployment in consumer applications. However, affective state analysis with few-channel EEG presents a significant challenge, as these devices only capture signals from partial brain regions. Existing approaches designed for few-channel devices do not adequately account for the critical role of whole-brain connectivity and suffer from the impact of noise in affective state analysis. To address the challenges, we propose an efficient affective state analysis Network which reconstructs EEG from Few-channel To Full-channel (F2FNet). This method aims to leverage knowledge from full-channel EEG and exclude irrelevant information to enhance the affective state analysis performance of few-channel EEG based on whole-brain connectivity patterns. To ensure information validity and consistency during the reconstruction process, we introduce mechanisms for information compression and control. Additionally, we perform alignment of compressed features within the VAD emotional space to ensure that the model's understanding and extraction of emotional features conform to the definitions of affective theories. Extensive experiments on basic emotion recognition and depression detection demonstrate the efficacy of the proposed method.},
 }
 
+@misc{junlong_chen_ffbe89672393dbf6,
+  title = {FBLSC: Fuzzy BLS-Based Competitive Clustering Optimization Algorithm for Energy Efficient in Wireless Sensor Networks},
+  author = {Wenyan Xiong and Fagui Liu and Jun Jiang and Xi Yao and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.1109/jsen.2026.3660748},
+  url = {https://doi.org/10.1109/jsen.2026.3660748},
+  howpublished = {IEEE Sensors Journal},
+  annotation = {中文辅助译名：FBLSC：基于模糊BLS的无线传感器网络能效竞争聚类优化算法},
+  abstract = {Improving energy efficiency in wireless sensor networks (WSNs) is critical to ensuring effective transmission and prolonging network lifetime. However, most existing clustering methods are designed for relatively static scenarios and thus fail to cope with dynamic scenarios such as node mobility, topology variations, and uneven energy consumption, leading to poor adaptability, suboptimal real-time performance, and low energy efficiency, and significantly hinder the applicability in real-world WSNs. To address these challenges, we propose a structural lightweight fuzzy broad learning-based competitive clustering algorithm (FBLSC) for efficient cluster head (CH) selection and adaptive clustering in dynamic WSNs. Specifically, a fuzzy logic system (FLS) is employed to extract and evaluate node features under uncertainty, generating compete value (CV), which are then used to train a broad learning system (BLS) for fast and accurate CH prediction. Compared with traditional fuzzy systems and PSO-based models, the proposed hybrid structure improves adaptability, learning speed, and decision accuracy while maintaining low computational complexity. The experimental results show that, averaged over six representative network scenarios, FBLSC reduces average energy consumption by 61.8%, achieves +107.2% longer LND network lifetime, and improves throughput by 97.7% compared with the same baseline. Due to its ability to enhance energy efficiency and prolong network lifetime, FBLSC is well},
+}
+
 @misc{junlong_chen_40c3793b7d2d4231,
   title = {FedPLN: Federated Learning With Prototype Learning Networks on Non-IID Data},
   author = {Haifeng Dai and Guanghui Wen and Jiaqi Chang and C. L. Philip Chen},
@@ -890,12 +1342,37 @@
   abstract = {The inherent data heterogeneity across Internet of Things devices poses substantial challenges to the performance of federated learning. A common idea is exchanging additional statistics, such as prototypes, to mitigate the client-drift problem. Unfortunately, existing prototype-based methods primarily emphasize improving separability of prototypes, which is achieved indirectly by enhancing separability of features. And the representativeness of prototypes, i.e., how well prototypes approximate the features with the corresponding classes, is often overlooked. To learn more effective prototypes that exhibit both separability and representativeness remains an unresolved challenge, and thus a novel framework called the Federated Prototype Learning Network (FedPLN) is proposed which learns global prototypes end-to-end. Specifically, a Prototype Learning Network (PLN) is designed to learn all prototypes holistically independent of model training, and is trained in a federated manner which avoids the explicit leakage of class distributions of clients. Additionally, a PLN contrastive objective is introduced which performs as a regularizer in model training to calibrate client objective and as the main objective in PLN learning to enhance the effectiveness of learned prototypes. Based on an analysis of the training and communication pipeline, we develop a wait-free variant, FedPLN-WF, allowing for parallel training and transmission that reduce overall training time without sacrificin},
 }
 
+@misc{junlong_chen_7ff6334b9a1f729b,
+  title = {FMHC-Net: Frequency Fusion Multiscale Hybrid WaveMamba Network for Remote Sensing Change Detection},
+  author = {Yikui Zhai and Yang Zhang and Yijun Zhou and Chaoyun Mai and Hao Xie and Xiaolin Tian and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.1109/jstars.2026.3704644},
+  url = {https://doi.org/10.1109/jstars.2026.3704644},
+  howpublished = {IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing},
+  annotation = {中文辅助译名：FMHC-Net：用于遥感变化检测的频率融合多尺度混合WaveMamba网络},
+  abstract = {Remote sensing change detection (RSCD) is a pivotal task in Earth observation, which is essential for monitoring surface alterations. However, existing approaches face great challenges in simultaneously maintaining high computational efficiency and strong global contextual modeling capabilities, and fail to fully exploit the potential of frequency-domain data for change detection. To address these issues, this article proposes a frequency fusion multiscale hybrid WaveMamba Network (FMHC-Net) for remote sensing change detection. First, wavelet-guided Mamba (WaveMamba) backbone is designed, which integrates multiscale frequency decomposition with the state space model (SSM) via a dual-path frequency-spatial joint modeling mechanism, achieving linear computational complexity while preserving robust global modeling capabilities. Then, a heterogeneous dual-backbone architecture is constructed by combining MobileNetV2 and WaveMamba, which enables parallel feature extraction of local details and global context, and realizes deep frequency domain interaction between heterogeneous features. Finally, a dedicated frequency fusion module is developed, which performs differentiated processing strategies for features from CNN and Mamba architectures: high-frequency components are enhanced via edge enhancement to highlight fine-grained change details, while low-frequency components are processed through global context modeling to capture large-scale structural changes, followed by learnable},
+}
+
+@misc{junlong_chen_3d0e2beb6d6289f7,
+  title = {G1Stack: A Learning-Assisted Scheduler Framework for Interactive and Batch Workload Co-Location With High Resource Efficiency},
+  author = {Dishi Xu and Fagui Liu and Bo Wang and Xuhao Tang and Qingbo Wu and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.1109/tc.2026.3715803},
+  url = {https://doi.org/10.1109/tc.2026.3715803},
+  howpublished = {IEEE Transactions on Computers},
+  annotation = {中文辅助译名：G1Stack：一个用于交互式和批量工作负载高资源效率共置的学习辅助调度框架},
+  abstract = {Interactive services typically over-provision CPU resources to meet Service Level Objectives (SLOs) for tail latency amidst workload fluctuations. This inefficiency motivates emerging research into workload co-location, where batch jobs are hosted alongside interactive services to harvest underutilized resources. However, the Linux Completely Fair Scheduler (CFS) limits potential resource efficiency gains. CFS’s fairness-oriented design lacks support for workload-specific scheduling policies and is unable to simultaneously enforce performance isolation while facilitating fine-grained resource sharing across co-located workloads. Therefore, we present G1Stack, a scheduler framework designed for workload co-location. Specifically, G1Stack incorporates: (1) A parallel dual-policy architecture that schedules latency-critical (LC) tasks from interactive services and best-effort (BE) tasks from batch jobs separately, guaranteeing responsiveness for the former while enhancing computational throughput for the latter; (2) A learning-assisted load-balancing approach that dynamically interleaves LC and BE tasks across cores with fine-grained temporal and spatial distribution to optimize resource efficiency; (3) Integrated workload-aware auto-scaling and load-shedding mechanisms to minimize latency during up-scaling under load spikes, ensuring system responsiveness under dynamic workloads. Stress-testing results demonstrate that G1Stack reduces the non-productive resource ratio to at mos},
+}
+
 @misc{junlong_chen_fe2e5674c0f5,
   title = {HiER-BLS: A Hierarchy-Guided and Error-Correcting Robust Incremental Broad Learning System},
   author = {C. L. Philip Chen},
   year = {2026},
+  doi = {10.48550/arxiv.2610.05834},
+  url = {https://arxiv.org/abs/2610.05834},
   howpublished = {arXiv preprint},
   annotation = {中文辅助译名：HiER-BLS：层次结构引导和纠错的鲁棒增量广泛学习系统},
+  abstract = {Broad Learning System (BLS) supports analytical training and incremental expansion, but its growth needs guidance on which inputs new blocks should learn from. Weight errors pose a further challenge by displacing learned outputs across class boundaries. We propose HiER-BLS to couple hierarchy-guided representation growth with error-correcting learning. Successive blocks focus on inputs selected by feature importance and correlation while preserving earlier representations. The evolving branch guides encoded learners through subspace size and sample confidence, so its learning experience informs both their feature views and supervision. For finite broad readouts, we show how codeword correlations transform fitted class scores. Prediction preservation depends on the distance from the actual output to the nearest decoding boundary relative to the model's sensitivity to weight errors. Experiments on five image and five tabular datasets demonstrate improved classification performance over representative BLS variants. Component studies show that hierarchy guidance benefits the encoded branch even when the guiding branch has lower standalone accuracy, with further gains from combining their scores. Longer codes continue to improve accuracy under stronger Gaussian weight errors after clean accuracy has largely saturated.},
 }
 
 @misc{tong_zhang_b256f3ae4762,
@@ -906,6 +1383,17 @@
   url = {https://www2.scut.edu.cn/cs_en/2026/0324/c45160a621206/page.htm},
   howpublished = {Knowl. Based Syst.},
   annotation = {中文辅助译名：IDFG：用于脑电图情感识别的信息正则化多样性保真度图},
+}
+
+@misc{junlong_chen_542ad36f28724c7d,
+  title = {M 3 Net: Meta-Reinforcement Learning-Based Open-Set Domain Generalization of Hyperspectral Image Classification Model},
+  author = {Yuhu Cheng and Wei Zhang and C. L. Philip Chen and Xuesong Wang},
+  year = {2026},
+  doi = {10.1109/jas.2025.125981},
+  url = {https://doi.org/10.1109/jas.2025.125981},
+  howpublished = {IEEE/CAA Journal of Automatica Sinica},
+  annotation = {中文辅助译名：M3 Net：基于元强化学习的高光谱图像分类模型开放集域泛化},
+  abstract = {Hyperspectral image (HSI) classification models face dual challenges in open-set domain generalization: limited generalization ability due to unseen-domain shifts, and the need for unknown class recognition that breaks the closed-set assumption of traditional models. To address these challenges, we propose the Markov meta-Mamba network (M3Net), which provides a meta-reinforcement learning-based solution for open-set domain generalization of HSI classification model. Specifically, a meta-task construction mechanism is proposed, treating source-domain background pixels as virtual unknown classes to simulate open-set HSI classification tasks during training, thereby providing task support for meta-reinforcement learning. Then, the open-set HSI classification task is reconstructed as a Markov decision process. By leveraging reinforcement learning's multi-step temporal credit assignment, non-causal factor sensitivity is suppressed, improving the model's cross-domain generalization performance. Finally, the theoretical linkage between Mamba and meta-learning is established, demonstrating that Mamba inherently operates as a meta-learner when processing task sequences. Building on this, a Mamba-based meta-task embedding framework is designed, where shared meta-parameters and task-specific parameters are jointly optimized to achieve cross-task knowledge induction across open-set HSI classification tasks, thereby enhancing the model's generalization capability for unseen open-set tasks},
 }
 
 @misc{junlong_chen_d5e559fb20bc24b4,
@@ -939,6 +1427,28 @@
   howpublished = {IEEE Transactions on Affective Computing},
   annotation = {中文辅助译名：Memo2496：用于音乐情感识别的专家注释数据集和双视图自适应框架},
   abstract = {Music Emotion Recognition (MER) is constrained by limited expert annotations and the need to establish robustness across heterogeneous corpora. Memo2496 supplies a reproducible dataset of 2,496 instrumental tracks with continuous valence-arousal labels from 30 certified music specialists, supported by interface familiarisation and duplicate-track intra-annotator calibration in a normalised circular domain. We also introduce the Dual-view Adaptive Music Emotion Recogniser (DAMER), a general framework evaluated on Memo2496 and two external datasets. DAMER integrates Dual-Stream Attention Fusion (DSAF) for token-level bidirectional interaction between Mel spectrograms and cochleagrams, Progressive Confidence Labelling (PCL) for curriculum-based pseudo-labels using temperature scheduling and Jensen-Shannon divergence, and Style-Anchored Memory Learning (SAML), whose labelled contrastive queue regularises same-emotion embeddings across acoustically varied samples. The primary evaluation follows the binary MER protocol used on PMEmo and 1000songs, while a supplementary continuous regression study demonstrates direct use of Memo2496 segment-level valence and arousal scores. Experiments on Memo2496, 1000songs, and PMEmo show that DAMER achieves the highest arousal accuracy among compared methods on Memo2496 and 1000songs and the highest valence accuracy on PMEmo, while remaining competitive for PMEmo arousal. Ablations and diagnostics validate each module. The dataset and source code},
+}
+
+@misc{junlong_chen_3e2c78617b52fde9,
+  title = {MGCR-Net: Multimodal Graph-Conditioned Vision-Language Reconstruction Network for Remote Sensing Change Detection},
+  author = {Chengming Wang and Guodong Fan and Jinjiang Li and Min Gan and C. L. Philip Chen},
+  year = {2026},
+  doi = {10.1109/tgrs.2026.3654629},
+  url = {https://doi.org/10.1109/tgrs.2026.3654629},
+  howpublished = {IEEE Transactions on Geoscience and Remote Sensing},
+  annotation = {中文辅助译名：MGCR-Net：用于遥感变化检测的多模态图条件视觉-语言重建网络},
+  abstract = {With the advancement of remote sensing satellite technology and the rapid progress of deep learning, remote sensing change detection (RSCD) has become a key technique for regional monitoring. Traditional change detection (CD) methods and deep learning-based approaches have made significant contributions to change analysis and detection, however, many outstanding methods still face limitations in the exploration and application of multimodal data. To address this, we propose the multimodal graph-conditioned vision-language reconstruction network (MGCR-Net) to further explore the semantic interaction capabilities of multimodal data. Multimodal large language models (MLLM) have attracted widespread attention for their outstanding performance in computer vision, particularly due to their powerful visual-language understanding and dialogic interaction capabilities. Specifically, we design a MLLM-based optimization strategy to generate multimodal textual data from the original CD images, which serve as textual input to MGCR. Visual and textual features are extracted through a dual encoder framework. For the first time in the RSCD task, we introduce a multimodal graph-conditioned vision-language reconstruction mechanism, which is integrated with graph attention to construct a semantic graph-conditioned reconstruction module (SGCM), this module generates vision-language (VL) Tokens through graph-based conditions and enables cross-dimensional interaction between visual and textual fea},
+}
+
+@misc{tong_zhang_5ef1d6c5b3ee,
+  title = {Multi-QuAD: Multi-Level Quality-Adaptive Dynamic Network for Reliable Multimodal Classification},
+  author = {Shu Shen and C. L. Philip Chen and Tong Zhang},
+  year = {2026},
+  doi = {10.1109/tmm.2026.3701530},
+  url = {https://doi.org/10.1109/tmm.2026.3701530},
+  howpublished = {IEEE Transactions on Multimedia},
+  annotation = {中文辅助译名：Multi-QuAD：多级用于可靠多模态分类的质量自适应动态网络},
+  abstract = {Multimodal machine learning has achieved remarkable progress in many scenarios, but its reliability is undermined by varying sample quality. This paper finds that existing reliable multimodal classification methods not only fail to provide robust estimation of data quality, but also lack dynamic networks for sample-specific depth and parameters to achieve reliable inference. To this end, a novel framework for multimodal reliable classification termedmulti-level QUality-Adaptive Dynamic multimodal network(QUAD) is proposed. QUAD first adopts a novel approach based on noise-free prototypes and a classifier-free design to reliably estimate the quality of each sample at both modality and feature levels. It then achieves sample-specific network depth via theGlobal Confidence Normalized Depth (GCND)mechanism. By normalizing depth across modalities and samples,GCNDeffectively mitigates the impact of challenging modality inputs on dynamic depth reliability. Furthermore, QUAD provides sample-adaptive network parameters via theLayer-wise Greedy Parameter (LGP)mechanism driven by feature-level quality. The cross-modality layer-wise greedy strategy inLGPdesigns a reliable parameter prediction paradigm for multimodal networks with variable architecture for the first time. Experiments conducted on four datasets demonstrate that QUAD significantly outperforms state-of-the-art methods in classification performance and reliability, exhibiting strong adaptability to data with diverse quality.},
 }
 
 @misc{tong_zhang_4d9e9ce188e1,
@@ -1144,6 +1654,7 @@
   url = {https://doi.org/10.1007/s11431-023-2684-6},
   howpublished = {Science China Technological Sciences},
   annotation = {中文辅助译名：多事件触发自适应模糊输出反馈控制用于MIMO不确定非线性系统},
+  abstract = {The article addresses the output-feedback control issue for a class of multi-input multi-output (MIMO) uncertain nonlinear systems with multiple event-triggered mechanisms (ETM). Compared to previous event-triggering studies, this paper aims to trigger both the output and filtered signals. Unknown nonlinear dynamics are approximated using fuzzy logic systems (FLSs). Then, a novel kind of state observer has been designed to deal with unmeasurable state problems using the triggered output signal. The sampled estimated state, the triggered output signal, and the filtered signal are utilized to propose an event-triggering mechanism that consists of sensor-to-observer (SO) and observer-to-controller (OC). An event-triggered output feedback control approach is given inside backstepping control, whereby the filter may be employed to circumvent the issue of the virtual control function not being differentiable at the trigger time. It is testified that, according to the Lyapunov stability analysis scheme, all closed-loop signals and the system output are ultimately uniformly constrained by our control method. Finally, the simulation examples are performed to confirm the theoretical findings.},
 }
 
 @misc{junlong_chen_16f86ae5c8a000d8,
@@ -1451,6 +1962,17 @@
   annotation = {中文辅助译名：基于观测器的分布式自适应神经网络对不确定非线性多智能体系统在DoS攻击下的约束控制},
 }
 
+@misc{junlong_chen_0eb0faaa1e2f93ad,
+  title = {Observer-Based Practical Prescribed-Time Consensus Tracking Control for Multiagent Systems with Unknown Virtual Control Coefficients},
+  author = {Jianhui Wang and Jiarui Liu and C. L. Philip Chen and Zhi Liu and Kairui Chen},
+  year = {2025},
+  doi = {10.1109/jas.2025.125480},
+  url = {https://doi.org/10.1109/jas.2025.125480},
+  howpublished = {IEEE/CAA Journal of Automatica Sinica},
+  annotation = {中文辅助译名：基于观察者的实用规定时间一致性跟踪控制用于具有未知虚拟控制系数的多智能体系统},
+  abstract = {This paper proposes an observer-based prescribed-time consensus tracking control method for nonlinear multiagent systems with unknown virtual control coefficients. Existing prescribed-time distributed observers require information about leader input dynamics, which is unavailable in many practical applications. To address the above issue, this paper proposes an improved prescribed-time strategy as a foundation. Then, an auxiliary system is constructed, which removes restrictions on leader input information. With the assistance of such a system, a distributed observer is synthesized, which enables a prescribed-time observation of leader state signals. Meanwhile, by decomposing the virtual control coefficient, a prescribed-time compensation law is investigated to handle nonlinear dynamics and unknown virtual control coefficients. In addition, a prescribed-time control protocol is formulated, which drives the stabilization of the multi-agent systems and the boundedness of all signals for any initial condition. Finally, the efficacy of the proposed control method is evaluated through simulation under three distinct conditions.},
+}
+
 @misc{junlong_chen_34ea1d231a71e6eb,
   title = {Ensemble Denoising Autoencoders Based on Broad Learning System for Time-Series Anomaly Detection},
   author = {Yuanxin Lin and Zhiwen Yu and Kaixiang Yang and C. L. Philip Chen},
@@ -1687,6 +2209,17 @@
   howpublished = {International Workshop on Signal Design and its Applications in Communications},
   annotation = {中文辅助译名：基于稀疏零相关区阵列的广义空间调制系统训练设计},
   abstract = {The generalized spatial modulation (GSM) offers a flexible trade-off between spectral efficiency and hardware complexity by encoding additional information in the indices of active transmit antennas, without increasing the number of required radio frequency (RF) chains. This paper proposes a novel construction of two-dimensional (2-D) sparse zero-correlation zone (SZCZ) arrays for efficient training matrix design in GSM systems. An SZCZ array is specifically characterized by a high degree of sparsity and exhibits zero periodic auto-and cross- correlation zone properties between any two row sequences. In contrast to existing kernel-based training schemes, the proposed SZCZ arrays are constructed using 2-D restricted generalized Boolean functions (RGBFs) and hence can be readily applied as training matrices in GSM systems. Numerical results validate that the presented SZCZ-based training design provides robust channel estimation performance over frequency-selective fading channels.},
+}
+
+@misc{junlong_chen_b1e8b3f782cc7b4d,
+  title = {Dynamic Chunk-Based Active Learning Based on Enhanced Broad Learning System for Imbalanced Drifting Data Streams},
+  author = {Mianfen Lin and Zhiwen Yu and Kaixiang Yang and C. L. Philip Chen},
+  year = {2025},
+  doi = {10.1109/tkde.2025.3631126},
+  url = {https://doi.org/10.1109/tkde.2025.3631126},
+  howpublished = {IEEE Transactions on Knowledge and Data Engineering},
+  annotation = {中文辅助译名：基于增强型宽学习系统的动态块式主动学习用于不平衡漂移数据流},
+  abstract = {The processing of continuous data streams in non-stationary environments has gained increasing attention. However, supervised online learning is often limited by label availability. Furthermore, it is crucial to develop a stable and high-performance online method in non-stationary environments. To tackle these issues, we propose a dynamic chunk-based active learning framework (DCAL). This framework includes a dynamic dual-stage query strategy and an enhanced active learning model. Specifically, the proposed query strategy, referred to as DyDQS, evaluates sample value comprehensively by considering local density, uncertainty, and dynamic imbalance ratio. This approach selects samples that are both representative and uncertain, while also enhancing the likelihood of selecting minority class samples. Additionally, we introduce an enhanced active learning model, named eBLS-W, which is based on the broad learning system (BLS). We redesign the update rule of BLS and equip it with a kernel mapping to improve its robustness and performance, enabling it to better handle non-stationary environments. The effectiveness of the DyDQS, eBLS-W, and DCAL was validated through experiments on synthetic datasets with drift and real-world datasets. The results demonstrate that our approach outperforms other advanced methods in terms of robustness and accuracy.},
 }
 
 @misc{junlong_chen_6113340e466af1f1,
@@ -2139,6 +2672,17 @@
   annotation = {中文辅助译名：通过最大化脑电图情绪识别的互信息来提高可解释性},
 }
 
+@misc{junlong_chen_12e07f0cf36c4988,
+  title = {A Cosine Network for Image Super-Resolution},
+  author = {Chunwei Tian and Chengyuan Zhang and B. K. Zhang and Zhiwu Li and C. L. Philip Chen and David D. Zhang},
+  year = {2025},
+  doi = {10.1109/tip.2025.3645630},
+  url = {https://doi.org/10.1109/tip.2025.3645630},
+  howpublished = {IEEE Transactions on Image Processing},
+  annotation = {中文辅助译名：图像超分辨率的余弦网络},
+  abstract = {Deep convolutional neural networks can use hierarchical information to progressively extract structural information to recover high-quality images. However, preserving the effectiveness of the obtained structural information is important in image super-resolution. In this paper, we propose a cosine network for image super-resolution (CSRNet) by improving a network architecture and optimizing the training strategy. To extract complementary homologous structural information, odd and even heterogeneous blocks are designed to enlarge the architectural differences and improve the performance of image super-resolution. Combining linear and non-linear structural information can overcome the drawback of homologous information and enhance the robustness of the obtained structural information in image super-resolution. Taking into account the local minimum of gradient descent, a cosine annealing mechanism is used to optimize the training procedure by performing warm restarts and adjusting the learning rate. Experimental results illustrate that the proposed CSRNet is competitive with state-of-the-art methods in image super-resolution.},
+}
+
 @misc{junlong_chen_d41b74c2980ed12f,
   title = {Retargeted broad learning systems for image classification},
   author = {Junwei Jin and Xianzheng Zhu and Yun Geng and Jiahang Liu and Yanting Li and Jing Liang and C. L. Philip Chen and Peng Li},
@@ -2202,6 +2746,17 @@
   annotation = {中文辅助译名：用于不确定控制增益的非线性多智能体系统的自触发模糊容错自适应约束控制},
 }
 
+@misc{junlong_chen_0c8222166598e801,
+  title = {Bidirectional Interactive Multi-Scale Aggregation Network for Vehicle Detection in Urban Traffic},
+  author = {Chaojun Dong and Wenkang Qiu and Ye Li and Yikui Zhai and Xiankun Liu and Chaoyun Mai and Hufei Zhu and Jianhong Zhou and Pasquale Coscia and Angelo Genovese and C. L. Philip Chen},
+  year = {2025},
+  doi = {10.1109/tits.2025.3639483},
+  url = {https://doi.org/10.1109/tits.2025.3639483},
+  howpublished = {IEEE Transactions on Intelligent Transportation Systems},
+  annotation = {中文辅助译名：用于城市交通车辆检测的双向交互多尺度聚合网络},
+  abstract = {Existing UAV vehicle-detection datasets, typically captured under static and uniform illumination, fail to adequately represent the variable lighting conditions, dense traffic, and frequent occlusions observed in real-world transportation hubs. To bridge this gap, a new dataset, UAV-HubSurveillance, is introduced to capture complex vehicle interactions across urban transportation nodes under diverse environmental scenarios. Although UAV-HubSurveillance provides rich and multidimensional interaction data, it still suffers from severe occlusions and adverse weather conditions that hinder detection and identification accuracy. To address these limitations, a novel vehicle detection framework, termed bidirectional interactive multi-scale aggregation-yolo (BIMSA-YOLO), is proposed, which integrates bidirectional feature interaction with adaptive multi-scale aggregation to enhance detection robustness. First, the bidirectional shallow fusion module (BSFM) facilitates cross-resolution information exchange through a lightweight gating strategy, preserving fine-grained details of small objects. Second, the interactive deep fusion module (IDFM) reinforces contextual coherence via attention-guided cross-level semantic fusion. Third, the multi-scale adaptive aggregation module (MSAAM) dynamically aligns and integrates multi-scale features to improve robustness against scale variation. Extensive experiments conducted on the UAV-HubSurveillance dataset demonstrate that BIMSA-YOLO significa},
+}
+
 @misc{junlong_chen_1c47ae18da7ece97,
   title = {Hybrid Force-Position Control of 3-SPR Parallel Mechanism for Ship Motion Compensation},
   author = {Yuanxiang Huang and C. L. Philip Chen and Han Sun and L Zhang and Yanbiao Li},
@@ -2257,6 +2812,17 @@
   abstract = {In the field of online learning, handling imbalanced data streams with concept drift has become a substantial challenge. Research interest in the combined challenges of concept drift and class imbalance is steadily growing. When dealing with concept drift, existing methods usually adopt active detection or passive adaptation to deal with concept drift. However, a single adaptation method is relatively limited in dealing with joint concept drift. This paper introduces a novel hybrid ensemble framework (HEF-IDS) specifically designed to tackle drifting data streams while effectively accommodating class imbalance. The framework integrates an active detection module and a passive adaptation module. In the passive adaptation module, we use a hybrid sampling strategy to balance data chunks, construct a sub-ensemble classifier for each balanced chunk, and combine it with a weighted voting scheme to deal with the class imbalance and adapt to the latest concept. In the process of active detection, we design a new sample selection mechanism that stores the most informative samples in the buffer, and uses these samples for training when drift is detected to prevent catastrophic forgetting. Comparative results on artificial and real-world datasets show that the proposed HEF-IDS is superior to other advanced online classification methods.},
 }
 
+@misc{junlong_chen_d10eb731b139c601,
+  title = {Small-Gain Approach for Adaptive Optimal Control of Switched Nonlinear Systems With Unstable Dynamics},
+  author = {Licheng Zheng and Zhi Liu and C. L. Philip Chen and Yun Zhang and Zongze Wu},
+  year = {2025},
+  doi = {10.1109/tsmc.2025.3628400},
+  url = {https://doi.org/10.1109/tsmc.2025.3628400},
+  howpublished = {IEEE Transactions on Systems, Man, and Cybernetics: Systems},
+  annotation = {中文辅助译名：用于具有不稳定动态的切换非线性系统的自适应最优控制的小增益方法},
+  abstract = {This article addresses the adaptive optimal tracking control problem of nonlinear switched systems with unstable unmodeled dynamics. One challenge is how to find the optimal control strategy for a modeled x-dynamic system containing the unmodeled dynamics. Another challenge is how to achieve both optimality and stability of the closed-loop system with unstable dynamics. To this end, a novel solution combines adaptive dynamic programming and the small-gain approach, integrating integral penalties on control, states, and unstable dynamics via actor–critic learning and nonzero game mechanisms. The small-gain approach links closed-loop optimality and stability. For unstable dynamics, stability analysis employs a combined fast-slow switching strategy with gain allocation satisfying the small-gain theorem conditions; optimality analysis compensates unstable dynamics via adaptive parameter estimation and derives the optimal controller via a two-player game. Under small-gain conditions, the designed optimal controller ensures closed-loop output tracks reference signals with ultimately bounded errors. Finally, simulation results validate the proposed approach.},
+}
+
 @misc{junlong_chen_48113b589285f278,
   title = {Deep Reinforcement Learning for Traveling Purchaser Problems},
   author = {Haofeng Yuan and Rongping Zhu and Wanlu Yang and Shiji Song and Keyou You and Wei Fan and C. L. Philip Chen},
@@ -2310,6 +2876,17 @@
   annotation = {中文辅助译名：用于无监督域自适应的可迁移且判别力强的广义网络},
 }
 
+@misc{junlong_chen_51e5ccd7b1aa2b5a,
+  title = {Multimodal Feature Fusion Network With Text Difference Enhancement for Remote Sensing Change Detection},
+  author = {Yijun Zhou and Yikui Zhai and Zilu Ying and Tingfeng Xian and Wenlve Zhou and Zhiheng Zhou and Xiaolin Tian and Xudong Jia and Hongsheng Zhang and C. L. Philip Chen},
+  year = {2025},
+  doi = {10.1109/tgrs.2025.3631882},
+  url = {https://doi.org/10.1109/tgrs.2025.3631882},
+  howpublished = {IEEE Transactions on Geoscience and Remote Sensing},
+  annotation = {中文辅助译名：用于遥感变化检测的文本差异增强多模态特征融合网络},
+  abstract = {Although deep learning has advanced remote sensing change detection (RSCD), most methods rely solely on image modality, limiting feature representation, change pattern modeling, and generalization—especially under illumination and noise disturbances. To address this, we propose MMChange, a multimodal RSCD method that combines image and text modalities to enhance accuracy and robustness. An Image Feature Refinement (IFR) module is introduced to highlight key regions and suppress environmental noise. To overcome the semantic limitations of image features, we employ a vision-language model (VLM) to generate semantic descriptions of bi-temporal images. A Textual Difference Enhancement (TDE) module then captures fine-grained semantic shifts, guiding the model toward meaningful changes. To bridge the heterogeneity between modalities, we design an Image-Text Feature Fusion (ITFF) module that enables deep cross-modal integration. Extensive experiments on LEVIR-CD, WHU-CD, and SYSU-CD demonstrate that MMChange consistently surpasses state-of-the-art methods across multiple metrics, validating its effectiveness for multimodal RSCD. Code is available at: https://github.com/yikuizhai/MMChange.},
+}
+
 @misc{tong_zhang_c99688ee1fe40dfe,
   title = {Multi-agent reinforcement learning for vibration control of regenerative active suspension},
   author = {Xiaotian Gao and Yu Du and Shiyuan Han and Wenxiu Zhao and Jin Zhou and Tong Zhang and C. L. Philip Chen},
@@ -2351,6 +2928,17 @@
   howpublished = {IEEE Transactions on Cybernetics},
   annotation = {中文辅助译名：针对带开关型安全估计器的NMASs的抗攻击安全模糊自适应控制},
   abstract = {This article introduces a study on the secure control of nonlinear multiagent systems (NMASs) that are vulnerable to denial-of-service (DoS) attacks, with the added complexity that system states are not directly observable. To tackle the inherent nonlinear dynamics, a fuzzy logic systems (FLSs) framework is employed as a modeling tool. Faced with the obstacle of inaccessible system states and outputs during DoS attacks, this article introduces a switching-type secure estimator. This advanced estimator is designed to accurately reconstruct the system state from sporadic output data, ensuring continuous monitoring despite interruptions. By seamlessly integrating the switching-type secure estimator with the average dwell time (ADT) method and leveraging Lyapunov stability theory, the authors have developed an output-feedback secure control strategy. This strategy not only maintains system stability but also guarantees the convergence of consensus tracking errors, even in the presence of unknown states and ongoing DoS attacks. Finally, in order to prove the effectiveness of the consensus security controller, the practicability and reliability of the proposed control scheme are verified by simulation experiments.},
+}
+
+@misc{junlong_chen_2c1420c301e2a153,
+  title = {Adaptive Weighted Double Uncertainty Incrementally Active Learning for Multi-Class Imbalanced Data},
+  author = {Wuxing Chen and Zhiwen Yu and Kaixiang Yang and Ziwei Fan and C. L. Philip Chen},
+  year = {2025},
+  doi = {10.1109/tkde.2025.3631144},
+  url = {https://doi.org/10.1109/tkde.2025.3631144},
+  howpublished = {IEEE Transactions on Knowledge and Data Engineering},
+  annotation = {中文辅助译名：针对多类不平衡数据的自适应加权双不确定性增量主动学习},
+  abstract = {Active learning can effectively reduce the cost of labeling while enhancing model classification performance. However, prior studies have indicated that imbalanced class distributions adversely impact active learning, leading to diminished model effectiveness. Existing approaches to unbalanced active learning often neglect the multi-class imbalance problem and suffer from low performance and high time consumption. To address these issues, this paper introduces a hybrid active learning with online weighted broad learning system (HAL-OWBLS). Its main advantages include: (1) We optimize the initial labeled instance selection through an approximate query strategy to avoid the cold-start problem and introduce a sample selection strategy based on double uncertainty to enhance the rationality of active learning iterations. (2) A weighted broad learning system (WBLS) is chosen as the classifier, and an improved weighting strategy is adopted for multi-class imbalanced data. (3) We theoretically derive an efficient online updating model for WBLS, which reduces the time cost of active learning iterations by using only newly labeled samples for fast updating. The proposed HAL-OWBLS algorithm has better performance and robustness compared with existing related algorithms on various multi-class imbalanced data sets.},
 }
 
 @misc{junlong_chen_d512dfdef26a6889,
@@ -2448,6 +3036,17 @@
   howpublished = {IEEE Transactions on Circuits and Systems for Video Technology},
   annotation = {中文辅助译名：ASCFormer：一种用于3D物体检测的自适应结构感知级联变换器},
   abstract = {3D object detection has achieved significant progress in outdoor LiDAR point clouds, however, the inherent irregularity and varying sparsity distribution of point occupancy present a key challenge. Existing transformer-based 3D detectors often treat all tokens within the attention window as equally important, regardless of varying sparsity, which not only fails to address the disparities between the varying beam densities but also results in increased memory and computational costs. In this work, we propose an adaptive structure-aware cascaded transformer (ASCFormer) that dynamically captures density-insensitive multiscale structure features to model long-range dependencies via cascaded learning. Our ASCFormer detector includes an adaptive structure-aware token learning module that embeds voxel-level foreground probability and grid-level local density into the grid tokens to enhance structural perception capability. Moreover, we integrate these factors to compute significance scores, which are then utilized in inverse transform sampling to select a subset of multiscale tokens with varying receptive field sizes. To improve the training convergence of the window-based transformer in 3D voxel space, we employ cascaded learning via cross-stage attention to enhance the feature representation capability and refine the localization precision of 3D bounding boxes. This design of structure-aware reweighting effectively enhances the cascade paradigm, making to more adaptable to the var},
+}
+
+@misc{junlong_chen_aaca99e1fad363d5,
+  title = {BpBLS: A Knowledge-Embedded Bi-Incremental Broad Learning System for Wearable Cuffless Blood Pressure Estimation},
+  author = {Zixuan Huang and Zeng-Ding Liu and Ye Li and C. L. Philip Chen and Hailiang Wang and Fen Miao},
+  year = {2025},
+  doi = {10.1109/jbhi.2025.3640660},
+  url = {https://doi.org/10.1109/jbhi.2025.3640660},
+  howpublished = {IEEE Journal of Biomedical and Health Informatics},
+  annotation = {中文辅助译名：BpBLS：一种嵌入知识的双递增宽学习系统用于可穿戴无袖带血压估计},
+  abstract = {Cuffless blood pressure (BP) measurement has gained increasing attention due to the global aging population. Data-driven approaches have shown high accuracy for cuffless BP estimation. However, when deployed on wearable devices, they often suffer from being time-consuming because a complete retraining process is required if the training samples or structure need to be expanded. To address these issues, we propose a Knowledge-embedded Bi-incremental Broad Learning System (BpBLS) for cuffless BP estimation using biosignals collected from wearable devices. With a flat structure, BpBLS can be updated flexibly and quickly without retraining the entire model for incremental biosignals and/or training samples. In BpBLS, a novel Pulse Pressure Regularization (PPR) method is proposed to comprehensively capture the BP knowledge, which is then embedded into the system to enhance its accuracy. Experimental results demonstrate that BpBLS exhibits superior performance in both estimation accuracy and computational efficiency compared to the state-of-the-art approaches. For the CAS-BP dataset, the estimation error is 0.60 $\pm$ 8.44 for systolic BP (SBP) and 0.29 $\pm$ 6.45 for diastolic BP (DBP); while for the Aurora-BP dataset, the estimation error is -0.32 $\pm$ 8.46 mmHg for SBP and 0.05 $\pm$ 6.65 mmHg for DBP. More importantly, the training time for both datasets is less than ten seconds, and the computational efficiency is improved by an order of magnitude compared to traditional mach},
 }
 
 @misc{junlong_chen_b7a6ebe2978fc083,

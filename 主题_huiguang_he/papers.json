@@ -264,7 +264,7 @@
     "abstract_en": "Understanding whether artificial intelligence (AI) systems represent abstract concepts in a human-like manner is pivotal for developing trustworthy AI. While recent work has aligned model representations with human concrete visual object concepts, it remains unclear whether such alignment extends to the subjective and context-dependent domain of emotion. Here, we investigate the emergent affective geometry in large language models (LLMs) and multimodal LLMs (MLLMs) through a large-scale, unsupervised ``machine-behavioral'' paradigm. By deriving 30-dimensional embeddings from over 12 million triplet odd-one-out judgments on 2,180 emotionally evocative videos, we reveal a sophisticated ``hybrid'' geometry. This structure synthesizes categorical clusters with continuous dimensions, showing strong selective correlations with human ratings across 34 emotion categories and 14 affective dimensions, effectively reconciling the long-standing category-versus-dimension debate in affective science. To demonstrate the operational utility of these representations, we introduce a generative editing framework, showing that manipulating specific affective components actively steers generated video content in a predictable, human-interpretable manner. Crucially, at the neural level, the MLLM-derived affective space predicts human fMRI activity in high-level social-emotional regions (e.g., temporoparietal junction) with accuracy matching or exceeding traditional human self-report ratings. These findings demonstrate that MLLMs converge on a biologically plausible, brain-aligned representational scheme for abstract emotion, distinguishing them from models of pure visual perception and establishing a framework for artificial social intelligence.",
     "abstract_zh": "理解人工智能（AI）系统是否以类似人类的方式表示抽象概念，对于开发可信的AI至关重要。虽然最近的研究已经将模型表示与人类具体的视觉对象概念进行了对齐，但尚不清楚这种对齐是否扩展到主观且依赖情境的情感领域。在这里，我们通过一种大规模、无监督的“机器行为”范式，研究大型语言模型（LLMs）和多模态大型语言模型（MLLMs）中出现的情感几何。通过对2180个情感唤起视频上的超过1200万个三元组找出不同项的判断导出30维嵌入，我们揭示了一种精细的“混合”几何结构。这种结构综合了类别型...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 1,
+    "cited_by_count": 2,
     "topics": [
       "脑电基础大模型",
       "情感大模型",
@@ -460,6 +460,79 @@
     "category_id": "eeg_foundation",
     "primary_category": "脑电基础模型与通用解码",
     "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
+  },
+  {
+    "title": "Domain Incremental Learning for EEG Based Multimodal Emotion Recognition",
+    "title_en": "Domain Incremental Learning for EEG Based Multimodal Emotion Recognition",
+    "title_zh": "基于EEG的多模态情感识别的领域增量学习",
+    "year": 2026,
+    "venue": "ICME",
+    "authors": [
+      "Changde Du",
+      "Xuezhu Hong",
+      "Huiguang He",
+      "Jie Peng"
+    ],
+    "doi": "10.1109/ICME66108.2026.11791633",
+    "dblp_key": "conf/icmcs/HongPDH26",
+    "paper_url": "https://doi.org/10.1109/ICME66108.2026.11791633",
+    "pdf_url": "",
+    "source_url": "https://dblp.org/rec/conf/icmcs/HongPDH26",
+    "abstract_en": "Affective Computing leverages physiological signals like EEG and eye-tracking for multimodal emotion recognition, offering advantages such as anti-spoofing and broad applications in human-computer interaction and mental health. However, cross-subject generalization remains a critical challenge, as models suffer from performance degradation on new subjects due to individual variability and catastrophic forgetting—where fine-tuning erases prior knowledge. To address this, we propose a novel continual learning approach based on Domain-Incremental Learning (DIL). Our algorithm integrates dynamic data replay and knowledge distillation to preserve existing subject knowledge while adapting to new data, alongside a multi-prototype contrastive learning framework that enhances representational plasticity and stability. Experiments on SEED-IV and SEED-V datasets, involving sequential subject additions, demonstrate that our method significantly mitigates catastrophic forgetting and outperforms baseline models. These results validate the algorithm’s efficacy in improving cross-subject generalization, highlighting its potential for scalable emotion recognition systems.",
+    "abstract_zh": "情感计算利用EEG和眼动追踪等生理信号进行多模态情绪识别，具有防伪和在人机交互及心理健康中的广泛应用等优势。然而，跨个体泛化仍然是一个关键挑战，由于个体差异和灾难性遗忘——即微调会导致先前知识丢失——模型在新个体上的表现会下降。为解决这一问题，我们提出了一种基于领域增量学习（Domain-Incremental Learning, DIL）的新型连续学习方法。我们的算法结合动态数据重放和知识蒸馏，在适应新数据的同时保留现有个体知识，并采用多原型对比学习…",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "脑电情感识别",
+      "情感理解",
+      "情感智能",
+      "多模态与大语言模型"
+    ],
+    "verification": "DBLP官方SPARQL作者PID核验（84/5905，2026-12-29更新）",
+    "status": "已索引出版/会议记录",
+    "source_kind": "dblp_sparql_verified",
+    "record_id": "huiguang_he_5cf6e892c6dfb4b2",
+    "global_record_id": "5cf6e892c6dfb4b2",
+    "scholar_id": "huiguang_he",
+    "scholar_name": "何晖光",
+    "scholar_ids": [
+      "huiguang_he"
+    ],
+    "scholar_names": [
+      "何晖光"
+    ],
+    "source_record_ids": [
+      "huiguang_he_5cf6e892c6dfb4b2"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [
+      "https://bcmi.sjtu.edu.cn/home/seed/seed-iv.html",
+      "https://bcmi.sjtu.edu.cn/home/seed/seed-v.html"
+    ],
+    "model_urls": [],
+    "scholar_categories": {
+      "huiguang_he": {
+        "category_id": "eeg_foundation",
+        "label": "脑电基础模型与通用解码",
+        "scholar_name": "何晖光",
+        "secondary_tags": [
+          "脑电情感识别",
+          "情感理解",
+          "情感智能",
+          "多模态与大语言模型"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "何晖光：脑电基础模型与通用解码"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_foundation",
+    "primary_category": "脑电基础模型与通用解码"
   },
   {
     "title": "Versatile Framework with Semantic and Structural guidance for Image Reconstruction from Brain Activity",
@@ -789,6 +862,267 @@
     ]
   },
   {
+    "title": "Dual-Evidence Guided Reconstruction for Child-Centric Human Mesh Recovery",
+    "title_en": "Dual-Evidence Guided Reconstruction for Child-Centric Human Mesh Recovery",
+    "title_zh": "面向儿童的人体网格重建的双证据引导方法",
+    "year": 2026,
+    "venue": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+    "authors": [
+      "Xiaotao Wu",
+      "Kaidong Wang",
+      "Han Zhang",
+      "Huiguang He",
+      "Dinggang G. Shen"
+    ],
+    "doi": "10.1109/embc60369.2026.11837079",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1109/embc60369.2026.11837079",
+    "pdf_url": "",
+    "source_url": "https://openalex.org/W7254177802",
+    "abstract_en": "Human Mesh Recovery (HMR) has become a critical task in computer vision. However, existing approaches, primarily developed for adults, struggle when applied to individuals of young age due to fundamental differences in anatomical ratios, distinct pose distributions, and the limited availability of dedicated training data for children. In this work, we present our Dual-Evidence Guided Reconstruction network(DEGRec), a novel approach that tackles these challenges by leveraging a dual-evidence guided deep learning network: mesh-aligned evidence during training captures detailed structural information and keypoint-aligned evidence during inference refines mesh recovery. This strategy ensures the model's generalization, particularly on out-of-distribution data. Furthermore, we enhance the framework's robustness by integrating advanced 3D understanding with the semantic capabilities of large vision models. Comprehensive evaluations on the AGORA benchmark demonstrate our method's superiority over existing solutions, with additional validation through real-world image comparisons confirming its improved accuracy and adaptability in practical applications.",
+    "abstract_zh": "人体网格重建（HMR）已成为计算机视觉中的一个关键任务。然而，现有的方法主要为成人开发，当应用于儿童时，由于解剖比例的根本差异、不同的姿态分布以及儿童专用训练数据的有限性，这些方法表现不佳。在本研究中，我们提出了双证据引导重建网络（DEGRec），这是一种通过利用双证据引导的深度学习网络来应对这些挑战的新方法：训练期间的网格对齐证据捕捉详细的结构信息，推理期间的关键点对齐证据则精细化网格重建。这一策略确保了模型的泛化能力，尤其是在外部数据上的表现...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5100669549，2026-12-29更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "huiguang_he_471e186b30832656",
+    "global_record_id": "471e186b30832656",
+    "scholar_id": "huiguang_he",
+    "scholar_name": "何晖光",
+    "scholar_ids": [
+      "huiguang_he"
+    ],
+    "scholar_names": [
+      "何晖光"
+    ],
+    "source_record_ids": [
+      "huiguang_he_471e186b30832656"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "huiguang_he": {
+        "category_id": "eeg_benchmark",
+        "label": "脑电基准、数据与评测",
+        "scholar_name": "何晖光",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "何晖光：脑电基准、数据与评测"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_benchmark",
+    "primary_category": "脑电基准、数据与评测"
+  },
+  {
+    "title": "Population-specific brain charts reveal differences between Chinese and predominantly white participants from Europe, North America and Oceania",
+    "title_en": "Population-specific brain charts reveal differences between Chinese and predominantly white participants from Europe, North America and Oceania",
+    "title_zh": "面向人群的大脑图表揭示了中国与欧洲、北美及大洋洲白人参与者的差异",
+    "year": 2026,
+    "venue": "Nature Human Behaviour",
+    "authors": [
+      "Lianglong Sun",
+      "Qin Wen",
+      "Xinyuan Liang",
+      "Caihong Wang",
+      "Weiwei Men",
+      "Yunyun Duan",
+      "Xue-Ru Fan",
+      "Qing Cai",
+      "Shijun Qiu",
+      "Meiyun Wang",
+      "Qiyong Gong",
+      "Yanghua Tian",
+      "Peipeng Liang",
+      "Zeyu Liu",
+      "Xiaochu Zhang",
+      "Hongwen Song",
+      "Zhaoxiang Ye",
+      "Peng Zhang",
+      "Qi Dong",
+      "Sha Tao",
+      "Wenzhen Zhu",
+      "Jintao Zhang",
+      "Fang Xie",
+      "Jianfeng Feng",
+      "Jing Zhang",
+      "Chao Liu",
+      "Qiujin Qian",
+      "Bing Zhang",
+      "Ming Meng",
+      "Li Hu",
+      "Jia‐Hong Gao",
+      "Tianzi Jiang",
+      "Xiongzhao Zhu",
+      "Yuhan Zhang",
+      "Liping Liu",
+      "Hanjun Liu",
+      "Weihua Liao",
+      "Dawei Wang",
+      "Huali Wang",
+      "Tengfei Guo",
+      "Zhengjia Dai",
+      "Su Lui",
+      "Kai Xu",
+      "Lingjiang Li",
+      "Peng Xie",
+      "Chunliang Feng",
+      "Guangbin Cui",
+      "Jinsong Wu",
+      "Xuntao Yin",
+      "Guosheng Ding",
+      "Junfang Xian",
+      "Lianping Zhao",
+      "Jie Lu",
+      "Zhifen Liu",
+      "Ying Han",
+      "Zhen Yuan",
+      "Xilin Zhang",
+      "Tianmei Si",
+      "Fuqing Zhou",
+      "Yanchao Bi",
+      "Dan Wu",
+      "Fei Gao",
+      "Fei Wang",
+      "Shaozheng Qin",
+      "Gang Wang",
+      "Feng Chen",
+      "Zhiqiang Zhang",
+      "Jing Sui",
+      "Huafu Chen",
+      "Jinhua Cai",
+      "Shuwei Liu",
+      "Zuojun Geng",
+      "Chen Zhang",
+      "Ning Mao",
+      "Hong Yin",
+      "Bo Liu",
+      "Heng Ma",
+      "Bo Gao",
+      "Yanwei Miao",
+      "Xiangzhen Kong",
+      "Yuan Zhou",
+      "Li Liu",
+      "Jianping Hu",
+      "Liang Wang",
+      "Quan Zhang",
+      "Hua Shu",
+      "Peijun Wang",
+      "Tatia M.C. Lee",
+      "Qingjiu Cao",
+      "Li Yang",
+      "Xi Zhang",
+      "Wenbo Luo",
+      "Meng Liang",
+      "Hongxiang Yao",
+      "Meng Li",
+      "Hao Huang",
+      "Yun Wen Peng",
+      "Zaizhu Han",
+      "Chao Zhou",
+      "Haibo Xu"
+    ],
+    "doi": "10.1038/s41562-026-02581-7",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1038/s41562-026-02581-7",
+    "pdf_url": "https://www.biorxiv.org/content/biorxiv/early/2025/06/18/2025.06.17.659820.full.pdf",
+    "source_url": "https://openalex.org/W4411441804",
+    "abstract_en": "",
+    "abstract_zh": "",
+    "abstract_source": "",
+    "cited_by_count": 13,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5100669549，2026-12-29更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "huiguang_he_4e2e4e9051c83b94",
+    "global_record_id": "4e2e4e9051c83b94",
+    "scholar_id": "huiguang_he",
+    "scholar_name": "何晖光",
+    "scholar_ids": [
+      "huiguang_he",
+      "dezhong_yao",
+      "panorama_zhengjia_dai",
+      "panorama_jiang_qiu",
+      "panorama_xiaochu_zhang"
+    ],
+    "scholar_names": [
+      "何晖光",
+      "尧德中",
+      "代政嘉",
+      "邱江",
+      "张效初"
+    ],
+    "source_record_ids": [
+      "huiguang_he_4e2e4e9051c83b94"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "huiguang_he": {
+        "category_id": "eeg_foundation",
+        "label": "脑电基础模型与通用解码",
+        "scholar_name": "何晖光",
+        "secondary_tags": [],
+        "confidence": "low",
+        "note": ""
+      },
+      "dezhong_yao": {
+        "category_id": "eeg_foundation",
+        "label": "脑电基础模型与通用解码",
+        "scholar_name": "尧德中",
+        "secondary_tags": [],
+        "confidence": "low",
+        "note": ""
+      },
+      "panorama_zhengjia_dai": {
+        "category_id": "eeg_foundation",
+        "label": "脑电基础模型与通用解码",
+        "scholar_name": "代政嘉",
+        "secondary_tags": [],
+        "confidence": "low",
+        "note": ""
+      },
+      "panorama_jiang_qiu": {
+        "category_id": "eeg_foundation",
+        "label": "脑电基础模型与通用解码",
+        "scholar_name": "邱江",
+        "secondary_tags": [],
+        "confidence": "low",
+        "note": ""
+      },
+      "panorama_xiaochu_zhang": {
+        "category_id": "eeg_foundation",
+        "label": "脑电基础模型与通用解码",
+        "scholar_name": "张效初",
+        "secondary_tags": [],
+        "confidence": "low",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "何晖光：脑电基础模型与通用解码",
+      "尧德中：脑电基础模型与通用解码",
+      "代政嘉：脑电基础模型与通用解码",
+      "邱江：脑电基础模型与通用解码",
+      "张效初：脑电基础模型与通用解码"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_foundation",
+    "primary_category": "脑电基础模型与通用解码"
+  },
+  {
     "title": "Dissociated temporal and spatial impairments of microsaccade dynamics in homonymous hemianopia following ischemic stroke",
     "title_en": "Dissociated temporal and spatial impairments of microsaccade dynamics in homonymous hemianopia following ischemic stroke",
     "title_zh": "缺血性中风后同向偏盲的微扫视动态的分离时空损伤",
@@ -1079,6 +1413,72 @@
     "category_id": "eeg_foundation",
     "primary_category": "脑电基础模型与通用解码",
     "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名"
+  },
+  {
+    "title": "Research on a Novel Multi-Class Target Recognition Brain-Computer Interface",
+    "title_en": "Research on a Novel Multi-Class Target Recognition Brain-Computer Interface",
+    "title_zh": "新型多类别目标识别脑-机接口研究",
+    "year": 2026,
+    "venue": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+    "authors": [
+      "Kun Zhao",
+      "Shuang Qiu",
+      "Yanzi Wang",
+      "Xujin Li",
+      "Wei Wei",
+      "Huiguang He"
+    ],
+    "doi": "10.1109/embc60369.2026.11836635",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1109/embc60369.2026.11836635",
+    "pdf_url": "",
+    "source_url": "https://openalex.org/W7254169098",
+    "abstract_en": "Rapid Serial Visual Presentation (RSVP) Brain-Computer Interface (BCI) systems enable high-speed target retrieval, holding significant application value in fields such as national defense and remote sensing. However, existing systems are primarily limited to single-target retrieval, failing to process scenarios involving multiple targets and complex inter-target associations. To address this limitation, this study proposes a multi-class target RSVP paradigm tailored for civil aviation safety, specifically designed to retrieve three distinct categories: Birds, Civil Aircraft, and Mixed targets (containing both, indicating potential bird strike risks). Experiments were conducted to collect EEG data across 12 subjects x 2 sessions. We systematically analyzed the multi-dimensional differences in neural responses elicited by different target types and explored the EEG decoding performance for multi-class targets. This study validates the effectiveness of the proposed multiclass related target paradigm, providing essential data and theoretical support for future research and application.",
+    "abstract_zh": "快速连续视觉呈现（RSVP）脑机接口（BCI）系统能够实现高速目标检索，在国防和遥感等领域具有重要的应用价值。然而，现有系统主要局限于单目标检索，无法处理涉及多目标及复杂目标间关联的场景。为了解决这一限制，本研究提出了一种针对民航安全的多类别目标RSVP范式，专门设计用于检索三类不同目标：鸟类、民用飞机以及混合目标（含有两者，表明潜在鸟击风险）。实验在12名受试者×2个会话中收集了脑电数据。我们系统化地...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "脑机接口与神经解码"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5100669549，2026-12-29更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "huiguang_he_24d87e8e3880db7a",
+    "global_record_id": "24d87e8e3880db7a",
+    "scholar_id": "huiguang_he",
+    "scholar_name": "何晖光",
+    "scholar_ids": [
+      "huiguang_he"
+    ],
+    "scholar_names": [
+      "何晖光"
+    ],
+    "source_record_ids": [
+      "huiguang_he_24d87e8e3880db7a"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "huiguang_he": {
+        "category_id": "eeg_foundation",
+        "label": "脑电基础模型与通用解码",
+        "scholar_name": "何晖光",
+        "secondary_tags": [
+          "脑机接口与神经解码"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "何晖光：脑电基础模型与通用解码"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_foundation",
+    "primary_category": "脑电基础模型与通用解码"
   },
   {
     "title": "Lesion Localization Prior-Driven Few-Shot Learning for Branch Atheromatous Disease Diagnosis",
@@ -2075,6 +2475,76 @@
     "primary_category": "脑电基准、数据与评测"
   },
   {
+    "title": "SemantiCL: Unlocking Semantic Knowledge Transfer for Multimodal Continual Learning",
+    "title_en": "SemantiCL: Unlocking Semantic Knowledge Transfer for Multimodal Continual Learning",
+    "title_zh": "SemantiCL：开启多模态持续学习的语义知识迁移",
+    "year": 2026,
+    "venue": "ICME",
+    "authors": [
+      "Kaijun Zhang",
+      "Changde Du",
+      "Yizhuo Lu",
+      "Huiguang He",
+      "Kunpeng Wang",
+      "Jie Peng"
+    ],
+    "doi": "10.1109/ICME66108.2026.11791523",
+    "dblp_key": "conf/icmcs/PengWDLZH26",
+    "paper_url": "https://doi.org/10.1109/ICME66108.2026.11791523",
+    "pdf_url": "",
+    "source_url": "https://dblp.org/rec/conf/icmcs/PengWDLZH26",
+    "abstract_en": "Multimodal continual learning (MCL) remains challenging because models often forget previous tasks and gradually lose their pretrained zero-shot ability. Existing approaches mainly adjust visual branch and depend on coarse text prompts, which restricts semantic transfer across tasks. We present SemantiCL, a parameter-efficient framework that enhances semantic knowledge transfer in MCL. SemantiCL first leverages large language models (LLMs) to generate fine-grained conceptual descriptions that expand the semantic space of the text encoder. This richer semantic space offers stronger cross-class semantic association, which enhances implicit knowledge transfer. SemantiCL then builds a conceptual prototype memory (CPM) that stores text-aligned concept embeddings for each task. These prototypes help identify semantically relevant tasks and enable more effective adapter routing, which enhances explicit semantic reuse. Extensive experiments on the MTIL benchmark demonstrate that SemantiCL improves knowledge transfer and retention over state-of-the-art methods. The results highlight the value of fine-grained semantic knowledge in multimodal continual learning. Our code is available at https://github.com/danelpeng/SemantiCL.",
+    "abstract_zh": "多模态持续学习（MCL）仍然具有挑战性，因为模型往往会遗忘先前的任务，并逐渐失去其预训练的零样本能力。现有的方法主要调整视觉分支，并依赖粗略的文本提示，这限制了跨任务的语义迁移。我们提出了 SemantiCL，一种参数高效的框架，用于增强 MCL 中的语义知识迁移。SemantiCL 首先利用大型语言模型（LLM）生成细粒度的概念描述，以扩展文本编码器的语义空间。这一更丰富的语义空间提供了更强的跨类别语义关联，从而增强了隐式知识迁移。随后，SemantiCL 构建了一个概念原型记忆（CPM），用于存储与文本对齐的概念原型...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "多模态与大语言模型"
+    ],
+    "verification": "DBLP官方SPARQL作者PID核验（84/5905，2026-12-29更新）",
+    "status": "已索引出版/会议记录",
+    "source_kind": "dblp_sparql_verified",
+    "record_id": "huiguang_he_c39b27d0dce41e8e",
+    "global_record_id": "c39b27d0dce41e8e",
+    "scholar_id": "huiguang_he",
+    "scholar_name": "何晖光",
+    "scholar_ids": [
+      "huiguang_he"
+    ],
+    "scholar_names": [
+      "何晖光"
+    ],
+    "source_record_ids": [
+      "huiguang_he_c39b27d0dce41e8e"
+    ],
+    "resource_ids": [
+      "res_gh_3cece6a61a32"
+    ],
+    "code_urls": [
+      "https://github.com/danelpeng/SemantiCL"
+    ],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "huiguang_he": {
+        "category_id": "eeg_foundation",
+        "label": "脑电基础模型与通用解码",
+        "scholar_name": "何晖光",
+        "secondary_tags": [
+          "多模态与大语言模型"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "何晖光：脑电基础模型与通用解码"
+    ],
+    "resource_status": "已关联公开资源入口",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_foundation",
+    "primary_category": "脑电基础模型与通用解码"
+  },
+  {
     "title": "Brain network dynamics during rumination relate to relapse of depression",
     "title_en": "Brain network dynamics during rumination relate to relapse of depression",
     "title_zh": "沉思期间的大脑网络动态与抑郁症复发有关",
@@ -2880,7 +3350,7 @@
     "openalex_author_id": "https://openalex.org/A5100669549",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 89,
+    "cited_by_count": 95,
     "publication_types": "",
     "candidate_source": true,
     "source_kind": "Crossref ORCID-indexed author record",
@@ -3194,7 +3664,7 @@
     "openalex_author_id": "https://openalex.org/A5100669549",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 8,
+    "cited_by_count": 10,
     "publication_types": "",
     "candidate_source": true,
     "source_kind": "Crossref ORCID-indexed author record",
@@ -4410,7 +4880,7 @@
     "openalex_author_id": "https://openalex.org/A5000766901",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 40,
+    "cited_by_count": 45,
     "publication_types": "",
     "candidate_source": true,
     "source_kind": "Crossref ORCID-indexed author record",
@@ -4880,11 +5350,14 @@
     "paper_url": "https://doi.org/10.1007/s11431-025-3007-6",
     "pdf_url": "",
     "source_url": "https://openalex.org/W4415693258",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
+    "abstract_en": "Recent research shows that standard navigation agents significantly underperform and even fail in the presence of various visual corruptions. Unlike embodied agents, the human brain’s visual system can robustly perceive the environment and extract the necessary information to complete visual tasks. In this paper, we propose a two-phase Brain-Machine integration Navigation method called BraiNav, which incorporates neural representations derived from human brain activity to enhance robustness against visual corruptions. In the first phase, a brain encoder, built upon a recently advanced self-supervised pretrained model, is trained on a large-scale human brain activity dataset and then frozen for downstream visual navigation. In the second phase, neural representations that harbor high-level cognitive information from the human brain are constructed based on the pretrained frozen brain encoder. Additionally, we propose a multimodal fusion method based on cross-attention to obtain more consistent brain-visual joint representations, which are then used to learn the navigation policy. Sufficient experiments demonstrate that the proposed method exhibits higher robustness against various visual corruptions compared to the standard navigation agent and multiple computer vision-enhanced agents. Our study pioneers the incorporation of human brain activity into embodied AI, aiming to catalyze further cross-disciplinary collaboration with computational neuroscience.",
+    "abstract_zh": "最新研究表明，标准导航代理在存在各种视觉损伤的情况下表现显著不佳，甚至会失败。与具身代理不同，人脑的视觉系统能够稳健地感知环境，并提取完成视觉任务所需的信息。在本文中，我们提出了一种两阶段的脑-机整合导航方法，称为BraiNav，该方法结合了源自人脑活动的神经表征，以增强对视觉损伤的鲁棒性。在第一阶段，一个脑编码器基于最新进展的自监督预训练模型构建，在大规模人脑活动数据集上进行训练，然后在下游视觉导航任务中冻结。在第二阶段...",
+    "abstract_source": "openalex_verified",
     "cited_by_count": 0,
-    "topics": [],
+    "topics": [
+      "脑电基础大模型",
+      "多模态与大语言模型"
+    ],
     "verification": "OpenAlex作者实体与机构消歧核验（A5100669549，2026-11-27更新）",
     "status": "已索引出版记录",
     "source_kind": "openalex_verified",
@@ -5094,7 +5567,7 @@
     "openalex_author_id": "https://openalex.org/A5100669549",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 8,
+    "cited_by_count": 9,
     "publication_types": "",
     "candidate_source": true,
     "source_kind": "Crossref ORCID-indexed author record",
@@ -5239,7 +5712,7 @@
     "source_url": "https://openalex.org/W4416248516",
     "openalex_id": "https://openalex.org/W4416248516",
     "openalex_author_id": "https://openalex.org/A5100669549",
-    "cited_by_count": 22,
+    "cited_by_count": 24,
     "abstract_en": "The recent boom of large pre-trained models witnesses remarkable success in developing foundation models (FMs) for time series forecasting. Despite impressive performance across diverse downstream forecasting tasks, existing time series FMs possess massive network architectures and require substantial pre-training on large-scale datasets, which significantly hinders their deployment in resource-constrained environments. In response to this growing tension between versatility and affordability, we propose SEMPO, a novel lightweight foundation model that requires pretraining on relatively small-scale data, yet exhibits strong general time series forecasting. Concretely, SEMPO comprises two key modules: 1) energy-aware SpEctral decomposition module, that substantially improves the utilization of pre-training data by modeling not only the high-energy frequency signals but also the low-energy yet informative frequency signals that are ignored in current methods; and 2) Mixture-of-PrOmpts enabled Transformer, that learns heterogeneous temporal patterns through small dataset-specific prompts and adaptively routes time series tokens to prompt-based experts for parameter-efficient model adaptation across different datasets and domains. Equipped with these modules, SEMPO significantly reduces both pre-training data scale and model size, while achieving strong generalization. Extensive experiments on two large-scale benchmarks covering 16 datasets demonstrate the superior performance of SEMPO in both zero-shot and few-shot forecasting scenarios compared with state-of-the-art methods. Code and data are available at https://github.com/mala-lab/SEMPO.",
     "abstract_zh": "最近大型预训练模型的蓬勃发展见证了开发用于时间序列预测的基础模型（FM）的巨大成功。尽管在不同的下游预测任务中表现出色，但现有的时间序列 FM 拥有庞大的网络架构，并且需要对大规模数据集进行大量的预训练，这极大地阻碍了它们在资源有限的环境中的部署。为了应对多功能性和可承受性之间日益紧张的情况，我们提出了 SEMPO，这是一种新颖的轻量级基础模型，需要对相对小规模的数据进行预训练，但表现出强大的一般时间序列预测能力。具体来说，SEMPO包括两个关键模块：1）能量感知SpEctral分解方法...",
     "abstract_source": "openalex_verified",

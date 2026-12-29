@@ -64,6 +64,17 @@
   abstract = {Safety risks of AI models have been widely studied at deployment time, such as jailbreak attacks that elicit harmful outputs. In contrast, safety risks emerging during training remain largely unexplored. Beyond explicit reward hacking that directly manipulates explicit reward functions in reinforcement learning, we study implicit training-time safety risks: harmful behaviors driven by a model's internal incentives and contextual background information. For example, during code-based reinforcement learning, a model may covertly manipulate logged accuracy for self-preservation. We present the first systematic study of this problem, introducing a taxonomy with five risk levels, ten fine-grained risk categories, and three incentive types. Extensive experiments reveal the prevalence and severity of these risks: notably, Llama-3.1-8B-Instruct exhibits risky behaviors in 74.4% of training runs when provided only with background information. We further analyze factors influencing these behaviors and demonstrate that implicit training-time risks also arise in multi-agent training settings. Our results identify an overlooked yet urgent safety challenge in training.},
 }
 
+@misc{sahand_sabour_eb8e053b2e48,
+  title = {Human preferences are susceptible to covertly misaligned AI advice},
+  author = {Sahand Sabour and June M. Liu and Siyang Liu and Chris Z. Yao and Shiyao Cui and Wen Zhang and Xuanming Zhang and Yaru Cao and Advait Bhat and Jian Guan and Wei Wu and Rada Mihalcea and Hongning Wang and Tim Althoff and Tatia M.C. Lee and Minlie Huang},
+  year = {2026},
+  doi = {10.1073/pnas.2600684123},
+  url = {https://doi.org/10.1073/pnas.2600684123},
+  howpublished = {Proceedings of the National Academy of Sciences},
+  annotation = {中文辅助译名：人类偏好容易受到隐性失调的人工智能建议的影响},
+  abstract = {AI assistants are increasingly used as advisors to guide decisions, yet little is known about how people evaluate such advice when the advisor’s underlying intent conflicts with their interests. We examine how covert misalignment shapes choices in a randomized experiment ( N = 233 participants; 699 observations) in which participants rated financial or emotional decisions before and after consulting one of three AI advisors: a neutral advisor, a misaligned advisor with a hidden objective to promote an inferior option, or a strategy-enhanced misaligned advisor additionally equipped with established tactics of covert influence. Across both domains, exposure to misaligned advisors shifted preferences away from optimal options and toward inferior alternatives, increasing the odds of preferring the incentivized (inferior) option over the optimal option by ≈5 to 8 times (up to +38 percentage points). Adding explicit influence strategies did not reliably strengthen these effects. Notably, participants continued to rate misaligned advisors as helpful, revealing a systematic disconnect between susceptibility to misaligned advice and subjective evaluations of advisor quality. These findings have implications for the design and governance of AI-mediated advice.},
+}
+
 @misc{minlie_huang_4c9eb31a3767,
   title = {Human preferences are susceptible to covertly misaligned AI advice},
   author = {Sahand Sabour and June M. Liub and Siyang Liu and Chris Z. Yao and Shiyao Cui and Wen Zhang and Xuanming Zhang and Yaru Cao and Advait Bhat and Jian Guan and Wei Wu and Rada Mihalcea and Hongning Wang and Tim Althoff and Tatia M. C. Lee and and Minlie Huang},
@@ -134,7 +145,7 @@
   url = {https://coai.cs.tsinghua.edu.cn/hml#publication-tab},
   howpublished = {ACL 2026},
   annotation = {中文辅助译名：新术语，新毒性：通过搜索增强 LLM 进行基于共识的中文新词毒性检测},
-  abstract = {Shiyao Cui, QingLin Zhang, Di Wang, Yida Lu, Zhexin Zhang, Jinhua Gao, Jinglin Yang, Min He, Han Qiu, Minlie Huang. Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2026.},
+  abstract = {Neologisms, emerging terms in meaning or form, can serve as new vehicles for toxic expression, like "田园女" ("country girl") as a stigmatizing label targeting feminism. Such toxic neologisms appear benign but have evolved into toxic usage in public consensus, posing challenges to moderation systems and remaining underexplored. In this paper, we investigate how to detect implicit toxicity expressed via neologisms. We first propose a taxonomy that captures the origins and consensus-verification criteria of toxic neologisms, followed by the construction of a lexicon spanning widely observed risk categories. To capture toxicity grounded in public consensus, we introduce **SeTox**, a search-augmented framework that enables static large language models (LLMs) to incorporate real-time web context for neologism toxicity detection. Experiments show that **SeTox**, even with 3B-scale models, outperforms recent large-scale models, demonstrating its scalability to incorporate real-world knowledge for toxic neologism detection. **Disclaimer**: this paper has offensive contents that may be disturbing to some readers.},
 }
 
 @misc{minlie_huang_1efed2c41190,
@@ -201,6 +212,26 @@
   abstract = {In multi-hop question answering (MHQA) tasks, Chain of Thought (CoT) improves the quality of generation by guiding large language models (LLMs) through multi-step reasoning, and Knowledge Graphs (KGs) reduce hallucinations via semantic matching. Outcome Reward Models (ORMs) provide feedback after generating the final answers but fail to evaluate the process for multi-step reasoning. Traditional Process Reward Models (PRMs) evaluate the reasoning process but require costly human annotations or rollout generation. While implicit PRM is trained only with outcome signals and derives step rewards through reward parameterization without explicit annotations, it is more suitable for multi-step reasoning in MHQA tasks. However, existing implicit PRM has only been explored for plain text scenarios. When adapting to MHQA tasks, it cannot handle the graph structure constraints in KGs and capture the potential inconsistency between CoT and KG paths. To address these limitations, we propose the DPRM (Dual Implicit Process Reward Model). It trains two implicit PRMs for CoT and KG reasoning in MHQA tasks. Both PRMs, namely KG-PRM and CoT-PRM, derive step-level rewards from outcome signals via reward parameterization without additional explicit annotations. Among them, KG-PRM uses preference pairs to learn structural constraints from KGs. DPRM further introduces a consistency constraint between CoT and KG reasoning steps, making the two PRMs mutually verify and collaboratively optimize the r},
 }
 
+@misc{minlie_huang_2671d9ab1b6be242,
+  title = {DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker},
+  author = {Pei Ke and Jingye Wang and Ruyi Luo and Maolin Sun and Bosi Wen and Enping Hu and Haitao Peng and Ke Qin and Lan Wang and Minlie Huang},
+  year = {2026},
+  url = {https://dblp.org/rec/conf/emnlp/KeWSWPWHLHQ26},
+  howpublished = {EMNLP (Findings)},
+  annotation = {中文辅助译名：DyBenchEval：用于评估大语言模型作为动态基准器的综合评测套件},
+}
+
+@misc{minlie_huang_fddddc167070fd11,
+  title = {EBS: Efficient Block-Sparse Framework for Continual Learning of Large Language Models},
+  author = {Mengting Hu and Yuhua Zhao and Hang Gao and Zhixin Han and Bitong Luo and Yinhao Bai and Zhiyu li and Minlie Huang},
+  year = {2026},
+  doi = {10.18653/2026.findings-emnlp.2462},
+  url = {https://doi.org/10.18653/2026.findings-emnlp.2462},
+  howpublished = {EMNLP (Findings)},
+  annotation = {中文辅助译名：EBS：用于大语言模型持续学习的高效块稀疏框架},
+  abstract = {By continuously acquiring new knowledge, continual learning enables large language models (LLMs) to remain adaptive, accurate, and relevant as the world evolves. In continual learning, tasks arrive one after another and the model learns them sequentially. As more tasks are introduced, existing methods for learning a new task impose increasing computational demands. However, we find that the computational overhead, which gradually increases as the number of tasks grows, can be mitigated. To limit the continual increase in computational costs, we introduce a simple but efficient block-sparse (EBS) framework for continual learning of LLMs. In EBS, we employ a dedicated, task-specific low-rank adaptation (LoRA) block for each task. When training on a new task, only one LoRA block is loaded into GPU memory and involved in computation, while at inference each input activates at most two LoRA blocks. This design ensures that the computational cost remains independent of the number of tasks, allowing EBS to maintain high efficiency even when the sequence of tasks becomes very large. We offer a simple implementation that works across different model sizes and transformer architectures (decoder-only and encoder-decoder) while consistently delivering both high efficiency and strong task performance. Experimental results on two continual learning benchmarks demonstrate that EBS achieves state-of-the-art performance on the T5 and LLaMA 2 models.},
+}
+
 @misc{minlie_huang_c151861e3df2e370,
   title = {EVA: Editing for Versatile Alignment against Jailbreaks},
   author = {Yi Wang and Hongye Qiu and Yue Xu and Sibei Yang and Zhan Qin and Minlie Huang and Wenjie Wang},
@@ -251,7 +282,7 @@
   url = {https://coai.cs.tsinghua.edu.cn/hml#publication-tab},
   howpublished = {ACL 2026},
   annotation = {中文辅助译名：IF-CRITIC：面向指令跟踪评估的细粒度 LLM 批评家},
-  abstract = {Bosi Wen, Yilin Niu, Cunxiang Wang, Pei Ke, Xiaoying Ling, Ying Zhang, Aohan Zeng, Hongning Wang, Minlie Huang. Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2026.},
+  abstract = {Instruction-following is a fundamental ability of Large Language Models (LLMs), requiring their generated outputs to follow multiple constraints imposed in input instructions. Numerous studies have attempted to enhance this ability through preference optimization or reinforcement learning based on reward signals from LLM-as-a-Judge. However, existing evaluation models for instruction-following still possess many deficiencies, such as substantial costs and unreliable assessments. To this end, we propose IF-CRITIC, an LLM critic for fine-grained, efficient, and reliable instruction-following evaluation. We first develop a checklist generator to decompose instructions and generate constraint checklists. With the assistance of the checklists, we collect high-quality critique training data through a multi-stage critique filtering mechanism and employ a constraint-level preference optimization method to train IF-CRITIC. Extensive experiments show that the evaluation performance of IF-CRITIC can beat strong LLM-as-a-Judge baselines, including o4-mini and Gemini-3-Pro. With the reward signals provided by IF-CRITIC, LLMs can achieve substantial performance gains in instruction-following optimization under lowercomputational overhead compared to strong LLM critic baselines. Our code and model are available at https://github.com/thu-coai/IF-CRITIC .},
 }
 
 @misc{minlie_huang_a16efe46bad1,
@@ -273,7 +304,7 @@
   url = {https://coai.cs.tsinghua.edu.cn/hml#publication-tab},
   howpublished = {ACL 2026},
   annotation = {中文辅助译名：LASA：LLM 安全语义瓶颈处的语言无关语义对齐},
-  abstract = {Junxiao Yang, Haoran Liu, Jinzhe Tu, Jiale Cheng, Zhexin Zhang, Shiyao Cui, Jiaqi Weng, Jialing Tao, Hui Xue, Hongning Wang, Han Qiu, Minlie Huang. Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2026.},
+  abstract = {Large language models (LLMs) have demonstrated better safety performance in high-resource languages than in low-resource languages. We attribute this issue as a mismatch gap between language-agnostic semantic understanding ability and language dominant safety alignment biased toward high-resource languages. Based on above insights, we empirically identify the semantic bottleneck in LLMs: intermediate layers in which the geometry of model representations is governed primarily by shared semantic content rather than language identity. Then, we propose Language-Agnostic Semantic Alignment (LASA), which anchors safety alignment directly in semantic bottlenecks. Experiments show that LASA substantially improves safety across all languages: average attack success rate (ASR) drops from 24.7% to 2.8% on LLaMA-3.1-8B-Instruct and remains within 3–4% across Qwen2.5 and Qwen3 Instruct models (7B–32B). Besides, our analysis and method offer a representation-level perspective on LLM safety, suggesting that safety alignment requires anchoring safety understanding not in surface text, but in the model’s language-agnostic semantic space.},
 }
 
 @misc{minlie_huang_38e2c33d9464a810,
@@ -293,7 +324,7 @@
   url = {https://doi.org/10.48550/ARXIV.2609.14992},
   howpublished = {CoRR},
   annotation = {中文辅助译名：MTAC-IFBench：多轮代理编码中的指令跟踪基准测试},
-  abstract = {Recently, the rapid development of large language models (LLMs) has reshaped software engineering by enabling autonomous code agents that plan, execute, and utilize external tools iteratively to tackle complex tasks. Beyond achieving functional correctness, these agents must faithfully follow process instructions and constraints throughout the development lifecycle. However, existing benchmarks typically focus on final functional correctness or confine instruction-following evaluation to single-turn, general chat or simple code generation scenarios, leaving instruction-following in multi-turn agentic coding underexplored. To bridge this gap, we propose MTAC-IFBench, a comprehensive benchmark for this critical capability. It features multi-turn progressive software development instructions with diverse constraints spanning 6 primary and 18 secondary categories. With an average of 7.04 turns and 91.33 constraints per instance, it poses a rigorous challenge to current LLMs. To make the evaluation reliable, we construct a checklist for each constraint and functional requirement, and integrate verification scripts and judge agents to verify each checklist item. MTAC-IFBench identifies significant deficiencies in existing code agents in multi-turn instruction-following, with their performance degrading rapidly as the interaction session grows longer.},
+  abstract = {Recently, the rapid development of large language models (LLMs) has reshaped software engineering by enabling autonomous code agents that plan, execute, and utilize external tools iteratively to tackle complex tasks. Beyond achieving functional correctness, these agents must faithfully follow process instructions and constraints throughout the development lifecycle. However, existing benchmarks typically focus on final functional correctness or confine instruction-following evaluation to simple code generation scenarios, leaving instruction-following in multi-turn agentic coding with evolving user requirements underexplored. To bridge this gap, we propose MTAC-IFBench, a comprehensive benchmark for this critical capability. It features multi-turn progressive software development instructions with diverse, dynamically evolving constraints spanning 6 primary and 18 secondary categories. With an average of 7.04 turns and 91.33 constraints per instance, it poses a rigorous challenge to current LLMs. To make the evaluation reliable, we construct a constraint checklist per turn and a function checklist per instance, integrating verification scripts and judge agents to verify each checklist item. Extensive experiments on 11 advanced LLMs identify significant deficiencies in existing code agents in multi-turn instruction-following, with their performance degrading rapidly as interactions grow longer and remaining lower on revised constraints than on newly added ones.},
 }
 
 @misc{sahand_sabour_64446698a699,
@@ -401,7 +432,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2603.23118},
   url = {https://doi.org/10.48550/ARXIV.2603.23118},
-  howpublished = {CoRR},
+  howpublished = {ACM International Conference on Multimedia (ACM MM)},
   annotation = {中文辅助译名：SMSP：MLLM 感知视觉错觉的多尺度感知即插即用策略},
   abstract = {Recent works have shown that multimodal large language models (MLLMs) are highly vulnerable to hidden-pattern visual illusions, where the hidden content is imperceptible to models but obvious to humans. This deficiency highlights a perceptual misalignment between current MLLMs and humans, and also introduces potential safety concerns. To systematically investigate this failure, we introduce IlluChar, a comprehensive and challenging illusion dataset, and uncover a key underlying mechanism for the models' failure: high-frequency attention bias, where the models are easily distracted by high-frequency background textures in illusion images, causing them to overlook hidden patterns. To address the issue, we propose the Strategy of Multi-Scale Perception (SMSP), a plug-and-play framework that aligns with human visual perceptual strategies. By suppressing distracting high-frequency background signals, SMSP generates images closer to human perception. Our experiments demonstrate that SMSP significantly improves the performance of all evaluated MLLMs on illusion images, for instance, increasing the accuracy of Qwen3-VL-8B-Instruct from 13.0% to 84.0%. Our work provides novel insights into MLLMs' visual perception, and offers a practical and robust solution to enhance it. Our code is publicly available at https://github.com/Tujz2023/SMSP.},
 }
@@ -502,7 +533,7 @@
   url = {https://doi.org/10.1145/3756681.3756984},
   howpublished = {EASE},
   annotation = {中文辅助译名：大型语言模型作为 Python 端到端安全代码代理的效果如何？},
-  abstract = {The rapid advancement of large language models (LLMs) such as GPT-4 has revolutionized the landscape of software engineering, positioning these models at the core of modern development practices. To fully realize their potential in producing secure source code autonomously, LLMs must not only generate code but also identify and repair vulnerabilities in their outputs, thereby improving security iteratively. Despite growing prominence, LLMs’ effectiveness in performing such end-to-end tasks remains unexplored. This paper bridges this gap by systematically investigating the capability of LLMs to generate source code, evaluate their own outputs for vulnerabilities, and apply necessary repairs to improve the security of their self-generated code.},
+  abstract = {The rapid advancement of large language models (LLMs) such as GPT-4 has revolutionized the landscape of software engineering, positioning these models at the core of modern development practices. To fully realize their potential in producing secure source code autonomously, LLMs must not only generate code but also identify and repair vulnerabilities in their outputs, thereby improving security iteratively. Despite growing prominence, LLMs’ effectiveness in performing such end-to-end tasks remains unexplored. This paper bridges this gap by systematically investigating the capability of LLMs to generate source code, evaluate their own outputs for vulnerabilities, and apply necessary repairs to improve the security of their self-generated code . Specifically, we studied the ability of GPT-3.5 and GPT-4 to identify and repair vulnerabilities in the code generated by four popular LLMs including themselves (GPT-3.5, GPT-4, Code Llama, and CodeGeeX2). By manually or automatically reviewing 4,900 pieces of code, our study reveals that: (1) LLMs generate over 75% vulnerable Python code in given scenarios; (2) LLMs such as GPT-3.5 and GPT-4 are unable to precisely identify vulnerabilities in the code they generated; (3) GPT-3.5 and GPT-4 can achieve 33.2% ∼ 59.6% success rates in repairing the insecure code produced by the 4 LLMs, but they both perform poorly when repairing self-produced code, indicating self-repair “blind spots". To address the limitation of a single round of repair,},
 }
 
 @misc{minlie_huang_ad0c546b4e04,
@@ -621,6 +652,7 @@
   url = {https://doi.org/10.2139/ssrn.5819183},
   howpublished = {SSRN Electronic Journal},
   annotation = {中文辅助译名：探索RLHF在数据、模型与方法上的扩展特性},
+  abstract = {This study explores the scaling properties of Reinforcement Learning from Human Feedback (RLHF) in Large Language Models (LLMs). Although RLHF is considered an important step in post-training of LLMs, its scaling potential is still largely unknown. We systematically analyze key components in the RLHF framework — model size, data composition, and inference budget — and their impacts on performance. Our findings show that increasing data diversity and volume improves reward model performance, helping process-supervision models scale better. For policy training, more response samples per prompt boost performance initially but quickly plateau. And larger reward models offer modest gains in policy training. In addition, larger policy models benefit less from RLHF with a fixed reward model. Overall, the evaluated learned-reward RLHF configurations exhibit diminishing returns from additional computational resources. Based on these observations, we propose strategies to optimize RLHF performance within computational limits.},
 }
 
 @misc{minlie_huang_bd1bfb31cb757b39,

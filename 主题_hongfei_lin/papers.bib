@@ -9,6 +9,16 @@
   abstract = {Through preliminary studies, we observed that some figurative language detection tasks show consistent biases: a conservative preference for precision over recall and higher agreement within a model’s own judgments than between different models. To address these biases, we first introduce the Inter-Intra Agreement Ratio (IIAR), a novel metric that systematically quantifies LLM generalizability by comparing intra-and inter-model agreement patterns. Then, we propose Consensus-Based LLM Prediction Aggregation (CLPA), which leverages the collective strengths of multiple LLMs to mitigate individual model biases and achieve balanced precision and recall—without fine-tuning or compromising generality. Finally, we present a human–AI co-annotation framework that uses minimal expert input to efficiently determine optimal consensus thresholds, significantly reducing annotation effort. Experiments on the SemEval-2017 pun detection datasets demonstrate that our approach achieves a new state-of-the-art F1 score of 0.963 on heterographic pun detection through multi-LLM consensus aggregation; furthermore, our co-annotation framework requires only 10% of golden labels to accurately determine optimal consensus thresholds for capturing nuanced human annotation boundaries.},
 }
 
+@misc{hongfei_lin_fca015afb53615b5,
+  title = {DCRS: attention-guided dual-channel reasoning segmentation for industrial anomaly detection},
+  author = {Hongfei Lin and Liang Yang and Zewen Bai and Ruiyang Jin and Jingjie Zeng and Huayang Li},
+  year = {2027},
+  doi = {10.1016/J.INFFUS.2026.104927},
+  url = {https://doi.org/10.1016/J.INFFUS.2026.104927},
+  howpublished = {Inf. Fusion},
+  annotation = {中文辅助译名：DCRS：用于工业异常检测的注意力引导双通道推理分割},
+}
+
 @misc{hongfei_lin_53e28964eae9540a,
   title = {Distinguishing Right from Wrong in Debates: Attribution Analysis of Chinese Harmful Memes},
   author = {Hongfei Lin and Liang Yang and Junyu Lu and Zewen Bai and Bo Xu and Xiaokun Zhang and Weiming Wang and Han Wang},
@@ -71,6 +81,25 @@
   howpublished = {ACL (Findings)},
   annotation = {中文辅助译名：对大语言模型延迟语义漂移的机制见解},
   abstract = {Large Language Models (LLMs) face a fundamental challenge with delayed disambiguation: How is the meaning of an ambiguous word updated when clarifying context arrives only after it has been processed?While LLMs possess the latent capacity to resolve such ambiguities-as revealed when a full, non-causal context is provided-their unidirectional architecture prevents immediate updates.We investigate the underlying computational mechanism and show this semantic re-evaluation is deferred to subsequent tokens in a process we term "Deferred Semantic Drift (DSD)".Through targeted analysis of attentional pathways, we find that later tokens actively retrieve context-dependent "informational packets" from the ambiguous word's value vector to steer the final interpretation.We demonstrate this mechanism in metaphor comprehension and provide causal validation by steering model outputs towards literal or metaphorical meanings via targeted activation interventions.This research uncovers a key computational strategy for meaning construction, offering crucial insights for understanding and guiding the behavior of LLMs 1 .},
+}
+
+@misc{hongfei_lin_3b3bb953661610b3,
+  title = {Multimodal semantic-enhanced causal medication recommendation},
+  author = {Shidi Zhang and Xiaobo Li and Songtao Li and Xiaodi Hou and Hongfei Lin and Yijia Zhang},
+  year = {2026},
+  doi = {10.1016/j.eswa.2026.135240},
+  url = {https://doi.org/10.1016/j.eswa.2026.135240},
+  howpublished = {Expert Systems with Applications},
+  annotation = {中文辅助译名：多模态语义增强因果用药推荐},
+}
+
+@misc{hongfei_lin_ce154fbc272b9be5,
+  title = {Iterative Natural Logic Verification for Multi-hop Question Answering},
+  author = {Hongfei Lin and Liang Yang and Jihao Shi},
+  year = {2026},
+  url = {https://dblp.org/rec/conf/emnlp/ShiYL26},
+  howpublished = {EMNLP (Findings)},
+  annotation = {中文辅助译名：多跳问答的迭代自然逻辑验证},
 }
 
 @misc{hongfei_lin_d18ae3e1df5202e8,
@@ -147,6 +176,17 @@
   abstract = {Large language models for subjectivity analysis are typically trained with aggregated labels, which compress variations in human judgment into a single supervision signal. This paradigm overlooks the intrinsic uncertainty of low-agreement samples and often induces overconfident predictions, undermining reliability and generalization in complex subjective settings. In this work, we advocate uncertainty-aware subjectivity analysis, where models are expected to make predictions while expressing uncertainty that reflects human disagreement. To operationalize this perspective, we propose a two-phase Disagreement Perception and Uncertainty Alignment (DPUA) framework. Specifically, DPUA jointly models label prediction, rationale generation, and uncertainty expression under an uncertainty-aware setting. In the disagreement perception phase, adaptive decoupled learning enhances the model's sensitivity to disagreement-related cues while preserving task performance. In the uncertainty alignment phase, GRPO-based reward optimization further improves uncertainty-aware reasoning and aligns the model's confidence expression with the human disagreement distribution. Experiments on three subjectivity analysis tasks show that DPUA preserves task performance while better aligning model uncertainty with human disagreement, mitigating overconfidence on boundary samples, and improving out-of-distribution generalization.},
 }
 
+@misc{hongfei_lin_704ec936866cc7b4,
+  title = {Interleaving anatomical inspection and diagnostic reasoning for explainable radiology report generation},
+  author = {Chentao Huang and Runlong Lin and Zhijun Wang and Yunxiang Li and Yuanyuan Sun and Jian Wang and Hongfei Lin and Ling Luo},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.14018},
+  url = {https://arxiv.org/abs/2611.14018},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：交错进行解剖学检查和诊断推理以生成可解释的放射学报告},
+  abstract = {Automated radiology report generation can draft clinically plausible reports, yet the pathway from visual evidence to reported findings remains opaque, leaving the diagnostic basis of these reports unexplained and the generated reports difficult to review or revise. We introduce ARIVE (Anatomy-guided Reasoning with Interleaved Visual Evidence), an explainable report generation framework that interleaves anatomical inspection with diagnostic reasoning prior to final report composition. To support this process, we constructed 159,416 multimodal chain-of-thought (MCoT) trajectories from MIMIC-CXR, wherein visual evidence from inspected anatomical regions informs subsequent clinical interpretation. Trained on these trajectories and further optimized using anatomical and clinical-content rewards, ARIVE achieved superior clinical-efficacy performance compared with strong baselines on MIMIC-CXR and the abnormality-centered MIMIC-ABN. ARIVE's reports were competitive with those of leading models in blinded expert grading, and its MCoT trajectories earned high ratings for diagnostic traceability. Furthermore, a paired review evaluation suggests that access to MCoT can aid in identifying errors within generated reports.},
+}
+
 @misc{hongfei_lin_5ca26102af36808e,
   title = {Decoding Multimodal Cues: Unveiling the Implicit Meaning Behind Hateful Videos},
   author = {Peng Shu and Roy Ka-Wei Lee and Hongfei Lin and Liang Yang and Xiaokun Zhang and Bo Xu and Youlin Wu and Jie Jiang and Deyi Ji and Junyu Lu and Liqun Liu and Huan Yu},
@@ -155,6 +195,7 @@
   url = {https://doi.org/10.1145/3805712.3809637},
   howpublished = {SIGIR},
   annotation = {中文辅助译名：解码多模态线索：揭示仇恨视频背后的隐含含义},
+  abstract = {Hateful videos have become prevalent on online platforms, highlighting an urgent need for effective detection. However, existing studies primarily focus on binary classification and fail to provide contextual rationales that reveal the implicit meanings behind these judgments, significantly undermining model explainability. To fill this gap, we aim to achieve explainable hateful video detection, enabling models to provide contextual rationales that integrate relevant evidence and logical reasoning alongside decisions. This approach can comprehensively enhance the understanding of video content and the explainability of the decision-making process. We first introduce two datasets, Ex-HateMM and Ex-ImpliHateVid, for explainable hateful video detection. Each dataset provides fine-grained annotations of multimodal harmful elements, along with contextual rationales. We then propose an Information Augmentation and Reasoning Enhancement (IARE) framework designed for explainable detection. The framework employs an information augmentation phase that leverages the multimodal chain-of-thought to integrate harmful elements, thereby enriching rationale evidence. Additionally, IARE incorporates a reasoning enhancement phase, in which Direct Preference Optimization guides the model toward correct reasoning paths and away from incorrect ones, thereby improving the logical coherence of its justifications. We conduct extensive experiments on the two datasets, comparing multiple baselines with},
 }
 
 @misc{hongfei_lin_6716b6aeedbdced7,
@@ -237,6 +278,17 @@
   url = {https://doi.org/10.2139/ssrn.7023469},
   howpublished = {SSRN Electronic Journal},
   annotation = {中文辅助译名：通过迭代多模态自我细化进行基准测试并增强图形文本到图像的生成},
+}
+
+@misc{hongfei_lin_7b14cc96a52841f1,
+  title = {Benchmarking and Improving Abstract Visual Reasoning via Multimodal Self-Refinement},
+  author = {Liang Yang and Kelaiti Xiao and Hongfei Lin and Paerhati Tulajiang and Dongyu Zhang},
+  year = {2026},
+  doi = {10.1109/ICME66108.2026.11791443},
+  url = {https://doi.org/10.1109/ICME66108.2026.11791443},
+  howpublished = {ICME},
+  annotation = {中文辅助译名：通过多模态自我优化进行抽象视觉推理的基准测试与改进},
+  abstract = {Text-to-Image Models (T2IMs) excel at visualizing explicit instructions but struggle to translate high-level concepts, metaphors, and cultural entities into coherent visuals. Current evaluations focus on fidelity for concrete captions, leaving abstract visual reasoning unexplored. To address this gap, we introduce a multi-domain benchmark of 1,800 abstract concepts across six culturally diverse domains, rendered in Cartoon and Minimalist styles. We further propose Iterative Self-Refinement (ISR), a closed-loop framework coordinating an LLM, T2IM, and MLLM that unifies generation and evaluation in a single reasoning step. Experiments across 10 LLMs and 10 MLLMs, validated by expert annotation (Fleiss’ κ = 0.69), show that ISR achieves substantial gains over T2IM-only base-lines (+14.7% Cartoon, +12.9% Minimalist) and reveal complementary strengths between human and model reasoning, with MLLMs excelling on visually-grounded domains while humans outperform on imagination-based categories. Code is available at https://github.com/xkt88/ISR},
 }
 
 @misc{hongfei_lin_765a8ad2947501c7,
@@ -417,6 +469,7 @@
   url = {https://doi.org/10.24963/IJCAI.2026/724},
   howpublished = {IJCAI/ECAI},
   annotation = {中文辅助译名：BrainCGT：用于神经疾病诊断中因果连接建模的脑图转换器},
+  abstract = {Brain connectivity analysis is a fundamental tool for identifying biomarkers and understanding of neurological disorders. Most existing approaches employ graph transformers over undirected functional connectivity networks, which are typically estimated using correlation statistics. Although effective for capturing statistical associations, these models do not represent directed interactions between brain regions that arise from causal relationships. As a result, direction-specific disease mechanisms are not explicitly modeled, and interpretability is often limited. To address this gap, we present BrainCGT, a brain graph transformer designed to model causal connectivity inferred from fMRI time-series data. In this framework, brain networks are modeled as directed graphs with a modular organization, where nodes correspond to individual brain regions and directed edges reflect causal flow of information between them. Direction-aware node representations together with direction-biased attention mechanisms allow the model to capture asymmetric interactions across regions. Experimental results on three large-scale fMRI datasets demonstrate that BrainCGT achieves consistently better performance than existing graph-based methods for neurological disorder classification. In addition, examination of the learned attention structures shows correspondence with established neurobiological pathways, suggesting improved interpretability. These results highlight the importance of incorporatin},
 }
 
 @misc{hongfei_lin_61fe1b42ac00a57d,
@@ -535,6 +588,17 @@
   abstract = {Grounded Multimodal Named Entity Recognition (GMNER) aims to jointly identify named entity mentions in text, predict their semantic types, and ground each entity to a corresponding visual region in an associated image.Existing approaches predominantly adopt pipelinebased architectures that decouple textual entity recognition and visual grounding, leading to error accumulation and suboptimal joint optimization.In this paper, we propose E2E-GMNER, a fully end-to-end generative framework that unifies entity recognition, semantic typing, visual grounding, and implicit knowledge reasoning within a single multimodal large language model.We formulate GM-NER as an instruction-tuned conditional generation task and incorporate chain-of-thought reasoning to enable the model to adaptively determine when visual evidence or background knowledge is informative, reducing reliance on noisy cues.To further address the instability of generative bounding box prediction, we introduce Gaussian Risk-Aware Box Perturbation (GRBP), which replaces hard box supervision with probabilistically perturbed soft targets to improve robustness against annotation noise and discretization errors.Extensive experiments on the Twitter-GMNER and Twitter-FMNERG benchmarks demonstrate that E2E-GMNER achieves highly competitive performance compared with state of the art methods, validating the effectiveness of unified endto-end optimization and noise-aware grounding supervision.},
 }
 
+@misc{hongfei_lin_96ac0730bfff95f0,
+  title = {EchoPed-Agent: A Traceable Multi-Agent Framework for Pediatric Echocardiography Diagnosis},
+  author = {Bo Xu and Quanhao Zhu and Rui Lin and Boling Zhu and Jiuyan Sun and Xin Wang and Hongfei Lin and Feng Xia},
+  year = {2026},
+  doi = {10.48550/arxiv.2612.14933},
+  url = {https://arxiv.org/abs/2612.14933},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：EchoPed-Agent：一种可追踪的儿童超声心动图诊断多智能体框架},
+  abstract = {Pediatric cardiovascular diseases drive high childhood mortality, which can be significantly mitigated through early echocardiography screening, with Left Ventricular Ejection Fraction (LVEF) as the key indicator. However, due to the vast differences in data characteristics and diagnostic pipeline between pediatric and adult echocardiography, existing mainly adult-specific methods cannot be directly transferred. Current end-to-end deep learning regression and vision-language foundation models function as an opaque "black box". They suffer from the "regression to the mean" phenomenon, limiting their sensitivity to severe systolic dysfunction and reducing clinical traceability. To address these challenges, we propose EchoPed-Agent, a traceable multi-agent framework tailored for pediatric echocardiography. EchoPed-Agent constructs an automated diagnostic pipeline driven by Large Language Models. It utilizes a domain-adapted Segment Anything Model 3 to extract high-precision left ventricular masks from dual-view (A4C and PSAX) videos. The system then rigorously applies the clinical gold-standard $5/6$ Area-Length method for LVEF calculation, complemented by a data-driven linear calibration to correct systematic 2D imaging biases. Finally, specialized AI agents collaboratively analyze the quantitative data and cardiac cycle curves to generate an evidence-based diagnostic report. Evaluated on the EchoNet-Pediatric dataset, EchoPed-Agent achieves state-of-the-art performance. By sea},
+}
+
 @misc{hongfei_lin_4d23bcd3297aeffd,
   title = {ECU-BRE: NLI-Based Biomedical Relation Extraction with EC Supervision and Uncertainty-Aware Inference},
   author = {Junliang Liu and Dinghao Pan and Yiyang Kang and Ling Luo and Yuanyuan Sun and Hongfei Lin},
@@ -635,6 +699,7 @@
   url = {https://doi.org/10.24963/IJCAI.2026/214},
   howpublished = {IJCAI/ECAI},
   annotation = {中文辅助译名：MedVCoT：通过潜在视觉推理弥合医学 VQA 的模态差距},
+  abstract = {With the rising demand for trustworthy AI in clinical practice, strong interpretability is now a critical requirement as well as accuracy. However, the modality gap for medical visual question answering is quite severe when continuous visual signals are forcibly projected into discrete text space for reasoning, and the loss of necessary diagnostic information leads to low precision and black-box opacity. To address this problem, we propose MedVCoT, which incorporates latent visual reasoning into the medical visual question answering(VQA) domain. Rather than merely integrating modules, MedVCoT utilizes the specialized expertise of MedSAM to train a large vision-language model so that it can autonomously generate consistent and continuous latent visual tokens within Visual Chain-of-Thought. This mechanism forces the model to explicitly "see" the lesion in the latent space before formulating a textual diagnosis, ensuring answers are causally rooted in verifiable visual evidence rather than statistical hallucination. We achieve this through a progressive 3-stage training procedure: medical feature alignment, visual reasoning learning by utilizing latent tokens generated, and instruction tuning for complex clinical scenarios. Extensive experiments show that MedVCoT can achieve state-of-the-art performance on multiple benchmarks, outperforming other methods by large margins. Meanwhile, it provides pixel-level segmentation masks to validate its diagnostic reasoning. Our demo is avai},
 }
 
 @misc{hongfei_lin_46eeb913a86563e9,
@@ -779,9 +844,11 @@
   title = {Clicking, Fast and Slow: Towards Intuitive and Analytical Behaviors Modeling for Recommender Systems},
   author = {Hongfei Lin and Liang Yang and Yuanyuan Sun and Haohao Zhu and Bo Xu and Haoxi Zhan and Youlin Wu},
   year = {2025},
-  url = {https://dblp.org/rec/conf/cogsci/WuZ0Z00L25},
+  doi = {10.48448/txjz-c156},
+  url = {https://escholarship.org/uc/item/2fx7q9mg},
   howpublished = {CogSci},
   annotation = {中文辅助译名：点击，快和慢：走向推荐系统的直观和分析行为建模},
+  abstract = {Recommender systems personalize content delivery based on user’s interaction history. However, not all clicks result from deliberate decisions—many arise from intuitive reactions. Inspired by the dual process theory, we argue that intuitive clicks are primarily driven by System 1, reacting to superficial cues, while analytical clicks involve deeper processing by System 2, considering the semantic meaning and long-term preference. However, existing models overlook these cognitive mechanisms. To address this, we propose DualRec, a novel recommendation method that models both intuitive and analytical behaviors. DualRec encodes items using language models, leveraging shallow layers for superficial understanding (System 1) and deep layers for semantic comprehension (System 2). It employs Transformer-based encoders with two attention mechanisms to capture intuitive “fast” and analytical “slow” click patterns. A learnable fusion layer balances these behaviors. Extensive experiments demonstrate that DualRec outperforms existing methods and highlights the importance of integrating both cognitive processes in recommendations.},
 }
 
 @misc{hongfei_lin_5e12187751dc6193,
@@ -1006,6 +1073,27 @@
   annotation = {中文辅助译名：通过高阶经验回放进行持续学习，实现动态网络嵌入},
 }
 
+@misc{hongfei_lin_7008829991398a3e,
+  title = {Empowering Persuasion Detection in Slavic Texts through Two-Stage Generative Reasoning},
+  author = {Xin Zou and Chuhan Wang and Dailin Li and Yanan Wang and Jian Wang and Hongfei Lin},
+  year = {2025},
+  doi = {10.18653/v1/2025.bsnlp-1.20},
+  url = {https://doi.org/10.18653/v1/2025.bsnlp-1.20},
+  howpublished = {Workshop on Slavic Natural Language Processing (SlavicNLP)},
+  annotation = {中文辅助译名：通过两阶段生成推理增强斯拉夫文本中的说服力检测},
+  abstract = {This paper presents our submission to Subtask 2 (multi-label classification of persuasion techniques) of the Shared Task on Detection and Classification of Persuasion Techniques in Slavic Languages at SlavNLP 2025. Our method leverages a teacher–student framework based on large language models (LLMs): a Qwen3 32B teacher model generates natural language explanations for annotated persuasion techniques, and a Qwen2.5 32B student model is fine-tuned to replicate both the teacher’s rationales and the final label predictions. We train our models on the official shared task dataset, supplemented by annotated resources from SemEval 2023 Task 3 and CLEF 2024 Task 3 covering English, Russian, and Polish to improve cross-lingual robustness. Our final system ranks 4th on BG, SI, and HR, and 5th on PL in terms of micro-F1 score among all participating teams.},
+}
+
+@misc{hongfei_lin_6af45a6f298b15dd,
+  title = {Biomedical Document Relation Extraction via Mention-Entity Double Fusion and Contrast Enhanced Inference},
+  author = {Huixian Cai and Yijia Zhang and Jianyuan Yuan and Hongfei Lin},
+  year = {2025},
+  doi = {10.1007/978-981-96-1809-5_8},
+  url = {https://doi.org/10.1007/978-981-96-1809-5_8},
+  howpublished = {Communications in Computer and Information Science},
+  annotation = {中文辅助译名：通过提及-实体双重融合与对比增强推理的生物医学文献关系抽取},
+}
+
 @misc{hongfei_lin_428767bb536f27a5,
   title = {Temporal Network Embedding Enhanced With Long-Range Dynamics and Self-Supervised Learning},
   author = {Liang Yang and Hongfei Lin and Yuanyuan Sun and Zhizheng Wang and Zhihao Yang},
@@ -1182,6 +1270,7 @@
   url = {https://doi.org/10.1186/S13040-025-00443-Y},
   howpublished = {BioData Min.},
   annotation = {中文辅助译名：由大语言模型辅助数据增强和多尺度特征提取支持的小样本生物医学 NER},
+  abstract = {Named Entity Recognition (NER) is a fundamental task in processing biomedical text. Due to the limited availability of labeled data, researchers have investigated few-shot learning methods to tackle this challenge. However, replicating the performance of fully supervised methods remains difficult in few-shot scenarios. This paper addresses two main issues. In terms of data augmentation, existing methods primarily focus on replacing content in the original text, which can potentially distort the semantics. Furthermore, current approaches often neglect sentence features at multiple scales. To overcome these challenges, we utilize ChatGPT to generate enriched data with distinct semantics for the same entities, thereby reducing noisy data. Simultaneously, we employ dynamic convolution to capture multi-scale semantic information in sentences and enhance feature representation based on PubMedBERT. We evaluated the experiments on four biomedical NER datasets (BC5CDR-Disease, NCBI, BioNLP11EPI, BioNLP13GE), and the results exceeded the current state-of-the-art models in most few-shot scenarios, including mainstream large language models like ChatGPT. The results confirm the effectiveness of the proposed method in data augmentation and model generalization.},
 }
 
 @misc{hongfei_lin_c0955ef34ac0aca6,
@@ -1453,6 +1542,7 @@
   url = {https://doi.org/10.18653/V1/2025.FINDINGS-ACL.293},
   howpublished = {ACL (Findings)},
   annotation = {中文辅助译名：LLM 是一位过于自信的法官吗？揭示大语言模型检测带有注释不一致的攻击性语言的能力},
+  abstract = {Large Language Models (LLMs) have become essential for offensive language detection, yet their ability to handle annotation disagreement remains underexplored. Disagreement samples, which arise from subjective interpretations, pose a unique challenge due to their ambiguous nature. Understanding how LLMs process these cases, particularly their confidence levels, can offer insight into their alignment with human annotators. This study systematically evaluates the performance of multiple LLMs in detecting offensive language at varying levels of annotation agreement. We analyze binary classification accuracy, examine the relationship between model confidence and human disagreement, and explore how disagreement samples influence model decision-making during few-shot learning and instruction fine-tuning. Our findings reveal that LLMs struggle with low-agreement samples, often exhibiting overconfidence in these ambiguous cases. However, utilizing disagreement samples in training improves both detection accuracy and model alignment with human judgment. These insights provide a foundation for enhancing LLM-based offensive language detection in real-world moderation tasks.},
 }
 
 @misc{hongfei_lin_4ded42823bc1d5c4,
@@ -1474,6 +1564,16 @@
   howpublished = {BIBM},
   annotation = {中文辅助译名：MedTrust-RAG：生物医学问答的证据验证和信任一致性},
   abstract = {Biomedical question answering (QA) requires precise interpretation of complex medical knowledge. Large language models (LLMs) and retrieval-augmented generation (RAG) leverage external medical literature but often produce hallucinations due to noisy retrieval and insufficient verification. We propose MedTrust-Guided Iterative RAG, a framework that improves factual consistency and reduces hallucinations in medical QA. It introduces three innovations. First, citation-aware reasoning grounds generation in retrieved documents and uses Negative Knowledge Assertions when evidence is missing. Second, an iterative retrieval-verification process refines queries through Medical Gap Analysis. Third, the MedTrust-Align Module (MTAM) applies Direct Preference Optimization to align generation with verified evidence and suppress hallucination-prone patterns.},
+}
+
+@misc{hongfei_lin_1e095d3b99bf1b26,
+  title = {MIPS: Multilingual Inference Paradigm in Zero-Shot Cross-Lingual Stance Detection with Contrastive Learning},
+  author = {Yike Wang and Shaowu Zhang and Hao Zhang and Yijie Shu and Leo Yu Zhang and Liang Yang and Yijia Zhang and Hongfei Lin},
+  year = {2025},
+  doi = {10.1007/978-981-96-5123-8_4},
+  url = {https://doi.org/10.1007/978-981-96-5123-8_4},
+  howpublished = {Communications in Computer and Information Science},
+  annotation = {中文辅助译名：MIPS：使用对比学习的零样本跨语言立场检测中的多语言推理范式},
 }
 
 @misc{hongfei_lin_8e580ff44db11e90,
@@ -1554,6 +1654,7 @@
   url = {https://doi.org/10.18653/V1/2025.FINDINGS-ACL.532},
   howpublished = {ACL (Findings)},
   annotation = {中文辅助译名：STATE ToxiCN：中文仇恨言论检测中跨度目标感知毒性提取的基准},
+  abstract = {The proliferation of hate speech has caused significant harm to society. The intensity and directionality of hate are closely tied to the target and argument it is associated with. However, research on hate speech detection in Chinese has lagged behind, and existing datasets lack span-level fine-grained annotations. Furthermore, the lack of research on Chinese hateful slang poses a significant challenge. In this paper, we provide two valuable fine-grained Chinese hate speech detection research resources. First, we construct a Span-level Target-Aware Toxicity Extraction dataset (STATE ToxiCN), which is the first span-level Chinese hate speech dataset. Secondly, we evaluate the span-level hate speech detection performance of existing models using STATE ToxiCN. Finally, we conduct the first study on Chinese hateful slang and evaluate the ability of LLMs to understand hate semantics. Our work contributes valuable resources and insights to advance span-level hate speech detection in Chinese.},
 }
 
 @misc{hongfei_lin_410fb4c7dfc2dcaa,

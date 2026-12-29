@@ -19,7 +19,7 @@
     "abstract_en": "Temporal misalignment and inherent latency variability in electroencephalography (EEG) signals pose significant challenges for motor imagery (MI) brain-computer interface (BCI) decoding. While deep learning methods have achieved remarkable progress, they typically assume temporal consistency and often fail to generalize across sessions with substantial phase shifts. To address this limitation, we propose a unified framework that integrates a hybrid convolutional neural network (CNN) and temporal convolutional network (TCN) backbone with a novel differentiable phase shifting mechanism, which formulates temporal synchronization as a fully differentiable spectral phase-correction module. Specifically, a lightweight guidance network predicts sample-specific phase offsets from frequency-domain representations, which parameterize a complex-valued rotation operation performing continuous phase adjustment while preserving amplitude information, enabling end-to-end gradient-based optimization of phase alignment. A variance regularization term further constrains the corrected latent representations to form a compact and consistent feature manifold. Experiments on the benchmark MI BCI Competition IV-2a dataset demonstrate that the proposed method significantly enhances the extraction of classdiscriminative features and achieves an average classification accuracy of 80.94 %, outperforming standard baselines. These results indicate the effectiveness of explicit phase modeling in mitigating temporal jitter and indicate that autonomously learned shift-invariant representations provide a robust solution for decoding complex EEG dynamics, supporting the development of more reliable BCIs in real-world scenarios.",
     "abstract_zh": "脑电图 (EEG) 信号的时间错位和固有的延迟变异给运动想象 (MI) 脑机接口 (BCI) 解码带来了重大挑战。虽然深度学习方法取得了显着的进步，但它们通常假设时间一致性，并且常常无法在具有显着相移的会话之间进行泛化。为了解决这个限制，我们提出了一个统一的框架，它将混合卷积神经网络（CNN）和时间卷积网络（TCN）主干与新颖的可微相移机制集成在一起，该机制将时间同步制定为完全可微的光谱相位校正模块。具体来说，轻量级制导网络预测...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [
       "脑机接口与神经解码"
     ],
@@ -138,6 +138,86 @@
     "primary_category": "生理情感数据库、基准与综述"
   },
   {
+    "title": "Diffusion-based restoration and learning of motor cortical representations for continuous movement decoding",
+    "title_en": "Diffusion-based restoration and learning of motor cortical representations for continuous movement decoding",
+    "title_zh": "基于扩散的运动皮层表征恢复与学习，用于连续运动解码",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": [
+      "Jia Li",
+      "Bin Min",
+      "Zhouyu Ji",
+      "Kai Liu",
+      "Ke Qin",
+      "Junxian Li",
+      "Shurui Li",
+      "Zhengze Wang",
+      "Tianmeng He",
+      "Andrzej Cichocki",
+      "Chengyu Li",
+      "Tzyy‐Ping Jung",
+      "Jing Jin"
+    ],
+    "doi": "10.48550/arxiv.2612.05765",
+    "dblp_key": "",
+    "paper_url": "https://arxiv.org/abs/2612.05765",
+    "pdf_url": "https://arxiv.org/pdf/2612.05765",
+    "source_url": "https://openalex.org/W7242614419",
+    "abstract_en": "For chronic intracortical neural recordings, accurate continuous movement trajectory decoding requires careful consideration of neural signal heterogeneity and the dynamical relationships between high-dimensional neural population activity and motor behaviour. Here we propose a two-stage trajectory-conditioned diffusion distillation framework for decoding movement trajectories from intracortical neural signals. Using 512-channel MERF ultraflexible microelectrode arrays, we collected neural spike data from the motor cortex of non-human primate rhesus macaque over a period of approximately one year. Through an eight-direction center-out reaching task, we found that partially degraded neural activity retains behaviour-related information available for motor decoding, and that trajectory-conditioned diffusion preserves population activity statistics, direction tuning of recorded neural units and direction-dependent population response patterns. Our offline evaluation demonstrated high trajectory-decoding correlations for the diffusion distillation framework, outperforming the other evaluated decoding models and diffusion methods. Trajectory-conditioned diffusion distillation exhibited particularly favourable decoding performance in challenging trajectory regions, such as movement endpoints. Experiments using a controlled neural simulation system showed that the diffusion distillation framework could recover behaviour-related neural structures and preserve more movement-related information. Our study highlights the potential of diffusion distillation to exploit high-dimensional neural-behavioural dynamics retained in degraded neural activity for improving motor decoding in intracortical brain-computer interfaces.",
+    "abstract_zh": "对于慢性皮层内神经记录，准确的连续运动轨迹解码需要仔细考虑神经信号的异质性以及高维神经群体活动与运动行为之间的动态关系。在此，我们提出了一种两阶段轨迹条件扩散蒸馏框架，用于从皮层内神经信号解码运动轨迹。使用512通道MERF超柔性微电极阵列，我们在大约一年的时间里从非人灵长类恒河猴的运动皮层收集神经尖峰数据。通过一个八方向中心外伸展任务，我们发现部分退化的神经活动仍然保留与行为相关的信息可用...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5100739910，2026-12-29更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "jing_jin_ecust_a58e5cc1685e7db1",
+    "global_record_id": "a58e5cc1685e7db1",
+    "scholar_id": "jing_jin_ecust",
+    "scholar_name": "金晶",
+    "scholar_ids": [
+      "jing_jin_ecust",
+      "tzyy_ping_jung"
+    ],
+    "scholar_names": [
+      "金晶",
+      "钟子平"
+    ],
+    "source_record_ids": [
+      "jing_jin_ecust_a58e5cc1685e7db1"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "jing_jin_ecust": {
+        "category_id": "bci_neural_eng",
+        "label": "脑机接口范式与神经信号解码",
+        "scholar_name": "金晶",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      },
+      "tzyy_ping_jung": {
+        "category_id": "bci_neural_eng",
+        "label": "脑机接口范式与神经信号解码",
+        "scholar_name": "钟子平",
+        "secondary_tags": [],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "金晶：脑机接口范式与神经信号解码",
+      "钟子平：脑机接口范式与神经信号解码"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "bci_neural_eng",
+    "primary_category": "脑机接口范式与神经信号解码"
+  },
+  {
     "title": "Enhanced P300-based brain-computer interface decoding via region-weighted multiscale temporal-spatial representation learning method",
     "title_en": "Enhanced P300-based brain-computer interface decoding via region-weighted multiscale temporal-spatial representation learning method",
     "title_zh": "基于区域加权多尺度时空表示学习方法的基于P300的增强型脑机接口解码",
@@ -152,7 +232,7 @@
       "Jing Jin"
     ],
     "doi": "10.1016/j.neunet.2026.109768",
-    "dblp_key": "",
+    "dblp_key": "journals/nn/LiDQWCJ27",
     "paper_url": "https://doi.org/10.1016/j.neunet.2026.109768",
     "pdf_url": "",
     "source_url": "https://openalex.org/W7221777753",
@@ -228,7 +308,7 @@
     "paper_url": "https://doi.org/10.34133/cbsystems.0746",
     "pdf_url": "https://doi.org/10.34133/cbsystems.0746",
     "source_url": "https://openalex.org/W7223047030",
-    "abstract_en": "directions. We evaluated our approach through rigorous experiments involving cursor control, ground vehicle navigation, and quadcopter operation. Results from twenty-six participants demonstrated that our BCI system could reach a median squared tracking correlation of 0.53, outperforming the best contemporary noninvasive neural cursor reported by Edelman, B. J (Science Robotics, 2019) by 400% and attain a functional fidelity comparable to their invasive counterparts in continuous tracking tasks. Notably, owing to its excellent performance, our approach could be applied in a high-cognitive-demand task, i.e., controlling a quadcopter pursuing, targeting, and photographing a moving vehicle. Thus, we established a neuronal activity patternbased coding scheme to enhance noninvasive brain control of movement, which represents the first application of neuronal coding principles to noninvasive BCIs design. This approach narrows the performance gap with invasive systems, providing a safe and practical alternative to highperformance neuroprosthetics and enabling accurate and timely movement control in both dailylife interaction systems and unmanned operation scenarios.",
+    "abstract_en": "Brain–computer interfaces (BCIs) represent a breakthrough that enables individuals to restore motor function and extend their ability to interact with external environments. Although invasive BCIs have demonstrated remarkable performance in neuroprosthetic control by directly decoding intracranial neuronal activities related to movement intention, their application is inevitably limited by surgical risks. Meanwhile, although noninvasive BCIs based on scalp electroencephalography (EEG) signals are theoretically safer for broader use, they are limited by inefficient and poor movement control performance, mainly owing to the lack of robust and efficient mapping between fine-grained movement intention and EEG signals. To address this gap, we propose emulating the natural neuronal coding mechanisms of the brain to encode movement intention into EEG signals. We found that EEG potentials modulated by visual directions exhibit both single-channel broad cosine tuning and multichannel population coding patterns, resembling the movement directional tuning distribution of neuronal firing. Building on these findings, we encoded intended movement directions into visual-direction-modulated EEG potentials and introduced a high-order multiscale discriminative analysis algorithm to decode the intended directions. We evaluated our approach through rigorous experiments involving cursor control, ground vehicle navigation, and quadcopter operation. Results from 26 participants demonstrated that our BCI system could reach a median squared tracking correlation of 0.51, outperforming the best contemporary noninvasive neural cursor reported by Edelman et al. (Science Robotics, 2019) by 400% and achieving a functional fidelity comparable to their invasive counterparts in continuous tracking tasks. Notably, owing to its excellent performance, our approach could be applied in a cognitively demanding task, i.e., controlling a quadcopter pursuing, targeting, and photographing a moving vehicle. Thus, we established a neuronal activity pattern-based coding scheme to enhance noninvasive brain control of movement, which represents the first application of neuronal coding principles to noninvasive BCI design. This approach narrows the performance gap with invasive systems, providing a safe and practical alternative to high-performance neuroprosthetics and enabling accurate and timely movement control in both daily-life interaction systems and unmanned operation scenarios.",
     "abstract_zh": "方向。我们通过严格的实验评估了我们的方法，实验包括光标控制、地面车辆导航和四旋翼飞行器操作。来自二十六名参与者的结果表明，我们的脑机接口系统在平方跟踪相关性上达到了中位数0.53，超过Edelman, B. J（Science Robotics, 2019）报告的最佳当代非侵入性神经光标400%，并在连续跟踪任务中实现了与其侵入性对照组相当的功能保真度。值得注意的是，由于其出色的性能，我们的方法可以应用于高认知负荷任务，即控制四旋翼飞行器追踪、瞄准和拍摄移动车辆。因此，我们建立了基于神经活动模式的…",
     "abstract_source": "openalex_verified",
     "cited_by_count": 0,
@@ -310,14 +390,14 @@
       "Andrzej S Cichocki"
     ],
     "doi": "10.1109/tbme.2026.3663323",
-    "dblp_key": "",
+    "dblp_key": "journals/tbe/JinWDZLC26",
     "paper_url": "https://doi.org/10.1109/tbme.2026.3663323",
     "pdf_url": "https://repository.essex.ac.uk/42846/1/sDDM-TBME-00998-2024.R4-preprint.pdf",
     "source_url": "https://openalex.org/W7128531025",
     "abstract_en": "OBJECTIVE: Brain-computer interfaces (BCIs) based on event-related potentials (ERPs) are among the most accurate and reliable BCIs. However, current mainstream classification algorithms struggle to eliminate the need for calibration and rely on expensive labeled data, limiting the practical usability of ERP based BCIs. The development of fully unsupervised algorithms is essential for the advancement of practical applications of BCI systems. METHODS: In this study, we propose a novel unsupervised classification method called sliding-window distribution distance maximization (sDDM). This algorithm utilizes sliding windows to highlight important temporal features and transforms the metric of inter-class differences from absolute distances to relative distribution distances in Mahalanobis space, while incorporating information on target event similarity from the BCI paradigm. Additionally, our proposed spatial dimensionality reduction strategy ensures smaller spatial dimensions and more prominent spatial features. RESULTS: We compare our proposed method to other state of-the-art unsupervised classification methods and evaluate it offline on our self-collected dataset, a public dataset recorded during the use of a P300 Speller by patients with ALS, and the BCI Competition III Dataset II. Our results demonstrate that our proposed method achieves the best spelling accuracy across all datasets, surpassing other unsupervised algorithms. We further explore its improvement effectiveness through ablation experiments. CONCLUSION: Our proposed method enhances the performance of unsupervised classification in ERP-based BCIs.",
     "abstract_zh": "目的：基于事件相关电位（ERP）的脑机接口（BCI）是最准确和可靠的脑机接口之一。然而，当前的主流分类算法很难消除校准的需要，并依赖昂贵的标记数据，限制了基于 ERP 的 BCI 的实际可用性。完全无监督算法的开发对于BCI系统实际应用的进步至关重要。方法：在这项研究中，我们提出了一种新颖的无监督分类方法，称为滑动窗口分布距离最大化（sDDM）。该算法利用滑动窗口突出重要的时间特征，并将类间差异的度量从绝对距离转换为 r...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 0,
+    "cited_by_count": 1,
     "topics": [
       "脑机接口与神经解码"
     ],
@@ -526,7 +606,7 @@
     "abstract_en": "Motor imagery (MI) is a popular noninvasive brain computer interface (BCI) paradigm, yet its decoding accuracy remains hindered by the inherent nonstationarity and low signal-to-noise ratio of electroencephalogram (EEG) signals. Current decoding frameworks often fail to fully exploit the intricate spatial-temporal dependencies, leading to suboptimal feature representation and the omission of latent discriminative cues. To address these challenges, we introduce a deep neural network-powered multifaceted strategy (DPMS-Net) model, a novel approach that employs dynamic convolution to unearth effective discriminative cues across multiple dimensions, including the temporal, spatial, and frequency domains. This model synergizes channel and temporal attention mechanisms to adeptly capture the salient features of EEG signals across diverse spatial-temporal dimensions, thereby mitigating the risk of omitting critical information. Furthermore, we introduce a spectral-domain analysis component that unearths subtle oscillatory signatures hidden within the EEG spectrum, providing enriched evidence for classification. We evaluated the performance of DPMS-Net on two publicly available datasets and a self-collected dataset from stroke patients. On the BCI Competition IV 2a and BCI Competition IV 2b datasets, DPMS-Net achieved subject-dependent classification accuracies of 83.93% and 88.38%, respectively, alongside subject-independent classification accuracies of 65.88% and 76.01%. In the stroke patient dataset, DPMS-Net attained a subject-dependent classification accuracy of 67.67% and a subject-independent classification accuracy of 57.58%. Experimental results indicate that DPMS-Net possesses efficient decoding capabilities and robust stability, reflecting its potential for deployment in neurorehabilitation BCI systems.",
     "abstract_zh": "运动想象（MI）是一种流行的非侵入性脑机接口（BCI）范例，但其解码精度仍然受到脑电图（EEG）信号固有的非平稳性和低信噪比的阻碍。当前的解码框架通常无法充分利用复杂的时空依赖性，导致特征表示不理想并遗漏潜在的判别线索。为了应对这些挑战，我们引入了深度神经网络驱动的多方面策略（DPMS-Net）模型，这是一种采用动态卷积来挖掘跨多个维度（包括时域、空间域和频域）的有效判别线索的新颖方法。该模型协同通道和临时...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "topics": [
       "脑机接口与神经解码"
     ],
@@ -662,12 +742,12 @@
     "doi": "10.1109/TCYB.2026.3690707",
     "dblp_key": "journals/tcyb/ZhaoDHXWWCJ26",
     "paper_url": "https://doi.org/10.1109/TCYB.2026.3690707",
-    "pdf_url": "",
+    "pdf_url": "https://repository.essex.ac.uk/43512/1/Breaking_the_Depth_Barrier_in_Motor_Imagery_Classification_via_a_Residual_Depthwise-Separable_Network.pdf",
     "source_url": "https://dblp.org/rec/journals/tcyb/ZhaoDHXWWCJ26",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "cited_by_count": 0,
+    "abstract_en": "Lightweight networks that include depthwise-separable convolution are widely used in motor imagery (MI) electroencephalogram (EEG) decoding of brain-computer interface (BCI). Many established MI classification networks are relatively shallow, preventing them from benefiting from the hierarchical feature extraction capabilities of deeper structures. Due to suboptimal residual connection structures, the mismatched residual baseline layer design, and the poor compatibility between data preprocessing and residual modules, the deepening of networks cannot be effectively combined with residual structures. This creates a depth barrier that hinders further performance improvements. To address these challenges, we propose a novel method, residual depthwise-separable deep neural network (ResDSNet), built upon an unraveled view-path analysis of residual connection structures. The analysis reveals that the residual mechanism achieves optimal performance when the layer distribution across different paths approximates a binomial distribution. Furthermore, we design a residual depthwise-separable convolution module and a tailored data-preprocessing module that effectively integrate with the residual structure, filtering noise and retaining MI task features. We evaluate ResDSNet on three publicly available datasets, including the BCI Competition IV Dataset IIa, the BCI Competition IV Dataset IIb, and the PhysioNet dataset, which collectively contain EEG signals recorded from 127 human subjects. ResDSNet achieves accuracies of 79.36%, 84.95%, and 64.13%, outperforming state-of-the-art methods by 3.16%, 1.59%, and 8.40% with statistical significance. Experimental results indicate that ResDSNet fully unlocks the hierarchical representation capabilities of deep networks for MI-EEG decoding, achieving robust performance and demonstrating substantial potential to overcome the inherent challenges in BCIs.",
+    "abstract_zh": "包括深度可分离卷积的轻量级网络在脑-机接口（BCI）的运动意图（MI）脑电图（EEG）解码中被广泛使用。许多已建立的MI分类网络相对较浅，使它们无法从更深结构的分层特征提取能力中受益。由于次优的残差连接结构、残差基线层设计不匹配以及数据预处理与残差模块之间的兼容性差，网络的加深无法与残差结构有效结合。这造成了阻碍进一步性能提升的深度障碍。为了解决这些挑战，我们提出了一种新方法，残差去...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 1,
     "topics": [
       "脑机接口与神经解码"
     ],
@@ -689,7 +769,10 @@
     ],
     "resource_ids": [],
     "code_urls": [],
-    "data_urls": [],
+    "data_urls": [
+      "https://www.bbci.de/competition/iv/",
+      "https://physionet.org/content/eegmmidb/1.0.0/"
+    ],
     "model_urls": [],
     "scholar_categories": {
       "jing_jin_ecust": {
@@ -801,7 +884,7 @@
     "abstract_en": "Steady state visual evoked potential (SSVEP)-based brain-computer interfaces have been widely studied for their fast response speeds and high information transfer rates. However, how to fully utilize the potential information of existing subjects to realize the mining of common information among different subjects and then realize the information migration in a small amount of data scenarios is a difficult problem faced by current research. In order to solve the above problems, this study proposes a deep neural network based on the pyramid squeeze attention (PSA-DNN) mechanism to enhance the performance of SSVEP-BCI through common information migration. Specifically, the band-pass filtered EEG signals were first Fourier transformed to obtain the frequency domain information; subsequently, the frequency domain information is input into a deep neural network, followed by a spatial convolution step to extract spatial domain information. In order to further enhance the quality of information extraction, a pyramid attention module is introduced into the network to realize the enhancement of frequency domain and spatial domain information. Time domain information from the EEG signals is then mined using temporal convolution. Finally, the full connectivity layer is used to output the recognition results. The model is trained in a three-stage stepped approach for SSVEP target recognition. The first stage uses data from all participants in the training set for common information learning and transfers the model parameters trained in the first stage to the network model in the second stage. In the second stage, some of the information from participants in the test set is used for fine-tuning and to mine personalized information from these new participants. The third stage uses the remaining data from participants in the test set to produce classification results. The proposed method is systematically evaluated using the Benchmark and BETA datasets, where it demonstrates favorable performance compared to established baselines. These findings contribute theoretical insights and methodological References for the application of SSVEP-based brain-computer interfaces in real-world scenarios.",
     "abstract_zh": "基于稳态视觉诱发电位（SSVEP）的脑机接口因其快速响应速度和高信息传输速率而被广泛研究。然而，如何充分利用现有主体的潜在信息，实现不同主体间共性信息的挖掘，进而实现少量数据场景下的信息迁移，是当前研究面临的难题。为了解决上述问题，本研究提出了一种基于金字塔挤压注意力（PSA-DNN）机制的深度神经网络，通过公共信息迁移来增强SSVEP-BCI的性能。具体来说，带通滤波的脑电图信号首先进行傅里叶变换以获得......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 1,
+    "cited_by_count": 2,
     "topics": [
       "脑机接口与神经解码"
     ],
@@ -865,10 +948,10 @@
     "paper_url": "https://doi.org/10.1109/TNNLS.2025.3617508",
     "pdf_url": "",
     "source_url": "https://dblp.org/rec/journals/tnn/JinQALZWC26",
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "cited_by_count": 0,
+    "abstract_en": "Training-based algorithms significantly outperform training-free methods in terms of recognition performance for steady-state visual-evoked potential (SSVEP)-based brain-computer Interfaces (BCIs). However, collecting training data requires calibration experiments that are effort-intensive and often costly. These calibration demands limit the practicality of BCI, as users (and even system operators) may experience fatigue or lose interest in continued use. Transfer learning (TL) offers an effective solution, but it typically relies on either a certain amount of target domain data or extensive source domain data. To address this limitation, we introduce the concept of cross-dataset TL in SSVEP for the first time to extract transfer knowledge from other datasets. During this process, we identified a data mismatch problem that severely compromises the generalizability of transfer knowledge. To overcome this challenge, we propose a TL-SSVEP decoding algorithm calibrated with single-trial data (TL-CSTD). Specifically, we use 2 s of 8 Hz single-trial calibration data from the target domain to obtain matched transfer templates from the source domain. These templates are then corrected to extract holistic and single-period transfer knowledge, which are subsequently employed to construct an efficient TL-SSVEP decoding model for the target subject. Experimental results on three large SSVEP datasets demonstrate that TL-CSTD effectively addresses the data mismatch problem and achieves excellent SSVEP recognition performance using only 2 s of single-trial calibration data, showing its significant application potential and practicality.",
+    "abstract_zh": "基于训练的算法在基于稳态视觉诱发电位（SSVEP）的脑机接口（BCI）的识别性能方面明显优于无需训练的方法。然而，收集训练数据需要进行校准实验，这些实验耗时且通常成本高昂。这些校准需求限制了BCI的实际应用，因为用户（甚至系统操作员）可能会感到疲劳或对持续使用失去兴趣。迁移学习（TL）提供了一种有效的解决方案，但它通常依赖于一定数量的目标域数据或大量的源域数据。为了解决这一限制，我们首次在SSVEP中引入了跨数据集TL的概念，以提取迁移知识...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 9,
     "topics": [
       "脑机接口与神经解码"
     ],
@@ -1002,7 +1085,7 @@
     "abstract_en": "In motor imagery (MI)-based brain-computer interfaces (BCIs), convolutional neural networks (CNNs) are widely employed to decode electroencephalogram (EEG) signals. However, due to their fixed kernel sizes and uniform attention to features, CNNs struggle to fully capture the time-frequency features of EEG signals. To address this limitation, this paper proposes the Multi-Domain Dynamic Weighted Network (MD-DWNet), which integrates multimodal complementary feature information across time, frequency, and spatial domains through a branch structure to enhance decoding performance. Specifically, MD-DWNet combines multi-band filtering, spatial convolution, and temporal variance calculation to extract spatial-spectral features, while a dual-scale CNN captures local spatiotemporal features at different time scales. A dynamic global filter is designed to optimize fused features, improving the adaptive modeling capability for dynamic changes in frequency band energy. A lightweight mixed attention mechanism selectively enhances salient channel and spatial features. The dual-branch joint loss function adaptively balances contributions through a task uncertainty mechanism, thereby enhancing optimization efficiency and generalization capability. Experimental results on the BCI Competition IV 2a, IV 2b, OpenBMI, and a self-collected laboratory dataset demonstrate that MD-DWNet achieves classification accuracies of 83.86%, 88.67%, 75.25% and 84.85%, respectively, outperforming several advanced methods and validating its superior performance in MI signal decoding.",
     "abstract_zh": "在基于运动想象 (MI) 的脑机接口 (BCI) 中，卷积神经网络 (CNN) 被广泛用于解码脑电图 (EEG) 信号。然而，由于其固定的内核大小和对特征的统一关注，CNN 很难完全捕获 EEG 信号的时频特征。为了解决这一限制，本文提出了多域动态加权网络（MD-DWNet），它通过分支结构集成跨时间、频率和空间域的多模态互补特征信息，以增强解码性能。具体来说，MD-DWNet 结合了多频带滤波、空间卷积和时间方差计算来提取空间光谱特征，同时双尺度...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "topics": [
       "脑机接口与神经解码",
       "多模态与大语言模型"
@@ -1394,6 +1477,74 @@
     "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
     "category_id": "eeg_affect_bench",
     "primary_category": "生理情感数据库、基准与综述"
+  },
+  {
+    "title": "Pmstgfnet: a parallel multiscale spatial-temporal feature gated fusion neural network for EEG-based motor imagery decoding",
+    "title_en": "Pmstgfnet: a parallel multiscale spatial-temporal feature gated fusion neural network for EEG-based motor imagery decoding",
+    "title_zh": "Pmstgfnet：一种用于基于EEG的运动意象解码的并行多尺度时空特征门控融合神经网络",
+    "year": 2026,
+    "venue": "Cognitive Neurodynamics",
+    "authors": [
+      "Shenao Yue",
+      "Brendan Z. Allison",
+      "Weijie Chen",
+      "Junxian Li",
+      "Xingyu Wang",
+      "Andrzej S Cichocki",
+      "Yunhe Lu",
+      "Jing Jin"
+    ],
+    "doi": "10.1007/s11571-026-10622-0",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1007/s11571-026-10622-0",
+    "pdf_url": "",
+    "source_url": "https://openalex.org/W7250030080",
+    "abstract_en": "",
+    "abstract_zh": "",
+    "abstract_source": "",
+    "cited_by_count": 0,
+    "topics": [
+      "脑机接口与神经解码"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5100739910，2026-12-29更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "jing_jin_ecust_d077a30e9a20c11f",
+    "global_record_id": "d077a30e9a20c11f",
+    "scholar_id": "jing_jin_ecust",
+    "scholar_name": "金晶",
+    "scholar_ids": [
+      "jing_jin_ecust"
+    ],
+    "scholar_names": [
+      "金晶"
+    ],
+    "source_record_ids": [
+      "jing_jin_ecust_d077a30e9a20c11f"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "jing_jin_ecust": {
+        "category_id": "eeg_affect_rec",
+        "label": "脑电情感识别与多模态生理计算",
+        "scholar_name": "金晶",
+        "secondary_tags": [
+          "脑机接口与神经解码"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "金晶：脑电情感识别与多模态生理计算"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_affect_rec",
+    "primary_category": "脑电情感识别与多模态生理计算"
   },
   {
     "title": "RUNet: A Zero-Calibration Framework for Cross-Domain EEG Decoding via Riemannian and Unsupervised Representation Learning",
@@ -2327,7 +2478,7 @@
     "abstract_en": "Interictal epileptiform discharges (IEDs) are crucial for epilepsy diagnosis and management. New electroencephalographic (EEG) devices with fewer electrodes are more accessible, but their ability to detect IEDs is uncertain. The aim of this study is to determine whether IEDs can be reliably detected in reduced-channel EEG data, enabling broader epilepsy diagnosis. Using EEG samples from 3378 patients and an external validation set of 51 patients, we trained Cyclops, a deep neural network designed to function across various channel configurations. Performance was evaluated using area under the receiver operating characteristic curve (AUROC) and other clinically relevant metrics, including IED source location sensitivity. Cyclops demonstrated strong performance even with minimal channels. AUROC for one channel was .876 (95% confidence interval [CI] = .854-.897); best configuration based on a clinically available product was .950 (95% CI = .936-.962); for the detection of focal IEDs with two local channels, AUROC values ranged from .701 (95% CI = .656-.745) to .930 (95% CI = .902-.955), with a median AUROC of .809. On the external validation set, performance ranged from .692 (95% CI = .593-.782) to .949 (95% CI = .922-.972), with a median AUROC of .846. Thus, Cyclops demonstrates that effective IED detection is possible with reduced EEG setups, enhancing accessibility and expanding epilepsy diagnosis to broader patient populations.",
     "abstract_zh": "发作间期癫痫样放电（IED）对于癫痫的诊断和治疗至关重要。电极较少的新型脑电图 (EEG) 设备更容易使用，但其检测简易爆炸装置的能力尚不确定。本研究的目的是确定是否可以在减少通道脑电图数据中可靠地检测到简易爆炸装置，从而实现更广泛的癫痫诊断。使用来自 3378 名患者的脑电图样本和 51 名患者的外部验证集，我们训练了 Cyclops，这是一种旨在跨各种通道配置运行的深度神经网络。使用受试者工作特征曲线下面积 (AUROC) 和其他临床相关指标（包括简易爆炸装置源位置敏感性）评估性能。独眼巨人展示了...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "topics": [
       "医学影像与脑疾病诊断"
     ],
@@ -2410,7 +2561,7 @@
     "abstract_en": "OBJECTIVE: Prognostication in patients with disorders of consciousness (DOCs) remains challenging because of heterogeneous etiologies, pathophysiologies and, consequently, highly variable electroencephalograms (EEGs). Here, we use EEG patterns that are well-characterizable to create a latent map that positions novel EEGs along a continuum. We asses this map as a generalizable tool to extract prognostically valuable information from long-term EEG, by predicting outcome post-cardiac arrest as a first use case. METHODS: Categorizable EEGs across the health-disease continuum (wake [W], sleep [rapid eye movement (REM), non-REM (N1, N2, N3)], ictal-interictal-continuum [lateralized and generalized periodic discharges (LPD, GPD) and lateralized and generalized rhythmic delta activity (LRDA, GRDA)], seizures [SZ], burst suppression [BS]; 20,043 patients, 288,986 EEG segments) are arranged meaningfully in a low-dimensional space via a deep neural network, resulting in a universal map of EEG (UM-EEG). We assess prognostication after cardiac arrest (576 patients, recovery or death) based on long-term EEGs represented as trajectories in this continuous embedding space. RESULTS: Classification of out-of-sample EEG match state-of-the-art artificial intelligence algorithms while extending it to the currently largest set of classes across the health-disease continuum (mean area under the receiver-operating-characteristic curve [AUROCs] 1-vs-all classification: W, 0.94; REM, 0.92; N1, 0.85; N2, 0.91; N3, 0.98; GRDA, 0.97; LRDA, 0.97; SZ, 0.87; GPD, 0.99; LPD, 0.97; BS, 0.94). UM-EEG enables outcome prediction after cardiac arrest with an AUROC of 0.86 and identifies interpretable factors governing prognosis such as the distance to healthy states over time. INTERPRETATION: UM-EEG presents a novel and physiologically meaningful representation to characterize brain states along the health-disease continuum. It offers new opportunities for personalized, long-term monitoring and prognostication. ANN NEUROL 2025;98:357-368.",
     "abstract_zh": "目的：由于病因、病理生理各异，意识障碍（DOCs）患者的预后仍然具有挑战性，因此脑电图（EEGs）表现高度可变。在此，我们使用可良好表征的EEG模式创建一个潜在图谱，将新的EEG沿连续体进行定位。我们评估该图谱作为一个可推广工具，用于从长期EEG中提取具有预后价值的信息，以心脏骤停后的结果预测作为首个使用案例。方法：涵盖健康-疾病连续体的可分类EEG（清醒[W]，睡眠[快速眼动(REM)、非快速眼动(N1、N2、N3)]，发作-发作间连续体[侧化及弥漫性周期放电(LPD、GPD)和侧化...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 7,
+    "cited_by_count": 12,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5100739910，2026-12-03更新）",
     "status": "已索引出版记录",
@@ -2602,7 +2753,7 @@
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 1,
+    "cited_by_count": 2,
     "topics": [
       "脑机接口与神经解码"
     ],
@@ -2667,7 +2818,7 @@
     "abstract_en": "OBJECTIVE: The motion trajectory prediction (MTP) based brain-computer interface (BCI) leverages electroencephalography (EEG) signals to reconstruct the three-dimensional trajectory of upper limb motion, which is pivotal for the advancement of prosthetic devices that can assist motor-disabled individuals. Most research focused on improving the performance of regression models while neglecting the correlation between the implicit information extracted from EEG features across various frequency bands with limb kinematics. Current work aims to identify key channels that capture information related to various motion execution movements from different frequency bands and reconstruct three-dimensional motion trajectories based on EEG features. METHODS: We propose an interpretable motion trajectory regression framework that extracts bandpower features from different frequency bands and concatenates them into multi-band fusion features. The extreme gradient boosting regression model with Bayesian optimization and Shapley additive explanation methods are introduced to provide further explanation. RESULTS: The experimental results demonstrate that the proposed method achieves a mean Pearson correlation coefficient (PCC) value of 0.452, outperforming traditional regression models. CONCLUSION: Our findings reveal that the contralateral side contributes the most to motion trajectory regression than the ipsilateral side which improves the clarity and interpretability of the motion trajectory regression model. Specifically, the feature from channel C5 in the Mu band is crucial for the movement of the right hand, while the feature from channel C3 in the Beta band plays a vital role. SIGNIFICANCE: This work provides a novel perspective on the comprehensive study of movement disorders.",
     "abstract_zh": "目的：基于运动轨迹预测（MTP）的脑机接口（BCI）利用脑电图（EEG）信号重建上肢运动的三维轨迹，这对于帮助运动障碍人士的假肢装置的进步至关重要。大多数研究侧重于提高回归模型的性能，而忽略了从不同频段的脑电图特征中提取的隐式信息与肢体运动学之间的相关性。目前的工作旨在识别从不同频段捕获与各种运动执行动作相关的信息的关键通道，并基于脑电图特征重建三维运动轨迹。我...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "topics": [
       "脑机接口与神经解码"
     ],
@@ -2937,7 +3088,7 @@
     "abstract_en": "The decoding method based on training sample is utilized to effectively improve the recognition ability for steady-state visual evoked potential (SSVEP)-based brain-computer interfaces (BCIs). However, these methods are not adapted to fast calibration scenarios because their performance degrades as the number of calibration trials decreases. For fast calibration scenarios, we proposed a multivisual source aliasing matrix estimation task-related component analysis (MVSAME-TRCA) method, which can simultaneously exploit the common information of the source aliasing matrix and the spatial filter across a peripheral visual stimulus (PVS). Experiment results show that the MVSAME-TRCA method outperforms the state-of-the art (SOTA) method such as ensemble TRCA approach (eTRCA), ePRCA, and same-eTRCA in a fast calibration scenario in the two public datasets. Notably, our approach only needs 28 s to calibrate 40 targets in the two public datasets and achieves an averaged information transfer rates (ITRs) of$248.78~\\pm ~86.47$bits/min and$186.86~\\pm ~100.32$bits/min, respectively. This research greatly reduces the need for individualized calibration for SSVEP system and is conducive to the development of practical plug and play SSVEP-BCI.",
     "abstract_zh": "利用基于训练样本的解码方法，有效提高基于稳态视觉诱发电位（SSVEP）的脑机接口（BCI）的识别能力。然而，这些方法不适合快速校准场景，因为它们的性能随着校准试验次数的减少而降低。对于快速校准场景，我们提出了一种多视觉源混叠矩阵估计任务相关成分分析（MVSAME-TRCA）方法，该方法可以同时利用源混叠矩阵和外围视觉刺激（PVS）上的空间滤波器的公共信息。实验结果表明，MVSAME-TRCA 方法优于最先进的 (SOTA) 方法，例如 e...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 1,
+    "cited_by_count": 2,
     "topics": [
       "脑机接口与神经解码"
     ],
@@ -3006,7 +3157,7 @@
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 2,
+    "cited_by_count": 4,
     "topics": [
       "脑机接口与神经解码"
     ],
@@ -3141,7 +3292,7 @@
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "topics": [
       "脑机接口与神经解码"
     ],

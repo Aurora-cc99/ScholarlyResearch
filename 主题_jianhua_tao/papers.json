@@ -1,5 +1,69 @@
 [
   {
+    "title": "Edge-Pruned Global Context Modeling for Text-Attributed Graphs Representation Learning",
+    "title_en": "Edge-Pruned Global Context Modeling for Text-Attributed Graphs Representation Learning",
+    "title_zh": "边缘修剪的全局上下文建模用于文本属性图表示学习",
+    "year": 2026,
+    "venue": "Frontiers in artificial intelligence and applications",
+    "authors": [
+      "Zhuangwei Liu",
+      "Zhengqi Wen",
+      "Cunhang Fan",
+      "Jianhua Tao"
+    ],
+    "doi": "10.3233/faia260995",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.3233/faia260995",
+    "pdf_url": "https://doi.org/10.3233/faia260995",
+    "source_url": "https://openalex.org/W7223181951",
+    "abstract_en": "Text-attributed graphs (TAGs) are ubiquitous in real-world applications, yet existing representation learning methods often suffer from two critical limitations: the isolation of local textual encoding from global structural aggregation, and the prevalence of semantically irrelevant edges that introduce noise and cause semantic-structural misalignment. To address these challenges, we propose a novel framework that jointly performs semantic-aware edge pruning and global-contextual modeling. First, we leverage an instruction-tuned large language model (LLM) to assess the semantic relevance of each edge, pruning those with low relevance to produce a purified, sparse graph structure. Subsequently, on this pruned graph, we concatenate each node’s textual attributes with those of its sampled neighbors, feed the sequence into a pretrained language model (LM) to obtain contextual embeddings, and finally refine these representations with a lightweight graph neural network (GNN). Extensive experiments on five benchmark datasets demonstrate that our method consistently outperforms state-of-the-art baselines while significantly improving efficiency, reducing training time and GPU memory consumption.",
+    "abstract_zh": "文本属性图（TAGs）在现实世界的应用中无处不在，但现有的表示学习方法往往存在两个关键局限：局部文本编码与全局结构聚合之间的孤立，以及语义不相关边的普遍存在，这些边会引入噪声并导致语义与结构的不匹配。为了解决这些挑战，我们提出了一个新颖的框架，该框架联合执行语义感知的边裁剪和全局上下文建模。首先，我们利用经过指令调优的大型语言模型（LLM）评估每条边的语义相关性，裁剪低相关性的边以生成纯净的稀疏图结构。随后，在该裁剪后的图上，我们将每个节点的...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "多模态与大语言模型"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5112613657，2026-12-29更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "jianhua_tao_475b513dec69dd17",
+    "global_record_id": "475b513dec69dd17",
+    "scholar_id": "jianhua_tao",
+    "scholar_name": "陶建华",
+    "scholar_ids": [
+      "jianhua_tao"
+    ],
+    "scholar_names": [
+      "陶建华"
+    ],
+    "source_record_ids": [
+      "jianhua_tao_475b513dec69dd17"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "jianhua_tao": {
+        "category_id": "eeg_foundation",
+        "label": "脑电基础模型与通用解码",
+        "scholar_name": "陶建华",
+        "secondary_tags": [
+          "多模态与大语言模型"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "陶建华：脑电基础模型与通用解码"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_foundation",
+    "primary_category": "脑电基础模型与通用解码"
+  },
+  {
     "title": "Edit Content, Preserve Acoustics: Imperceptible Text-Based Speech Editing via Self-Consistency Rewards",
     "title_en": "Edit Content, Preserve Acoustics: Imperceptible Text-Based Speech Editing via Self-Consistency Rewards",
     "title_zh": "编辑内容，保持声学效果：通过自我一致性奖励进行难以察觉的基于文本的语音编辑",
@@ -16,15 +80,17 @@
     "doi": "10.21437/INTERSPEECH.2026-1186",
     "dblp_key": "conf/interspeech/RenYTWXW26",
     "paper_url": "https://doi.org/10.21437/INTERSPEECH.2026-1186",
-    "pdf_url": "",
+    "pdf_url": "https://www.isca-archive.org/interspeech_2026/ren26e_interspeech.pdf",
     "source_url": "https://dblp.org/rec/conf/interspeech/RenYTWXW26.html",
     "openalex_id": "",
     "openalex_author_id": "",
-    "cited_by_count": 0,
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "topics": [],
+    "cited_by_count": 4,
+    "abstract_en": "Imperceptible text-based speech editing modifies spoken content through transcript manipulation while preserving acoustic continuity. Prior acoustic-space approaches suffer from content–style entanglement, causing unstable generation and boundary artifacts. We introduce a framework guided by the principle 'Edit Content, Preserve Acoustics'. Editing is conducted in a stable semantic space, while acoustic realization is handled by a Flow Matching decoder. To ensure perceptual consistency, we propose Self-Consistency Rewards Group Relative Policy Optimization, which leverages a pre-trained Text-to-Speech model as an implicit critic, together with intelligibility and duration constraints. Experiments demonstrate consistent improvements over state-of-the-art autoregressive and non-autoregressive baselines in intelligibility, robustness, and perceptual quality.",
+    "abstract_zh": "难以察觉的基于文本的语音编辑通过操纵文字稿来修改语音内容，同时保持声学连续性。此前的声学空间方法存在内容与风格纠缠问题，导致生成不稳定以及边界伪影。我们提出了一个以“编辑内容，保留声学”为原则的框架。编辑在稳定的语义空间中进行，而声学实现由流匹配解码器处理。为了确保感知一致性，我们提出了自一致性奖励组相对策略优化方法，该方法利用预训练的文本转语音模型作为隐式评价者，同时结合可懂度和时长约束。实验表明，相较于现有方法有一致性的改进...",
+    "abstract_source": "openalex_verified",
+    "topics": [
+      "强化学习与决策优化"
+    ],
     "verification": "DBLP官方SPARQL作者身份核验记录（PID: 46/2916-1）",
     "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql",
@@ -321,7 +387,7 @@
     "openalex_author_id": "https://openalex.org/A5112613657",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 10,
+    "cited_by_count": 11,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -483,7 +549,7 @@
     "source_url": "https://dblp.org/rec/journals/eaai/ChenLWLWTC26.html",
     "openalex_id": "https://openalex.org/W4411625143",
     "openalex_author_id": "",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
@@ -782,7 +848,7 @@
     "source_url": "https://dblp.org/rec/journals/corr/abs-2602-01064.html",
     "openalex_id": "",
     "openalex_author_id": "",
-    "cited_by_count": 0,
+    "cited_by_count": 15,
     "abstract_en": "Knowledge distillation has emerged as a pivotal technique for transferring knowledge from stronger large language models (LLMs) to smaller, more efficient models. However, traditional distillation approaches face challenges related to knowledge conflicts and high resource demands, particularly when leveraging multiple teacher models. In this paper, we introduce the concept of \\textbf{Knowledge Purification}, which consolidates the rationales from multiple teacher LLMs into a single rationale, thereby mitigating conflicts and enhancing efficiency. To investigate the effectiveness of knowledge purification, we further propose five purification methods from various perspectives. Our experiments demonstrate that these methods not only improve the performance of the distilled model but also effectively alleviate knowledge conflicts. Moreover, router-based methods exhibit robust generalization capabilities, underscoring the potential of innovative purification techniques in optimizing multi-teacher distillation and facilitating the practical deployment of powerful yet lightweight models.",
     "abstract_zh": "知识蒸馏已成为将知识从更强大的大型语言模型 (LLM) 转移到更小、更高效的模型的关键技术。然而，传统的蒸馏方法面临着与知识冲突和高资源需求相关的挑战，特别是在利用多个教师模型时。在本文中，我们引入了\\textbf{知识纯化}的概念，它将多个大语言模型教师的基本原理合并为一个基本原理，从而减轻冲突并提高效率。为了研究知识净化的有效性，我们从不同角度进一步提出了五种净化方法。我们的实验...",
     "abstract_source": "arxiv_api",
@@ -914,7 +980,7 @@
     "source_url": "https://dblp.org/rec/journals/tcsv/NiuSHTS26.html",
     "openalex_id": "https://openalex.org/W4414404734",
     "openalex_author_id": "",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "abstract_en": "Physiological studies have shown that differences between depressed and healthy individuals are manifested in the audio and video modalities. Hence, some researchers have combined local and global information from audio or video modality to obtain the unimodal representation. Attention mechanisms or Multi-Layer Perceptrons (MLPs) are then used to complete the fusion of different representations. However, attention mechanisms or MLPs is essentially a linear aggregation manner, and lacks the ability to explore the element-wise interaction between local and global representations within and across modalities, which affects the accuracy of estimating the depression severity. To this end, we propose a Representation Interaction (RI) module, which uses the mutual linear adjustment to achieve element-wise interaction between representations. Thus, the RI module can be seen as an mutual observation of two representations, which helps to achieve complementary advantages and improve the model’s ability to characterize depression cues. Furthermore, since the interaction process generates multiple representations, we propose a Multi-representation Prediction (MP) module. This module implements multi-representation vectorization in a hierarchical manner from summarizing a single representation to aggregating multiple representations, and adopts the attention mechanism to obtain the estimation of an individual depression severity. In this way, we use the RI and MP modules to construct the Multimodal Local Global Interaction (MLGI) network. The experimental performance on AVEC 2013 and AVEC 2014 depression datasets demonstrates the effectiveness of our method.",
     "abstract_zh": "生理学研究表明，抑郁症和健康个体之间的差异体现在音频和视频方式上。因此，一些研究人员将来自音频或视频模态的局部和全局信息结合起来以获得单峰表示。然后使用注意力机制或多层感知器（MLP）来完成不同表示的融合。然而，注意力机制或MLP本质上是一种线性聚合方式，缺乏探索模态内部和跨模态的局部和全局表征之间元素交互的能力，这影响了估计抑郁症严重程度的准确性。为此，我们提倡...",
     "abstract_source": "openalex_doi",
@@ -1028,7 +1094,7 @@
     "openalex_author_id": "https://openalex.org/A5135670889",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 3,
+    "cited_by_count": 7,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "arXiv exact normalized-title match",
@@ -1188,7 +1254,7 @@
     "source_url": "https://dblp.org/rec/conf/aaai/WuFZZLLSJWT26.html",
     "openalex_id": "https://openalex.org/W7139034623",
     "openalex_author_id": "https://openalex.org/A5112613657",
-    "cited_by_count": 8,
+    "cited_by_count": 40,
     "abstract_en": "Multimodal large language models excel across diverse domains but struggle with complex visual reasoning tasks. To enhance their reasoning capabilities, current approaches typically rely on explicit search or post-training techniques. However, search-based methods suffer from computational inefficiency due to extensive solution space exploration, while post-training methods demand substantial data, computational resources, and often exhibit training instability. To address these challenges, we propose **AStar**, a training-free, **A**utomatic **S**tructured **t**hinking paradigm for multimod**a**l **r**easoning. Specifically, we introduce novel \"thought cards\", a lightweight library of high-level reasoning patterns abstracted from prior samples. For each test problem, AStar adaptively retrieves the optimal thought cards and seamlessly integrates these external explicit guidelines with the model’s internal implicit reasoning capabilities. Compared to previous methods, AStar eliminates computationally expensive explicit search and avoids additional complex post-training processes, enabling a more efficient reasoning approach. Extensive experiments demonstrate that our framework achieves 53.9% accuracy on MathVerse (surpassing GPT-4o's 50.2%) and 32.7% on MathVision (outperforming GPT-4o's 30.4%). Further analysis reveals the remarkable transferability of our method: thought cards generated from mathematical reasoning can also be applied to other reasoning tasks, even benefiting general visual perception and understanding. AStar serves as a plug-and-play test-time inference method, compatible with other post-training techniques, providing an important complement to existing multimodal reasoning approaches.",
     "abstract_zh": "多模态大语言模型在不同领域表现出色，但在处理复杂的视觉推理任务时遇到困难。为了增强推理能力，当前的方法通常依赖于显式搜索或后训练技术。然而，由于广泛的解决方案空间探索，基于搜索的方法面临计算效率低下的问题，而训练后方法需要大量数据、计算资源，并且经常表现出训练不稳定。为了应对这些挑战，我们提出**AStar**，这是一种免训练、**自动**结构化**t**多模**a**l **r**推理的思维范式。具体来说，我们介绍新颖的“思想卡”，这是一个轻量级的高...",
     "abstract_source": "openalex_verified",
@@ -1432,7 +1498,7 @@
     "source_url": "https://dblp.org/rec/journals/pr/ZhouXWLTWLLZXQ26.html",
     "openalex_id": "https://openalex.org/W7156057058",
     "openalex_author_id": "",
-    "cited_by_count": 0,
+    "cited_by_count": 2,
     "abstract_en": "",
     "abstract_zh": "",
     "abstract_source": "",
@@ -1540,7 +1606,7 @@
     "openalex_author_id": "https://openalex.org/A5058509635",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 27,
+    "cited_by_count": 29,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "代表论文/官方页面",
@@ -2117,7 +2183,7 @@
     "source_url": "https://dblp.org/rec/journals/corr/abs-2605-22177.html",
     "openalex_id": "",
     "openalex_author_id": "",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "abstract_en": "The proliferation of large language models (LLMs) and modular skills has endowed autonomous agents with increasingly powerful capabilities. Existing frameworks typically rely on monolithic LLMs and fixed logic to interface with these skills. This gives rise to a critical bottleneck: different LLMs offer distinct advantages across diverse domains, yet current frameworks fail to exploit the complementary strengths of models and skills, thereby limiting their performance on downstream tasks. In this paper, we present Maestro (Multimodal Agent for Expert-Skill Targeted Reinforced Orchestration), a Reinforcement Learning (RL)-driven orchestration framework that reframes heterogeneous multimodal tasks as a sequential decision-making process over a hierarchical model-skill registry. Rather than consolidating all knowledge into a single model, Maestro trains a lightweight policy to dynamically compose ensembles of frozen expert models and a two-tier skill library, deciding at each step whether to invoke an external expert, which model-skill pair to select, and when to terminate. The policy is optimized via outcome-based RL, requiring no step-level supervision. We evaluate Maestro across ten representative multimodal benchmarks spanning mathematical reasoning, chart understanding, high-resolution perception, and domain-specific analysis. With only a 4B orchestrator, Maestro achieves an average accuracy of 70.1%, surpassing both GPT-5 (69.3%) and Gemini-2.5-Pro (68.7%). Crucially, the learned coordination policy generalizes to unseen models and skills without retraining: augmenting the registry with out-of-domain experts yields a 59.5% average on four challenging benchmarks, outperforming all closed-source baselines. Maestro further maintains high computational efficiency with low latency. The source code is available at https://github.com/jinyangwu/Maestro.",
     "abstract_zh": "大语言模型（LLM）和模块化技能的激增赋予了自主智能体越来越强大的能力。现有框架通常依赖于整体大语言模型和固定逻辑来与这些技能交互。这就产生了一个关键瓶颈：不同的大语言模型在不同领域提供独特的优势，但当前的框架无法利用模型和技能的互补优势，从而限制了它们在下游任务上的表现。在本文中，我们提出了 Maestro（用于专家技能目标强化编排的多模态智能体），这是一种强化学习 (RL) 驱动的编排框架，可重构异构多模态...",
     "abstract_source": "arxiv_api",
@@ -2238,7 +2304,7 @@
     "openalex_author_id": "https://openalex.org/A5135670889",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 15,
+    "cited_by_count": 31,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "arXiv exact normalized-title match",
@@ -2272,7 +2338,8 @@
       "erik_cambria",
       "xiaojiang_peng",
       "zebang_cheng",
-      "zhi_qi_cheng"
+      "zhi_qi_cheng",
+      "ziyu_jia"
     ],
     "scholar_names": [
       "陶建华",
@@ -2283,7 +2350,8 @@
       "Erik Cambria",
       "彭小江",
       "程泽邦",
-      "Zhi-Qi Cheng"
+      "Zhi-Qi Cheng",
+      "贾子瑜"
     ],
     "source_record_ids": [
       "jianhua_tao_0a595a9c5e70",
@@ -2423,6 +2491,21 @@
         ],
         "confidence": "medium",
         "note": ""
+      },
+      "ziyu_jia": {
+        "category_id": "eeg_affect",
+        "label": "情感脑电与多模态生理信号",
+        "scholar_name": "贾子瑜",
+        "secondary_tags": [
+          "情感计算",
+          "语音与对话",
+          "多模态情感理解",
+          "人机交互",
+          "情感智能",
+          "脑电情感计算与脑机接口"
+        ],
+        "confidence": "medium",
+        "note": ""
       }
     },
     "global_record_id": "ddce5ddae6a2dfb0",
@@ -2435,7 +2518,8 @@
       "Erik Cambria：自然语言处理、多模态学习与通用方法",
       "彭小江：情感与大模型评测基准、数据集及综述",
       "程泽邦：情感与大模型评测基准、数据集及综述",
-      "Zhi-Qi Cheng：情感数据集、基准与评测"
+      "Zhi-Qi Cheng：情感数据集、基准与评测",
+      "贾子瑜：情感脑电与多模态生理信号"
     ],
     "dblp_key": "journals/corr/abs-2604-19417",
     "pdf_url": "https://doi.org/10.1145/3767308.3838604",
@@ -2487,7 +2571,7 @@
     "openalex_author_id": "https://openalex.org/A5027572653",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 95,
+    "cited_by_count": 101,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -2628,7 +2712,7 @@
     "source_url": "https://dblp.org/rec/conf/cvpr/SongZYLTZY26.html",
     "openalex_id": "",
     "openalex_author_id": "",
-    "cited_by_count": 11,
+    "cited_by_count": 15,
     "abstract_en": "We introduce MetricHMSR, a novel framework for recovering metric human meshes and 3D scenes from a single monocular image. Existing methods struggle to recover metric scale due to monocular scale ambiguity and weak-perspective camera assumptions. Moreover, their fully coupled feature representations make it difficult to disentangle local pose from global translation, often requiring multi-stage pipelines that introduce accumulated errors. To address these challenges, we propose MetricHMR (Metric Human Mesh Recovery), which incorporates a bounding camera ray map representation to provide explicit metric cues for human reconstruction,together with a Human Mixture-of-Experts (HumanMoE) that dynamically routes image features to specialized experts, enabling the disentangled perception of local human pose and global metric position. Leveraging the recovered metric human as a geometric anchor, we further refine monocular metric depth estimation to achieve more accurate 3D alignment between humans and scenes.Comprehensive experiments demonstrate that our method achieves state-of-the-art performance on both human mesh recovery and metric human-scene reconstruction. Project Page: https://Metaverse-AI-Lab-THU.github.io/MetricHMSR.",
     "abstract_zh": "我们提出了 MetricHMSR，一个从单张单目图像恢复度量人类网格和 3D 场景的新框架。现有方法由于单目尺度不确定性和弱透视相机假设，难以恢复度量尺度。此外，它们完全耦合的特征表示使得从全局平移中解耦局部姿态变得困难，通常需要多阶段管道，这会引入累积误差。为了解决这些挑战，我们提出了 MetricHMR（度量人类网格恢复），该方法引入了边界相机光线图表示，为人类重建提供明确的度量线索，同时结合了人体专家混合（HumanMoE），能够动态地将图像特征路由到专门的专家...",
     "abstract_source": "openalex_verified",
@@ -3059,7 +3143,7 @@
     "source_url": "https://dblp.org/rec/journals/corr/abs-2606-26790.html",
     "openalex_id": "",
     "openalex_author_id": "",
-    "cited_by_count": 0,
+    "cited_by_count": 57,
     "abstract_en": "Outcome-based reinforcement learning provides a stable optimization backbone for language agents, but its sparse trajectory-level rewards provide little guidance on which intermediate decisions should be reinforced or suppressed. On-policy self-distillation offers dense token-level supervision, yet existing skill-conditioned variants often rely on external skill memories or retrieved privileged context, which are costly to maintain and can be mismatched with the state distribution induced by the current policy in multi-turn interaction. We propose \\textbf{OPID} (\\textbf{O}n-\\textbf{P}olicy Sk\\textbf{i}ll \\textbf{D}istillation), a framework that extracts skill supervision directly from completed on-policy trajectories. OPID represents trajectory hindsight as hierarchical skills: episode-level skills capture global workflows or failure-avoidance rules, while step-level skills capture local decision knowledge at critical timesteps. A critical-first routing mechanism uses step-level skills when critical decisions are identified and falls back to episode-level skills as default guidance otherwise. The selected skill is injected into the interaction history, allowing the old policy to re-score the same sampled response under both original and skill-augmented contexts. The resulting log-probability shift yields a token-level self-distillation advantage, which is combined with the outcome advantage for policy optimization. OPID thus preserves RL as the primary training objective while introducing dense, distribution-matched hindsight supervision. Experiments on ALFWorld, WebShop and Search-based QA demonstrate that OPID generally improves agent performance, sample efficiency, and robustness over outcome-only RL and existing skill-distillation baselines. Our code is available at https://github.com/jinyangwu/OPID/tree/main.",
     "abstract_zh": "基于结果的强化学习为语言智能体提供了稳定的优化主干，但其稀疏的轨迹级奖励几乎无法提供关于应该强化或抑制哪些中间决策的指导。策略自蒸馏提供了密集的Token级监督，但现有的技能条件变体通常依赖于外部技能记忆或检索到的特权上下文，维护成本高昂，并且可能与多轮交互中当前策略引起的状态分布不匹配。我们提出 \\textbf{OPID} (\\textbf{O}n-\\textbf{P}olicy Sk\\textbf{i}ll \\textbf{D}istillation)，一个直接从复杂的数据中提取技能监督的框架。",
     "abstract_source": "arxiv_api",
@@ -3378,7 +3462,7 @@
     "source_url": "https://dblp.org/rec/journals/corr/abs-2607-14777.html",
     "openalex_id": "",
     "openalex_author_id": "",
-    "cited_by_count": 0,
+    "cited_by_count": 71,
     "abstract_en": "Large language models are increasingly trained as interactive agents for long-horizon tasks involving multi-turn interaction, tool use, and environment feedback. Outcome-based reinforcement learning (RL) provides a practical optimization paradigm, but its sparse trajectory-level rewards offer limited guidance on intermediate decisions, leaving a supervision gap between episode-level outcomes and token-level policy learning. We propose SEED (SElf-Evolving On-Policy Distillation), a self-evolving framework that converts completed on-policy trajectories into training-time hindsight skills and distills their behavioral effect back into the policy model. SEED first fine-tunes the policy to analyze completed trajectories and generate natural-language skills that capture reusable workflows, decisive observations, or failure-avoidance rules. During RL, the current policy both collects trajectories and serves as the analyzer that extracts hindsight skills from them. Policy updates therefore improve subsequent decision making and skill analysis together, allowing hindsight supervision to evolve with the policy. SEED then re-scores the sampled actions under ordinary and skill-augmented contexts, converting the skill-induced probability shift into a dense token-level on-policy distillation signal. This signal is jointly optimized with outcome-based RL, keeping the auxiliary supervision aligned with the current trajectory distribution. Extensive experiments on text-based and vision-based agentic tasks show that SEED consistently improves performance and sample efficiency, exhibiting robust generalization to unseen scenarios. Our code is available at https://github.com/jinyangwu/SEED.",
     "abstract_zh": "大型语言模型越来越多地被训练为交互式智能体，用于涉及多轮交互、工具使用和环境反馈的长期任务。基于结果的强化学习（RL）提供了一种实用的优化范式，但其稀疏的轨迹级奖励对中间决策的指导有限，在情节级结果和Token级策略学习之间留下了监督差距。我们提出了 SEED（SElf-Evolving On-Policy Distillation），这是一种自我进化框架，可将完整的在政策轨迹转换为训练时的后见之明技能，并将其行为效果提炼回政策模型。 SEED 首先对政策进行微调，以分析...",
     "abstract_source": "arxiv_api",
@@ -3601,18 +3685,20 @@
       "Zhengqi Wen",
       "Jianhua Tao"
     ],
-    "doi": "",
+    "doi": "10.18653/2026.emnlp-main.126",
     "dblp_key": "conf/emnlp/WuCSLYFYZLWT26",
     "paper_url": "https://aclanthology.org/2026.emnlp-main.126/",
-    "pdf_url": "",
+    "pdf_url": "https://aclanthology.org/2026.emnlp-main.126.pdf",
     "source_url": "https://dblp.org/rec/conf/emnlp/WuCSLYFYZLWT26.html",
     "openalex_id": "",
     "openalex_author_id": "",
-    "cited_by_count": 0,
-    "abstract_en": "",
-    "abstract_zh": "",
-    "abstract_source": "",
-    "topics": [],
+    "cited_by_count": 1,
+    "abstract_en": "Reinforcement learning (RL) for long-horizon agents faces two key challenges. First, parallel linear rollouts tend to converge toward homogeneous reasoning patterns, leading to cognitive-mode collapse. Second, existing methods refine credit assignment along only a single dimension, making it difficult to simultaneously achieve state-aligned comparison and meta-reasoning discrimination. We propose STARK (**S**trategic and **T**actical **A**dvantage **R**einforcement via Confidence Guided **K**eypoint Exploration) to resolve both issues. STARK performs corrective exploration through confidence-driven branching at uncertain decision points and injects reflection into new branches. To empower these keypoint-expanded trajectories, STARK introduces a dual-track strategic and tactical advantage estimator: The strategic track compares reasoning modes under shared environmental observations, while the tactical track evaluates execution quality within each meta-reasoning tag group. Extensive experiments on ALFWorld, ScienceWorld, and WebShop show that STARK consistently outperforms strong baselines across model scales and task domains, and enables a 1.5B model to surpass GPT-5 on the out-of-domain settings.",
+    "abstract_zh": "长期视野智能体的强化学习（RL）面临两个关键挑战。首先，平行线性展开往往趋向于相似的推理模式，导致认知模式崩溃。其次，现有方法仅沿单一维度优化信贷分配，使得同时实现状态对齐比较和元推理区分变得困难。我们提出了 STARK（**S**trategic and **T**actical **A**dvantage **R**einforcement via Confidence Guided **K**eypoint Exploration，即通过置信度引导的关键点探索进行战略和战术优势强化）来解决这两个问题。STARK 通过在不确定决策点进行置信驱动的分支探索，并向新分支注入反思，从而执行纠正性探索。为了增强这些关键点扩展的轨迹，STARK 引入了...",
+    "abstract_source": "openalex_verified",
+    "topics": [
+      "强化学习与决策优化"
+    ],
     "verification": "DBLP官方SPARQL作者身份核验记录（PID: 213/7387-4）",
     "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql",
@@ -3685,7 +3771,7 @@
     "source_url": "https://dblp.org/rec/journals/corr/abs-2606-30251.html",
     "openalex_id": "",
     "openalex_author_id": "",
-    "cited_by_count": 15,
+    "cited_by_count": 17,
     "abstract_en": "Agentic multimodal models perform diverse operations on an image via code and reason over the returned view, an effective paradigm for fine-grained visual question answering. However, code operations can be useful, redundant, or misleading. Outcome-only rewards cannot precisely distinguish these cases, and existing process rewards either fail to attribute final correctness to individual tool calls, or require an external judge model. To address this, we introduce Tool-Augmented Credit Optimization (TACO), a GRPO variant for code-tool agents built on two coupled advantage channels. The first, Differential Answer-Probe Reward (DAPR), is a self-supervised, judge-free tool-contribution advantage that credits each tool call by its own effect on answering correctly. Probe tokens inserted into the model's reasoning elicit its predictions with and without the tool, and the difference in outcome reward is taken as the call's value: positive for a useful call, negative for a misleading one, and zero for one that changes nothing. This reuses the existing answer checker with no auxiliary judge, and, being a difference rather than an absolute probe score, is naturally robust to probe-hacking. The second is the outcome advantage from the final answer, distributed by Outcome-Gated Advantage Routing (OGAR): a parameter-free rule that, conditioned on the call's outcome, delivers this credit only to the responsible segments, suppressing wasted tool calls without any cost term. We train TACO through a two-stage SFT+RL pipeline. Extensive experiments across perception, reasoning, and general multimodal benchmarks show that it yields consistent accuracy gains and learns to invoke its tools only when they help.",
     "abstract_zh": "智能体多模态模型通过代码和对返回视图的推理对图像执行多种操作，这是细粒度视觉问答的有效范例。然而，代码操作可能是有用的、多余的或误导性的。仅结果奖励无法精确区分这些情况，并且现有的流程奖励要么无法将最终正确性归因于各个工具调用，要么需要外部判断模型。为了解决这个问题，我们引入了工具增强信用优化（TACO），这是一种构建在两个耦合优势通道上的代码工具智能体的 GRPO 变体。第一个，差异答案探索奖励（DAPR），是一种自我监督、无需判断的工具贡献优势......",
     "abstract_source": "arxiv_api",
@@ -3808,6 +3894,74 @@
     "primary_category": "脑电基础模型与通用解码"
   },
   {
+    "title": "VISTA: Visually Guided Acoustic Transfer Filtering for 360-Degree Video-to-Spatial-Audio Generation",
+    "title_en": "VISTA: Visually Guided Acoustic Transfer Filtering for 360-Degree Video-to-Spatial-Audio Generation",
+    "title_zh": "VISTA：用于360度视频到空间音频生成的视觉引导声学传输滤波",
+    "year": 2026,
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "authors": [
+      "Guanjun Li",
+      "Zhengqi Wen",
+      "Jianhua Tao",
+      "Jiangyan Yi",
+      "Bin Liu",
+      "Ruibo Fu",
+      "Jiayi He",
+      "Xuefei Liu"
+    ],
+    "doi": "10.1109/tpami.2026.3761821",
+    "dblp_key": "",
+    "paper_url": "https://doi.org/10.1109/tpami.2026.3761821",
+    "pdf_url": "https://doi.org/10.1109/tpami.2026.3761821",
+    "source_url": "https://openalex.org/W7249927304",
+    "abstract_en": "Generating first-order ambisonics (FOA) spatial audio from silent 360-degree videos is an important and challenging problem for immersive media creation. Existing 360-degree video-to-spatial-audio generation (360V2SA) methods mainly rely on implicit neural mapping from 2D visual observations to FOA signals, while largely overlooking the directional structure involved in sound emission, acoustic interaction, and FOA formation. In this paper, we propose VISTA, a visually guided acoustic transfer filtering framework that reformulates 360V2SA as a direction-aware spatial audio-visual modeling problem with physics-inspired spatial inductive bias. Specifically, VISTA first decomposes each panoramic frame into cube-map views and uses a pretrained video-to-audio model to generate direction-specific pseudo-audio as source signals. It then constructs a visually guided acoustic graph, on which visually conditioned frequency-domain transfer filters are estimated to approximate direct and cross-directional acoustic interactions. Finally, the filtered signals are converted into FOA channels through a structured six-direction FOA composition. To support learning, we further introduce a joint training objective that regularizes both semantic fidelity and spatial accuracy. Extensive experiments show that VISTA achieves competitive semantic and spatial performance with only 7M task-specific trainable parameters. It also demonstrates superior data efficiency, surpassing full-data baselines on most metrics with only 10% of the training data, and shows favorable cross-domain generalization.",
+    "abstract_zh": "从静音的 360 度视频生成一阶全向声（FOA）空间音频是沉浸式媒体创作中一个重要且具有挑战性的问题。现有的 360 度视频到空间音频生成（360V2SA）方法主要依赖于从二维视觉观察到 FOA 信号的隐式神经映射，而在很大程度上忽略了声音发射、声学交互和 FOA 形成中涉及的方向性结构。在本文中，我们提出了 VISTA，一种视觉引导的声学传输滤波框架，将 360V2SA 重新表述为具有物理启发空间归纳偏置的方向感知空间音频-视觉建模问题。具体而言，VISTA 首先将每个全景帧分解为立方体贴图视图，并使用预训练的 ...",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 0,
+    "topics": [
+      "脑电基础大模型"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5112613657，2026-12-29更新）",
+    "status": "已索引出版记录",
+    "source_kind": "openalex_verified",
+    "record_id": "jianhua_tao_2a5141d3eb4f9167",
+    "global_record_id": "2a5141d3eb4f9167",
+    "scholar_id": "jianhua_tao",
+    "scholar_name": "陶建华",
+    "scholar_ids": [
+      "jianhua_tao"
+    ],
+    "scholar_names": [
+      "陶建华"
+    ],
+    "source_record_ids": [
+      "jianhua_tao_2a5141d3eb4f9167"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "jianhua_tao": {
+        "category_id": "eeg_foundation",
+        "label": "脑电基础模型与通用解码",
+        "scholar_name": "陶建华",
+        "secondary_tags": [
+          "脑电基础大模型"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "陶建华：脑电基础模型与通用解码"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_foundation",
+    "primary_category": "脑电基础模型与通用解码"
+  },
+  {
     "title": "Adversarial Training and Gradient Optimization for Partially Deepfake Audio Localization",
     "title_en": "Adversarial Training and Gradient Optimization for Partially Deepfake Audio Localization",
     "title_zh": "部分 Deepfake 音频定位的对抗训练和梯度优化",
@@ -3854,7 +4008,7 @@
     "openalex_author_id": "https://openalex.org/A5001973434",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 11,
+    "cited_by_count": 12,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -3960,7 +4114,7 @@
     "source_url": "https://dblp.org/rec/journals/corr/abs-2506-14396.html",
     "openalex_id": "",
     "openalex_author_id": "",
-    "cited_by_count": 17,
+    "cited_by_count": 19,
     "abstract_en": "With the development of audio deepfake techniques, attacks with partially deepfake audio are beginning to rise. Compared to fully deepfake, it is much harder to be identified by the detector due to the partially cryptic manipulation, resulting in higher security risks. Although some studies have been launched, there is no comprehensive review to systematically introduce the current situations and development trends for addressing this issue. Thus, in this survey, we are the first to outline a systematic introduction for partially deepfake audio manipulated region localization tasks, including the fundamentals, branches of existing methods, current limitations and potential trends, providing a revealing insight into this scope.",
     "abstract_zh": "随着音频深度伪造技术的发展，部分深度伪造音频的攻击开始增多。与完全深度伪造相比，由于部分隐秘操作，检测器更难以识别，从而导致更高的安全风险。尽管已经开展了一些研究，但还没有全面的综述来系统地介绍解决这一问题的现状和发展趋势。因此，在这项调查中，我们第一个概述了部分深度伪造音频操纵区域定位任务的系统介绍，包括基本原理、现有方法的分支、当前的局限性和潜在的趋势，提供......",
     "abstract_source": "arxiv_api",
@@ -4198,7 +4352,7 @@
     "source_url": "https://dblp.org/rec/journals/corr/abs-2507-22934.html",
     "openalex_id": "",
     "openalex_author_id": "",
-    "cited_by_count": 0,
+    "cited_by_count": 17,
     "abstract_en": "Intent recognition aims to identify users' underlying intentions, traditionally focusing on text in natural language processing. With growing demands for natural human-computer interaction, the field has evolved through deep learning and multimodal approaches, incorporating data from audio, vision, and physiological signals. Recently, the introduction of Transformer-based models has led to notable breakthroughs in this domain. This article surveys deep learning methods for intent recognition, covering the shift from unimodal to multimodal techniques, relevant datasets, methodologies, applications, and current challenges. It provides researchers with insights into the latest developments in multimodal intent recognition (MIR) and directions for future research.",
     "abstract_zh": "意图识别旨在识别用户的潜在意图，传统上侧重于自然语言处理中的文本。随着对自然人机交互的需求不断增长，该领域通过深度学习和多模态方法不断发展，融合了来自音频、视觉和生理信号的数据。最近，基于 Transformer 的模型的引入导致了该领域的显着突破。本文调查了用于意图识别的深度学习方法，涵盖从单模态到多模态技术的转变、相关数据集、方法、应用和当前的挑战。它为研究人员提供了对医学最新发展的见解...",
     "abstract_source": "arxiv_api",
@@ -4265,7 +4419,7 @@
     "source_url": "https://dblp.org/rec/journals/taffco/ZhaoLWBT25.html",
     "openalex_id": "https://openalex.org/W4411019804",
     "openalex_author_id": "https://openalex.org/A5112613657",
-    "cited_by_count": 8,
+    "cited_by_count": 9,
     "abstract_en": "Due to rapid advancements in deep learning, Transformer-based architectures have proven effective in speech emotion recognition (SER), largely due to their ability to model long-term dependencies more effectively than recurrent networks. The current Transformer architecture is not well-suited for SER because its large parameter number demands significant computational resources, making it less feasible in environments with limited resources. Furthermore, its application to SER is limited because human emotions, which are expressed in long segments of continuous speech, are inherently complex and ambiguous. Therefore, designing specialized Transformer models tailored for SER is essential. To address these challenges, we propose a novel knowledge distillation framework that combines meta-knowledge and curriculum-based distillation. Specifically, we fine-tune the teacher model to optimize it for the SER task. For the student model, we embed individual sequence time points into variable tokens, which are used to aggregate the global speech representation. Additionally, we combine supervised contrastive and cross-entropy loss to increase the inter-class distance between learnable features. Finally, we optimize the student model using both meta-knowledge and the curriculum-based distillation framework. Experimental results on two benchmark datasets, IEMOCAP and MELD, demonstrate that our method performs competitively with state-of-the-art approaches in SER.",
     "abstract_zh": "由于深度学习的快速进步，基于 Transformer 的架构已被证明在语音情感识别 (SER) 方面是有效的，这很大程度上是因为它们能够比循环网络更有效地建模长期依赖关系。当前的 Transformer 架构不太适合 SER，因为其参数数量大，需要大量的计算资源，这使得它在资源有限的环境中不太可行。此外，它在 SER 中的应用受到限制，因为用长段连续语音表达的人类情感本质上是复杂和模糊的。因此，设计专门针对 SER 的 Transformer 模型至关重要。为了...",
     "abstract_source": "openalex_verified",
@@ -4590,7 +4744,7 @@
     "openalex_author_id": "https://openalex.org/A5001973434",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 11,
+    "cited_by_count": 12,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -4797,7 +4951,7 @@
     "openalex_author_id": "https://openalex.org/A5112613657",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 57,
+    "cited_by_count": 58,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -5050,7 +5204,7 @@
     "openalex_author_id": "https://openalex.org/A5112613657",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 15,
+    "cited_by_count": 16,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -5172,7 +5326,7 @@
     "openalex_author_id": "https://openalex.org/A5112613657",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 59,
+    "cited_by_count": 63,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -5693,7 +5847,7 @@
     "openalex_author_id": "https://openalex.org/A5112613657",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 39,
+    "cited_by_count": 40,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -5948,7 +6102,7 @@
     "openalex_author_id": "",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 31,
+    "cited_by_count": 35,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "arXiv exact normalized-title match",
@@ -5975,11 +6129,13 @@
     "resource_status": "本轮未关联到独立资源；不等于作者未开源，未逐篇全文穷尽检索",
     "scholar_ids": [
       "jianhua_tao",
-      "xiaobai_li"
+      "xiaobai_li",
+      "zheng_lian"
     ],
     "scholar_names": [
       "陶建华",
-      "李晓白"
+      "李晓白",
+      "连政"
     ],
     "source_record_ids": [
       "jianhua_tao_d96268670613"
@@ -6016,12 +6172,28 @@
         ],
         "confidence": "medium",
         "note": ""
+      },
+      "zheng_lian": {
+        "category_id": "eeg_affect",
+        "label": "情感脑电与多模态生理信号",
+        "scholar_name": "连政",
+        "secondary_tags": [
+          "情感计算",
+          "语音与对话",
+          "多模态情感理解",
+          "人机交互",
+          "情感智能",
+          "脑电情感计算与脑机接口"
+        ],
+        "confidence": "medium",
+        "note": ""
       }
     },
     "global_record_id": "eaf97a3b06d0bf82",
     "primary_categories_by_scholar": [
       "陶建华：情感脑电与多模态生理信号",
-      "李晓白：多模态情感理解、面部表情与语音情绪"
+      "李晓白：多模态情感理解、面部表情与语音情绪",
+      "连政：情感脑电与多模态生理信号"
     ],
     "abstract_en": "Open-Vocabulary Multimodal Emotion Recognition (OV-MER) aims to predict emotions without being constrained by label spaces, enabling fine-grained emotion understanding. Unlike traditional discriminative methods, OV-MER leverages generative models to capture the full spectrum of emotions and employs emotion wheels (EWs) for metric calculation. Previous approaches (e.g., AffectGPT) primarily rely on token-level loss during training. However, this objective is misaligned with the metrics used in OV-MER, while these metrics cannot be optimized via gradient backpropagation. To address this limitation, we propose AffectGPT-R1, a reinforcement learning framework that treats EW-based metrics as a reward function and applies policy optimization to maximize this reward. Additionally, we introduce an explicit reasoning process and examine its necessity in OV-MER. To further guide model behavior, we incorporate auxiliary rewards that regularize both emotion reasoning and emotion prediction. We also apply length penalties to mitigate reward hacking. Experimental results demonstrate that AffectGPT-R1 yields significant performance improvements on OV-MER. Moreover, our approach enhances generalized emotion understanding, achieving state-of-the-art results on MER-UniBench. Our code is provided in the supplementary material and will be released to facilitate future research.",
     "abstract_source": "arxiv_api",
@@ -6077,7 +6249,7 @@
     "openalex_author_id": "https://openalex.org/A5027572653",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 187,
+    "cited_by_count": 210,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -6532,7 +6704,7 @@
     "openalex_author_id": "https://openalex.org/A5112613657",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 17,
+    "cited_by_count": 18,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -6662,7 +6834,7 @@
     "openalex_author_id": "https://openalex.org/A5112613657",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 21,
+    "cited_by_count": 26,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -6967,7 +7139,7 @@
     "title_en": "EMER-Ranker: Learning to Rank Emotion Descriptions in the Absence of Ground Truth",
     "title_zh": "EMER-Ranker：学习在缺乏基本事实的情况下对情感描述进行排名",
     "year": 2025,
-    "venue": "CoRR",
+    "venue": "International Conference on Learning Representations",
     "authors": [
       "Zheng Lian",
       "Licai Sun",
@@ -6987,7 +7159,7 @@
     "source_url": "https://dblp.org/rec/journals/corr/abs-2507-04278.html",
     "openalex_id": "",
     "openalex_author_id": "",
-    "cited_by_count": 0,
+    "cited_by_count": 29,
     "abstract_en": "Descriptive Multimodal Emotion Recognition (DMER) has garnered increasing research attention. Unlike traditional discriminative paradigms that rely on predefined emotion taxonomies, DMER aims to describe human emotional state using free-form natural language, enabling finer-grained and more interpretable emotion representations. However, this free-form prediction paradigm introduces new challenges regarding its evaluation. Previous works depend on ground-truth descriptions, but emotions are inherently tied to diverse human behaviors, and generating a comprehensive and accurate description is inherently demanding. Other researchers reformulate this problem into a more tractable human preference learning task, but pairwise preference annotation involves substantial manual effort. This leads to a question: can we leverage multimodal LLMs (MLLMs) to achieve more cost-efficient preference annotation? To answer this, we propose EmoPrefer, a pioneering work exploring the potential of LLMs in decoding human emotion preferences. Specifically, we construct the first emotion preference dataset, EmoPrefer-Data, featuring high-quality preference annotations from experts. Additionally, we introduce EmoPrefer-Bench, which evaluates the performance of various MLLMs and prompting techniques in preference prediction, while also revealing new strategies to enhance their performance. To the best of our knowledge, this is the first work exploring the capabilities of LLMs in understanding human emotion preferences. Our work advances the field of DMER and lays the foundation for more intelligent human-computer interaction.",
     "abstract_zh": "描述性多模态情感识别（DMER）引起了越来越多的研究关注。与依赖预定义情绪分类法的传统判别范式不同，DMER 旨在使用自由形式的自然语言描述人类情绪状态，从而实现更细粒度和更可解释的情绪表示。然而，这种自由形式的预测范式在评估方面带来了新的挑战。以前的工作依赖于真实的描述，但情感本质上与不同的人类行为联系在一起，生成全面而准确的描述本身就要求很高。其他研究人员将这个问题重新表述为更容易处理的人类偏好......",
     "abstract_source": "arxiv_api",
@@ -6997,7 +7169,7 @@
       "情感理解"
     ],
     "verification": "DBLP官方SPARQL作者身份核验记录（PID: 241/3466）",
-    "status": "预印本记录",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "record_id": "licai_sun_e8898c88e7fee48f",
@@ -7009,14 +7181,16 @@
       "zheng_lian",
       "jianhua_tao",
       "xiaojiang_peng",
-      "zebang_cheng"
+      "zebang_cheng",
+      "zhi_qi_cheng"
     ],
     "scholar_names": [
       "孙立才",
       "连政",
       "陶建华",
       "彭小江",
-      "程泽邦"
+      "程泽邦",
+      "Zhi-Qi Cheng"
     ],
     "source_record_ids": [
       "licai_sun_e8898c88e7fee48f"
@@ -7082,6 +7256,18 @@
         ],
         "confidence": "medium",
         "note": ""
+      },
+      "zhi_qi_cheng": {
+        "category_id": "emotion_benchmark",
+        "label": "情感数据集、基准与评测",
+        "scholar_name": "Zhi-Qi Cheng",
+        "secondary_tags": [
+          "情感计算与情绪理解",
+          "多模态与大语言模型",
+          "情感理解"
+        ],
+        "confidence": "medium",
+        "note": ""
       }
     },
     "primary_categories_by_scholar": [
@@ -7089,7 +7275,8 @@
       "连政：情感脑电与多模态生理信号",
       "陶建华：情感脑电与多模态生理信号",
       "彭小江：情感与大模型评测基准、数据集及综述",
-      "程泽邦：情感与大模型评测基准、数据集及综述"
+      "程泽邦：情感与大模型评测基准、数据集及综述",
+      "Zhi-Qi Cheng：情感数据集、基准与评测"
     ],
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "category_id": "emotion_benchmark",
@@ -7542,7 +7729,7 @@
     "openalex_author_id": "https://openalex.org/A5112613657",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 42,
+    "cited_by_count": 46,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "中国985/211高校情感计算与脑电方向全景名单（2026-11-15）",
@@ -7688,7 +7875,7 @@
     "openalex_author_id": "https://openalex.org/A5058509635",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 82,
+    "cited_by_count": 95,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -8400,7 +8587,7 @@
     "openalex_author_id": "https://openalex.org/A5112613657",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 7,
+    "cited_by_count": 9,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "arXiv exact normalized-title match",
@@ -8680,7 +8867,7 @@
     "openalex_author_id": "https://openalex.org/A5112613657",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 31,
+    "cited_by_count": 33,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -8944,7 +9131,7 @@
     "openalex_author_id": "https://openalex.org/A5112613657",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 19,
+    "cited_by_count": 20,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",
@@ -13433,7 +13620,7 @@
     "title_en": "The Codecfake Dataset and Countermeasures for the Universally Detection of Deepfake Audio",
     "title_zh": "Codecfake数据集及普遍检测Deepfake音频的对策",
     "year": 2024,
-    "venue": "CoRR",
+    "venue": "IEEE Transactions on Audio Speech and Language Processing",
     "authors": [
       "Yuankun Xie",
       "Yi Lu",
@@ -13455,7 +13642,7 @@
     "source_url": "https://dblp.org/rec/journals/corr/abs-2405-04880.html",
     "openalex_id": "",
     "openalex_author_id": "",
-    "cited_by_count": 0,
+    "cited_by_count": 126,
     "abstract_en": "With the proliferation of Audio Language Model (ALM) based deepfake audio, there is an urgent need for generalized detection methods. ALM-based deepfake audio currently exhibits widespread, high deception, and type versatility, posing a significant challenge to current audio deepfake detection (ADD) models trained solely on vocoded data. To effectively detect ALM-based deepfake audio, we focus on the mechanism of the ALM-based audio generation method, the conversion from neural codec to waveform. We initially constructed the Codecfake dataset, an open-source, large-scale collection comprising over 1 million audio samples in both English and Chinese, focus on ALM-based audio detection. As countermeasure, to achieve universal detection of deepfake audio and tackle domain ascent bias issue of original sharpness aware minimization (SAM), we propose the CSAM strategy to learn a domain balanced and generalized minima. In our experiments, we first demonstrate that ADD model training with the Codecfake dataset can effectively detects ALM-based audio. Furthermore, our proposed generalization countermeasure yields the lowest average equal error rate (EER) of 0.616% across all test conditions compared to baseline models. The dataset and associated code are available online.",
     "abstract_zh": "随着基于音频语言模型（ALM）的深度伪造音频的激增，迫切需要通用的检测方法。基于 ALM 的 Deepfake 音频目前表现出广泛、高欺骗性和类型多功能性，对当前仅基于声码数据训练的音频 Deepfake 检测 (ADD) 模型构成了重大挑战。为了有效检测基于 ALM 的 Deepfake 音频，我们重点研究基于 ALM 的音频生成方法的机制，即从神经编解码器到波形的转换。我们最初构建了 Codecfake 数据集，这是一个开源的大规模集合，包含超过 100 万个中英文音频样本，专注于基于 ALM 的音频检测。作为可...",
     "abstract_source": "arxiv_api",
@@ -13463,7 +13650,7 @@
       "脑电基础大模型"
     ],
     "verification": "DBLP官方SPARQL作者身份核验记录（PID: 46/2916-1）",
-    "status": "预印本记录",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
     "record_id": "jianhua_tao_07797c7300555875",
@@ -15691,7 +15878,7 @@
     "openalex_author_id": "https://openalex.org/A5027572653",
     "semantic_scholar_id": "",
     "semantic_scholar_author_id": "",
-    "cited_by_count": 82,
+    "cited_by_count": 93,
     "publication_types": "",
     "candidate_source": false,
     "source_kind": "OpenAlex作品记录",

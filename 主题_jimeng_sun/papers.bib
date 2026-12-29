@@ -17,6 +17,7 @@
   url = {https://doi.org/10.18653/V1/2026.ACL-LONG.81},
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：按照你的想法行事：强化医学视觉问答中的一致性推理},
+  abstract = {While reinforcement learning from verifiable rewards (RLVR) has been proven highly effective for enhancing reasoning, its application to medical visual question answering (Med-VQA) is hampered by models producing reasoning inconsistent with either the visual evidence or the final answer. Our analysis reveals a critical flaw in RLVR training: it paradoxically encourages models to disregard visual evidence and generate answers that contradict their own reasoning. This degradation is most pronounced in specialized medical modalities (e.g., Fundus, Ultrasound) where base VLMs lack robust understanding, a failure we attribute to a flawed reward mechanism exacerbated by the scarcity of diverse training data. To tackle this, we introduce Med-Zero-17K , a large-scale dataset spanning over 30 modalities and 24 clinically relevant tasks, and the Multi-Consistency Reward (MCR) framework, which explicitly rewards both perceptual grounding and logical coherence. Extensive experiments validate our approach: integrating MCR into the RLVR framework delivers robust performance gains. This success stems from our crucial finding that rewarding internal consistency is significantly more effective than attempting to judge reasoning correctness. Furthermore, MCR proves highly versatile, exhibiting strong generalization across diverse VLM backbones, compatibility with RL algorithms like GRPO and DPO, and extending its effectiveness to 3D VQA tasks and R1-style training paradigms. Code and dataset w},
 }
 
 @misc{jimeng_sun_30e8be6de647aeb9,
@@ -250,7 +251,7 @@
   author = {Siddhartha Laghuvarapu and Ying Jin and Jimeng Sun},
   year = {2026},
   doi = {10.48550/ARXIV.2603.07371},
-  url = {https://doi.org/10.48550/ARXIV.2603.07371},
+  url = {https://proceedings.iclr.cc/paper_files/paper/2026/hash/3bf79c1123260e2d5681d36ffe52721c-Abstract-Conference.html},
   howpublished = {ICLR},
   annotation = {中文辅助译名：ConfHit：具有无 Oracle 保证的共形生成设计},
   abstract = {The success of deep generative models in scientific discovery requires not only the ability to generate novel candidates but also reliable guarantees that these candidates indeed satisfy desired properties. Recent conformal-prediction methods offer a path to such guarantees, but its application to generative modeling in drug discovery is limited by budget constraints, lack of oracle access, and distribution shift. To this end, we introduce ConfHit, a distribution-free framework that provides validity guarantees under these conditions. ConfHit formalizes two central questions: (i) Certification: whether a generated batch can be guaranteed to contain at least one hit with a user-specified confidence level, and (ii) Design: whether the generation can be refined to a compact set without weakening this guarantee. ConfHit leverages weighted exchangeability between historical and generated samples to eliminate the need for an experimental oracle, constructs multiple-sample density-ratio weighted conformal p-value to quantify statistical confidence in hits, and proposes a nested testing procedure to certify and refine candidate sets of multiple generated samples while maintaining statistical guarantees. Across representative generative molecule design tasks and a broad range of methods, ConfHit consistently delivers valid coverage guarantees at multiple confidence levels while maintaining compact certified sets, establishing a principled and reliable framework for generative modeling},
@@ -381,8 +382,9 @@
   year = {2026},
   doi = {10.5281/ZENODO.18207089},
   url = {https://doi.org/10.5281/ZENODO.18207089},
-  howpublished = {学术期刊/会议},
+  howpublished = {Zenodo (CERN European Organization for Nuclear Research)},
   annotation = {中文辅助译名：v1xerunt/DocTr: v1.0},
+  abstract = {The source code for Matching clinicians with clinical trials using AI},
 }
 
 @misc{jimeng_sun_f2341635919b5064,
@@ -401,7 +403,7 @@
   author = {Hanyin Wang and Gururaj Kolar and Brian Bartlett and Hariprasad Korsapati and Bryan Hull and Zhenbang Wu and Jimeng Sun},
   year = {2025},
   doi = {10.48550/ARXIV.2505.21908},
-  url = {https://doi.org/10.48550/ARXIV.2505.21908},
+  url = {https://doi.org/10.52202/085713-1434},
   howpublished = {NeurIPS},
   annotation = {中文辅助译名：大语言模型中非分布推理的强化学习：诊断相关组编码的实证研究},
   abstract = {Diagnosis-Related Group (DRG) codes are essential for hospital reimbursement and operations but require labor-intensive assignment. Large Language Models (LLMs) struggle with DRG coding due to the out-of-distribution (OOD) nature of the task: pretraining corpora rarely contain private clinical or billing data. We introduce DRG-Sapphire, which uses large-scale reinforcement learning (RL) for automated DRG coding from clinical notes. Built on Qwen2.5-7B and trained with Group Relative Policy Optimization (GRPO) using rule-based rewards, DRG-Sapphire introduces a series of RL enhancements to address domain-specific challenges not seen in previous mathematical tasks. Our model achieves state-of-the-art accuracy on the MIMIC-IV benchmark and generates physician-validated reasoning for DRG assignments, significantly enhancing explainability. Our study further sheds light on broader challenges of applying RL to knowledge-intensive, OOD tasks. We observe that RL performance scales approximately linearly with the logarithm of the number of supervised fine-tuning (SFT) examples, suggesting that RL effectiveness is fundamentally constrained by the domain knowledge encoded in the base model. For OOD tasks like DRG coding, strong RL performance requires sufficient knowledge infusion prior to RL. Consequently, scaling SFT may be more effective and computationally efficient than scaling RL alone for such tasks.},
@@ -481,6 +483,7 @@
   url = {https://doi.org/10.18653/V1/2025.ACL-LONG.264},
   howpublished = {ACL (1)},
   annotation = {中文辅助译名：秘密：半监督临床试验文件相似性搜索},
+  abstract = {Clinical trials are vital for evaluation of safety and efficacy of new treatments. However, clinical trials are resource-intensive, time-consuming and expensive to conduct, where errors in trial design, reduced efficacy, and safety events can result in significant delays, financial losses, and damage to reputation. These risks underline the importance of informed and strategic decisions in trial design to mitigate these risks and improve the chances of a successful trial. Identifying similar historical trials is critical as these trials can provide an important reference for potential pitfalls and challenges including serious adverse events, dosage inaccuracies, recruitment difficulties, patient adherence issues, etc. Addressing these challenges in trial design can lead to development of more effective study protocols with optimized patient safety and trial efficiency. In this paper, we present a novel method to identify similar historical trials by summarizing clinical trial protocols and searching for similar trials based on a query trial’s protocol. Our approach significantly outperforms all baselines, achieving up to a 78% improvement in recall@1 and a 53% improvement in precision@1 over the best baseline. We also show that our method outperforms all other baselines in partial trial similarity search and zero-shot patient-trial matching, highlighting its superior utility in these tasks.},
 }
 
 @misc{jimeng_sun_8a3bff7f6af21296,
@@ -610,6 +613,7 @@
   url = {https://doi.org/10.18653/V1/2025.EMNLP-MAIN.967},
   howpublished = {EMNLP},
   annotation = {中文辅助译名：用于验证临床记录生成的流程监督奖励模型：由领域专业知识指导的可扩展方法},
+  abstract = {Process-supervised reward models (PRMs) excel at providing step-by-step verification for large language model (LLM) outputs in domains like mathematics and coding. However, their application to fields lacking ground-truth answers, such as clinical note generation, poses significant challenges. We introduce a novel framework for training PRMs to deliver step-level reward signals for LLM-generated clinical notes. By precisely defining meaningful “steps,” injecting realistic “errors” informed by domain expertise, and leveraging LLMs to generate process supervision data at scale, we overcome previous limitations. Our PRM, built on LLaMA-3.1 8B, consistently outperforms proprietary reasoning and non-reasoning models, achieving state-of-the-art performance on two key evaluations: (1) distinguishing gold-standard from error-containing samples with 98.8% accuracy, and (2) selecting physician-preferred clinical notes with 56.2% accuracy. We investigate critical components for effective PRM training, including optimal loss functions and data selection strategies, and present a comprehensive physician reader study identifying predictors of downstream Best-of-N performance. Our study sheds light on unlocking the potential of PRMs for diverse generative tasks across domains.},
 }
 
 @misc{jimeng_sun_7b754812e608e4c0,
@@ -631,6 +635,7 @@
   url = {https://doi.org/10.18653/V1/2025.FINDINGS-ACL.626},
   howpublished = {ACL (Findings)},
   annotation = {中文辅助译名：致力于采用开源大型语言模型来生成专家级临床记录},
+  abstract = {Proprietary Large Language Models (LLMs) such as GPT-4 and Gemini have demonstrated promising capabilities in clinical text summarization tasks. However, due to patient data privacy concerns and computational costs, many healthcare providers prefer using small, locally-hosted models over external generic LLMs. This study presents a comprehensive domain- and task-specific adaptation process for the open-source LLaMA-2 13 billion parameter model, enabling it to generate high-quality clinical notes from outpatient patient-doctor dialogues. Our process incorporates continued pre-training, supervised fine-tuning, and reinforcement learning from both AI and human feedback. We introduced a new approach, DistillDirect, for performing on-policy reinforcement learning with Gemini 1.0 Pro as the teacher model. Our resulting model, LLaMA-Clinic, can generate clinical notes comparable in quality to those authored by physicians. In a blinded physician reader study, the majority (92.8%) of individual evaluations rated the notes generated by LLaMA-Clinic as “acceptable” or higher across all three criteria: real-world readiness, completeness, and accuracy. In the more challenging “Assessment and Plan” section, LLaMA-Clinic received the same score as the notes authored by physicians. We highlight key considerations for future clinical note-generation tasks, emphasizing the importance of pre-defining a best-practice note format, rather than relying on LLMs to determine this for clinical practic},
 }
 
 @misc{jimeng_sun_61496f2b979b0f90,

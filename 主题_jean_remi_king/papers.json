@@ -27,7 +27,7 @@
     "abstract_en": "Restoring communication for people who have lost the ability to speak or move after a brain injury is a major challenge. While intracranial implants now enable high-performing brain-computer-interfaces, non-invasive alternatives are still lagging behind. Here, we present Brain2Qwerty v2, a model that can decode the production of natural sentences solely from real-time magnetoencephalography (MEG) recordings. By collecting 22,000 sentences typed by nine subjects, each recorded for 10 hours, our model leverages character, word and sentence-level representations to achieve an average word error rate (WER) of 39%. For our best participant, the model accurately decodes half of the sentences with one word error or less. Critically, decoding accuracy log-linearly improves with data volume, suggesting that the performance gap with intracranial approaches could be partially bridged through data scaling. We show that AI enables this performance in three main ways: the substitution of hand-crafted pipelines for event detection with deep learning, the finetuning of large language models to extract semantic representations, and the deployment of AI agents to iteratively refine our decoding pipeline via automated code development. Together, these results show that non-invasive brain-to-text decoding starts to operate at a level of accuracy previously thought exclusive to surgical implants, opening a path toward safe and efficient brain-computer-interfaces.",
     "abstract_zh": "为脑损伤后失去说话或行动能力的人恢复沟通是一项重大挑战。虽然颅内植入物现在可以实现高性能的脑机接口，但非侵入性替代方案仍然落后。在这里，我们推出了 Brain2Qwerty v2，这是一个可以仅根据实时脑磁图 (MEG) 记录解码自然句子生成的模型。通过收集 9 个受试者输入的 22,000 个句子，每个句子记录 10 个小时，我们的模型利用字符、单词和句子级别的表示，实现了 39% 的平均单词错误率 (WER)。对于我们最好的参与者来说，该模型准确地解码了一半的句子，只有一个或更少的单词错误。关键的是，解码准确...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 5,
+    "cited_by_count": 7,
     "topics": [
       "脑机接口与神经解码"
     ],
@@ -95,7 +95,7 @@
     "abstract_en": "Humans communicate their thoughts through sequences of motor actions. Yet, the neural processes that coordinate language production remain largely unknown, in part because speech artifacts limit the use of neuroimaging. To elucidate the unfolding of language production, we investigate with magnetoencephalography (MEG) and electroencephalography (EEG) the neurophysiological activity of 35 skilled typists while they typed sentences on a keyboard. This approach confirms the hierarchical predictions of linguistic theories: the neural activity preceding the production of each word is marked by the sequential rise and fall of context-, word-, syllable-, and letter-level representations. Remarkably, each of these neural representations is maintained over long time periods within levels of the language hierarchy. This phenomenon results in a superposition of successive representations that is supported by a hierarchy of dynamic neural codes. These findings provide a precise computational breakdown of the neural dynamics that coordinate the production of language in the human brain.",
     "abstract_zh": "人类通过一系列运动动作来传达他们的思想。然而，协调语言产生的神经过程仍然大部分未知，部分原因是言语伪影限制了神经影像技术的使用。为了阐明语言产生的展开过程，我们使用脑磁图（MEG）和脑电图（EEG）研究了35名熟练打字员在键盘输入句子时的神经生理活动。这种方法证实了语言理论的层级预测：在产生每个单词之前的神经活动表现为上下文、单词、音节和字母层级表征的顺序升降。值得注意的是，每一种神经表征都得以维持...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 17,
+    "cited_by_count": 18,
     "topics": [
       "脑机接口与神经解码"
     ],
@@ -164,7 +164,7 @@
     "abstract_en": "Backpropagation is the core learning mechanism underlying deep learning. However, whether and how this algorithm is implemented in the brain remains highly debated. In particular, while forward activations of pretrained models reliably map onto the cortical hierarchy of visual processing, it is unknown whether backpropagated gradients exhibit a similar correspondence. Here, we address this question using functional magnetic resonance imaging (fMRI) and magnetoencephalography (MEG) recordings of human brain responses to natural images. For this, we extend standard encoding analyses of forward activations to map backpropagated gradients onto neural data. Focusing on a recent self-supervised vision model (DINOv3) and reproducing results on eight vision models, we find that backpropagated gradients can reliably predict both fMRI and MEG signals, specifically in higher-level visual cortex and for later latencies. However, the spatial and temporal organization of these backpropagated gradients in the brain diverges from the patterns expected under a biologically plausible backpropagation mechanism: specifically, both the order in which gradients are computed and their spatial organization diverge from the temporal and spatial hierarchies of the human brain. Together, these results suggest that, although deep networks and the brain may share similar representational content, they likely rely on fundamentally different mechanisms to learn those representations.",
     "abstract_zh": "反向传播是深度学习背后的核心学习机制。然而，这种算法是否以及如何在大脑中实现仍然存在很大争议。特别是，虽然预训练模型的前向激活可靠地映射到视觉处理的皮质层次结构，但尚不清楚反向传播的梯度是否表现出类似的对应关系。在这里，我们使用功能磁共振成像（fMRI）和脑磁图（MEG）记录人脑对自然图像的反应来解决这个问题。为此，我们扩展了前向激活的标准编码分析，以将反向传播梯度映射到神经数据上。关注最近的自我监督视觉模型（DINOv3）并在 eig 上重现结果......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "topics": [
       "脑电基础大模型",
       "脑机接口与神经解码",
@@ -301,7 +301,7 @@
     "abstract_en": "Modern neuroprostheses can now restore communication in patients who have lost the ability to speak or move. However, implanting these invasive devices comes with risks inherent to neurosurgery. Here we introduce a noninvasive method to decode the production of sentences from brain activity and demonstrate its efficacy in a cohort of 35 healthy volunteers. For this, we present Brain2Qwerty, a new deep learning architecture trained to decode sentences from either electro- or magnetoencephalography, while participants typed briefly memorized sentences on a QWERTY keyboard. With magnetoencephalography, Brain2Qwerty reaches, on average, a character error rate of 29% and substantially outperforms electroencephalography (character error rate: 65%). For the best participants, the model achieves a character error rate of 18%, and can perfectly decode a variety of sentences outside of the training set. Overall, these results narrow the gap between invasive and noninvasive methods and thus open the path for developing safe brain–computer interfaces for noncommunicating patients. Here the authors introduce Brain2Qwerty, a deep learning model that decodes typed sentences from non-invasive brain activity with character error rate down to 18%. This opens a pathway for non-invasive communication neuroprostheses.",
     "abstract_zh": "现代神经假体现在可以帮助失去说话或移动能力的患者恢复沟通。然而，植入这些侵入性设备会带来神经外科固有的风险。在这里，我们介绍了一种非侵入性方法来解码大脑活动中句子的产生，并在 35 名健康志愿者的队列中证明了其功效。为此，我们提出了 Brain2Qwerty，这是一种新的深度学习架构，经过训练可以解码来自脑电图或脑磁图的句子，同时参与者在 QWERTY 键盘上输入简短记忆的句子。通过脑磁图，Brain2Qwerty 的平均字符错误率为 29%，大大优于脑电图（字符错误率：65%...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 57,
+    "cited_by_count": 68,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5056821038）",
     "status": "已索引出版记录",
@@ -434,7 +434,7 @@
     "abstract_en": "Cognitive neuroscience is fragmented into specialized models, each tailored to specific experimental paradigms, hence preventing a unified model of cognition in the human brain. Here, we introduce TRIBE v2, a tri-modal (video, audio and language) foundation model capable of predicting human brain activity in a variety of naturalistic and experimental conditions. Leveraging a unified dataset of over 1,000 hours of fMRI across 720 subjects, we demonstrate that our model accurately predicts high-resolution brain responses for novel stimuli, tasks and subjects, superseding traditional linear encoding models, delivering several-fold improvements in accuracy. Critically, TRIBE v2 enables in silico experimentation: tested on seminal visual and neuro-linguistic paradigms, it recovers a variety of results established by decades of empirical research. Finally, by extracting interpretable latent features, TRIBE v2 reveals the fine-grained topography of multisensory integration. These results establish artificial intelligence as a unifying framework for exploring the functional organization of the human brain.",
     "abstract_zh": "认知神经科学被分成专门的模型，每个模型都针对特定的实验范式量身定制，因此阻碍了人脑中统一的认知模型。在这里，我们介绍 TRIBE v2，这是一种三模态（视频、音频和语言）基础模型，能够预测各种自然和实验条件下的人类大脑活动。利用涵盖 720 名受试者超过 1,000 小时的 fMRI 的统一数据集，我们证明我们的模型可以准确预测新刺激、任务和受试者的高分辨率大脑反应，取代传统的线性编码模型，使准确性提高数倍。至关重要的是，TRIBE v2 支持计算机实验：在开创性的视觉和神经方面进行测试...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 48,
+    "cited_by_count": 69,
     "topics": [
       "脑电基础大模型",
       "医学影像与脑疾病诊断"
@@ -864,7 +864,7 @@
     "abstract_en": "During language acquisition, children successively learn to categorize phonemes, identify words, and combine them with syntax to form new meaning. While the development of this behavior is well characterized, we still lack a unifying computational framework to explain its underlying neural representations. Here, we investigate whether and when phonemic, lexical, and syntactic representations emerge in the activations of artificial neural networks during their training. Our results show that both speech- and text-based models follow a sequence of learning stages: during training, their neural activations successively build subspaces, where the geometry of the neural activations represents phonemic, lexical, and syntactic structure. While this developmental trajectory qualitatively relates to children's, it is quantitatively different: These algorithms indeed require two to four orders of magnitude more data for these neural representations to emerge. Together, these results show conditions under which major stages of language acquisition spontaneously emerge, and hence delineate a promising path to understand the computations underpinning language acquisition.",
     "abstract_zh": "在语言习得过程中，孩子们逐渐学习对音素进行分类、识别单词，并将它们与语法结合起来形成新的含义。虽然这种行为的发展已经得到了很好的表征，但我们仍然缺乏一个统一的计算框架来解释其潜在的神经表征。在这里，我们研究了人工神经网络在训练过程中的激活中是否以及何时出现音素、词汇和句法表征。我们的结果表明，基于语音和文本的模型都遵循一系列学习阶段：在训练期间，它们的神经激活相继构建子空间，其中神经激活的几何形状代表音素、词汇和句法结构。虽然这...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 5,
+    "cited_by_count": 6,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（118/8276）",
     "status": "预印本（arXiv/CoRR）",
@@ -926,7 +926,7 @@
     "abstract_en": "Brain decoding is limited by the availability of labeled neural data, and remains challenging in low-data regimes. To address this issue, we investigate whether and when brain decoding can be boosted by augmenting small fMRI datasets with synthetic data generated by a pretrained model of fMRI responses to stimuli. We use TRIBE v2, a large encoding model pretrained on more than 1000 hours of fMRI responses to video, audio and language. For each dataset, we evaluate systematic grids that show how the performance of image decoders varies with the amount of synthetic data used for training. Our results, based on two datasets (the 7T fMRI Natural Scenes Dataset and 3T fMRI BOLD5000), show up to 68% improvement in Top-10 image-retrieval accuracy compared to decoders trained only on real data. Importantly, the proportion of augmented data required to reach a given image decoding performance needs to be adjusted depending on the data source. Surprisingly, image decoders trained exclusively on synthetic fMRI can perform above chance in some settings, suggesting that TRIBE v2 can support zero-shot brain-to-image decoding. Together, these results show how large-scale models of the fMRI responses to sight, sound and language may provide a foundation to improve the data efficiency for image decoding.",
     "abstract_zh": "大脑解码受到标记神经数据可用性的限制，并且在低数据情况下仍然具有挑战性。为了解决这个问题，我们研究是否以及何时可以通过使用预训练的 fMRI 对刺激反应的模型生成的合成数据来增强小型 fMRI 数据集来增强大脑解码。我们使用 TRIBE v2，这是一种大型编码模型，经过 1000 多个小时的 fMRI 对视频、音频和语言响应的预训练。对于每个数据集，我们评估系统网格，显示图像解码器的性能如何随着用于训练的合成数据量的变化而变化。我们的结果基于两个数据集（7T fMRI 自然场景数据集和 3T fMRI BOLD5000），显示 Top-10 图像检索精度提高了 68%...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 2,
+    "cited_by_count": 4,
     "topics": [
       "脑电基础大模型",
       "医学影像与脑疾病诊断"
@@ -969,6 +969,102 @@
     ],
     "resource_status": "本轮未关联到独立资源；不等于作者未开源",
     "translation_source": "中文辅助机器译名（Google GTX + 领域术语校正）；非作者官方中文题名",
+    "category_id": "eeg_foundation",
+    "primary_category": "脑电基础大模型与自监督预训练"
+  },
+  {
+    "title": "Universal Brain Model: scaling a single architecture across recording devices",
+    "title_en": "Universal Brain Model: scaling a single architecture across recording devices",
+    "title_zh": "通用脑模型：在不同记录设备上扩展单一架构",
+    "year": 2026,
+    "venue": "arXiv",
+    "authors": [
+      "Hubert J. Banville",
+      "Stéphane d’Ascoli",
+      "Simon Dahan",
+      "Julien Gadonneix",
+      "Bruno Aristimunha",
+      "Yohann Benchetrit",
+      "Pierre Guetschel",
+      "Jérémy Rapin",
+      "Marlène Careil",
+      "Jarod Levy",
+      "Saarang Panchavati",
+      "Antoine Ratouchniak",
+      "Linnea Evanson",
+      "Lucy Zhang",
+      "Elisa Cascardi",
+      "Katelyn Begany",
+      "Teon Brooks",
+      "Joséphine Raugel",
+      "Sophia Houhamdi",
+      "Corentin Bel",
+      "Andrea Santos Revilla",
+      "Cédric Rommel",
+      "Bhargav Kowshik",
+      "Juan Cobos Álvarez",
+      "Cuong Trinh Manh",
+      "Quoc Duc Nguyen",
+      "Julie Bonnaire",
+      "Pierre Bourdillon",
+      "Christophe Pallier",
+      "Thomas Moreau",
+      "Arnaud Delorme",
+      "Jean-Rémi King"
+    ],
+    "doi": "10.48550/arxiv.2612.34411",
+    "dblp_key": "",
+    "paper_url": "https://arxiv.org/abs/2612.34411",
+    "pdf_url": "https://arxiv.org/pdf/2612.34411",
+    "source_url": "https://openalex.org/W7253988633",
+    "abstract_en": "Human brain activity can be recorded with a variety of devices to resolve, down to the millisecond and the sub-millimeter scales, the unfolding of neural processes. This technical diversity has led clinical and cognitive neuroscience to a scattered set of practices, datasets and models. Here, we introduce Universal Brain Model, the first foundation model to unify five major modalities of human brain recording: electroencephalography (EEG), magnetoencephalography (MEG), intracranial EEG (iEEG), functional MRI (fMRI), and functional near-infrared spectroscopy (fNIRS). We trained a single architecture on more than 100,000 hours of recordings from over 35,000 individuals, using both self-supervised and supervised learning. We compare it with 60 foundation and task-specific models on NeuralBench, a benchmark we here extend to all five devices with 74 cognitive, physiological and clinical tasks. Universal Brain Model obtains the highest overall score on every device and is in the top-3 on 73% of task-device pairs. It outperforms highly specialized architectures on competitive tasks such as epileptic seizure detection or text decoding. Performance improves steadily with model size and pretraining compute on all five devices, demonstrating the scalability of this approach. We release the training code, the weights of Universal Brain Model and NeuralBench publicly to accelerate progress in cognitive and clinical neuroscience.",
+    "abstract_zh": "人类大脑活动可以通过各种设备进行记录，以毫秒和亚毫米的尺度解析神经过程的展开。这种技术多样性导致临床和认知神经科学形成了一个零散的实践、数据集和模型集合。在这里，我们介绍了通用大脑模型，这是第一个统一人类大脑记录五大主要模态的基础模型：脑电图（EEG）、脑磁图（MEG）、脑内EEG（iEEG）、功能性MRI（fMRI）和功能性近红外光谱（fNIRS）。我们在来自超过35,000名个体的超过100,000小时的记录上训练了单一架构，使用了自监督和监督学习两种方法。我们将其与60...进行比较",
+    "abstract_source": "openalex_verified",
+    "cited_by_count": 2,
+    "topics": [
+      "脑电基础大模型",
+      "脑机接口与神经解码",
+      "医学影像与脑疾病诊断"
+    ],
+    "verification": "OpenAlex作者实体与机构消歧核验（A5056821038，2026-12-29更新）",
+    "status": "预印本",
+    "source_kind": "openalex_verified",
+    "record_id": "jean_remi_king_e2d7a7225e3aa9b8",
+    "global_record_id": "e2d7a7225e3aa9b8",
+    "scholar_id": "jean_remi_king",
+    "scholar_name": "Jean-Rémi King",
+    "scholar_ids": [
+      "jean_remi_king"
+    ],
+    "scholar_names": [
+      "Jean-Rémi King"
+    ],
+    "source_record_ids": [
+      "jean_remi_king_e2d7a7225e3aa9b8"
+    ],
+    "resource_ids": [],
+    "code_urls": [],
+    "data_urls": [],
+    "model_urls": [],
+    "scholar_categories": {
+      "jean_remi_king": {
+        "category_id": "eeg_foundation",
+        "label": "脑电基础大模型与自监督预训练",
+        "scholar_name": "Jean-Rémi King",
+        "secondary_tags": [
+          "脑电基础大模型",
+          "脑机接口与神经解码",
+          "医学影像与脑疾病诊断"
+        ],
+        "confidence": "medium",
+        "note": ""
+      }
+    },
+    "primary_categories_by_scholar": [
+      "Jean-Rémi King：脑电基础大模型与自监督预训练"
+    ],
+    "resource_status": "本轮未关联到独立资源；不等于作者未开源",
+    "translation_source": "中文辅助机器译名（神经机器翻译 + 领域术语校正）；非作者官方中文题名",
     "category_id": "eeg_foundation",
     "primary_category": "脑电基础大模型与自监督预训练"
   },
@@ -1062,7 +1158,7 @@
     "abstract_en": "Speech production requires the rapid coordination of a complex hierarchy of linguistic units, transforming a semantic representation into a precise sequence of articulatory movements. To unravel the neural mechanisms underlying this feat, we leverage recordings from eight 3.2 x 3.2 mm 64-microelectrode arrays implanted in the motor cortex and inferior frontal gyrus of two patients tasked to produce twenty thousand sentences. We show that a hierarchy of linguistic features are robustly encoded in most of these small cortical patches. Contrary to our expectations, instead of a clear macroscopic organization between patches, we observe a multiplexing of phonetic, syllabic and lexical representations within each cortical patch. Critically, this coding scheme dynamically changes over time to allow successive phonemes, syllables and words to be simultaneously represented without interference. Overall, these results, reminiscent of position encoding in transformers, show how small cortical patches organize the unfolding of the speech hierarchy during language production.",
     "abstract_zh": "语音产生需要快速协调复杂的语言单元层次结构，将语义表示转化为精确的发音动作序列。为了揭示这一壮举背后的神经机制，我们利用了植入两名患者运动皮层和额下回的八个 3.2 x 3.2 毫米 64 微电极阵列的记录，这些患者的任务是说出两万个句子。我们证明了语言特征的层次结构被稳健地编码在大多数这些小皮质斑块中。与我们的预期相反，我们在每个皮质斑块内观察到语音、音节和词汇表示的复用，而不是斑块之间清晰的宏观组织。关键的是，这...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 4,
+    "cited_by_count": 5,
     "topics": [],
     "verification": "OpenAlex作者实体与机构消歧核验（A5056821038）",
     "status": "预印本",
@@ -1535,7 +1631,7 @@
     "abstract_en": "Deep learning and large public datasets have recently catalyzed the proliferation of AI models for processing brain recordings. However, systematically evaluating these models remains a challenge: not only do the preprocessing pipelines, training and finetuning approaches largely vary across studies, but their downstream evaluation is often limited to small sets of tasks and/or datasets. Here, we present NeuralBench: a unified framework for benchmarking AI models of brain activity. We accompany this framework with NeuralBench-EEG v1.0 -- a large EEG benchmark that includes 36 electroencephalography (EEG) tasks and 14 deep learning architectures, and is evaluated on 94 datasets accessed through a standardized interface. This first EEG-focused release already highlights two main findings. First, current foundation models only marginally outperform task-specific models. Second, a large set of tasks (e.g. cognitive decoding, clinical predictions) remain highly challenging, even for the best models. Critically, NeuralBench is designed for the integration of new tasks, datasets, models, and neuroimaging modalities, as illustrated by preliminary extensions to MEG and fMRI datasets and models. Through this white paper, we invite the community to expand this open-source framework and work together toward a unified benchmarking standard for neuroimaging models.",
     "abstract_zh": "深度学习和大型公共数据集最近促进了用于处理大脑记录的人工智能模型的激增。然而，系统地评估这些模型仍然是一个挑战：不仅不同研究的预处理流程、训练和微调方法差异很大，而且它们的下游评估通常仅限于小组任务和/或数据集。在这里，我们介绍 NeuralBench：用于对大脑活动的人工智能模型进行基准测试的统一框架。我们将此框架与 NeuralBench-EEG v1.0 配合使用，这是一个大型 EEG 基准，包括 36 个脑电图 (EEG) 任务和 14 个深度学习架构，并在通过标准化接口访问的 94 个数据集上进行评估。这是第一个以脑电图为重点的...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 28,
+    "cited_by_count": 39,
     "topics": [
       "脑机接口与神经解码",
       "医学影像与脑疾病诊断"
@@ -1625,7 +1721,7 @@
     "abstract_en": "Artificial intelligence (AI) is increasingly central to understanding how the brain processes information. However, the integration of neuroscience and modern AI is bottlenecked by a fragmented software ecosystem. Current tools are siloed by recording modality and optimized for small-scale, in-memory workflows, limiting the use of massive, naturalistic datasets. Here, we introduce NeuralSet, a Python framework that efficiently unifies the processing of diverse neural recordings (including fMRI, M/EEG, and spikes) and complex experimental stimuli (such as text, audio, and video). By decoupling experimental metadata from lazy, memory-efficient data extraction, NeuralSet harmonizes standard neuroscientific preprocessing pipelines with pretrained deep learning embeddings. This approach provides a single PyTorch-ready interface that scales seamlessly from local prototyping to high-performance cluster execution. By eliminating manual data wrangling and ensuring full computational provenance, NeuralSet establishes a scalable, unified infrastructure for the next generation of neuro-AI research.",
     "abstract_zh": "人工智能 (AI) 对于理解大脑如何处理信息越来越重要。然而，神经科学和现代人工智能的融合受到碎片化软件生态系统的瓶颈。当前的工具通过记录模式进行孤立，并针对小规模内存工作流程进行优化，限制了大规模自然数据集的使用。在这里，我们介绍 NeuralSet，这是一个 Python 框架，它可以有效地统一处理不同的神经记录（包括 fMRI、M/EEG 和尖峰）和复杂的实验刺激（例如文本、音频和视频）。通过将实验元数据与惰性、内存高效的数据提取解耦，NeuralSet 将标准神经科学预处理管道与预训练相协调......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 9,
+    "cited_by_count": 13,
     "topics": [
       "脑电基础大模型",
       "医学影像与脑疾病诊断"
@@ -1912,13 +2008,13 @@
     ],
     "doi": "10.48550/ARXIV.2507.22229",
     "dblp_key": "conf/iclr/dAscoliRBBK26",
-    "paper_url": "",
+    "paper_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/f7e8bc4c853e3e58bc487e213c79c587-Abstract-Conference.html",
     "pdf_url": "https://arxiv.org/pdf/2507.22229",
     "source_url": "https://dblp.org/rec/conf/iclr/dAscoliRBBK26",
     "abstract_en": "Historically, neuroscience has progressed by fragmenting into specialized domains, each focusing on isolated modalities, tasks, or brain regions. While fruitful, this approach hinders the development of a unified model of cognition. Here, we introduce TRIBE, the first deep neural network trained to predict brain responses to stimuli across multiple modalities, cortical areas and individuals. By combining the pretrained representations of text, audio and video foundational models and handling their time-evolving nature with a transformer, our model can precisely model the spatial and temporal fMRI responses to videos, achieving the first place in the Algonauts 2025 brain encoding competition with a significant margin over competitors. Ablations show that while unimodal models can reliably predict their corresponding cortical networks (e.g. visual or auditory networks), they are systematically outperformed by our multimodal model in high-level associative cortices. Currently applied to perception and comprehension, our approach paves the way towards building an integrative model of representations in the human brain. Our code is available at https://github.com/facebookresearch/algonauts-2025.",
     "abstract_zh": "从历史上看，神经科学的发展是通过分化为专门领域实现的，每个领域专注于孤立的感官模式、任务或脑区。虽然这种方法取得了一定成效，但却阻碍了统一认知模型的发展。在这里，我们介绍 TRIBE，这是第一个训练用于预测多种感官模式、皮层区域和个体对刺激反应的深度神经网络。通过结合文本、音频和视频基础模型的预训练表示，并利用变换器处理它们随时间演变的特性，我们的模型可以精确地模拟视频的空间和时间 fMRI 反应，在 Algonauts 2025 脑编码比赛中以显著优势获得第一名。消融试验...",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 0,
+    "cited_by_count": 56,
     "topics": [
       "医学影像与脑疾病诊断",
       "脑电基础大模型",
@@ -1991,7 +2087,7 @@
     "abstract_en": "While deep learning has enabled the decoding of language from intracranial brain recordings, achieving this with non-invasive recordings remains an open challenge. We introduce a deep learning pipeline to decode individual words from electro- (EEG) and magneto-encephalography (MEG) signals. We evaluate our approach on seven public datasets and two datasets which we collect ourselves, amounting to a total of 723 participants reading or listening to five million words in three languages. Our model outperforms existing methods consistently across participants, devices, languages, and tasks, and can decode words absent from the training set. Our analyses highlight the importance of the recording device and experimental protocol: MEG and reading are easier to decode than EEG and listening, and decoding performance consistently increases with the amount of data used for training and for averaging during testing. Overall, our findings delineate the path and remaining challenges towards building non-invasive brain decoders for natural language.",
     "abstract_zh": "虽然深度学习已经能够从颅内大脑记录中解码语言，但通过非侵入性记录实现这一目标仍然是一个开放的挑战。我们引入了深度学习管道来解码来自电（EEG）和脑磁图（MEG）信号的单个单词。我们在七个公共数据集和两个我们自己收集的数据集上评估我们的方法，总共有 723 名参与者阅读或收听了三种语言的 500 万个单词。我们的模型在参与者、设备、语言和任务方面始终优于现有方法，并且可以解码训练集中缺少的单词。我们的分析强调了记录设备和实验方案的重要性：MEG 和读取......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 82,
+    "cited_by_count": 95,
     "topics": [
       "脑机接口与神经解码"
     ],
@@ -2057,7 +2153,7 @@
     "abstract_en": "Decoding speech from brain activity has typically relied on limited neural recordings collected during short and highly controlled experiments. Here, we introduce a framework to leverage week-long intracranial and audio recordings from patients undergoing clinical monitoring, effectively increasing the training dataset size by over two orders of magnitude. With this pretraining, our contrastive learning model substantially outperforms models trained solely on classic experimental data, with gains that scale log-linearly with dataset size. Analysis of the learned representations reveals that, while brain activity represents speech features, its global structure largely drifts across days, highlighting the need for models that explicitly account for cross-day variability. Overall, our approach opens a scalable path toward decoding and modeling brain representations in both real-life and controlled task settings.",
     "abstract_zh": "从大脑活动中解码语音通常依赖于在短期和高度控制的实验中收集的有限的神经记录。在这里，我们引入了一个框架，利用接受临床监测的患者为期一周的颅内和音频记录，有效地将训练数据集大小增加两个数量级以上。通过这种预训练，我们的对比学习模型大大优于仅根据经典实验数据训练的模型，其增益随数据集大小呈对数线性扩展。对学习到的表征的分析表明，虽然大脑活动代表语音特征，但其全局结构在很大程度上会随着时间的推移而变化，这凸显了需要明确适应……的模型。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 3,
+    "cited_by_count": 4,
     "topics": [
       "脑电基础大模型",
       "医学影像与脑疾病诊断"
@@ -2332,7 +2428,7 @@
     "abstract_en": "Humans can spontaneously detect complex algebraic structures. Historically, two opposing views explain this ability, at the root of language and music acquisition. Some argue for the existence of an innate and specific mechanism. Others argue that this ability emerges from experience: i.e. when generic learning principles continuously process sensory inputs. These two views, however, remain difficult to test experimentally. Here, we use deep learning models to evaluate the factors that lead to the spontaneous detection of algebraic structures in the auditory modality. Specifically, we use self-supervised learning to train multiple deep-learning models with a variable amount of either natural (environmental sounds) and/or cultural sounds (speech or music) to evaluate the impact of these stimuli. We then expose these models to the experimental paradigms classically used to evaluate the processing of algebraic structures. Like humans, these models spontaneously detect repeated sequences, probabilistic chunks, and complex algebraic structures. Also like humans, this ability diminishes with structure complexity. Importantly, this ability can emerge from experience alone: the more the models are exposed to natural sounds, the more they spontaneously detect increasingly complex structures. Finally, this ability does not emerge in models pretrained only on speech, and emerges more rapidly in models pretrained with music than environmental sounds. Overall, our study provides an operational framework to clarify sufficient built-in and acquired principles that model human’s advanced capacity to detect algebraic structures in sounds.",
     "abstract_zh": "人类可以自发地检测复杂的代数结构。从历史上看，有两种相反的观点从语言和音乐习得的根源来解释这种能力。有些人认为存在一种固有的、特定的机制。其他人则认为这种能力源于经验：即通用学习原理不断处理感官输入时。然而，这两种观点仍然难以通过实验来检验。在这里，我们使用深度学习模型来评估导致听觉模态中代数结构自发检测的因素。具体来说，我们使用自我监督学习来训练多个深度学习模型，其中包含不同数量的自然声音（环境声音）和/或文化声音（特定声音）。",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（118/8276）",
     "status": "已索引出版/会议记录",
@@ -2392,7 +2488,7 @@
     "abstract_en": "Speech comprehension involves transforming an acoustic waveform into meaning. To do so, the human brain generates a hierarchy of features that converts the sensory input into increasingly abstract language properties. However, little is known about how rapid incoming sequences of hierarchical features are continuously coordinated. Here, we propose that each language feature is supported by a dynamic neural code, which represents the sequence history of hierarchical features in parallel. To test this \"hierarchical dynamic coding\" (HDC) hypothesis, we use time-resolved decoding of brain activity to track the construction, maintenance, and update of a comprehensive hierarchy of language features spanning phonetic, word form, lexical-syntactic, syntactic, and semantic representations. For this, we recorded 21 native English participants with magnetoencephalography (MEG), while they listened to two hours of short stories in English. Our analyses reveal three main findings. First, the brain represents and simultaneously maintains a sequence of hierarchical features. Second, the duration of these representations depends on their level in the language hierarchy. Third, each representation is maintained by a dynamic neural code, which evolves at a speed commensurate with its corresponding linguistic level. This HDC preserves the maintenance of information over time while limiting destructive interference between successive features. Overall, HDC reveals how the human brain maintains and updates the continuously unfolding language hierarchy during natural speech comprehension, thereby anchoring linguistic theories to their biological implementations.",
     "abstract_zh": "语音理解涉及将声音波形转换为含义。为此，人脑会生成一个特征层次结构，将感官输入转换为越来越抽象的语言属性。然而，人们对分层特征的传入序列如何快速连续协调知之甚少。在这里，我们提出每个语言特征都由动态神经代码支持，它并行地表示分层特征的序列历史。为了测试这种“层次动态编码”（HDC）假设，我们使用大脑活动的时间分辨解码来跟踪语言特征的综合层次结构的构建、维护和更新，这些特征涵盖语音、词形、词汇句法……",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 76,
+    "cited_by_count": 81,
     "topics": [
       "脑机接口与神经解码"
     ],
@@ -2441,7 +2537,7 @@
     "title_en": "Disentangling the Factors of Convergence between Brains and Computer Vision Models",
     "title_zh": "解开大脑与计算机视觉模型之间融合的因素",
     "year": 2025,
-    "venue": "CoRR",
+    "venue": "International Conference on Learning Representations",
     "authors": [
       "Jean-Rémi King",
       "Marc Szafraniec",
@@ -2460,14 +2556,14 @@
     "abstract_en": "Many AI models trained on natural images develop representations that resemble those of the human brain. However, the factors that drive this brain-model similarity remain poorly understood. To disentangle how the model, training and data independently lead a neural network to develop brain-like representations, we trained a family of self-supervised vision transformers (DINOv3) that systematically varied these different factors. We compare their representations of images to those of the human brain recorded with both fMRI and MEG, providing high resolution in spatial and temporal analyses. We assess the brain-model similarity with three complementary metrics focusing on overall representational similarity, topographical organization, and temporal dynamics. We show that all three factors - model size, training amount, and image type - independently and interactively impact each of these brain similarity metrics. In particular, the largest DINOv3 models trained with the most human-centric images reach the highest brain-similarity. This emergence of brain-like representations in AI models follows a specific chronology during training: models first align with the early representations of the sensory cortices, and only align with the late and prefrontal representations of the brain with considerably more training. Finally, this developmental trajectory is indexed by both structural and functional properties of the human cortex: the representations that are acquired last by the models specifically align with the cortical areas with the largest developmental expansion, thickness, least myelination, and slowest timescales. Overall, these findings disentangle the interplay between architecture and experience in shaping how artificial neural networks come to see the world as humans do, thus offering a promising framework to understand how the human brain comes to represent its visual world.",
     "abstract_zh": "许多经过自然图像训练的人工智能模型都会开发出类似于人脑的表征。然而，导致这种大脑模型相似性的因素仍然知之甚少。为了理清模型、训练和数据如何独立引导神经网络开发类脑表征，我们训练了一系列自监督视觉变换器 (DINOv3)，它们系统地改变这些不同的因素。我们将它们的图像表示与用功能磁共振成像和脑磁图记录的人脑图像进行比较，提供高分辨率的空间和时间分析。我们使用三个互补的指标来评估大脑模型的相似性，重点是整体表征相似性、拓扑结构和...",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 0,
+    "cited_by_count": 22,
     "topics": [
       "脑电基础大模型",
       "脑机接口与神经解码",
       "医学影像与脑疾病诊断"
     ],
     "verification": "DBLP官方SPARQL作者PID核验（118/8276）",
-    "status": "预印本（arXiv/CoRR）",
+    "status": "已索引出版/会议记录",
     "source_kind": "dblp_sparql_verified",
     "record_id": "jean_remi_king_bb800a496bf5c4a5",
     "global_record_id": "bb800a496bf5c4a5",
@@ -2529,7 +2625,7 @@
     "abstract_en": "Generative AI has recently propelled the decoding of images from brain activity. How do these approaches scale with the amount and type of neural recordings? Here, we systematically compare image decoding from four types of non-invasive devices: electroencephalography (EEG), magnetoencephalography (MEG), high-field functional Magnetic Resonance Imaging (3T fMRI) and ultra-high field (7T) fMRI. For this, we evaluate decoding models on the largest benchmark to date, encompassing 8 public datasets, 84 volunteers, 498 hours of brain recording and 2.3 million brain responses to natural images. Unlike previous work, we focus on single-trial decoding performance to simulate real-time settings. This systematic comparison reveals three main findings. First, the most precise neuroimaging devices tend to yield the best decoding performances, when the size of the training sets are similar. However, the gain enabled by deep learning - in comparison to linear models - is obtained with the noisiest devices. Second, we do not observe any plateau of decoding performance as the amount of training data increases. Rather, decoding performance scales log-linearly with the amount of brain recording. Third, this scaling law primarily depends on the amount of data per subject. However, little decoding gain is observed by increasing the number of subjects. Overall, these findings delineate the path most suitable to scale the decoding of images from non-invasive brain recordings.",
     "abstract_zh": "生成式人工智能最近推动了大脑活动图像的解码。这些方法如何随着神经记录的数量和类型而扩展？在这里，我们系统地比较了四种非侵入性设备的图像解码：脑电图（EEG）、脑磁图（MEG）、高场功能磁共振成像（3T fMRI）和超高场（7T）fMRI。为此，我们在迄今为止最大的基准上评估解码模型，包括 8 个公共数据集、84 名志愿者、498 小时的大脑记录和 230 万个大脑对自然图像的反应。与以前的工作不同，我们专注于单次尝试解码性能来模拟实时设置。这一系统比较揭示了三个主要发现......",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 45,
+    "cited_by_count": 54,
     "topics": [
       "脑机接口与神经解码",
       "医学影像与脑疾病诊断"
@@ -2596,7 +2692,7 @@
     "abstract_en": "Recent studies suggest that the representations learned by large language models (LLMs) are partially aligned to those of the human brain. However, whether and why this alignment score arises from a similar sequence of computations remains elusive. In this study, we explore this question by examining temporally-resolved brain signals of participants listening to 10 hours of an audiobook. We study these neural dynamics jointly with a benchmark encompassing 22 LLMs varying in size and architecture type. Our analyses confirm that LLMs and the brain generate representations in a similar order: specifically, activations in the initial layers of LLMs tend to best align with early brain responses, while the deeper layers of LLMs tend to best align with later brain responses. This brain-LLM alignment is consistent across transformers and recurrent architectures. However, its emergence depends on both model size and context length. Overall, this study sheds light on the sequential nature of computations and the factors underlying the partial convergence between biological and artificial neural networks.",
     "abstract_zh": "最近的研究表明，大型语言模型（LLM）学习的表征与人脑的表征部分一致。然而，这种对齐分数是否以及为何由类似的计算序列产生仍然难以捉摸。在这项研究中，我们通过检查参与者听 10 小时有声读物的时间分辨大脑信号来探讨这个问题。我们与包含 22 个不同规模和架构类型的大语言模型的基准一起研究这些神经动力 学。我们的分析证实，大语言模型和大脑以相似的顺序生成表征：具体来说，大语言模型初始层的激活往往与早期大脑反应最一致，而大语言模型的更深层往往最符合……",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 9,
+    "cited_by_count": 11,
     "topics": [
       "脑电基础大模型",
       "多模态与大语言模型"
@@ -2677,7 +2773,7 @@
     "abstract_en": "Current electroencephalogram (EEG) decoding models are typically trained on small numbers of subjects performing a single task. Here, we introduce a large-scale, code-submission-based competition comprising two challenges. First, the Transfer Challenge asks participants to build and test a model that can zero-shot decode new tasks and new subjects from their EEG data. Second, the Psychopathology factor prediction Challenge asks participants to infer subject measures of mental health from EEG data. For this, we use an unprecedented, multi-terabyte dataset of high-density EEG signals (128 channels) recorded from over 3,000 child to young adult subjects engaged in multiple active and passive tasks. We provide several tunable neural network baselines for each of these two challenges, including a simple network and demographic-based regression models. Developing models that generalise across tasks and individuals will pave the way for ML network architectures capable of adapting to EEG data collected from diverse tasks and individuals. Similarly, predicting mental health-relevant personality trait values from EEG might identify objective biomarkers useful for clinical diagnosis and design of personalised treatment for psychological conditions. Ultimately, the advances spurred by this challenge could contribute to the development of computational psychiatry and useful neurotechnology, and contribute to breakthroughs in both fundamental neuroscience and applied clinical research.",
     "abstract_zh": "当前的脑电图（EEG）解码模型通常是在执行单一任务的少量受试者上进行训练的。在这里，我们引入了一项大规模的、基于代码提交的竞赛，其中包括两个挑战。首先，迁移挑战要求参与者构建并测试一个模型，该模型可以从脑电图数据中零样本解码新任务和新主题。其次，精神病理学因素预测挑战赛要求参 与者根据脑电图数据推断受试者心理健康状况。为此，我们使用前所未有的多 TB 数据集，记录了 3,000 多名从事多项主动和被动任务的儿童到年轻人的高密度脑电图信号（128 个通道）。我们提供几种可调谐神经网络基础...",
     "abstract_source": "arxiv_api",
-    "cited_by_count": 21,
+    "cited_by_count": 25,
     "topics": [
       "脑电基础大模型",
       "情感智能",
@@ -2763,7 +2859,7 @@
     "abstract_en": "The syntactic structures of sentences can be readily read-out from the activations of large language models (LLMs). However, the ``structural probes'' that have been developed to reveal this phenomenon are typically evaluated on an indiscriminate set of sentences. Consequently, it remains unclear whether structural and/or statistical factors systematically affect these syntactic representations. To address this issue, we conduct an in-depth analysis of structural probes on three controlled benchmarks. Our results are three-fold. First, structural probes are biased by a superficial property: the closer two words are in a sentence, the more likely structural probes will consider them as syntactically linked. Second, structural probes are challenged by linguistic properties: they poorly represent deep syntactic structures, and get interfered by interacting nouns or ungrammatical verb forms. Third, structural probes do not appear to be affected by the predictability of individual words. Overall, this work sheds light on the current challenges faced by structural probes. Providing a benchmark made of controlled stimuli to better evaluate their performance.",
     "abstract_zh": "句子的句法结构可以很容易地从大型语言模型（LLM）的激活中读出。然而，为揭示这种现象而开发的“结构探针”通常是在一组不加区别的句子上进行评估的。因此，目前尚不清楚结构和/或统计因素是否系统地影响这些句法表示。为了解决这个问题，我们在三个受控基准上对结构探针进行了深入分析。我们的结果是三倍的。首先，结构探针因表面属性而产生偏差：句子中的两个单词越接近，结构探针就越有可能将它们视为在句法上相关的。其次，结构探针是...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 18,
+    "cited_by_count": 20,
     "topics": [],
     "verification": "DBLP官方SPARQL作者PID核验（118/8276）",
     "status": "预印本（arXiv/CoRR）",
@@ -2891,7 +2987,7 @@
     "abstract_en": "Brain-to-image decoding has been recently propelled by the progress in generative AI models and the availability of large ultra-high field functional Magnetic Resonance Imaging (fMRI). However, current approaches depend on complicated multi-stage pipelines and preprocessing steps that typically collapse the temporal dimension of brain recordings, thereby limiting time-resolved brain decoders. Here, we introduce Dynadiff (Dynamic Neural Activity Diffusion for Image Reconstruction), a new single-stage diffusion model designed for reconstructing images from dynamically evolving fMRI recordings. Our approach offers three main contributions. First, Dynadiff simplifies training as compared to existing approaches. Second, our model outperforms state-of-the-art models on time-resolved fMRI signals, especially on high-level semantic image reconstruction metrics, while remaining competitive on preprocessed fMRI data that collapse time. Third, this approach allows a precise characterization of the evolution of image representations in brain activity. Overall, this work lays the foundation for time-resolved brain-to-image decoding.",
     "abstract_zh": "最近，生成式人工智能模型的进步和大型超高场功能磁共振成像（fMRI）的可用性推动了脑到图像解码。然而，当前的方法依赖于复杂的多级管道和预处理步骤，这些步骤通常会破坏大脑记录的时间维度，从而限制时间分辨的大脑解码器。在这里，我们介绍 Dynadiff（用于图像重建的动态神经活动扩散），这是一种新的单阶段扩散模型，旨在从动态演变的 fMRI 记录中重建图像。我们的方法提供了三个主要贡献。首先，与现有方法相比，Dynadiff 简化了培训。其次，我们的模型优于标准模型...",
     "abstract_source": "openalex_verified",
-    "cited_by_count": 10,
+    "cited_by_count": 13,
     "topics": [
       "脑电基础大模型",
       "医学影像与脑疾病诊断"

@@ -1,3 +1,14 @@
+@misc{jianhua_tao_475b513dec69dd17,
+  title = {Edge-Pruned Global Context Modeling for Text-Attributed Graphs Representation Learning},
+  author = {Zhuangwei Liu and Zhengqi Wen and Cunhang Fan and Jianhua Tao},
+  year = {2026},
+  doi = {10.3233/faia260995},
+  url = {https://doi.org/10.3233/faia260995},
+  howpublished = {Frontiers in artificial intelligence and applications},
+  annotation = {中文辅助译名：边缘修剪的全局上下文建模用于文本属性图表示学习},
+  abstract = {Text-attributed graphs (TAGs) are ubiquitous in real-world applications, yet existing representation learning methods often suffer from two critical limitations: the isolation of local textual encoding from global structural aggregation, and the prevalence of semantically irrelevant edges that introduce noise and cause semantic-structural misalignment. To address these challenges, we propose a novel framework that jointly performs semantic-aware edge pruning and global-contextual modeling. First, we leverage an instruction-tuned large language model (LLM) to assess the semantic relevance of each edge, pruning those with low relevance to produce a purified, sparse graph structure. Subsequently, on this pruned graph, we concatenate each node’s textual attributes with those of its sampled neighbors, feed the sequence into a pretrained language model (LM) to obtain contextual embeddings, and finally refine these representations with a lightweight graph neural network (GNN). Extensive experiments on five benchmark datasets demonstrate that our method consistently outperforms state-of-the-art baselines while significantly improving efficiency, reducing training time and GPU memory consumption.},
+}
+
 @misc{jianhua_tao_08ee19e2ccc5b119,
   title = {Edit Content, Preserve Acoustics: Imperceptible Text-Based Speech Editing via Self-Consistency Rewards},
   author = {Yong Ren and Jiangyan Yi and Jianhua Tao and Tao Wang and Le Xu and Zhengqi Wen},
@@ -6,6 +17,7 @@
   url = {https://doi.org/10.21437/INTERSPEECH.2026-1186},
   howpublished = {INTERSPEECH},
   annotation = {中文辅助译名：编辑内容，保持声学效果：通过自我一致性奖励进行难以察觉的基于文本的语音编辑},
+  abstract = {Imperceptible text-based speech editing modifies spoken content through transcript manipulation while preserving acoustic continuity. Prior acoustic-space approaches suffer from content–style entanglement, causing unstable generation and boundary artifacts. We introduce a framework guided by the principle 'Edit Content, Preserve Acoustics'. Editing is conducted in a stable semantic space, while acoustic realization is handled by a Flow Matching decoder. To ensure perceptual consistency, we propose Self-Consistency Rewards Group Relative Policy Optimization, which leverages a pre-trained Text-to-Speech model as an implicit critic, together with intelligibility and duration constraints. Experiments demonstrate consistent improvements over state-of-the-art autoregressive and non-autoregressive baselines in intelligibility, robustness, and perceptual quality.},
 }
 
 @misc{zheng_lian_4add5d94c28089ab,
@@ -392,9 +404,11 @@
   title = {STARK: Strategic Advantage Reinforcement with Confidence-Driven Exploration for Long-Horizon Agentic Learning},
   author = {Jinyang Wu and Xinan Chang and Yuhao Shen and Zhengxi Lu and Shuo Yang and Mingkuan Feng and Jiangyan Yi and Shuai Zhang and Zheng Lian and Zhengqi Wen and Jianhua Tao},
   year = {2026},
+  doi = {10.18653/2026.emnlp-main.126},
   url = {https://aclanthology.org/2026.emnlp-main.126/},
   howpublished = {EMNLP},
   annotation = {中文辅助译名：STARK：通过信心驱动的长期代理学习探索来强化战略优势},
+  abstract = {Reinforcement learning (RL) for long-horizon agents faces two key challenges. First, parallel linear rollouts tend to converge toward homogeneous reasoning patterns, leading to cognitive-mode collapse. Second, existing methods refine credit assignment along only a single dimension, making it difficult to simultaneously achieve state-aligned comparison and meta-reasoning discrimination. We propose STARK (**S**trategic and **T**actical **A**dvantage **R**einforcement via Confidence Guided **K**eypoint Exploration) to resolve both issues. STARK performs corrective exploration through confidence-driven branching at uncertain decision points and injects reflection into new branches. To empower these keypoint-expanded trajectories, STARK introduces a dual-track strategic and tactical advantage estimator: The strategic track compares reasoning modes under shared environmental observations, while the tactical track evaluates execution quality within each meta-reasoning tag group. Extensive experiments on ALFWorld, ScienceWorld, and WebShop show that STARK consistently outperforms strong baselines across model scales and task domains, and enables a 1.5B model to surpass GPT-5 on the out-of-domain settings.},
 }
 
 @misc{jianhua_tao_48603b988be22590,
@@ -417,6 +431,17 @@
   howpublished = {ACL (Findings)},
   annotation = {中文辅助译名：TemplateRL：用于 LLM 推理的结构化模板引导强化学习},
   abstract = {Reinforcement learning (RL) has emerged as an effective paradigm for enhancing model reasoning.However, existing RL methods like GRPO typically rely on unstructured self-sampling to fit scalar rewards, often producing inefficient rollouts that fail to capture transferable problem-solving strategies.To address this limitation, we propose TemplateRL, a structured template-guided RL framework that augments policy optimization with explicit template guidance.Our approach first constructs a problem-solving template library via MCTS on a small seed set, then seamlessly integrates this high-level structured guidance into RL training.By guiding rollout generation to align with proven template structures, TemplateRL significantly improves high-quality trajectory hit rates while reducing ineffective exploration.This structure-guided design steers the policy toward validated strategic patterns, stabilizing training dynamics, and enhancing RL sampling efficiency.Notably, the explicit template library is interpretable, editable, and supports online updates-enabling continuous updates during both training and inference.Extensive experiments demonstrate that TemplateRL outperforms GRPO by 99% on AIME and 41% on AMC, with superior stability on weak models and remarkable cross-domain generalization, highlighting its potential for broader tasks.},
+}
+
+@misc{jianhua_tao_2a5141d3eb4f9167,
+  title = {VISTA: Visually Guided Acoustic Transfer Filtering for 360-Degree Video-to-Spatial-Audio Generation},
+  author = {Guanjun Li and Zhengqi Wen and Jianhua Tao and Jiangyan Yi and Bin Liu and Ruibo Fu and Jiayi He and Xuefei Liu},
+  year = {2026},
+  doi = {10.1109/tpami.2026.3761821},
+  url = {https://doi.org/10.1109/tpami.2026.3761821},
+  howpublished = {IEEE Transactions on Pattern Analysis and Machine Intelligence},
+  annotation = {中文辅助译名：VISTA：用于360度视频到空间音频生成的视觉引导声学传输滤波},
+  abstract = {Generating first-order ambisonics (FOA) spatial audio from silent 360-degree videos is an important and challenging problem for immersive media creation. Existing 360-degree video-to-spatial-audio generation (360V2SA) methods mainly rely on implicit neural mapping from 2D visual observations to FOA signals, while largely overlooking the directional structure involved in sound emission, acoustic interaction, and FOA formation. In this paper, we propose VISTA, a visually guided acoustic transfer filtering framework that reformulates 360V2SA as a direction-aware spatial audio-visual modeling problem with physics-inspired spatial inductive bias. Specifically, VISTA first decomposes each panoramic frame into cube-map views and uses a pretrained video-to-audio model to generate direction-specific pseudo-audio as source signals. It then constructs a visually guided acoustic graph, on which visually conditioned frequency-domain transfer filters are estimated to approximate direct and cross-directional acoustic interactions. Finally, the filtered signals are converted into FOA channels through a structured six-direction FOA composition. To support learning, we further introduce a joint training objective that regularizes both semantic fidelity and spatial accuracy. Extensive experiments show that VISTA achieves competitive semantic and spatial performance with only 7M task-specific trainable parameters. It also demonstrates superior data efficiency, surpassing full-data baselines on m},
 }
 
 @misc{zheng_lian_1a725e18cd90,
@@ -774,7 +799,7 @@
   year = {2025},
   doi = {10.48550/ARXIV.2507.04278},
   url = {https://doi.org/10.48550/ARXIV.2507.04278},
-  howpublished = {CoRR},
+  howpublished = {International Conference on Learning Representations},
   annotation = {中文辅助译名：EMER-Ranker：学习在缺乏基本事实的情况下对情感描述进行排名},
   abstract = {Descriptive Multimodal Emotion Recognition (DMER) has garnered increasing research attention. Unlike traditional discriminative paradigms that rely on predefined emotion taxonomies, DMER aims to describe human emotional state using free-form natural language, enabling finer-grained and more interpretable emotion representations. However, this free-form prediction paradigm introduces new challenges regarding its evaluation. Previous works depend on ground-truth descriptions, but emotions are inherently tied to diverse human behaviors, and generating a comprehensive and accurate description is inherently demanding. Other researchers reformulate this problem into a more tractable human preference learning task, but pairwise preference annotation involves substantial manual effort. This leads to a question: can we leverage multimodal LLMs (MLLMs) to achieve more cost-efficient preference annotation? To answer this, we propose EmoPrefer, a pioneering work exploring the potential of LLMs in decoding human emotion preferences. Specifically, we construct the first emotion preference dataset, EmoPrefer-Data, featuring high-quality preference annotations from experts. Additionally, we introduce EmoPrefer-Bench, which evaluates the performance of various MLLMs and prompting techniques in preference prediction, while also revealing new strategies to enhance their performance. To the best of our knowledge, this is the first work exploring the capabilities of LLMs in understanding human em},
 }
@@ -1459,7 +1484,7 @@
   year = {2024},
   doi = {10.48550/ARXIV.2405.04880},
   url = {https://doi.org/10.48550/ARXIV.2405.04880},
-  howpublished = {CoRR},
+  howpublished = {IEEE Transactions on Audio Speech and Language Processing},
   annotation = {中文辅助译名：Codecfake数据集及普遍检测Deepfake音频的对策},
   abstract = {With the proliferation of Audio Language Model (ALM) based deepfake audio, there is an urgent need for generalized detection methods. ALM-based deepfake audio currently exhibits widespread, high deception, and type versatility, posing a significant challenge to current audio deepfake detection (ADD) models trained solely on vocoded data. To effectively detect ALM-based deepfake audio, we focus on the mechanism of the ALM-based audio generation method, the conversion from neural codec to waveform. We initially constructed the Codecfake dataset, an open-source, large-scale collection comprising over 1 million audio samples in both English and Chinese, focus on ALM-based audio detection. As countermeasure, to achieve universal detection of deepfake audio and tackle domain ascent bias issue of original sharpness aware minimization (SAM), we propose the CSAM strategy to learn a domain balanced and generalized minima. In our experiments, we first demonstrate that ADD model training with the Codecfake dataset can effectively detects ALM-based audio. Furthermore, our proposed generalization countermeasure yields the lowest average equal error rate (EER) of 0.616% across all test conditions compared to baseline models. The dataset and associated code are available online.},
 }

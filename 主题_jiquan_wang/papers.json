@@ -111,7 +111,7 @@
     ],
     "openalex_id": "https://openalex.org/W7151923074",
     "openalex_author_id": "https://openalex.org/A5124545455",
-    "cited_by_count": 1
+    "cited_by_count": 2
   },
   {
     "title": "EEG Biomarkers for Affective Disorders Diagnosis: An Evaluation and Validation Study",
@@ -444,7 +444,7 @@
     ],
     "openalex_id": "https://openalex.org/W7165889050",
     "openalex_author_id": "https://openalex.org/A5121941343",
-    "cited_by_count": 7,
+    "cited_by_count": 8,
     "abstract_en": "Brain-Computer Interfaces (BCIs) and brain signal understanding are pivotal for clinical health and next-generation interactions. Despite this significance, its widespread adoption in real-world scenarios remains restricted, primarily because current analytical paradigms lack sufficient agentic intelligence. First, existing methodologies impose prohibitive technical barriers, requiring extensive specialized expertise. Second, they remain inherently static and task-specific, failing to execute the complex, long-horizon workflows essential for real-world deployment. To accelerate the democratization of brain signal understanding, we draw inspiration from Large Language Models (LLMs) to introduce BrainAgent, an LLM-driven multi-agent framework designed to ground abstract natural language intent into rigorous, executable, and end-to-end processing pipelines. BrainAgent employs a hierarchical architecture where a central supervisor orchestrates specialized sub-agents for adaptive task decomposition and execution. Furthermore, we establish a comprehensive, systematic benchmark for evaluating agentic systems in brain signal analysis. Empirical results demonstrate that BrainAgent effectively automates complex workflows with superior reliability, marking a paradigm shift toward democratized brain signal understanding.",
     "abstract_source": "openalex_verified",
     "abstract_zh": "脑机接口 (BCI) 和大脑信号理解对于临床健康和下一代交互至关重要。尽管具有这一重要性，但它在现实世界场景中的广泛采用仍然受到限制，主要是因为当前的分析范式缺乏足够的智能体智能。首先，现有方法设置了令人望而却步的技术障碍，需要广泛的专业知识。其次，它们本质上仍然是静态的和特定于任务的，无法执行实际部署所必需的复杂的、长期的工作流程。为了加速大脑信号理解的民主化，我们从大型语言模型 (LLM) 中汲取灵感，引入..."
@@ -484,7 +484,7 @@
     "openalex_author_id": "https://openalex.org/A5121941343",
     "semantic_scholar_id": "a0ed12424bf8931d91bc74ff45223f2efc1e55c3",
     "semantic_scholar_author_id": "2110190007",
-    "cited_by_count": 2,
+    "cited_by_count": 3,
     "publication_types": [
       "JournalArticle"
     ],
@@ -615,10 +615,12 @@
     "work_title_group": "9cf7310ae4a8",
     "resource_status": "本轮未关联到独立资源；不等于作者未开源，未逐篇全文穷尽检索",
     "scholar_ids": [
-      "jiquan_wang"
+      "jiquan_wang",
+      "pan_gang"
     ],
     "scholar_names": [
-      "王继权"
+      "王继权",
+      "潘纲"
     ],
     "source_record_ids": [
       "jiquan_wang_bc3d2bf9554e"
@@ -635,11 +637,25 @@
         ],
         "confidence": "candidate",
         "note": "主题候选层；身份和完整书目需后续核验。"
+      },
+      "pan_gang": {
+        "category_id": "neuromorphic",
+        "label": "类脑算法、脉冲网络与神经形态系统",
+        "scholar_name": "潘纲",
+        "secondary_tags": [
+          "EEG基础模型",
+          "脑电解码",
+          "跨任务泛化",
+          "医学影像与脑疾病诊断"
+        ],
+        "confidence": "medium",
+        "note": ""
       }
     },
     "global_record_id": "9b0f1299a49accd3",
     "primary_categories_by_scholar": [
-      "王继权：脑电基础模型与通用解码"
+      "王继权：脑电基础模型与通用解码",
+      "潘纲：类脑算法、脉冲网络与神经形态系统"
     ],
     "abstract_en": "Abstract Objective. Reliable assessment and stratification of disorders of consciousness (DOC) is essential for patient care and clinical treatment planning. Electroencephalography (EEG) provides a non-invasive approach to measure neural activity and has shown promise in DOC assessment. However, most existing EEG-based approaches focus on binary unresponsive wakefulness syndrome (UWS)/minimally conscious state (MCS) classification and often process EEG channels as a whole, without explicitly modeling anatomical brain-region organization. In this study, our goal is to distinguish among UWS, minimally conscious state minus (MCS − ), and minimally conscious state plus (MCS + ) using resting-state EEG signals. Approach. We propose BRAINet, a brain-region-aware EEG framework for three-class DOC classification. BRAINet partitions EEG channels into five anatomical brain regions, extracts region-specific spatiotemporal and spectral features, models cross-region interactions using a Transformer-based attention module, and fuses the learned representations with approximate entropy features for final classification. We evaluated BRAINet on a clinical resting-state EEG dataset comprising 22 UWS, 24 MCS − , and 15 MCS + patients using patient-wise five-fold cross-validation and comparisons with representative machine-learning and deep-learning baselines. Statistical comparisons were based on paired patient-level out-of-fold (OOF) predictions. Main results. BRAINet achieved the highest numerical performance among the compared methods. Across the five folds, its mean balanced accuracy (BA) was 54.07% at the epoch level and 59.89% at the subject level. Based on pooled patient-level OOF predictions, BRAINet achieved significantly higher BA than the best-performing baseline, Conformer (two-sided paired permutation test, Holm-adjusted p = 0.005 13 ). Significance. These results suggest that brain-region-aware EEG modeling may provide useful information for fine-grained UWS/MCS − /MCS + classification. BRAINet provides an interpretable framework for exploring region-specific EEG representations in DOC and may support future studies on patient stratification and prognostic assessment.",
     "abstract_source": "openalex_verified",
@@ -910,7 +926,7 @@
     ],
     "openalex_id": "https://openalex.org/W7123616012",
     "openalex_author_id": "https://openalex.org/A5121941343",
-    "cited_by_count": 18,
+    "cited_by_count": 21,
     "abstract_en": "Electroencephalography (EEG) foundation models hold significant promise for universal Brain-Computer Interfaces (BCIs). However, existing approaches often rely on end-to-end fine-tuning and exhibit limited efficacy under frozen-probing protocols, lacking the intrinsic universality required for broad generalization. This limitation stems from adapting general-purpose sequence architectures that overlook the biophysical and dynamical principles of neural activity. To bridge this gap, we propose DeeperBrain, a neuro-grounded foundation model integrating domain-specific inductive biases into its model design and learning objectives. Architecturally, DeeperBrain incorporates a volume conduction-aware channel encoding to model spatial mixing via 3D geometry, and a neurodynamics-aware temporal encoding capturing slow adaptations using oscillatory and exponential bases. For pretraining, we introduce a dual-objective strategy combining Masked EEG Reconstruction (MER) for local fidelity and Neurodynamics Statistics Prediction (NSP). NSP enforces alignment with macroscopic brain states by predicting interpretable order parameters, including spectral power, functional connectivity, cross-frequency coupling, and dynamic complexity. Extensive experiments demonstrate that DeeperBrain achieves state-of-the-art or highly competitive performance under end-to-end fine-tuning. Crucially, it maintains superior efficacy under a rigorous frozen-probing protocol, verifying that embedding neuroscientific first principles endows learned representations with the intrinsic universality essential for universal BCI. The code will be publicly available.",
     "abstract_source": "openalex_verified",
     "abstract_zh": "脑电图 (EEG) 基础模型为通用脑机接口 (BCI) 带来了巨大希望。然而，现有的方法通常依赖于端到端的微调，并且在冻结探测协议下表现出有限的功效，缺乏广泛泛化所需的内在普遍性。这种限制源于采用通用序列架构，而忽略了神经活动的生物物理和动力学原理。为了弥补这一差距，我们提出了 DeeperBrain，这是一种基于神经的基础模型，将特定领域的归纳偏差集成到其模型设计和学习目标中。在架构上，DeeperBrain 结合了体积传导..."
@@ -1378,7 +1394,8 @@
     "openalex_author_id": "https://openalex.org/A5121941343",
     "abstract_en": "Sleep staging is essential for sleep assessment and disorder diagnosis. In recent years, automatic sleep staging systems have achieved accuracy approaching that of human experts, but the black-box nature of their predictions hinders clinical trust and adoption. Existing interpretability methods offer partial insight into model behavior, but their outputs still require expert reinterpretation and do not provide a direct basis for auditing individual predictions. We present SleepVLM, a vision-language model that casts sleep staging as visual reasoning over rendered polysomnography waveform images. For each epoch, SleepVLM outputs a stage together with the applicable American Academy of Sleep Medicine rules and an auditable rationale. The model is trained using a two-stage framework: waveform-perceptual pre-training followed by rule-grounded supervised fine-tuning over a mixture of fine-grained and coarse annotations. Experiments on four test sets show that SleepVLM achieves classification performance comparable to state-of-the-art methods. An automated rule audit shows that the rationales affirm the stage-defining criteria, and two trained sleep technologists gave them mostly good or excellent ratings. Attention and occlusion analyses show that the model relies mainly on the channels and epochs that the rules indicate. By coupling comparable performance with transparent, rule-grounded rationales, SleepVLM may improve the auditability of automated sleep staging in clinical workflows. To facilitate further research, we construct and release MASS-EX, an expert-annotated dataset for rule-grounded sleep staging with rule annotations and, for a subset of epochs, rationales. The code, model weights, and dataset are publicly available at https://github.com/Deng-GuiFeng/SleepVLM.",
     "abstract_source": "openalex_verified",
-    "abstract_zh": "睡眠分期对于睡眠评估和疾病诊断至关重要。近年来，自动睡眠分期系统的准确性已接近人类专家，但其预测的黑箱性质阻碍了临床采用。现有的可解释性方法提供了对模型行为的部分洞察，但其输出仍然需要专家重新解释，并且不为审核个体预测提供直接基础。为了提高可信度，我们提出了可审计的睡眠分期任务。为了解决这一任务，我们提出了 SleepVLM，这是一种视觉语言模型，它将睡眠分期视为对渲染的多导睡眠图 (PSG) 波形图像的视觉推理。对于电子..."
+    "abstract_zh": "睡眠分期对于睡眠评估和疾病诊断至关重要。近年来，自动睡眠分期系统的准确性已接近人类专家，但其预测的黑箱性质阻碍了临床采用。现有的可解释性方法提供了对模型行为的部分洞察，但其输出仍然需要专家重新解释，并且不为审核个体预测提供直接基础。为了提高可信度，我们提出了可审计的睡眠分期任务。为了解决这一任务，我们提出了 SleepVLM，这是一种视觉语言模型，它将睡眠分期视为对渲染的多导睡眠图 (PSG) 波形图像的视觉推理。对于电子...",
+    "cited_by_count": 1
   },
   {
     "title": "TCF4 contributes to OA progression by regulating the transcription of LOXL1",
@@ -1618,7 +1635,9 @@
       "跨任务泛化",
       "脑电情感识别",
       "脑机接口与神经解码",
-      "情感计算与情绪理解"
+      "情感计算与情绪理解",
+      "情感智能",
+      "多模态与大语言模型"
     ],
     "verification": "主题筛选候选；已在现有潘纲资源范围内-补充作者档案；批量作者作品扩展记录",
     "status": "候选条目/需按作者主页继续核验",
@@ -1630,7 +1649,7 @@
     "openalex_author_id": "",
     "semantic_scholar_id": "a4130da5a60511910a0856b6b22a0e3e6bd65d0d",
     "semantic_scholar_author_id": "2110190007",
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "publication_types": [
       "JournalArticle",
       "Book"
@@ -1698,7 +1717,10 @@
       "王继权：情感脑电与多模态生理信号",
       "潘纲：脑信号、脑机接口与情感健康"
     ],
-    "dblp_key": "conf/mm/ZhaoYZPWXLD025"
+    "dblp_key": "conf/mm/ZhaoYZPWXLD025",
+    "abstract_en": "Emotions critically influence mental health, driving interest in music-based affective computing via neurophysiological signals with Brain-computer Interface techniques. While prior studies leverage music's accessibility for emotion induction, three key limitations persist: (1) Stimulus Constraints : Music stimuli are confined to small corpora due to copyright and curation costs, with selection biases from heuristic emotion-music mappings that ignore individual affective profiles. (2) Modality Specificity : Overreliance on unimodal neural data (e.g., EEG) ignores complementary insights from cross-modal signal fusion. (3) Portability Limitation : Cumbersome setups (e.g., 64+ channel gel-based EEG caps) hinder real-world applicability due to procedural complexity and portability barriers. To address these limitations, we propose MEEtBrain, a portable and multimodal framework for emotion analysis (valence/arousal), integrating AI-generated music stimuli with synchronized EEG-fNIRS acquisition via a wireless headband. By MEEtBrain, the music stimuli can be automatically generated by AI on a large scale, eliminating subjective selection biases while ensuring music diversity. We use our developed portable device that is designed in a lightweight headband-style and uses dry electrodes, to simultaneously collect EEG and fNIRS recordings. A 14-hour dataset from 20 participants was collected in the first recruitment to validate the framework's efficacy, with AI-generated music eliciting target emotions (valence/arousal). We are actively expanding our multimodal dataset (44 participants in the latest dataset) and make it publicly available to promote further research and practical applications. The dataset is available at https://zju-bmi-lab.github.io/ZBra.",
+    "abstract_source": "openalex_verified",
+    "abstract_zh": "情绪对心理健康有着关键影响，这推动了通过脑-机接口技术利用神经生理信号进行基于音乐的情感计算的兴趣。尽管先前的研究利用音乐的易接近性来诱发情绪，但仍存在三个主要限制：（1）刺激约束：由于版权和筛选成本，音乐刺激局限于小型语料库，并且基于启发式情绪-音乐映射的选择存在偏差，这忽略了个体情感特征。（2）模态特异性：过度依赖单模态神经数据（例如 EEG）忽视了跨模态信号融合提供的补充性见解。（3）便携性限制：笨重的设备（例如 64 通道凝胶式 EEG 帽）由于……"
   },
   {
     "title": "BrainUICL: An Unsupervised Individual Continual Learning Framework for EEG Applications",
@@ -1760,10 +1782,12 @@
     "work_title_group": "f6796ede5292",
     "resource_status": "本轮未关联到独立资源；不等于作者未开源，未逐篇全文穷尽检索",
     "scholar_ids": [
-      "jiquan_wang"
+      "jiquan_wang",
+      "pan_gang"
     ],
     "scholar_names": [
-      "王继权"
+      "王继权",
+      "潘纲"
     ],
     "source_record_ids": [
       "jiquan_wang_02682a359b67"
@@ -1780,11 +1804,27 @@
         ],
         "confidence": "candidate",
         "note": "主题候选层；身份和完整书目需后续核验。"
+      },
+      "pan_gang": {
+        "category_id": "systems",
+        "label": "数据库、计算系统与软件方法",
+        "scholar_name": "潘纲",
+        "secondary_tags": [
+          "EEG基础模型",
+          "脑电解码",
+          "跨任务泛化",
+          "脑电情感识别",
+          "情感理解",
+          "脑机接口与神经解码"
+        ],
+        "confidence": "medium",
+        "note": ""
       }
     },
     "global_record_id": "1692a98f677abd33",
     "primary_categories_by_scholar": [
-      "王继权：脑电基础模型与通用解码"
+      "王继权：脑电基础模型与通用解码",
+      "潘纲：数据库、计算系统与软件方法"
     ],
     "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/deb06c4a6d757b51166fef8ab6c607ec-Paper-Conference.pdf",
     "abstract_en": "Electroencephalography (EEG) is a non-invasive brain-computer interface technology used for recording brain electrical activity. It plays an important role in human life and has been widely uesd in real life, including sleep staging, emotion recognition, and motor imagery. However, existing EEG-related models cannot be well applied in practice, especially in clinical settings, where new patients with individual discrepancies appear every day. Such EEG-based model trained on fixed datasets cannot generalize well to the continual flow of numerous unseen subjects in real-world scenarios. This limitation can be addressed through continual learning (CL), wherein the CL model can continuously learn and advance over time. Inspired by CL, we introduce a novel Unsupervised Individual Continual Learning paradigm for handling this issue in practice. We propose the BrainUICL framework, which enables the EEG-based model to continuously adapt to the incoming new subjects. Simultaneously, BrainUICL helps the model absorb new knowledge during each adaptation, thereby advancing its generalization ability for all unseen subjects. The effectiveness of the proposed BrainUICL has been evaluated on three different mainstream EEG tasks. The BrainUICL can effectively balance both the plasticity and stability during CL, achieving better plasticity on new individuals and better stability across all the unseen individuals, which holds significance in a practical setting.",
@@ -1900,7 +1940,7 @@
     "openalex_author_id": "",
     "semantic_scholar_id": "57eb4bb267cc9e3ce878d226e213e464102c45fc",
     "semantic_scholar_author_id": "2110190007",
-    "cited_by_count": 54,
+    "cited_by_count": 82,
     "publication_types": [
       "JournalArticle"
     ],
@@ -2001,7 +2041,7 @@
     "openalex_author_id": "",
     "semantic_scholar_id": "eaaceaba83aaa05e86969a988cae649bf5ab9dd7",
     "semantic_scholar_author_id": "2110190007",
-    "cited_by_count": 0,
+    "cited_by_count": 3,
     "publication_types": [
       "JournalArticle"
     ],
@@ -2024,10 +2064,12 @@
     "work_title_group": "34bbf19a6730",
     "resource_status": "本轮未关联到独立资源；不等于作者未开源，未逐篇全文穷尽检索",
     "scholar_ids": [
-      "jiquan_wang"
+      "jiquan_wang",
+      "pan_gang"
     ],
     "scholar_names": [
-      "王继权"
+      "王继权",
+      "潘纲"
     ],
     "source_record_ids": [
       "jiquan_wang_945f60f5da67"
@@ -2044,11 +2086,25 @@
         ],
         "confidence": "candidate",
         "note": "主题候选层；身份和完整书目需后续核验。"
+      },
+      "pan_gang": {
+        "category_id": "systems",
+        "label": "数据库、计算系统与软件方法",
+        "scholar_name": "潘纲",
+        "secondary_tags": [
+          "EEG基础模型",
+          "脑电解码",
+          "跨任务泛化",
+          "医学影像与脑疾病诊断"
+        ],
+        "confidence": "medium",
+        "note": ""
       }
     },
     "global_record_id": "a167655dd9baef65",
     "primary_categories_by_scholar": [
-      "王继权：脑电基础模型与通用解码"
+      "王继权：脑电基础模型与通用解码",
+      "潘纲：数据库、计算系统与软件方法"
     ]
   },
   {
@@ -2086,7 +2142,7 @@
     "openalex_author_id": "",
     "semantic_scholar_id": "421ec0590ff2d0744d182b6e18c21a8ccd941ba5",
     "semantic_scholar_author_id": "2110190007",
-    "cited_by_count": 5,
+    "cited_by_count": 8,
     "publication_types": [
       "JournalArticle"
     ],
@@ -2479,7 +2535,7 @@
     "openalex_author_id": "",
     "semantic_scholar_id": "177844dbe5087ca2010be62d0cf6952434fd8cf8",
     "semantic_scholar_author_id": "2110190007",
-    "cited_by_count": 320,
+    "cited_by_count": 412,
     "publication_types": [
       "JournalArticle"
     ],

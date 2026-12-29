@@ -124,7 +124,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2603.24144},
   url = {https://doi.org/10.48550/ARXIV.2603.24144},
-  howpublished = {CoRR},
+  howpublished = {ICME},
   annotation = {中文辅助译名：口语对话系统中的语义感知中断检测：基准、指标和模型},
   abstract = {Achieving natural full-duplex interaction in spoken dialogue systems (SDS) remains a challenge due to the difficulty of accurately detecting user interruptions. Current solutions are polarized between "trigger-happy" VAD-based methods that misinterpret backchannels and robust end-to-end models that exhibit unacceptable response delays. Moreover, the absence of real-world benchmarks and holistic metrics hinders progress in the field. This paper presents a comprehensive frame-work to overcome these limitations. We first introduce SID-Bench, the first benchmark for semantic-aware interruption detection built entirely from real-world human dialogues. To provide a rigorous assessment of the responsiveness-robustness trade-off, we propose the Average Penalty Time (APT) metric, which assigns a temporal cost to both false alarms and late responses. Building on this framework, we design an LLM-based detection model optimized through a novel training paradigm to capture subtle semantic cues of intent. Experimental results show that our model significantly outperforms mainstream baselines, achieving a nearly threefold reduction in APT. By successfully resolving the long-standing tension between speed and stability, our work establishes a new state-of-the-art for intelligent interruption handling in SDS. To facilitate future research, SID-Bench and the associated code are available at: https://github.com/xkx-hub/SID-bench.},
 }
@@ -220,7 +220,7 @@
   year = {2026},
   doi = {10.48550/ARXIV.2601.18321},
   url = {https://doi.org/10.48550/ARXIV.2601.18321},
-  howpublished = {CoRR},
+  howpublished = {ICME},
   annotation = {中文辅助译名：整合细粒度的视听证据以实现稳健的多模态情感推理},
   abstract = {Multimodal emotion analysis is shifting from static classification to generative reasoning. Beyond simple label prediction, robust affective reasoning must synthesize fine-grained signals such as facial micro-expressions and prosodic which shifts to decode the latent causality within complex social contexts. However, current Multimodal Large Language Models (MLLMs) face significant limitations in fine-grained perception, primarily due to data scarcity and insufficient cross-modal fusion. As a result, these models often exhibit unimodal dominance which leads to hallucinations in complex multimodal interactions, particularly when visual and acoustic cues are subtle, ambiguous, or even contradictory (e.g., in sarcastic scenery). To address this, we introduce SABER-LLM, a framework designed for robust multimodal reasoning. First, we construct SABER, a large-scale emotion reasoning dataset comprising 600K video clips, annotated with a novel six-dimensional schema that jointly captures audiovisual cues and causal logic. Second, we propose the structured evidence decomposition paradigm, which enforces a "perceive-then-reason" separation between evidence extraction and reasoning to alleviate unimodal dominance. The ability to perceive complex scenes is further reinforced by consistency-aware direct preference optimization, which explicitly encourages alignment among modalities under ambiguous or conflicting perceptual conditions. Experiments on EMER, EmoBench-M, and SABER-Test demons},
 }
@@ -512,6 +512,17 @@
   abstract = {Continuous-latent autoregressive speech generation has emerged as a promising alternative to discrete-token modeling by avoiding quantization loss and preserving richer acoustic information. However, continuous acoustic targets do not expose linguistic structure as explicit token-level prediction targets. Consequently, the autoregressive language model (LM) must acquire linguistic structure indirectly through acoustic prediction, which can compromise the content fidelity of generated speech. We propose SemBridge, a training-only semantic-token anchoring framework for continuous-latent autoregressive speech generation. SemBridge uses discrete semantic tokens to directly supervise autoregressive LM states and employs a Semantic-Aligned Acoustic VAE to organize the continuous target space under the same semantic reference. The semantic supervision is used only during training, while inference remains entirely continuous. We evaluate SemBridge on zero-shot text-to-speech (TTS) and score-conditioned singing voice synthesis (SVS). Across multiple benchmarks, SemBridge improves content accuracy, as measured by word and character error rates (WER/CER), while maintaining competitive speaker similarity and perceptual quality. Experimental results demonstrate that explicit semantic-token supervision for autoregressive state learning is an effective and general direction for continuous speech generation. The model code and checkpoints will be available at https://github.com/ASLP-lab/SemB},
 }
 
+@misc{lei_xie_nwpu_56e2b848670ebc55,
+  title = {SenSE: Semantic-Aware High-Fidelity Universal Speech Enhancement},
+  author = {Ziqian Wang and Longshuai Xiao and Zihan Zhang and Shuai Wang and Hanke Xie and Lei Xie and Xingchen Li},
+  year = {2026},
+  doi = {10.1109/ICME66108.2026.11791941},
+  url = {https://doi.org/10.1109/ICME66108.2026.11791941},
+  howpublished = {ICME},
+  annotation = {中文辅助译名：SenSE：语义感知的高保真通用语音增强},
+  abstract = {Generative Universal Speech Enhancement (USE) methods aim to leverage generative models to improve speech quality under various types of distortions. However, existing generative speech enhancement methods often suffer from semantic inconsistency in the generated outputs. Therefore, we propose SenSE, a novel two-stage generative universal speech enhancement framework, by modeling semantic priors with a language model, the flow matching-based speech enhancement process is guided to generate semantically faithful speech, thereby effectively improving context fidelity. In addition, we introduce a dual-path masked conditioning training strategy that enables flow matching-based enhancement to flexibly integrate multi-source conditioning signals from degraded speech, semantic tokens, and reference speech, thereby improving model flexibility and adaptability. Experimental results demonstrate that SenSE achieves state-of-the-art performance among generative speech enhancement models and exhibits a high performance ceiling, particularly under challenging distortion conditions. Codes and demos are available at https://github.com/ASLP-lab/SenSE.},
+}
+
 @misc{lei_xie_nwpu_bc782df96fb2b7bf,
   title = {SLT 2026 REAL-TSE Challenge: Real-world Target Speaker Extraction from Conversational Recordings},
   author = {Ming Li and Haoyu Li and Kai Yu and Ke Zhang and Haizhou Li and Zikai Liu and Shuai Wang and Marc Delcroix and Jiangyu Han and Zihan Qian and Xiaoyang Yu and Lei Xie},
@@ -532,6 +543,17 @@
   howpublished = {CoRR},
   annotation = {中文辅助译名：SLT 2026 SmartGlasses 挑战：使用音频语言模型对以自我为中心的多说话者语音识别和理解进行基准测试},
   abstract = {Recent advances in large language models (LLMs) and multimodal LLMs (MLLMs) have created new opportunities for wearable speech interfaces, with smart glasses providing an egocentric platform for continuous audio sensing and assistance. However, speech recognition and understanding in this setting remain challenging because of dynamic acoustic conditions, speaker overlap, and the spatial ambiguity introduced by wearer-centered recording geometry. To support systematic evaluation in this setting, we introduce the IEEE SLT 2026 SmartGlasses Challenge for egocentric multi-speaker speech processing. The challenge consists of two tracks, Dyadic Dialogue Understanding and Multi-party Meeting Understanding, and jointly evaluates Time-Stamped Speaker-Attributed Automatic Speech Recognition (TSA-ASR) and Spoken Language Understanding (SLU). It is built on a 106-hour four-channel egocentric speech dataset containing 714 sessions collected in real-world scenarios. This paper describes challenge tasks, dataset construction, submissions, and summarizes the main findings from the shared evaluation. The results show that heavy speaker overlap remains a major factor affecting TSA-ASR performance, while paralinguistic acoustic understanding continues to be difficult for current audio-language models in complex SLU settings. Further details can be found on the official challenge website.},
+}
+
+@misc{lei_xie_nwpu_4f29eb3d61a8b3b9,
+  title = {SongFormer: Scaling Music Structure Analysis with Heterogeneous Supervision},
+  author = {Ruibin Yuan and Qixin Deng and Xinyi Bai and Chunbo Hao and Jixun Yao and Lei Xie and Wei Xue and Yanbo Wang},
+  year = {2026},
+  doi = {10.1109/ICME66108.2026.11791579},
+  url = {https://doi.org/10.1109/ICME66108.2026.11791579},
+  howpublished = {ICME},
+  annotation = {中文辅助译名：SongFormer：通过异构监督扩展音乐结构分析},
+  abstract = {Music structure analysis (MSA) underpins music understanding and controllable generation, yet progress has been limited by small, inconsistent corpora. We present SongFormer, a scalable framework that learns from heterogeneous supervision. SongFormer (i) fuses short- and long-window self-supervised learning representations to capture both fine-grained and long-range dependencies, and (ii) introduces a learned source embedding to enable training with partial, noisy, and schemamismatched labels. To support scaling and fair evaluation, we release SongFormDB, the largest MSA corpus to date (over 14k songs spanning languages and genres), and SongFormBench, a 300-song expert-verified benchmark. On SongFormBench, SongFormer sets a new state of the art in strict boundary detection (HR.5F) and achieves the highest functional label accuracy, while remaining computationally efficient; it surpasses strong baselines and Gemini 2.5 Pro on these metrics and remains competitive under relaxed tolerance (HR3F). Code, datasets, and model are open-sourced at https://github.com/ASLP-lab/SongFormer.},
 }
 
 @misc{lei_xie_nwpu_2bb9f865d6d7a272,
