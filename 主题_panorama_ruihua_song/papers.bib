@@ -19,6 +19,17 @@
   abstract = {Achieving mastery in real-world software engineering tasks is fundamentally bottlenecked by the scarcity of large-scale, high-quality training data.Scaling such data has been limited by the complexity of environment setup, unittest generation, and problem statement curation.In this paper, we propose Scale-SWE, an automated, sandboxed multi-agent workflow designed to construct high-quality SWE data at scale.The system coordinates three specialized agents-for environment setup, test creation, and problem description synthesis-to process 6 million pull requests across 5.2k repositories, producing Scale-SWE-Data: 100k verified SWE instances, the largest such dataset to date.It substantially surpasses existing real-world datasets in repository diversity and reflects realistic task complexity.We further demonstrate the dataset's utility for training by distilling 71,498 high-quality trajectories and fine-tuning Qwen-30B-A3B-Instruct to produce Scale-SWE-Agent.Our agent achieves a 64% resolve rate on SWE-Bench-Verified-a nearly three-fold improvement over the base model.Scale-SWE provides a scalable, reproducible approach for data construction to advance LLM-based software engineering.},
 }
 
+@misc{panorama_ruihua_song_9f781dd1e82df39c,
+  title = {Pair-In, Pair-Out: Latent Multi-Token Prediction for Efficient LLMs},
+  author = {Wenhui Tan and Minghao Li and Xiaoqian Ma and Siqi Fan and Xiusheng Huang and Liujie Zhang and Ruihua Song and Weihang Chen},
+  year = {2026},
+  doi = {10.48550/arxiv.2605.27255},
+  url = {https://arxiv.org/abs/2605.27255},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：成对输入，成对输出：高效大语言模型的潜在多令牌预测},
+  abstract = {Long chain-of-thought reasoning has made autoregressive decoding the dominant inference cost of modern large language models. Existing methods target either the input side (latent compression) or the output side (speculative decoding and multi-token prediction, MTP), but the two lines of work have been pursued independently. Moreover, output-side methods must incur an expensive verifier pass to validate the unreliable draft tokens predicted by MTP. To address these issues, we propose \textbfPair-In, Pair-Out (PIPO), which unifies both sides by viewing a latent compressor and an MTP head as mirror-image operations: the compressor folds two input tokens into one latent representation, while the MTP head unfolds one hidden state into one additional output token. To remove the verifier cost without sacrificing reliability, PIPO trains a lightweight confidence head that decides whether draft tokens should be accepted. We observe that On-Policy Distillation (OPD) naturally matches the rejection-sampling criterion of speculative decoding, so the confidence head can be trained alongside OPD with negligible extra cost. Experiments on AIME 2025, GPQA-Diamond, LiveCodeBench v6, and LongBench v2 with Qwen3.5-4B and 9B backbones show that PIPO improves pass@4 over regular decoding by up to $+7.15$ points, while delivering up to $2.64\times$ first-token-latency and $2.07\times$ per-token-latency speedups. Project Page: GitHub.com/RedAI-Infra/PIPO.},
+}
+
 @misc{panorama_ruihua_song_23fed3b1a8683ce4,
   title = {Unified Synthesis of Compositional Speech and Sound from Free-Form Text Prompts},
   author = {Yuyue Wang and Xihua Wang and Xin Cheng and Yijing Chen and Ruihua Song},
@@ -93,6 +104,17 @@
   howpublished = {IEEE Trans. Multim.},
   annotation = {中文辅助译名：具有增强时频表示的基于视频的瞬时心率测量},
   abstract = {Remote photoplethysmography (rPPG) for heart rate (HR) measurement based on facial videos has recently attracted increasing attention. However, most existing methods focus on average heart rate (AHR) over a period rather than instantaneous heart rate (IHR), which better reflects physical and mental states. To address this issue, we propose a novel rPPG-based method for measuring IHR values from facial videos. Our method employs the wavelet synchrosqueezed transform (WSST) to generate time-frequency representations (TFRs) of chrominance (CHROM) signals from multiple facial regions of interest (ROIs), synchronously reflecting the IHR during a video segment. Furthermore, the TransUNet is introduced to refine these TFR images, enhancing the ridge line information related to IHRs. Comprehensive comparisons and ablation studies on four public datasets (UBFC-rPPG, PURE, UBFC-Phys, and MMPD) reveal that our WSST-UNet method achieves superior performance over several typical rPPG methods, achieving mean absolute errors (MAE) of 2.34 beats per minute (bpm), 1.29 bpm, 5.03 bpm, and 6.58 bpm, respectively. The proposed method offers a promising solution for practical application in video-based IHR measurements.},
+}
+
+@misc{panorama_ruihua_song_abbcf2cdecb28500,
+  title = {Toward Autonomous Long-Horizon Engineering for ML Research},
+  author = {Guoxin Chen and Jie Chen and Lei Chen and Jiale Zhao and Fanzhe Meng and Wayne Xin Zhao and Ruihua Song and Cheng Chen and Ji-Rong Wen and Kai Jia},
+  year = {2026},
+  doi = {10.18653/2026.findings-emnlp.2200},
+  url = {https://doi.org/10.18653/2026.findings-emnlp.2200},
+  howpublished = {Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)},
+  annotation = {中文辅助译名：迈向自主长远工程的机器学习研究},
+  abstract = {Agentic systems increasingly automate pieces of AI research. Yet turning underspecified research objectives into runnable, experimentally validated ML systems remains a central bottleneck. We study this operational setting as long-horizon ML research engineering : converting a research specification into a runnable ML system through repeated implementation, experimentation, and refinement. The central challenge is to sustain cumulative project progress across heterogeneous stages under delayed, confounded feedback. We introduce AiScientist, a multi-agent system built around thin control over thick state : a lightweight hierarchical research team coordinates through a File-as-Bus workspace that preserves decision-relevant artifacts across roles and invocations. On PaperBench, AiScientist improves over the strongest matched baselines by 9.92 and 11.15 points with Gemini-3-Flash and GLM-5, respectively. On MLE-Bench Lite, it reaches 81.82 Any Medal% under both backbones, improving over the strongest matched baselines by 4.55 and 16.67 points, and exceeding a Codex/GPT-5.5 xhigh frontier harness reference by 13.64 Any Medal points. Ablations and process analyses show that durable project state is central to later-round refinement: removing File-as-Bus lowers PaperBench score by 6.41 points and MLE-Bench Lite Any Medal% by 31.82 points. These results suggest that long-horizon AI research is not only a problem of stronger local reasoning, but a systems problem of maintaining cumula},
 }
 
 @misc{panorama_ruihua_song_f52718a913150b45,
@@ -183,6 +205,17 @@
   abstract = {Electromagnetic inverse scattering problems (ISPs) in engineering applications are typically constructed based on limited-aperture measurement data, which further exacerbates the inherent nonlinearity and ill-posedness. To alleviate these issues, this article proposes a novel inverse scattering network architecture, the limited aperture network (LA-Net), which can be flexibly applied to arbitrary apertures (90°–360°) without retraining. The proposed LA-Net integrates two core operators, the wavelet coefficient learning operator (WCLO) and the induced current reconstruction operator (ICRO). Specifically, WCLO is defined as a wavelet-compressed module that compresses the input deterministic current components dimension from 2N$\times 2$N to N$\times $N. This operator significantly reduced computational burden. ICRO is an unrolling-network module to predict the final accurate induced current from a preliminary restored induced current by WCLO. Finally, a physics-informed loss function is used to constrain the model. The dataset contains scatterers illuminated by varying numbers of antennas, while the network could independently process data from a single incidence. This architecture enables the proposed LA-Net to handle arbitrarily limited apertures without requiring additional training. Under the joint constraints of WCLO and ICRO with multiphysics loss functions, the unrolling network is capable of reconstructing high-quality images of scatterers even with a small random numbe},
 }
 
+@misc{panorama_ruihua_song_3b6f4f3708ba09f2,
+  title = {Restoring Exploration after Post-Training: Latent Exploration Decoding for Large Reasoning Models},
+  author = {Wenhui Tan and Fiorenzo Parascandolo and Enver Sangineto and Jianzhong Ju and Zhenbo Luo and Qian Cao and Rita Cucchiara and Ruihua Song and Jian Luan},
+  year = {2026},
+  doi = {10.48550/arxiv.2602.01698},
+  url = {https://proceedings.mlr.press/v306/tan26d.html},
+  howpublished = {International Conference on Machine Learning},
+  annotation = {中文辅助译名：训练后恢复探索：大型推理模型的潜在探索解码},
+  abstract = {Large Reasoning Models (LRMs) have recently achieved strong mathematical and code reasoning performance through Reinforcement Learning (RL) post-training. However, we show that modern reasoning post-training induces an unintended exploration collapse: temperature-based sampling no longer increases pass@$n$ accuracy. Empirically, the final-layer posterior of post-trained LRMs exhibit sharply reduced entropy, while the entropy of intermediate layers remains relatively high. Motivated by this entropy asymmetry, we propose Latent Exploration Decoding (LED), a depth-conditioned decoding strategy. LED aggregates intermediate posteriors via cumulative sum and selects depth configurations with maximal entropy as exploration candidates. Without additional training or parameters, LED consistently improves pass@1 and pass@16 accuracy by 0.61 and 1.03 percentage points across multiple reasoning benchmarks and models. Furthermore, integrating LED into reinforcement learning, e.g., using GRPO as the rollout strategy, yields faster reward improvement and higher final performance, due to the efficient exploration capability of LED. Project page: https://github.com/AlbertTan404/LED.},
+}
+
 @misc{panorama_ruihua_song_b19e255ec087f036,
   title = {A Hybrid Convolutional, Mamba and Spiking Neural Network Architecture Search for Seizure Prediction},
   author = {Bo Yu and Chang Li and Rencheng Song and Xiang Liu and Ruobing Qian and Xun Chen},
@@ -216,6 +249,39 @@
   abstract = {Large language models often solve independent problems in the same conversation. Can computation from earlier problems help them solve new ones? Preliminary experiments show that retained history can raise or lower later-turn accuracy, even within the same domain. To trace this effect, we hold each problem fixed and vary its preceding history. The resulting changes in the model's internal states contain a recurring, problem-dependent component. To improve reasoning with retained history, we introduce STAIR (Stale-Token Attention for Inter-query Reuse). It captures attention keys and values from earlier response generation in a read-only bank. STAIR learns to reflect current query vectors to redirect attention over this bank during prompt processing. The backbone and stored entries remain fixed; only 12,288 parameters are trained. Across three Qwen models and four reasoning benchmarks, STAIR improves average later-turn accuracy by up to 11.67 percentage points over the unmodified model with history. The math-trained Qwen3.5-9B controller also improves code generation on HumanEval+ without further training.},
 }
 
+@misc{panorama_ruihua_song_85ee3391440ff9c0,
+  title = {Informed Masking: Structure-Aware Perturbation for Reinforcement Learning in Diffusion Large Language Models},
+  author = {Xiaoyi Yu and Enver Sangineto and Pei Fu and Fiorenzo Parascandolo and Wenhui Tan and Ruikang Zhang and Rita Cucchiara and Ruihua Song and Jian Luan},
+  year = {2026},
+  doi = {10.18653/2026.findings-emnlp.2425},
+  url = {https://doi.org/10.18653/2026.findings-emnlp.2425},
+  howpublished = {Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)},
+  annotation = {中文辅助译名：知情遮蔽：扩散大语言模型中增强学习的结构感知扰动},
+  abstract = {Diffusion Large Language Models (dLLMs) have emerged as an efficient alternative to autoregressive models, yet aligning them via Reinforcement Learning (RL) requires likelihood surrogates estimated from masked reconstruction subproblems under a small Monte Carlo budget per rollout. Existing methods construct these subproblems by uniform random masking, leaving open the question of which subproblems to prioritize. We identify a systematic upstream/downstream structure in dLLM rollouts. Some tokens, when revealed, trigger large confidence changes in nearby undecoded positions; we call them upstream. Others induce only small local changes and are therefore downstream. We find masking downstream tokens yields substantially better-posed subproblems than masking upstream tokens, a phenomenon we term subproblem difficulty asymmetry. Based on the observation, we propose Informed Masking (IM), which derives a per-token priority score from the denoising trajectory at zero extra inference cost and biases mask sampling toward downstream tokens. IM is plug-and-play: when plugged into three state-of-the-art dLLM RL methods on LLaDA-8B-Instruct, it delivers up to 2.01%, 8.68%, and 5.77% relative average gains on math and planning benchmarks with improved training stability.},
+}
+
+@misc{panorama_ruihua_song_94a76ba3f6813262,
+  title = {AutoMaster: Autonomous Post-Training by Making the Same Model a Better Teacher},
+  author = {Guoxin Chen and Shuang Sun and Fanzhe Meng and Xinyu Tang and Ruihua Song and Wayne Xin Zhao},
+  year = {2026},
+  doi = {10.48550/arxiv.2611.26510},
+  url = {https://arxiv.org/abs/2611.26510},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：AutoMaster：通过让同一模型成为更好的教师实现自主训练后优化},
+  abstract = {Task success alone does not specify which behaviors post-training should reinforce. Even successful teacher trajectories can contain unsupported assumptions, unproductive repetition, or superficial verification. We propose Skill-FT (Skill-Guided Fine-Tuning), which uses natural-language skills to suppress undesirable habits and elicit underrepresented effective behaviors during teacher rollouts, then fine-tunes a student model on the resulting trajectories. We introduce AutoMaster, an autonomous post-training system in which an LLM agent develops these interventions through trajectory analysis, skill design, data selection, and feedback from rollouts and evaluation. Across Terminal, Search, and software engineering tasks with 4B and 9B student models, AutoMaster improves mean performance over Vanilla SFT on successful unguided teacher trajectories by 1.42-8.99 percentage points, with the teacher, task pool, training set size, and SFT recipe held fixed. Together with the ablations and trajectory analyses, these results suggest that behavioral shaping can make a fixed model a more effective teacher. We further find that retaining skill instructions during SFT yields higher mean performance than removing them across all six settings, despite their absence at evaluation and identical supervised outputs. These findings suggest that preserving skill context as part of a training demonstration can support better behavioral internalization.},
+}
+
+@misc{panorama_ruihua_song_f5655f9bc4968a65,
+  title = {AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue},
+  author = {Yijing Chen and Shaojie Zhang and Kaipeng Huang and Wenhui Tan and Ruoceng Zhang and Xin Cheng and Kaisi Guan and Pei Fu and Jian Luan and Ruihua Song},
+  year = {2026},
+  doi = {10.48550/arxiv.2612.11004},
+  url = {https://arxiv.org/abs/2612.11004},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：AV-DuplexBench：全双工视听对话交互动态基准},
+  abstract = {Natural human-AI interaction in real-world settings is inherently audio-visual and full-duplex: whether speaking or silent, an assistant must continuously integrate incoming audio and visual streams to determine when to change its behavior and when to preserve it. However, existing benchmarks capture only partial interaction dynamics and lack a unified evaluation of both behavioral change and preservation across assistant states and cue modalities. To address this gap, we introduce AV-DuplexBench, a unified benchmark for full-duplex audio-visual interaction. AV-DuplexBench organizes interactions along three orthogonal dimensions: assistant state (speaking vs. silent), cue modality (audio vs. visual), and expected behavior (change vs. preserve), forming a 2x2x2 taxonomy. These eight combinations are further instantiated into nine interaction tasks across 845 curated audio-video clips. Across these tasks, our benchmark employs task-specific metrics to evaluate whether an assistant appropriately changes or preserves its behavior, and aggregates paired change-and-preservation performance via harmonic means into an overall interaction score. Comprehensive evaluations of existing real-time audio-visual interaction systems reveal substantial performance gaps: current models struggle to ground interaction decisions in continuous visual streams, especially while they are speaking, and fail to balance timely behavior change with robust behavior preservation. We hope AV-DuplexBench faci},
+}
+
 @misc{panorama_ruihua_song_4a2c486e98a3bb46,
   title = {AVOC: Enhancing Hour-Level Audio-Video Understanding in Omni-Modal LLMs via Retrieval-Inspired Token Compression},
   author = {Yijing Chen and Wenhui Tan and Xiaoyi Yu and Yuyue Wang and Xin Cheng and Kaisi Guan and Hao Jiang and Xiangyang Li and Guojie Zhu and Ruihua Song},
@@ -225,6 +291,39 @@
   howpublished = {arXiv (Cornell University)},
   annotation = {中文辅助译名：AVOC：通过检索启发的令牌压缩增强全模态大语言模型中的小时级音频视频理解},
   abstract = {Multimodal Large Language Models have achieved remarkable progress in short-form audio-video understanding, yet long-form audio-video comprehension remains challenged by limited context windows and severe information redundancy. To address these bottlenecks, we propose AVOC, a framework for long-form audio-video understanding in Omni-modal Large Language Models. AVOC introduces a learnable token compression module between the modality encoders and the LLM backbone. We reframe multimodal token compression as a top-$K$ retrieval problem: given a fixed context budget, the module must retrieve a compact subset of tokens that best supports answering the user query. We draw inspiration from three classical Information Retrieval criteria for selecting informative units from a large candidate pool: relevance, importance, and diversity. AVOC instantiates each criterion as a tailored mechanism for audio-video understanding, and integrates them into a unified retrieval-style compression pipeline. Experiments show that AVOC achieves state-of-the-art performance on long-form audio-video benchmarks, surpassing the second-best model by 4.9 and 5.5 points in average accuracy on OmniVideoBench and LVOmniBench, respectively. Moreover, AVOC maintains robust performance on Audio-Video Needle-in-a-Haystack task at durations up to one hour. Code and model are at github.com/YJCX330/AVOC.},
+}
+
+@misc{panorama_ruihua_song_4fd165ef9e616ac4,
+  title = {BeyondSWE: Can Current Code Agent Survive Beyond Single-Repo Bug Fixing?},
+  author = {Guoxin Chen and Fanzhe Meng and Jiale Zhao and Minghao Li and Daixuan Cheng and Huatong Song and Jie Chen and Yuzhi Lin and Hui Chen and Xin Zhao and Ruihua Song and Chang Liu and Cheng Chen and Kai Jia and Ji-Rong Wen},
+  year = {2026},
+  doi = {10.48550/arxiv.2603.03194},
+  url = {https://arxiv.org/abs/2603.03194},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：BeyondSWE：当前的代码代理能否在单仓库修复之外生存？},
+  abstract = {Current code-agent benchmarks primarily evaluate localized issue resolution within a single target repository, leaving under-tested many software engineering tasks that require external knowledge or broader repository-level changes. We introduce BeyondSWE, a 500-instance benchmark drawn from 246 real-world GitHub repositories to evaluate code agents beyond single-repository bug fixing. BeyondSWE covers four representative settings: cross-repository issue resolution, domain-specific issue resolution, dependency-driven migration, and document-to-repository generation, spanning both broader knowledge scope and broader resolution scope. Our evaluation shows that BeyondSWE remains far from saturated: the best OpenHands-based agent reaches 46.12 average score, while the strongest Codex harness with GPT-5.4 (xhigh) reaches 56.65 under a search-aware prompt. To study whether external information access closes this gap, we use SearchSWE as a controlled diagnostic baseline for search-augmented coding. Search access improves most models and substantially helps some tasks, but the gains remain limited and uneven, showing that current agents still struggle to convert retrieved information into precise, version-compatible, and locally actionable code changes. These results suggest that deep search for coding remains an open problem: progress requires agents that can reliably combine external evidence with repository-local reasoning and execution-based verification.},
+}
+
+@misc{panorama_ruihua_song_7926b1c79d76c291,
+  title = {BFS-PO: Best-First Search for Large Reasoning Models},
+  author = {Fiorenzo Parascandolo and Wenhui Tan and Enver Sangineto and Xiaoyi Yu and Ruihua Song and Rita Cucchiara},
+  year = {2026},
+  doi = {10.48550/arxiv.2602.14917},
+  url = {https://arxiv.org/abs/2602.14917},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：BFS-PO：大型推理模型的最佳优先搜索},
+  abstract = {Large Reasoning Models (LRMs) have shown excellent performance in reasoning tasks using long Chains of Thought (CoTs). However, this has also led to a significant increase of computational costs and the generation of verbose output, a phenomenon known as overthinking. The tendency to overthink is often exacerbated by Reinforcement Learning (RL) algorithms such as GRPO/DAPO. In this paper, we propose BFS-PO, an RL algorithm which alleviates this problem using a Best-First Search exploration strategy. Specifically, the reasoning chains generated at training time by BFS-PO are organized into a search tree, within which the shortest correct sequence is selected as the best and expanded using a backtracking mechanism based on maximum entropy nodes. In this way, we bias the exploration of the solution space towards the search for increasingly shorter solutions, training the LRM to generate progressively more concise answers. Using different benchmarks and base LRMs, we show that BFS-PO can simultaneously increase the LRM accuracy and shorten its reasoning chains.},
+}
+
+@misc{panorama_ruihua_song_4d72d47669931f66,
+  title = {CalibForge: Adversarial Solver Calibration for Scaling Learnable Terminal Tasks},
+  author = {Fanzhe Meng and Guoxin Chen and Jiale Zhao and Shuang Sun and Zhiyu Lin and Wayne Xin Zhao and Ruihua Song and Ji-Rong Wen and Kai Jia},
+  year = {2026},
+  doi = {10.48550/arxiv.2608.06352},
+  url = {https://arxiv.org/abs/2608.06352},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：CalibForge：用于扩展可学习终端任务的对抗求解器校准},
+  abstract = {Training terminal agents requires executable and verifiable tasks that are not merely solvable, but appropriately challenging for learning. Executable validation establishes feasibility, yet does not reveal how a task behaves relative to a given solver setting. In this paper, we present CalibForge, an autonomous terminal-task synthesis system that uses verified solver behavior to revise candidate tasks through adversarial solver calibration. Multi-solver calibration targets disagreement within a heterogeneous solver pool, whereas contrastive solver calibration targets a designated strong-pass/weak-fail relation; both operationalize a solver-relative learnable zone anchored in demonstrated solvability. Using CalibForge, we construct and release a collection of 5,026 calibrated terminal tasks. Our ablations show that both strategies yield more effective supervision than authoring and validation alone or ordinary single-solver feedback. The 30B model trained on the initial collection and the 35B model trained on the released collection achieve 31.84% and 46.44% on Terminal-Bench 2.1, respectively. The largest improvements over the corresponding base model reach 23.97 percentage points on Terminal-Bench 2.1, 26.54 points on SWE-bench Pro, and 30.04 points on Doc2Repo. Together, these results support solver-relative learnability as a practical target for constructing effective and transferable agent training data.},
 }
 
 @misc{panorama_ruihua_song_3971b5ff65d63195,
@@ -238,6 +337,17 @@
   abstract = {Time awareness is a fundamental ability of omni large language models, especially for understanding long videos and answering complex questions. Previous approaches mainly target vision-language scenarios and focus on the explicit temporal grounding questions, such as identifying when a visual event occurs or determining what event happens at aspecific time. However, they often make insufficient use of the audio modality, and overlook implicit temporal grounding across modalities--for example, identifying what is visually present when a character speaks, or determining what is said when a visual event occurs--despite such cross-modal temporal relations being prevalent in real-world scenarios. In this paper, we propose ChronusOmni, an omni large language model designed to enhance temporal awareness for both explicit and implicit audiovisual temporal grounding. First, we interleave text-based timestamp tokens with visual and audio representations at each time unit, enabling unified temporal modeling across modalities. Second, to enforce correct temporal ordering and strengthen fine-grained temporal reasoning, we incorporate reinforcement learning with specially designed reward functions. Moreover, we construct ChronusAV, a temporally-accurate, modality-complete, and cross-modal-aligned dataset to support the training and evaluation on audiovisual temporal grounding task. Experimental results demonstrate that ChronusOmni achieves state-of-the-art performance on ChronusAV with mo},
 }
 
+@misc{panorama_ruihua_song_9b28018158cf4b5d,
+  title = {DeNovoSWE: Scaling Long-Horizon Environments for Generating Entire Repositories from Scratch},
+  author = {Jiale Zhao and Guoxin Chen and Fanzhe Meng and Wayne Xin Zhao and Ruihua Song and Ji-Rong Wen and Kai Jia},
+  year = {2026},
+  doi = {10.48550/arxiv.2606.10728},
+  url = {https://arxiv.org/abs/2606.10728},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：DeNovoSWE：扩展长远环境以从零生成完整仓库},
+  abstract = {As the capabilities of LLM-based code agents continue to advance, their expected role is expanding beyond localized bug fixing in existing codebases toward architecting and implementing complete software repositories from high-level specifications. However, training agents for such long-horizon software engineering tasks remains difficult due to the scarcity of large-scale, verifiable whole-repository generation data. In this paper, we introduce \textbfDeNovoSWE, a large-scale dataset for whole-repository generation. DeNovoSWE comprises 4,818 high-quality instances, where each instance requires generating a complete repository from documentation. Our dataset is automatically constructed through a carefully designed sandboxed agentic workflow, enabling scalable curation without human annotation. DeNovoSWE is constructed with "divide and conquer" and critic-repair philosophy. To balance data quality and diversity, we further introduce a difficulty-aware trajectory filtering strategy. Fine-tuning Qwen3-30B-A3B on DeNovoSWE substantially improves long-horizon SWE performance, raising its score on the challenging BeyondSWE-Doc2Repo benchmark from 5.8% to 47.2%.},
+}
+
 @misc{panorama_ruihua_song_e30ed3ef0ab07c34,
   title = {DPWriter: Reinforcement Learning with Diverse Planning Branching for Creative Writing},
   author = {Qian Cao and Yahui Liu and Wei Bi and Yi Zhao and Ruihua Song and Xiting Wang and Ruiming Tang and Guorui Zhou and Han Li},
@@ -247,6 +357,28 @@
   howpublished = {Proceedings of the conference - Association for Computational Linguistics. Meeting},
   annotation = {中文辅助译名：DPWriter：创意写作的多样化规划分支强化学习},
   abstract = {Reinforcement learning (RL)-based enhancement of large language models (LLMs) often leads to reduced output diversity, undermining their utility in open-ended tasks like creative writing. Current methods lack explicit mechanisms for guiding diverse exploration and instead prioritize optimization efficiency and performance over diversity. This paper proposes an RL framework structured around a semi-structured long Chain-of-Thought (CoT), in which the generation process is decomposed into explicitly planned intermediate steps. We introduce a Diverse Planning Branching method that strategically introduces divergence at the planning phase based on diversity variation, alongside a group-aware diversity reward to encourage distinct trajectories. Experimental results on creative writing benchmarks demonstrate that our approach significantly improves output diversity without compromising generation quality, consistently outperforming existing baselines.},
+}
+
+@misc{panorama_ruihua_song_84e6f3bc0b540c71,
+  title = {EgoLV: Latent Visual Foresight for Online Egocentric Full-Body Motion Forecasting},
+  author = {Boyuan Li and Wenhui Tan and Junpeng Yue and Jiangxing Wang and Ruihua Song},
+  year = {2026},
+  doi = {10.1145/3862739.3863341},
+  url = {https://doi.org/10.1145/3862739.3863341},
+  howpublished = {ACM International Conference on Multimedia in Asia (MMAsia)},
+  annotation = {中文辅助译名：EgoLV：用于在线自我中心全身动作预测的潜在视觉预测},
+  abstract = {Online egocentric full-body motion forecasting predicts a wearer’s future motion from the currently available first-person context. Existing methods condition motion forecasting on currently available visual observations, while future frames that could reveal upcoming viewpoint and interaction changes are unavailable at inference time. We observe that the predictive internal representations of a pretrained video generation model provide future-indexed visual features without completing future-frame generation. In this paper, we introduce EgoLV, an online egocentric full-body motion forecasting framework built upon this observation. EgoLV extracts multi-layer, future-indexed hidden states at the first denoising step and compresses them into a visual-summary bank that conditions a flow-based full-body motion predictor. To support continuous forecasting under inference delay, we further adapt training-time real-time chunking to preserve the committed motion prefix while generating a continuous sequence. Experiments on the public Nymeria dataset demonstrate that EgoLV substantially improves motion forecasting quality over prior egocentric baselines, reducing M-FID by 51.0% relative to UniEgoMotion. It also supports low-latency online prediction while improving motion continuity, reducing boundary velocity by 46.8% relative to naive asynchronous generation.},
+}
+
+@misc{panorama_ruihua_song_b534a63bebe6ddaf,
+  title = {FATE: Frame-Level Audio-Visual Temporal Embedding},
+  author = {Kaisi Guan and Bingzi Zhang and Xihua Wang and Ying Ba and Xin Cheng and Yijing Chen and Ruihua Song},
+  year = {2026},
+  doi = {10.48550/arxiv.2608.01310},
+  url = {https://arxiv.org/abs/2608.01310},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：FATE：帧级视听时间嵌入},
+  abstract = {A bark can match a video of a dog even when the sound precedes the movement of its mouth. This distinction matters for retrieval and for evaluating generated videos. We introduce FATE (Frame-Level Audio-Visual Temporal Embedding), a dual encoder that scores both the identity and the timing of an event. FATE aligns visual features to the audio timeline and averages the similarity of paired frames. A contrastive loss distinguishes events across videos, while a second loss assigns partial credit to nearby segments within each video. On AVSync-15 and VGG-Sync, FATE improves Recall@3 over the strongest external baseline by 12.61-23.33 percentage points across retrieval settings and directions. On AVE, it achieves 48.3% average localization accuracy without AVE supervision, compared with 47.8% for the best supervised baseline we evaluate. For generated videos, FATE achieves a mean within-prompt Spearman correlation of 0.4441 with human synchronization ratings, versus 0.2499 for AV-Align.},
 }
 
 @misc{panorama_ruihua_song_916cb5cf5d080690,
@@ -269,6 +401,17 @@
   howpublished = {IEEE Trans. Multim.},
   annotation = {中文辅助译名：HRVFusion：使用条件扩散模型进行基于视频的长期心率变异性测量},
   abstract = {Remote photoplethysmography (rPPG) has shown great potential for heart rate variability (HRV) analysis due to its non-contact and convenient nature. However, HRV measurement relies on long-term and high-quality blood volume pulse (BVP) signals, which pose substantial challenges for existing rPPG techniques. To address this, we propose HRVFusion, a conditional diffusion model-based framework for HRV estimation from rPPG signals. In the forward diffusion process, raw chrominance (CHROM) signals extracted from a video are incorporated to simulate the complex noise disturbances typically observed in rPPG signals. During the reverse process, to enhance the model's sensitivity to HRVs, the high-precision BVP reconstruction is jointly guided using both the chrominance signal and its time-frequency ridge extracted via the wavelet synchrosqueezed transform (WSST). Furthermore, a convolution and mamba hybrid network is introduced to handle inputs of arbitrary length, meeting the requirements for long-term HRV analysis. A public dataset for long-term video-based HRV extraction, consisting of 15-minute recordings from 18 participants, is presented for the first time. Experimental results demonstrate that the proposed method achieves superior performance across multiple HRV metrics, with a mean absolute error (MAE) of 5-8 ms for SDNN, RMSSD below 18 ms, and Pearson correlation coefficients above 0.85 for frequency-domain indices (LF, HF, LF/HF), outperforming existing approaches. This stu},
+}
+
+@misc{panorama_ruihua_song_643e80fe92a10dcb,
+  title = {HuM-Eval: A Coarse-to-Fine Framework for Human-Centric Video Evaluation},
+  author = {Bingzi Zhang and Kaisi Guan and Ruihua Song},
+  year = {2026},
+  doi = {10.1109/icme66108.2026.11791402},
+  url = {https://doi.org/10.1109/icme66108.2026.11791402},
+  howpublished = {IEEE International Conference on Multimedia and Expo (ICME)},
+  annotation = {中文辅助译名：HuM-Eval：以人为中心的视频评估粗到精框架},
+  abstract = {Video generation models have developed rapidly in recent years, where generating natural human motion plays a pivotal role. However, accurately evaluating the quality of generated human motion video remains a significant challenge. Existing evaluation metrics primarily focus on global scene statistics, often overlooking fine-grained human details and consequently failing to align with human subjective preference. To bridge this gap, we propose HuM-Eval, a novel human-centric evaluation framework that adopts a coarse-to-fine strategy. Specifically, our framework first utilizes a Vision Language Model to perform a coarse assessment of global video quality. It then proceeds to a fine-grained analysis, using 2D pose to verify anatomical correctness and 3D human motion to evaluate motion stability. Extensive experiments demonstrate that HuM-Eval achieves an average human correlation of 58.2%, outperforming state-of-the-art baselines. Furthermore, we introduce HuM-Bench, a comprehensive benchmark comprising 1,000 diverse prompts, and conduct a detailed evaluation of existing text-to-video models, paving the way for next-generation human motion generation.},
 }
 
 @misc{panorama_ruihua_song_a98311c110f170d4,
@@ -387,6 +530,17 @@
   url = {https://doi.org/10.2139/ssrn.6875178},
   howpublished = {SSRN Electronic Journal},
   annotation = {中文辅助译名：TruKT-Seg：用于低标注条件下半监督工业缺陷分割的可信知识迁移框架},
+}
+
+@misc{panorama_ruihua_song_725cd4d49fcaefca,
+  title = {UniFluids: Unified Neural Operator Learning with Conditional Flow-matching},
+  author = {Haosen Li and Qi Meng and Jiahao Li and Rui Zhang and Ruihua Song and Liang Ma and Zhi-Ming Ma},
+  year = {2026},
+  doi = {10.48550/arxiv.2603.22309},
+  url = {http://arxiv.org/abs/2603.22309},
+  howpublished = {arXiv},
+  annotation = {中文辅助译名：UniFluids：带条件流匹配的统一神经算子学习},
+  abstract = {Partial differential equation (PDE) simulation holds extensive significance in scientific research. Currently, the integration of deep neural networks to learn solution operators of PDEs has introduced great potential. In this paper, we present UniFluids, a conditional flow-matching framework that harnesses the scalability of diffusion Transformer to unify learning of solution operators across diverse PDEs with varying dimensionality and physical variables. Unlike the autoregressive PDE foundation models, UniFluids adopts flow-matching to achieve parallel sequence generation, making it the first such approach for unified operator learning. Specifically, the introduction of a unified four-dimensional spatiotemporal representation for the heterogeneous PDE datasets enables joint training and conditional encoding. Furthermore, we find the effective dimension of the PDE dataset is much lower than its patch dimension. We thus employ $x$-prediction in the flow-matching operator learning, which is verified to significantly improve prediction accuracy. We conduct a large-scale evaluation of UniFluids on several PDE datasets covering spatial dimensions 1D, 2D and 3D. Experimental results show that UniFluids achieves strong prediction accuracy and demonstrates good scalability and cross-scenario generalization capability. The code will be released later.},
 }
 
 @misc{panorama_ruihua_song_1b03528017ae6dea,
